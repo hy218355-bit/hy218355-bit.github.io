@@ -1641,10 +1641,12 @@ function beginStage(s0){
   const ev = eventAt(s, s.week);
   const nerves = nervesFor(s, ev);
   const two = ev.kind === 'contest' && setActive(s);
+  // 定期演奏会：もう1曲選んであれば、それを先に吹く（1曲目）
+  const extra = ev.final && s.finalExtra && PIECES[s.finalExtra] && s.finalExtra !== s.pieceId ? s.finalExtra : null;
   const o = {venue: ev.venue, nerves, form: stageForm(s), take: `stage-${s.stageDay?.seed ?? weekTake(s)}`};
   // A部門：先に課題曲、続けて自由曲（同じ日・同じ調子）
-  const setRec = two ? addRec(s, `${s.year} ${ev.title}（課題曲）`, {...o, pieceId: s.setPiece}) : null;
-  const rec = addRec(s, `${s.year} ${ev.title}${two ? '（自由曲）' : ''}`, o);
+  const setRec = two ? addRec(s, `${s.year} ${ev.title}（課題曲）`, {...o, pieceId: s.setPiece}) : extra ? addRec(s, `${s.year} ${ev.title}（1曲目）`, {...o, pieceId: extra}) : null;
+  const rec = addRec(s, `${s.year} ${ev.title}${two ? '（自由曲）' : extra ? '（2曲目）' : ''}`, o);
   rec.keep = ev.kind === 'contest' || !!ev.final;
   if(setRec) setRec.keep = true;
   if(ev.final) rec.final = true;
@@ -1668,8 +1670,14 @@ function stageResult(s, ev, rec, perf, nerves, setRec = null){
     rec.result = {award: j.award, rep: j.rep, avg: j.avg};
     s.pending = {kind: 'contest', recId: rec.id, ...(setRec ? {setRecId: setRec.id, parts} : {}), division: s.division || null, judge: j, nerves, revealed: false};
   } else {
-    const q = quality(a);
-    s.pending = {kind: 'concert', recId: rec.id, q, nerves, revealed: false, ...concertOutcome(s, ev, q, perf, a)};
+    let q = quality(a);
+    // 定期演奏会の2曲：1曲目も吹いて、出来は1曲目4割・2曲目6割
+    if(setRec){
+      const ps = perform(recCtx(setRec)), qs = quality(analyze(ps));
+      q = Math.round((0.4 * qs + 0.6 * q) * 10) / 10;
+      perf.mental = [...(perf.mental || []), ...(ps.mental || []).filter(x => !(perf.mental || []).some(y => y.mid === x.mid))];
+    }
+    s.pending = {kind: 'concert', recId: rec.id, q, nerves, revealed: false, ...(setRec ? {setRecId: setRec.id} : {}), ...concertOutcome(s, ev, q, perf, a)};
   }
   s.pending.mental = perf.mental || [];
 }
@@ -1804,7 +1812,7 @@ function finishStage(s0){
     addLog(s, `${ev.title}：${p.text}`);
     gainRep(s, (REP_CONCERT[ev.id] ?? 1) * (1 + clamp((p.q - 25) / 8, -2, 6)));
     adj(s, 'stamina', -8);
-    if(ev.final) s.finalResult = {piece: PIECES[s.pieceId].title, q: Math.round(p.q)};
+    if(ev.final) s.finalResult = {piece: (p.setRecId && s.finalExtra && PIECES[s.finalExtra] ? `${PIECES[s.finalExtra].title}・` : '') + PIECES[s.pieceId].title, q: Math.round(p.q)};
     return ev.final ? endSeason(s) : nextWeek(s);
   }
   const j = p.judge;
@@ -1842,8 +1850,19 @@ function startAutumn(s){
 // 定期演奏会で演奏する曲を決める（コンクールの曲をもう一度でも、新しい曲でもよい）
 function chooseFinalPiece(s0, pid){
   const s = clone(s0);
-  s.pieceId = pid; s.chooseFinal = false;
+  s.pieceId = pid; s.finalExtra = null;
+  // 譜読みのできている曲がほかにあれば、続けて「もう1曲」を選ぶ
+  s.chooseFinal = finalExtraOptions(s).length ? 'extra' : false;
   addLog(s, pid === s.contestPiece ? `定期演奏会でも、コンクールで演奏した${PIECES[pid].title}をもう一度演奏することにした。` : `定期演奏会では、新しく${PIECES[pid].full}に挑戦することにした。`);
+  return s;
+}
+// 定期演奏会で、先にもう1曲演奏する（任意）。譜読みのできている曲（Eランク以上。コンクールの曲や去年の曲）だけ選べる
+const finalExtraOptions = s => PIECE_IDS.filter(id => id !== s.pieceId && readAvg(s, id) >= 40);
+// pid が空なら1曲だけ
+function chooseFinalExtra(s0, pid){
+  const s = clone(s0);
+  s.finalExtra = pid && PIECES[pid] && pid !== s.pieceId ? pid : null; s.chooseFinal = false;
+  addLog(s, s.finalExtra ? `定期演奏会は、${PIECES[s.finalExtra].title}のあとに${PIECES[s.pieceId].title}を演奏する2曲のプログラムにした。` : `定期演奏会は、${PIECES[s.pieceId].title}の1曲にした。`);
   return s;
 }
 function endSeason(s){
@@ -2132,7 +2151,7 @@ function newYear(s0){
   // 年度の終わりに入部を決めた生徒は、新しい年度の最初に担当を決める（学年は1つ上がる）
   for(const r of s.recruits || []) r.grade = Math.min(3, (r.grade || 1) + 1);
   s.year++; s.week = 0; s.phase = 'choose'; s.pieceId = null; s.setPiece = null; s.split = null; s.division = null; s.season = []; s.pending = null;
-  s.finalWeek = null; s.autumnFrom = null; s.contestPiece = null; s.chooseFinal = false;
+  s.finalWeek = null; s.autumnFrom = null; s.contestPiece = null; s.chooseFinal = false; s.finalExtra = null;
   for(const m of s.members) delete m.out;
   s.audition = null;
   // 去年までの曲の譜読みは、半分くらい覚えている

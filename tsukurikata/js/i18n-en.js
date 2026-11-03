@@ -18,5 +18,8 @@ window.TSUKURIKATA_EN={"楽器":"Instrument","閉じる":"Close","副顧問・�
 "全国の常連":"National regular","全国大会で、3年続けて金賞をとる":"Win gold at the national contest three years in a row","課題曲をすべて":"Every set piece","6つの課題曲すべてで、金賞をとる":"Win gold with all six set pieces",
 "ライバルの好敵手":"Worthy rival","ライバル校に、5つの年で勝つ":"Beat the rival school in five different years","5つの代を送る":"Five graduating classes","卒業生を、5つの代ぶん送り出す":"Send off five graduating classes",
 "卒業生が帰ってきた":"Alumni return","卒業生が、後輩を教えに来てくれる":"An alumnus comes back to coach the younger members","全員がBランク以上":"Everyone B or better","30人以上の部で、席のある部員が全員、4つの力すべてBランク以上":"In a band of 30 or more, every seated member has all four skills at rank B or better",
-"20年目の顧問":"Twenty years as advisor","顧問を20年続ける（異動した学校の年も数える）":"Serve as advisor for twenty years (years at other schools count)"};
+"20年目の顧問":"Twenty years as advisor","顧問を20年続ける（異動した学校の年も数える）":"Serve as advisor for twenty years (years at other schools count)",
+"{0}の前に、もう1曲演奏できる。譜読みのできている曲から選ぼう。":"You can play one more piece before {0}. Choose from pieces the band can already read.","{0}の1曲だけで":"Just {0}","先に演奏する":"Play first",
+"1曲目":"First piece","2曲目":"Second piece","{0}が終わった。続けて{1}。":"{0} is over. Now the {1}.","{0}が終わった。続けて、{1}を指揮する。":"{0} is over. Now conduct the {1}.",
+"定期演奏会は、{0}のあとに{1}を演奏する2曲のプログラムにした。":"The annual concert will be a two-piece program: {0}, then {1}.","定期演奏会は、{0}の1曲にした。":"The annual concert will feature one piece: {0}."};
 window.SUIBU_SCHOOL_FRAGMENTS=["桜","青","緑","白","若","朝","夕","星","汐","潮","風","松","柳","梅","藤","楓","椿","葵","鈴","霞","萩","ヶ丘","台","浜","野","が原","坂","川","崎","見","里","森","沢"];

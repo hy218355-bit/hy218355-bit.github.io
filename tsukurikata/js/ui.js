@@ -984,6 +984,13 @@ function renderWeekBody(){
     w.innerHTML = `<div class="event"><span class="tag">${ev.title}</span><span>${ev.text}</span></div><div class="menu"><button class="mbtn wide" type="button" data-act="test"><b>テスト勉強に集中する</b><span>1週すすむ・体力が回復</span></button></div>`;
     return;
   }
+  // 定期演奏会の「もう1曲」：譜読みのできている曲から、先に演奏する曲を選ぶ（1曲だけでもよい）
+  if(S.chooseFinal === 'extra'){
+    w.innerHTML = `<div class="event"><span class="tag">定期演奏会の曲</span><span>${esc(PIECES[S.pieceId].title)}の前に、もう1曲演奏できる。譜読みのできている曲から選ぼう。</span></div>
+      <div class="transport"><button class="btn primary" type="button" data-act="choosefinalextra" data-pid="">${esc(PIECES[S.pieceId].title)}の1曲だけで</button></div>`
+      + finalExtraOptions(S).map(id => pieceCard(id, {tag: id === S.contestPiece ? 'コンクールで演奏した曲' : '', note: `譜読み ${rankBadge(readAvg(S, id))}`, act: 'choosefinalextra', label: '先に演奏する'})).join('');
+    return;
+  }
   if(S.chooseFinal){
     w.innerHTML = `<div class="event"><span class="tag">定期演奏会の曲</span><span>${hasSeniors(S) ? '3年生の最後の本番、' : ''}${wkLabel(S.finalWeek)}の定期演奏会で演奏する曲を決めよう。コンクールの曲をもう一度でも、新しい曲に挑戦してもいい（新しい曲は、譜読みが低いところから）。</span></div>`
       + PIECE_IDS.map(id => pieceCard(id, {tag: id === S.contestPiece ? 'コンクールで演奏した曲' : '', note: `譜読み ${rankBadge(readAvg(S, id))}`, act: 'choosefinal', label: '決める'})).join('');
@@ -1881,6 +1888,8 @@ const conductNote = p => {
   const g = p.conducted.gain;
   return `・あなたの指揮 ${pc ? beatName(pc) : '♩'}=${p.conducted.bpm}、安定度${p.conducted.stab}%${g != null ? `（おまかせより${g >= 0 ? '+' : '−'}${Math.abs(g).toFixed(1)}点）` : ''}`;
 };
+// 2曲の本番の呼び方：コンクールは課題曲・自由曲、定期演奏会は1曲目・2曲目
+const partLabel = (ev, first) => ev?.kind === 'contest' ? (first ? '課題曲' : '自由曲') : (first ? '1曲目' : '2曲目');
 function renderStageResult(w, ev){
   const p = S.pending;
   if(!p.revealed){
@@ -1900,7 +1909,7 @@ function renderStageResult(w, ev){
   w.innerHTML = `<div class="result" style="--award:var(--${j.award})">
     <div class="award"><span class="stamp">${nm}</span><div><b>${headTxt}</b><p class="small">${L.name}${p.division ? `（${p.division}部門）` : ''}${p.parts ? `・課題曲 ${p.parts.set}点・自由曲 ${p.parts.free}点` : ''}・審査員平均 ${j.avg.toFixed(1)}点・緊張 −${p.nerves}${conductNote(p)}</p>${mentalNote(p)}</div></div>
     <ol class="judges">${j.judges.map(x => `<li><span class="grade">${x.grade}</span><p class="cmt"><small>${esc(x.name)}・${x.score}点</small>${esc(x.comment)}</p></li>`).join('')}</ol>
-    <div class="transport">${p.setRecId ? `<button class="btn small" type="button" data-act="playrec" data-id="${p.setRecId}">▶ 課題曲</button>` : ''}<button class="btn small" type="button" data-act="playrec" data-id="${p.recId}">▶ ${p.setRecId ? '自由曲' : '本番の録音'}</button><button class="btn small" type="button" data-act="saverec" data-id="${p.recId}">⤓ 保存</button><button class="btn primary" type="button" data-act="next">${j.rep ? '次の大会に向けて練習を続ける' : 'シーズンを終える'}</button></div></div>`;
+    <div class="transport">${p.setRecId ? `<button class="btn small" type="button" data-act="playrec" data-id="${p.setRecId}">▶ ${partLabel(ev, true)}</button>` : ''}<button class="btn small" type="button" data-act="playrec" data-id="${p.recId}">▶ ${p.setRecId ? partLabel(ev, false) : '本番の録音'}</button><button class="btn small" type="button" data-act="saverec" data-id="${p.recId}">⤓ 保存</button><button class="btn primary" type="button" data-act="next">${j.rep ? '次の大会に向けて練習を続ける' : 'シーズンを終える'}</button></div></div>`;
 }
 // 部の歴史：年度ごとの曲・結果・引退した部員と、残してある録音
 const AWARD_NM = {gold: '金賞', silver: '銀賞', bronze: '銅賞'};
@@ -2502,17 +2511,17 @@ function startStage(){
   renderAll();
   // 指揮しないときも、舞台の部員が見えるように。A部門は課題曲・自由曲の順に続けて
   const ev = eventAt(S, S.week), seq = setRec ? [setRec, rec] : [rec], perfs = seq.map(stagePerformance);
-  const title = r => `${ev.title}：${PIECES[r.pieceId].title}${setRec ? (r === setRec ? '（課題曲）' : '（自由曲）') : ''}`;
+  const title = r => `${ev.title}：${PIECES[r.pieceId].title}${setRec ? `（${partLabel(ev, r === setRec)}）` : ''}`;
   openWatch(perfs[0], title(seq[0]));
   const playAt = i => playPerf(perfs[i], seq[i].label, natural => {
     if(!natural) return reveal();
     if(i + 1 >= seq.length) return applaudThenReveal();
-    cdMsg('課題曲が終わった。続けて自由曲。');
+    cdMsg(`${partLabel(ev, true)}が終わった。続けて${partLabel(ev, false)}。`);
     setTimeout(() => { if(CD.phase === 'watch'){ openWatch(perfs[i + 1], title(seq[i + 1])); playAt(i + 1); } }, 1600);
   });
   // 幕の前で会場と曲を紹介し、幕が開いて部員が席についてから演奏
   const go = () => playAt(0);
-  if(fxCalm() || U.fxMode !== 'full') go(); else stageIntro(perfs[0], ev, rec, go, setRec ? `課題曲 ${PIECES[setRec.pieceId].title}・自由曲 ${PIECES[rec.pieceId].title}` : null);
+  if(fxCalm() || U.fxMode !== 'full') go(); else stageIntro(perfs[0], ev, rec, go, setRec ? `${partLabel(ev, true)} ${PIECES[setRec.pieceId].title}・${partLabel(ev, false)} ${PIECES[rec.pieceId].title}` : null);
   setTimeout(() => { if(E.ac) applauseBuffer(E.ac); }, 2500);   // 拍手の音は、演奏中に作っておく
 }
 // 本番を自分で指揮する：結果はいったん部員まかせで決め、指揮しきったら指揮の演奏で採点し直す
@@ -2528,13 +2537,13 @@ function startStageConduct(){
   if(!setRec) return openConduct({rec, ev});
   // A部門：課題曲は部員まかせで吹くのを聴いてから、続けて自由曲を指揮する（とばすと、指揮せずに結果へ）
   const perf = stagePerformance(setRec);
-  openWatch(perf, `${ev.title}：${PIECES[setRec.pieceId].title}（課題曲）`);
+  openWatch(perf, `${ev.title}：${PIECES[setRec.pieceId].title}（${partLabel(ev, true)}）`);
   const go = () => playPerf(perf, setRec.label, natural => {
     if(!natural) return reveal();
-    cdMsg('課題曲が終わった。続けて、自由曲を指揮する。');
+    cdMsg(`${partLabel(ev, true)}が終わった。続けて、${partLabel(ev, false)}を指揮する。`);
     setTimeout(() => { if(CD.phase === 'watch'){ closeWatch(); openConduct({rec, ev}); } }, 1600);
   });
-  if(fxCalm() || U.fxMode !== 'full') go(); else stageIntro(perf, ev, rec, go, `課題曲 ${PIECES[setRec.pieceId].title}・自由曲 ${PIECES[rec.pieceId].title}`);
+  if(fxCalm() || U.fxMode !== 'full') go(); else stageIntro(perf, ev, rec, go, `${partLabel(ev, true)} ${PIECES[setRec.pieceId].title}・${partLabel(ev, false)} ${PIECES[rec.pieceId].title}`);
 }
 function reveal(){
   closeWatch();
@@ -2902,6 +2911,7 @@ function bind(){
     else if(act === 'calm'){ haptic('tap'); commit(calmMember(S, b.dataset.mid)); renderWeek(); }
     else if(act === 'huddle'){ haptic('tap'); commit(huddle(S)); renderWeek(); }
     else if(act === 'choosefinal'){ stopPlay(); commit(chooseFinalPiece(S, b.dataset.pid)); U.piece = null; renderAll(); refreshNow(); }
+    else if(act === 'choosefinalextra'){ stopPlay(); commit(chooseFinalExtra(S, b.dataset.pid || null)); U.piece = null; renderAll(); refreshNow(); }
     else if(act === 'test'){ commit(practiceWeek(S, 'test')); renderAll(); refreshNow(); }
     else if(act === 'practice'){ if(busy()) return; haptic('tap'); const b0 = weekSnap(S); commit(practiceWeek(S)); U.weekRes = {key: `${S.year}:${S.week}`, b: b0, n: 1}; renderAll(); refreshNow(); }
     else if(act === 'practicemany'){

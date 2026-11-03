@@ -56,6 +56,7 @@ while(guard++ < 2000 && done < YEARS){
     continue;
   }
   if(ev && ev.kind === 'forced'){ s = practiceWeek(s, 'test'); continue; }
+  if(s.chooseFinal === 'extra'){ s = chooseFinalExtra(s, null); continue; }
   if(s.chooseFinal){ s = chooseFinalPiece(s, s.pieceId); continue; }
   if(s.episode){ s = resolveEpisode(s, episodeView(s)?.choices[0]?.k ?? 0); continue; }
   // 行事には、★のついた（行くと特に伸びる）部員から先に、選べるだけ連れて行く
