@@ -10,6 +10,8 @@ final class GameViewController: UIViewController {
     private let selfTest = ProcessInfo.processInfo.arguments.contains("-selftest")
     private let tapFeedback = UIImpactFeedbackGenerator(style: .light)
     private let resultFeedback = UINotificationFeedbackGenerator()
+    private var audioPlaying = false
+    private var audioObservers: [NSObjectProtocol] = []
     /// 録音の保存：ページから少しずつ届く WAV をためておく
     private var incoming: (id: String, url: URL, handle: FileHandle)?
 
@@ -47,6 +49,7 @@ final class GameViewController: UIViewController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
+        observeAudioSession()
         webView.load(URLRequest(url: BundleSchemeHandler.startURL))
         if selfTest {
             DispatchQueue.main.asyncAfter(deadline: .now() + 420) { Self.finishSelfTest(ok: false, detail: "timeout") }
@@ -59,8 +62,10 @@ final class GameViewController: UIViewController {
         case "save":
             if let items = msg["data"] as? [String: String] { saves.save(items) }
         case "playing":
+            audioPlaying = (msg["on"] as? Bool) == true
+            if audioPlaying { activateAudio(reason: "play") }
             // 演奏を聴いているあいだは画面を暗くしない（画面がロックされると音が止まるため）
-            UIApplication.shared.isIdleTimerDisabled = (msg["on"] as? Bool) == true
+            UIApplication.shared.isIdleTimerDisabled = audioPlaying
         case "haptic":
             switch msg["kind"] as? String {
             case "success": resultFeedback.notificationOccurred(.success)
@@ -76,6 +81,47 @@ final class GameViewController: UIViewController {
         default:
             break
         }
+    }
+
+    deinit {
+        for observer in audioObservers { NotificationCenter.default.removeObserver(observer) }
+    }
+
+    /// カテゴリの指定だけで終わらせず、再生時と中断からの復帰時に出力を有効にする。
+    private func activateAudio(reason: String) {
+        let session = AVAudioSession.sharedInstance()
+        do {
+            try session.setCategory(.playback, mode: .default)
+            try session.setActive(true)
+            // 出力先の個人名などは記録せず、種類と音量だけを診断へ残す。
+            let ports = session.currentRoute.outputs.map { $0.portType.rawValue }.joined(separator: ",")
+            Self.output("AUDIO active \(reason) category=\(session.category.rawValue) volume=\(session.outputVolume) ports=\(ports)")
+            webView.evaluateJavaScript("if(typeof E!=='undefined' && E.ac && E.pb && !E.pb.ended && E.ac.state!=='running'){E.ac.resume().catch(function(e){nativePost({type:'log',msg:'audio resume: '+e.message});});}", completionHandler: nil)
+        } catch {
+            Self.output("AUDIO failed \(reason) \(error.localizedDescription)")
+        }
+    }
+
+    private func observeAudioSession() {
+        let center = NotificationCenter.default
+        audioObservers.append(center.addObserver(forName: UIApplication.didBecomeActiveNotification, object: nil, queue: .main) { [weak self] _ in
+            guard let self, self.audioPlaying else { return }
+            self.activateAudio(reason: "foreground")
+        })
+        audioObservers.append(center.addObserver(forName: AVAudioSession.interruptionNotification, object: nil, queue: .main) { [weak self] notice in
+            guard let self, self.audioPlaying,
+                  let kind = notice.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt,
+                  kind == AVAudioSession.InterruptionType.ended.rawValue else { return }
+            let options = AVAudioSession.InterruptionOptions(rawValue: notice.userInfo?[AVAudioSessionInterruptionOptionKey] as? UInt ?? 0)
+            // 電話などが終わり、システムから再開を許された場合だけ戻す。
+            if options.contains(.shouldResume), UIApplication.shared.applicationState == .active {
+                self.activateAudio(reason: "interruption")
+            }
+        })
+        audioObservers.append(center.addObserver(forName: AVAudioSession.mediaServicesWereResetNotification, object: nil, queue: .main) { [weak self] _ in
+            guard let self, self.audioPlaying, UIApplication.shared.applicationState == .active else { return }
+            self.activateAudio(reason: "media-reset")
+        })
     }
 
     // MARK: ファイルの保存（録音の WAV は m4a にして、セーブの書き出しはそのまま、共有シートを出す）

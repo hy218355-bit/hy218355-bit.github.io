@@ -1,0 +1,7 @@
+[web] play start "音声出力の確認" 1930 notes, 18.3s, audio suspended
+AUDIO active play category=AVAudioSessionCategoryPlayback volume=0.6 ports=Speaker
+[web] audio running t=0.00
+[web] LIVE_AUDIO_READY {"state":"running","time":1.9946666666666666,"rms":0.0597914619724561}
+AUDIO active foreground category=AVAudioSessionCategoryPlayback volume=0.6 ports=Speaker
+[web] play end stopped at 9.76s / 18.3s, audio running
+SELFTEST OK {"first":{"state":"running","time":1.9946666666666666,"rms":0.0597914619724561},"last":{"state":"running","time":10.005333333333333,"rms":0.048273142636267176},"saveUnchanged":true}
