@@ -1,0 +1,63 @@
+[web] audio running t=0.01
+[web] play start "お手本：《新世界より》第2楽章（全員がうまい部）" 534 notes, 39.6s, audio running
+AUDIO active play category=AVAudioSessionCategoryPlayback volume=0.3 ports=Speaker
+[web] audio interrupted t=2.09
+[web] audio running t=2.09
+[web] audio running t=2.09
+[web] play end stopped at 0.49s / 39.6s, audio running
+[web] play start "お手本：《新世界より》第2楽章（全員がうまい部）" 534 notes, 39.6s, audio running
+AUDIO active play category=AVAudioSessionCategoryPlayback volume=0.3 ports=Speaker
+[web] audio interrupted t=3.52
+[web] audio running t=3.52
+[web] audio running t=3.52
+[web] play end stopped at 0.49s / 39.6s, audio running
+[web] play start "お手本：「歓喜の歌」（全員がうまい部）" 2005 notes, 54.1s, audio running
+AUDIO active play category=AVAudioSessionCategoryPlayback volume=0.4 ports=Speaker
+[web] audio interrupted t=4.30
+[web] audio suspended t=4.30
+[web] audio running t=4.30
+[web] play end stopped at 3.71s / 54.1s, audio running
+[web] play start "お手本：「天国と地獄」（全員がうまい部）" 7322 notes, 61.0s, audio running
+AUDIO active play category=AVAudioSessionCategoryPlayback volume=0.4 ports=Speaker
+[web] audio interrupted t=8.35
+[web] audio running t=8.35
+[web] audio running t=8.35
+[web] play end stopped at 0.50s / 61.0s, audio running
+[web] play start "お手本：「天国と地獄」（全員がうまい部）" 7322 notes, 61.0s, audio running
+AUDIO active play category=AVAudioSessionCategoryPlayback volume=0.4 ports=Speaker
+[web] audio interrupted t=11.08
+[web] audio running t=11.08
+[web] audio running t=11.08
+[web] play end stopped at 0.49s / 61.0s, audio running
+[web] play start "お手本：「威風堂々」（全員がうまい部）" 1904 notes, 64.2s, audio running
+AUDIO active play category=AVAudioSessionCategoryPlayback volume=0.4 ports=Speaker
+[web] audio interrupted t=11.86
+[web] audio suspended t=11.86
+[web] audio running t=11.86
+[web] audio suspended t=13.29
+[web] play end stopped at 1.92s / 64.2s, audio running
+[web] play start "お手本：「天国と地獄」（全員がうまい部）" 7322 notes, 61.0s, audio running
+AUDIO active play category=AVAudioSessionCategoryPlayback volume=0.4 ports=Speaker
+[web] audio running t=13.39
+[web] audio interrupted t=14.12
+[web] audio suspended t=14.12
+[web] play end stopped at 0.51s / 61.0s, audio running
+[web] play start "お手本：「威風堂々」（全員がうまい部）" 1904 notes, 64.2s, audio running
+AUDIO active play category=AVAudioSessionCategoryPlayback volume=0.4 ports=Speaker
+[web] audio running t=14.16
+[web] audio interrupted t=14.88
+[web] audio running t=14.88
+[web] audio running t=14.88
+[web] play end stopped at 2.99s / 64.2s, audio running
+[web] play start "お手本：「凱旋行進曲」（全員がうまい部）" 2894 notes, 86.4s, audio running
+AUDIO active play category=AVAudioSessionCategoryPlayback volume=0.4 ports=Speaker
+[web] audio interrupted t=18.17
+[web] audio suspended t=18.17
+[web] audio running t=18.18
+[web] play end stopped at 14.24s / 86.4s, audio running
+[web] play start "お手本：「見よ、勇者は帰る」（全員がうまい部）" 2874 notes, 94.6s, audio running
+AUDIO active play category=AVAudioSessionCategoryPlayback volume=0.4 ports=Speaker
+[web] audio interrupted t=32.71
+[web] audio suspended t=32.71
+[web] audio running t=32.71
+[web] play end stopped at 4.49s / 94.6s, audio running

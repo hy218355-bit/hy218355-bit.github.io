@@ -27,7 +27,9 @@ while time.monotonic()<end:
   switched=True
  if 'SELFTEST OK ' in log or 'SELFTEST FAIL ' in log:
   (HERE/'live-test.log').write_text(log)
-  assert 'SELFTEST OK ' in log and 'AUDIO active play ' in log and 'AUDIO active foreground ' in log,log
+  assert 'SELFTEST OK ' in log and 'AUDIO prepared-before-web ' in log and 'AUDIO play ' in log and 'AUDIO foreground ' in log,log
+  assert log.index('AUDIO prepared-before-web ') < log.index('play start '),log
+  assert log.count('AUDIO prepared-before-web ')==1,log
   print(log)
   break
  time.sleep(.25)

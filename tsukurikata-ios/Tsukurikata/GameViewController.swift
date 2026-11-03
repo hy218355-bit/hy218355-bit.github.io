@@ -16,6 +16,8 @@ final class GameViewController: UIViewController {
     private var incoming: (id: String, url: URL, handle: FileHandle)?
 
     override func loadView() {
+        // WebKitが音を作り始める前に準備し、再生開始後に出力を切り替えない。
+        prepareAudioSession()
         let config = WKWebViewConfiguration()
         config.setURLSchemeHandler(BundleSchemeHandler(folder: "Game/tsukurikata"), forURLScheme: BundleSchemeHandler.scheme)
         config.mediaTypesRequiringUserActionForPlayback = []
@@ -63,7 +65,7 @@ final class GameViewController: UIViewController {
             if let items = msg["data"] as? [String: String] { saves.save(items) }
         case "playing":
             audioPlaying = (msg["on"] as? Bool) == true
-            if audioPlaying { activateAudio(reason: "play") }
+            if audioPlaying { logAudioState(reason: "play") }
             // 演奏を聴いているあいだは画面を暗くしない（画面がロックされると音が止まるため）
             UIApplication.shared.isIdleTimerDisabled = audioPlaying
         case "haptic":
@@ -87,26 +89,38 @@ final class GameViewController: UIViewController {
         for observer in audioObservers { NotificationCenter.default.removeObserver(observer) }
     }
 
-    /// カテゴリの指定だけで終わらせず、再生時と中断からの復帰時に出力を有効にする。
-    private func activateAudio(reason: String) {
+    /// 再生中のsetCategory・setActiveはWebKitを中断させるため、ページを開く前だけ行う。
+    private func prepareAudioSession() {
         let session = AVAudioSession.sharedInstance()
         do {
-            try session.setCategory(.playback, mode: .default)
+            if session.category != .playback || session.mode != .default {
+                try session.setCategory(.playback, mode: .default)
+            }
             try session.setActive(true)
-            // 出力先の個人名などは記録せず、種類と音量だけを診断へ残す。
-            let ports = session.currentRoute.outputs.map { $0.portType.rawValue }.joined(separator: ",")
-            Self.output("AUDIO active \(reason) category=\(session.category.rawValue) volume=\(session.outputVolume) ports=\(ports)")
-            webView.evaluateJavaScript("if(typeof E!=='undefined' && E.ac && E.pb && !E.pb.ended && E.ac.state!=='running'){E.ac.resume().catch(function(e){nativePost({type:'log',msg:'audio resume: '+e.message});});}", completionHandler: nil)
+            logAudioState(reason: "prepared-before-web")
         } catch {
-            Self.output("AUDIO failed \(reason) \(error.localizedDescription)")
+            Self.output("AUDIO prepare failed \(error.localizedDescription)")
         }
+    }
+
+    private func logAudioState(reason: String) {
+        // 出力先の個人名などは記録せず、種類と音量だけを診断へ残す。
+        let session = AVAudioSession.sharedInstance()
+        let ports = session.currentRoute.outputs.map { $0.portType.rawValue }.joined(separator: ",")
+        Self.output("AUDIO \(reason) category=\(session.category.rawValue) volume=\(session.outputVolume) ports=\(ports)")
+    }
+
+    private func resumeWebAudio(reason: String) {
+        guard audioPlaying, UIApplication.shared.applicationState == .active else { return }
+        logAudioState(reason: reason)
+        webView.evaluateJavaScript("if(typeof E!=='undefined' && E.ac && E.pb && !E.pb.ended && E.ac.state!=='running'){E.ac.resume().catch(function(e){nativePost({type:'log',msg:'audio resume: '+e.message});});}", completionHandler: nil)
     }
 
     private func observeAudioSession() {
         let center = NotificationCenter.default
         audioObservers.append(center.addObserver(forName: UIApplication.didBecomeActiveNotification, object: nil, queue: .main) { [weak self] _ in
             guard let self, self.audioPlaying else { return }
-            self.activateAudio(reason: "foreground")
+            self.resumeWebAudio(reason: "foreground")
         })
         audioObservers.append(center.addObserver(forName: AVAudioSession.interruptionNotification, object: nil, queue: .main) { [weak self] notice in
             guard let self, self.audioPlaying,
@@ -115,12 +129,12 @@ final class GameViewController: UIViewController {
             let options = AVAudioSession.InterruptionOptions(rawValue: notice.userInfo?[AVAudioSessionInterruptionOptionKey] as? UInt ?? 0)
             // 電話などが終わり、システムから再開を許された場合だけ戻す。
             if options.contains(.shouldResume), UIApplication.shared.applicationState == .active {
-                self.activateAudio(reason: "interruption")
+                self.resumeWebAudio(reason: "interruption")
             }
         })
         audioObservers.append(center.addObserver(forName: AVAudioSession.mediaServicesWereResetNotification, object: nil, queue: .main) { [weak self] _ in
             guard let self, self.audioPlaying, UIApplication.shared.applicationState == .active else { return }
-            self.activateAudio(reason: "media-reset")
+            self.resumeWebAudio(reason: "media-reset")
         })
     }
 

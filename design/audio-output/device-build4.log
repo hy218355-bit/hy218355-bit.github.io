@@ -1,0 +1,35 @@
+AUDIO prepared-before-web category=AVAudioSessionCategoryPlayback volume=0.25 ports=Speaker
+[web] audio running t=0.01
+[web] play start "お手本：《新世界より》第2楽章（全員がうまい部）" 534 notes, 39.6s, audio running
+AUDIO play category=AVAudioSessionCategoryPlayback volume=0.25 ports=Speaker
+[web] play end stopped at 1.92s / 39.6s, audio running
+[web] play start "お手本：「歓喜の歌」（全員がうまい部）" 2005 notes, 54.1s, audio running
+AUDIO play category=AVAudioSessionCategoryPlayback volume=0.25 ports=Speaker
+[web] play end stopped at 2.36s / 54.1s, audio running
+[web] play start "お手本：「天国と地獄」（全員がうまい部）" 7322 notes, 61.0s, audio running
+AUDIO play category=AVAudioSessionCategoryPlayback volume=0.25 ports=Speaker
+[web] play end stopped at 1.83s / 61.0s, audio running
+[web] play start "お手本：「威風堂々」（全員がうまい部）" 1904 notes, 64.2s, audio running
+AUDIO play category=AVAudioSessionCategoryPlayback volume=0.25 ports=Speaker
+[web] play end stopped at 4.12s / 64.2s, audio running
+[web] play start "お手本：「凱旋行進曲」（全員がうまい部）" 2894 notes, 86.4s, audio running
+AUDIO play category=AVAudioSessionCategoryPlayback volume=0.25 ports=Speaker
+[web] play end stopped at 2.74s / 86.4s, audio running
+[web] play start "お手本：「見よ、勇者は帰る」（全員がうまい部）" 2874 notes, 94.6s, audio running
+AUDIO play category=AVAudioSessionCategoryPlayback volume=0.25 ports=Speaker
+[web] play end stopped at 1.84s / 94.6s, audio running
+[web] play start "お手本：「木星」（全員がうまい部）" 3235 notes, 95.1s, audio running
+AUDIO play category=AVAudioSessionCategoryPlayback volume=0.25 ports=Speaker
+[web] play end stopped at 2.69s / 95.1s, audio running
+[web] play start "お手本：「ハンガリー舞曲第5番」（全員がうまい部）" 5167 notes, 71.3s, audio running
+AUDIO play category=AVAudioSessionCategoryPlayback volume=0.25 ports=Speaker
+[web] play end stopped at 1.65s / 71.3s, audio running
+[web] play start "お手本：「花のワルツ」（全員がうまい部）" 2768 notes, 76.6s, audio running
+AUDIO play category=AVAudioSessionCategoryPlayback volume=0.25 ports=Speaker
+[web] play end stopped at 1.60s / 76.6s, audio running
+[web] play start "お手本：「ウィリアム・テル」序曲（全員がうまい部）" 9585 notes, 75.1s, audio running
+AUDIO play category=AVAudioSessionCategoryPlayback volume=0.25 ports=Speaker
+[web] play end stopped at 4.54s / 75.1s, audio running
+[web] play start "お手本：「カルメン」前奏曲（全員がうまい部）" 10346 notes, 88.1s, audio running
+AUDIO play category=AVAudioSessionCategoryPlayback volume=0.25 ports=Speaker
+[web] play end stopped at 0.55s / 88.1s, audio running
