@@ -45,5 +45,8 @@
   "previousSubmissionId": "9b47606f-ba75-4fd9-9eb2-ee0b37e5dfff",
   "previousSubmittedAt": "2026-11-03 17:51 JST",
   "previousSubmissionCancelledForScreenshotUpdate": true,
-  "storeArtworkRecord": "../store-features/store-update.json"
+  "storeArtworkRecord": "../store-features/store-update.json",
+  "isCurrentSubmission": false,
+  "submissionCancelled": true,
+  "supersededBy": "20261103-audio.json"
 }

@@ -49,5 +49,8 @@
   "submissionScreenshot": "store-waiting-review.png",
   "confirmationScreenshot": "store-resubmitted.png",
   "ocrCheckedImages": 20,
-  "ocrIssues": 0
+  "ocrIssues": 0,
+  "isCurrentSubmission": false,
+  "supersededBy": "../release-candidate/20261103-audio.json",
+  "storeImagesRetainedForBuild": "4"
 }

@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "build": "4",
+  "sourceCommit": "d5ee621630a270c745af4d367a7c831d5426d932",
+  "ownerConfirmedContinuousAudio": true,
+  "before": {
+    "build": "3",
+    "plays": 10,
+    "interruptions": 10
+  },
+  "after": {
+    "build": "4",
+    "plays": 11,
+    "interruptions": 0,
+    "errors": 0
+  },
+  "simulatorLiveAudioPassed": true,
+  "gameResourcesUnchanged": 196,
+  "appStoreBuild": "4",
+  "appStoreUpdatePending": false,
+  "submittedForReview": true,
+  "reviewStatus": "Waiting for Review"
+}
