@@ -573,7 +573,7 @@ function seasonEnd(){
   return PREF_WEEK;
 }
 function renderHeader(){
-  $('#school').textContent = `県立みなと高校 吹奏楽部　${S.year}年度`;
+  $('#school').textContent = `${schoolName(S)} 吹奏楽部　${S.year}年度`;
   $('.lede').hidden = !(foundingYear(S) && S.phase === 'choose');
   const ol = $('#cal');
   ol.innerHTML = '';
@@ -808,11 +808,11 @@ function renderStats(){
     + (setActive(S) ? row('課題曲の譜読み', readAvg(S, S.setPiece), d.setRead) : '');
   const vital = (nm, v) => {
     const c = v >= 60 ? 'good' : v >= 30 ? 'warn' : 'bad';
-    return `<div class="vital"${tipAttr(nm)}><span class="row"><span>${nm}</span><b>${Math.round(v)}</b></span><span class="track"><span class="fill ${c}" style="width:${clamp(v, 0, 100)}%"></span></span></div>`;
+    return `<div class="vital"${tipAttr(nm)}><span class="row"><span>${nm}</span></span><span class="track"><span class="fill ${c}" style="width:${clamp(v, 0, 100)}%"></span></span></div>`;
   };
   const nx = nextRepStep(S);
   $('#vitals').innerHTML = vital('体力', S.stamina) + vital('やる気', S.morale) + vital('会場慣れ', S.hallExp)
-    + `<div class="vital rep"${tipAttr('評判')}><span class="row"><span>評判</span><b>${Math.round(S.rep ?? 0)}</b></span><span class="track"><span class="fill" style="width:${clamp(S.rep ?? 0, 0, 100)}%"></span></span><small>${nx ? `${nx}をこえると、入部したい生徒が来る` : '県内に知られた部'}</small></div>`
+    + `<div class="vital rep"${tipAttr('評判')}><span class="row"><span>評判</span></span><span class="track"><span class="fill" style="width:${clamp(S.rep ?? 0, 0, 100)}%"></span>${nx ? `<i class="tick" style="left:${nx}%"></i>` : ''}</span><small>${nx ? '印をこえると、入部したい生徒が来る' : '県内に知られた部'}</small></div>`
     + coachHtml()
     + trendSvg();
 }
@@ -821,10 +821,8 @@ function renderDiag(){
   U.diagPerf=U.perfNow;U.diagAt=`${S.recruitSeed||0}:${S.year}:${S.week}:${playPiece()}`;
   $('#diagVenue').textContent = `${VENUE[U.venue].name}・${PIECES[playPiece()].title}`;
   if(!a){ $('#diag').innerHTML = ''; renderDiagPractice(); return; }
-  $('#diag').innerHTML = Object.keys(DIM_LABEL).map(k => {
-    const v = a.score[k], c = v >= 70 ? 'good' : v >= 45 ? 'warn' : 'bad';
-    return statRow(DIM_LABEL[k], v, k === 'tone' && a.cracks ? `音の裏返り ${a.cracks}回` : '', '', c, DIAG_TIPS[k]);
-  }).join('');
+  // 診断も、部員の力と同じランクの色で（数字は出さない）
+  $('#diag').innerHTML = Object.keys(DIM_LABEL).map(k => rankRow(DIM_LABEL[k], a.score[k], false, DIAG_TIPS[k]) + (k === 'tone' && a.cracks ? `<p class="small diag-sub">音の裏返り ${a.cracks}回</p>` : '')).join('');
   const dims = Object.keys(DIM_LABEL);
   const weak = dims.reduce((x, y) => a.score[x] <= a.score[y] ? x : y);
   const strong = dims.reduce((x, y) => a.score[x] >= a.score[y] ? x : y);
@@ -1025,7 +1023,7 @@ function renderWeekBody(){
       .map(([sc, l]) => `<div class="out-section"><b class="oplab">${instrumentIcon(SEATS.find(s=>s.sec===sc.id).inst)}${sc.name}</b><div class="out-grid">${l.map(chip).join('')}</div></div>`).join('');
     const fitMs = seated(S).filter(m => ov.fit.has(m.id)), rest = seated(S).filter(m => !ov.fit.has(m.id));
     const k = U.outPick.size;
-    parts.push(`<div class="episode outing" data-selected="${k>0}"><div class="head"><span class="tag">行事</span><span class="who">${esc(ov.o.title)}</span><button class="help-button" type="button" aria-label="行事の見方"${tipAttr('行事',`★は、行くと特に伸びる部員。${ov.o.fitText.replace(/。+$/,'')}。選ばずに練習を進めると、この話は流れる。`)}>?</button></div><p class="txt">${esc(ov.o.text)}</p>
+    parts.push(`<div class="episode outing" data-selected="${k>0}"><div class="head"><span class="tag">行事</span><span class="who">${esc(ov.o.title)}</span><button class="help-button" type="button" aria-label="行事の見方"${tipAttr('行事',`★は、行くと特に伸びる部員。${ov.o.fitText.replace(/。+$/,'')}。選ばずに練習を進めると、この話は流れる。`)}>?</button></div><p class="txt">${esc(outingText(ov.o, S))}</p>
       ${fitMs.length?`<span class="out-legend">${uiIcon('star')}特に伸びる</span>`:''}
       ${bySec(fitMs)}${rest.length ? `<details class="opmore" data-outmore${U.outMore ? ' open' : ''}><summary>${fitMs.length ? 'ほかの部員から選ぶ' : '部員から選ぶ'}（${rest.length}人）</summary>${bySec(rest)}</details>` : ''}
       <div class="outing-actions"><div class="out-selection"><span class="out-selected-faces" aria-hidden="true"></span><b id="outingCount" role="status" aria-live="polite"></b></div><div class="out-action-buttons"><button class="btn primary" type="button" data-act="outing" disabled>部員を選ぶ</button><button class="btn quiet" type="button" data-out-cancel hidden>やめる</button></div></div></div>`);
@@ -1037,6 +1035,7 @@ function renderWeekBody(){
   updateOutingSelection();
   w.querySelector('.outing-gains')?.addEventListener('toggle',e=>{if(e.target.isConnected)U.outGains={key:outingResultKey(),open:e.target.open};});
   w.querySelector('[data-outmore]')?.addEventListener('toggle', e => { if(e.target.isConnected)U.outMore = e.target.open; });
+  w.querySelector('details.plan-body')?.addEventListener('toggle', e => { if(e.target.isConnected) U.planOpen = {key: `${S.recruitSeed||0}:${S.year}:${S.week}`, open: e.target.open}; });
   w.querySelectorAll('details.psecd[data-sec]').forEach(d => d.addEventListener('toggle', () => {
     if(!d.isConnected)return;
     (U.openSecs ||= new Set())[d.open?'add':'delete'](d.dataset.sec);
@@ -1143,11 +1142,11 @@ function fxMoments(){
   }
   if(S.dreamUp?.length){
     const ups = S.dreamUp; delete S.dreamUp; save(S);
-    // 同じ夢は1枚にまとめる。1人だけなら、次の夢も見せる
-    const by = new Map();
-    for(const u of ups){ const m = memberById(u.mid ?? u); if(m && u.t) by.set(u.t, [...(by.get(u.t) || []), {name: m.name, next: u.next}]); }
-    for(const [t, xs] of by) fxShow({kind: 'cut', sound: 'skill', ms: 3000, html: fxCutHtml('夢がかなった', `「${t}」`,
-      xs.slice(0, 3).map(x => x.name).join('・') + (xs.length > 3 ? ` ほか${xs.length - 3}人` : ''), xs.length === 1 && xs[0].next ? `次の夢：${xs[0].next}` : '')});
+    // 同じ週にかなった夢は1枚にまとめる（何枚も続くと画面を長くふさぐので）。1人だけなら、次の夢も見せる
+    const xs = ups.map(u => ({m: memberById(u.mid ?? u), t: u.t, next: u.next})).filter(x => x.m && x.t);
+    if(xs.length === 1) fxShow({kind: 'cut', sound: 'skill', ms: 3000, html: fxCutHtml('夢がかなった', `「${xs[0].t}」`, xs[0].m.name, xs[0].next ? `次の夢：${xs[0].next}` : '')});
+    else if(xs.length) fxShow({kind: 'cut', sound: 'skill', ms: 3200, html: fxCutHtml('夢がかなった', `${xs.length}人の夢が、かなった`,
+      xs.slice(0, 4).map(x => x.m.name).join('・') + (xs.length > 4 ? ` ほか${xs.length - 4}人` : ''), [...new Set(xs.map(x => `「${x.t}」`))].slice(0, 3).join(' '))});
   }
   if(S.loveUp?.length){
     const ups = S.loveUp; delete S.loveUp; save(S);
@@ -1229,14 +1228,14 @@ function gradSlide(m){
   for(const x of all.slice().reverse()) if(pick.length < 4 && !pick.includes(x)) pick.push(x);
   const mem = pick.slice(0, 4).sort((a, b) => a.y - b.y || a.w - b.w);
   // 部にいた年数と、思い出のころの学年（「3年生の7月」）
-  const joined = m.joined ?? S.year, years = S.year - joined + 1, when = x => `${(m.joinGrade ?? 1) + (x.y - joined)}年生の${wkMonth(x.w)}月`;
+  const joined = m.joined ?? S.year, years = S.year - joined + 1, when = x => `${(m.joinGrade ?? 1) + (x.y - joined)}年生の${monthOfW(x.w)}月`;
   const sk = skillsOf(m).map(x => x.name + skillMark(x.lv)).join('・');
   return `<div class="gr-person">${memberFace(m,104)}<div><span class="gr-tag">${years}年間</span><b class="gr-name">${esc(m.name)}</b><small class="gr-sub">${m.seat?instrumentIcon(SEAT[m.seat].inst):''}${esc(inst)}${m.title ? '・' + m.title : ''}</small></div></div>
     ${f?memberGrowth(m):`<div class="stats">${STAT_KEYS.map(k=>rankRow(STAT_LABEL[k],m.stats[k])).join('')}</div>`}
     <p class="gr-bye">${farewellLine(m)}</p>
     ${mem.length ? `<ul class="gr-mem">${mem.map(x => `<li><time>${when(x)}</time>${esc(x.t)}</li>`).join('')}</ul>` : ''}
     <details class="gr-record"><summary>部活の記録</summary>
-    ${joinedHere ? `<p class="gr-line">${f.y}年${wkMonth(f.w)}月、${(m.joinGrade ?? 1) > 1 ? `${m.joinGrade}年生の途中で` : '1年生で'}入部。${m.exp ? '中学から吹いていた。' : '楽器ははじめてだった。'}</p>` : ''}
+    ${joinedHere ? `<p class="gr-line">${f.y}年${monthOfW(f.w)}月、${(m.joinGrade ?? 1) > 1 ? `${m.joinGrade}年生の途中で` : '1年生で'}入部。${m.exp ? '中学から吹いていた。' : '楽器ははじめてだった。'}</p>` : ''}
     <p class="gr-res">コンクール：${gradYears(m)}</p>
     ${sk ? `<p class="gr-res">スキル：${sk}</p>` : ''}
     ${m.dreams?.length ? `<p class="gr-res">かなえた夢：${m.dreams.map(x => esc(x.t)).join('・')}<b class="gr-done">${m.dreams.length}つ</b></p>` : ''}
@@ -1820,10 +1819,14 @@ function planHtml(ev){
   }).join('');
   const sum = MENU.filter(m => count[m.id]).map(m => `${m.name} ${count[m.id]}人`).join('・');
   const tutti = (count.tutti || 0) + (count.hall || 0);
+  // 練習の指示はたたんでおく（毎週の画面を短く）。はじめの年・小さな部・疲れた子がいる週・一覧を開いているときは開いておく。開け閉めはその週のあいだ覚える
+  const weekKey = `${stateKey}:${S.week}`;
+  const planOpen = U.planOpen?.key === weekKey ? U.planOpen.open : (foundingYear(S) && S.week < 8) || ms.length <= 8 || tired.length > 0 || !!U.pick;
   return `<div class="plan">
     ${foundingYear(S) && S.week < 4 ? '<p class="small">「おまかせ」のままの部員は、部の方針で自分の練習を決める。指示したい部員だけ、今週の練習を選ぼう。合奏は出た人が多いほど、部のまとまりが伸びる。</p>' : ''}
     ${S.pieceId && !setActive(S) ? `<p class="plan-piece">練習している曲：<b>${esc(PIECES[S.pieceId].title)}</b><small>譜読み</small>${rankBadge(readAvg(S, S.pieceId))}</p>` : ''}
     ${preparationHtml(prep)}
+    <details class="plan-body"${planOpen ? ' open' : ''}><summary><b>練習の指示</b><span class="what">${POLICY_BY[pol].name}・${sum}${tutti === 1 ? '（合奏は2人以上いないとできない）' : ''}</span></summary>
     <div class="focus"><span>部の方針</span><div class="chips">${POLICIES.map(p => `<button class="chip" type="button" data-polall="${p.id}" aria-pressed="${pol === p.id}">${practiceIcon(p.id==='basics'?'tune':p.id)}${p.name}</button>`).join('')}</div>
     <span class="small">${POLICY_BY[pol].desc}</span></div>
     ${setActive(S) ? `<div class="focus"><span>曲の練習の配分（自由曲 ${esc(PIECES[S.pieceId].title)}・課題曲 ${esc(PIECES[S.setPiece].title)}）</span><div class="chips">${Object.keys(SPLIT).map(k => `<button class="chip" type="button" data-split="${k}" aria-pressed="${(S.split || 'auto') === k}">${SPLIT_NAME[k]}</button>`).join('')}</div>
@@ -1831,7 +1834,7 @@ function planHtml(ev){
     ${tired.length ? `<div class="plan-care"><div class="care-head"><b>${practiceIcon('rest')}疲れ ${tired.length}人</b><button class="help-button" type="button" aria-label="疲れている部員について"${tipAttr('体力','体力が30を切っている部員。休ませないと、練習の効果が半分になる。顔を押すと、その人の練習を選べる。')}>?</button></div><div class="care-people" role="group" aria-label="疲れている部員">${tired.map(m=>`<button type="button" data-practice-member="${esc(m.id)}" data-practice-source="care" aria-label="${esc(m.name)}の今週の練習を見る${planFor(S,m)==='rest'?'（休む予定）':''}">${memberFace(m,32)}<b>${esc(m.name)}</b>${planFor(S,m)==='rest'?practiceIcon('rest'):''}</button>`).join('')}</div></div>` : ''}
     <div class="psecs"><div class="rkhead"${tipAttr('ランク')}><span></span><span>体力</span><span class="rks">${planCols().map(([, nm]) => `<i>${nm}</i>`).join('')}</span></div>${rows}</div>
     ${S.pieceId && !S.finalWeek && S.week >= 8 && nextContest(S).w > S.week && !prep?.contest ? lineupLine() : ''}
-    <p class="small plan-sum">今週の予定：${sum}${tutti === 1 ? '（合奏は2人以上いないとできない）' : ''}</p>
+    </details>
     <div class="transport"><button class="btn primary" type="button" data-act="practice">この内容で1週間すすめる</button><button class="btn" type="button" data-act="practicemany">次の予定まで進める</button></div>
   </div>`;
 }
@@ -1964,14 +1967,16 @@ function renderAch(){
 function renderHistory(){
   renderAch(); renderPrefs();
   const years = (S.history || []).slice().reverse();
-  $('#history').hidden = !years.length;
+  $('#history').hidden = !years.length && !(S.career || []).length;
+  // 経歴：異動する前の学校（学校名と年度）
+  const careerLine = (S.career || []).length ? `<p class="hist-career">経歴：${S.career.map(c => `${esc(c.school)}（${c.from}〜${c.from + c.years - 1}年度）`).join(' → ')} → ${esc(schoolName(S))}（${S.startYear ?? S.year}年度〜）</p>` : '';
   const recBtns = y => S.recs.filter(r => r.year === y && r.keep).map(r => `<button class="btn small" type="button" data-act="playrec" data-id="${r.id}">▶ ${esc(r.label.replace(/^\d+年?\s*/, ''))}</button>`).join('');
   // これまでの最高：いちばん先まで進んだ大会と、そのときの賞・点（同じ大会なら点の高いほう）
   const all = [...(S.history || []).flatMap(h => (h.results || []).map(r => ({...r, year: h.year}))), ...(S.season || []).map(r => ({...r, year: S.year}))];
   const rank = r => ['pref', 'block', 'national'].indexOf(r.level) * 1000 + ({gold: 300, silver: 200, bronze: 100}[r.award] || 0) + (r.avg || 0);
   const best = all.slice().sort((a, b) => rank(b) - rank(a))[0];
   const bestLine = best ? `<p class="hist-best">これまでの最高：${best.year}年度 ${LEVELS[best.level].name}${AWARD_NM[best.award]}${best.rep ? '（代表）' : ''}・審査員平均 ${(+best.avg).toFixed(1)}点</p>` : '';
-  $('#hist').innerHTML = bestLine + (years.length ? years.map(h => {
+  $('#hist').innerHTML = careerLine + bestLine + (years.length ? years.map(h => {
     const best = h.results[h.results.length - 1];
     return `<details class="hyear"><summary><b>${h.year}</b><span class="pc">${esc(h.piece || '—')}</span><span class="aw ${best?.award || ''}">${best ? resultText([best]) : ''}</span></summary>
       <div class="body">
@@ -2007,13 +2012,15 @@ function renderLog(){
   root.innerHTML=[...groups].map(([key,entries],i)=>{
     const pick=entries.findIndex(e=>speaker(e)||/【相談】|の夢「|コンクール.*[金銀銅]賞/.test(e.text)),head=entries[pick<0?0:pick];
     const rest=entries.filter(e=>e!==head),open=U.journalOpen.has(key)?U.journalOpen.get(key):i===0;
-    return `<li class="log-week"><details data-logweek="${key}"${open?' open':''}><summary><time>${head.y!==S.year?head.y+' ':''}${wkShort(head.w)}</time><span class="log-item"><span class="log-mark" aria-hidden="true">${mark(head)}</span><span class="log-preview">${esc(head.text)}</span></span></summary>${rest.length?`<ul class="log-notes">${rest.map(e=>`<li><span class="log-mark" aria-hidden="true">${mark(e)}</span><span>${esc(e.text)}</span></li>`).join('')}</ul>`:''}</details></li>`;
+    return `<li class="log-week"><details data-logweek="${key}"${open?' open':''}><summary><time>${head.y!==S.year?head.y+' ':''}${head.w>=100?monthOfW(head.w)+'月':wkShort(head.w)}</time><span class="log-item"><span class="log-mark" aria-hidden="true">${mark(head)}</span><span class="log-preview">${esc(head.text)}</span></span></summary>${rest.length?`<ul class="log-notes">${rest.map(e=>`<li><span class="log-mark" aria-hidden="true">${mark(e)}</span><span>${esc(e.text)}</span></li>`).join('')}</ul>`:''}</details></li>`;
   }).join('');
 }
 
 /* ===== 部員カード・名簿 ===== */
 // 入部したとき（またはこの日誌をつけ始めたとき）からの伸びと、思い出
-const ymLabel = (y, w) => `${y}年${wkMonth(w)}月`;
+// 週の番号から月へ。冬は 100＋場面の番号（game.js の nowW）
+const monthOfW = w => w >= 100 ? WINTER_STEPS[w - 100]?.m ?? 3 : wkMonth(w);
+const ymLabel = (y, w) => `${y}年${monthOfW(w)}月`;
 // 入部したときと今の4つの力を同じ順で並べる。変わらない力も省かない。
 function growthText(m){
   if(!m.first) return '';
@@ -2039,7 +2046,7 @@ function placeCard(where){
 // スキル：小さな札（名前の横）と、部員カードの一覧（説明と育ち方）
 const skillChips = m => skillsOf(m).map(x => ` <span class="sk">${x.name}${skillMark(x.lv)}</span>`).join('');
 // 部員の夢（かなったら年月つき）
-const dreamWhen = x => `${x.y}年${x.w >= 100 ? WINTER_STEPS[x.w - 100]?.m ?? 3 : wkMonth(x.w)}月`;
+const dreamWhen = x => ymLabel(x.y, x.w);
 // 付き合っている相手（卒業した先輩なら、そう書く）
 const loveLine = m => m.partner ? `<p class="mc-love">付き合っている：${esc(m.partner.name)}${S.members.some(x => x.id === m.partner.id) ? '' : '（卒業した先輩）'}</p>` : '';
 const dreamLine = m => (m.dream || m.dreams?.length) ? `<p class="mc-dream">${m.dream ? `夢：${esc(dreamText(m))}` : '夢：ぜんぶかなえた！'}</p>
@@ -2959,16 +2966,21 @@ function bind(){
     for(const other of card.parentElement.querySelectorAll('.senior[open]'))if(other!==card)other.open=false;
     if(narrow.matches)card.scrollIntoView({block:'start',behavior:!fxCalm()&&U.fxMode==='full'?'smooth':'auto'});
   },true);
-  const rs = $('#btnReset');
-  rs.addEventListener('click', () => {
-    if(!rs.classList.contains('armed')){
-      rs.classList.add('armed'); rs.textContent = 'もう一度押すと、最初の年度の4月からやり直します';
-      setTimeout(() => { rs.classList.remove('armed'); rs.textContent = '最初からやり直す'; }, 4000);
+  // やり直す・異動する：2回押して決める（1回目は、何が起きるかを知らせる）
+  $('#resetBox').addEventListener('click', e => {
+    const b = e.target.closest('[data-reset]');
+    if(!b) return;
+    const kind = b.dataset.reset, msg = $('#resetMsg');
+    if(kind === 'move' && !(S.history || []).length){ msg.textContent = '異動できるのは、1年目が終わってから。'; return; }
+    if(U.resetArm !== kind){
+      U.resetArm = kind;
+      msg.textContent = kind === 'new' ? 'もう一度押すと、いまのセーブを消して、最初の年度の4月から始めます。' : `もう一度押すと、${S.year + 1}年度から別の学校で始めます。いまの学校のことは、経歴に残ります。`;
+      clearTimeout(U.resetTimer); U.resetTimer = setTimeout(() => { U.resetArm = null; msg.textContent = ''; }, 6000);
       return;
     }
-    rs.classList.remove('armed'); rs.textContent = '最初からやり直す';
+    U.resetArm = null; clearTimeout(U.resetTimer); msg.textContent = '';
     stopPlay();
-    commit(freshState(2026)); initOnboarding(S,false,true); U.sel = null; U.piece = null; U.view = 'mel'; U.lineup = false; U.draft = null;
+    commit(kind === 'move' ? transferState(S) : freshState(2026)); initOnboarding(S,false,kind === 'new'); U.sel = null; U.piece = null; U.view = 'mel'; U.lineup = false; U.draft = null;
     renderAll(); refreshNow();
   });
   bindConduct();

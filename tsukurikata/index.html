@@ -383,6 +383,8 @@ select{background:var(--sheet);border:1.5px solid var(--rule);border-radius:8px;
 .track .fill{position:absolute;inset:0 auto 0 0;background:var(--brass);transition:width .5s ease}
 .track::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(10% - 1px),var(--sheet) calc(10% - 1px) 10%);opacity:.75}
 .track .fill.good{background:var(--good)} .track .fill.warn{background:var(--warn)} .track .fill.bad{background:var(--bad)}
+/* 評判の棒の印：ここをこえると入部したい生徒が来る */
+.track .tick{position:absolute;top:-2px;bottom:-2px;width:2px;margin-left:-1px;background:var(--ink);opacity:.7;z-index:1}
 .stat .ds{grid-column:2/4;font-size:12px;color:var(--ink-soft);line-height:1.45}
 .delta{color:var(--good);font-family:var(--f-lcd);margin-left:4px}
 .stat .nm .delta{display:block;margin:0;font-size:11px;font-weight:400;line-height:1.2}
@@ -591,6 +593,17 @@ button.prep-person{cursor:pointer}.prep-person>b{min-width:0;font-size:12px;over
 .psecd .secall .chip[aria-expanded="true"]{border-color:var(--brass);color:var(--brass)}
 .psecd .secall .pgrid{grid-area:auto;justify-self:stretch}
 .psecd .plist{border-top:1px dashed var(--rule)}
+/* 練習の指示のたたみ（毎週の画面を短く。見出しに方針と今週の予定をまとめて出す） */
+.plan-body{border:1.5px solid var(--rule);border-radius:12px;padding:0 12px}
+.plan-body > summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:baseline;gap:2px 10px;padding:11px 0}
+.plan-body > summary::-webkit-details-marker{display:none}
+.plan-body > summary::after{content:'▼';color:var(--ink-soft);font-size:9px;transition:transform .15s}
+.plan-body[open] > summary::after{transform:rotate(180deg)}
+.plan-body > summary b{font-size:13px;letter-spacing:.04em;white-space:nowrap}
+.plan-body > summary .what{font-size:12px;color:var(--ink-soft);line-height:1.5}
+.plan-body[open] > summary{border-bottom:1px dashed var(--rule);margin-bottom:12px}
+.plan-body > :not(summary){margin-bottom:12px}
+.diag-sub{margin:-4px 0 6px}
 .psecd .plist .pm:last-child{border-bottom:0}
 .plist .psec{font-size:12px;font-weight:700;color:var(--ink-soft);letter-spacing:.06em;padding:10px 0 4px;border-bottom:1.5px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:8px}
 /* 部員の行：名前・体力・力のランク（G〜S）と、今週の練習のボタン（押すと一覧が開く）。列の名前は上の見出し（.rkhead）に1回だけ */
@@ -1779,6 +1792,26 @@ html[lang="en"] #prefLanguage button{min-height:44px;min-width:72px}
         <p class="diag-note" id="diagNote"></p>
         <details class="diag-practice" id="diagPractice" hidden></details>
       </section>
+  <details class="foot prefbox" id="prefBox" data-tab="log"><summary>設定（言語・効果音・演出）</summary><div class="svin">
+    <div class="prow"><span>言語</span><div class="seg" id="prefLanguage" data-no-i18n><button type="button" data-language="ja" aria-pressed="true" lang="ja">日本語</button><button type="button" data-language="en" aria-pressed="false" lang="en">English</button></div></div>
+    <div class="prow"><span>効果音</span><div class="seg" id="prefSfx"></div></div>
+    <div class="prow"><span>演出</span><div class="seg" id="prefFx"></div></div>
+    <p>演出：「短く」は、カットインや月の扉を短く出し、本番の幕と入場をはぶく。「なし」は、カットインを小さな知らせにして、場面の演出をすべてはぶく。この端末だけの設定。</p>
+  </div></details>
+  <details class="foot savebox" id="saveBox" data-tab="log"><summary>セーブの書き出し・読み込み</summary><div class="svin">
+    <p>アプリを消す前や、ほかの端末で続けたいときに。いまのセーブをファイルに保存（またはコードをコピー）しておけば、あとで読み込んで続きから遊べる。</p>
+    <div class="row"><button class="btn small" type="button" data-sv="file">ファイルに保存</button><button class="btn small" type="button" data-sv="copy">コードをコピー</button></div>
+    <p>読み込む：保存したファイルを選ぶか、コードを貼りつける。いまのセーブは上書きされる。</p>
+    <input type="file" id="svFile" accept=".txt,text/plain">
+    <textarea id="svCode" rows="3" placeholder="SUIBU1:… で始まるコードを貼りつける"></textarea>
+    <div class="row"><button class="btn small primary" type="button" data-sv="load">このセーブで続ける</button></div>
+    <p class="small" id="svMsg" aria-live="polite"></p>
+  </div></details>
+  <details class="foot resetbox" id="resetBox" data-tab="log"><summary>やり直す・異動する</summary><div class="svin">
+    <p>「最初から」は、いまのセーブを消して、最初の年度の4月から。「異動」は、顧問の指導力と実績を持ったまま、次の年度から別の学校で休部明けの部を一から育てる。</p>
+    <div class="row"><button class="btn small" type="button" data-reset="new">最初からやり直す</button><button class="btn small" type="button" data-reset="move">別の学校へ異動する</button></div>
+    <p class="small" id="resetMsg" aria-live="polite"></p>
+  </div></details>
 <!-- アプリの案内：build_legal.py で生成 -->
 <details class="foot legal-info" id="appInfo" data-tab="log"><summary>このアプリについて</summary>
 <p class="legal-meta">吹奏楽部のつくりかた · バージョン 1.0 · © Yu Studio</p>
@@ -2198,7 +2231,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
         <h2 id="h-log">部活日誌</h2>
         <ol class="log" id="log"></ol>
         <button class="link onboarding-reopen" type="button" data-onboard="open">朝野先生のはじめての案内</button>
-        <div class="reset-row"><button class="link" id="btnReset" type="button">最初からやり直す</button></div>
       </section>
     </div>
   </main>
@@ -2229,21 +2261,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
     <div class="hist" id="hist"></div>
   </section>
 
-  <details class="foot prefbox" id="prefBox" data-tab="log"><summary>設定（言語・効果音・演出）</summary><div class="svin">
-    <div class="prow"><span>言語</span><div class="seg" id="prefLanguage" data-no-i18n><button type="button" data-language="ja" aria-pressed="true" lang="ja">日本語</button><button type="button" data-language="en" aria-pressed="false" lang="en">English</button></div></div>
-    <div class="prow"><span>効果音</span><div class="seg" id="prefSfx"></div></div>
-    <div class="prow"><span>演出</span><div class="seg" id="prefFx"></div></div>
-    <p>演出：「短く」は、カットインや月の扉を短く出し、本番の幕と入場をはぶく。「なし」は、カットインを小さな知らせにして、場面の演出をすべてはぶく。この端末だけの設定。</p>
-  </div></details>
-  <details class="foot savebox" id="saveBox" data-tab="log"><summary>セーブの書き出し・読み込み</summary><div class="svin">
-    <p>アプリを消す前や、ほかの端末で続けたいときに。いまのセーブをファイルに保存（またはコードをコピー）しておけば、あとで読み込んで続きから遊べる。</p>
-    <div class="row"><button class="btn small" type="button" data-sv="file">ファイルに保存</button><button class="btn small" type="button" data-sv="copy">コードをコピー</button></div>
-    <p>読み込む：保存したファイルを選ぶか、コードを貼りつける。いまのセーブは上書きされる。</p>
-    <input type="file" id="svFile" accept=".txt,text/plain">
-    <textarea id="svCode" rows="3" placeholder="SUIBU1:… で始まるコードを貼りつける"></textarea>
-    <div class="row"><button class="btn small primary" type="button" data-sv="load">このセーブで続ける</button></div>
-    <p class="small" id="svMsg" aria-live="polite"></p>
-  </div></details>
 </div>
 
 <!-- 指揮：拍に合わせてタップ。上ほど大きく、下ほど小さく -->
