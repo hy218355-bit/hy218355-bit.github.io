@@ -41,6 +41,7 @@ const CHORD_Q = {
   'm':  {q: 'min',  iv: [0, 3, 7]},
   '7':  {q: 'dom7', iv: [0, 4, 7, 10]},
   'm7': {q: 'min7', iv: [0, 3, 7, 10]},
+  'M7': {q: 'maj7', iv: [0, 4, 7, 11]},
   '5':    {q: 'pow',  iv: [0, 7]},
   'sus4': {q: 'sus4', iv: [0, 5, 7]},
   'sus2': {q: 'sus2', iv: [0, 2, 7]},
@@ -54,7 +55,7 @@ function chords(src, from = 0){
     if(!tok || tok === '|') continue;
     const [nm, dd] = tok.split(':');
     const d = dd ? +dd : 4;
-    const m = /^([A-G])(#|b)?(m7|m|7|5|sus4|sus2|\+|o7)?(?:\/[A-G][#b]?)?$/.exec(nm);
+    const m = /^([A-G])(#|b)?(M7|m7|m|7|5|sus4|sus2|\+|o7)?(?:\/[A-G][#b]?)?$/.exec(nm);
     if(!m) throw new Error('和音が読めません: ' + nm);
     const root = (PC[m[1]] + (m[2] === '#' ? 1 : m[2] === 'b' ? -1 : 0) + 12) % 12;
     const cq = CHORD_Q[m[3] || ''];
@@ -71,13 +72,14 @@ const JI = {
   min:  {0: 0, 3: 15.6, 7: 2},
   dom7: {0: 0, 4: -13.7, 7: 2, 10: -31.2},
   min7: {0: 0, 3: 15.6, 7: 2, 10: 17.6},
+  maj7: {0: 0, 4: -13.7, 7: 2, 11: -11.7},
   pow:  {0: 0, 7: 2},
   sus4: {0: 0, 5: -2, 7: 2},
   sus2: {0: 0, 2: 3.9, 7: 2},
   aug:  {0: 0, 4: -13.7, 8: -27.4},
   dim7: {0: 0, 3: 15.6, 6: -9.8, 9: -15.6},
 };
-const HAS_THIRD = {maj: 4, min: 3, dom7: 4, min7: 3, aug: 4, dim7: 3};
+const HAS_THIRD = {maj: 4, min: 3, dom7: 4, min7: 3, maj7: 4, aug: 4, dim7: 3};
 
 // 打楽器の譜を書くための道具：each で同じ型をくり返し、hitsAt で [拍, 強さ] の並びを打つ音にする
 const each = (from, to, step, fn) => { const out = []; for(let b = from, k = 0; b < to - 1e-6; b += step, k++) out.push(...fn(b, k)); return out; };
