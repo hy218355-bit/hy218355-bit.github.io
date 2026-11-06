@@ -2577,6 +2577,7 @@ function reveal(){
   S.pending.revealed = true;
   commit(S);
   renderAll();
+  scrollTo(0, 0);
   const p = S.pending;
   if(p.kind === 'concert') haptic(p.q >= 60 ? 'success' : 'tap');
   // コンクールは、ホールでの結果発表から
@@ -2594,7 +2595,7 @@ function playEnsemble(){
   if(!rec) return;
   stopPlay(); soloAll(); setVenue(rec.venue);
   const perf = stagePerformance(rec);
-  const done = () => { closeWatch(); if(U.ensHide === S.year){ U.ensHide = null; renderAll(); haptic(e.award === 'gold' ? 'success' : 'tap'); } };
+  const done = () => { closeWatch(); if(U.ensHide === S.year){ U.ensHide = null; renderAll(); scrollTo(0, 0); haptic(e.award === 'gold' ? 'success' : 'tap'); } };
   openWatch(perf, `アンサンブルコンテスト：${PIECES[rec.pieceId].title}（${e.names.length}人）`);
   const go = () => playPerf(perf, rec.label, natural => {
     if(!natural) return done();
@@ -2966,9 +2967,9 @@ function bind(){
     else if(act === 'next'){
       stopPlay();const firstGuide=onboardingActive() && onboardingEarly(S);commit(finishStage(S));
       if(firstGuide && !onboardingEarly(S)){U.onboarding.active=false;saveOnboarding();}
-      renderAll();refreshNow();
+      renderAll();refreshNow();scrollTo(0,0);
     }
-    else if(act === 'newyear'){ stopPlay(); commit(newYear(S)); U.sel = null; U.piece = null; renderAll(); refreshNow(); }
+    else if(act === 'newyear'){ stopPlay(); commit(newYear(S)); U.sel = null; U.piece = null; renderAll(); refreshNow(); scrollTo(0, 0); }
     else if(act === 'gradroll') openGradRoll();
     else if(act === 'winter'){ stopPlay(); commit(startWinter(S)); U.sel = null; renderAll(); refreshNow(); scrollTo(0, 0); }
     else if(act === 'enslisten')listenEnsemble();
