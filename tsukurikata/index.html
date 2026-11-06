@@ -1211,6 +1211,13 @@ button.wr-person:focus-visible{outline:2px solid var(--brass);outline-offset:2px
 .consult .choices .mbtn .ui-icon{width:16px;height:16px;transform:rotate(-90deg);color:var(--brass)}
 .consult-result{display:flex;align-items:flex-start;gap:10px;padding:12px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}
 .consult-result>.epres{margin:0;min-width:0}
+#tapRing{position:fixed;left:0;top:0;width:46px;height:46px;margin:-23px 0 0 -23px;border:2px solid var(--brass);border-radius:50%;opacity:0;pointer-events:none;z-index:300}
+.tab-pill{display:none;position:absolute;left:0;top:0;border-radius:8px;background:color-mix(in srgb,var(--brass) 9%,var(--sheet));pointer-events:none;transition:transform .3s cubic-bezier(.2,.9,.3,1.1),width .3s}
+.tabbar.has-pill .tab-pill{display:block}
+.tabbar.has-pill button{position:relative;z-index:1}.tabbar.has-pill button[aria-current="page"]{background:transparent}
+.tabbar button{transition:color .2s}
+.chip,.mbtn,.out-person,.prep-tab,.pgrid button{transition:background-color .18s,border-color .18s,color .18s,box-shadow .18s}
+details>summary::after{transition:transform .22s ease}
 .chg-card{display:grid;gap:10px;margin:10px 0;padding:12px;border:1px solid var(--rule);border-left:4px solid var(--brass);border-radius:10px;background:var(--sheet);scroll-margin:14px 0 176px}
 .chg-title{font:700 13px var(--f-body);color:var(--ink)}
 .chg-card small{font-size:12px;color:var(--ink-soft)}
@@ -2423,6 +2430,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/growth-listen.js?v=first-sound-1"></script>
 <script src="js/onboarding.js?v=first-sound-1"></script>
 <script src="js/ui.js?v=stage-scroll-1"></script>
+<script src="js/motion.js?v=motion-1"></script>
 <div class="tip" id="tip" role="tooltip" hidden></div>
 </body>
 </html>
