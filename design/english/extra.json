@@ -92,5 +92,15 @@
   "ゆっくりしたテンポを支えきれず、フルートの息が足りなくなっていました。": "The slow tempo was hard to hold, and the flute ran short of breath.",
   "歌い方が機械的で、ソロの悲しさが伝わってきません。": "Mechanical phrasing kept the solo's sadness from coming through.",
   "定期演奏会では、今年の課題曲{0}と自由曲{1}を演奏する。": "At the annual concert, the band will play this year's set piece, {0}, and free piece, {1}.",
-  "定期演奏会では、今年の自由曲{0}を演奏する。": "At the annual concert, the band will play this year's free piece, {0}."
+  "定期演奏会では、今年の自由曲{0}を演奏する。": "At the annual concert, the band will play this year's free piece, {0}.",
+  "上がった": "up",
+  "下がった": "down",
+  "{0}の伸びやすさ": "{0} growth",
+  "指揮のしかた": "How to conduct",
+  "タップの速さが、演奏の速さになる": "Your tapping speed sets the tempo",
+  "上を押すと大きく、下を押すと小さく": "Tap high for loud, low for soft",
+  "ぴったり合うと、出だしがそろう。途中で止まっても、演奏は続く。": "When you tap right on the beat, entrances line up. If you stop, the band keeps playing.",
+  "はじめる": "Start",
+  "演奏が始まった。このままタップを続けよう": "The music has started. Keep tapping.",
+  "光に合わせてタップすると、部員がその速さについてくる。上を押すと大きく、下を押すと小さく。ぴったり合うと出だしがそろい、歌い方が少しよくなる。途中で止まっても、演奏は続く。": "Tap with the light and the band follows your speed. Tap high for loud, low for soft. When you tap right on the beat, entrances line up and phrasing improves a little. If you stop, the band keeps playing."
 }

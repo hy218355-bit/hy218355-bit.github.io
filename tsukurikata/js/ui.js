@@ -997,14 +997,14 @@ function renderWeekBody(){
     return;
   }
   // 決めたあとの様子と、何が変わったか
-  const effHtml = x => (x.effects || x.gains || []).map(g => `<span class="gain">${esc(g)}</span>`).join('');
-  if(S.lastEpisode) parts.push(`<p class="epres"><b>${esc(S.lastEpisode.choice)}</b>${esc(S.lastEpisode.result)}${effHtml(S.lastEpisode)}</p>`);
+  const effHtml = x => x.fx ? '' : (x.effects || x.gains || []).map(g => `<span class="gain">${esc(g)}</span>`).join('');
+  if(S.lastEpisode) parts.push(`<p class="epres"><b>${esc(S.lastEpisode.choice)}</b>${esc(S.lastEpisode.result)}${effHtml(S.lastEpisode)}</p>${changeCard(S.lastEpisode.fx)}`);
   const cv = consultView(S);
   if(cv) parts.push(`<div class="episode consult"><div class="head">${memberFace(cv.m,56)}<div class="consult-person"><span class="tag">相談</span><b>${esc(cv.m.name)}</b><span class="who">${cv.m.seat?instrumentIcon(SEAT[cv.m.seat].inst):''}${cv.m.grade}年・${esc(instOf(cv.m))}${skillChips(cv.m)}</span></div><button class="help-button" type="button" aria-label="相談"${tipAttr('相談',`答え方で、${kun(cv.m)}の育ち方が変わる。答えずに練習を進めると、この相談は流れる。`)}>?</button></div><p class="txt">${esc(cv.text)}</p>
     <div class="choices">${cv.choices.map(c => `<button class="mbtn" type="button" data-cs="${c.k}"><b>${esc(c.label)}</b>${uiIcon('chevron')}</button>`).join('')}</div></div>`);
   if(S.lastConsult){
     const speakers=S.members.filter(m=>m.name===S.lastConsult.who||m.originalName===S.lastConsult.who),speaker=speakers.length===1?speakers[0]:null;
-    parts.push(`<div class="consult-result">${speaker?memberFace(speaker,36):''}<p class="epres"><b>${esc(S.lastConsult.choice)}</b>${esc(S.lastConsult.result)}${effHtml(S.lastConsult)}</p></div>`);
+    parts.push(`<div class="consult-result">${speaker?memberFace(speaker,36):''}<p class="epres"><b>${esc(S.lastConsult.choice)}</b>${esc(S.lastConsult.result)}${effHtml(S.lastConsult)}</p></div>${changeCard(S.lastConsult.fx)}`);
   }
   // 行事の誘い：連れて行く部員を選ぶ（★は、行くと特に伸びる子）
   const ov = outingView(S);
@@ -1023,10 +1023,11 @@ function renderWeekBody(){
       ${bySec(fitMs)}${rest.length ? `<details class="opmore" data-outmore${U.outMore ? ' open' : ''}><summary>${fitMs.length ? 'ほかの部員から選ぶ' : '部員から選ぶ'}（${rest.length}人）</summary>${bySec(rest)}</details>` : ''}
       <div class="outing-actions"><div class="out-selection"><span class="out-selected-faces" aria-hidden="true"></span><b id="outingCount" role="status" aria-live="polite"></b></div><div class="out-action-buttons"><button class="btn primary" type="button" data-act="outing" disabled>部員を選ぶ</button><button class="btn quiet" type="button" data-out-cancel hidden>やめる</button></div></div></div>`);
   }
-  if(S.lastOuting){const people=outingResultPeople(),last=S.lastOuting,gains=effHtml(last);parts.push(`<div class="outing-result">${people.length?`<div class="out-result-faces">${people.map(m=>`<span data-out-result="${esc(m.id)}" title="${esc(m.name)}">${memberFace(m,36)}</span>`).join('')}</div>`:''}<p class="epres"><b tabindex="-1" data-out-result-title>${esc(last.title)}${last.who&&!String(last.result||'').includes(last.who)?`（${esc(last.who)}）`:''}</b>${esc(last.result)}</p>${gains?`<details class="outing-gains"${U.outGains?.key===outingResultKey()&&U.outGains.open?' open':''}><summary>変わったこと</summary><div>${gains}</div></details>`:''}</div>`);}
+  if(S.lastOuting){const people=outingResultPeople(),last=S.lastOuting,gains=effHtml(last);parts.push(`<div class="outing-result">${people.length?`<div class="out-result-faces">${people.map(m=>`<span data-out-result="${esc(m.id)}" title="${esc(m.name)}">${memberFace(m,36)}</span>`).join('')}</div>`:''}<p class="epres"><b tabindex="-1" data-out-result-title>${esc(last.title)}${last.who&&!String(last.result||'').includes(last.who)?`（${esc(last.who)}）`:''}</b>${esc(last.result)}</p>${changeCard(last.fx)}${gains?`<details class="outing-gains"${U.outGains?.key===outingResultKey()&&U.outGains.open?' open':''}><summary>変わったこと</summary><div>${gains}</div></details>`:''}</div>`);}
   parts.push(planHtml(ev));
   if(!tuneDone(S)) parts.push(`<div class="tgrow"><button class="btn small" type="button" data-act="tunegame">♪ 耳でチューニング</button><span class="small">週に1回。チューナーの音と部員の音を重ねて、うなりが消えるところまで高さを合わせる。合わせた部員の音程が上がる</span></div>`);
   w.innerHTML = parts.join('');
+  animateChangeCards(w);
   updateOutingSelection();
   w.querySelector('.outing-gains')?.addEventListener('toggle',e=>{if(e.target.isConnected)U.outGains={key:outingResultKey(),open:e.target.open};});
   w.querySelector('[data-outmore]')?.addEventListener('toggle', e => { if(e.target.isConnected)U.outMore = e.target.open; });
@@ -1169,6 +1170,43 @@ function weekResAnimate(w){
     w.querySelectorAll('.weekres .fill').forEach(f => { f.style.width = f.dataset.to + '%'; });
     fxCountUps(w);
   }));
+}
+// できごと・相談・行事で変わったところ。上は緑、下は赤の印で見せ、数字は出さない（力と譜読みはランク）
+const CHANGE_RANKED = new Set([...STAT_KEYS, 'read']);
+const changeMark = up => `<i class="chg-mark ${up ? 'up' : 'down'}" aria-hidden="true"></i><span class="sr-only">${up ? '上がった' : '下がった'}</span>`;
+function changeItem(x){
+  if(x.k === 'skill' || x.k === 'trait') return `<span class="chg new">${uiIcon('star')}<span>${esc(x.l)}</span></span>`;
+  const up = x.b > x.a, rank = CHANGE_RANKED.has(x.k), moved = rank && rankOf(x.a) !== rankOf(x.b);
+  const label = x.k === 'bent' ? `${x.l}の伸びやすさ` : x.l;
+  return `<span class="chg ${up ? 'up' : 'down'}"><span>${esc(label)}</span>${moved ? `${rankBadge(x.a)}<i class="chg-to" aria-hidden="true"></i>${rankBadge(x.b)}` : rank ? rankBadge(x.b) : ''}${changeMark(up)}</span>`;
+}
+// 部全体の値は、前と後の差を棒の色で見せる
+function changeBar(x){
+  const up = x.b > x.a, lo = clamp(Math.min(x.a, x.b), 0, 100), hi = clamp(Math.max(x.a, x.b), 0, 100), gap = Math.max(hi - lo, 4), left = Math.min(lo, 100 - gap);
+  return `<div class="chg-row"><span class="nm">${esc(x.l)}</span><span class="chg-bar"><i class="base" style="width:${left}%"></i><i class="gap ${up ? 'up' : 'down'}" style="left:${left}%;width:${gap}%"></i></span>${changeMark(up)}</div>`;
+}
+function changeCard(fx){
+  if(!fx || !fx.club.length && !fx.people.length) return '';
+  const person = p => { const m = S.members.find(x => x.id === p.id);
+    return `<div class="chg-person">${m ? memberFace(m, 36) : ''}<div><b>${esc(p.name)}</b><div class="chg-items">${p.items.map(changeItem).join('')}</div></div></div>`; };
+  return `<section class="chg-card" data-change="${esc(JSON.stringify([fx.club.length, fx.people.map(p => p.id), S.year, S.week]))}"><b class="chg-title">変わったこと</b>
+    ${fx.club.map(changeBar).join('')}${fx.people.map(person).join('')}${fx.more ? `<small>ほか${fx.more}人も</small>` : ''}</section>`;
+}
+// 選んだ直後の1回だけ動かす。描き直しのたびには動かさず、演出の設定に合わせる
+function animateChangeCards(root){
+  const moving = !fxCalm() && U.fxMode === 'full';
+  for(const el of root.querySelectorAll('.chg-card')){
+    const key = el.dataset.change;
+    if(U.changeSeen?.has(key)) continue;
+    (U.changeSeen ||= new Set()).add(key);
+    if(moving) el.classList.add('fresh');
+  }
+}
+function revealChange(){
+  const el = [...document.querySelectorAll('#week .chg-card')].pop();
+  if(!el) return;
+  haptic('success');
+  el.scrollIntoView({block: 'nearest', behavior: !fxCalm() && U.fxMode === 'full' ? 'smooth' : 'auto'});
 }
 function weekResHtml(){
   const r = U.weekRes;
@@ -2868,8 +2906,8 @@ function bind(){
       else if(a === 'cancel'){ if(auditionListening()) stopPlay(); U.lineup = false; U.draft = null; renderWeek(); }
       return;
     }
-    if(b.dataset.ep !== undefined){ haptic('tap'); commit(resolveEpisode(S, +b.dataset.ep)); renderAll(); refreshNow(); return; }
-    if(b.dataset.cs !== undefined){ haptic('tap'); commit(resolveConsult(S, +b.dataset.cs)); renderAll(); refreshNow(); return; }
+    if(b.dataset.ep !== undefined){ haptic('tap'); commit(resolveEpisode(S, +b.dataset.ep)); renderAll(); refreshNow(); revealChange(); return; }
+    if(b.dataset.cs !== undefined){ haptic('tap'); commit(resolveConsult(S, +b.dataset.cs)); renderAll(); refreshNow(); revealChange(); return; }
     if(b.dataset.wplan){ haptic('tap'); commit(chooseWinterPlan(S, b.dataset.wplan)); renderAll(); refreshNow(); scrollTo(0, 0); return; }
     if(b.dataset.ens){ const id = b.dataset.ens; if(U.ensPick.has(id)) U.ensPick.delete(id); else if(U.ensPick.size < ENS_MAX) U.ensPick.add(id); else return; haptic('tap'); updateEnsembleSelection(); return; }
     if(b.dataset.split){ haptic('tap'); commit(setSplit(S, b.dataset.split)); renderWeek();document.querySelector(`[data-split="${b.dataset.split}"]`)?.focus({preventScroll:true});return; }

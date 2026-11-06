@@ -932,7 +932,7 @@ button.wr-person:focus-visible{outline:2px solid var(--brass);outline-offset:2px
 .cue-now.downbeat.hit rect{fill:var(--brass)}
 .cue-steps path{stroke:var(--cd-line);stroke-width:2;stroke-linecap:round}.cue-steps .on{stroke:var(--cd-accent)}
 .cd-pattern[data-calm="false"] .cue-steps{visibility:hidden}
-.cd-hint{position:absolute;right:15px;font-size:9px;color:var(--cd-control-ink);pointer-events:none}
+.cd-hint{position:absolute;right:15px;font-size:11px;color:var(--cd-control-ink);pointer-events:none}
 .cd-hint.loud{top:7px}.cd-hint.soft{bottom:7px}
 .cd-stats .combo{margin-left:auto;font-weight:700;color:var(--brass)}
 .cd-num.judge b{font-size:24px}
@@ -1211,6 +1211,27 @@ button.wr-person:focus-visible{outline:2px solid var(--brass);outline-offset:2px
 .consult .choices .mbtn .ui-icon{width:16px;height:16px;transform:rotate(-90deg);color:var(--brass)}
 .consult-result{display:flex;align-items:flex-start;gap:10px;padding:12px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}
 .consult-result>.epres{margin:0;min-width:0}
+.chg-card{display:grid;gap:10px;margin:10px 0;padding:12px;border:1px solid var(--rule);border-left:4px solid var(--brass);border-radius:10px;background:var(--sheet);scroll-margin:14px 0 176px}
+.chg-title{font:700 13px var(--f-body);color:var(--ink)}
+.chg-card small{font-size:12px;color:var(--ink-soft)}
+.chg-row{display:grid;grid-template-columns:5.4em 1fr 16px;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--ink)}
+.chg-bar{position:relative;display:block;height:10px;overflow:hidden;border-radius:5px;background:color-mix(in srgb,var(--rule) 60%,transparent)}
+.chg-bar i{position:absolute;top:0;bottom:0;left:0}
+.chg-bar .base{background:color-mix(in srgb,var(--ink-soft) 45%,transparent)}
+.chg-bar .gap.up{background:var(--good)}.chg-bar .gap.down{background:var(--bad)}
+.chg-mark{display:inline-block;flex:none;width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent}
+.chg-mark.up{border-bottom:10px solid var(--good)}.chg-mark.down{border-top:10px solid var(--bad)}
+.chg-person{display:flex;align-items:flex-start;gap:10px;min-width:0}
+.chg-person>div{min-width:0}.chg-person b{display:block;margin-bottom:4px;font-size:13px;color:var(--ink);overflow-wrap:anywhere}
+.chg-items{display:flex;flex-wrap:wrap;gap:6px}
+.chg{display:inline-flex;align-items:center;gap:5px;min-height:28px;padding:3px 8px;border-radius:7px;font-size:12px;font-weight:700;line-height:1.35;color:var(--ink)}
+.chg.up{background:color-mix(in srgb,var(--good) 16%,transparent)}.chg.down{background:color-mix(in srgb,var(--bad) 16%,transparent)}
+.chg.new{background:color-mix(in srgb,var(--brass) 20%,transparent)}.chg.new svg{flex:none;width:14px;height:14px;color:var(--brass)}
+.chg-to{width:0;height:0;border-top:4px solid transparent;border-bottom:4px solid transparent;border-left:6px solid var(--ink-soft)}
+.chg-card.fresh{animation:chg-pop .42s cubic-bezier(.2,.9,.3,1.2) both}
+.chg-card.fresh .chg-bar .gap{animation:chg-fill .6s .18s ease-out both;transform-origin:left}
+@keyframes chg-pop{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes chg-fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .gradroll .gr-card{cursor:default;gap:14px;padding:20px}
 .gradroll .gr-person{gap:14px;padding:0}
 .gradroll .gr-person .member-face{width:104px;height:104px;flex:none}
@@ -1567,6 +1588,23 @@ html[data-fx-mode="full"] .recording-save[data-saving="true"]::after{animation:f
 #conduct{background:var(--cd-paper);color:var(--cd-ink);gap:0;padding:calc(17px + env(safe-area-inset-top,0px)) max(24px,env(safe-area-inset-right,0px)) calc(18px + env(safe-area-inset-bottom,0px)) max(24px,env(safe-area-inset-left,0px));overflow-y:auto}
 #conduct .cd-top{order:0;align-items:center;min-height:58px;padding-bottom:10px;flex-shrink:0}
 #conduct .cd-top>div{min-width:0}
+#conduct .cd-top-actions{display:flex;align-items:center;gap:8px;flex:none}
+#conduct .cd-help{min-width:44px;min-height:44px;color:var(--cd-soft);border-color:var(--cd-line)}
+#conduct.watch .cd-help{display:none}
+.cd-guide{position:absolute;left:0;right:0;bottom:0;z-index:3;display:grid;gap:12px;max-height:72%;overflow-y:auto;padding:18px 16px calc(16px + env(safe-area-inset-bottom));background:var(--cd-paper,var(--paper));border-top:1px solid var(--cd-line,var(--rule));border-radius:18px 18px 0 0;box-shadow:0 -10px 28px var(--shadow)}
+.cd-guide[hidden]{display:none}
+.cd-guide-title{font:700 16px var(--f-body);color:var(--ink)}
+.cd-guide ol{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.cd-guide li{display:flex;align-items:center;gap:12px;min-height:52px;font-size:14px;line-height:1.5;color:var(--ink)}
+.cd-guide svg{flex:none;width:72px;height:44px;fill:none;stroke:var(--ink-soft);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cd-guide .g-target{stroke:var(--brass);stroke-dasharray:3 4}
+.cd-guide .g-light{fill:var(--brass);stroke:none}
+.cd-guide .g-dot{fill:var(--brass);stroke:none}
+.cd-guide .g-pad{fill:var(--sheet);stroke:var(--rule)}
+.cd-guide p{margin:0;font-size:12px;line-height:1.6;color:var(--ink-soft)}
+.cd-guide .btn{width:100%;min-height:46px}
+@media (prefers-reduced-motion:no-preference){.cd-guide .g-light{animation:cd-guide-light 1.4s linear infinite}}
+@keyframes cd-guide-light{from{transform:translateX(0)}70%,to{transform:translateX(-33px)}}
 #conduct .cd-top .eyebrow{color:var(--cd-soft);font-size:10px;margin:0 0 3px}
 #conduct .cd-top h2{font-size:21px;line-height:1.4;letter-spacing:.04em;overflow-wrap:anywhere}
 #conduct #cdClose{min-height:44px;flex:none;border-color:var(--cd-line);color:var(--cd-ink);border-radius:24px;padding:9px 12px;background:transparent}
@@ -1584,6 +1622,7 @@ html[data-fx-mode="full"] .recording-save[data-saving="true"]::after{animation:f
 #conduct .cd-tap-art{width:24px;height:24px}
 #conduct .cd-pad.on-beat{box-shadow:0 0 0 6px color-mix(in srgb,var(--cd-accent) 18%,transparent),0 10px 28px var(--shadow)}
 #conduct .cd-pad.on-beat.downbeat{box-shadow:0 0 0 8px color-mix(in srgb,var(--brass) 24%,transparent),0 10px 28px var(--shadow)}
+#conduct .cd-level-line{position:absolute;left:0;right:0;top:47.4%;bottom:0;background:color-mix(in srgb,var(--brass) 18%,transparent);pointer-events:none;transition:top .08s linear}
 #conduct .cd-volume{position:absolute;top:25px;bottom:25px;right:28px;width:2px;background:color-mix(in srgb,var(--cd-control-ink) 20%,transparent)}
 #conduct .cd-volume b{position:absolute;top:47.4%;left:-2px;width:6px;height:6px;margin-top:-3px;background:var(--cd-control-ink);border-radius:50%}
 #conduct .cd-beat-row{display:flex;gap:12px;margin:17px 0 0;min-height:24px;justify-content:flex-start}
@@ -2273,7 +2312,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <section class="conduct" id="conduct" hidden role="dialog" aria-modal="true" aria-labelledby="cdTitle" tabindex="-1">
   <div class="cd-top">
     <div><p class="eyebrow" id="cdEyebrow">指揮</p><h2 id="cdTitle"></h2></div>
-    <button class="btn small quiet" type="button" id="cdClose">やめる</button>
+    <div class="cd-top-actions"><button class="help-button cd-help" type="button" aria-label="指揮のしかた" data-tipname="指揮のしかた" data-tip="光に合わせてタップすると、部員がその速さについてくる。上を押すと大きく、下を押すと小さく。ぴったり合うと出だしがそろい、歌い方が少しよくなる。途中で止まっても、演奏は続く。">?</button><button class="btn small quiet" type="button" id="cdClose">やめる</button></div>
   </div>
   <p class="cd-msg" id="cdMsg" aria-live="polite"></p>
   <div class="cd-band"><div class="cd-stagewrap"><canvas id="cdStage" role="img" tabindex="-1" aria-label="舞台の部員。音を出している部員が光る。"></canvas><div class="cd-curtain" aria-hidden="true"><i></i><i></i><div class="cd-intro"></div></div><div class="cd-stage-meta" aria-hidden="true"><span id="cdVenue"></span><span id="cdPlayers"></span></div></div><div class="cd-prog" aria-hidden="true"><i id="cdProg"></i></div></div>
@@ -2284,9 +2323,19 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
     <svg class="cd-pattern" id="cdPattern" viewBox="0 0 343 94" aria-hidden="true"></svg>
     <div class="cd-pad" id="cdPad" role="button" tabindex="0" aria-label="合図に合わせてここをタップ（上ほど大きく、下ほど小さく）">
       <svg class="cd-tap-art" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 26V8l13-3v18M16 13l13-3"/><ellipse cx="11" cy="27" rx="5" ry="3.5" fill="currentColor" stroke="none"/><ellipse cx="24" cy="24" rx="5" ry="3.5" fill="currentColor" stroke="none"/></svg>
-      <strong>タップ</strong><span class="cd-hint loud">大きく</span><i class="cd-volume" aria-hidden="true"><b id="cdLevel"></b></i><span class="cd-hint soft">小さく</span>
+      <i class="cd-level-line" id="cdLevelLine" aria-hidden="true"></i><strong>タップ</strong><span class="cd-hint loud">大きく</span><i class="cd-volume" aria-hidden="true"><b id="cdLevel"></b></i><span class="cd-hint soft">小さく</span>
     </div>
     <div class="cd-beat-row" id="cdBeatRow" aria-hidden="true"></div>
+  </div>
+  <div class="cd-guide" id="cdGuide" role="group" aria-labelledby="cdGuideTitle" hidden>
+    <b class="cd-guide-title" id="cdGuideTitle">指揮のしかた</b>
+    <ol>
+      <li><svg viewBox="0 0 72 44" aria-hidden="true"><path class="g-line" d="M6 22H66"/><path class="g-target" d="M22 6V38"/><rect class="g-light" x="52" y="10" width="7" height="24" rx="3.5"/></svg><span id="cdGuideCue"></span></li>
+      <li><svg viewBox="0 0 72 44" aria-hidden="true"><circle class="g-dot" cx="14" cy="22" r="5"/><circle class="g-dot" cx="36" cy="22" r="5"/><circle class="g-dot" cx="58" cy="22" r="5"/><path class="g-line" d="M22 22H28M44 22H50"/></svg><span>タップの速さが、演奏の速さになる</span></li>
+      <li><svg viewBox="0 0 72 44" aria-hidden="true"><rect class="g-pad" x="8" y="5" width="56" height="34" rx="8"/><path class="g-line" d="M36 12V32M31 16l5-5 5 5M31 28l5 5 5-5"/></svg><span>上を押すと大きく、下を押すと小さく</span></li>
+    </ol>
+    <p>ぴったり合うと、出だしがそろう。途中で止まっても、演奏は続く。</p>
+    <button class="btn primary" type="button" id="cdGuideGo">はじめる</button>
   </div>
   <div class="cd-result" id="cdResult" hidden></div>
   <p class="cd-stats">
@@ -2364,16 +2413,16 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/pieces/menuet.js?v=menuet-5"></script>
 <script src="js/pieces/seirei.js?v=seirei-5"></script>
 <script src="js/band.js?v=growth-balance-1"></script>
-<script src="js/game.js?v=year-pieces-1"></script>
+<script src="js/game.js?v=event-change-1"></script>
 <script src="js/engine.js?v=playback-stop-1"></script>
-<script src="js/conduct.js?v=native-export-1"></script>
+<script src="js/conduct.js?v=event-change-1"></script>
 <script src="js/announce.js?v=announce-navigation-1"></script>
 <script src="js/tunegame.js"></script>
 <script src="js/fx.js?v=stage-cast-1"></script>
 <script src="js/advisor.js?v=asano-1"></script>
 <script src="js/growth-listen.js?v=first-sound-1"></script>
 <script src="js/onboarding.js?v=first-sound-1"></script>
-<script src="js/ui.js?v=year-pieces-1"></script>
+<script src="js/ui.js?v=event-change-1"></script>
 <div class="tip" id="tip" role="tooltip" hidden></div>
 </body>
 </html>

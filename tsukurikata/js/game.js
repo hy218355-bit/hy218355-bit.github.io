@@ -510,32 +510,39 @@ function effectSnap(s){
     bent: {...(m.bent || {})}, sp: {...(m.sp || {})}, trait: m.trait, read: s.pieceId ? readMean(m, s.pieceId) : 0}]))};
 }
 const sgn = (d, f = 0) => `${d > 0 ? '+' : '−'}${Math.abs(d).toFixed(f)}`;
-function effectList(a, s){
-  const out = [], c = a.club, now = clubNow(s);
-  const cl = [['morale', 'やる気'], ['cohesion', 'まとまり'], ['rep', '評判'], ['stamina', '体力'], ['read', '譜読み'], ['hall', '会場慣れ']]
-    .filter(([k]) => Math.abs(now[k] - c[k]) >= 0.5).map(([k, l]) => `${l}${sgn(now[k] - c[k])}`);
-  if(cl.length) out.push(`部の${cl.join(' ')}`);
-  const staClub = Math.abs(now.stamina - c.stamina) >= 0.5, readClub = Math.abs(now.read - c.read) >= 0.5, rows = [];
+// 変わったところを、画面で色と印にできる形でまとめる（k は種類、a・b は前と後）。多いときは5人まで
+function effectDetail(a, s){
+  const c = a.club, now = clubNow(s);
+  const club = [['morale', 'やる気'], ['cohesion', 'まとまり'], ['rep', '評判'], ['stamina', '体力'], ['read', '譜読み'], ['hall', '会場慣れ']]
+    .filter(([k]) => Math.abs(now[k] - c[k]) >= 0.5).map(([k, l]) => ({k, l, a: c[k], b: now[k]}));
+  const staClub = Math.abs(now.stamina - c.stamina) >= 0.5, readClub = Math.abs(now.read - c.read) >= 0.5, people = [];
   for(const m of s.members){
     const b = a.ms[m.id];
     if(!b) continue;
     const g = [];
-    for(const k of STAT_KEYS){ const d = m.stats[k] - b.st[k]; if(Math.abs(d) >= 0.1) g.push(`${STAT_LABEL[k]}${sgn(d, 1)}`); }
-    const dm = (m.mental ?? 40) - b.mental; if(Math.abs(dm) >= 1) g.push(`本番の強さ${sgn(dm)}`);
-    const ds = (m.sta ?? 100) - b.sta; if(!staClub && Math.abs(ds) >= 1) g.push(`体力${sgn(ds)}`);
-    if(s.pieceId && !readClub){ const dr = readMean(m, s.pieceId) - b.read; if(Math.abs(dr) >= 0.5) g.push(`譜読み${sgn(dr)}`); }
-    for(const k of STAT_KEYS){ const d = (m.bent?.[k] || 0) - (b.bent[k] || 0); if(d > 0.001) g.push(`${STAT_LABEL[k]}の伸び+${Math.round(d * 100)}%`); }
+    for(const k of STAT_KEYS) if(Math.abs(m.stats[k] - b.st[k]) >= 0.1) g.push({k, l: STAT_LABEL[k], a: b.st[k], b: m.stats[k]});
+    if(Math.abs((m.mental ?? 40) - b.mental) >= 1) g.push({k: 'mental', l: '本番の強さ', a: b.mental, b: m.mental ?? 40});
+    if(!staClub && Math.abs((m.sta ?? 100) - b.sta) >= 1) g.push({k: 'sta', l: '体力', a: b.sta, b: m.sta ?? 100});
+    if(s.pieceId && !readClub){ const r = readMean(m, s.pieceId); if(Math.abs(r - b.read) >= 0.5) g.push({k: 'read', l: '譜読み', a: b.read, b: r}); }
+    for(const k of STAT_KEYS){ const d = (m.bent?.[k] || 0) - (b.bent[k] || 0); if(d > 0.001) g.push({k: 'bent', l: STAT_LABEL[k], a: 0, b: d}); }
     for(const id of SKILL_IDS){
       const v0 = b.sp[id] || 0, v = m.sp?.[id] || 0;
       if(v - v0 < 0.001) continue;
       const lv0 = v0 >= 2.5 ? 2 : v0 >= 1 ? 1 : 0, lv = skillLv(m, id);
-      if(lv > lv0) g.push(`スキル「${SKILLS[id].name}${skillMark(lv)}」を身につけた`);
+      if(lv > lv0) g.push({k: 'skill', l: `スキル「${SKILLS[id].name}${skillMark(lv)}」を身につけた`});
     }
-    if(m.trait && m.trait !== b.trait) g.push(`癖が「${TRAITS[m.trait].name}」に`);
-    if(g.length) rows.push(`${m.name} ${g.join(' ')}`);
+    if(m.trait && m.trait !== b.trait) g.push({k: 'trait', l: `癖が「${TRAITS[m.trait].name}」に`});
+    if(g.length) people.push({id: m.id, name: m.name, items: g});
   }
-  out.push(...rows.slice(0, 5));
-  if(rows.length > 5) out.push(`ほか${rows.length - 5}人も`);
+  return {club, people: people.slice(0, 5), more: Math.max(0, people.length - 5)};
+}
+const effectWord = x => x.k === 'skill' || x.k === 'trait' ? x.l : x.k === 'bent' ? `${x.l}の伸び+${Math.round(x.b * 100)}%`
+  : `${x.l}${sgn(x.b - x.a, STAT_KEYS.includes(x.k) ? 1 : 0)}`;
+function effectList(a, s){
+  const d = effectDetail(a, s), out = [];
+  if(d.club.length) out.push(`部の${d.club.map(effectWord).join(' ')}`);
+  out.push(...d.people.map(p => `${p.name} ${p.items.map(effectWord).join(' ')}`));
+  if(d.more) out.push(`ほか${d.more}人も`);
   return out;
 }
 const senpai = (s, m) => s.members.filter(x => x.seat && x.id !== m.id && x.grade > m.grade && secOf(x) === secOf(m)).sort((a, b) => b.grade - a.grade)[0]
@@ -1254,11 +1261,11 @@ function resolveConsult(s0, k){
   s.consult = null;
   if(!v) return s;
   const ch = v.c.choices[k], before = effectSnap(s);
-  const res = ch.go(s, v.m, v.o), effects = effectList(before, s);
+  const res = ch.go(s, v.m, v.o), effects = effectList(before, s), fx = effectDetail(before, s);
   v.m.lastConsult = s.year * 100 + s.week;
   addLog(s, `【相談】${v.text}`);
   addLog(s, `→ ${ch.label}。${res}${effects.length ? `（${effects.join('／')}）` : ''}`);
-  s.lastConsult = {who: v.m.name, choice: ch.label, result: res, effects};
+  s.lastConsult = {who: v.m.name, choice: ch.label, result: res, effects, fx};
   gainCoach(s, 1);
   return s;
 }
@@ -1448,12 +1455,12 @@ function resolveOuting(s0, ids){
   const before = effectSnap(s);
   for(const m of ms){ v.o.go(s, m, v.fit.has(m.id)); remember(s, m, v.o.mem); }
   v.o.after?.(s);
-  const gains = effectList(before, s);
+  const gains = effectList(before, s), fx = effectDetail(before, s);
   const names = ms.map(m => m.name).join('・');
   const res = v.o.res(names);
   addLog(s, `【${v.o.title}】${outingText(v.o, s)}`);
   addLog(s, `→ ${res}（${gains.join('／')}）`);
-  s.lastOuting = {title: v.o.title, who: names, result: res, gains};
+  s.lastOuting = {title: v.o.title, who: names, result: res, gains, fx};
   // 年度末のふり返り用（去年と今年の分だけ残す）
   s.outLog = [...(s.outLog || []).filter(x => x.y >= s.year - 1), {y: s.year, title: v.o.title, who: names}];
   gainCoach(s, 1);
@@ -1496,11 +1503,11 @@ function resolveEpisode(s0, k){
   s.episode = null;
   if(!v) return s;
   const c = v.ep.choices[k], before = effectSnap(s);
-  const res = c.go(s, v.m, v.o), effects = effectList(before, s);
+  const res = c.go(s, v.m, v.o), effects = effectList(before, s), fx = effectDetail(before, s);
   addLog(s, `【できごと】${v.text}`);
   addLog(s, `→ ${c.label}。${res}${effects.length ? `（${effects.join('／')}）` : ''}`);
   gainCoach(s, 1);
-  s.lastEpisode = {text: v.text, choice: c.label, result: res, effects};
+  s.lastEpisode = {text: v.text, choice: c.label, result: res, effects, fx};
   return s;
 }
 
