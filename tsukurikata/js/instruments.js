@@ -43,7 +43,6 @@ const INST = {
   sus:   {name: 'サスペンデッドシンバル', short: 'Sus.Cym', sec: 'perc', fam: 'perc', gain: .05, strike: 'sus'},
   tri:   {name: 'トライアングル',     short: 'Tri',   sec: 'perc', fam: 'perc', gain: .032, strike: 'tri'},
   tamb:  {name: 'タンブリン',         short: 'Tamb',  sec: 'perc', fam: 'perc', gain: .21, strike: 'tamb'},
-  hh:    {name: 'ハイハット',         short: 'H.H.',  sec: 'perc', fam: 'perc', gain: .1, strike: 'hh'},
   tamtam:{name: 'タムタム',           short: 'T-t',   sec: 'perc', fam: 'perc', gain: .11, strike: 'tamtam'},
   glock: {name: 'グロッケン',         short: 'Glock', sec: 'perc', fam: 'mallet', range: [79, 108], gain: .035, strike: 'glock'},
   xylo:  {name: 'シロフォン',         short: 'Xylo',  sec: 'perc', fam: 'mallet', range: [65, 108], gain: .08, strike: 'xylo'},
@@ -383,11 +382,6 @@ const STRIKE = {
     noiseHit(ac, out, s, lvl(h.v), 0.12, [['bandpass', 7000, 2]], srcs);
     noiseHit(ac, out, s + 0.01, lvl(h.v) * 0.6, 0.08, [['bandpass', 10500, 3]], srcs);
     return noiseHit(ac, out, s, lvl(h.v) * 0.4, 0.03, [['bandpass', 300, 1]], srcs);
-  },
-  // ハイハットは録音がないので合成する。録音の大太鼓・小太鼓は鳴りはじめがあとなので、測った差のぶん遅らせてそろえる
-  hh(ac, out, h, s, srcs, lvl){
-    noiseHit(ac, out, s + 0.034, lvl(h.v), 0.02 + 0.03 * h.v, [['highpass', 7000], ['bandpass', 10500, .8]], srcs, 0.001);
-    return noiseHit(ac, out, s + 0.034, lvl(h.v) * 0.5, 0.008, [['highpass', 3500]], srcs, 0.001);
   },
   tamtam(ac, out, h, s, srcs, lvl){
     const peak = lvl(h.v);

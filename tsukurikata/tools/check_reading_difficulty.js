@@ -7,7 +7,7 @@ const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const pieces=[...html.matchAll(/src="js\/(pieces\/[^"?]+)\.js/g)].map(m=>m[1]);
 for(const f of ['util','instruments','venues','scores',...pieces,'band','game'])vm.runInContext(fs.readFileSync(path.join(root,'js',f+'.js'),'utf8'),ctx,{filename:f+'.js'});
 vm.runInContext(`
-assert.equal(PIECE_IDS.length,16);
+assert.equal(PIECE_IDS.length,15);
 assert.equal(new Set(PIECE_IDS.map(id=>pieceDifficulty(id))).size,5);
 for(const id of PIECE_IDS){assert.ok(Number.isInteger(PIECES[id].readDifficulty));assert.equal(pieceDifficulty(id),PIECES[id].readDifficulty);}
 assert.equal(pieceDifficulty('まだない曲'),3);assert.equal(readingLoad('まだない曲'),1);
@@ -51,5 +51,5 @@ old.members[0].fam.galop=52;save(old);const numeric=load();assert.equal(numeric.
 for(const [id,n]of Object.entries(original))PIECES[id].readDifficulty=n;
 report.pieces=PIECE_IDS.map(id=>({id,title:PIECES[id].title,difficulty:pieceDifficulty(id),load:readingLoad(id)}));
 `,ctx);
-console.log('16曲の設定／週の進み方／実力と譜読みスキル／個人練習と合奏／課題曲の配分／旧セーブ／覚えた値／採点の保持：確認済み');
+console.log('15曲の設定／週の進み方／実力と譜読みスキル／個人練習と合奏／課題曲の配分／旧セーブ／覚えた値／採点の保持：確認済み');
 console.log(JSON.stringify(report));
