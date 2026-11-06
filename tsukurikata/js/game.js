@@ -197,8 +197,10 @@ const isB = s => s.division === 'B';
 const AWARD_JA = {gold: '金賞', silver: '銀賞', bronze: '銅賞'};
 const divisionFor = s => s.members.length >= A_MIN ? 'A' : 'B';
 const setOffer = s => SET_POOL.filter(id => PIECES[id] && id !== s.pieceId).sort((a, b) => hash(s.year, a, 'set') - hash(s.year, b, 'set')).slice(0, 3);
-// 課題曲を練習する時期か（A部門で課題曲を決めていて、コンクールが終わる前）
-const setActive = s => !!(s.setPiece && !s.finalWeek);
+// 定期演奏会で自由曲の前に吹く課題曲（B部門の年はなし）
+const finalSetPiece = s => s.setPiece && PIECES[s.setPiece] && s.setPiece !== s.pieceId ? s.setPiece : null;
+// 課題曲を練習する時期か（A部門で課題曲を決めていて、定期演奏会まで。前のセーブで定期演奏会に別の曲を選んだ年は、コンクールまで）
+const setActive = s => !!(s.setPiece && (!s.finalWeek || (s.phase === 'week' && s.finalExtra === s.setPiece)));
 // 今週の曲の練習を、どの曲にどれだけ向けるか
 function pieceShares(s){
   if(!s.pieceId) return [];
@@ -313,8 +315,8 @@ const growMult = (s, m, k) => 1 + (m.bent?.[k] || 0) + skillsOf(m).reduce((a, x)
 // 練習の種類ごとに、少しずつ育つスキル（17回ほどで○、40回ほどで◎）
 const PRACTICE_SKILL = {long: 'breath', tune: 'ear', metro: 'groove', phrase: 'song', piece: 'reader'};
 // 何も決めることのない練習の週か（「次の予定まで進める」が止まらずに進めてよい週）
-// 本番・オーディション・テスト・入部・できごと・行事のおさそい・定期演奏会の曲決めがある週は止まる。GW や合宿などの週と、相談だけの週は進める
-const quietWeek = s => s.phase === 'week' && !s.pending && !s.chooseFinal && !recruitsDue(s) && !episodeView(s) && !s.outing
+// 本番・オーディション・テスト・入部・できごと・行事のおさそいがある週は止まる。GW や合宿などの週と、相談だけの週は進める
+const quietWeek = s => s.phase === 'week' && !s.pending && !recruitsDue(s) && !episodeView(s) && !s.outing
   && (!eventAt(s, s.week) || eventAt(s, s.week).kind === 'mod');
 // 今週の指示：顧問が個別に出した指示（s.plan）が優先、なければ方針どおり
 const planFor = (s, m) => (s.plan && MENU_BY[s.plan[m.id]] && menuOpen(s, s.plan[m.id])) ? s.plan[m.id] : decideMenu(s, m);
@@ -1641,7 +1643,7 @@ function beginStage(s0){
   const ev = eventAt(s, s.week);
   const nerves = nervesFor(s, ev);
   const two = ev.kind === 'contest' && setActive(s);
-  // 定期演奏会：もう1曲選んであれば、それを先に吹く（1曲目）
+  // 定期演奏会：A部門は、その年の課題曲を先に吹く（1曲目）
   const extra = ev.final && s.finalExtra && PIECES[s.finalExtra] && s.finalExtra !== s.pieceId ? s.finalExtra : null;
   const o = {venue: ev.venue, nerves, form: stageForm(s), take: `stage-${s.stageDay?.seed ?? weekTake(s)}`};
   // A部門：先に課題曲、続けて自由曲（同じ日・同じ調子）
@@ -1840,30 +1842,13 @@ function startAutumn(s){
   s.finalWeek = Math.max(26, s.week + 4);
   s.autumnFrom = s.week;
   s.contestPiece = s.pieceId;
-  s.chooseFinal = true;
+  s.finalExtra = finalSetPiece(s);
   if(s.members.some(m => m.out)) addLog(s, 'コンクールの控えだった部員も、秋からはまた全員で吹く。');
   for(const m of s.members) delete m.out;
   addLog(s, `コンクールが終わった。${hasSeniors(s) ? '3年生の最後の本番' : '次の本番'}は、${wkLabel(s.finalWeek)}の定期演奏会。`);
+  addLog(s, s.finalExtra ? `定期演奏会では、今年の課題曲${PIECES[s.finalExtra].title}と自由曲${PIECES[s.pieceId].title}を演奏する。` : `定期演奏会では、今年の自由曲${PIECES[s.pieceId].title}を演奏する。`);
   if(s.week < 19){ s.week = 19; addLog(s, '夏休みが明けて、2学期が始まった。'); }
   return nextWeek(s);
-}
-// 定期演奏会で演奏する曲を決める（コンクールの曲をもう一度でも、新しい曲でもよい）
-function chooseFinalPiece(s0, pid){
-  const s = clone(s0);
-  s.pieceId = pid; s.finalExtra = null;
-  // 譜読みのできている曲がほかにあれば、続けて「もう1曲」を選ぶ
-  s.chooseFinal = finalExtraOptions(s).length ? 'extra' : false;
-  addLog(s, pid === s.contestPiece ? `定期演奏会でも、コンクールで演奏した${PIECES[pid].title}をもう一度演奏することにした。` : `定期演奏会では、新しく${PIECES[pid].full}に挑戦することにした。`);
-  return s;
-}
-// 定期演奏会で、先にもう1曲演奏する（任意）。譜読みのできている曲（Eランク以上。コンクールの曲や去年の曲）だけ選べる
-const finalExtraOptions = s => PIECE_IDS.filter(id => id !== s.pieceId && readAvg(s, id) >= 40);
-// pid が空なら1曲だけ
-function chooseFinalExtra(s0, pid){
-  const s = clone(s0);
-  s.finalExtra = pid && PIECES[pid] && pid !== s.pieceId ? pid : null; s.chooseFinal = false;
-  addLog(s, s.finalExtra ? `定期演奏会は、${PIECES[s.finalExtra].title}のあとに${PIECES[s.pieceId].title}を演奏する2曲のプログラムにした。` : `定期演奏会は、${PIECES[s.pieceId].title}の1曲にした。`);
-  return s;
 }
 function endSeason(s){
   s.phase = 'end';
@@ -2151,7 +2136,7 @@ function newYear(s0){
   // 年度の終わりに入部を決めた生徒は、新しい年度の最初に担当を決める（学年は1つ上がる）
   for(const r of s.recruits || []) r.grade = Math.min(3, (r.grade || 1) + 1);
   s.year++; s.week = 0; s.phase = 'choose'; s.pieceId = null; s.setPiece = null; s.split = null; s.division = null; s.season = []; s.pending = null;
-  s.finalWeek = null; s.autumnFrom = null; s.contestPiece = null; s.chooseFinal = false; s.finalExtra = null;
+  s.finalWeek = null; s.autumnFrom = null; s.contestPiece = null; s.finalExtra = null;
   for(const m of s.members) delete m.out;
   s.audition = null;
   // 去年までの曲の譜読みは、半分くらい覚えている
@@ -2341,6 +2326,9 @@ function load(){
       if(PIECE_MOVED[s.pieceId]) s.planSpan = {};   // 練習する区間の番号は、曲が変わると意味がなくなる
       s.pieceId &&= mv(s.pieceId);
       s.contestPiece &&= mv(s.contestPiece);
+      // 定期演奏会の曲選びはなくした（2026年11月）。選ぶ途中のセーブは、その年の曲で続ける
+      if(s.chooseFinal) s.finalExtra = finalSetPiece(s);
+      delete s.chooseFinal;
       s.fam ||= {};
       for(const [old, nu] of Object.entries(PIECE_MOVED)) if(old in s.fam){ s.fam[nu] = Math.max(s.fam[nu] || 0, s.fam[old]); delete s.fam[old]; }
       // 部員ひとりずつの譜読みと録音の控えは区間の数が曲ごとにちがうので、曲全体の平均（どの区間も同じ値）にして移す

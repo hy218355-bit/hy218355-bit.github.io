@@ -90,5 +90,7 @@
   "再現": "Return",
   "「精霊の踊り」としては速く、やすらかな空気が消えていました。": "Too fast for this dance, so its peaceful air was lost.",
   "ゆっくりしたテンポを支えきれず、フルートの息が足りなくなっていました。": "The slow tempo was hard to hold, and the flute ran short of breath.",
-  "歌い方が機械的で、ソロの悲しさが伝わってきません。": "Mechanical phrasing kept the solo's sadness from coming through."
+  "歌い方が機械的で、ソロの悲しさが伝わってきません。": "Mechanical phrasing kept the solo's sadness from coming through.",
+  "定期演奏会では、今年の課題曲{0}と自由曲{1}を演奏する。": "At the annual concert, the band will play this year's set piece, {0}, and free piece, {1}.",
+  "定期演奏会では、今年の自由曲{0}を演奏する。": "At the annual concert, the band will play this year's free piece, {0}."
 }

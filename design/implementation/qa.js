@@ -121,7 +121,6 @@ function advance(s){
  if(ev?.kind==='audition'&&s.audition&&!s.audition.decided)return setLineup(s,recommendLineup(s));
  if(ev&&(ev.kind==='concert'||ev.kind==='contest'))return beginStage(s);
  if(ev?.kind==='forced')return practiceWeek(s,'test');
- if(s.chooseFinal)return chooseFinalPiece(s,s.pieceId);
  if(s.episode)return resolveEpisode(s,episodeView(s)?.choices[0]?.k??0);
  if(s.outing){const v=outingView(s);return v?resolveOuting(s,ss(s).slice(0,v.n).map(m=>m.id)):{...s,outing:null};}
  if(s.consult){const v=consultView(s);return v?resolveConsult(s,v.choices[0].k):{...s,consult:null};}
@@ -335,7 +334,7 @@ async function show(next){
   for(let i=0;i<100&&!s.consult;i++)s=advance(s);
   if(!s.consult)throw Error('相談の見本が作れなかった');
   if(view==='consult-result')s=resolveConsult(s,consultView(s).choices[0].k);
- }else if(['retirement-listen','consult-music','winter-music','outing-music','diag-practice','stage','recorded-history','record-library','reading-stage','song-set','song-final','rehearsal','rehearsal-records','rehearsal-a','rehearsal-loading','practice','practice-late','practice-a','practice-care','practice-growth','members','member','member-old','member-bench','grad','grad-old','grad-auto','senior','conduct','announce','announce-silver','announce-bronze','announce-cast','fx','audition','audition-a','audition-decided','audition-long','ensemble'].includes(view)||view.startsWith('prep-')){
+ }else if(['retirement-listen','consult-music','winter-music','outing-music','diag-practice','stage','recorded-history','record-library','reading-stage','song-set','rehearsal','rehearsal-records','rehearsal-a','rehearsal-loading','practice','practice-late','practice-a','practice-care','practice-growth','members','member','member-old','member-bench','grad','grad-old','grad-auto','senior','conduct','announce','announce-silver','announce-bronze','announce-cast','fx','audition','audition-a','audition-decided','audition-long','ensemble'].includes(view)||view.startsWith('prep-')){
   const ms=fullBand({pitch:68,rhythm:72,tone:64,expr:61}),names=new Set();
   ms.forEach((m,i)=>{m.id='m2028-n'+(i+1)+'-cafe';m.name=makeName(names,'recruit',2028,i+1);m.grade=i%3+1;m.joined=2026;m.joinGrade=1;m.sta=95;m.first={y:2026,w:0,stats:{pitch:15,rhythm:12,tone:18,expr:10}};m.story=[{y:2026,w:0,t:'アルトサックスで入部。'},{y:2027,w:16,t:'はじめての金賞。'},{y:2028,w:26,t:'最後の定期演奏会。'}];});
   s.members=ms;s.year=2028;s.week=10;
@@ -424,7 +423,6 @@ async function show(next){
   }
  }
  if(view==='song-set'){s.division='A';s.phase='chooseSet';}
- if(view==='song-final'){if(q.has('young'))s.members.forEach(m=>m.grade=1);s=startAutumn(s);s.chooseFinal=true;s.contestPiece='galop';for(const m of s.members)m.fam={galop:[65,65,65]};}
  if(view.startsWith('rehearsal')){
   s.recs=[];
   if(view==='rehearsal-records'){s.week=0;addRec(s,'2028年 4月の合奏',{venue:'room'});s.week=10;addRec(s,'2028年 6月の合奏',{venue:'hall'});}
@@ -499,7 +497,7 @@ await show(view);
 document.addEventListener('bootchecked',record);
 if(q.has('focusAudit')||q.has('watchCardAudit'))document.addEventListener('focusin',()=>setTimeout(record,0));
 if(q.has('pieceAudit'))$('#week').addEventListener('click',e=>{
- const b=e.target.closest('[data-act][data-pid]'),fn=b&&({choose:choosePiece,chooseset:chooseSetPiece,choosefinal:chooseFinalPiece})[b.dataset.act];
+ const b=e.target.closest('[data-act][data-pid]'),fn=b&&({choose:choosePiece,chooseset:chooseSetPiece})[b.dataset.act];
  if(fn)report.expectedChoice={pid:b.dataset.pid,act:b.dataset.act,state:hash(JSON.stringify(fn(S,b.dataset.pid)))};
 },true);
 window.addEventListener('resize',()=>setTimeout(record,0));

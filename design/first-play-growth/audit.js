@@ -69,7 +69,6 @@ document.addEventListener('DOMContentLoaded',()=>{
     else if(ev?.kind==='audition'&&S.audition&&!S.audition.decided)next=setLineup(S,recommendLineup(S));
     else if(ev?.kind==='concert'||ev?.kind==='contest')next=beginStage(S);
     else if(ev?.kind==='forced')next=practiceWeek(S,'test');
-    else if(S.chooseFinal)next=chooseFinalPiece(S,S.pieceId);
     else if(S.episode)next=resolveEpisode(S,episodeView(S).choices[0].k);
     else if(S.consult)next=resolveConsult(S,consultView(S).choices[0].k);
     else if(S.outing){const v=outingView(S);next=resolveOuting(S,seated(S).slice(0,v.n).map(m=>m.id));}

@@ -16,7 +16,7 @@ projMemo=null;const expected=predictContest(moved,all);
 console.log(JSON.stringify({before:initial.avg,afterWithCache:actual.avg,afterFresh:expected.avg,nWithCache:actual.n,nFresh:expected.n}));
 assert.equal(JSON.stringify(actual),JSON.stringify(expected),'席を変えたあとの予想は、新しく計算した結果と一致する');
 assert.equal(actual.n,seated(moved).length);assert.equal(JSON.stringify(s),source);
-for(const changed of [chooseFinalPiece(s,'largo'),{...s,morale:20},moveMember(s,s.members[0].id,'perc2')]){
+for(const changed of [{...s,pieceId:'largo'},{...s,morale:20},moveMember(s,s.members[0].id,'perc2')]){
  predictContest(s,all);const p=predictContest(changed,all);projMemo=null;const fresh=predictContest(changed,all);
  assert.equal(JSON.stringify(p),JSON.stringify(fresh));
 }

@@ -615,7 +615,7 @@ function renderPiece(){
   const two = !recorded && !model && setActive(S) && S.phase === 'week';
   $('#pieceSwitch').hidden = !two;
   if(two) $('#pieceSwitch').innerHTML = [[S.pieceId, '自由曲'], [S.setPiece, '課題曲']].map(([id, nm]) => `<button type="button" data-pswitch="${id}" aria-pressed="${pid === id}">${nm}：${esc(PIECES[id].title)}</button>`).join('');
-  $('#pieceEyebrow').textContent = model ? 'お手本' : ensemble ? 'アンサンブルの試聴' : recorded ? '録音' : comparison?.kind==='preview' ? 'いまの部' : two && pid === S.setPiece ? '課題曲' : S.phase === 'choose' || S.phase === 'chooseSet' || pid !== S.pieceId ? '試しに聴く曲' : S.finalWeek ? '定期演奏会の曲' : '自由曲';
+  $('#pieceEyebrow').textContent = model ? 'お手本' : ensemble ? 'アンサンブルの試聴' : recorded ? '録音' : comparison?.kind==='preview' ? 'いまの部' : two && pid === S.setPiece ? '課題曲' : S.phase === 'choose' || S.phase === 'chooseSet' || pid !== S.pieceId ? '試しに聴く曲' : S.finalWeek && !two ? '定期演奏会の曲' : '自由曲';
   $('#pieceDifficulty').innerHTML = difficultyBadge(pid);
   $('#piece').textContent = pc.title;
   $('#piece').setAttribute('data-tip',pc.full);$('#piece').setAttribute('data-tipname','曲名');$('#piece').setAttribute('role','button');$('#piece').tabIndex=0;
@@ -958,7 +958,7 @@ function renderWeekBody(){
   }
   const stage = ev?.kind === 'contest' ? 'コンクール' : '本番';
   head.textContent = S.pending ? stage : U.lineup || (ev?.kind === 'audition' && S.audition?.y === S.year && !S.audition.decided) ? 'オーディション'
-    : ev?.kind === 'concert' || ev?.kind === 'contest' ? stage : ev?.kind === 'forced' ? ev.title : S.chooseFinal ? '定期演奏会の曲' : episodeView(S) ? 'できごと' : '今週の練習';
+    : ev?.kind === 'concert' || ev?.kind === 'contest' ? stage : ev?.kind === 'forced' ? ev.title : episodeView(S) ? 'できごと' : '今週の練習';
   if(S.pending) return renderStageResult(w, ev);
   // オーディション：その週に入ったら、メンバーを決めるまで先へ進めない（コンクールの前に見直すこともできる）
   if(U.lineup || (ev?.kind === 'audition' && S.audition?.y === S.year && !S.audition.decided)) return renderAudition(w, ev);
@@ -982,18 +982,6 @@ function renderWeekBody(){
   }
   if(ev?.kind === 'forced'){
     w.innerHTML = `<div class="event"><span class="tag">${ev.title}</span><span>${ev.text}</span></div><div class="menu"><button class="mbtn wide" type="button" data-act="test"><b>テスト勉強に集中する</b><span>1週すすむ・体力が回復</span></button></div>`;
-    return;
-  }
-  // 定期演奏会の「もう1曲」：譜読みのできている曲から、先に演奏する曲を選ぶ（1曲だけでもよい）
-  if(S.chooseFinal === 'extra'){
-    w.innerHTML = `<div class="event"><span class="tag">定期演奏会の曲</span><span>${esc(PIECES[S.pieceId].title)}の前に、もう1曲演奏できる。譜読みのできている曲から選ぼう。</span></div>
-      <div class="transport"><button class="btn primary" type="button" data-act="choosefinalextra" data-pid="">${esc(PIECES[S.pieceId].title)}の1曲だけで</button></div>`
-      + finalExtraOptions(S).map(id => pieceCard(id, {tag: id === S.contestPiece ? 'コンクールで演奏した曲' : '', note: `譜読み ${rankBadge(readAvg(S, id))}`, act: 'choosefinalextra', label: '先に演奏する'})).join('');
-    return;
-  }
-  if(S.chooseFinal){
-    w.innerHTML = `<div class="event"><span class="tag">定期演奏会の曲</span><span>${hasSeniors(S) ? '3年生の最後の本番、' : ''}${wkLabel(S.finalWeek)}の定期演奏会で演奏する曲を決めよう。コンクールの曲をもう一度でも、新しい曲に挑戦してもいい（新しい曲は、譜読みが低いところから）。</span></div>`
-      + PIECE_IDS.map(id => pieceCard(id, {tag: id === S.contestPiece ? 'コンクールで演奏した曲' : '', note: `譜読み ${rankBadge(readAvg(S, id))}`, act: 'choosefinal', label: '決める'})).join('');
     return;
   }
   const parts = [weekResHtml()];
@@ -1541,10 +1529,10 @@ function lineupLine(){
 }
 // 準備の表示は次の本番に出る人だけで見る。編成や譜読み、保存内容は変えない。
 function stagePreparation(){
-  if(S.phase!=='week'||S.pending||S.chooseFinal||!PIECES[S.pieceId])return null;
+  if(S.phase!=='week'||S.pending||!PIECES[S.pieceId])return null;
   const soon=stageIn(S,3);if(!soon)return null;
   const contest=soon.ev.kind==='contest',members=seated(S).filter(m=>!contest||!m.out);
-  const songs=[...(contest&&setActive(S)&&PIECES[S.setPiece]?[{id:S.setPiece,label:'課題'}]:[]),{id:S.pieceId,label:'自由'}]
+  const songs=[...((contest||soon.ev.final)&&setActive(S)&&PIECES[S.setPiece]?[{id:S.setPiece,label:'課題'}]:[]),{id:S.pieceId,label:'自由'}]
     .map(p=>({...p,value:members.length?members.reduce((sum,m)=>sum+readMean(m,p.id),0)/members.length:0}));
   return {...soon,contest,members,songs,tired:members.filter(m=>(m.sta??S.stamina??100)<30),fatigue:fatigueOf(S),onDay:soon.w===0};
 }
@@ -2414,7 +2402,7 @@ function listenPiece(pid,kind){
   const label=kind==='model'?`お手本：${PIECES[pid].title}（全員がうまい部）`:`いまの部で：${PIECES[pid].title}${readAvg(S,pid)<5?'（譜読み前）':''}`;
   playPerf(perf,label,done,{},done);if(!pieceListening())done();renderSelectors();renderPieceListening();
 }
-// 曲のカード（選曲・課題曲・定期演奏会の曲）：短い曲名・作曲者・問われる力と、聴く・決めるボタン。曲の説明は「どんな曲？」で開く
+// 曲のカード（選曲・課題曲）：短い曲名・作曲者・問われる力と、聴く・決めるボタン。曲の説明は「どんな曲？」で開く
 function difficultyBadge(pid){
   const n = pieceDifficulty(pid);
   return `<button class="piece-difficulty" type="button" data-difficulty="${n}" aria-label="${esc(PIECES[pid].title)}の難しさ ${n}/5"${tipAttr('曲の難しさ','星が多い曲ほど、覚えるまでに練習時間がかかる。曲の練習も合奏も、譜読みがゆっくり進む。うまい部員や「譜読みが速い」スキルを持つ部員は、早く覚えられる。すでに覚えた分はそのまま残る。')}><span>難しさ</span><span class="difficulty-stars" aria-hidden="true">${Array.from({length:5},(_,i)=>`<span class="difficulty-star${i<n?' on':''}">${uiIcon('star')}</span>`).join('')}</span></button>`;
@@ -2910,8 +2898,6 @@ function bind(){
     else if(act === 'tunegame') openTuneGame();
     else if(act === 'calm'){ haptic('tap'); commit(calmMember(S, b.dataset.mid)); renderWeek(); }
     else if(act === 'huddle'){ haptic('tap'); commit(huddle(S)); renderWeek(); }
-    else if(act === 'choosefinal'){ stopPlay(); commit(chooseFinalPiece(S, b.dataset.pid)); U.piece = null; renderAll(); refreshNow(); }
-    else if(act === 'choosefinalextra'){ stopPlay(); commit(chooseFinalExtra(S, b.dataset.pid || null)); U.piece = null; renderAll(); refreshNow(); }
     else if(act === 'test'){ commit(practiceWeek(S, 'test')); renderAll(); refreshNow(); }
     else if(act === 'practice'){ if(busy()) return; haptic('tap'); const b0 = weekSnap(S); commit(practiceWeek(S)); U.weekRes = {key: `${S.year}:${S.week}`, b: b0, n: 1}; renderAll(); refreshNow(); }
     else if(act === 'practicemany'){
@@ -2922,7 +2908,7 @@ function bind(){
       do { commit(practiceWeek(S)); n++; } while(n < 12 && quietWeek(S));
       U.weekRes = {key: `${S.year}:${S.week}`, b: b0, n};
       const ev = eventAt(S, S.week);
-      const why = episodeView(S) ? '部員のできごとが起きた' : outingView(S) ? `行事のおさそいが来た（${outingView(S).o.title}）` : recruitsDue(S) ? '新しい部員が来た' : S.chooseFinal ? '定期演奏会の曲を決める' : ev && ev.kind !== 'mod' ? ev.title : '';
+      const why = episodeView(S) ? '部員のできごとが起きた' : outingView(S) ? `行事のおさそいが来た（${outingView(S).o.title}）` : recruitsDue(S) ? '新しい部員が来た' : ev && ev.kind !== 'mod' ? ev.title : '';
       renderAll(); refreshNow(); setTab('week'); scrollTo(0, 0);
       toast(`${n}週すすめた${why ? `。${why}` : ''}`, 3500);
     }
