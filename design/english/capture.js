@@ -27,7 +27,6 @@
     if(ev?.kind==='audition'&&state.audition&&!state.audition.decided){state=setLineup(state,recommendLineup(state));continue;}
     if(ev?.kind==='concert'||ev?.kind==='contest'){state=beginStage(state);continue;}
     if(ev?.kind==='forced'){state=practiceWeek(state,'test');continue;}
-    if(state.chooseFinal){state=chooseFinalPiece(state,state.pieceId);continue;}
     if(state.episode){state=resolveEpisode(state,episodeView(state).choices[0].k);continue;}
     if(state.consult){state=resolveConsult(state,consultView(state).choices[0].k);continue;}
     if(state.outing){state=resolveOuting(state,seated(state).slice(0,outingView(state).n).map(m=>m.id));continue;}

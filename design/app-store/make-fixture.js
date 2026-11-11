@@ -21,7 +21,6 @@ const output = vm.runInContext(`(()=>{
   if(ev?.kind==='audition'&&s.audition&&!s.audition.decided){s=setLineup(s,recommendLineup(s));continue;}
   if(ev?.kind==='concert'||ev?.kind==='contest'){s=beginStage(s);continue;}
   if(ev?.kind==='forced'){s=practiceWeek(s,'test');continue;}
-  if(s.chooseFinal){s=chooseFinalPiece(s,s.pieceId);continue;}
   if(s.episode){s=resolveEpisode(s,episodeView(s).choices[0].k);continue;}
   if(s.consult){s=resolveConsult(s,consultView(s).choices[0].k);continue;}
   if(s.outing){const v=outingView(s);s=resolveOuting(s,seated(s).slice(0,v.n).map(m=>m.id));continue;}

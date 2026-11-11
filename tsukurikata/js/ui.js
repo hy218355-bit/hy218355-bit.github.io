@@ -573,7 +573,7 @@ function seasonEnd(){
   return PREF_WEEK;
 }
 function renderHeader(){
-  $('#school').textContent = `県立みなと高校 吹奏楽部　${S.year}年度`;
+  $('#school').textContent = `${schoolName(S)} 吹奏楽部　${S.year}年度`;
   $('.lede').hidden = !(foundingYear(S) && S.phase === 'choose');
   const ol = $('#cal');
   ol.innerHTML = '';
@@ -615,7 +615,7 @@ function renderPiece(){
   const two = !recorded && !model && setActive(S) && S.phase === 'week';
   $('#pieceSwitch').hidden = !two;
   if(two) $('#pieceSwitch').innerHTML = [[S.pieceId, '自由曲'], [S.setPiece, '課題曲']].map(([id, nm]) => `<button type="button" data-pswitch="${id}" aria-pressed="${pid === id}">${nm}：${esc(PIECES[id].title)}</button>`).join('');
-  $('#pieceEyebrow').textContent = model ? 'お手本' : ensemble ? 'アンサンブルの試聴' : recorded ? '録音' : comparison?.kind==='preview' ? 'いまの部' : two && pid === S.setPiece ? '課題曲' : S.phase === 'choose' || S.phase === 'chooseSet' || pid !== S.pieceId ? '試しに聴く曲' : S.finalWeek ? '定期演奏会の曲' : '自由曲';
+  $('#pieceEyebrow').textContent = model ? 'お手本' : ensemble ? 'アンサンブルの試聴' : recorded ? '録音' : comparison?.kind==='preview' ? 'いまの部' : two && pid === S.setPiece ? '課題曲' : S.phase === 'choose' || S.phase === 'chooseSet' || pid !== S.pieceId ? '試しに聴く曲' : S.finalWeek && !two ? '定期演奏会の曲' : '自由曲';
   $('#pieceDifficulty').innerHTML = difficultyBadge(pid);
   $('#piece').textContent = pc.title;
   $('#piece').setAttribute('data-tip',pc.full);$('#piece').setAttribute('data-tipname','曲名');$('#piece').setAttribute('role','button');$('#piece').tabIndex=0;
@@ -808,11 +808,11 @@ function renderStats(){
     + (setActive(S) ? row('課題曲の譜読み', readAvg(S, S.setPiece), d.setRead) : '');
   const vital = (nm, v) => {
     const c = v >= 60 ? 'good' : v >= 30 ? 'warn' : 'bad';
-    return `<div class="vital"${tipAttr(nm)}><span class="row"><span>${nm}</span><b>${Math.round(v)}</b></span><span class="track"><span class="fill ${c}" style="width:${clamp(v, 0, 100)}%"></span></span></div>`;
+    return `<div class="vital"${tipAttr(nm)}><span class="row"><span>${nm}</span></span><span class="track"><span class="fill ${c}" style="width:${clamp(v, 0, 100)}%"></span></span></div>`;
   };
   const nx = nextRepStep(S);
   $('#vitals').innerHTML = vital('体力', S.stamina) + vital('やる気', S.morale) + vital('会場慣れ', S.hallExp)
-    + `<div class="vital rep"${tipAttr('評判')}><span class="row"><span>評判</span><b>${Math.round(S.rep ?? 0)}</b></span><span class="track"><span class="fill" style="width:${clamp(S.rep ?? 0, 0, 100)}%"></span></span><small>${nx ? `${nx}をこえると、入部したい生徒が来る` : '県内に知られた部'}</small></div>`
+    + `<div class="vital rep"${tipAttr('評判')}><span class="row"><span>評判</span></span><span class="track"><span class="fill" style="width:${clamp(S.rep ?? 0, 0, 100)}%"></span>${nx ? `<i class="tick" style="left:${nx}%"></i>` : ''}</span><small>${nx ? '印をこえると、入部したい生徒が来る' : '県内に知られた部'}</small></div>`
     + coachHtml()
     + trendSvg();
 }
@@ -821,10 +821,8 @@ function renderDiag(){
   U.diagPerf=U.perfNow;U.diagAt=`${S.recruitSeed||0}:${S.year}:${S.week}:${playPiece()}`;
   $('#diagVenue').textContent = `${VENUE[U.venue].name}・${PIECES[playPiece()].title}`;
   if(!a){ $('#diag').innerHTML = ''; renderDiagPractice(); return; }
-  $('#diag').innerHTML = Object.keys(DIM_LABEL).map(k => {
-    const v = a.score[k], c = v >= 70 ? 'good' : v >= 45 ? 'warn' : 'bad';
-    return statRow(DIM_LABEL[k], v, k === 'tone' && a.cracks ? `音の裏返り ${a.cracks}回` : '', '', c, DIAG_TIPS[k]);
-  }).join('');
+  // 診断も、部員の力と同じランクの色で（数字は出さない）
+  $('#diag').innerHTML = Object.keys(DIM_LABEL).map(k => rankRow(DIM_LABEL[k], a.score[k], false, DIAG_TIPS[k]) + (k === 'tone' && a.cracks ? `<p class="small diag-sub">音の裏返り ${a.cracks}回</p>` : '')).join('');
   const dims = Object.keys(DIM_LABEL);
   const weak = dims.reduce((x, y) => a.score[x] <= a.score[y] ? x : y);
   const strong = dims.reduce((x, y) => a.score[x] >= a.score[y] ? x : y);
@@ -960,7 +958,7 @@ function renderWeekBody(){
   }
   const stage = ev?.kind === 'contest' ? 'コンクール' : '本番';
   head.textContent = S.pending ? stage : U.lineup || (ev?.kind === 'audition' && S.audition?.y === S.year && !S.audition.decided) ? 'オーディション'
-    : ev?.kind === 'concert' || ev?.kind === 'contest' ? stage : ev?.kind === 'forced' ? ev.title : S.chooseFinal ? '定期演奏会の曲' : episodeView(S) ? 'できごと' : '今週の練習';
+    : ev?.kind === 'concert' || ev?.kind === 'contest' ? stage : ev?.kind === 'forced' ? ev.title : episodeView(S) ? 'できごと' : '今週の練習';
   if(S.pending) return renderStageResult(w, ev);
   // オーディション：その週に入ったら、メンバーを決めるまで先へ進めない（コンクールの前に見直すこともできる）
   if(U.lineup || (ev?.kind === 'audition' && S.audition?.y === S.year && !S.audition.decided)) return renderAudition(w, ev);
@@ -986,11 +984,6 @@ function renderWeekBody(){
     w.innerHTML = `<div class="event"><span class="tag">${ev.title}</span><span>${ev.text}</span></div><div class="menu"><button class="mbtn wide" type="button" data-act="test"><b>テスト勉強に集中する</b><span>1週すすむ・体力が回復</span></button></div>`;
     return;
   }
-  if(S.chooseFinal){
-    w.innerHTML = `<div class="event"><span class="tag">定期演奏会の曲</span><span>${hasSeniors(S) ? '3年生の最後の本番、' : ''}${wkLabel(S.finalWeek)}の定期演奏会で演奏する曲を決めよう。コンクールの曲をもう一度でも、新しい曲に挑戦してもいい（新しい曲は、譜読みが低いところから）。</span></div>`
-      + PIECE_IDS.map(id => pieceCard(id, {tag: id === S.contestPiece ? 'コンクールで演奏した曲' : '', note: `譜読み ${rankBadge(readAvg(S, id))}`, act: 'choosefinal', label: '決める'})).join('');
-    return;
-  }
   const parts = [weekResHtml()];
   if(ev) parts.push(`<div class="event"><span class="tag">${ev.title}</span><span>${ev.text}</span></div>`);
   // 部員のできごと：対応を選ぶまで、今週の練習は決められない
@@ -1004,14 +997,14 @@ function renderWeekBody(){
     return;
   }
   // 決めたあとの様子と、何が変わったか
-  const effHtml = x => (x.effects || x.gains || []).map(g => `<span class="gain">${esc(g)}</span>`).join('');
-  if(S.lastEpisode) parts.push(`<p class="epres"><b>${esc(S.lastEpisode.choice)}</b>${esc(S.lastEpisode.result)}${effHtml(S.lastEpisode)}</p>`);
+  const effHtml = x => x.fx ? '' : (x.effects || x.gains || []).map(g => `<span class="gain">${esc(g)}</span>`).join('');
+  if(S.lastEpisode) parts.push(`<p class="epres"><b>${esc(S.lastEpisode.choice)}</b>${esc(S.lastEpisode.result)}${effHtml(S.lastEpisode)}</p>${changeCard(S.lastEpisode.fx)}`);
   const cv = consultView(S);
   if(cv) parts.push(`<div class="episode consult"><div class="head">${memberFace(cv.m,56)}<div class="consult-person"><span class="tag">相談</span><b>${esc(cv.m.name)}</b><span class="who">${cv.m.seat?instrumentIcon(SEAT[cv.m.seat].inst):''}${cv.m.grade}年・${esc(instOf(cv.m))}${skillChips(cv.m)}</span></div><button class="help-button" type="button" aria-label="相談"${tipAttr('相談',`答え方で、${kun(cv.m)}の育ち方が変わる。答えずに練習を進めると、この相談は流れる。`)}>?</button></div><p class="txt">${esc(cv.text)}</p>
     <div class="choices">${cv.choices.map(c => `<button class="mbtn" type="button" data-cs="${c.k}"><b>${esc(c.label)}</b>${uiIcon('chevron')}</button>`).join('')}</div></div>`);
   if(S.lastConsult){
     const speakers=S.members.filter(m=>m.name===S.lastConsult.who||m.originalName===S.lastConsult.who),speaker=speakers.length===1?speakers[0]:null;
-    parts.push(`<div class="consult-result">${speaker?memberFace(speaker,36):''}<p class="epres"><b>${esc(S.lastConsult.choice)}</b>${esc(S.lastConsult.result)}${effHtml(S.lastConsult)}</p></div>`);
+    parts.push(`<div class="consult-result">${speaker?memberFace(speaker,36):''}<p class="epres"><b>${esc(S.lastConsult.choice)}</b>${esc(S.lastConsult.result)}${effHtml(S.lastConsult)}</p></div>${changeCard(S.lastConsult.fx)}`);
   }
   // 行事の誘い：連れて行く部員を選ぶ（★は、行くと特に伸びる子）
   const ov = outingView(S);
@@ -1025,18 +1018,20 @@ function renderWeekBody(){
       .map(([sc, l]) => `<div class="out-section"><b class="oplab">${instrumentIcon(SEATS.find(s=>s.sec===sc.id).inst)}${sc.name}</b><div class="out-grid">${l.map(chip).join('')}</div></div>`).join('');
     const fitMs = seated(S).filter(m => ov.fit.has(m.id)), rest = seated(S).filter(m => !ov.fit.has(m.id));
     const k = U.outPick.size;
-    parts.push(`<div class="episode outing" data-selected="${k>0}"><div class="head"><span class="tag">行事</span><span class="who">${esc(ov.o.title)}</span><button class="help-button" type="button" aria-label="行事の見方"${tipAttr('行事',`★は、行くと特に伸びる部員。${ov.o.fitText.replace(/。+$/,'')}。選ばずに練習を進めると、この話は流れる。`)}>?</button></div><p class="txt">${esc(ov.o.text)}</p>
+    parts.push(`<div class="episode outing" data-selected="${k>0}"><div class="head"><span class="tag">行事</span><span class="who">${esc(ov.o.title)}</span><button class="help-button" type="button" aria-label="行事の見方"${tipAttr('行事',`★は、行くと特に伸びる部員。${ov.o.fitText.replace(/。+$/,'')}。選ばずに練習を進めると、この話は流れる。`)}>?</button></div><p class="txt">${esc(outingText(ov.o, S))}</p>
       ${fitMs.length?`<span class="out-legend">${uiIcon('star')}特に伸びる</span>`:''}
       ${bySec(fitMs)}${rest.length ? `<details class="opmore" data-outmore${U.outMore ? ' open' : ''}><summary>${fitMs.length ? 'ほかの部員から選ぶ' : '部員から選ぶ'}（${rest.length}人）</summary>${bySec(rest)}</details>` : ''}
       <div class="outing-actions"><div class="out-selection"><span class="out-selected-faces" aria-hidden="true"></span><b id="outingCount" role="status" aria-live="polite"></b></div><div class="out-action-buttons"><button class="btn primary" type="button" data-act="outing" disabled>部員を選ぶ</button><button class="btn quiet" type="button" data-out-cancel hidden>やめる</button></div></div></div>`);
   }
-  if(S.lastOuting){const people=outingResultPeople(),last=S.lastOuting,gains=effHtml(last);parts.push(`<div class="outing-result">${people.length?`<div class="out-result-faces">${people.map(m=>`<span data-out-result="${esc(m.id)}" title="${esc(m.name)}">${memberFace(m,36)}</span>`).join('')}</div>`:''}<p class="epres"><b tabindex="-1" data-out-result-title>${esc(last.title)}${last.who&&!String(last.result||'').includes(last.who)?`（${esc(last.who)}）`:''}</b>${esc(last.result)}</p>${gains?`<details class="outing-gains"${U.outGains?.key===outingResultKey()&&U.outGains.open?' open':''}><summary>変わったこと</summary><div>${gains}</div></details>`:''}</div>`);}
+  if(S.lastOuting){const people=outingResultPeople(),last=S.lastOuting,gains=effHtml(last);parts.push(`<div class="outing-result">${people.length?`<div class="out-result-faces">${people.map(m=>`<span data-out-result="${esc(m.id)}" title="${esc(m.name)}">${memberFace(m,36)}</span>`).join('')}</div>`:''}<p class="epres"><b tabindex="-1" data-out-result-title>${esc(last.title)}${last.who&&!String(last.result||'').includes(last.who)?`（${esc(last.who)}）`:''}</b>${esc(last.result)}</p>${changeCard(last.fx)}${gains?`<details class="outing-gains"${U.outGains?.key===outingResultKey()&&U.outGains.open?' open':''}><summary>変わったこと</summary><div>${gains}</div></details>`:''}</div>`);}
   parts.push(planHtml(ev));
   if(!tuneDone(S)) parts.push(`<div class="tgrow"><button class="btn small" type="button" data-act="tunegame">♪ 耳でチューニング</button><span class="small">週に1回。チューナーの音と部員の音を重ねて、うなりが消えるところまで高さを合わせる。合わせた部員の音程が上がる</span></div>`);
   w.innerHTML = parts.join('');
+  animateChangeCards(w);
   updateOutingSelection();
   w.querySelector('.outing-gains')?.addEventListener('toggle',e=>{if(e.target.isConnected)U.outGains={key:outingResultKey(),open:e.target.open};});
   w.querySelector('[data-outmore]')?.addEventListener('toggle', e => { if(e.target.isConnected)U.outMore = e.target.open; });
+  w.querySelector('details.plan-body')?.addEventListener('toggle', e => { if(e.target.isConnected) U.planOpen = {key: `${S.recruitSeed||0}:${S.year}:${S.week}`, open: e.target.open}; });
   w.querySelectorAll('details.psecd[data-sec]').forEach(d => d.addEventListener('toggle', () => {
     if(!d.isConnected)return;
     (U.openSecs ||= new Set())[d.open?'add':'delete'](d.dataset.sec);
@@ -1143,11 +1138,11 @@ function fxMoments(){
   }
   if(S.dreamUp?.length){
     const ups = S.dreamUp; delete S.dreamUp; save(S);
-    // 同じ夢は1枚にまとめる。1人だけなら、次の夢も見せる
-    const by = new Map();
-    for(const u of ups){ const m = memberById(u.mid ?? u); if(m && u.t) by.set(u.t, [...(by.get(u.t) || []), {name: m.name, next: u.next}]); }
-    for(const [t, xs] of by) fxShow({kind: 'cut', sound: 'skill', ms: 3000, html: fxCutHtml('夢がかなった', `「${t}」`,
-      xs.slice(0, 3).map(x => x.name).join('・') + (xs.length > 3 ? ` ほか${xs.length - 3}人` : ''), xs.length === 1 && xs[0].next ? `次の夢：${xs[0].next}` : '')});
+    // 同じ週にかなった夢は1枚にまとめる（何枚も続くと画面を長くふさぐので）。1人だけなら、次の夢も見せる
+    const xs = ups.map(u => ({m: memberById(u.mid ?? u), t: u.t, next: u.next})).filter(x => x.m && x.t);
+    if(xs.length === 1) fxShow({kind: 'cut', sound: 'skill', ms: 3000, html: fxCutHtml('夢がかなった', `「${xs[0].t}」`, xs[0].m.name, xs[0].next ? `次の夢：${xs[0].next}` : '')});
+    else if(xs.length) fxShow({kind: 'cut', sound: 'skill', ms: 3200, html: fxCutHtml('夢がかなった', `${xs.length}人の夢が、かなった`,
+      xs.slice(0, 4).map(x => x.m.name).join('・') + (xs.length > 4 ? ` ほか${xs.length - 4}人` : ''), [...new Set(xs.map(x => `「${x.t}」`))].slice(0, 3).join(' '))});
   }
   if(S.loveUp?.length){
     const ups = S.loveUp; delete S.loveUp; save(S);
@@ -1175,6 +1170,43 @@ function weekResAnimate(w){
     w.querySelectorAll('.weekres .fill').forEach(f => { f.style.width = f.dataset.to + '%'; });
     fxCountUps(w);
   }));
+}
+// できごと・相談・行事で変わったところ。上は緑、下は赤の印で見せ、数字は出さない（力と譜読みはランク）
+const CHANGE_RANKED = new Set([...STAT_KEYS, 'read']);
+const changeMark = up => `<i class="chg-mark ${up ? 'up' : 'down'}" aria-hidden="true"></i><span class="sr-only">${up ? '上がった' : '下がった'}</span>`;
+function changeItem(x){
+  if(x.k === 'skill' || x.k === 'trait') return `<span class="chg new">${uiIcon('star')}<span>${esc(x.l)}</span></span>`;
+  const up = x.b > x.a, rank = CHANGE_RANKED.has(x.k), moved = rank && rankOf(x.a) !== rankOf(x.b);
+  const label = x.k === 'bent' ? `${x.l}の伸びやすさ` : x.l;
+  return `<span class="chg ${up ? 'up' : 'down'}"><span>${esc(label)}</span>${moved ? `${rankBadge(x.a)}<i class="chg-to" aria-hidden="true"></i>${rankBadge(x.b)}` : rank ? rankBadge(x.b) : ''}${changeMark(up)}</span>`;
+}
+// 部全体の値は、前と後の差を棒の色で見せる
+function changeBar(x){
+  const up = x.b > x.a, lo = clamp(Math.min(x.a, x.b), 0, 100), hi = clamp(Math.max(x.a, x.b), 0, 100), gap = Math.max(hi - lo, 4), left = Math.min(lo, 100 - gap);
+  return `<div class="chg-row"><span class="nm">${esc(x.l)}</span><span class="chg-bar"><i class="base" style="width:${left}%"></i><i class="gap ${up ? 'up' : 'down'}" style="left:${left}%;width:${gap}%"></i></span>${changeMark(up)}</div>`;
+}
+function changeCard(fx){
+  if(!fx || !fx.club.length && !fx.people.length) return '';
+  const person = p => { const m = S.members.find(x => x.id === p.id);
+    return `<div class="chg-person">${m ? memberFace(m, 36) : ''}<div><b>${esc(p.name)}</b><div class="chg-items">${p.items.map(changeItem).join('')}</div></div></div>`; };
+  return `<section class="chg-card" data-change="${esc(JSON.stringify([fx.club.length, fx.people.map(p => p.id), S.year, S.week]))}"><b class="chg-title">変わったこと</b>
+    ${fx.club.map(changeBar).join('')}${fx.people.map(person).join('')}${fx.more ? `<small>ほか${fx.more}人も</small>` : ''}</section>`;
+}
+// 選んだ直後の1回だけ動かす。描き直しのたびには動かさず、演出の設定に合わせる
+function animateChangeCards(root){
+  const moving = !fxCalm() && U.fxMode === 'full';
+  for(const el of root.querySelectorAll('.chg-card')){
+    const key = el.dataset.change;
+    if(U.changeSeen?.has(key)) continue;
+    (U.changeSeen ||= new Set()).add(key);
+    if(moving) el.classList.add('fresh');
+  }
+}
+function revealChange(){
+  const el = [...document.querySelectorAll('#week .chg-card')].pop();
+  if(!el) return;
+  haptic('success');
+  el.scrollIntoView({block: 'nearest', behavior: !fxCalm() && U.fxMode === 'full' ? 'smooth' : 'auto'});
 }
 function weekResHtml(){
   const r = U.weekRes;
@@ -1229,14 +1261,14 @@ function gradSlide(m){
   for(const x of all.slice().reverse()) if(pick.length < 4 && !pick.includes(x)) pick.push(x);
   const mem = pick.slice(0, 4).sort((a, b) => a.y - b.y || a.w - b.w);
   // 部にいた年数と、思い出のころの学年（「3年生の7月」）
-  const joined = m.joined ?? S.year, years = S.year - joined + 1, when = x => `${(m.joinGrade ?? 1) + (x.y - joined)}年生の${wkMonth(x.w)}月`;
+  const joined = m.joined ?? S.year, years = S.year - joined + 1, when = x => `${(m.joinGrade ?? 1) + (x.y - joined)}年生の${monthOfW(x.w)}月`;
   const sk = skillsOf(m).map(x => x.name + skillMark(x.lv)).join('・');
   return `<div class="gr-person">${memberFace(m,104)}<div><span class="gr-tag">${years}年間</span><b class="gr-name">${esc(m.name)}</b><small class="gr-sub">${m.seat?instrumentIcon(SEAT[m.seat].inst):''}${esc(inst)}${m.title ? '・' + m.title : ''}</small></div></div>
     ${f?memberGrowth(m):`<div class="stats">${STAT_KEYS.map(k=>rankRow(STAT_LABEL[k],m.stats[k])).join('')}</div>`}
     <p class="gr-bye">${farewellLine(m)}</p>
     ${mem.length ? `<ul class="gr-mem">${mem.map(x => `<li><time>${when(x)}</time>${esc(x.t)}</li>`).join('')}</ul>` : ''}
     <details class="gr-record"><summary>部活の記録</summary>
-    ${joinedHere ? `<p class="gr-line">${f.y}年${wkMonth(f.w)}月、${(m.joinGrade ?? 1) > 1 ? `${m.joinGrade}年生の途中で` : '1年生で'}入部。${m.exp ? '中学から吹いていた。' : '楽器ははじめてだった。'}</p>` : ''}
+    ${joinedHere ? `<p class="gr-line">${f.y}年${monthOfW(f.w)}月、${(m.joinGrade ?? 1) > 1 ? `${m.joinGrade}年生の途中で` : '1年生で'}入部。${m.exp ? '中学から吹いていた。' : '楽器ははじめてだった。'}</p>` : ''}
     <p class="gr-res">コンクール：${gradYears(m)}</p>
     ${sk ? `<p class="gr-res">スキル：${sk}</p>` : ''}
     ${m.dreams?.length ? `<p class="gr-res">かなえた夢：${m.dreams.map(x => esc(x.t)).join('・')}<b class="gr-done">${m.dreams.length}つ</b></p>` : ''}
@@ -1535,10 +1567,10 @@ function lineupLine(){
 }
 // 準備の表示は次の本番に出る人だけで見る。編成や譜読み、保存内容は変えない。
 function stagePreparation(){
-  if(S.phase!=='week'||S.pending||S.chooseFinal||!PIECES[S.pieceId])return null;
+  if(S.phase!=='week'||S.pending||!PIECES[S.pieceId])return null;
   const soon=stageIn(S,3);if(!soon)return null;
   const contest=soon.ev.kind==='contest',members=seated(S).filter(m=>!contest||!m.out);
-  const songs=[...(contest&&setActive(S)&&PIECES[S.setPiece]?[{id:S.setPiece,label:'課題'}]:[]),{id:S.pieceId,label:'自由'}]
+  const songs=[...((contest||soon.ev.final)&&setActive(S)&&PIECES[S.setPiece]?[{id:S.setPiece,label:'課題'}]:[]),{id:S.pieceId,label:'自由'}]
     .map(p=>({...p,value:members.length?members.reduce((sum,m)=>sum+readMean(m,p.id),0)/members.length:0}));
   return {...soon,contest,members,songs,tired:members.filter(m=>(m.sta??S.stamina??100)<30),fatigue:fatigueOf(S),onDay:soon.w===0};
 }
@@ -1820,10 +1852,14 @@ function planHtml(ev){
   }).join('');
   const sum = MENU.filter(m => count[m.id]).map(m => `${m.name} ${count[m.id]}人`).join('・');
   const tutti = (count.tutti || 0) + (count.hall || 0);
+  // 練習の指示はたたんでおく（毎週の画面を短く）。はじめの年・小さな部・疲れた子がいる週・一覧を開いているときは開いておく。開け閉めはその週のあいだ覚える
+  const weekKey = `${stateKey}:${S.week}`;
+  const planOpen = U.planOpen?.key === weekKey ? U.planOpen.open : (foundingYear(S) && S.week < 8) || ms.length <= 8 || tired.length > 0 || !!U.pick;
   return `<div class="plan">
     ${foundingYear(S) && S.week < 4 ? '<p class="small">「おまかせ」のままの部員は、部の方針で自分の練習を決める。指示したい部員だけ、今週の練習を選ぼう。合奏は出た人が多いほど、部のまとまりが伸びる。</p>' : ''}
     ${S.pieceId && !setActive(S) ? `<p class="plan-piece">練習している曲：<b>${esc(PIECES[S.pieceId].title)}</b><small>譜読み</small>${rankBadge(readAvg(S, S.pieceId))}</p>` : ''}
     ${preparationHtml(prep)}
+    <details class="plan-body"${planOpen ? ' open' : ''}><summary><b>練習の指示</b><span class="what">${POLICY_BY[pol].name}・${sum}${tutti === 1 ? '（合奏は2人以上いないとできない）' : ''}</span></summary>
     <div class="focus"><span>部の方針</span><div class="chips">${POLICIES.map(p => `<button class="chip" type="button" data-polall="${p.id}" aria-pressed="${pol === p.id}">${practiceIcon(p.id==='basics'?'tune':p.id)}${p.name}</button>`).join('')}</div>
     <span class="small">${POLICY_BY[pol].desc}</span></div>
     ${setActive(S) ? `<div class="focus"><span>曲の練習の配分（自由曲 ${esc(PIECES[S.pieceId].title)}・課題曲 ${esc(PIECES[S.setPiece].title)}）</span><div class="chips">${Object.keys(SPLIT).map(k => `<button class="chip" type="button" data-split="${k}" aria-pressed="${(S.split || 'auto') === k}">${SPLIT_NAME[k]}</button>`).join('')}</div>
@@ -1831,7 +1867,7 @@ function planHtml(ev){
     ${tired.length ? `<div class="plan-care"><div class="care-head"><b>${practiceIcon('rest')}疲れ ${tired.length}人</b><button class="help-button" type="button" aria-label="疲れている部員について"${tipAttr('体力','体力が30を切っている部員。休ませないと、練習の効果が半分になる。顔を押すと、その人の練習を選べる。')}>?</button></div><div class="care-people" role="group" aria-label="疲れている部員">${tired.map(m=>`<button type="button" data-practice-member="${esc(m.id)}" data-practice-source="care" aria-label="${esc(m.name)}の今週の練習を見る${planFor(S,m)==='rest'?'（休む予定）':''}">${memberFace(m,32)}<b>${esc(m.name)}</b>${planFor(S,m)==='rest'?practiceIcon('rest'):''}</button>`).join('')}</div></div>` : ''}
     <div class="psecs"><div class="rkhead"${tipAttr('ランク')}><span></span><span>体力</span><span class="rks">${planCols().map(([, nm]) => `<i>${nm}</i>`).join('')}</span></div>${rows}</div>
     ${S.pieceId && !S.finalWeek && S.week >= 8 && nextContest(S).w > S.week && !prep?.contest ? lineupLine() : ''}
-    <p class="small plan-sum">今週の予定：${sum}${tutti === 1 ? '（合奏は2人以上いないとできない）' : ''}</p>
+    </details>
     <div class="transport"><button class="btn primary" type="button" data-act="practice">この内容で1週間すすめる</button><button class="btn" type="button" data-act="practicemany">次の予定まで進める</button></div>
   </div>`;
 }
@@ -1878,6 +1914,8 @@ const conductNote = p => {
   const g = p.conducted.gain;
   return `・あなたの指揮 ${pc ? beatName(pc) : '♩'}=${p.conducted.bpm}、安定度${p.conducted.stab}%${g != null ? `（おまかせより${g >= 0 ? '+' : '−'}${Math.abs(g).toFixed(1)}点）` : ''}`;
 };
+// 2曲の本番の呼び方：コンクールは課題曲・自由曲、定期演奏会は1曲目・2曲目
+const partLabel = (ev, first) => ev?.kind === 'contest' ? (first ? '課題曲' : '自由曲') : (first ? '1曲目' : '2曲目');
 function renderStageResult(w, ev){
   const p = S.pending;
   if(!p.revealed){
@@ -1897,7 +1935,7 @@ function renderStageResult(w, ev){
   w.innerHTML = `<div class="result" style="--award:var(--${j.award})">
     <div class="award"><span class="stamp">${nm}</span><div><b>${headTxt}</b><p class="small">${L.name}${p.division ? `（${p.division}部門）` : ''}${p.parts ? `・課題曲 ${p.parts.set}点・自由曲 ${p.parts.free}点` : ''}・審査員平均 ${j.avg.toFixed(1)}点・緊張 −${p.nerves}${conductNote(p)}</p>${mentalNote(p)}</div></div>
     <ol class="judges">${j.judges.map(x => `<li><span class="grade">${x.grade}</span><p class="cmt"><small>${esc(x.name)}・${x.score}点</small>${esc(x.comment)}</p></li>`).join('')}</ol>
-    <div class="transport">${p.setRecId ? `<button class="btn small" type="button" data-act="playrec" data-id="${p.setRecId}">▶ 課題曲</button>` : ''}<button class="btn small" type="button" data-act="playrec" data-id="${p.recId}">▶ ${p.setRecId ? '自由曲' : '本番の録音'}</button><button class="btn small" type="button" data-act="saverec" data-id="${p.recId}">⤓ 保存</button><button class="btn primary" type="button" data-act="next">${j.rep ? '次の大会に向けて練習を続ける' : 'シーズンを終える'}</button></div></div>`;
+    <div class="transport">${p.setRecId ? `<button class="btn small" type="button" data-act="playrec" data-id="${p.setRecId}">▶ ${partLabel(ev, true)}</button>` : ''}<button class="btn small" type="button" data-act="playrec" data-id="${p.recId}">▶ ${p.setRecId ? partLabel(ev, false) : '本番の録音'}</button><button class="btn small" type="button" data-act="saverec" data-id="${p.recId}">⤓ 保存</button><button class="btn primary" type="button" data-act="next">${j.rep ? '次の大会に向けて練習を続ける' : 'シーズンを終える'}</button></div></div>`;
 }
 // 部の歴史：年度ごとの曲・結果・引退した部員と、残してある録音
 const AWARD_NM = {gold: '金賞', silver: '銀賞', bronze: '銅賞'};
@@ -1964,14 +2002,16 @@ function renderAch(){
 function renderHistory(){
   renderAch(); renderPrefs();
   const years = (S.history || []).slice().reverse();
-  $('#history').hidden = !years.length;
+  $('#history').hidden = !years.length && !(S.career || []).length;
+  // 経歴：異動する前の学校（学校名と年度）
+  const careerLine = (S.career || []).length ? `<p class="hist-career">経歴：${S.career.map(c => `${esc(c.school)}（${c.from}〜${c.from + c.years - 1}年度）`).join(' → ')} → ${esc(schoolName(S))}（${S.startYear ?? S.year}年度〜）</p>` : '';
   const recBtns = y => S.recs.filter(r => r.year === y && r.keep).map(r => `<button class="btn small" type="button" data-act="playrec" data-id="${r.id}">▶ ${esc(r.label.replace(/^\d+年?\s*/, ''))}</button>`).join('');
   // これまでの最高：いちばん先まで進んだ大会と、そのときの賞・点（同じ大会なら点の高いほう）
   const all = [...(S.history || []).flatMap(h => (h.results || []).map(r => ({...r, year: h.year}))), ...(S.season || []).map(r => ({...r, year: S.year}))];
   const rank = r => ['pref', 'block', 'national'].indexOf(r.level) * 1000 + ({gold: 300, silver: 200, bronze: 100}[r.award] || 0) + (r.avg || 0);
   const best = all.slice().sort((a, b) => rank(b) - rank(a))[0];
   const bestLine = best ? `<p class="hist-best">これまでの最高：${best.year}年度 ${LEVELS[best.level].name}${AWARD_NM[best.award]}${best.rep ? '（代表）' : ''}・審査員平均 ${(+best.avg).toFixed(1)}点</p>` : '';
-  $('#hist').innerHTML = bestLine + (years.length ? years.map(h => {
+  $('#hist').innerHTML = careerLine + bestLine + (years.length ? years.map(h => {
     const best = h.results[h.results.length - 1];
     return `<details class="hyear"><summary><b>${h.year}</b><span class="pc">${esc(h.piece || '—')}</span><span class="aw ${best?.award || ''}">${best ? resultText([best]) : ''}</span></summary>
       <div class="body">
@@ -2007,13 +2047,15 @@ function renderLog(){
   root.innerHTML=[...groups].map(([key,entries],i)=>{
     const pick=entries.findIndex(e=>speaker(e)||/【相談】|の夢「|コンクール.*[金銀銅]賞/.test(e.text)),head=entries[pick<0?0:pick];
     const rest=entries.filter(e=>e!==head),open=U.journalOpen.has(key)?U.journalOpen.get(key):i===0;
-    return `<li class="log-week"><details data-logweek="${key}"${open?' open':''}><summary><time>${head.y!==S.year?head.y+' ':''}${wkShort(head.w)}</time><span class="log-item"><span class="log-mark" aria-hidden="true">${mark(head)}</span><span class="log-preview">${esc(head.text)}</span></span></summary>${rest.length?`<ul class="log-notes">${rest.map(e=>`<li><span class="log-mark" aria-hidden="true">${mark(e)}</span><span>${esc(e.text)}</span></li>`).join('')}</ul>`:''}</details></li>`;
+    return `<li class="log-week"><details data-logweek="${key}"${open?' open':''}><summary><time>${head.y!==S.year?head.y+' ':''}${head.w>=100?monthOfW(head.w)+'月':wkShort(head.w)}</time><span class="log-item"><span class="log-mark" aria-hidden="true">${mark(head)}</span><span class="log-preview">${esc(head.text)}</span></span></summary>${rest.length?`<ul class="log-notes">${rest.map(e=>`<li><span class="log-mark" aria-hidden="true">${mark(e)}</span><span>${esc(e.text)}</span></li>`).join('')}</ul>`:''}</details></li>`;
   }).join('');
 }
 
 /* ===== 部員カード・名簿 ===== */
 // 入部したとき（またはこの日誌をつけ始めたとき）からの伸びと、思い出
-const ymLabel = (y, w) => `${y}年${wkMonth(w)}月`;
+// 週の番号から月へ。冬は 100＋場面の番号（game.js の nowW）
+const monthOfW = w => w >= 100 ? WINTER_STEPS[w - 100]?.m ?? 3 : wkMonth(w);
+const ymLabel = (y, w) => `${y}年${monthOfW(w)}月`;
 // 入部したときと今の4つの力を同じ順で並べる。変わらない力も省かない。
 function growthText(m){
   if(!m.first) return '';
@@ -2039,7 +2081,7 @@ function placeCard(where){
 // スキル：小さな札（名前の横）と、部員カードの一覧（説明と育ち方）
 const skillChips = m => skillsOf(m).map(x => ` <span class="sk">${x.name}${skillMark(x.lv)}</span>`).join('');
 // 部員の夢（かなったら年月つき）
-const dreamWhen = x => `${x.y}年${x.w >= 100 ? WINTER_STEPS[x.w - 100]?.m ?? 3 : wkMonth(x.w)}月`;
+const dreamWhen = x => ymLabel(x.y, x.w);
 // 付き合っている相手（卒業した先輩なら、そう書く）
 const loveLine = m => m.partner ? `<p class="mc-love">付き合っている：${esc(m.partner.name)}${S.members.some(x => x.id === m.partner.id) ? '' : '（卒業した先輩）'}</p>` : '';
 const dreamLine = m => (m.dream || m.dreams?.length) ? `<p class="mc-dream">${m.dream ? `夢：${esc(dreamText(m))}` : '夢：ぜんぶかなえた！'}</p>
@@ -2398,7 +2440,7 @@ function listenPiece(pid,kind){
   const label=kind==='model'?`お手本：${PIECES[pid].title}（全員がうまい部）`:`いまの部で：${PIECES[pid].title}${readAvg(S,pid)<5?'（譜読み前）':''}`;
   playPerf(perf,label,done,{},done);if(!pieceListening())done();renderSelectors();renderPieceListening();
 }
-// 曲のカード（選曲・課題曲・定期演奏会の曲）：短い曲名・作曲者・問われる力と、聴く・決めるボタン。曲の説明は「どんな曲？」で開く
+// 曲のカード（選曲・課題曲）：短い曲名・作曲者・問われる力と、聴く・決めるボタン。曲の説明は「どんな曲？」で開く
 function difficultyBadge(pid){
   const n = pieceDifficulty(pid);
   return `<button class="piece-difficulty" type="button" data-difficulty="${n}" aria-label="${esc(PIECES[pid].title)}の難しさ ${n}/5"${tipAttr('曲の難しさ','星が多い曲ほど、覚えるまでに練習時間がかかる。曲の練習も合奏も、譜読みがゆっくり進む。うまい部員や「譜読みが速い」スキルを持つ部員は、早く覚えられる。すでに覚えた分はそのまま残る。')}><span>難しさ</span><span class="difficulty-stars" aria-hidden="true">${Array.from({length:5},(_,i)=>`<span class="difficulty-star${i<n?' on':''}">${uiIcon('star')}</span>`).join('')}</span></button>`;
@@ -2495,17 +2537,17 @@ function startStage(){
   renderAll();
   // 指揮しないときも、舞台の部員が見えるように。A部門は課題曲・自由曲の順に続けて
   const ev = eventAt(S, S.week), seq = setRec ? [setRec, rec] : [rec], perfs = seq.map(stagePerformance);
-  const title = r => `${ev.title}：${PIECES[r.pieceId].title}${setRec ? (r === setRec ? '（課題曲）' : '（自由曲）') : ''}`;
+  const title = r => `${ev.title}：${PIECES[r.pieceId].title}${setRec ? `（${partLabel(ev, r === setRec)}）` : ''}`;
   openWatch(perfs[0], title(seq[0]));
   const playAt = i => playPerf(perfs[i], seq[i].label, natural => {
     if(!natural) return reveal();
     if(i + 1 >= seq.length) return applaudThenReveal();
-    cdMsg('課題曲が終わった。続けて自由曲。');
+    cdMsg(`${partLabel(ev, true)}が終わった。続けて${partLabel(ev, false)}。`);
     setTimeout(() => { if(CD.phase === 'watch'){ openWatch(perfs[i + 1], title(seq[i + 1])); playAt(i + 1); } }, 1600);
   });
   // 幕の前で会場と曲を紹介し、幕が開いて部員が席についてから演奏
   const go = () => playAt(0);
-  if(fxCalm() || U.fxMode !== 'full') go(); else stageIntro(perfs[0], ev, rec, go, setRec ? `課題曲 ${PIECES[setRec.pieceId].title}・自由曲 ${PIECES[rec.pieceId].title}` : null);
+  if(fxCalm() || U.fxMode !== 'full') go(); else stageIntro(perfs[0], ev, rec, go, setRec ? `${partLabel(ev, true)} ${PIECES[setRec.pieceId].title}・${partLabel(ev, false)} ${PIECES[rec.pieceId].title}` : null);
   setTimeout(() => { if(E.ac) applauseBuffer(E.ac); }, 2500);   // 拍手の音は、演奏中に作っておく
 }
 // 本番を自分で指揮する：結果はいったん部員まかせで決め、指揮しきったら指揮の演奏で採点し直す
@@ -2521,13 +2563,13 @@ function startStageConduct(){
   if(!setRec) return openConduct({rec, ev});
   // A部門：課題曲は部員まかせで吹くのを聴いてから、続けて自由曲を指揮する（とばすと、指揮せずに結果へ）
   const perf = stagePerformance(setRec);
-  openWatch(perf, `${ev.title}：${PIECES[setRec.pieceId].title}（課題曲）`);
+  openWatch(perf, `${ev.title}：${PIECES[setRec.pieceId].title}（${partLabel(ev, true)}）`);
   const go = () => playPerf(perf, setRec.label, natural => {
     if(!natural) return reveal();
-    cdMsg('課題曲が終わった。続けて、自由曲を指揮する。');
+    cdMsg(`${partLabel(ev, true)}が終わった。続けて、${partLabel(ev, false)}を指揮する。`);
     setTimeout(() => { if(CD.phase === 'watch'){ closeWatch(); openConduct({rec, ev}); } }, 1600);
   });
-  if(fxCalm() || U.fxMode !== 'full') go(); else stageIntro(perf, ev, rec, go, `課題曲 ${PIECES[setRec.pieceId].title}・自由曲 ${PIECES[rec.pieceId].title}`);
+  if(fxCalm() || U.fxMode !== 'full') go(); else stageIntro(perf, ev, rec, go, `${partLabel(ev, true)} ${PIECES[setRec.pieceId].title}・${partLabel(ev, false)} ${PIECES[rec.pieceId].title}`);
 }
 function reveal(){
   closeWatch();
@@ -2535,6 +2577,7 @@ function reveal(){
   S.pending.revealed = true;
   commit(S);
   renderAll();
+  scrollTo(0, 0);
   const p = S.pending;
   if(p.kind === 'concert') haptic(p.q >= 60 ? 'success' : 'tap');
   // コンクールは、ホールでの結果発表から
@@ -2552,7 +2595,7 @@ function playEnsemble(){
   if(!rec) return;
   stopPlay(); soloAll(); setVenue(rec.venue);
   const perf = stagePerformance(rec);
-  const done = () => { closeWatch(); if(U.ensHide === S.year){ U.ensHide = null; renderAll(); haptic(e.award === 'gold' ? 'success' : 'tap'); } };
+  const done = () => { closeWatch(); if(U.ensHide === S.year){ U.ensHide = null; renderAll(); scrollTo(0, 0); haptic(e.award === 'gold' ? 'success' : 'tap'); } };
   openWatch(perf, `アンサンブルコンテスト：${PIECES[rec.pieceId].title}（${e.names.length}人）`);
   const go = () => playPerf(perf, rec.label, natural => {
     if(!natural) return done();
@@ -2864,8 +2907,8 @@ function bind(){
       else if(a === 'cancel'){ if(auditionListening()) stopPlay(); U.lineup = false; U.draft = null; renderWeek(); }
       return;
     }
-    if(b.dataset.ep !== undefined){ haptic('tap'); commit(resolveEpisode(S, +b.dataset.ep)); renderAll(); refreshNow(); return; }
-    if(b.dataset.cs !== undefined){ haptic('tap'); commit(resolveConsult(S, +b.dataset.cs)); renderAll(); refreshNow(); return; }
+    if(b.dataset.ep !== undefined){ haptic('tap'); commit(resolveEpisode(S, +b.dataset.ep)); renderAll(); refreshNow(); revealChange(); return; }
+    if(b.dataset.cs !== undefined){ haptic('tap'); commit(resolveConsult(S, +b.dataset.cs)); renderAll(); refreshNow(); revealChange(); return; }
     if(b.dataset.wplan){ haptic('tap'); commit(chooseWinterPlan(S, b.dataset.wplan)); renderAll(); refreshNow(); scrollTo(0, 0); return; }
     if(b.dataset.ens){ const id = b.dataset.ens; if(U.ensPick.has(id)) U.ensPick.delete(id); else if(U.ensPick.size < ENS_MAX) U.ensPick.add(id); else return; haptic('tap'); updateEnsembleSelection(); return; }
     if(b.dataset.split){ haptic('tap'); commit(setSplit(S, b.dataset.split)); renderWeek();document.querySelector(`[data-split="${b.dataset.split}"]`)?.focus({preventScroll:true});return; }
@@ -2894,7 +2937,6 @@ function bind(){
     else if(act === 'tunegame') openTuneGame();
     else if(act === 'calm'){ haptic('tap'); commit(calmMember(S, b.dataset.mid)); renderWeek(); }
     else if(act === 'huddle'){ haptic('tap'); commit(huddle(S)); renderWeek(); }
-    else if(act === 'choosefinal'){ stopPlay(); commit(chooseFinalPiece(S, b.dataset.pid)); U.piece = null; renderAll(); refreshNow(); }
     else if(act === 'test'){ commit(practiceWeek(S, 'test')); renderAll(); refreshNow(); }
     else if(act === 'practice'){ if(busy()) return; haptic('tap'); const b0 = weekSnap(S); commit(practiceWeek(S)); U.weekRes = {key: `${S.year}:${S.week}`, b: b0, n: 1}; renderAll(); refreshNow(); }
     else if(act === 'practicemany'){
@@ -2905,7 +2947,7 @@ function bind(){
       do { commit(practiceWeek(S)); n++; } while(n < 12 && quietWeek(S));
       U.weekRes = {key: `${S.year}:${S.week}`, b: b0, n};
       const ev = eventAt(S, S.week);
-      const why = episodeView(S) ? '部員のできごとが起きた' : outingView(S) ? `行事のおさそいが来た（${outingView(S).o.title}）` : recruitsDue(S) ? '新しい部員が来た' : S.chooseFinal ? '定期演奏会の曲を決める' : ev && ev.kind !== 'mod' ? ev.title : '';
+      const why = episodeView(S) ? '部員のできごとが起きた' : outingView(S) ? `行事のおさそいが来た（${outingView(S).o.title}）` : recruitsDue(S) ? '新しい部員が来た' : ev && ev.kind !== 'mod' ? ev.title : '';
       renderAll(); refreshNow(); setTab('week'); scrollTo(0, 0);
       toast(`${n}週すすめた${why ? `。${why}` : ''}`, 3500);
     }
@@ -2925,9 +2967,9 @@ function bind(){
     else if(act === 'next'){
       stopPlay();const firstGuide=onboardingActive() && onboardingEarly(S);commit(finishStage(S));
       if(firstGuide && !onboardingEarly(S)){U.onboarding.active=false;saveOnboarding();}
-      renderAll();refreshNow();
+      renderAll();refreshNow();scrollTo(0,0);
     }
-    else if(act === 'newyear'){ stopPlay(); commit(newYear(S)); U.sel = null; U.piece = null; renderAll(); refreshNow(); }
+    else if(act === 'newyear'){ stopPlay(); commit(newYear(S)); U.sel = null; U.piece = null; renderAll(); refreshNow(); scrollTo(0, 0); }
     else if(act === 'gradroll') openGradRoll();
     else if(act === 'winter'){ stopPlay(); commit(startWinter(S)); U.sel = null; renderAll(); refreshNow(); scrollTo(0, 0); }
     else if(act === 'enslisten')listenEnsemble();
@@ -2959,16 +3001,21 @@ function bind(){
     for(const other of card.parentElement.querySelectorAll('.senior[open]'))if(other!==card)other.open=false;
     if(narrow.matches)card.scrollIntoView({block:'start',behavior:!fxCalm()&&U.fxMode==='full'?'smooth':'auto'});
   },true);
-  const rs = $('#btnReset');
-  rs.addEventListener('click', () => {
-    if(!rs.classList.contains('armed')){
-      rs.classList.add('armed'); rs.textContent = 'もう一度押すと、最初の年度の4月からやり直します';
-      setTimeout(() => { rs.classList.remove('armed'); rs.textContent = '最初からやり直す'; }, 4000);
+  // やり直す・異動する：2回押して決める（1回目は、何が起きるかを知らせる）
+  $('#resetBox').addEventListener('click', e => {
+    const b = e.target.closest('[data-reset]');
+    if(!b) return;
+    const kind = b.dataset.reset, msg = $('#resetMsg');
+    if(kind === 'move' && !(S.history || []).length){ msg.textContent = '異動できるのは、1年目が終わってから。'; return; }
+    if(U.resetArm !== kind){
+      U.resetArm = kind;
+      msg.textContent = kind === 'new' ? 'もう一度押すと、いまのセーブを消して、最初の年度の4月から始めます。' : `もう一度押すと、${S.year + 1}年度から別の学校で始めます。いまの学校のことは、経歴に残ります。`;
+      clearTimeout(U.resetTimer); U.resetTimer = setTimeout(() => { U.resetArm = null; msg.textContent = ''; }, 6000);
       return;
     }
-    rs.classList.remove('armed'); rs.textContent = '最初からやり直す';
+    U.resetArm = null; clearTimeout(U.resetTimer); msg.textContent = '';
     stopPlay();
-    commit(freshState(2026)); initOnboarding(S,false,true); U.sel = null; U.piece = null; U.view = 'mel'; U.lineup = false; U.draft = null;
+    commit(kind === 'move' ? transferState(S) : freshState(2026)); initOnboarding(S,false,kind === 'new'); U.sel = null; U.piece = null; U.view = 'mel'; U.lineup = false; U.draft = null;
     renderAll(); refreshNow();
   });
   bindConduct();

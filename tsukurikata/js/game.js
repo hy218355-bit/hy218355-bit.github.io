@@ -89,18 +89,33 @@ const wkShort = w => `${wkMonth(w)}月${w % 4 + 1}週`;
 
 // 以前あった曲は、近い曲に置き換える（2026年10月に、だれもが知っている曲へ入れ替えた。ラデツキー行進曲は外して、同じ行進曲の「凱旋行進曲」へ）
 const PIECE_MOVED = {march: 'aida', wa: 'galop', stars: 'aida', jupiter: 'holst', mountain: 'galop', radetzky: 'aida'};
-function freshState(year = 2026){
+// 学校。最初は県立みなと高校。「異動」（transferState）で別の学校に移ると、顧問の指導力と実績を持ったまま、休部明けの部を一から育て直す
+const SCHOOLS = ['県立みなと高校', '市立川西高校', '県立しおさい高校', '私立星野学園高校', '県立あさひ台高校'];
+const schoolName = s => s.school || SCHOOLS[0];
+// carry：異動のときに持っていくもの（学校名・顧問の経験・実績・経歴）
+function freshState(year = 2026, carry = null){
   const s = {
     v: 2, year, startYear: year, founding: true, week: 0, phase: 'choose', pieceId: null, interp: {tempo: 1, dyn: 1, rub: 1}, policy: 'auto',
-    members: [], recruits: null, plan: {}, rep: 5, seq: 0, recruitSeed: Math.floor(Math.random() * 0x100000000), trend: [], coach: {xp: 0},
+    members: [], recruits: null, plan: {}, rep: 5, seq: 0, recruitSeed: Math.floor(Math.random() * 0x100000000), trend: [], coach: {xp: carry?.coach?.xp || 0},
     cohesion: 20, stamina: 100, morale: 75, hallExp: 0,
     log: [], recs: [], history: [], season: [], flags: {}, pending: null, lastDelta: {},
+    ...(carry ? {school: carry.school, ach: {...(carry.ach || {})}, career: carry.career || []} : {}),
   };
   s.recruits = makeRecruits(s, 5, {founders: true});
-  addLog(s, `${year}年度、県立みなと高校吹奏楽部の顧問になった。部員がいなくなって休部していた部に、1年生が5人入部してきた。まずは担当する楽器を決めよう。`);
+  addLog(s, carry ? `${year}年度、${s.school}へ異動して、吹奏楽部の顧問になった。部員がいなくなって休部していた部に、1年生が5人入部してきた。まずは担当する楽器を決めよう。`
+    : `${year}年度、県立みなと高校吹奏楽部の顧問になった。部員がいなくなって休部していた部に、1年生が5人入部してきた。まずは担当する楽器を決めよう。`);
   return s;
 }
-function addLog(s, text){ s.log.push({y: s.year, w: s.week, text}); if(s.log.length > 160) s.log.splice(0, s.log.length - 160); }
+// 異動：いまの学校での年数を経歴に残し、次の年度から別の学校で新しく始める（指導力・実績はそのまま。部員と評判は一から）
+function transferState(s0){
+  const from = s0.startYear ?? s0.year, prev = {school: schoolName(s0), from, years: s0.year - from + 1};
+  const used = new Set([...(s0.career || []).map(c => c.school), prev.school]);
+  const next = SCHOOLS.find(n => !used.has(n)) || SCHOOLS[((s0.career?.length || 0) + 1) % SCHOOLS.length];
+  return freshState(s0.year + 1, {school: next, coach: s0.coach, ach: s0.ach, career: [...(s0.career || []), prev]});
+}
+// いまの週。冬（11月・1月・3月）は月ごとに進むので、週の番号は 100＋場面の番号（ui.js の monthOfW で月にもどす）
+const nowW = s => s.phase === 'winter' && s.winter ? 100 + s.winter.step : s.week;
+function addLog(s, text){ s.log.push({y: s.year, w: nowW(s), text}); if(s.log.length > 160) s.log.splice(0, s.log.length - 160); }
 
 const seated = s => s.members.filter(m => m.seat);
 // 本番の舞台に上がる部員（コンクールの週は、オーディションで選んだメンバーだけ）
@@ -182,8 +197,10 @@ const isB = s => s.division === 'B';
 const AWARD_JA = {gold: '金賞', silver: '銀賞', bronze: '銅賞'};
 const divisionFor = s => s.members.length >= A_MIN ? 'A' : 'B';
 const setOffer = s => SET_POOL.filter(id => PIECES[id] && id !== s.pieceId).sort((a, b) => hash(s.year, a, 'set') - hash(s.year, b, 'set')).slice(0, 3);
-// 課題曲を練習する時期か（A部門で課題曲を決めていて、コンクールが終わる前）
-const setActive = s => !!(s.setPiece && !s.finalWeek);
+// 定期演奏会で自由曲の前に吹く課題曲（B部門の年はなし）
+const finalSetPiece = s => s.setPiece && PIECES[s.setPiece] && s.setPiece !== s.pieceId ? s.setPiece : null;
+// 課題曲を練習する時期か（A部門で課題曲を決めていて、定期演奏会まで。前のセーブで定期演奏会に別の曲を選んだ年は、コンクールまで）
+const setActive = s => !!(s.setPiece && (!s.finalWeek || (s.phase === 'week' && s.finalExtra === s.setPiece)));
 // 今週の曲の練習を、どの曲にどれだけ向けるか
 function pieceShares(s){
   if(!s.pieceId) return [];
@@ -254,15 +271,17 @@ function coachLevel(s){
   while(lv < 12 && xp >= coachNeed(lv + 1)) lv++;
   return lv;
 }
-// 効き目は、はじめはゆっくり、レベルが上がるほど大きく（Lv2 +4%・Lv3 +10%・Lv4 +18%・Lv5 +28%・Lv6 +40%・Lv7 +54%）
-const coachMult = s => { const d = coachLevel(s) - 1; return 1 + 0.03 * d + 0.01 * d * d; };
+// 効き目は、はじめはゆっくり、レベルが上がるほど大きく（Lv2 +4%・Lv3 +10%・Lv4 +18%・Lv5 +28%・Lv6 +40%・Lv7 +54%・Lv8 +70%・Lv9 +88%・Lv10 +108%）
+// Lv10 から上は +108% のまま（それ以上だと、10年目以降に全員が100にそろって、本番の結果が毎年同じになるため）
+const COACH_MULT_CAP = 9;
+const coachMult = s => { const d = Math.min(coachLevel(s) - 1, COACH_MULT_CAP); return 1 + 0.03 * d + 0.01 * d * d; };
 const coachTitle = lv => COACH_TITLES[Math.min(lv, COACH_TITLES.length) - 1];
 function gainCoach(s, xp){
   const before = coachLevel(s);
   (s.coach ||= {xp: 0}).xp += xp;
   const lv = coachLevel(s);
   if(lv > before){
-    addLog(s, `顧問の指導力が Lv${lv}（${coachTitle(lv)}）に上がった。部員の練習の効果が +${Math.round((coachMult(s) - 1) * 100)}% になった。`);
+    addLog(s, `顧問の指導力が Lv${lv}（${coachTitle(lv)}）に上がった。${lv - 1 > COACH_MULT_CAP ? `部員の練習の効果は +${Math.round((coachMult(s) - 1) * 100)}% のまま。` : `部員の練習の効果が +${Math.round((coachMult(s) - 1) * 100)}% になった。`}`);
     s.coachUp = lv;
   }
 }
@@ -288,15 +307,16 @@ const READ_SOLO = 70;
 // （初心者は1年で50ほど、2年で70ほど、3年の夏で80ほど。いちばんうまい子でも3年の夏で90ほど）
 const GROW_TOP = 38;
 // 入門の基礎は身につきやすく、60から上の伸び方はこれまでどおり。新人を育て直す時間に見返りを持たせる。
-const growRoom = x => Math.max(0, (1 - x / 125) * clamp((100 - x) / GROW_TOP, 0, 1) * (1 + 0.3 * clamp01((60 - x) / 40)));
+// 88から上はさらに伸びにくい（長く続けた強い部でも全員が100にそろわず、強い代が卒業すると部に「谷」ができるように）
+const growRoom = x => Math.max(0, (1 - x / 125) * clamp((100 - x) / GROW_TOP, 0, 1) * (1 + 0.3 * clamp01((60 - x) / 40)) * (x > 88 ? clamp((100 - x) / 12, 0.15, 1) : 1));
 // 練習の伸びの倍率：その子の育ち方・スキルと、同じパートの面倒見のいい部員・柱
 // 付き合っている相手が部にいると、いいところを見せたくて少し身が入る
 const growMult = (s, m, k) => 1 + (m.bent?.[k] || 0) + skillsOf(m).reduce((a, x) => a + (x.grow?.[k] || 0) * x.lv, 0) + sectionAura(s.members, m, 'grow') + (partnerOf(s, m) ? 0.04 : 0);
 // 練習の種類ごとに、少しずつ育つスキル（17回ほどで○、40回ほどで◎）
 const PRACTICE_SKILL = {long: 'breath', tune: 'ear', metro: 'groove', phrase: 'song', piece: 'reader'};
 // 何も決めることのない練習の週か（「次の予定まで進める」が止まらずに進めてよい週）
-// 本番・オーディション・テスト・入部・できごと・行事のおさそい・定期演奏会の曲決めがある週は止まる。GW や合宿などの週と、相談だけの週は進める
-const quietWeek = s => s.phase === 'week' && !s.pending && !s.chooseFinal && !recruitsDue(s) && !episodeView(s) && !s.outing
+// 本番・オーディション・テスト・入部・できごと・行事のおさそいがある週は止まる。GW や合宿などの週と、相談だけの週は進める
+const quietWeek = s => s.phase === 'week' && !s.pending && !recruitsDue(s) && !episodeView(s) && !s.outing
   && (!eventAt(s, s.week) || eventAt(s, s.week).kind === 'mod');
 // 今週の指示：顧問が個別に出した指示（s.plan）が優先、なければ方針どおり
 const planFor = (s, m) => (s.plan && MENU_BY[s.plan[m.id]] && menuOpen(s, s.plan[m.id])) ? s.plan[m.id] : decideMenu(s, m);
@@ -474,7 +494,7 @@ function readUp(s, d){ if(s.pieceId) for(const m of seated(s)) (m.fam ||= {})[s.
 function remember(s, m, t, kind){
   if(!m) return;
   if(kind) m.story = (m.story || []).filter(x => x.k !== kind);
-  (m.story ||= []).push(kind ? {y: s.year, w: s.week, t, k: kind} : {y: s.year, w: s.week, t});
+  (m.story ||= []).push(kind ? {y: s.year, w: nowW(s), t, k: kind} : {y: s.year, w: nowW(s), t});
   if(m.story.length > 14) m.story.splice(0, m.story.length - 14);
 }
 // 部全体の値を動かす（体力は部員全員ぶん）
@@ -490,32 +510,39 @@ function effectSnap(s){
     bent: {...(m.bent || {})}, sp: {...(m.sp || {})}, trait: m.trait, read: s.pieceId ? readMean(m, s.pieceId) : 0}]))};
 }
 const sgn = (d, f = 0) => `${d > 0 ? '+' : '−'}${Math.abs(d).toFixed(f)}`;
-function effectList(a, s){
-  const out = [], c = a.club, now = clubNow(s);
-  const cl = [['morale', 'やる気'], ['cohesion', 'まとまり'], ['rep', '評判'], ['stamina', '体力'], ['read', '譜読み'], ['hall', '会場慣れ']]
-    .filter(([k]) => Math.abs(now[k] - c[k]) >= 0.5).map(([k, l]) => `${l}${sgn(now[k] - c[k])}`);
-  if(cl.length) out.push(`部の${cl.join(' ')}`);
-  const staClub = Math.abs(now.stamina - c.stamina) >= 0.5, readClub = Math.abs(now.read - c.read) >= 0.5, rows = [];
+// 変わったところを、画面で色と印にできる形でまとめる（k は種類、a・b は前と後）。多いときは5人まで
+function effectDetail(a, s){
+  const c = a.club, now = clubNow(s);
+  const club = [['morale', 'やる気'], ['cohesion', 'まとまり'], ['rep', '評判'], ['stamina', '体力'], ['read', '譜読み'], ['hall', '会場慣れ']]
+    .filter(([k]) => Math.abs(now[k] - c[k]) >= 0.5).map(([k, l]) => ({k, l, a: c[k], b: now[k]}));
+  const staClub = Math.abs(now.stamina - c.stamina) >= 0.5, readClub = Math.abs(now.read - c.read) >= 0.5, people = [];
   for(const m of s.members){
     const b = a.ms[m.id];
     if(!b) continue;
     const g = [];
-    for(const k of STAT_KEYS){ const d = m.stats[k] - b.st[k]; if(Math.abs(d) >= 0.1) g.push(`${STAT_LABEL[k]}${sgn(d, 1)}`); }
-    const dm = (m.mental ?? 40) - b.mental; if(Math.abs(dm) >= 1) g.push(`本番の強さ${sgn(dm)}`);
-    const ds = (m.sta ?? 100) - b.sta; if(!staClub && Math.abs(ds) >= 1) g.push(`体力${sgn(ds)}`);
-    if(s.pieceId && !readClub){ const dr = readMean(m, s.pieceId) - b.read; if(Math.abs(dr) >= 0.5) g.push(`譜読み${sgn(dr)}`); }
-    for(const k of STAT_KEYS){ const d = (m.bent?.[k] || 0) - (b.bent[k] || 0); if(d > 0.001) g.push(`${STAT_LABEL[k]}の伸び+${Math.round(d * 100)}%`); }
+    for(const k of STAT_KEYS) if(Math.abs(m.stats[k] - b.st[k]) >= 0.1) g.push({k, l: STAT_LABEL[k], a: b.st[k], b: m.stats[k]});
+    if(Math.abs((m.mental ?? 40) - b.mental) >= 1) g.push({k: 'mental', l: '本番の強さ', a: b.mental, b: m.mental ?? 40});
+    if(!staClub && Math.abs((m.sta ?? 100) - b.sta) >= 1) g.push({k: 'sta', l: '体力', a: b.sta, b: m.sta ?? 100});
+    if(s.pieceId && !readClub){ const r = readMean(m, s.pieceId); if(Math.abs(r - b.read) >= 0.5) g.push({k: 'read', l: '譜読み', a: b.read, b: r}); }
+    for(const k of STAT_KEYS){ const d = (m.bent?.[k] || 0) - (b.bent[k] || 0); if(d > 0.001) g.push({k: 'bent', l: STAT_LABEL[k], a: 0, b: d}); }
     for(const id of SKILL_IDS){
       const v0 = b.sp[id] || 0, v = m.sp?.[id] || 0;
       if(v - v0 < 0.001) continue;
       const lv0 = v0 >= 2.5 ? 2 : v0 >= 1 ? 1 : 0, lv = skillLv(m, id);
-      if(lv > lv0) g.push(`スキル「${SKILLS[id].name}${skillMark(lv)}」を身につけた`);
+      if(lv > lv0) g.push({k: 'skill', l: `スキル「${SKILLS[id].name}${skillMark(lv)}」を身につけた`});
     }
-    if(m.trait && m.trait !== b.trait) g.push(`癖が「${TRAITS[m.trait].name}」に`);
-    if(g.length) rows.push(`${m.name} ${g.join(' ')}`);
+    if(m.trait && m.trait !== b.trait) g.push({k: 'trait', l: `癖が「${TRAITS[m.trait].name}」に`});
+    if(g.length) people.push({id: m.id, name: m.name, items: g});
   }
-  out.push(...rows.slice(0, 5));
-  if(rows.length > 5) out.push(`ほか${rows.length - 5}人も`);
+  return {club, people: people.slice(0, 5), more: Math.max(0, people.length - 5)};
+}
+const effectWord = x => x.k === 'skill' || x.k === 'trait' ? x.l : x.k === 'bent' ? `${x.l}の伸び+${Math.round(x.b * 100)}%`
+  : `${x.l}${sgn(x.b - x.a, STAT_KEYS.includes(x.k) ? 1 : 0)}`;
+function effectList(a, s){
+  const d = effectDetail(a, s), out = [];
+  if(d.club.length) out.push(`部の${d.club.map(effectWord).join(' ')}`);
+  out.push(...d.people.map(p => `${p.name} ${p.items.map(effectWord).join(' ')}`));
+  if(d.more) out.push(`ほか${d.more}人も`);
   return out;
 }
 const senpai = (s, m) => s.members.filter(x => x.seat && x.id !== m.id && x.grade > m.grade && secOf(x) === secOf(m)).sort((a, b) => b.grade - a.grade)[0]
@@ -1234,11 +1261,11 @@ function resolveConsult(s0, k){
   s.consult = null;
   if(!v) return s;
   const ch = v.c.choices[k], before = effectSnap(s);
-  const res = ch.go(s, v.m, v.o), effects = effectList(before, s);
+  const res = ch.go(s, v.m, v.o), effects = effectList(before, s), fx = effectDetail(before, s);
   v.m.lastConsult = s.year * 100 + s.week;
   addLog(s, `【相談】${v.text}`);
   addLog(s, `→ ${ch.label}。${res}${effects.length ? `（${effects.join('／')}）` : ''}`);
-  s.lastConsult = {who: v.m.name, choice: ch.label, result: res, effects};
+  s.lastConsult = {who: v.m.name, choice: ch.label, result: res, effects, fx};
   gainCoach(s, 1);
   return s;
 }
@@ -1373,8 +1400,29 @@ const OUTINGS = [
    after: s => adj(s, 'morale', 2),
    mem: '老人ホームで演奏した。おじいさんやおばあさんが、手拍子をしてくれた。',
    res: n => `演奏のあと、${n}は「ありがとう」と何度も声をかけられて、うれしそうだった。`},
+  // 卒業生が教えに来る（長く続けた部だけ。部の歴史に残した卒業生から、いまいるパートの先輩を選ぶ）
+  {id: 'alumni', n: 4, title: '卒業生の指導',
+   when: s => !!alumniPick(s),
+   text: s => { const a = alumniPick(s); return `卒業生の${a.name}さんが、音楽室に顔を出した。「後輩に、教えさせてください」。${a.sec && SEC[a.sec] ? `${SEC[a.sec].name}を中心に、` : ''}部員を4人まで見てもらえる。`; },
+   fitText: '卒業生と同じパートの子は、その楽器のこつを直に教わる',
+   fit: (m, s) => { const a = alumniPick(s); return !!a && (!a.sec || secOf(m) === a.sec); },
+   go: (s, m, f) => { for(const k of STAT_KEYS) bump(m, k, f ? 1.5 : 0.8); if(f) addSkill(s, m, 'mentor', 0.3); },
+   after: s => { s.flags.alumniVisit = true; },
+   mem: '卒業生の先輩に、楽器を教わった。',
+   res: n => `${n}は、先輩の音をすぐ近くで聴いた。「自分もいつか、教えに来たい」と言う子がいた。`},
 ];
 const OUTING_BY = Object.fromEntries(OUTINGS.map(o => [o.id, o]));
+// 行事の文（卒業生の指導のように、そのときの部で変わるものは関数）
+const outingText = (o, s) => typeof o.text === 'function' ? o.text(s) : o.text;
+// 卒業生：部の歴史に残した名前と楽器。古いセーブは名前だけ
+const alumniOf = s => (s.history || []).flatMap(h => h.alumni || (h.retired || []).map(name => ({name, sec: null})));
+function alumniPick(s){
+  const all = alumniOf(s);
+  if(!all.length) return null;
+  const here = all.filter(a => a.sec && ss(s).some(m => secOf(m) === a.sec));
+  const pool = here.length ? here : all;
+  return pool[Math.floor(hash(s.year, 'alumni') * pool.length)];
+}
 // 練習の週に、行事の誘いを出すかどうか（月に1回ほど。続けては出さない）
 function pickOuting(s){
   if(s.phase !== 'week' || s.episode || s.week < 2) return null;
@@ -1407,12 +1455,12 @@ function resolveOuting(s0, ids){
   const before = effectSnap(s);
   for(const m of ms){ v.o.go(s, m, v.fit.has(m.id)); remember(s, m, v.o.mem); }
   v.o.after?.(s);
-  const gains = effectList(before, s);
+  const gains = effectList(before, s), fx = effectDetail(before, s);
   const names = ms.map(m => m.name).join('・');
   const res = v.o.res(names);
-  addLog(s, `【${v.o.title}】${v.o.text}`);
+  addLog(s, `【${v.o.title}】${outingText(v.o, s)}`);
   addLog(s, `→ ${res}（${gains.join('／')}）`);
-  s.lastOuting = {title: v.o.title, who: names, result: res, gains};
+  s.lastOuting = {title: v.o.title, who: names, result: res, gains, fx};
   // 年度末のふり返り用（去年と今年の分だけ残す）
   s.outLog = [...(s.outLog || []).filter(x => x.y >= s.year - 1), {y: s.year, title: v.o.title, who: names}];
   gainCoach(s, 1);
@@ -1455,11 +1503,11 @@ function resolveEpisode(s0, k){
   s.episode = null;
   if(!v) return s;
   const c = v.ep.choices[k], before = effectSnap(s);
-  const res = c.go(s, v.m, v.o), effects = effectList(before, s);
+  const res = c.go(s, v.m, v.o), effects = effectList(before, s), fx = effectDetail(before, s);
   addLog(s, `【できごと】${v.text}`);
   addLog(s, `→ ${c.label}。${res}${effects.length ? `（${effects.join('／')}）` : ''}`);
   gainCoach(s, 1);
-  s.lastEpisode = {text: v.text, choice: c.label, result: res, effects};
+  s.lastEpisode = {text: v.text, choice: c.label, result: res, effects, fx};
   return s;
 }
 
@@ -1602,10 +1650,12 @@ function beginStage(s0){
   const ev = eventAt(s, s.week);
   const nerves = nervesFor(s, ev);
   const two = ev.kind === 'contest' && setActive(s);
+  // 定期演奏会：A部門は、その年の課題曲を先に吹く（1曲目）
+  const extra = ev.final && s.finalExtra && PIECES[s.finalExtra] && s.finalExtra !== s.pieceId ? s.finalExtra : null;
   const o = {venue: ev.venue, nerves, form: stageForm(s), take: `stage-${s.stageDay?.seed ?? weekTake(s)}`};
   // A部門：先に課題曲、続けて自由曲（同じ日・同じ調子）
-  const setRec = two ? addRec(s, `${s.year} ${ev.title}（課題曲）`, {...o, pieceId: s.setPiece}) : null;
-  const rec = addRec(s, `${s.year} ${ev.title}${two ? '（自由曲）' : ''}`, o);
+  const setRec = two ? addRec(s, `${s.year} ${ev.title}（課題曲）`, {...o, pieceId: s.setPiece}) : extra ? addRec(s, `${s.year} ${ev.title}（1曲目）`, {...o, pieceId: extra}) : null;
+  const rec = addRec(s, `${s.year} ${ev.title}${two ? '（自由曲）' : extra ? '（2曲目）' : ''}`, o);
   rec.keep = ev.kind === 'contest' || !!ev.final;
   if(setRec) setRec.keep = true;
   if(ev.final) rec.final = true;
@@ -1629,8 +1679,14 @@ function stageResult(s, ev, rec, perf, nerves, setRec = null){
     rec.result = {award: j.award, rep: j.rep, avg: j.avg};
     s.pending = {kind: 'contest', recId: rec.id, ...(setRec ? {setRecId: setRec.id, parts} : {}), division: s.division || null, judge: j, nerves, revealed: false};
   } else {
-    const q = quality(a);
-    s.pending = {kind: 'concert', recId: rec.id, q, nerves, revealed: false, ...concertOutcome(s, ev, q, perf, a)};
+    let q = quality(a);
+    // 定期演奏会の2曲：1曲目も吹いて、出来は1曲目4割・2曲目6割
+    if(setRec){
+      const ps = perform(recCtx(setRec)), qs = quality(analyze(ps));
+      q = Math.round((0.4 * qs + 0.6 * q) * 10) / 10;
+      perf.mental = [...(perf.mental || []), ...(ps.mental || []).filter(x => !(perf.mental || []).some(y => y.mid === x.mid))];
+    }
+    s.pending = {kind: 'concert', recId: rec.id, q, nerves, revealed: false, ...(setRec ? {setRecId: setRec.id} : {}), ...concertOutcome(s, ev, q, perf, a)};
   }
   s.pending.mental = perf.mental || [];
 }
@@ -1765,7 +1821,7 @@ function finishStage(s0){
     addLog(s, `${ev.title}：${p.text}`);
     gainRep(s, (REP_CONCERT[ev.id] ?? 1) * (1 + clamp((p.q - 25) / 8, -2, 6)));
     adj(s, 'stamina', -8);
-    if(ev.final) s.finalResult = {piece: PIECES[s.pieceId].title, q: Math.round(p.q)};
+    if(ev.final) s.finalResult = {piece: (p.setRecId && s.finalExtra && PIECES[s.finalExtra] ? `${PIECES[s.finalExtra].title}・` : '') + PIECES[s.pieceId].title, q: Math.round(p.q)};
     return ev.final ? endSeason(s) : nextWeek(s);
   }
   const j = p.judge;
@@ -1793,19 +1849,13 @@ function startAutumn(s){
   s.finalWeek = Math.max(26, s.week + 4);
   s.autumnFrom = s.week;
   s.contestPiece = s.pieceId;
-  s.chooseFinal = true;
+  s.finalExtra = finalSetPiece(s);
   if(s.members.some(m => m.out)) addLog(s, 'コンクールの控えだった部員も、秋からはまた全員で吹く。');
   for(const m of s.members) delete m.out;
   addLog(s, `コンクールが終わった。${hasSeniors(s) ? '3年生の最後の本番' : '次の本番'}は、${wkLabel(s.finalWeek)}の定期演奏会。`);
+  addLog(s, s.finalExtra ? `定期演奏会では、今年の課題曲${PIECES[s.finalExtra].title}と自由曲${PIECES[s.pieceId].title}を演奏する。` : `定期演奏会では、今年の自由曲${PIECES[s.pieceId].title}を演奏する。`);
   if(s.week < 19){ s.week = 19; addLog(s, '夏休みが明けて、2学期が始まった。'); }
   return nextWeek(s);
-}
-// 定期演奏会で演奏する曲を決める（コンクールの曲をもう一度でも、新しい曲でもよい）
-function chooseFinalPiece(s0, pid){
-  const s = clone(s0);
-  s.pieceId = pid; s.chooseFinal = false;
-  addLog(s, pid === s.contestPiece ? `定期演奏会でも、コンクールで演奏した${PIECES[pid].title}をもう一度演奏することにした。` : `定期演奏会では、新しく${PIECES[pid].full}に挑戦することにした。`);
-  return s;
 }
 function endSeason(s){
   s.phase = 'end';
@@ -1825,10 +1875,13 @@ const WINTER_PLANS = {
 };
 const ENS_MIN = 3, ENS_MAX = 8;
 const winterStep = s => WINTER_STEPS[s.winter?.step ?? 0];
+// 引退する3年生の記録：名前と、最初の代かどうか、卒業生として残す名前と楽器（あとで「卒業生の指導」に来る）
+const retireInfo = (s, seniors) => ({names: seniors.map(m => m.name), firstClass: seniors.some(m => isFirstClass(s, m)),
+  alumni: seniors.map(m => ({name: m.name, sec: m.seat ? SEAT[m.seat].sec : null}))});
 function startWinter(s0){
   const s = clone(s0);
   const seniors = s.members.filter(m => m.grade === 3);
-  s.retiredNow = {names: seniors.map(m => m.name), firstClass: seniors.some(m => isFirstClass(s, m))};
+  s.retiredNow = retireInfo(s, seniors);
   if(s.retiredNow.firstClass) addLog(s, '顧問になって最初に入部してきた代が、引退していった。部の物語は、これからも続く。');
   // 3月の卒業式で3年間をふり返るので、引退した3年生の記録を取っておく（新年度で消す）
   s.gradMembers = seniors;
@@ -1990,7 +2043,7 @@ function fulfillDreams(s, ctx = {}){
       ensemble: !!ctx.ens?.has(m.id),
     }[m.dream] || dreamMet(s, m, m.dream);
     if(!ok) continue;
-    const t = dreamText(m), when = s.phase === 'winter' ? {y: s.year, w: 100 + s.winter.step} : {y: s.year, w: s.week};
+    const t = dreamText(m), when = {y: s.year, w: nowW(s)};
     (m.dreams ||= []).push({id: m.dream, t, ...when});
     m.mental = clamp((m.mental ?? 40) + 5, 0, 100);
     remember(s, m, `夢だった「${t}」が、かなった。`);
@@ -2006,9 +2059,13 @@ function fulfillDreams(s, ctx = {}){
 const RIVAL_NAMES = ['県立風川高等学校', '市立桜ヶ丘高等学校', '県立青浜高等学校', '私立白鷺学園高等学校', '県立月見台高等学校'];
 const rivalName = s => RIVAL_NAMES[Math.floor(hash(s.startYear ?? 0, 'rival') * RIVAL_NAMES.length)];
 const rivalShort = s => rivalName(s).replace(/^(県立|市立|私立)/, '').replace(/高等学校$/, '高校');
+// ライバル校の力：はじめは強く、7〜8年目ごろに五分。その先は、こちらが強くなると相手も追いついてくる（去年・おととしのこちらのA部門の点を見る）。
+// 4年に1度ほど「強い代」の年があって、ずっと勝ち続けにはならない
 function rivalAvg(s, y, level){
   const y0 = s.startYear ?? y, t = y - y0;
-  const base = Math.min(85, 76 + 1.0 * t) + 3.5 * clampG(gauss('rival', y0, y));
+  const ours = Math.max(0, ...allResults(s).filter(r => r.y >= y - 2 && r.y < y && (r.div ?? 'A') === 'A').map(r => r.avg || 0));
+  const chase = ours ? Math.min(92, ours - 2) : 0, strong = hash('rival-strong', y0, y) < 0.25 ? 3 : 0;
+  const base = Math.max(Math.min(85, 76 + 1.0 * t), chase) + strong + 3.5 * clampG(gauss('rival', y0, y));
   return Math.round((base + {pref: 0, block: -1, national: -2}[level] + 1.5 * clampG(gauss('rival', y0, y, level))) * 10) / 10;
 }
 // その年、ライバル校がいちばん先まで進んだ大会の結果
@@ -2044,15 +2101,25 @@ const ACHIEVEMENTS = [
   {id: 'coach5',     name: '定評のある顧問',       desc: '顧問の指導力が Lv5 になる',                      test: s => coachLevel(s) >= 5},
   {id: 'firstclass', name: '最初の代の引退',       desc: '顧問になって最初に入部した代が引退する',         test: s => !!s.retiredNow?.firstClass || (s.history || []).some(h => h.firstClass)},
   {id: 'rivalwin',   name: 'ライバルに勝つ',       desc: 'コンクールで、ライバル校より高い点をとる',       test: s => (s.rivalLog || []).some(x => x.win)},
-  {id: 'years10',    name: '10年目の顧問',         desc: '顧問を10年続ける',                               test: s => s.year - (s.startYear ?? s.year) >= 9},
+  {id: 'years10',    name: '10年目の顧問',         desc: '顧問を10年続ける',                               test: s => coachYears(s) >= 10},
+  // 全国に届いたあとの、長く続けた部の節目
+  {id: 'ngold3',     name: '全国の常連',           desc: '全国大会で、3年続けて金賞をとる',                test: s => { const ys = [...new Set(allResults(s).filter(r => r.level === 'national' && r.award === 'gold').map(r => r.y))].sort((a, b) => a - b); return ys.some((y, i) => ys[i + 2] === y + 2); }},
+  {id: 'setall',     name: '課題曲をすべて',       desc: '6つの課題曲すべてで、金賞をとる',                test: s => { const got = new Set(); for(const h of [...(s.history || []), {set: s.setPiece ? PIECES[s.setPiece]?.title : null, results: s.season || []}]) if(h.set && (h.results || []).some(r => r.award === 'gold')) got.add(h.set); return SET_POOL.every(id => got.has(PIECES[id]?.title)); }},
+  {id: 'rival5',     name: 'ライバルの好敵手',     desc: 'ライバル校に、5つの年で勝つ',                    test: s => new Set((s.rivalLog || []).filter(x => x.win).map(x => x.y)).size >= 5},
+  {id: 'grads5',     name: '5つの代を送る',        desc: '卒業生を、5つの代ぶん送り出す',                  test: s => (s.history || []).filter(h => h.retired?.length).length >= 5},
+  {id: 'alumni',     name: '卒業生が帰ってきた',   desc: '卒業生が、後輩を教えに来てくれる',               test: s => !!s.flags?.alumniVisit},
+  {id: 'allb',       name: '全員がBランク以上',    desc: '30人以上の部で、席のある部員が全員、4つの力すべてBランク以上', test: s => seated(s).length >= 30 && seated(s).every(m => STAT_KEYS.every(k => m.stats[k] >= 70))},
+  {id: 'years20',    name: '20年目の顧問',         desc: '顧問を20年続ける（異動した学校の年も数える）',   test: s => coachYears(s) >= 20},
 ];
+// 顧問を続けた年数（異動した学校の年も足す）
+const coachYears = s => s.year - (s.startYear ?? s.year) + 1 + (s.career || []).reduce((a, c) => a + (c.years || 0), 0);
 // まだの実績のうち、いま当てはまるものを記録して返す
 // old：ページを開いたときに見つかった分（前のセーブで、それまでに達成していたもの）
 function checkAch(s, old = false){
   const got = [];
   s.ach ||= {};
   // 冬（月ごとに進む）は、w を 100＋場面の番号で残す
-  for(const a of ACHIEVEMENTS) if(!s.ach[a.id] && a.test(s)){ s.ach[a.id] = old ? {old: true} : {y: s.year, w: s.phase === 'winter' ? 100 + s.winter.step : s.week}; got.push(a); }
+  for(const a of ACHIEVEMENTS) if(!s.ach[a.id] && a.test(s)){ s.ach[a.id] = old ? {old: true} : {y: s.year, w: nowW(s)}; got.push(a); }
   return got;
 }
 
@@ -2063,9 +2130,9 @@ function newYear(s0){
   const s = clone(s0);
   const pid = s.contestPiece || s.pieceId, pieceTitle = pid ? PIECES[pid].title : '';
   // 3年生は、冬のはじめ（startWinter）に引退している。冬を通らなかった前のセーブは、ここで引退する
-  const seniors = s.members.filter(m => m.grade === 3), ret = s.retiredNow || {names: seniors.map(m => m.name), firstClass: seniors.some(m => isFirstClass(s, m))};
+  const seniors = s.members.filter(m => m.grade === 3), ret = s.retiredNow || retireInfo(s, seniors);
   s.history.push({year: s.year, piece: pieceTitle, ...(s.division ? {div: s.division} : {}), ...(s.setPiece ? {set: PIECES[s.setPiece]?.title} : {}), results: s.season, final: s.finalResult || null,
-    retired: ret.names, firstClass: ret.firstClass, ...(s.winter?.ens?.award ? {ens: {award: s.winter.ens.award, score: s.winter.ens.score, names: s.winter.ens.names, rep: !!s.winter.ens.rep}} : {})});
+    retired: ret.names, ...(ret.alumni?.length ? {alumni: ret.alumni} : {}), firstClass: ret.firstClass, ...(s.winter?.ens?.award ? {ens: {award: s.winter.ens.award, score: s.winter.ens.score, names: s.winter.ens.names, rep: !!s.winter.ens.rep}} : {})});
   if(!s.retiredNow && ret.firstClass) addLog(s, '顧問になって最初に入部してきた代が、卒業していった。部の物語は、これからも続く。');
   delete s.retiredNow; delete s.winter; delete s.gradMembers;
   // 1年をやりきった経験（この年の最初の週の記録より前に入れる。最初の1年を終えると Lv2 になるくらい）
@@ -2076,7 +2143,7 @@ function newYear(s0){
   // 年度の終わりに入部を決めた生徒は、新しい年度の最初に担当を決める（学年は1つ上がる）
   for(const r of s.recruits || []) r.grade = Math.min(3, (r.grade || 1) + 1);
   s.year++; s.week = 0; s.phase = 'choose'; s.pieceId = null; s.setPiece = null; s.split = null; s.division = null; s.season = []; s.pending = null;
-  s.finalWeek = null; s.autumnFrom = null; s.contestPiece = null; s.chooseFinal = false;
+  s.finalWeek = null; s.autumnFrom = null; s.contestPiece = null; s.finalExtra = null;
   for(const m of s.members) delete m.out;
   s.audition = null;
   // 去年までの曲の譜読みは、半分くらい覚えている
@@ -2266,6 +2333,9 @@ function load(){
       if(PIECE_MOVED[s.pieceId]) s.planSpan = {};   // 練習する区間の番号は、曲が変わると意味がなくなる
       s.pieceId &&= mv(s.pieceId);
       s.contestPiece &&= mv(s.contestPiece);
+      // 定期演奏会の曲選びはなくした（2026年11月）。選ぶ途中のセーブは、その年の曲で続ける
+      if(s.chooseFinal) s.finalExtra = finalSetPiece(s);
+      delete s.chooseFinal;
       s.fam ||= {};
       for(const [old, nu] of Object.entries(PIECE_MOVED)) if(old in s.fam){ s.fam[nu] = Math.max(s.fam[nu] || 0, s.fam[old]); delete s.fam[old]; }
       // 部員ひとりずつの譜読みと録音の控えは区間の数が曲ごとにちがうので、曲全体の平均（どの区間も同じ値）にして移す

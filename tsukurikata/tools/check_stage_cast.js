@@ -53,6 +53,7 @@ const playPerf=(perf,label,done)=>{played.push(perf);ended=done;};
 const applaudThenReveal=()=>{applauded++;},reveal=()=>{},closeWatch=()=>{CD.phase='idle';},openConduct=stage=>{conducted=stage;};
 function prepareStage(){S=freshState(2028);S.members=fullBand({pitch:68,rhythm:72,tone:64,expr:61});S.pieceId='swan';S.setPiece='ode';S.division='A';S.week=PREF_WEEK;S.recs=[];S.phase='week';}
 `,ctx);
+vm.runInContext(ui.slice(ui.indexOf('const partLabel ='),ui.indexOf('\n',ui.indexOf('const partLabel ='))),ctx);
 vm.runInContext(ui.slice(ui.indexOf('function startStage(){'),ui.indexOf('function reveal(){')),ctx);
 vm.runInContext(ui.slice(ui.indexOf('function playEnsemble(){'),ui.indexOf('function playRec(')),ctx);
 vm.runInContext(`

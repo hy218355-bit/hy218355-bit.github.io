@@ -10,6 +10,22 @@ const CD = {phase: 'idle', perf: null, clock: null, count: [], lv: [], level: 1,
 const cdCountN = () => CD.perf.meter <= 2 ? CD.perf.meter * 2 : CD.perf.meter;
 const cdCueCalm = () => fxCalm() || U.fxMode !== 'full';
 const cdCueHint = () => cdCueCalm() ? 'ラインが光ったらタップ' : '光がラインに届いたらタップ';
+// はじめて指揮するときだけ、やることを3つ見せる。見た印は端末に置き、セーブへ足さない
+const CD_GUIDE_KEY = 'suibu-conduct-guide-v1';
+function cdGuideDue(){ try{ return !localStorage.getItem(CD_GUIDE_KEY); }catch(e){ return false; } }
+function cdGuideOpen(begin){
+  CD.phase = 'wait'; CD.guideGo = begin;
+  $('#cdGuideCue').textContent = cdCueHint();
+  $('#cdPad').hidden = true; cdMsg('');
+  $('#cdGuide').hidden = false;
+}
+function cdGuideClose(){
+  $('#cdGuide').hidden = true; $('#cdPad').hidden = false;
+  try{ localStorage.setItem(CD_GUIDE_KEY, '1'); }catch(e){}
+  const go = CD.guideGo; CD.guideGo = null;
+  go?.();
+  $('#cdPad').focus({preventScroll: true});
+}
 const cdCountPeriod = () => {
   const iv=CD.count.slice(1).map((t,i)=>t-CD.count[i]).sort((a,b)=>a-b);
   return iv.length?clamp(iv[Math.floor(iv.length/2)],0.3,1.6):CD.cuePeriod;
@@ -118,21 +134,25 @@ function openConduct(stage = null){
   }
   $('#cdTempo').textContent = '--';
   $('#cdResult').hidden = true; $('#cdPad').hidden = false;
-  const ready = () => cdCountReady(E.ac.currentTime);
+  const ready = () => { CD.phase = 'count'; cdCountReady(E.ac.currentTime); };
   CD.cuePeriod=clamp(60/bpmAt(pc,CD.perf.interp.tempo??1,CD.perf.from),0.3,1.6);
   CD.cueNodes=null;
-  if(SAMPLES.use && !SAMPLES.ready && SAMPLES.loading && !SAMPLES.error){
-    // 録音を読み込み終わるまでは待ってもらう（合成音で始まらないように）
-    CD.phase = 'wait';
-    cdMsg('録音を読み込んでいます…');
-    SAMPLES.loading.then(() => { if(CD.phase === 'wait'){ CD.phase = 'count'; ready(); } }, () => { if(CD.phase === 'wait'){ CD.phase = 'count'; ready(); } });
-  } else ready();
+  const begin = () => {
+    if(SAMPLES.use && !SAMPLES.ready && SAMPLES.loading && !SAMPLES.error){
+      // 録音を読み込み終わるまでは待ってもらう（合成音で始まらないように）
+      CD.phase = 'wait';
+      cdMsg('録音を読み込んでいます…');
+      SAMPLES.loading.then(() => { if(CD.phase === 'wait') ready(); }, () => { if(CD.phase === 'wait') ready(); });
+    } else ready();
+  };
+  const guide = cdGuideDue();
+  if(guide) cdGuideOpen(begin); else begin();
   cdBuildCue();
   $('#conduct').hidden = false;
   document.documentElement.classList.add('conducting');
   renderRecordingLibrary();
   drawStage(-1, $('#cdStage'), CD.who); $('#cdProg').style.width = '0';
-  cdDialogFocus($('#cdPad'));
+  cdDialogFocus(guide ? $('#cdGuideGo') : $('#cdPad'));
   cancelAnimationFrame(CD.raf);
   CD.raf = requestAnimationFrame(cdFrame);
 }
@@ -171,6 +191,7 @@ function closeConduct(){
   if(CD.phase === 'watch'){ const idle = !!CD.intro || !U.playing; stopPlay(); closeWatch(); if(idle) reveal(); return; }
   cancelAnimationFrame(CD.raf);
   cdClearJudge();
+  $('#cdGuide').hidden = true; CD.guideGo = null;
   const playing = CD.phase === 'play' || CD.phase === 'done';
   CD.phase = 'idle';
   if(playing) stopPlay();
@@ -219,6 +240,7 @@ function cdTap(e){
   const level = clamp(0.5 + 0.95 * (1 - (y - pad.top) / pad.height), 0.5, 1.45);
   cdPress();
   $('#cdLevel').style.top = `${(1.45-level)/.95*100}%`;
+  $('#cdLevelLine').style.top = $('#cdLevel').style.top;
   if(CD.phase === 'count'){
     CD.count.push(tapped);
     cdClick(now, (CD.perf.from + CD.count.length - 1) % CD.perf.meter === 0);
@@ -229,7 +251,7 @@ function cdTap(e){
     CD.level = level; CD.lv = [[0, +level.toFixed(2)]];
     CD.phase = 'play';
     $('#cdTempo').textContent = Math.round(60 / P);
-    cdMsg(cdCueHint());
+    cdMsg('演奏が始まった。このままタップを続けよう');
     playPerf(CD.perf, CD.stage ? `${CD.stage.rec.label}（あなたの指揮）` : `あなたの指揮：${PIECES[CD.perf.pieceId].title}（${VENUE[U.venue].name}）`, cdFinish, {clock: CD.clock});
     E.pb?.setLevel(level, CD.clock.t0);
     return;
@@ -290,7 +312,7 @@ function cdBuildCue(){
     ${[0,1].map(i=>`<g id="cdCueNext${i}" class="cue-next"><rect x="-4" y="23" width="8" height="42" rx="4"/></g>`).join('')}
     <g class="cue-steps">${[0,1,2,3].map(i=>`<path id="cdCueStep${i}" d="M${77+i*9} 85h4"/>`).join('')}</g>`;
   $('#cdBeatRow').innerHTML=Array.from({length:CD.perf.meter},(_,i)=>`<i>${i+1}</i>`).join('');
-  $('#cdLevel').style.top='47.4%';
+  $('#cdLevel').style.top=$('#cdLevelLine').style.top='47.4%';
   CD.cueNodes={svg,now:$('#cdCueNow'),next:[$('#cdCueNext0'),$('#cdCueNext1')],steps:[0,1,2,3].map(i=>$('#cdCueStep'+i)),beats:Array.from($('#cdBeatRow').children),pad:$('#cdPad')};
 }
 function cdDrawCue(now){
@@ -535,6 +557,7 @@ function bindConduct(){
   $('#btnConduct').addEventListener('click', () => openConduct());
   $('#btnSave').addEventListener('click', () => { const rec = S.recs.find(r => r.id === $('#recSel').value); if(rec) saveRecording(rec); });
   $('#cdClose').addEventListener('click', closeConduct);
+  $('#cdGuideGo').addEventListener('click', cdGuideClose);
   const pad = $('#cdPad');
   pad.addEventListener('pointerdown', cdTap);
   pad.addEventListener('keydown', e => { if((e.key === ' ' || e.key === 'Enter')&&!e.isComposing&&!e.altKey&&!e.ctrlKey&&!e.metaKey){ e.preventDefault();if(!e.repeat) cdTap(e); } });
