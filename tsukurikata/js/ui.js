@@ -1776,6 +1776,24 @@ const practiceIcon=id=>uiIcon({long:'breath',tune:'tuning',metro:'metronome',phr
 const pickGrid = (key, cur, auto) => `<div class="pgrid" role="group" aria-label="今週の練習">`
   + `<button class="pchip" type="button" data-pset="${key}" data-menu="" aria-pressed="${cur === ''}">${practiceIcon('auto')}<span><b>おまかせ</b><small>${auto ? MENU_BY[auto].name : '部員ごと'}</small></span></button>`
   + MENU.filter(x => menuOpen(S, x.id)).sort((a,b)=>{const first=['care','prep-rest'].includes(U.pickReturn)?'rest':U.pickReturn==='diag'?U.diagReturn?.menu:null;return Number(b.id===first)-Number(a.id===first);}).map(x => `<button class="pchip" type="button" data-pset="${key}" data-menu="${x.id}" aria-pressed="${cur === x.id}">${practiceIcon(x.id)}<span><b>${x.name}</b><small>${menuUp(x.id)}</small></span></button>`).join('') + '</div>';
+// 今週の重点を選ぶ一覧（力4つと、部員のいるパート）。いまの部のランクを添える。選ぶだけで、練習の指示は変えない
+// 顧問になった最初の年の4月は出さない（はじめての人が押すところを増やさない）
+const FOCUS_KEY = 'focus';
+const focusIcon = fo => uiIcon(!fo ? 'star' : fo.k === 'sec' ? 'members' : {pitch: 'tuning', rhythm: 'metronome', tone: 'breath', expr: 'note'}[fo.id]);
+function focusGrid(){
+  const cur = focusOf(S)?.id || '', secs = SECTIONS.filter(x => S.members.some(m => secOf(m) === x.id));
+  const secAvg = id => { const ms = S.members.filter(m => secOf(m) === id); return ms.reduce((a, m) => a + avgStat(m), 0) / ms.length; };
+  const chip = (id, icon, name, sub) => `<button class="pchip" type="button" data-fset="${id}" aria-pressed="${cur === id}">${icon}<span><b>${name}</b><small>${sub}</small></span></button>`;
+  return '<p class="small">先生が今週とくに見るところ。よく伸びるぶん、体力を多く使う。</p>'
+    + `<div class="pgrid" role="group" aria-label="今週の重点">`
+    + chip('', uiIcon('week'), 'なし', 'いつもどおり')
+    + STAT_KEYS.map(k => chip(k, focusIcon({k: 'stat', id: k}), STAT_LABEL[k], `全員${rankBadge(bandAvg(S, k))}`)).join('')
+    + secs.map(x => chip(x.id, uiIcon('members'), x.name, `パート${rankBadge(secAvg(x.id))}`)).join('') + '</div>';
+}
+function focusLine(){
+  const fo = focusOf(S), open = U.pick === FOCUS_KEY;
+  return `<div class="wfocus${fo ? ' own' : ''}"><span>今週の重点</span><button class="pick" type="button" data-pick="${FOCUS_KEY}" aria-expanded="${open}" aria-label="今週の重点を選ぶ">${focusIcon(fo)}<b>${fo ? fo.name : 'なし'}</b></button>${open ? focusGrid() : ''}</div>`;
+}
 // 選ぶ前の行へ戻れるようにし、キーボードの位置も保つ。
 function closePracticePicker(){
   const key=U.pick,top=U.pickScroll,from=U.pickReturn;U.pick=null;U.pickReturn=null;renderWeek();
@@ -1856,7 +1874,7 @@ function planHtml(ev){
   const tutti = (count.tutti || 0) + (count.hall || 0);
   // 練習の指示はたたんでおく（毎週の画面を短く）。はじめの年・小さな部・疲れた子がいる週・一覧を開いているときは開いておく。開け閉めはその週のあいだ覚える
   const weekKey = `${stateKey}:${S.week}`;
-  const planOpen = U.planOpen?.key === weekKey ? U.planOpen.open : (foundingYear(S) && S.week < 8) || ms.length <= 8 || tired.length > 0 || !!U.pick;
+  const planOpen = U.planOpen?.key === weekKey ? U.planOpen.open : (foundingYear(S) && S.week < 8) || ms.length <= 8 || tired.length > 0 || (!!U.pick && U.pick !== FOCUS_KEY);
   return `<div class="plan">
     ${foundingYear(S) && S.week < 4 ? '<p class="small">「おまかせ」のままの部員は、部の方針で自分の練習を決める。指示したい部員だけ、今週の練習を選ぼう。合奏は出た人が多いほど、部のまとまりが伸びる。</p>' : ''}
     ${S.pieceId && !setActive(S) ? `<p class="plan-piece">練習している曲：<b>${esc(PIECES[S.pieceId].title)}</b><small>譜読み</small>${rankBadge(readAvg(S, S.pieceId))}</p>` : ''}
@@ -1870,6 +1888,7 @@ function planHtml(ev){
     <div class="psecs"><div class="rkhead"${tipAttr('ランク')}><span></span><span>体力</span><span class="rks">${planCols().map(([, nm]) => `<i>${nm}</i>`).join('')}</span></div>${rows}</div>
     ${S.pieceId && !S.finalWeek && S.week >= 8 && nextContest(S).w > S.week && !prep?.contest ? lineupLine() : ''}
     </details>
+    ${foundingYear(S) && S.week < 4 ? '' : focusLine()}
     <div class="transport"><button class="btn primary" type="button" data-act="practice">この内容で1週間すすめる</button><button class="btn" type="button" data-act="practicemany">次の予定まで進める</button></div>
   </div>`;
 }
@@ -2897,6 +2916,7 @@ function bind(){
     if(b.dataset.polall){ commit(setPolicy(S, b.dataset.polall)); renderWeek();document.querySelector(`[data-polall="${b.dataset.polall}"]`)?.focus({preventScroll:true});return; }
     // 今週の練習：ボタンで一覧を開き、選ぶと閉じる（パートの「まとめて選ぶ」は、そのパートの全員に）
     if(b.dataset.pick){ haptic('tap');openPracticePicker(b.dataset.pick);return; }
+    if(b.dataset.fset != null){ haptic('tap'); commit(setFocus(S, b.dataset.fset)); closePracticePicker(); return; }
     if(b.dataset.pset){
       haptic('tap');
       const key = b.dataset.pset, v = b.dataset.menu || null, sec = key.startsWith('sec:') ? key.slice(4) : null;
