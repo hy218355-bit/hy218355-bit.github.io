@@ -1708,7 +1708,10 @@ function concertOutcome(s, ev, q, perf, a){
     // 入部する1年生の数は、部の評判と今日の演奏しだい（席が足りなければ控えに入る）
     const empty = SEATS.filter(x => !s.members.some(m => m.seat === x.id)).length;
     const n = clamp(Math.round(1.5 + (s.rep ?? 30) / 8 + (q - 40) / 12 + (s.morale > 70 ? 1 : 0)), 1, Math.max(1, empty + 2));
-    const show = showSecs(s), shown = show.length ? `${show.map(x => SEC[x].name).join('や')}を見て、目をかがやかせている子もいた。` : '';
+    // 見せた楽器に目をかがやかせる。いまの部にいない楽器（選ばなかったときの、足りない楽器）は、見せられないので「やってみたい」
+    const show = showSecs(s), names = list => list.map(x => SEC[x].name).join('や');
+    const here = show.filter(x => seated(s).some(m => SEAT[m.seat].sec === x)), away = show.filter(x => !here.includes(x));
+    const shown = (here.length ? `${names(here)}を見て、目をかがやかせている子もいた。` : '') + (away.length ? `${names(away)}をやってみたい、という子もいた。` : '');
     return {recruits: n, show, text: (q >= 60 ? `演奏が終わると大きな拍手が起きた。${n}人の1年生が入部を考えてくれているらしい。`
       : q >= 35 ? `拍手はまばらだったが、${n}人の1年生が興味を持ってくれたようだ。` : `音はまだそろわなかったが、最後まで吹ききった。${n}人の1年生が見学に来てくれそうだ。`) + shown};
   }

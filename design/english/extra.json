@@ -102,5 +102,17 @@
   "ぴったり合うと、出だしがそろう。途中で止まっても、演奏は続く。": "When you tap right on the beat, entrances line up. If you stop, the band keeps playing.",
   "はじめる": "Start",
   "演奏が始まった。このままタップを続けよう": "The music has started. Keep tapping.",
-  "光に合わせてタップすると、部員がその速さについてくる。上を押すと大きく、下を押すと小さく。ぴったり合うと出だしがそろい、歌い方が少しよくなる。途中で止まっても、演奏は続く。": "Tap with the light and the band follows your speed. Tap high for loud, low for soft. When you tap right on the beat, entrances line up and phrasing improves a little. If you stop, the band keeps playing."
+  "光に合わせてタップすると、部員がその速さについてくる。上を押すと大きく、下を押すと小さく。ぴったり合うと出だしがそろい、歌い方が少しよくなる。途中で止まっても、演奏は続く。": "Tap with the light and the band follows your speed. Tap high for loud, low for soft. When you tap right on the beat, entrances line up and phrasing improves a little. If you stop, the band keeps playing.",
+  "音楽が平板に聞こえます。フレーズの山をどこに作るか、全員で共有しましょう。": "The music felt flat. Agree together on where each phrase should peak.",
+  "{0}をやってみたい、という子もいた。": "Some said they would like to try {0}.",
+  "気楽な本番": "Relaxed performance",
+  "大事な本番": "Important performance",
+  "大きな本番": "Major performance",
+  "点（{0}）{1}": "points ({0}){1}",
+  "{0}・審査員平均 {1}点・{2}": "{0} · Judges' average {1} · {2}",
+  "この曲で決定": "Confirm this piece",
+  "去年の音": "Last year's sound",
+  "去年 → いま": "Last year → now",
+  "「去年の音」は、去年の最後のコンクールの部員が、いまの曲を今と同じ譜読みで吹いた音です。録音と部員の記録は変わりません。": "“Last year's sound” is last year's final competition lineup playing the current piece at today's reading level. Recordings and member records are unchanged.",
+  "4月の記録を、今と同じテンポ・抑揚・会場・短い範囲で聴きます。部員と担当は、その時のまま。体力や人数の変化も音に出ます。「去年の音」は、去年の最後のコンクールの部員が、いまの曲を今と同じ譜読みで吹いた音です。録音と部員の記録は変わりません。": "Hear April's recording at the same tempo, phrasing, venue and short passage as today. Players and instruments stay as they were then. Changes in stamina and numbers are part of the sound too. “Last year's sound” is last year's final competition lineup playing the current piece at today's reading level. Recordings and member records are unchanged."
 }

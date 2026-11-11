@@ -32,6 +32,11 @@ out.update({
  'フルート':'Flute','クラリネット':'Clarinet','サックス':'Saxophone','トランペット':'Trumpet','ホルン':'Horn','トロンボーン':'Trombone',
 })
 out.update(json.loads((HERE/'extra.json').read_text()))
+# 見せる楽器・足りない楽器の並び（「AやB」）は、組み合わせをすべて用意する。
+sections=['フルート','ダブルリード','クラリネット','サックス','トランペット','ホルン','トロンボーン','低音','パーカッション']
+for first in sections:
+ for second in sections:
+  if first!=second:out.setdefault(first+'や'+second,out[first]+' and '+out[second][0].lower()+out[second][1:])
 # 元の文にない変数を参照すると、名前や数値が抜けるので生成を止める。
 for ja,en in out.items():
  if not isinstance(en,str):raise ValueError(ja)

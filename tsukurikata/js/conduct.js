@@ -156,8 +156,15 @@ function openConduct(stage = null){
   cancelAnimationFrame(CD.raf);
   CD.raf = requestAnimationFrame(cdFrame);
 }
+// 本番を聴くとき：いま吹いている所の名前（曲の区間）を、進み具合の線の下に出す
+function cdSpanAt(t){
+  const pf=U.shown,pc=pf&&PIECES[pf.pieceId];
+  const name=pc&&pf.t2b&&t>=0?pc.spans[spanAt(pc,pf.t2b(Math.min(t,pf.total)))]?.name||'':'';
+  if(CD.spanName!==name){CD.spanName=name;$('#cdSpan').textContent=name;}
+}
 // 指揮しないで本番を聴くとき：タップする所は出さず、舞台の部員だけを大きく見せる
 function openWatch(perf, title){
+  CD.spanName=null;$('#cdSpan').textContent='';
   cancelAnimationFrame(CD.raf);
   CD.sel=null;$('#cdMember').hidden=true;soloAll();
   CD.phase = 'watch'; CD.stage = null; CD.perf = perf;

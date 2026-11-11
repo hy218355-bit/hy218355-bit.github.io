@@ -199,7 +199,7 @@ function playPerf(perf, label, onEnd, opts = {}, onWaitCancel = null){
     if(!E.pb) return;
     const t = U.lastT = E.now();
     if(!tabHidden('play')){ drawStage(t); drawRoll(U.shown, t); }
-    if(!$('#conduct').hidden){ drawStage(t, $('#cdStage'), CD.who); $('#cdProg').style.width = `${clamp01(t / U.shown.total) * 100}%`; }
+    if(!$('#conduct').hidden){ drawStage(t, $('#cdStage'), CD.who); $('#cdProg').style.width = `${clamp01(t / U.shown.total) * 100}%`; if(CD.phase === 'watch') cdSpanAt(t); }
     if(t > U.shown.total + 0.8){
       const p = E.pb; E.pb = null; p.finish();
       endPlay(true);
@@ -891,6 +891,8 @@ function mentalNote(p){
   return `<p class="small mental-note">${fr.length ? `緊張で頭が真っ白に：${fr.join('、')}` : ''}${fr.length && zn.length ? '　' : ''}${zn.length ? `いつも以上の音：${zn.join('、')}` : ''}</p>`;
 }
 // 本番の大きさ（緊張のしやすさ）。その日の部員の様子は舞台袖（wingsHtml）に出す
+// 結果に添える本番の大きさ（数字ではなく、舞台袖と同じ3段階の言葉で）
+const stageSize = n => n <= 3 ? '気楽な本番' : n <= 6 ? '大事な本番' : '大きな本番';
 function moodText(n){
   return n <= 3 ? '気楽な本番。いつもの力を出しやすい。' : n <= 6 ? '大事な本番。緊張で、実力より少し下がりそうだ。' : '大きな本番。緊張で、実力を出しきれないかもしれない。';
 }
@@ -1923,7 +1925,7 @@ function renderStageResult(w, ev){
     return;
   }
   if(p.kind === 'concert'){
-    w.innerHTML = `<div class="stagecard"><span class="tag">本番</span><h3>${ev.title}</h3><p class="small">演奏の出来 <b class="countup" data-key="q:${p.recId}" data-to="${Math.round(p.q)}" data-ms="1200">${FX.done.has(`q:${p.recId}`) ? Math.round(p.q) : 0}</b>点（緊張 −${p.nerves}）${conductNote(p)}</p>${mentalNote(p)}<p class="txt">${esc(p.text)}</p>${foundingYear(S) && p.q < 10 ? '<p class="small">できたばかりの部の、最初の音。ここから練習を重ねていく。年度の終わりに、4月の録音と最後の本番を聴き比べられる。</p>' : ''}
+    w.innerHTML = `<div class="stagecard"><span class="tag">本番</span><h3>${ev.title}</h3><p class="small">演奏の出来 <b class="countup" data-key="q:${p.recId}" data-to="${Math.round(p.q)}" data-ms="1200">${FX.done.has(`q:${p.recId}`) ? Math.round(p.q) : 0}</b>点（${stageSize(p.nerves)}）${conductNote(p)}</p>${mentalNote(p)}<p class="txt">${esc(p.text)}</p>${foundingYear(S) && p.q < 10 ? '<p class="small">できたばかりの部の、最初の音。ここから練習を重ねていく。年度の終わりに、4月の録音と最後の本番を聴き比べられる。</p>' : ''}
       <div class="transport"><button class="btn small" type="button" data-act="playrec" data-id="${p.recId}">▶ もう一度聴く</button><button class="btn small" type="button" data-act="saverec" data-id="${p.recId}">⤓ 保存</button><button class="btn primary" type="button" data-act="next">${ev.final ? (hasSeniors(S) ? '3年生の引退へ' : '冬へ') : '次の週へ'}</button></div></div>`;
     // コンクールは結果発表の読み上げがあるので、数え上げは演奏会だけ
     requestAnimationFrame(() => fxCountUps(w));
@@ -1933,7 +1935,7 @@ function renderStageResult(w, ev){
   const nm = {gold: '金賞', silver: '銀賞', bronze: '銅賞'}[j.award];
   const headTxt = j.rep ? `${L.rep}への代表に選ばれた！` : p.division === 'B' ? ({gold: 'B部門で金賞！', silver: 'B部門で銀賞。', bronze: 'B部門で銅賞。来年こそ。'}[j.award]) : j.award === 'gold' && L.rep ? '金賞。でも代表には届かなかった（ダメ金）。' : j.award === 'gold' ? '全国大会で金賞。' : j.award === 'silver' ? '銀賞。手応えはあった。' : '銅賞。来年こそ。';
   w.innerHTML = `<div class="result" style="--award:var(--${j.award})">
-    <div class="award"><span class="stamp">${nm}</span><div><b>${headTxt}</b><p class="small">${L.name}${p.division ? `（${p.division}部門）` : ''}${p.parts ? `・課題曲 ${p.parts.set}点・自由曲 ${p.parts.free}点` : ''}・審査員平均 ${j.avg.toFixed(1)}点・緊張 −${p.nerves}${conductNote(p)}</p>${mentalNote(p)}</div></div>
+    <div class="award"><span class="stamp">${nm}</span><div><b>${headTxt}</b><p class="small">${L.name}${p.division ? `（${p.division}部門）` : ''}${p.parts ? `・課題曲 ${p.parts.set}点・自由曲 ${p.parts.free}点` : ''}・審査員平均 ${j.avg.toFixed(1)}点・${stageSize(p.nerves)}${conductNote(p)}</p>${mentalNote(p)}</div></div>
     <ol class="judges">${j.judges.map(x => `<li><span class="grade">${x.grade}</span><p class="cmt"><small>${esc(x.name)}・${x.score}点</small>${esc(x.comment)}</p></li>`).join('')}</ol>
     <div class="transport">${p.setRecId ? `<button class="btn small" type="button" data-act="playrec" data-id="${p.setRecId}">▶ ${partLabel(ev, true)}</button>` : ''}<button class="btn small" type="button" data-act="playrec" data-id="${p.recId}">▶ ${p.setRecId ? partLabel(ev, false) : '本番の録音'}</button><button class="btn small" type="button" data-act="saverec" data-id="${p.recId}">⤓ 保存</button><button class="btn primary" type="button" data-act="next">${j.rep ? '次の大会に向けて練習を続ける' : 'シーズンを終える'}</button></div></div>`;
 }
@@ -2445,6 +2447,18 @@ function difficultyBadge(pid){
   const n = pieceDifficulty(pid);
   return `<button class="piece-difficulty" type="button" data-difficulty="${n}" aria-label="${esc(PIECES[pid].title)}の難しさ ${n}/5"${tipAttr('曲の難しさ','星が多い曲ほど、覚えるまでに練習時間がかかる。曲の練習も合奏も、譜読みがゆっくり進む。うまい部員や「譜読みが速い」スキルを持つ部員は、早く覚えられる。すでに覚えた分はそのまま残る。')}><span>難しさ</span><span class="difficulty-stars" aria-hidden="true">${Array.from({length:5},(_,i)=>`<span class="difficulty-star${i<n?' on':''}">${uiIcon('star')}</span>`).join('')}</span></button>`;
 }
+// 曲を決めるボタン：1回目は「この曲で決定」に変わるだけ。別のボタンを押すか、描き直されると元へ戻る。続けて2回押したとき（0.4秒以内）は数えない
+function disarmPiece(){
+  const x = U.pieceArm; U.pieceArm = null;
+  if(x?.b.isConnected){ x.b.textContent = x.label; x.b.removeAttribute('data-armed'); }
+}
+function armPiece(b){
+  const x = U.pieceArm;
+  if(x?.b === b){ if(performance.now() - x.at < 400) return false; U.pieceArm = null; return true; }
+  U.pieceArm = {b, label: b.textContent, at: performance.now()};
+  b.textContent = 'この曲で決定'; b.dataset.armed = '1';
+  return false;
+}
 function pieceCard(id, {tag = '', note = '', act, label}){
   const pc = PIECES[id];
   // 作曲者と曲の説明は「どんな曲？」の中に置く。
@@ -2929,6 +2943,9 @@ function bind(){
       $('[data-out-result-title]')?.focus({preventScroll:true});$('.outing-result')?.scrollIntoView({block:'start',behavior:!fxCalm()&&U.fxMode==='full'?'smooth':'auto'});return;
     }
     const act = b.dataset.act;
+    // 曲はその年ずっと練習するので、1回押しただけでは決めない。同じボタンをもう一度押して決める
+    if(U.pieceArm && U.pieceArm.b !== b) disarmPiece();
+    if((act === 'choose' || act === 'chooseset') && !armPiece(b)) return;
     if(act === 'preview' || act === 'model'){
       listenPiece(b.dataset.pid,act);
     }

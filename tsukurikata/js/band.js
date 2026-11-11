@@ -722,7 +722,8 @@ function commentFor(dim, a, good){
       const s = worstSec(a, 'tone', -1);
       return a.cracks > 3 ? `音が裏返る場面が${a.cracks > 20 ? '何度も' : a.cracks + '回'}ありました。${s || ''}は息の支えを見直しましょう。` : `${s || '全体'}の音の出だしが不安定で、響きが薄く感じます。`;
     }
-    case 'expr': return '正確ですが、音楽が平板に聞こえます。フレーズの山をどこに作るか、全員で共有しましょう。';
+    // 「正確ですが」は、音程とリズムがそろい、間違いや裏返りがほとんどない演奏にだけ言う
+    case 'expr': return (a.score.pitch >= 70 && a.score.rhythm >= 70 && a.wrong <= 2 && a.cracks <= 3 ? '正確ですが、' : '') + '音楽が平板に聞こえます。フレーズの山をどこに作るか、全員で共有しましょう。';
     case 'balance': {
       const loud = worstSec(a, 'loud', 1);
       return `${loud || '伴奏'}が大きく、旋律が埋もれてしまう場面がありました。`;
