@@ -1,0 +1,142 @@
+f31bd2f337 Apuntemos alto. Y practiquemos para ello
+7d286c4648 Prometió al profesor responsable aspirar en serio al nacional.
+b55f587892 La noticia corrió por toda la banda, y el ensayo del día siguiente fue más concentrado que de costumbre.
+624c53826e Cuidemos cada actuación, una a una
+9f350c875f «Primero, la próxima actuación», dijo {0}, asintiendo.
+be95a97175 {0} ({1}) dijo: «Hace poco vino un exalumno y dijo: “Cómo ha cambiado esta banda”».
+be208404d2 Es una banda que han construido entre todos
+9e16727194 Contento, {0} colgó una foto antigua de la banda en la pared de la sala.
+74b7f2fe16 Ahora les toca a ustedes cambiarla
+41eb613e8e «Quiero dejar el sonido de nuestra generación», dijo {0}.
+f706a028d4 {0} ({1}) dijo en voz baja: «Los graves no se notan, ¿verdad?…»
+714bdc9ba6 Los graves son la base del sonido de la banda
+96fdfc327f Le dijeron que los graves son la base de la banda, y empezó a querer su propio sonido.
+c1013a3454 Al quitar la parte de {0} en el ensayo, la banda sonó ligera e insegura. {1} se irguió un poco.
+9f38f3a629 Busquemos obras donde lleves la melodía
+3f8ffdb382 {0} buscó obras en las que los graves llevan la melodía y las tocaba en los recreos.
+fc9d94251f {0} (percusión) suspiró: «En percusión cambiamos tanto de instrumento en cada obra… Hay muchísimo que recordar».
+49d11a7ae7 Resúmelo en un cuaderno, instrumento por instrumento
+fe24210489 El cuaderno de {0} se llenó de técnicas para cada instrumento y de dónde cambiar en la partitura.
+6918c1d76c Empieza por meterte el tempo en el cuerpo
+fb66ce5ee8 {0} practicó golpeando el pupitre al ritmo del metrónomo.
+df4785388c {0} ({1}) vino con {2} ({3}): «Nos gustaría probar un dúo».
+4b5390de88 Genial. Escúchense mientras tocan juntos
+51c87ce6fe Tocó un dúo con {0}.
+d0aebadb70 A la hora del almuerzo, su dúo se oía una y otra vez en el aula de música.
+50ebe8abd3 Prueben a tocarlo para todos en el festival escolar
+e166ff8fc2 Los dos empezaron a practicar para el festival escolar.
+79c240e074 {0} ({1}) vino a consultarte: «Mi profesor de secundaria me ofreció clases particulares…»
+c679b4b1c2 Buena oportunidad. Cuenta con mi apoyo
+583fb059ac {0} empezó a ir a clase una vez al mes y compartía lo aprendido con su sección.
+d9bc001849 Primero, cuida la práctica de la banda
+9207e70b0a «En la banda también se aprende mucho», dijo {0} sonriendo.
+b33e0b4c85 {0} ({1}) llegó contento: «¡En la última actuación saqué el mejor sonido de mi vida!»
+ef27c1f0fb Fue increíble. Recuerda esa sensación
+dc1b5a271d {0} anotó en un cuaderno cómo se sintió ese día.
+8d62834510 La próxima vez, apunta más alto
+38e01be2c4 «La próxima vez también resolveré mis puntos flojos», dijo {0}.
+0cdc8a6643 {0} ({1}) habló con dificultad: «Un compañero de clase me invitó a unirme a otro club…»
+b3e37f6093 ¿Y si sigues tocando aquí un poco más?
+5cd3e71568 Le invitaron a otro club, pero decidió quedarse en la banda.
+a960d58263 {0} lo pensó un momento: «Sí, quiero seguir tocando aquí».
+4ee4cbe76f Puedes visitar los dos antes de decidir
+72997c2b5e {0} visitó el otro club y volvió a la semana siguiente: «De verdad me encanta tocar un instrumento».
+d37b553ae6 {0} ({1}) dijo: «En la próxima actuación viene mi familia a oírme por primera vez. Estoy algo nervioso».
+7975131363 Que tu familia oiga tu mejor sonido
+3eb5894263 {0} cuidaba las notas largas diarias más que nunca.
+dae6596c37 Sé tú mismo y disfrútalo
+d5a028608c «Lo disfrutaré», dijo {0} sonriendo.
+3f7b784c6a {0} ({1}) dijo: «Aunque afine con el afinador, a veces el acorde no suena bonito».
+2cc8cfe939 Dentro de un acorde, la afinación se ajusta un poco de oído
+82730cad9c Aprendió que, dentro de un acorde, ajustar un poco la afinación de oído lo hace resonar.
+f2d70b11cf {0} y su sección sostuvieron un acorde ajustando la afinación poco a poco. Cuando el acorde «sonó», todos se miraron.
+9616217ebd Escucha también a las otras secciones
+160e5a9a4b En el ensayo, {0} empezó a prestar atención al sonido de las otras secciones.
+0bae63ecea Charla: {0}
+432a649862 Un concierto de orquesta
+8ec8115e2b En el sorteo del barrio comercial ganaste tres entradas para un concierto de una orquesta profesional. Puedes llevar hasta tres miembros.
+9c902f6c2e Los de flauta, oboe, fagot, clarinete y trompa pueden escuchar de cerca su propio instrumento
+783265aa66 Le llevaron a un concierto de orquesta. Escuchó cómo canta su instrumento entre las cuerdas.
+67dfe03f25 {0} habló del concierto todo el camino de vuelta en tren. Desde el ensayo siguiente, su fraseo cambió un poco.
+3a8574a57f Un concierto de quinteto de metales
+59ed9c6a12 Llegaron dos invitaciones para un concierto de un quinteto de metales profesional. Puedes llevar hasta dos miembros.
+d580f0ca46 Trompeta, trompa, trombón y graves pueden oír de cerca un sonido modelo
+ff9970675d Escuchó un quinteto de metales profesional y quiso sacar un sonido así.
+39a2d0bf70 Desde el día siguiente, {0} dedicó más tiempo a las notas largas.
+43f109e29f Clase breve con un profesional
+280988e363 Una tienda de música ofrece una clase breve con un músico profesional. Solo puede apuntarse uno.
+6e177f5edf Cuanto más margen de mejora, más provecho
+61b12a1d27 Recibió una clase de un profesional, que revisó con cuidado sus puntos débiles.
+40296f010a {0} llenó la partitura de notas sobre lo aprendido.
+73237ef9dd Jornada de ajuste de instrumentos
+0c58609ebf Una tienda de música organiza una jornada de ajuste. Hasta tres miembros pueden revisar su instrumento.
+0178d45482 A quien aún le cuesta sacar sonido, el ajuste le hará tocar mucho más fácil
+ed141996bf Le ajustaron el instrumento y el aire entraba con facilidad.
+17323c63b5 «No sabía que podía sonar tan fácil», dijo {0}, sorprendido.
+ad4f685a17 Taller de instrumentos en una primaria
+9b5f0a6308 Una escuela primaria cercana pidió ayuda para un taller de instrumentos. Pueden ir dos.
+f00715c687 Los de segundo y tercero, al enseñar, revisan también su propio sonido
+dd20e36193 Enseñó a tocar instrumentos a niños en un taller de primaria.
+18547aeac8 Un niño al que enseñó {0} sacó su primer sonido y saltó de alegría. De vuelta: «Enseñar es difícil, pero divertido».
+d78d7ba235 Jazz en directo
+2344ac3653 Un local junto a la estación tiene un concierto de jazz para todas las edades. Puedes llevar hasta tres miembros.
+f85dd5003c Saxo, trompeta, trombón, graves y percusión pueden sentir el groove de verdad
+99f1f4a0d7 Escuchó jazz en directo y sintió el ritmo en todo el cuerpo.
+e2fa6443e7 {0} fue marcando el ritmo con las manos todo el camino a casa.
+e1badfc4df Práctica con el coro
+a7d73eb639 El coro invitó a la banda a practicar canto juntos. Pueden ir hasta cuatro.
+5e2251285a Quien tiene la afinación floja puede encontrar las notas con su propia voz
+e8c0991362 Cantó con el coro y encontró la afinación con su propia voz.
+2ab85b8244 {0} empieza a oír su propia nota dentro del acorde.
+48a49254a0 Una entrevista de radio
+0531c86da6 La radio local quiere entrevistar a dos miembros para un programa sobre la banda.
+4d89668ade Buena experiencia para quien se pone nervioso ante la gente
+3d8e9f5aa4 Presentó la banda en la radio. Con nervios, pero habló con claridad.
+480df1235f El día de la emisión, todos rodearon la radio del aula de música. Cuando sonó la voz de {0}, estallaron los aplausos.
+433307039c Jornada de puertas abiertas del conservatorio
+2957d4fae2 Un conservatorio celebra una jornada de puertas abiertas. Puedes llevar a dos de visita.
+20d8b0f364 Un día especialmente importante para los de tercero que piensan en su futuro
+5b0e183d11 Visitó un conservatorio y vio a gente que practica horas cada día.
+e29ff72e02 {0} se encerró en el aula de música nada más volver: «Esa gente toca horas todos los días».
+3a81c5695a Concierto de un exalumno
+68ab31a75f Un exalumno invitó a la banda al concierto de su banda universitaria. Pueden ir hasta tres.
+656a53207c Para los de primero, el sonido de los mayores es un buen modelo
+9ddbf07a36 Fue a oír a un exalumno en el concierto de su universidad.
+6739aa5927 {0} se puso contento cuando el exalumno le dijo: «Te estás esforzando».
+57c9bc5403 Taller de percusión
+5b5ebaab35 El Auditorio municipal organiza un taller de percusión. Pueden ir hasta dos.
+10227452cd Cambia la forma de sentir el ritmo, tanto en percusión como en otros instrumentos
+ce6f209d83 Fue a un taller de percusión y practicó sentir el «flujo» del pulso, no solo los «puntos».
+bcbdce14a2 {0} daba palmas con el metrónomo, intentando sentir el flujo de cada pulso.
+8a4233fa46 Visita a la sala del concurso
+a6d0fdcc3b La sala donde será el concurso ofrece una visita guiada. Pueden ir hasta tres.
+724e606cda Ver el escenario antes ayuda a calmarse a quien se pone nervioso
+a15dcdb87a Visitó la sala del concurso, subió al escenario y miró las butacas.
+f580d3d026 «En la actuación estaremos en ese escenario», dijo {0}, con otra expresión.
+6d7422d081 Clase magistral en el conservatorio
+f4c6b6f151 Un conservatorio cercano ofrece una clase abierta para estudiantes de secundaria. Pueden asistir dos.
+bb344ebcef Cuanto más nivel, más detalles se aprenden
+71c6a6419e Asistió a una clase magistral y aprendió a dar forma a las frases.
+9dcd68965b {0} probó lo aprendido en el siguiente ensayo.
+550be75ace Concierto anual de otra escuela
+c1ee1bcb3f Un instituto cercano invitó a la banda a su concierto anual. Puedes llevar hasta cuatro.
+644daf96d9 Oír a otra escuela es un buen estímulo para los de primero
+fa697de5ab Fue al concierto anual de otra escuela.
+805d05a11d «Sus graves eran impresionantes», dijo {0} con los ojos brillantes.
+51ad6fbf41 Práctica de sección con otra escuela
+7527005f85 Un instituto cercano propuso una práctica de sección conjunta. Pueden ir hasta tres.
+2dfff1907f Las secciones pequeñas pueden practicar con más gente del mismo instrumento
+fef3b46798 Fue a una práctica de sección conjunta e hizo amigos que tocan su mismo instrumento.
+bcc08cb8f9 {0} volvió tras intercambiar contactos con alumnos de la otra escuela.
+72a99e998f Prueba en la feria de instrumentos
+c1e1974e4f Hay una feria de instrumentos junto a la estación y los estudiantes pueden probarlos. Pueden ir hasta dos.
+bd00b261b0 Quien toca desde secundaria nota bien las diferencias entre instrumentos
+d5409aa19e Probó varios instrumentos en una feria.
+a3bbf61592 «Cuánto cambia el sonido de un instrumento a otro», dijo {0}.
+2bdb97d3d6 Concierto en una residencia de mayores
+d00c2ee33c Una residencia de mayores cercana pidió un concierto. Pueden ir cinco.
+18c637f76a Un público cálido es buena experiencia para quien se pone nervioso
+2cc6b94390 Tocó en una residencia mientras los mayores daban palmas.
+5534f727f1 Tras tocar, a {0} le dieron las gracias una y otra vez. Se le veía feliz.
+5249d127bc Suceso: {0}
+d23401a224  afinaron a la perfección, sin batimentos.

@@ -35,7 +35,7 @@ d9aa9e825f Laisser faire le temps
 7c77f977c1 Une semaine de gêne, puis tout est revenu à la normale sans bruit.
 a0422bc285 {0} ({1}) adore astiquer son instrument : « Je ne vois pas le temps passer. »
 2c24161f67 Ce soin se verra aussi dans ton son
-87ea7ac540 Tout content, {0} a commencé les notes tenues sur l'instrument étincelant.
+87ea7ac540 Tout content, {0} a commencé les sons filés sur l'instrument étincelant.
 88a533a371 Lui confier l'entretien des instruments du pupitre
 7ea476b968 {0} a montré au pupitre comment entretenir les instruments. Ils sonnent tous plus librement.
 b7b4b7cd69 {0} ({1}) a dit : « Un ami du collège est dans l'orchestre de {2}. Je ne veux surtout pas perdre contre lui au concours. »
@@ -64,7 +64,7 @@ b0419e9804 Le pupitre a joué un morceau de sa composition.
 e05cb8be1c Pas besoin de forcer pour le matin
 4f65c6a97d {0} a eu l'air soulagé. En échange, l'arrivée en salle de musique se fait plus tôt après les cours.
 439df3f80e Tu pourrais prendre un train plus tôt ?
-be1b1f8c3c {0} prend maintenant un train plus tôt et joue des notes tenues seul dans la salle de musique silencieuse.
+be1b1f8c3c {0} prend maintenant un train plus tôt et joue des sons filés seul dans la salle de musique silencieuse.
 c9c3fb1ca5 {0} ({1}) a dit : « Je veux m'investir à fond dans la fête de classe et dans l'orchestre. »
 7d48dce532 Faisons bien les deux
 dd21036855 {0} court partout : la classe pendant les pauses, l'orchestre après les cours.
@@ -102,7 +102,7 @@ b5c434ac3a {0} ({1}), capitaine, est resté après la répétition : « Je suis 
 9998fff223 A décidé de partager le travail de capitaine au lieu de tout porter seul.
 7bb44194da Le lendemain, {0} a réuni la vice-capitaine et les chefs de pupitre pour répartir les rôles. L'ambiance s'est allégée.
 0357c32d41 Commence par guider avec ton propre son
-11a4b8b371 {0} est arrivé avant tout le monde et a commencé les notes tenues.
+11a4b8b371 {0} est arrivé avant tout le monde et a commencé les sons filés.
 877516dda8 {0} ({1}), chef de pupitre, a dit : « Le son du pupitre ne s'unifie pas. J'enseigne mal ? »
 bf182a483f Prendre le temps de s'accorder lentement en pupitre
 da1f1d6a3d Le pupitre de {0} s'est mis à s'accorder à l'oreille dans un coin de la salle de musique, sans regarder l'accordeur.

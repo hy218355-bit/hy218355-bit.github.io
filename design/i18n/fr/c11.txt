@@ -1,0 +1,142 @@
+f31bd2f337 Visons-le. Et travaillons pour y arriver
+7d286c4648 A promis au professeur responsable de viser sérieusement le national.
+b55f587892 La nouvelle a fait le tour de l'orchestre, et la répétition du lendemain a été plus concentrée que d'habitude.
+624c53826e Soignons chaque concert, un par un
+9f350c875f « D'abord le prochain concert », dit {0} en hochant la tête.
+be95a97175 {0} ({1}) a dit : « Un ancien est passé l'autre jour et a dit : “Cet orchestre a beaucoup changé.” »
+be208404d2 C'est un orchestre que vous avez construit ensemble
+9e16727194 Tout content, {0} a accroché une vieille photo de l'orchestre au mur du local.
+74b7f2fe16 À votre promo de le faire évoluer, maintenant
+41eb613e8e « Je veux laisser le son de notre promo », dit {0}.
+f706a028d4 {0} ({1}) a dit doucement : « Les graves, on ne les remarque pas, hein… »
+714bdc9ba6 Les graves sont la base du son de l'orchestre
+96fdfc327f On lui a dit que les graves sont la base de l'orchestre, et a fini par aimer sa propre partie.
+c1013a3454 Sans la partie de {0}, l'orchestre a sonné léger et incertain. {1} s'est redressé un peu.
+9f38f3a629 Cherchons des morceaux où tu as la mélodie
+3f8ffdb382 {0} a cherché des morceaux où les graves ont la mélodie et les jouait pendant les pauses.
+fc9d94251f {0} (percussions) a soupiré : « En percussions, on change tellement d'instrument à chaque morceau… Il y a tant à retenir. »
+49d11a7ae7 Tiens un carnet instrument par instrument
+fe24210489 Le carnet de {0} s'est rempli de techniques pour chaque instrument et des endroits où changer.
+6918c1d76c Commence par avoir le tempo dans le corps
+fb66ce5ee8 {0} s'est entraîné à taper sur la table avec le métronome.
+df4785388c {0} ({1}) est venu avec {2} ({3}) : « On aimerait essayer un duo. »
+4b5390de88 Super. Écoutez-vous en jouant ensemble
+51c87ce6fe A joué un duo avec {0}.
+d0aebadb70 Leur duo résonnait souvent dans la salle de musique à l'heure du déjeuner.
+50ebe8abd3 Jouez-le devant tout le monde à la fête du lycée
+e166ff8fc2 Tous les deux ont commencé à répéter pour la fête du lycée.
+79c240e074 {0} ({1}) est venu demander conseil : « Mon prof du collège m'a proposé des cours particuliers… »
+c679b4b1c2 Belle occasion. Je te soutiens
+583fb059ac {0} a commencé des cours une fois par mois et partageait ce qu'il apprenait avec le pupitre.
+d9bc001849 Priorité d'abord aux répétitions de l'orchestre
+9207e70b0a « On apprend beaucoup ici aussi », dit {0} en souriant.
+b33e0b4c85 {0} ({1}) arrive tout joyeux : « Au dernier concert, j'ai sorti le plus beau son de ma vie ! »
+ef27c1f0fb C'était superbe. Retiens cette sensation
+dc1b5a271d {0} a noté dans un carnet ce qu'il avait ressenti ce jour-là.
+8d62834510 La prochaine fois, vise plus haut
+38e01be2c4 « La prochaine fois, je réglerai aussi mes points faibles », dit {0}.
+0cdc8a6643 {0} ({1}) a parlé avec hésitation : « Un camarade de classe m'invite à rejoindre un autre club… »
+b3e37f6093 Et si tu continuais à jouer ici encore un peu ?
+5cd3e71568 Invité dans un autre club, a décidé de rester dans l'orchestre.
+a960d58263 {0} a réfléchi un instant : « Je veux vraiment continuer à jouer ici. »
+4ee4cbe76f Tu peux visiter les deux avant de décider
+72997c2b5e {0} a visité l'autre club et est revenu la semaine suivante : « J'aime vraiment jouer d'un instrument. »
+d37b553ae6 {0} ({1}) a dit : « Ma famille vient m'écouter pour la première fois au prochain concert. J'ai un peu le trac. »
+7975131363 Fais-leur entendre ton plus beau son
+3eb5894263 {0} soignait ses sons filés quotidiens plus que d'habitude.
+dae6596c37 Reste toi-même et profite
+d5a028608c « Je vais en profiter », dit {0} en souriant.
+3f7b784c6a {0} ({1}) a dit : « Même accordé avec l'accordeur, l'accord ne sonne parfois pas juste. »
+2cc8cfe939 Dans un accord, on ajuste un peu la hauteur à l'oreille
+82730cad9c A appris qu'ajuster légèrement la hauteur à l'oreille fait résonner l'accord.
+f2d70b11cf {0} et le pupitre ont tenu un accord en ajustant peu à peu la hauteur. Quand l'accord a « sonné », tous se sont regardés.
+9616217ebd Écoute bien les autres pupitres aussi
+160e5a9a4b En répétition, {0} s'est mis à écouter attentivement les autres pupitres.
+0bae63ecea Discussion : {0}
+432a649862 Un concert symphonique
+8ec8115e2b Vous avez gagné à la tombola du quartier trois places pour un orchestre professionnel. Vous pouvez emmener jusqu'à trois membres.
+9c902f6c2e Flûte, hautbois, basson, clarinette et cor peuvent écouter de près leur propre instrument
+783265aa66 Emmené à un concert symphonique, a entendu comment son instrument chante au milieu des cordes.
+67dfe03f25 {0} a parlé du concert pendant tout le trajet en train. Dès la répétition suivante, son phrasé a un peu changé.
+3a8574a57f Un concert de quintette de cuivres
+59ed9c6a12 Deux invitations sont arrivées pour un quintette de cuivres professionnel. Vous pouvez emmener jusqu'à deux membres.
+d580f0ca46 Trompette, cor, trombone et graves peuvent entendre un son modèle de tout près
+ff9970675d A écouté un quintette de cuivres professionnel et a eu envie de produire un son pareil.
+39a2d0bf70 Dès le lendemain, {0} a passé plus de temps sur les sons filés.
+43f109e29f Un court cours avec un pro
+280988e363 Un magasin de musique propose un court cours avec un musicien professionnel. Un seul membre peut s'inscrire.
+6e177f5edf Plus on a de marge de progression, plus on en tire
+61b12a1d27 A eu un cours avec un professionnel, qui a examiné ses points faibles avec soin.
+40296f010a {0} a couvert sa partition de notes sur ce qu'il avait appris.
+73237ef9dd Journée de réglage des instruments
+0c58609ebf Un magasin de musique organise une journée de réglage. Jusqu'à trois membres peuvent faire vérifier leur instrument.
+0178d45482 Ceux qui peinent encore à sortir un son trouveront leur instrument bien plus facile à jouer
+ed141996bf A fait régler son instrument ; le souffle passe maintenant tout seul.
+17323c63b5 « Je ne savais pas qu'il pouvait sonner si facilement », s'étonna {0}.
+ad4f685a17 Atelier d'instruments en primaire
+9b5f0a6308 Une école primaire voisine demande de l'aide pour un atelier d'instruments. Deux membres peuvent y aller.
+f00715c687 En enseignant, les 2e et 3e années revoient aussi leur propre son
+dd20e36193 A appris à des enfants à jouer d'un instrument lors d'un atelier en primaire.
+18547aeac8 Un enfant aidé par {0} a sorti son premier son et a sauté de joie. Sur le retour : « Enseigner, c'est dur mais génial. »
+d78d7ba235 Jazz en live
+2344ac3653 Une salle près de la gare propose un concert de jazz ouvert aux lycéens. Vous pouvez emmener jusqu'à trois membres.
+f85dd5003c Saxophone, trompette, trombone, graves et percussions peuvent sentir le vrai groove
+99f1f4a0d7 A écouté du jazz en live et a senti le rythme dans tout son corps.
+e2fa6443e7 {0} a battu le rythme avec les mains pendant tout le trajet du retour.
+e1badfc4df Répétition avec la chorale
+a7d73eb639 La chorale invite l'orchestre à chanter ensemble. Jusqu'à quatre membres peuvent y aller.
+5e2251285a Ceux qui ont du mal avec la justesse peuvent trouver les notes avec leur voix
+e8c0991362 A chanté avec la chorale et trouvé la justesse avec sa propre voix.
+2ab85b8244 {0} commence à entendre sa propre note dans l'accord.
+48a49254a0 Une interview à la radio
+0531c86da6 La radio locale veut interviewer deux membres pour une émission sur l'orchestre.
+4d89668ade Une bonne expérience pour ceux qui sont mal à l'aise en public
+3d8e9f5aa4 A présenté l'orchestre à la radio. Avec le trac, mais en parlant clairement.
+480df1235f Le jour de la diffusion, tout le monde s'est réuni autour de la radio de la salle de musique. Quand la voix de {0} a retenti, les applaudissements ont éclaté.
+433307039c Portes ouvertes du conservatoire
+2957d4fae2 Un conservatoire organise des portes ouvertes. Vous pouvez emmener deux membres.
+20d8b0f364 Une journée particulièrement importante pour les terminales qui pensent à leur avenir
+5b0e183d11 A visité un conservatoire et vu des gens qui s'entraînent des heures chaque jour.
+e29ff72e02 {0} s'est enfermé dans la salle de musique dès son retour : « Ces gens jouent des heures tous les jours. »
+3a81c5695a Le concert d'un ancien
+68ab31a75f Un ancien a invité l'orchestre au concert de son harmonie universitaire. Jusqu'à trois membres peuvent y aller.
+656a53207c Pour les premières années, le son des aînés est un bon modèle
+9ddbf07a36 Est allé écouter un ancien au concert de son université.
+6739aa5927 {0} était tout content quand l'ancien lui a dit : « Tu travailles bien. »
+57c9bc5403 Atelier de percussions
+5b5ebaab35 La Salle municipale organise un atelier de percussions. Deux membres peuvent y participer.
+10227452cd Pour les percussionnistes comme pour les autres, la façon de sentir le rythme change
+ce6f209d83 A suivi un atelier de percussions pour sentir le « flux » de la pulsation, pas seulement les « points ».
+bcbdce14a2 {0} frappait dans ses mains avec le métronome pour sentir le mouvement de chaque temps.
+8a4233fa46 Visite de la salle du concours
+a6d0fdcc3b La salle du concours propose une visite guidée. Jusqu'à trois membres peuvent y participer.
+724e606cda Voir la scène à l'avance aide ceux qui ont le trac à se calmer
+a15dcdb87a A visité la salle du concours, est monté sur scène et a regardé les sièges.
+f580d3d026 « C'est sur cette scène qu'on jouera », dit {0}, le visage un peu changé.
+6d7422d081 Masterclass au conservatoire
+f4c6b6f151 Un conservatoire voisin propose un cours public pour lycéens. Deux membres peuvent y assister.
+bb344ebcef Plus on a de niveau, plus on apprend de détails
+71c6a6419e A suivi une masterclass et appris à façonner les phrases.
+9dcd68965b {0} a essayé ce qu'il avait appris dès la répétition suivante.
+550be75ace Le concert annuel d'un autre lycée
+c1ee1bcb3f Un lycée voisin invite l'orchestre à son concert annuel. Vous pouvez emmener jusqu'à quatre membres.
+644daf96d9 Entendre un autre lycée stimule les premières années
+fa697de5ab Est allé au concert annuel d'un autre lycée.
+805d05a11d « Leurs graves étaient incroyables », dit {0}, les yeux brillants.
+51ad6fbf41 Répétition de pupitre avec un autre lycée
+7527005f85 Un lycée voisin propose une répétition de pupitre commune. Jusqu'à trois membres peuvent y aller.
+2dfff1907f Les petits pupitres peuvent travailler avec d'autres musiciens du même instrument
+fef3b46798 A participé à une répétition de pupitre commune et s'est fait des amis jouant du même instrument.
+bcc08cb8f9 {0} est revenu après avoir échangé ses coordonnées avec des élèves de l'autre lycée.
+72a99e998f Essais au salon des instruments
+c1e1974e4f Un salon des instruments près de la gare permet aux lycéens d'essayer des instruments. Deux membres peuvent y aller.
+bd00b261b0 Ceux qui jouent depuis le collège sentent bien les différences entre instruments
+d5409aa19e A essayé plusieurs instruments au salon.
+a3bbf61592 « Le son change tellement d'un instrument à l'autre », dit {0}.
+2bdb97d3d6 Concert en maison de retraite
+d00c2ee33c Une maison de retraite voisine demande un concert. Cinq membres peuvent y aller.
+18c637f76a Un public chaleureux est une bonne expérience pour ceux qui ont le trac
+2cc6b94390 A joué dans une maison de retraite pendant que les résidents tapaient dans leurs mains.
+5534f727f1 Après le concert, on a remercié {0} encore et encore. Quel bonheur sur son visage.
+5249d127bc Événement : {0}
+d23401a224  se sont accordés parfaitement, sans battements.

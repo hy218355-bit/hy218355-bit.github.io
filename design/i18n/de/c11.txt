@@ -1,0 +1,142 @@
+f31bd2f337 Nehmen wir es uns vor – und üben dafür
+7d286c4648 Dem Betreuer versprochen, ernsthaft auf den Bundeswettbewerb hinzuarbeiten.
+b55f587892 Das sprach sich in der ganzen Band herum, und die Probe am nächsten Tag war konzentrierter als sonst.
+624c53826e Nehmen wir jeden Auftritt einzeln ernst
+9f350c875f „Erst mal der nächste Auftritt“, sagte {0} nickend.
+be95a97175 {0} ({1}) sagte: „Neulich war ein Ehemaliger da und meinte: ‚Die Band hat sich ganz schön verändert.‘“
+be208404d2 Diese Band habt ihr gemeinsam aufgebaut
+9e16727194 Zufrieden hängte {0} ein altes Bandfoto an die Wand des Bandraums.
+74b7f2fe16 Jetzt ist euer Jahrgang dran, sie zu prägen
+41eb613e8e „Ich will den Klang unseres Jahrgangs hinterlassen“, sagte {0}.
+f706a028d4 {0} ({1}) sagte leise: „Die tiefen Stimmen fallen nicht auf, oder …“
+714bdc9ba6 Die tiefen Stimmen sind das Fundament der Band
+96fdfc327f Als es hieß, die tiefen Stimmen seien das Fundament, wuchs die Liebe zum eigenen Klang.
+c1013a3454 Ohne die Stimme von {0} klang die Band plötzlich haltlos und unsicher. {1} richtete sich ein wenig auf.
+9f38f3a629 Such Stücke, in denen du die Melodie hast
+3f8ffdb382 {0} suchte Stücke, in denen die tiefen Stimmen die Melodie tragen, und spielte sie in den Pausen.
+fc9d94251f {0} (Schlagwerk) seufzte: „Beim Schlagwerk wechseln wir in jedem Stück so oft das Instrument. Man muss sich so viel merken …“
+49d11a7ae7 Führ für jedes Instrument ein Heft
+fe24210489 Das Heft von {0} füllte sich mit Spieltechniken für jedes Instrument und Hinweisen, wo gewechselt wird.
+6918c1d76c Erst mal das Tempo in den Körper bringen
+fb66ce5ee8 {0} übte, im Takt des Metronoms auf den Tisch zu klopfen.
+df4785388c {0} ({1}) kam mit {2} ({3}): „Wir würden gern ein Duett ausprobieren.“
+4b5390de88 Super. Hört beim Spielen genau aufeinander
+51c87ce6fe Ein Duett mit {0} gespielt.
+d0aebadb70 In der Mittagspause hörte man ihr Duett oft aus dem Musikraum.
+50ebe8abd3 Spielt es beim Schulfest vor allen
+e166ff8fc2 Die beiden begannen, fürs Schulfest zu üben.
+79c240e074 {0} ({1}) bat um Rat: „Mein Lehrer aus der Mittelschule bietet mir Privatunterricht an …“
+c679b4b1c2 Eine gute Chance. Ich unterstütze dich
+583fb059ac {0} nimmt nun einmal im Monat Unterricht und gibt das Gelernte ans Register weiter.
+d9bc001849 Erst mal die Bandproben ernst nehmen
+9207e70b0a „Hier lernt man ja auch viel“, sagte {0} lächelnd.
+b33e0b4c85 {0} ({1}) kam strahlend: „Beim letzten Auftritt hatte ich den besten Klang meines Lebens!“
+ef27c1f0fb Das war toll. Merk dir dieses Gefühl
+dc1b5a271d {0} schrieb auf, wie sich dieser Tag angefühlt hatte.
+8d62834510 Nächstes Mal noch höher hinaus
+38e01be2c4 „Nächstes Mal bügle ich auch meine Schwächen aus“, sagte {0}.
+0cdc8a6643 {0} ({1}) sagte zögernd: „Jemand aus meiner Klasse will, dass ich in einen anderen Club komme …“
+b3e37f6093 Willst du nicht noch ein bisschen hier mitspielen?
+5cd3e71568 In einen anderen Club eingeladen, aber entschieden, in der Band zu bleiben.
+a960d58263 {0} überlegte kurz: „Ich will doch hier weiterspielen.“
+4ee4cbe76f Schau dir erst beides an, dann entscheide
+72997c2b5e {0} schaute sich den anderen Club an und kam in der Woche darauf zurück: „Ich liebe mein Instrument einfach.“
+d37b553ae6 {0} ({1}) sagte: „Beim nächsten Auftritt hört meine Familie zum ersten Mal zu. Ich bin etwas nervös.“
+7975131363 Lass deine Familie deinen schönsten Klang hören
+3eb5894263 {0} spielte die täglichen langen Töne sorgfältiger als sonst.
+dae6596c37 Bleib wie immer und genieß es
+d5a028608c „Ich werde es genießen“, sagte {0} lächelnd.
+3f7b784c6a {0} ({1}) sagte: „Selbst wenn das Stimmgerät passt, klingt der Akkord manchmal nicht schön.“
+2cc8cfe939 Im Akkord passt man die Tonhöhe ein wenig nach Gehör an
+82730cad9c Gelernt, dass ein Akkord klingt, wenn man die Tonhöhe darin leicht nach Gehör anpasst.
+f2d70b11cf {0} und das Register hielten einen Akkord und verschoben die Tonhöhe nach und nach. Als der Akkord „klang“, sahen sich alle an.
+9616217ebd Hör auch gut auf die anderen Register
+160e5a9a4b In der Probe begann {0}, genau auf die anderen Register zu hören.
+0bae63ecea Gespräch: {0}
+432a649862 Ein Orchesterkonzert
+8ec8115e2b Bei einer Verlosung in der Einkaufsstraße hast du drei Karten für ein Profi-Orchesterkonzert gewonnen. Du kannst bis zu drei Mitglieder mitnehmen.
+9c902f6c2e Flöte, Oboe, Fagott, Klarinette und Horn können ihr eigenes Instrument in Ruhe hören
+783265aa66 Zum Orchesterkonzert mitgenommen und gehört, wie das eigene Instrument zwischen den Streichern singt.
+67dfe03f25 {0} redete die ganze Heimfahrt über vom Konzert. Ab der nächsten Probe klang die Phrasierung etwas anders.
+3a8574a57f Ein Blechbläserquintett
+59ed9c6a12 Zwei Einladungen zu einem Profi-Blechbläserquintett sind angekommen. Du kannst bis zu zwei Mitglieder mitnehmen.
+d580f0ca46 Trompete, Horn, Posaune und tiefe Stimmen hören ein Klangvorbild ganz aus der Nähe
+ff9970675d Ein Profi-Blechbläserquintett gehört und sich gewünscht, selbst so zu klingen.
+39a2d0bf70 Ab dem nächsten Tag übte {0} länger lange Töne.
+43f109e29f Kurzunterricht bei einem Profi
+280988e363 Ein Musikgeschäft bietet Kurzunterricht bei einem Profi an. Nur ein Mitglied kann sich anmelden.
+6e177f5edf Wer noch viel Luft nach oben hat, profitiert am meisten
+61b12a1d27 Unterricht bei einem Profi gehabt, der sich die Schwächen genau angesehen hat.
+40296f010a {0} schrieb das Gelernte dicht in die Noten.
+73237ef9dd Instrumentencheck
+0c58609ebf Ein Musikgeschäft bietet einen Instrumentencheck an. Bis zu drei Mitglieder können ihr Instrument prüfen lassen.
+0178d45482 Wer noch Mühe mit dem Ton hat, spielt danach viel leichter
+ed141996bf Das Instrument einstellen lassen – jetzt geht der Atem ganz leicht hinein.
+17323c63b5 „Ich wusste nicht, dass es so leicht anspricht“, staunte {0}.
+ad4f685a17 Instrumenten-Schnuppertag in der Grundschule
+9b5f0a6308 Eine Grundschule in der Nähe bittet um Hilfe beim Instrumenten-Schnuppertag. Zwei Mitglieder können hin.
+f00715c687 Beim Unterrichten überdenken Zweit- und Drittklässler auch den eigenen Klang
+dd20e36193 Beim Schnuppertag in der Grundschule Kindern Instrumente beigebracht.
+18547aeac8 Ein Kind, dem {0} half, brachte den ersten Ton heraus und hüpfte vor Freude. Auf dem Heimweg: „Unterrichten ist schwer, aber macht Spaß.“
+d78d7ba235 Live-Jazz
+2344ac3653 Ein Club am Bahnhof hat ein Jazzkonzert, in das auch Schüler dürfen. Du kannst bis zu drei Mitglieder mitnehmen.
+f85dd5003c Saxofon, Trompete, Posaune, tiefe Stimmen und Schlagwerk spüren den echten Groove
+99f1f4a0d7 Live-Jazz gehört und den Rhythmus im ganzen Körper gespürt.
+e2fa6443e7 {0} klopfte den ganzen Heimweg über mit den Händen den Rhythmus.
+e1badfc4df Probe mit dem Chor
+a7d73eb639 Der Chor lädt zum gemeinsamen Singen ein. Bis zu vier Mitglieder können hin.
+5e2251285a Wer bei der Intonation schwächelt, findet die Töne mit der eigenen Stimme
+e8c0991362 Mit dem Chor gesungen und die Tonhöhe mit der eigenen Stimme gefunden.
+2ab85b8244 {0} beginnt, den eigenen Ton im Akkord zu hören.
+48a49254a0 Ein Radiointerview
+0531c86da6 Der Lokalsender möchte für eine Sendung über die Band zwei Mitglieder interviewen.
+4d89668ade Eine gute Erfahrung für alle, die vor Publikum unsicher sind
+3d8e9f5aa4 Die Band im Radio vorgestellt. Nervös, aber klar gesprochen.
+480df1235f Am Sendetag versammelten sich alle um das Radio im Musikraum. Als die Stimme von {0} erklang, gab es Applaus.
+433307039c Tag der offenen Tür an der Musikhochschule
+2957d4fae2 Eine Musikhochschule hat Tag der offenen Tür. Du kannst zwei Mitglieder mitnehmen.
+20d8b0f364 Ein besonders wichtiger Tag für Drittklässler, die über ihre Zukunft nachdenken
+5b0e183d11 Eine Musikhochschule besucht und Leute gesehen, die täglich stundenlang üben.
+e29ff72e02 {0} verschwand gleich nach der Rückkehr im Musikraum: „Die spielen jeden Tag stundenlang.“
+3a81c5695a Konzert eines Ehemaligen
+68ab31a75f Ein Ehemaliger lädt zum Konzert seines Uni-Blasorchesters ein. Bis zu drei Mitglieder können hin.
+656a53207c Für Erstklässler ist der Klang der Älteren ein gutes Vorbild
+9ddbf07a36 Einen Ehemaligen beim Uni-Konzert gehört.
+6739aa5927 {0} freute sich, als der Ehemalige sagte: „Du gibst dir richtig Mühe.“
+57c9bc5403 Schlagwerk-Workshop
+5b5ebaab35 Die Stadthalle bietet einen Schlagwerk-Workshop an. Bis zu zwei Mitglieder können teilnehmen.
+10227452cd Für Schlagwerker wie für andere ändert sich das Rhythmusgefühl
+ce6f209d83 Beim Schlagwerk-Workshop geübt, den „Fluss“ des Pulses zu spüren statt nur die „Punkte“.
+bcbdce14a2 {0} klatschte zum Metronom und versuchte, den Fluss jedes Schlags zu spüren.
+8a4233fa46 Besichtigung der Wettbewerbshalle
+a6d0fdcc3b Die Halle des Wettbewerbs bietet eine Führung an. Bis zu drei Mitglieder können teilnehmen.
+724e606cda Wer nervös wird, beruhigt sich, wenn er die Bühne schon kennt
+a15dcdb87a Die Wettbewerbshalle besichtigt, auf der Bühne gestanden und über die Sitzreihen geblickt.
+f580d3d026 „Auf dieser Bühne stehen wir dann“, sagte {0} mit verändertem Gesichtsausdruck.
+6d7422d081 Meisterkurs an der Musikhochschule
+f4c6b6f151 Eine Musikhochschule in der Nähe bietet einen offenen Kurs für Oberschüler an. Zwei Mitglieder können teilnehmen.
+bb344ebcef Wer schon gut ist, lernt die feinen Details
+71c6a6419e Einen Meisterkurs besucht und gelernt, Phrasen zu gestalten.
+9dcd68965b {0} probierte das Gelernte gleich in der nächsten Probe aus.
+550be75ace Jahreskonzert einer anderen Schule
+c1ee1bcb3f Eine Oberschule in der Nähe lädt zu ihrem Jahreskonzert ein. Du kannst bis zu vier Mitglieder mitnehmen.
+644daf96d9 Eine andere Schule zu hören, spornt Erstklässler an
+fa697de5ab Das Jahreskonzert einer anderen Schule besucht.
+805d05a11d „Ihre tiefen Stimmen waren unglaublich“, sagte {0} mit leuchtenden Augen.
+51ad6fbf41 Registerprobe mit einer anderen Schule
+7527005f85 Eine Oberschule in der Nähe lädt zur gemeinsamen Registerprobe ein. Bis zu drei Mitglieder können hin.
+2dfff1907f Kleine Register können mit mehr Leuten am selben Instrument üben
+fef3b46798 Bei der gemeinsamen Registerprobe Freunde am selben Instrument gefunden.
+bcc08cb8f9 {0} kam zurück, nachdem Kontakte mit Schülern der anderen Schule ausgetauscht waren.
+72a99e998f Anspielen auf der Instrumentenmesse
+c1e1974e4f Am Bahnhof gibt es eine Instrumentenmesse, auf der auch Schüler anspielen dürfen. Bis zu zwei Mitglieder können hin.
+bd00b261b0 Wer seit der Mittelschule spielt, erkennt die Unterschiede gut
+d5409aa19e Auf der Messe verschiedene Instrumente angespielt.
+a3bbf61592 „Wie unterschiedlich Instrumente klingen können“, sagte {0}.
+2bdb97d3d6 Konzert im Seniorenheim
+d00c2ee33c Ein Seniorenheim in der Nähe bittet um ein Konzert. Fünf Mitglieder können hin.
+18c637f76a Ein herzliches Publikum ist eine gute Erfahrung für Nervöse
+2cc6b94390 Im Seniorenheim gespielt, während die Bewohner mitklatschten.
+5534f727f1 Nach dem Spielen bedankte man sich immer wieder bei {0}. Die Freude war deutlich zu sehen.
+5249d127bc Ereignis: {0}
+d23401a224  stimmten perfekt überein, ganz ohne Schwebungen.
