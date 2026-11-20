@@ -1,0 +1,120 @@
+02fe1c2d68 Trumpet 3rd
+607b8dc716 Kèn horn 1st
+fdfbfd520f Kèn horn 2nd
+8ffe9e9e4b Kèn horn 3rd
+0a5da6a9b8 Kèn horn 4th
+dd3fa07ac7 Trombone 1st
+344ce5ffd5 Trombone 2nd
+0c0f5884ce Double bass
+4efe5bbcc2 Bộ gõ 1 · timpani
+0ae8882893 Bộ gõ 2 · trống lẫy / nhạc cụ nhỏ
+ea5eb13e24 Bộ gõ 3 · trống cái / gõ phím
+2121f51bed Bộ gõ 4 · chũm chọe / gõ phím
+e8ccf41271 Chọn nhạc
+2ff4a6f70b Luyện tập
+33f602d86c Hợp tấu
+a2d5e6e594 Năm người chơi.\nÂm thanh đầu tiên.
+213d3ac24e Tôi là cô Asano, cô phó phụ trách. Chạm vào khuôn mặt để xem nhạc cụ mong muốn. Chỗ ngồi có thể đổi sau.
+e6ec3ea67c Gặp năm bạn
+9ee00cd793 Một bài nhạc\nđể cùng lớn lên.
+2628d55107 Nghe bằng Ban nhạc mẫu, rồi quyết định bằng Chọn. Bài ít sao học nhanh hơn.
+d0fb714dea Nghe và chọn
+28eb6dae83 Tuần đầu tiên.\nCùng chơi nào.
+fc6e2755c4 Tuần này có thể để luyện tập Tự động. Dùng nút cạnh khuôn mặt để đổi bài tập của từng người.
+f31bfe1101 Lên kế hoạch luyện tập tuần này
+783c0fb6a1 Hãy nghe\nluyện tập đã thay đổi gì.
+0cb6f866d4 So âm thanh tháng 4 với hôm nay. Nghe xem ban nhạc đã lớn lên thế nào.
+5c7d30a86b So âm thanh
+10ed6765df Ban nhạc của bạn\nbắt đầu từ đây.
+2afc07be76 Luyện tập thay đổi âm thanh của mỗi người. Chạm vào khuôn mặt để nghe riêng thành viên đó.
+d691656529 Tới buổi diễn đầu tiên
+101a314559 Bốn bước\nđể ban nhạc lớn lên.
+04a63b28be Rèn kỹ năng trong luyện tập rồi nghe trong hợp tấu. Lặp lại, âm thanh ban nhạc sẽ lớn lên.
+2ec07e7dfa Hiện mọi người đều là dự bị. Hãy xếp chỗ ở Thành viên để nghe họ chơi.
+6c8c528676 Xếp chỗ cho thành viên
+dcdf62402c Quay lại tuần này
+a91a8a6ac7 Bỏ qua
+b238b9fbf3 Xong
+19e5479073 {0}Xem thành viên
+e95a1a2af1 {1}Xem tuần này
+27ae51ac98 {2}Mở hợp tấu
+27540a2580 Những ngày đầu
+4564233c45 Cô phó phụ trách Asano
+d720c51d38 Bắt đầu
+8d07454be2 Cùng tìm nhạc cụ hợp với thành viên mới nhé.
+6a28b3a7bd Năm thành viên đầu tiên. Cùng phân nhạc cụ nào.
+25a3542c88 Tôi là cô Asano, cô phó phụ trách. Cùng nhau giúp ban nhạc lớn lên nhé. Chạm vào khuôn mặt để xem nhạc cụ mong muốn và kinh nghiệm. Xác nhận cách phân này là khởi đầu tốt. Có thể đổi chỗ sau từ thẻ thành viên.
+54aade1b31 Chọn bản nhạc bạn yêu thích, với độ khó hợp với ban nhạc.
+0708ca9de1 Càng nhiều sao càng mất thời gian học phần. Có thể bắt đầu bằng bài dễ hơn. So Ban nhạc mẫu với Ban nhạc hiện tại để tìm âm thanh bạn muốn hướng tới. Nền tảng vững giúp học nhạc mới nhanh hơn.
+3b192fc6b3 Năm nay có hai bài. Cùng chia thời gian luyện tập.
+cc1dabe55a Bài bắt buộc và bài tự chọn đều cần chuẩn bị riêng. Đổi tỷ lệ chia trong luyện tập tuần này. Dành nhiều thời gian hơn cho bài chưa thuộc, rồi ghép lại trong hợp tấu.
+51433eb2fe So âm thanh tháng 4 với hôm nay xem sao?
+c536ff4378 Nhật ký lưu các bản thu buổi diễn. Hãy nghe sự trưởng thành của từng người, không chỉ nhìn điểm số. Mùa đông có đội hình mới, còn tháng 3 là lúc nhìn lại cả năm.
+858445ad78 Chơi tốt lắm. Trước hết cùng nghe lại buổi diễn.
+004a6c03db Có thể nghe lại sau khi xem kết quả. Chạm vào khuôn mặt thành viên để nghe riêng phần của họ.
+38fb4caa8b Âm thanh hôm nay là điểm xuất phát cho buổi luyện tập tới.
+4ae0277c1e Đừng lo nếu ban nhạc chưa trau chuốt. Nghe lại và dùng những gì nghe được để lên kế hoạch luyện tập. Chất lượng buổi hòa nhạc và điểm cuộc thi là hai thước đo khác nhau.
+5832c67959 Kết quả chỉ là một chỉ dẫn. Tiếp theo luyện gì đây?
+1b60651fce Đọc nhận xét trong khi nghe bản thu. Luyện cơ bản rèn cao độ và nhịp, luyện bài rèn mức thuộc, hợp tấu rèn gắn kết. Người dự bị vẫn tiến bộ nhờ luyện tập hằng tuần.
+81b4e5030a Càng nhiều người chơi chắc tay, âm thanh càng đầy.
+75983f6455 Không chỉ là chuyện số lượng. Chơi chông chênh có thể làm rối cả ban, còn người chơi giỏi hơn sẽ thêm chiều sâu. Bắt đầu với Đề xuất, rồi đổi người và so âm thanh cùng dự đoán. Người dự bị vẫn luyện cho lần lên sân khấu sau.
+098b5221f0 Vài lời ở hậu trường có thể giúp người đang hồi hộp.
+86a6899ec8 Hãy nhìn gương mặt họ. Bạn có thể động viên hoặc cùng hít thở sâu. Chỉ huy có giúp, nhưng quan trọng nhất là công luyện tập của các thành viên. Chỉ nghe thôi cũng là khởi đầu tốt.
+29f640bf7b Tuần thi cũng là dịp để mọi người hồi sức.
+7317f11d9d Tuần này dành cho học hành. Thể lực sẽ hồi lại, hãy nghĩ trước cho buổi hợp tấu tới.
+31109322d2 Hãy bắt đầu bằng việc hòa năm âm thanh này lại với nhau.
+bfae808ee8 Chạm Luyện một tuần để bắt đầu. Buổi diễn đầu tiên vào tuần sau. Dù ban nhạc vẫn đang học, âm thanh hôm nay là khởi đầu của sự trưởng thành.
+f417fa5346 Lắng nghe thành viên cũng quan trọng.
+17e5e8e5c0 Tâm sự và hoạt động định hình điểm mạnh và kỷ niệm của thành viên. Chúng sẽ trôi qua khi bạn tiếp tục luyện tập, nên hãy nghe trước những câu chuyện khiến bạn chú ý.
+4b0f18e490 Nghỉ một chút sẽ giúp nốt nhạc tiếp theo.
+7323c7b5c9 Tuần này ban nhạc nghỉ. Hồi thể lực và động lực cho buổi luyện tập hay buổi diễn tới. Phương châm Nghỉ kéo dài một tuần, rồi trở về Tự động.
+8129470974 Tuần này cho người mệt được nghỉ nhé.
+2d89c50f0f Người mệt nhận ít hiệu quả từ luyện tập. Chạm vào khuôn mặt người có thể lực thấp và chọn Nghỉ. Có thể cho từng người nghỉ riêng.
+e6fa7933bb Hãy để dành thể lực cho buổi diễn tuần sau.
+c31e7b52f2 Với kế hoạch này ban nhạc có thể mệt khi biểu diễn. Cho người có thể lực thấp nghỉ tuần này sẽ giúp họ thể hiện được những gì đã rèn luyện. Chọn bài tập bên cạnh khuôn mặt.
+b4884000a1 Hãy nghe cả phần cơ bản trong hợp tấu.
+2323d8b83a Nền tảng vững giúp chơi ổn định hơn và học phần mới nhanh hơn. Nhưng tự nó không tạo ra gắn kết. Hãy xen kẽ luyện bài và hợp tấu để biến kỹ năng thành âm nhạc.
+0d3eef77f4 Bài mới bắt đầu bằng việc học phần của mình.
+80bc6c1b5e Chọn Luyện bài cạnh khuôn mặt để học nốt. Thẻ thành viên cho biết đoạn nào còn chưa quen. Người giỏi học nhanh hơn, nhưng bài nhiều sao vẫn cần thời gian.
+c75543fe5f Nốt nhạc đã vào dần. Giờ cùng chơi nào.
+19e6781d62 Thuộc phần của mình và chơi cùng nhóm là hai kỹ năng khác nhau. Khi việc đọc bài riêng chậm lại, hãy thử hợp tấu. Càng nhiều người tham gia, gắn kết càng tăng nhanh.
+3ab3971145 Hãy luyện kỹ năng còn yếu của từng người.
+23890964e8 Lên dây rèn cao độ, máy đếm nhịp rèn nhịp, âm dài rèn âm sắc. Khi nền tảng còn yếu, hãy bắt đầu với ba bài này. Khi đã vững hơn, thử luyện câu cho biểu cảm. Lấy Tự động làm nền, rồi chọn bài tập riêng cạnh mỗi khuôn mặt. Nghe sự tiến bộ trong hợp tấu.
+bb6c219887 Âm dài
+ea06dec0b9 Âm sắc ↑↑ · Cao độ ↑
+96585e9419 Lên dây
+634fc51d9d Cao độ ↑↑
+9db0d665e2 Máy đếm nhịp
+d5db353b63 Nhịp ↑↑
+2a2a04bed6 Luyện câu
+ecfcc5c078 Biểu cảm ↑↑ · cần nền tảng
+e87d88be42 Luyện bài
+84410abcdb Đọc bản nhạc ↑↑ · tới 70%
+8d281faa61 Mọi kỹ năng ↑ · Gắn kết ↑↑ · Đọc bản nhạc ↑
+14122f5f8e Tập ở hội trường
+2bf1408367 Kinh nghiệm sân khấu ↑↑ · Gắn kết ↑
+e9e6d98e67 Nghỉ
+99dedae755 Hồi thể lực và động lực
+261979684c Tập trung vào điểm yếu. Hợp tấu mỗi ba tuần và trước buổi diễn.
+e5966b2f31 Cơ bản
+d1226123d1 Âm dài, lên dây và máy đếm nhịp, bắt đầu từ kỹ năng yếu hơn.
+854492aaf8 Tuần này mọi người nghỉ để hồi thể lực và động lực. Tuần sau trở về Tự động.
+cc5eddb054 Buổi diễn chào đón
+dfd0c3aae0 Giới thiệu ban nhạc ở nhà thể chất. Buổi diễn ảnh hưởng tới số học sinh năm nhất vào ban. Học sinh sẽ hay muốn chơi nhạc cụ bạn giới thiệu.
+485e81fd5c Giới thiệu ban nhạc nhỏ mới của bạn ở nhà thể chất. Một buổi diễn hay có thể mang lại bạn mới.
+0241a8764d Tham quan thử
+98f1dacb28 Học sinh năm nhất ghé phòng nhạc. Làm đàn anh đàn chị khiến ai cũng phấn chấn.
+ca746cb4af Học sinh năm nhất muốn vào ban ghé phòng nhạc. Viễn cảnh có bạn mới làm mọi người vui hẳn lên.
+46b3106bac Thành viên mới và nhạc cụ
+15bf3e3753 Học sinh năm nhất đã chính thức vào ban. Hãy phân nhạc cụ. Nhạc cụ mong muốn giúp tăng động lực.
+ae0d2bd216 Học sinh năm nhất xem buổi giới thiệu đã vào ban. Hãy phân nhạc cụ. Nhạc cụ mong muốn giúp tăng động lực.
+630ff7af3a Ngày luyện tập kỳ nghỉ tháng 5
+a12abaf8d2 Luyện tập cả ngày. Hiệu quả ×1,5 nhưng tốn thể lực hơn.
+7bab281725 Lễ hội Minato
+01deed8512 Biểu diễn ngoài trời ở lễ hội khu phố mua sắm. Ít tiếng vang nên lộ rõ mọi chi tiết.
+1cf74ac73b Thi giữa kỳ
+dcad3cc6ce Ban nhạc tạm nghỉ để thi. Không luyện tập, nhưng thể lực hồi lại.
+69114a2611 Bất đồng trong bè
+31613f6a21 Các bạn trumpet tranh cãi ai sẽ chơi bè một. Động lực giảm sút.
+80dbf53468 Hòa nhạc chung
+376ece95f2 Chơi cùng các trường lân cận ở Nhà văn hóa thành phố. Giáo viên trường khác góp ý.

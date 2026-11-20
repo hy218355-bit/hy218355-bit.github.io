@@ -1,0 +1,120 @@
+02fe1c2d68 Trompet 3rd
+607b8dc716 Hoorn 1st
+fdfbfd520f Hoorn 2nd
+8ffe9e9e4b Hoorn 3rd
+0a5da6a9b8 Hoorn 4th
+dd3fa07ac7 Trombone 1st
+344ce5ffd5 Trombone 2nd
+0c0f5884ce Contrabas
+4efe5bbcc2 Slagwerk 1 · pauken
+0ae8882893 Slagwerk 2 · kleine trom / klein
+ea5eb13e24 Slagwerk 3 · grote trom / mallets
+2121f51bed Slagwerk 4 · bekkens / mallets
+e8ccf41271 Muziek kiezen
+2ff4a6f70b Oefenen
+33f602d86c Repetitie
+a2d5e6e594 Vijf spelers.\nJe eerste klank.
+213d3ac24e Ik ben mevrouw Asano, je assistent-begeleider. Tik op een gezicht om het favoriete instrument te zien. Plaatsen kun je later nog wijzigen.
+e6ec3ea67c Maak kennis met de vijf
+9ee00cd793 Eén stuk\nom samen in te groeien.
+2628d55107 Luister met Voorbeeldorkest en beslis met Kiezen. Stukken met minder sterren leer je sneller.
+d0fb714dea Luisteren en kiezen
+28eb6dae83 Je eerste week.\nLaten we samen spelen.
+fc6e2755c4 Deze week kun je het oefenen op Automatisch laten. Met de knop naast een gezicht wijzig je iemands oefening.
+f31bfe1101 Oefening van deze week plannen
+783c0fb6a1 Laten we horen\nwat oefenen veranderde.
+0cb6f866d4 Vergelijk de klank van april met die van vandaag. Luister hoe je band gegroeid is.
+5c7d30a86b Klank vergelijken
+10ed6765df Hier begint\nje band.
+2afc07be76 Oefenen verandert ieders klank. Tik op een gezicht om dat lid alleen te horen.
+d691656529 Naar je eerste optreden
+101a314559 Vier stappen\nom een band te laten groeien.
+04a63b28be Bouw vaardigheden op met oefenen en hoor ze in de repetitie. Herhaal dat, en de klank van de band groeit.
+2ec07e7dfa Iedereen is nu reserve. Wijs plaatsen toe via Leden om ze te horen spelen.
+6c8c528676 Plaatsen toewijzen aan leden
+dcdf62402c Terug naar deze week
+a91a8a6ac7 Overslaan
+b238b9fbf3 Klaar
+19e5479073 {0}Leden bekijken
+e95a1a2af1 {1}Deze week bekijken
+27ae51ac98 {2}Repetitie openen
+27540a2580 Je eerste dagen
+4564233c45 Assistent-begeleider mevrouw Asano
+d720c51d38 Aan de slag
+8d07454be2 Laten we de juiste instrumenten voor onze nieuwe leden vinden.
+6a28b3a7bd Onze eerste vijf. Laten we hun instrumenten verdelen.
+25a3542c88 Ik ben mevrouw Asano, je assistent-begeleider. Laten we deze band samen laten groeien. Tik op een gezicht voor favoriete instrument en ervaring. Deze verdeling bevestigen is een goed begin. Plaatsen kun je later via de kaart van een lid wijzigen.
+54aade1b31 Kies muziek waar je van houdt, met een moeilijkheid die bij de band past.
+0708ca9de1 Meer sterren betekent meer tijd om de partijen te leren. Begin gerust met een makkelijker stuk. Vergelijk Voorbeeldorkest met Huidige band om de klank te vinden die je wilt laten groeien. Sterkere basis helpt sneller nieuwe muziek te leren.
+3b192fc6b3 Twee stukken dit jaar. Laten we de oefentijd verdelen.
+cc1dabe55a Het verplichte werk en de eigen keuze vragen elk hun eigen voorbereiding. Verander de verdeling in de oefening van deze week. Geef het minst vertrouwde stuk meer tijd en breng het dan samen in de repetitie.
+51433eb2fe Zullen we de klank van april met die van vandaag vergelijken?
+c536ff4378 Het dagboek bewaart je opnamen van optredens. Luister naar ieders groei, niet alleen naar de scores. De winter brengt een nieuwe bezetting en maart is het moment om op het jaar terug te kijken.
+858445ad78 Goed gespeeld. Laten we eerst het optreden beluisteren.
+004a6c03db Je kunt het opnieuw beluisteren na de uitslag. Tik op het gezicht van een lid om alleen die partij te horen.
+38fb4caa8b De klank van vandaag is het startpunt voor de volgende oefening.
+4ae0277c1e Geen zorgen als de band nog niet verzorgd klinkt. Luister terug en plan met wat je hoort de volgende oefening. Concertkwaliteit en concoursscores zijn verschillende maten.
+5832c67959 De uitslag is een richtlijn. Waar gaan we nu aan werken?
+1b60651fce Lees de opmerkingen terwijl je de opname beluistert. Basis bouwt intonatie en ritme, stukoefening vertrouwdheid en repetitie samenhang. Ook reserves groeien door het wekelijkse oefenen.
+81b4e5030a Meer betrouwbare spelers geven een vollere klank.
+75983f6455 Het gaat niet alleen om aantallen. Onzeker spel kan het ensemble verstoren, terwijl verder ontwikkelde spelers diepte geven. Begin met Aanbevolen, wissel dan gezichten en vergelijk klank en voorspellingen. Reserves blijven oefenen voor hun volgende kans op het podium.
+098b5221f0 Een paar woorden achter het podium kunnen een zenuwachtige speler helpen.
+86a6899ec8 Kijk naar hun gezichten. Je kunt ze aanmoedigen of samen diep ademhalen. Dirigeren helpt, maar het oefenen van de spelers telt het meest. Alleen luisteren is ook een goed begin.
+29f640bf7b Een toetsweek is ook een kans om bij te komen.
+7317f11d9d Deze week wordt er geleerd. Het uithoudingsvermogen komt terug, dus denk alvast aan de volgende repetitie.
+31109322d2 Laten we beginnen met deze vijf klanken samen te brengen.
+bfae808ee8 Tik op Eén week oefenen om te beginnen. Je eerste optreden is volgende week. Ook al leert de band nog, de klank van vandaag is het begin van haar groei.
+f417fa5346 Naar je leden luisteren is ook belangrijk.
+17e5e8e5c0 Gesprekken en uitjes bepalen sterke punten en herinneringen van leden. Ze verlopen als je verder oefent, dus luister eerst naar verhalen die je opvallen.
+4b0f18e490 Een beetje rust helpt de volgende noot.
+7323c7b5c9 De band rust deze week. Herstel uithoudingsvermogen en motivatie voor de volgende oefening of het volgende optreden. Het rustbeleid duurt één week en gaat dan terug naar Automatisch.
+8129470974 Laten we vermoeide spelers deze week rust geven.
+2d89c50f0f Vermoeide spelers halen minder uit oefenen. Tik op het gezicht van iemand met weinig uithoudingsvermogen en kies Rusten. Je kunt elk lid apart laten rusten.
+e6fa7933bb Laten we wat uithoudingsvermogen bewaren voor het optreden van volgende week.
+c31e7b52f2 Met dit plan kan de band moe aan het optreden beginnen. Spelers met weinig uithoudingsvermogen deze week laten rusten, helpt hen te tonen wat ze opbouwden. Kies hun oefening naast het gezicht.
+b4884000a1 Luister ook in de repetitie naar je basis.
+2323d8b83a Een sterkere basis maakt het spel stabieler en nieuwe partijen sneller te leren. Op zich bouwt het geen samenhang op. Wissel af met stukoefening en samenrepetitie om vaardigheden in muziek om te zetten.
+0d3eef77f4 Een nieuw stuk begint met je eigen partij leren.
+80bc6c1b5e Kies Stukoefening naast een gezicht om de noten te leren. De kaart van een lid toont welke passages nog onbekend zijn. Bekwame spelers leren sneller, maar stukken met meer sterren vragen nog steeds tijd.
+c75543fe5f De noten komen eraan. Laten we nu samen spelen.
+19e6781d62 Je partij kennen en samen spelen zijn verschillende vaardigheden. Als het individuele lezen vertraagt, probeer dan samenrepetitie. Hoe meer spelers meedoen, hoe sneller de samenhang groeit.
+3ab3971145 Laten we aan ieders zwakkere vaardigheden werken.
+23890964e8 Stemmen bouwt intonatie, metronoomoefening ritme en lange tonen klank. Begin daarmee zolang de basis zwak is. Is die stabieler, probeer dan frasewerk voor expressie. Gebruik Automatisch als basis en kies individuele oefeningen naast elk gezicht. Hoor de vooruitgang in de repetitie.
+bb6c219887 Lange tonen
+ea06dec0b9 Klank ↑↑ · Intonatie ↑
+96585e9419 Stemmen
+634fc51d9d Intonatie ↑↑
+9db0d665e2 Metronoom
+d5db353b63 Ritme ↑↑
+2a2a04bed6 Frasewerk
+ecfcc5c078 Expressie ↑↑ · vraagt basis
+e87d88be42 Stukoefening
+84410abcdb Lezen ↑↑ · tot 70%
+8d281faa61 Alle vaardigheden ↑ · Samenhang ↑↑ · Lezen ↑
+14122f5f8e Zaalrepetitie
+2bf1408367 Podiumervaring ↑↑ · Samenhang ↑
+e9e6d98e67 Rusten
+99dedae755 Uithoudingsvermogen en motivatie herstellen
+261979684c Focus op zwakke punten. Samenrepetitie elke derde week en voor optredens.
+e5966b2f31 Basis
+d1226123d1 Lange tonen, stemmen en metronoom, beginnend bij zwakkere vaardigheden.
+854492aaf8 Iedereen rust deze week om uithoudingsvermogen en motivatie te herstellen. Volgende week weer Automatisch.
+cc5eddb054 Welkomstconcert
+dfd0c3aae0 Stel de band voor in de gymzaal. Het optreden bepaalt hoeveel eerstejaars lid worden. Leerlingen willen vaker de instrumenten die je laat zien.
+485e81fd5c Stel je nieuwe, kleine band voor in de gymzaal. Een goed optreden kan nieuwe vrienden opleveren.
+0241a8764d Proefbezoeken
+98f1dacb28 Eerstejaars bezochten het muzieklokaal. Ouderejaars zijn gaf iedereen een boost.
+ca746cb4af Eerstejaars die overwegen lid te worden, kwamen langs in het muzieklokaal. Het vooruitzicht op nieuwe vrienden gaf iedereen moed.
+46b3106bac Nieuwe leden en instrumenten
+15bf3e3753 De eerstejaars zijn officieel lid geworden. Wijs hun instrumenten toe. Hun favoriete instrument geeft extra motivatie.
+ae0d2bd216 Eerstejaars die je presentatie zagen, zijn lid geworden. Wijs hun instrumenten toe. Hun favoriete instrument geeft extra motivatie.
+630ff7af3a Oefendag in de meivakantie
+a12abaf8d2 Een hele dag oefenen. Effect ×1,5, maar ook meer kosten aan uithoudingsvermogen.
+7bab281725 Minatofeest
+01deed8512 Een buitenoptreden op het feest van de winkelstraat. Met weinig nagalm is elk detail te horen.
+1cf74ac73b Tussentijdse toetsen
+dcad3cc6ce De band pauzeert voor de toetsen. Geen oefening, maar het uithoudingsvermogen herstelt.
+69114a2611 Onenigheid in de sectie
+31613f6a21 De trompetten ruziën over wie de eerste partij speelt. De motivatie is gedaald.
+80dbf53468 Gezamenlijk concert
+376ece95f2 Speel met scholen uit de buurt in de Stadsschouwburg. Een leraar van een andere school geeft commentaar.

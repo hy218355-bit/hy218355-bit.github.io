@@ -1,0 +1,120 @@
+02fe1c2d68 Trompet 3rd
+607b8dc716 Horn 1st
+fdfbfd520f Horn 2nd
+8ffe9e9e4b Horn 3rd
+0a5da6a9b8 Horn 4th
+dd3fa07ac7 Trombon 1st
+344ce5ffd5 Trombon 2nd
+0c0f5884ce Kontrabas
+4efe5bbcc2 Perkusi 1 · timpani
+0ae8882893 Perkusi 2 · snare / kecil
+ea5eb13e24 Perkusi 3 · bass drum / mallet
+2121f51bed Perkusi 4 · simbal / mallet
+e8ccf41271 Pilih musik
+2ff4a6f70b Latihan
+33f602d86c Latihan bersama
+a2d5e6e594 Lima pemain.\nSuara pertamamu.
+213d3ac24e Aku Bu Asano, asisten pembina. Ketuk wajah untuk melihat instrumen yang diinginkan. Kursi bisa diubah nanti.
+e6ec3ea67c Temui kelimanya
+9ee00cd793 Satu lagu\nuntuk tumbuh bersama.
+2628d55107 Dengarkan dengan Band contoh, lalu putuskan dengan Pilih. Lagu dengan bintang lebih sedikit lebih cepat dikuasai.
+d0fb714dea Dengarkan dan pilih
+28eb6dae83 Minggu pertamamu.\nAyo bermain bersama.
+fc6e2755c4 Minggu ini latihan boleh dibiarkan Otomatis. Pakai tombol di samping wajah untuk mengubah latihan seseorang.
+f31bfe1101 Rencanakan latihan minggu ini
+783c0fb6a1 Ayo dengarkan\napa yang diubah latihan.
+0cb6f866d4 Bandingkan suara April dengan hari ini. Dengarkan bagaimana band-mu tumbuh.
+5c7d30a86b Bandingkan suara
+10ed6765df Di sinilah\nband-mu dimulai.
+2afc07be76 Latihan mengubah suara tiap pemain. Ketuk wajah untuk mendengar anggota itu sendirian.
+d691656529 Menuju penampilan pertama
+101a314559 Empat langkah\nmenumbuhkan band.
+04a63b28be Bangun kemampuan lewat latihan, lalu dengarkan di latihan bersama. Ulangi, dan suara band akan tumbuh.
+2ec07e7dfa Saat ini semua menjadi cadangan. Tetapkan kursi dari Anggota untuk mendengar mereka bermain.
+6c8c528676 Tetapkan kursi anggota
+dcdf62402c Kembali ke minggu ini
+a91a8a6ac7 Lewati
+b238b9fbf3 Selesai
+19e5479073 {0}Lihat anggota
+e95a1a2af1 {1}Lihat minggu ini
+27ae51ac98 {2}Buka latihan bersama
+27540a2580 Hari-hari pertamamu
+4564233c45 Asisten pembina Bu Asano
+d720c51d38 Memulai
+8d07454be2 Ayo cari instrumen yang tepat untuk anggota baru.
+6a28b3a7bd Lima anggota pertama kita. Ayo bagikan instrumennya.
+25a3542c88 Aku Bu Asano, asisten pembina. Ayo tumbuhkan band ini bersama. Ketuk wajah untuk melihat instrumen yang diinginkan dan pengalamannya. Konfirmasi pembagian ini adalah awal yang baik. Kursi bisa dipindah nanti dari kartu anggota.
+54aade1b31 Pilih musik yang kamu suka, dengan kesulitan yang pas untuk band.
+0708ca9de1 Makin banyak bintang, makin lama menguasai bagian. Boleh mulai dari lagu yang lebih mudah. Bandingkan Band contoh dengan Band sekarang untuk menemukan suara yang ingin kamu tumbuhkan. Dasar yang kuat membantu cepat menguasai musik baru.
+3b192fc6b3 Tahun ini dua lagu. Ayo bagi waktu latihannya.
+cc1dabe55a Lagu wajib dan lagu pilihan masing-masing perlu persiapan sendiri. Ubah pembagian di latihan minggu ini. Beri lebih banyak waktu untuk lagu yang kurang dikuasai, lalu satukan di latihan bersama.
+51433eb2fe Bagaimana kalau membandingkan suara April dengan hari ini?
+c536ff4378 Jurnal menyimpan rekaman penampilan. Dengarkan perkembangan tiap anggota, bukan hanya nilai. Musim dingin membawa formasi baru, dan Maret saatnya menengok kembali tahun ini.
+858445ad78 Main yang bagus. Ayo dengarkan penampilannya dulu.
+004a6c03db Kamu bisa mendengarkan lagi setelah melihat hasil. Ketuk wajah anggota untuk mendengar bagiannya sendiri.
+38fb4caa8b Suara hari ini adalah titik awal latihan berikutnya.
+4ae0277c1e Tak apa kalau band belum rapi. Dengarkan ulang dan rencanakan latihan berikutnya dari yang kamu dengar. Kualitas konser dan nilai kompetisi adalah ukuran yang berbeda.
+5832c67959 Hasil hanyalah petunjuk. Apa yang kita latih berikutnya?
+1b60651fce Baca komentar sambil mendengarkan rekaman. Latihan dasar membangun nada dan ritme, latihan lagu membangun kehafalan, dan latihan bersama membangun kekompakan. Cadangan pun tumbuh lewat latihan mingguan.
+81b4e5030a Makin banyak pemain andal, makin penuh suaranya.
+75983f6455 Bukan cuma soal jumlah. Permainan yang goyah bisa mengganggu ansambel, sementara pemain yang lebih matang menambah kedalaman. Mulai dari Disarankan, lalu ganti wajah dan bandingkan suara serta prakiraan. Cadangan terus berlatih untuk kesempatan tampil berikutnya.
+098b5221f0 Beberapa kata di belakang panggung bisa membantu pemain yang gugup.
+86a6899ec8 Lihat wajah mereka. Kamu bisa menyemangati atau menarik napas dalam bersama. Memimpin membantu, tetapi yang terpenting adalah latihan para pemain. Cukup mendengarkan juga awal yang baik.
+29f640bf7b Minggu ujian juga kesempatan untuk memulihkan diri.
+7317f11d9d Minggu ini untuk belajar. Stamina akan pulih, jadi pikirkan latihan bersama berikutnya.
+31109322d2 Ayo mulai dengan menyatukan lima suara ini.
+bfae808ee8 Ketuk Latihan seminggu untuk memulai. Penampilan pertamamu minggu depan. Meski band masih belajar, suara hari ini adalah awal pertumbuhannya.
+f417fa5346 Mendengarkan anggota juga penting.
+17e5e8e5c0 Obrolan dan kegiatan membentuk kekuatan dan kenangan anggota. Semuanya berlalu saat kamu melanjutkan latihan, jadi dengarkan dulu cerita yang menarik perhatianmu.
+4b0f18e490 Sedikit istirahat akan membantu nada berikutnya.
+7323c7b5c9 Band istirahat minggu ini. Pulihkan stamina dan semangat untuk latihan atau penampilan berikutnya. Kebijakan Istirahat berlaku seminggu, lalu kembali ke Otomatis.
+8129470974 Ayo istirahatkan pemain yang lelah minggu ini.
+2d89c50f0f Pemain yang lelah mendapat lebih sedikit dari latihan. Ketuk wajah pemain berstamina rendah dan pilih Istirahat. Setiap anggota bisa diistirahatkan terpisah.
+e6fa7933bb Ayo simpan stamina untuk penampilan minggu depan.
+c31e7b52f2 Dengan rencana ini band bisa tampil dalam keadaan lelah. Mengistirahatkan pemain berstamina rendah minggu ini membantu mereka menunjukkan kemampuan yang telah dibangun. Pilih latihannya di samping wajah.
+b4884000a1 Dengarkan juga dasar-dasarmu di latihan bersama.
+2323d8b83a Dasar yang kuat membuat permainan lebih stabil dan bagian baru lebih cepat dikuasai. Tapi itu sendiri tidak membangun kekompakan. Selingi dengan latihan lagu dan latihan bersama agar kemampuan menjadi musik.
+0d3eef77f4 Lagu baru dimulai dengan mempelajari bagianmu sendiri.
+80bc6c1b5e Pilih Latihan lagu di samping wajah untuk mempelajari not. Kartu anggota menunjukkan bagian yang belum dikuasai. Pemain mahir belajar lebih cepat, tetapi lagu berbintang banyak tetap butuh waktu.
+c75543fe5f Notnya mulai dikuasai. Sekarang ayo main bersama.
+19e6781d62 Menguasai bagian sendiri dan bermain bersama adalah kemampuan berbeda. Saat kehafalan pribadi melambat, coba latihan bersama. Makin banyak yang ikut, makin cepat kekompakan tumbuh.
+3ab3971145 Ayo perbaiki kemampuan yang lemah dari tiap pemain.
+23890964e8 Penalaan membangun nada, metronom membangun ritme, dan nada panjang membangun warna suara. Mulailah dengan ketiganya selama dasar masih lemah. Setelah lebih stabil, coba latihan frasa untuk ekspresi. Pakai Otomatis sebagai dasar, lalu pilih latihan pribadi di samping tiap wajah. Dengarkan kemajuannya di latihan bersama.
+bb6c219887 Nada panjang
+ea06dec0b9 Warna suara ↑↑ · Nada ↑
+96585e9419 Penalaan
+634fc51d9d Nada ↑↑
+9db0d665e2 Metronom
+d5db353b63 Ritme ↑↑
+2a2a04bed6 Latihan frasa
+ecfcc5c078 Ekspresi ↑↑ · perlu dasar
+e87d88be42 Latihan lagu
+84410abcdb Baca partitur ↑↑ · hingga 70%
+8d281faa61 Semua kemampuan ↑ · Kekompakan ↑↑ · Baca partitur ↑
+14122f5f8e Latihan di aula
+2bf1408367 Pengalaman panggung ↑↑ · Kekompakan ↑
+e9e6d98e67 Istirahat
+99dedae755 Pulihkan stamina dan semangat
+261979684c Fokus pada kelemahan. Latihan bersama tiap tiga minggu dan sebelum penampilan.
+e5966b2f31 Dasar
+d1226123d1 Nada panjang, penalaan, dan metronom, mulai dari kemampuan yang lemah.
+854492aaf8 Semua istirahat minggu ini untuk memulihkan stamina dan semangat. Minggu depan kembali ke Otomatis.
+cc5eddb054 Konser penyambutan
+dfd0c3aae0 Perkenalkan band di aula olahraga. Penampilan menentukan berapa banyak siswa kelas 1 yang bergabung. Siswa lebih ingin memainkan instrumen yang kamu tonjolkan.
+485e81fd5c Perkenalkan band kecilmu yang baru di aula olahraga. Penampilan yang bagus bisa mendatangkan teman baru.
+0241a8764d Kunjungan coba
+98f1dacb28 Siswa kelas 1 berkunjung ke ruang musik. Menjadi kakak kelas membuat semua bersemangat.
+ca746cb4af Siswa kelas 1 yang ingin bergabung mampir ke ruang musik. Harapan punya teman baru membuat semua bersemangat.
+46b3106bac Anggota baru dan instrumen
+15bf3e3753 Siswa kelas 1 resmi bergabung. Bagikan instrumen mereka. Instrumen yang diinginkan menambah semangat.
+ae0d2bd216 Siswa kelas 1 yang melihat perkenalanmu sudah bergabung. Bagikan instrumen mereka. Instrumen yang diinginkan menambah semangat.
+630ff7af3a Hari latihan libur panjang Mei
+a12abaf8d2 Latihan seharian penuh. Efek ×1,5, tapi stamina juga lebih terkuras.
+7bab281725 Festival Minato
+01deed8512 Penampilan di luar ruangan pada festival pertokoan. Dengan sedikit gema, setiap detail terdengar.
+1cf74ac73b Ujian tengah semester
+dcad3cc6ce Band libur untuk ujian. Tidak ada latihan, tapi stamina pulih.
+69114a2611 Perselisihan di seksi
+31613f6a21 Para pemain trompet berdebat siapa yang memainkan bagian pertama. Semangat menurun.
+80dbf53468 Konser bersama
+376ece95f2 Tampil bersama sekolah sekitar di Gedung Kesenian Kota. Guru dari sekolah lain memberi komentar.

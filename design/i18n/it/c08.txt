@@ -1,0 +1,120 @@
+02fe1c2d68 Tromba 3rd
+607b8dc716 Corno 1st
+fdfbfd520f Corno 2nd
+8ffe9e9e4b Corno 3rd
+0a5da6a9b8 Corno 4th
+dd3fa07ac7 Trombone 1st
+344ce5ffd5 Trombone 2nd
+0c0f5884ce Contrabbasso
+4efe5bbcc2 Percussioni 1 · timpani
+0ae8882893 Percussioni 2 · rullante / piccole
+ea5eb13e24 Percussioni 3 · grancassa / tastiere
+2121f51bed Percussioni 4 · piatti / tastiere
+e8ccf41271 Scegli la musica
+2ff4a6f70b Studio
+33f602d86c Prova
+a2d5e6e594 Cinque musicisti.\nIl primo suono.
+213d3ac24e Sono la prof.ssa Asano, vice responsabile. Tocca un volto per vedere lo strumento preferito. Potrai cambiare i posti più tardi.
+e6ec3ea67c Conosci i cinque
+9ee00cd793 Un brano\nper crescere insieme.
+2628d55107 Ascolta con Banda modello, poi decidi con Scegli. I brani con meno stelle si imparano prima.
+d0fb714dea Ascolta e scegli
+28eb6dae83 La prima settimana.\nSuoniamo insieme.
+fc6e2755c4 Questa settimana puoi lasciare lo studio su Automatico. Usa il pulsante accanto al volto per cambiare l'esercizio di ciascuno.
+f31bfe1101 Pianifica lo studio della settimana
+783c0fb6a1 Ascoltiamo\ncosa ha cambiato lo studio.
+0cb6f866d4 Confronta il suono di aprile con quello di oggi. Ascolta come è cresciuta la tua banda.
+5c7d30a86b Confronta il suono
+10ed6765df Qui comincia\nla tua banda.
+2afc07be76 Lo studio cambia il suono di ciascuno. Tocca un volto per ascoltare quel membro da solo.
+d691656529 Verso la prima esibizione
+101a314559 Quattro passi\nper far crescere una banda.
+04a63b28be Costruisci le abilità con lo studio, poi ascoltale in prova. Ripeti, e il suono della banda crescerà.
+2ec07e7dfa Al momento sono tutti riserve. Assegna i posti da Membri per sentirli suonare.
+6c8c528676 Assegna i posti ai membri
+dcdf62402c Torna a questa settimana
+a91a8a6ac7 Salta
+b238b9fbf3 Fatto
+19e5479073 {0}Vedi i membri
+e95a1a2af1 {1}Vedi questa settimana
+27ae51ac98 {2}Apri la prova
+27540a2580 I primi giorni
+4564233c45 Vice responsabile prof.ssa Asano
+d720c51d38 Per cominciare
+8d07454be2 Troviamo gli strumenti giusti per i nuovi membri.
+6a28b3a7bd I nostri primi cinque. Assegniamo gli strumenti.
+25a3542c88 Sono la prof.ssa Asano, vice responsabile. Facciamo crescere insieme questa banda. Tocca un volto per vedere strumento preferito ed esperienza. Conferma queste assegnazioni è un buon punto di partenza. Potrai spostare i posti dalla scheda del membro.
+54aade1b31 Scegli una musica che ami, con una difficoltà adatta alla banda.
+0708ca9de1 Più stelle significano più tempo per imparare le parti. Se vuoi, inizia con un brano più facile. Confronta Banda modello e Banda attuale per trovare il suono che vuoi far crescere. Basi più solide aiutano a imparare più in fretta.
+3b192fc6b3 Due brani quest'anno. Dividiamo il tempo di studio.
+cc1dabe55a Il brano d'obbligo e quello a scelta richiedono ciascuno la propria preparazione. Cambia la divisione nello studio della settimana. Dai più tempo al brano meno familiare, poi uniscilo in prova.
+51433eb2fe Che ne dici di confrontare il suono di aprile con quello di oggi?
+c536ff4378 Il diario conserva le registrazioni delle esibizioni. Ascolta la crescita di ognuno, non solo i punteggi. L'inverno porta una nuova formazione e marzo è il momento di ripercorrere l'anno.
+858445ad78 Ben suonato. Ascoltiamo prima l'esibizione.
+004a6c03db Puoi riascoltarla dopo aver visto i risultati. Tocca il volto di un membro per sentire la sua parte da sola.
+38fb4caa8b Il suono di oggi è il punto di partenza del prossimo studio.
+4ae0277c1e Non preoccuparti se la banda non è ancora rifinita. Riascolta e usa ciò che senti per pianificare il prossimo studio. Qualità dei concerti e punteggi dei concorsi sono misure diverse.
+5832c67959 Il risultato è un'indicazione. Su cosa lavoriamo adesso?
+1b60651fce Leggi i commenti ascoltando la registrazione. Le basi costruiscono intonazione e ritmo, lo studio del brano la familiarità, le prove la coesione. Anche le riserve crescono con lo studio settimanale.
+81b4e5030a Più musicisti affidabili creano un suono più pieno.
+75983f6455 Non è solo questione di numeri. Un'esecuzione instabile può disturbare l'insieme, mentre musicisti più cresciuti danno profondità. Parti da Consigliati, poi cambia i volti e confronta suono e previsioni. Le riserve continuano a studiare per la prossima occasione sul palco.
+098b5221f0 Qualche parola dietro le quinte può aiutare chi è agitato.
+86a6899ec8 Guarda i loro volti. Puoi incoraggiarli o fare un respiro profondo insieme. Dirigere aiuta, ma conta soprattutto lo studio dei musicisti. Ascoltare e basta è un buon inizio.
+29f640bf7b La settimana degli esami serve anche a recuperare.
+7317f11d9d Questa settimana si studia per gli esami. La resistenza tornerà: pensa già alla prossima prova.
+31109322d2 Cominciamo unendo questi cinque suoni.
+bfae808ee8 Tocca Studia una settimana per iniziare. La prima esibizione è la settimana prossima. Anche se la banda sta ancora imparando, il suono di oggi è l'inizio della sua crescita.
+f417fa5346 Anche ascoltare i membri è importante.
+17e5e8e5c0 Chiacchierate e uscite plasmano punti di forza e ricordi dei membri. Passano quando fai avanzare lo studio, quindi ascolta prima le storie che ti incuriosiscono.
+4b0f18e490 Un po' di riposo aiuterà la prossima nota.
+7323c7b5c9 Questa settimana la banda riposa. Recupera resistenza e motivazione per il prossimo studio o la prossima esibizione. Riposo dura una settimana, poi si torna ad Automatico.
+8129470974 Facciamo riposare questa settimana chi è stanco.
+2d89c50f0f Chi è stanco trae meno dallo studio. Tocca il volto di chi ha poca resistenza e scegli Riposo. Puoi far riposare ciascuno separatamente.
+e6fa7933bb Teniamo un po' di resistenza per l'esibizione della settimana prossima.
+c31e7b52f2 Con questo piano la banda potrebbe arrivare stanca all'esibizione. Far riposare questa settimana chi ha poca resistenza aiuterà a mostrare ciò che ha costruito. Scegli l'esercizio accanto al volto.
+b4884000a1 Ascolta le basi anche in prova.
+2323d8b83a Basi più solide rendono il suono più stabile e le nuove parti più rapide da imparare. Da sole però non creano coesione. Alterna studio del brano e prove d'insieme per trasformare le abilità in musica.
+0d3eef77f4 Un brano nuovo comincia imparando la propria parte.
+80bc6c1b5e Scegli Studio del brano accanto a un volto per imparare le note. La scheda del membro mostra i passaggi ancora poco familiari. I bravi imparano prima, ma i brani con più stelle richiedono comunque tempo.
+c75543fe5f Le note arrivano. Ora suoniamo insieme.
+19e6781d62 Conoscere la propria parte e suonare in gruppo sono abilità diverse. Quando la lettura individuale rallenta, prova le prove d'insieme. Più partecipanti fanno crescere prima la coesione.
+3ab3971145 Lavoriamo sulle abilità più deboli di ciascuno.
+23890964e8 L'accordatura costruisce l'intonazione, il metronomo il ritmo e le note lunghe il timbro. Comincia da questi tre finché le basi sono deboli. Quando sono più stabili, prova lo studio delle frasi per l'espressione. Usa Automatico come base, poi scegli esercizi individuali accanto a ogni volto. Ascolta i progressi in prova.
+bb6c219887 Note lunghe
+ea06dec0b9 Timbro ↑↑ · Intonazione ↑
+96585e9419 Accordatura
+634fc51d9d Intonazione ↑↑
+9db0d665e2 Metronomo
+d5db353b63 Ritmo ↑↑
+2a2a04bed6 Studio delle frasi
+ecfcc5c078 Espressione ↑↑ · servono le basi
+e87d88be42 Studio del brano
+84410abcdb Lettura ↑↑ · fino al 70%
+8d281faa61 Tutte le abilità ↑ · Coesione ↑↑ · Lettura ↑
+14122f5f8e Prova in sala
+2bf1408367 Esperienza di palco ↑↑ · Coesione ↑
+e9e6d98e67 Riposo
+99dedae755 Recupera resistenza e motivazione
+261979684c Punta sui punti deboli. Prova d'insieme ogni tre settimane e prima delle esibizioni.
+e5966b2f31 Basi
+d1226123d1 Note lunghe, accordatura e metronomo, partendo dalle abilità più deboli.
+854492aaf8 Questa settimana riposano tutti per recuperare resistenza e motivazione. La settimana prossima si torna ad Automatico.
+cc5eddb054 Concerto di benvenuto
+dfd0c3aae0 Presenta la banda in palestra. L'esibizione influisce su quanti ragazzi di primo anno si iscriveranno. È più probabile che vogliano gli strumenti che metti in vetrina.
+485e81fd5c Presenta in palestra la tua nuova piccola banda. Una bella esibizione potrebbe portare nuovi amici.
+0241a8764d Visite di prova
+98f1dacb28 Alcuni ragazzi di primo anno hanno visitato l'aula di musica. Essere i più grandi ha dato una spinta a tutti.
+ca746cb4af Ragazzi di primo anno interessati sono passati in aula di musica. La possibilità di nuovi amici ha tirato su il morale di tutti.
+46b3106bac Nuovi membri e strumenti
+15bf3e3753 I ragazzi di primo anno sono entrati ufficialmente. Assegna loro gli strumenti. Lo strumento preferito aumenta la motivazione.
+ae0d2bd216 Sono entrati i ragazzi di primo anno che hanno visto la presentazione. Assegna loro gli strumenti. Lo strumento preferito aumenta la motivazione.
+630ff7af3a Giornata di studio nei ponti di maggio
+a12abaf8d2 Un'intera giornata di studio. Benefici ×1,5, ma anche la resistenza costa di più.
+7bab281725 Festa di Minato
+01deed8512 Un'esibizione all'aperto alla festa del quartiere commerciale. Con poco riverbero si sente ogni dettaglio.
+1cf74ac73b Esami di metà semestre
+dcad3cc6ce La banda si ferma per gli esami. Niente studio, ma la resistenza si recupera.
+69114a2611 Un disaccordo nella sezione
+31613f6a21 Le trombe litigano su chi suona la prima parte. La motivazione è calata.
+80dbf53468 Concerto congiunto
+376ece95f2 Suona con le scuole vicine al Teatro civico. Un insegnante di un'altra scuola lascia un commento.

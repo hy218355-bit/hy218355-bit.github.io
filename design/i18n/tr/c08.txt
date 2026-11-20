@@ -1,0 +1,120 @@
+02fe1c2d68 Trompet 3rd
+607b8dc716 Korno 1st
+fdfbfd520f Korno 2nd
+8ffe9e9e4b Korno 3rd
+0a5da6a9b8 Korno 4th
+dd3fa07ac7 Trombon 1st
+344ce5ffd5 Trombon 2nd
+0c0f5884ce Kontrbas
+4efe5bbcc2 Vurmalı 1 · timpani
+0ae8882893 Vurmalı 2 · trampet / küçükler
+ea5eb13e24 Vurmalı 3 · bas davul / tokmaklılar
+2121f51bed Vurmalı 4 · ziller / tokmaklılar
+e8ccf41271 Müzik seç
+2ff4a6f70b Çalışma
+33f602d86c Prova
+a2d5e6e594 Beş müzisyen.\nİlk ses.
+213d3ac24e Ben yardımcı öğretmen Asano. Tercih ettiği enstrümanı görmek için bir yüze dokun. Yerleri sonra değiştirebilirsin.
+e6ec3ea67c Beşiyle tanış
+9ee00cd793 Birlikte büyümek için\nbir eser.
+2628d55107 Örnek bando ile dinle, Seç ile karar ver. Az yıldızlı eserler daha çabuk öğrenilir.
+d0fb714dea Dinle ve seç
+28eb6dae83 İlk haftan.\nHaydi birlikte çalalım.
+fc6e2755c4 Bu hafta çalışmayı Otomatik'te bırakabilirsin. Birinin alıştırmasını değiştirmek için yüzün yanındaki düğmeyi kullan.
+f31bfe1101 Bu haftanın çalışmasını planla
+783c0fb6a1 Çalışmanın neyi\ndeğiştirdiğini dinleyelim.
+0cb6f866d4 Nisandaki sesi bugünküyle karşılaştır. Bandonun nasıl büyüdüğünü dinle.
+5c7d30a86b Sesi karşılaştır
+10ed6765df Bandon\nburada başlıyor.
+2afc07be76 Çalışma herkesin sesini değiştirir. O üyeyi tek başına dinlemek için bir yüze dokun.
+d691656529 İlk performansa
+101a314559 Bir bandoyu büyütmenin\ndört adımı.
+04a63b28be Becerileri çalışmayla geliştir, sonra provada dinle. Tekrarla; bandonun sesi büyüyecek.
+2ec07e7dfa Şu an herkes yedekte. Çaldıklarını duymak için Üyeler'den yer ata.
+6c8c528676 Üyelere yer ata
+dcdf62402c Bu haftaya dön
+a91a8a6ac7 Geç
+b238b9fbf3 Tamam
+19e5479073 {0}Üyeleri gör
+e95a1a2af1 {1}Bu haftayı gör
+27ae51ac98 {2}Provayı aç
+27540a2580 İlk günler
+4564233c45 Yardımcı öğretmen Asano Hoca
+d720c51d38 Başlarken
+8d07454be2 Yeni üyelerimize uygun enstrümanları bulalım.
+6a28b3a7bd İlk beşimiz. Enstrümanlarını dağıtalım.
+25a3542c88 Ben yardımcı öğretmen Asano. Bu bandoyu birlikte büyütelim. Tercih ettiği enstrümanı ve deneyimini görmek için bir yüze dokun. Bu dağılımı onayla iyi bir başlangıç. Yerleri sonra üye kartından değiştirebilirsin.
+54aade1b31 Sevdiğin, bandonun seviyesine uygun bir müzik seç.
+0708ca9de1 Daha çok yıldız, partileri öğrenmek için daha çok zaman demek. İstersen daha kolay bir eserle başla. Büyütmek istediğin sesi bulmak için Örnek bando ile Şimdiki bandoyu karşılaştır. Sağlam temel, yeni müziği daha hızlı öğrenmeye yardım eder.
+3b192fc6b3 Bu yıl iki eser var. Çalışma süresini paylaştıralım.
+cc1dabe55a Zorunlu ve serbest eserin her biri kendi hazırlığını ister. Bu haftanın çalışmasında dağılımı değiştir. Daha az tanıdık esere daha çok zaman ver, sonra provada bir araya getir.
+51433eb2fe Nisandaki sesi bugünküyle karşılaştırmaya ne dersin?
+c536ff4378 Günlük, performans kayıtlarını saklar. Sadece puanlara bakmak yerine herkesin gelişimini dinle. Kış yeni bir kadro getirir; mart ise yıla dönüp bakma zamanıdır.
+858445ad78 Güzel çaldınız. Önce performansı dinleyelim.
+004a6c03db Sonuçları gördükten sonra tekrar dinleyebilirsin. Partisini tek başına duymak için bir üyenin yüzüne dokun.
+38fb4caa8b Bugünkü ses, bir sonraki çalışmanın başlangıç noktası.
+4ae0277c1e Bando henüz cilalanmadıysa dert etme. Tekrar dinle ve duyduklarınla sonraki çalışmayı planla. Konser kalitesi ve yarışma puanı farklı ölçülerdir.
+5832c67959 Sonuç bir yol gösterici. Şimdi ne üzerinde çalışalım?
+1b60651fce Kaydı dinlerken yorumları oku. Temel çalışma entonasyonu ve ritmi, eser çalışması aşinalığı, prova uyumu geliştirir. Yedekler de haftalık çalışmayla gelişir.
+81b4e5030a Daha çok güvenilir müzisyen daha dolgun bir ses yaratır.
+75983f6455 Mesele sadece sayı değil. Dengesiz çalış topluluğu bozabilir, daha gelişmiş müzisyenler ise derinlik katar. Önerilen ile başla, sonra yüzleri değiştirip sesi ve tahminleri karşılaştır. Yedekler sahnedeki bir sonraki fırsat için çalışmaya devam eder.
+098b5221f0 Sahne arkasında birkaç söz, heyecanlı birine yardım edebilir.
+86a6899ec8 Yüzlerine bak. Cesaret verebilir ya da birlikte derin bir nefes alabilirsin. Şeflik yardımcı olur ama asıl önemli olan müzisyenlerin çalışmasıdır. Sadece dinlemek de iyi bir başlangıç.
+29f640bf7b Sınav haftası herkes için toparlanma fırsatı da.
+7317f11d9d Bu hafta ders çalışma haftası. Dayanıklılık geri gelecek; şimdiden sonraki provayı düşün.
+31109322d2 Bu beş sesi bir araya getirerek başlayalım.
+bfae808ee8 Başlamak için Bir hafta çalış'a dokun. İlk performansın gelecek hafta. Bando hâlâ öğreniyor olsa da bugünkü ses gelişiminin başlangıcı.
+f417fa5346 Üyelerini dinlemek de önemli.
+17e5e8e5c0 Sohbetler ve etkinlikler üyelerin güçlü yanlarını ve anılarını şekillendirir. Çalışmayı ilerlettiğinde geçip giderler; önce ilgini çeken hikâyeleri dinle.
+4b0f18e490 Biraz dinlenmek bir sonraki notaya iyi gelir.
+7323c7b5c9 Bando bu hafta dinleniyor. Sonraki çalışma ya da performans için dayanıklılığı ve motivasyonu topla. Dinlenme yaklaşımı bir hafta sürer, sonra Otomatik'e döner.
+8129470974 Bu hafta yorgun olanları dinlendirelim.
+2d89c50f0f Yorgun müzisyenler çalışmadan daha az fayda görür. Dayanıklılığı düşük birinin yüzüne dokunup Dinlen'i seç. Her üyeyi ayrı ayrı dinlendirebilirsin.
+e6fa7933bb Gelecek haftanın performansı için biraz dayanıklılık saklayalım.
+c31e7b52f2 Bu planla bando performansa yorgun gidebilir. Dayanıklılığı düşük olanları bu hafta dinlendirmek, kazandıklarını göstermelerine yardım eder. Alıştırmalarını yüzün yanından seç.
+b4884000a1 Temelini provada da dinle.
+2323d8b83a Sağlam temel çalışı daha istikrarlı ve yeni partileri daha hızlı öğrenilir kılar. Ama tek başına uyum yaratmaz. Becerileri müziğe dönüştürmek için eser çalışması ve toplu provayı da kat.
+0d3eef77f4 Yeni bir eser, kendi partini öğrenmekle başlar.
+80bc6c1b5e Notaları öğrenmek için yüzün yanından Eser çalışması'nı seç. Üye kartı hâlâ tanıdık olmayan pasajları gösterir. Yetenekliler daha hızlı öğrenir ama çok yıldızlı eserler yine de zaman ister.
+c75543fe5f Notalar oturuyor. Şimdi birlikte çalalım.
+19e6781d62 Partini bilmek ile grupla çalmak farklı becerilerdir. Bireysel okuma yavaşlayınca toplu provayı dene. Ne kadar çok kişi katılırsa uyum o kadar hızlı gelişir.
+3ab3971145 Herkesin zayıf becerileri üzerinde çalışalım.
+23890964e8 Akort entonasyonu, metronom ritmi, uzun sesler tonu geliştirir. Temel zayıfken bu üçüyle başla. Sağlamlaşınca ifade için cümle çalışmasını dene. Otomatik'i temel al, sonra her yüzün yanından bireysel alıştırma seç. Gelişimi provada dinle.
+bb6c219887 Uzun sesler
+ea06dec0b9 Ton ↑↑ · Entonasyon ↑
+96585e9419 Akort
+634fc51d9d Entonasyon ↑↑
+9db0d665e2 Metronom
+d5db353b63 Ritim ↑↑
+2a2a04bed6 Cümle çalışması
+ecfcc5c078 İfade ↑↑ · temel gerekir
+e87d88be42 Eser çalışması
+84410abcdb Okuma ↑↑ · %70'e kadar
+8d281faa61 Tüm beceriler ↑ · Uyum ↑↑ · Okuma ↑
+14122f5f8e Salon provası
+2bf1408367 Sahne deneyimi ↑↑ · Uyum ↑
+e9e6d98e67 Dinlen
+99dedae755 Dayanıklılığı ve motivasyonu topla
+261979684c Zayıf noktalara odaklan. Her üç haftada bir ve performanslardan önce toplu prova.
+e5966b2f31 Temel
+d1226123d1 Zayıf becerilerden başlayarak uzun sesler, akort ve metronom.
+854492aaf8 Bu hafta herkes dayanıklılık ve motivasyon toplamak için dinleniyor. Gelecek hafta Otomatik'e dönülür.
+cc5eddb054 Hoş geldin konseri
+dfd0c3aae0 Bandoyu spor salonunda tanıt. Performans kaç birinci sınıfın katılacağını etkiler. Öğrenciler öne çıkardığın enstrümanları daha çok ister.
+485e81fd5c Yeni ve küçük bandonu spor salonunda tanıt. İyi bir performans yeni arkadaşlar getirebilir.
+0241a8764d Deneme ziyaretleri
+98f1dacb28 Birinci sınıflar müzik odasını ziyaret etti. Ağabey ve abla olmak herkese moral verdi.
+ca746cb4af Katılmayı düşünen birinci sınıflar müzik odasına uğradı. Yeni arkadaş umudu herkesin moralini yükseltti.
+46b3106bac Yeni üyeler ve enstrümanlar
+15bf3e3753 Birinci sınıflar resmen katıldı. Enstrümanlarını dağıt. Tercih ettikleri enstrüman motivasyonu artırır.
+ae0d2bd216 Tanıtımını gören birinci sınıflar katıldı. Enstrümanlarını dağıt. Tercih ettikleri enstrüman motivasyonu artırır.
+630ff7af3a Mayıs tatili çalışma günü
+a12abaf8d2 Tam gün çalışma. Fayda ×1,5, ama dayanıklılık harcaması da artar.
+7bab281725 Minato Şenliği
+01deed8512 Çarşı şenliğinde açık hava performansı. Yankı az olduğundan her ayrıntı duyulur.
+1cf74ac73b Ara sınavlar
+dcad3cc6ce Bando sınavlar için ara veriyor. Çalışma yok ama dayanıklılık toparlanır.
+69114a2611 Bölümde anlaşmazlık
+31613f6a21 Trompetler birinci partiyi kimin çalacağını tartışıyor. Motivasyon düştü.
+80dbf53468 Ortak konser
+376ece95f2 Yakın okullarla Kültür Merkezi'nde çal. Başka bir okulun öğretmeni yorum yapar.
