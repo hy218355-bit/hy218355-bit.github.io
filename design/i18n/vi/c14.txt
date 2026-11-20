@@ -1,0 +1,120 @@
+2cc6b94390 Biểu diễn ở viện dưỡng lão, các cụ vỗ tay theo nhịp.
+5534f727f1 Sau buổi diễn, {0} được cảm ơn hết lần này đến lần khác, trông vui lắm.
+5249d127bc Sự kiện: {0}
+d23401a224  — âm thanh khớp hoàn hảo, không còn tiếng phách.
+75504f9a0d Nghe ra tiếng phách vẫn còn khó.
+67a9a844f2 Tập chỉnh âm bằng tai. {0}
+82d8b5a803 Không được chọn vào đội hình dự thi năm {0}.
+e0f79c23af Sau đó được chọn bổ sung vào đội hình dự thi năm {0}.
+65821a8b5c Được chọn vào đội hình dự thi năm {0} khi mới là học sinh năm nhất.
+3d5f088a55  (tất cả cùng chơi)
+d116e625e7 Đã chốt đội hình cho {0}. {1} người sẽ biểu diễn{2}.
+12ffcf9646 {0} {1} · bài bắt buộc
+bdab1b1739  và 
+e009cbc424 Có bạn sáng mắt lên khi nhìn thấy {0}.
+600b9398c8 Buổi diễn kết thúc trong tràng pháo tay lớn. Hình như có {0} học sinh năm nhất đang tính vào ban nhạc.
+59a9e13c68 Tiếng vỗ tay lác đác, nhưng {0} học sinh năm nhất có vẻ quan tâm.
+c2d144a215 Âm thanh vẫn chưa đều, nhưng ban nhạc đã chơi đến cuối. Có lẽ {0} học sinh năm nhất sẽ đến xem.
+9c5c3544d3 Bà con khu phố mua sắm vỗ tay theo nhịp. Ai trở về cũng tươi cười.
+321bc3158d Người qua đường dừng lại lắng nghe. Ban nhạc hiểu được cái khó khi chơi ngoài trời.
+56b51f3055 Ngoài trời không có tiếng vang làm mềm âm thanh, mọi chỗ vụng về đều nghe rõ mồn một.
+fb6726fb11 Nhà thể chất chật kín, khán giả đòi encore. Bạn cùng lớp đến nói “hay quá”.
+f8f1edaa94 Gia đình và bạn cùng lớp vỗ tay thật ấm áp.
+6105919b6c Tiếng vang của nhà thể chất lấn át ban nhạc, nhưng khán giả vẫn nghe đến cuối.
+cd4403db93 Tràng pháo tay từ khán phòng chật kín như không dứt. Có người nói đã mong chờ năm sau.
+ac25841bcd Khán giả vỗ tay nồng nhiệt. Ai bước xuống sân khấu cũng rạng rỡ.
+685809e9e6 Không phải mọi thứ đều như ý, nhưng ban nhạc đã chơi đến cuối và nhận tràng pháo tay ấm áp.
+4fb3855c6c Tràng pháo tay từ khán phòng chật kín như không dứt. Mắt các bạn năm ba đỏ hoe.
+95804b4352 Khán giả vỗ tay vang dội. Các bạn năm ba bước xuống sân khấu đầy tự hào.
+ab9d575d3d Không phải mọi thứ đều như ý, nhưng các bạn năm ba đã chơi đến cuối và nhận tràng pháo tay ấm áp.
+8bac1e2215 Giáo viên trường khác nhận xét: “{0}”
+921af80c97 Nhờ kinh nghiệm biểu diễn, {0} đã có kỹ năng {1}{2}. {3}.
+a3f04397f8 Hồi hộp đến trống rỗng đầu óc ở {0}.
+09ee296c67 Có tiếng đàn hay nhất từ trước đến nay ở {0}.
+3490ce40f3 {0} bị cơn hồi hộp trên sân khấu lấn át.
+cc7371c918 {0} chơi hay hơn thường lệ.
+9ad09688e7 tăng
+e8cdcb96cd giảm
+b877066be4 Danh tiếng ban nhạc {0} ({1} → {2}).
+eb81a76c35 Học sinh năm {0}: {1}
+9403ae547f Nghe xong buổi diễn, {0} tìm đến phòng nhạc. “Em cũng muốn vào ban nhạc.”
+2949b49469  (bảng B)
+6f7f92a720  (bảng A)
+231a2363f3  (bắt buộc {0} · tự chọn {1})
+dc2f8aeb3c . Được đi tiếp vào {0}!
+fcc5a47300 . Bảng B chỉ thi đến vòng tỉnh.
+a289136c9b . Không được đi tiếp.
+bb6aade238 Kết quả {0}{1}: {2}{3}{4}
+a6c4bd09d2 Năm nay ban nhạc mình hơn!
+2c0fea2fb9 Vẫn chưa bắt kịp.
+a468c0c577 Đối thủ {0}: {1} (trung bình {2}). {3}
+0d3cefbafd Đối thủ {0} đạt {1}{2} ở vòng tỉnh bảng A.
+b5220eba96 Từ mùa thu, các thành viên dự bị cuộc thi lại cùng chơi với mọi người.
+c6b82b54a0 buổi diễn cuối cùng của học sinh năm ba
+77d4fee7d3 Buổi diễn tiếp theo
+565e7d9e74 Mùa thi đã qua. {0}: buổi hòa nhạc thường niên ({1}).
+54cf81b7f3 Nghỉ hè kết thúc, học kỳ hai bắt đầu.
+21ac5a240f Ban nhạc quyết định chơi lại bài dự thi {0} ở buổi hòa nhạc thường niên.
+bbf715e611 Ban nhạc quyết định thử sức với {0} cho buổi hòa nhạc thường niên.
+0a28f9f3b2 Sau buổi hòa nhạc thường niên, {0} học sinh năm ba đã chia tay ban nhạc.
+ba6d4d85b8 Buổi hòa nhạc thường niên khép lại các buổi diễn của năm.
+e396aee4fb Đội hình mới
+94028b7212 Củng cố nền tảng
+2b378c826a Tập âm dài và gam suốt mùa đông, giúp từng người cải thiện điểm yếu.
+e18c7bad76 Tập trung hòa tấu nhóm
+45760ba175 Tập theo nhóm nhỏ nhiều hơn. Rèn đôi tai biết lắng nghe nhau và chuẩn bị cho cuộc thi hòa tấu nhóm.
+611212e916 Cân bằng với việc học
+5a6e99414f Tập ngắn hơn để dành thời gian cho thi cử và năm học mới. Động lực và thể lực hồi phục tốt.
+c722d10389 Khóa đầu tiên của bạn đã chia tay ban nhạc. Câu chuyện của ban nhạc vẫn tiếp tục.
+9284a11fe6 {0} học sinh năm ba đã chia tay, và 
+da522c2805 {0}ban nhạc mới gồm {1} học sinh năm nhất và năm hai bắt đầu. {2}
+185bcc09eb Kế hoạch mùa đông: {0}. {1}.
+8f46fddbf9 Cuộc thi hòa tấu nhóm {0}
+2f0aeffe43  (đại diện tỉnh)
+7d7bf72c47 Tham gia cuộc thi hòa tấu nhóm năm {0} và đạt {1}{2}.
+c1a54480da . Được chọn làm đại diện của tỉnh!
+c3f1fe1a1f Tham gia cuộc thi hòa tấu nhóm với {1} người, {0}. {2}{3} ({4} điểm)
+1e998896d4 Biểu diễn tiễn các anh chị tốt nghiệp.
+92bf8bb434 Lễ tốt nghiệp. Học sinh năm nhất và năm hai biểu diễn tiễn {0}.
+c43b461eb2 Tháng 3. Trong phòng nhạc kỳ nghỉ xuân, ban nhạc chuẩn bị cho năm mới.
+9911e9bf37 Được đứng trên sân khấu cuộc thi
+319b2ffc1c Giành giải vàng ở cuộc thi
+d6d22c3777 Vào được vòng khu vực
+94e5cc1287 Vào được vòng toàn quốc
+b8de20dc1e Được chơi solo
+2986b21ae0 Trở thành trưởng bè
+54ecac05a3 Tham gia cuộc thi hòa tấu nhóm
+485d2433f9 Có hai kỹ năng
+60bf469178 Chơi giỏi như anh chị khóa trên mà mình ngưỡng mộ
+f970b60b32 Không thua cơn hồi hộp khi biểu diễn
+9a9c1253b4 Trở thành đàn anh đàn chị biết dạy các em khóa dưới
+87431895f2 Bày tỏ tình cảm với người mình thích
+c6bdbecc97 Chơi giỏi như {0}, người anh chị mình ngưỡng mộ
+03c028311b Ước mơ “{0}” đã thành hiện thực.
+68b22f0420 Ước mơ tiếp theo: {0}.
+e13610ba60 Ước mơ của {0} đã thành hiện thực: {1}. {2}
+9946aa1aaf Trường Kazekawa
+98d350b7ca Trường Sakuragaoka
+6b34ba16a7 Trường Aohama
+37d3f062f6 Trường Shirasagi Gakuen
+74ee96f4e4 Trường Tsukimidai
+ef27a7ae80 Trường
+c214faf82f Giải vàng đầu tiên
+6290fe9e3a Giành giải vàng ở cuộc thi ban nhạc
+9dc7fb7b1d Lần đầu đi tiếp
+ef9bcfb33a Được chọn đi tiếp từ vòng tỉnh lên vòng khu vực
+cd2c7d57d1 Lên bảng A
+c583074050 Thi bảng A với ít nhất mười lăm thành viên
+01ad6a31cd Sân khấu vòng khu vực
+5c69c6d580 Thi vòng khu vực
+509225fd9b Sân khấu toàn quốc
+6c4917504d Thi vòng toàn quốc
+86915518a3 Giải vàng toàn quốc
+c478b4c41e Giành giải vàng ở vòng toàn quốc
+3fa22e16fc Mùa hè vàng
+b494bd186c Thi ít nhất hai cuộc thi trong một năm và giành giải vàng ở tất cả
+0ffb53ad28 Đủ cả 39 chỗ ngồi
+6de41a1b34 Chỗ nào cũng có thành viên
+4836fd3884 Giải vàng hòa tấu nhóm
+45a5f52658 Giành giải vàng ở cuộc thi hòa tấu nhóm
+053176bb05 Hòa tấu nhóm đại diện tỉnh

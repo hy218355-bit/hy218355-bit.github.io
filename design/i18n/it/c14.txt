@@ -1,0 +1,120 @@
+2cc6b94390 Ha suonato in una casa di riposo mentre gli ospiti battevano le mani a tempo.
+5534f727f1 Dopo il concerto, tutti ringraziavano {0} più e più volte. Sembrava felicissimo.
+5249d127bc Evento: {0}
+d23401a224  si sono accordati perfettamente, senza battimenti.
+75504f9a0d Sentire i battimenti è ancora difficile.
+67a9a844f2 Si è esercitato ad accordare a orecchio. {0}
+82d8b5a803 Non è stato scelto per la formazione del concorso {0}.
+e0f79c23af È stato scelto in un secondo momento per la formazione del concorso {0}.
+65821a8b5c È stato scelto al primo anno per la formazione del concorso {0}.
+3d5f088a55  (suonano tutti)
+d116e625e7 La formazione per {0} è decisa. Suoneranno {1} musicisti{2}.
+12ffcf9646 {0} {1} · brano d'obbligo
+bdab1b1739  e 
+e009cbc424 Ad alcuni studenti brillavano gli occhi alla vista di {0}.
+600b9398c8 Alla fine è scoppiato un forte applauso. Sembra che {0} studenti del primo anno stiano pensando di entrare.
+59a9e13c68 Gli applausi erano sparsi, ma {0} studenti del primo anno sembravano interessati.
+c2d144a215 Il suono era ancora disomogeneo, ma la banda ha suonato fino in fondo. Forse {0} studenti del primo anno verranno a dare un'occhiata.
+9c5c3544d3 La gente della via dei negozi batteva le mani a tempo. Sono tornati tutti sorridenti.
+321bc3158d I passanti si sono fermati ad ascoltare. La banda ha scoperto quanto è difficile suonare all'aperto.
+56b51f3055 All'aperto, senza riverbero ad addolcirlo, ogni difetto si sentiva chiaramente.
+fb6726fb11 La palestra si è riempita e il pubblico ha chiesto il bis. I compagni di classe sono venuti a dire quanto era stato bello.
+f8f1edaa94 Famiglie e compagni di classe hanno applaudito calorosamente.
+6105919b6c Il riverbero della palestra ha sopraffatto la banda, ma il pubblico ha ascoltato fino alla fine.
+cd4403db93 Gli applausi della sala piena sembravano non finire mai. Qualcuno diceva di non vedere l'ora dell'anno prossimo.
+ac25841bcd Il pubblico ha applaudito con calore. Sono scesi tutti dal palco con il volto radioso.
+685809e9e6 Non è andato tutto come sperato, ma la banda ha suonato fino in fondo e ha ricevuto un applauso caloroso.
+4fb3855c6c Gli applausi della sala piena sembravano non finire mai. I ragazzi del terzo anno avevano gli occhi rossi.
+95804b4352 Il pubblico ha fatto un grande applauso. I ragazzi del terzo anno sono scesi dal palco a testa alta.
+ab9d575d3d Non è andato tutto come sperato, ma i ragazzi del terzo anno hanno suonato fino in fondo e hanno ricevuto un applauso caloroso.
+8bac1e2215 L'insegnante di un'altra scuola ha lasciato un commento: «{0}»
+921af80c97 Con l'esperienza dei concerti, {0} ha acquisito l'abilità {1}{2}. {3}.
+a3f04397f8 È rimasto paralizzato dall'agitazione a {0}.
+09ee296c67 Ha tirato fuori il suo suono migliore finora a {0}.
+3490ce40f3 {0} è stato sopraffatto dall'agitazione sul palco.
+cc7371c918 {0} ha suonato al di sopra del suo solito livello.
+9ad09688e7 è salita
+e8cdcb96cd è scesa
+b877066be4 La reputazione della banda {0} ({1} → {2}).
+eb81a76c35 {0}º anno: {1}
+9403ae547f Dopo aver sentito l'esibizione, {0} è venuto nell'aula di musica. «Voglio entrare anch'io.»
+2949b49469  (categoria B)
+6f7f92a720  (categoria A)
+231a2363f3  (obbligo {0} · scelta {1})
+dc2f8aeb3c . Qualificati per {0}!
+fcc5a47300 . La categoria B si ferma al provinciale.
+a289136c9b . Non qualificati.
+bb6aade238 Risultato di {0}{1}: {2}{3}{4}
+a6c4bd09d2 Quest'anno siete stati voi a spuntarla!
+2c0fea2fb9 Non ancora.
+a468c0c577 Rivale {0}: {1} (media {2}). {3}
+0d3cefbafd La rivale {0} ha ottenuto {1}{2} al provinciale di categoria A.
+b5220eba96 Anche le riserve del concorso torneranno a suonare con tutti in autunno.
+c6b82b54a0 l'ultima esibizione del terzo anno
+77d4fee7d3 Prossima esibizione
+565e7d9e74 La stagione dei concorsi è finita. {0}: il concerto annuale a {1}.
+54cf81b7f3 Le vacanze estive sono finite ed è iniziato il secondo periodo.
+21ac5a240f La banda ha deciso di riprendere il brano del concorso, {0}, al concerto annuale.
+bbf715e611 La banda ha deciso di provare {0} per il concerto annuale.
+0a28f9f3b2 Dopo il concerto annuale, {0} ragazzi del terzo anno hanno lasciato la banda.
+ba6d4d85b8 Il concerto annuale ha chiuso le esibizioni dell'anno.
+e396aee4fb Nuova formazione
+94028b7212 Consolidare le basi
+2b378c826a Note lunghe e scale per tutto l'inverno, per sviluppare i punti deboli di ciascuno.
+e18c7bad76 Puntare sugli ensemble
+45760ba175 Più tempo in piccoli gruppi. Si allena l'ascolto reciproco e ci si prepara al concorso d'ensemble.
+611212e916 Conciliare banda e studio
+5a6e99414f Prove più brevi per lasciare spazio agli esami e al nuovo anno. Motivazione e resistenza si recuperano bene.
+c722d10389 La tua prima classe ha lasciato la banda. La storia della banda continua.
+9284a11fe6 {0} ragazzi del terzo anno hanno lasciato la banda, e 
+da522c2805 {0}è nata una nuova banda di {1} studenti del primo e secondo anno. {2}
+185bcc09eb Piano invernale: {0}. {1}.
+8f46fddbf9 Concorso d'ensemble {0}
+2f0aeffe43  (rappresentante provinciale)
+7d7bf72c47 Ha partecipato al concorso d'ensemble {0} e ha ottenuto {1}{2}.
+c1a54480da . Scelti per rappresentare la provincia!
+c3f1fe1a1f Partecipazione al concorso d'ensemble con {1} musicisti di {0}. {2}{3} ({4} punti)
+1e998896d4 Ha suonato per salutare i compagni che si diplomavano.
+92bf8bb434 Cerimonia del diploma. Gli studenti del primo e secondo anno hanno suonato per salutare {0}.
+c43b461eb2 Marzo. Nell'aula di musica delle vacanze di primavera, la banda si è preparata al nuovo anno.
+9911e9bf37 Suonare sul palco di un concorso
+319b2ffc1c Vincere l'oro a un concorso
+d6d22c3777 Arrivare al regionale
+94e5cc1287 Arrivare al nazionale
+b8de20dc1e Suonare un assolo
+2986b21ae0 Diventare capo sezione
+54ecac05a3 Partecipare al concorso d'ensemble
+485d2433f9 Imparare due abilità
+60bf469178 Suonare bene come un compagno più grande che ammiro
+f970b60b32 Vincere l'agitazione sul palco
+9a9c1253b4 Diventare qualcuno che sa insegnare ai più giovani
+87431895f2 Dire a qualcuno cosa provo
+c6bdbecc97 Suonare bene come {0}, il compagno più grande che ammiro
+03c028311b Il sogno «{0}» si è avverato.
+68b22f0420 Prossimo sogno: {0}.
+e13610ba60 Il sogno di {0} si è avverato: {1}. {2}
+9946aa1aaf Liceo Kazekawa
+98d350b7ca Liceo Sakuragaoka
+6b34ba16a7 Liceo Aohama
+37d3f062f6 Liceo Shirasagi Gakuen
+74ee96f4e4 Liceo Tsukimidai
+ef27a7ae80 Liceo
+c214faf82f Primo oro
+6290fe9e3a Vincere l'oro a un concorso per banda
+9dc7fb7b1d Prima qualificazione
+ef9bcfb33a Essere scelti al provinciale per passare al regionale
+cd2c7d57d1 Verso la categoria A
+c583074050 Partecipare alla categoria A con almeno quindici membri
+01ad6a31cd Il palco regionale
+5c69c6d580 Partecipare al regionale
+509225fd9b Il palco nazionale
+6c4917504d Partecipare al nazionale
+86915518a3 Oro al nazionale
+c478b4c41e Vincere l'oro al nazionale
+3fa22e16fc Un'estate d'oro
+b494bd186c Partecipare ad almeno due concorsi in un anno e vincere l'oro in tutti
+0ffb53ad28 Tutti i 39 posti occupati
+6de41a1b34 Avere un membro in ogni posto
+4836fd3884 Oro d'ensemble
+45a5f52658 Vincere l'oro al concorso d'ensemble
+053176bb05 Rappresentanti d'ensemble

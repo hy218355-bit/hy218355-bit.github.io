@@ -1,0 +1,120 @@
+2cc6b94390 Bermain di panti wreda sementara para penghuni bertepuk tangan mengikuti irama.
+5534f727f1 Setelah itu, orang-orang berkali-kali berterima kasih kepada {0}. Ia tampak sangat senang.
+5249d127bc Kejadian: {0}
+d23401a224  — nadanya pas sempurna, tanpa dengungan.
+75504f9a0d Mendengar dengungan masih sulit.
+67a9a844f2 Berlatih menyetel nada dengan telinga. {0}
+82d8b5a803 Tidak terpilih dalam formasi kompetisi {0}.
+e0f79c23af Belakangan terpilih dalam formasi kompetisi {0}.
+65821a8b5c Terpilih dalam formasi kompetisi {0} saat masih kelas satu.
+3d5f088a55  (semua bermain)
+d116e625e7 Formasi untuk {0} sudah ditetapkan. {1} pemain akan tampil{2}.
+12ffcf9646 {0} {1} · lagu wajib
+bdab1b1739  dan 
+e009cbc424 Mata beberapa siswa berbinar melihat {0}.
+600b9398c8 Tepuk tangan meriah menyusul penampilan itu. Sepertinya {0} siswa kelas satu sedang mempertimbangkan untuk bergabung.
+59a9e13c68 Tepuk tangannya jarang-jarang, tetapi {0} siswa kelas satu tampak tertarik.
+c2d144a215 Suaranya belum kompak, tetapi band bermain sampai akhir. Mungkin {0} siswa kelas satu akan datang melihat.
+9c5c3544d3 Warga pertokoan bertepuk tangan mengikuti irama. Semua pulang dengan tersenyum.
+321bc3158d Orang-orang yang lewat berhenti untuk mendengarkan. Band belajar betapa sulitnya bermain di luar ruangan.
+56b51f3055 Di luar ruangan tanpa gema yang melembutkan, setiap kekurangan terdengar jelas.
+fb6726fb11 Aula olahraga penuh dan penonton meminta encore. Teman sekelas datang mengatakan betapa bagusnya penampilan itu.
+f8f1edaa94 Keluarga dan teman sekelas memberi tepuk tangan hangat.
+6105919b6c Gema aula olahraga menenggelamkan band, tetapi penonton mendengarkan sampai akhir.
+cd4403db93 Tepuk tangan dari aula yang penuh seakan tak berakhir. Orang-orang bilang sudah tidak sabar menunggu tahun depan.
+ac25841bcd Penonton bertepuk tangan dengan hangat. Semua turun panggung dengan wajah berseri.
+685809e9e6 Tidak semuanya berjalan sesuai harapan, tetapi band bermain sampai akhir dan mendapat tepuk tangan hangat.
+4fb3855c6c Tepuk tangan dari aula yang penuh seakan tak berakhir. Mata para siswa kelas tiga memerah.
+95804b4352 Penonton memberi tepuk tangan meriah. Para siswa kelas tiga turun panggung dengan bangga.
+ab9d575d3d Tidak semuanya berjalan sesuai harapan, tetapi para siswa kelas tiga bermain sampai akhir dan mendapat tepuk tangan hangat.
+8bac1e2215 Guru dari sekolah lain memberi komentar: “{0}”
+921af80c97 Berkat pengalaman tampil, {0} menguasai keahlian {1}{2}. {3}.
+a3f04397f8 Pikiran kosong karena gugup di {0}.
+09ee296c67 Mengeluarkan suara terbaiknya sejauh ini di {0}.
+3490ce40f3 {0} kewalahan oleh rasa gugup di panggung.
+cc7371c918 {0} bermain di atas level biasanya.
+9ad09688e7 naik
+e8cdcb96cd turun
+b877066be4 Reputasi band {0} ({1} → {2}).
+eb81a76c35 Kelas {0}: {1}
+9403ae547f Setelah mendengar penampilan itu, {0} datang ke ruang musik. “Aku juga ingin bergabung.”
+2949b49469  (divisi B)
+6f7f92a720  (divisi A)
+231a2363f3  (wajib {0} · pilihan {1})
+dc2f8aeb3c . Lolos ke {0}!
+fcc5a47300 . Divisi B berakhir di tingkat provinsi.
+a289136c9b . Tidak lolos.
+bb6aade238 Hasil {0}{1}: {2}{3}{4}
+a6c4bd09d2 Tahun ini band kalian yang unggul!
+2c0fea2fb9 Belum terkejar.
+a468c0c577 Rival {0}: {1} (rata-rata {2}). {3}
+0d3cefbafd Rival {0} meraih {1}{2} di tingkat provinsi divisi A.
+b5220eba96 Anggota cadangan kompetisi akan kembali bermain bersama semua orang di musim gugur.
+c6b82b54a0 penampilan terakhir kelas tiga
+77d4fee7d3 Penampilan berikutnya
+565e7d9e74 Musim kompetisi sudah selesai. {0}: konser tahunan ({1}).
+54cf81b7f3 Libur musim panas usai dan semester kedua dimulai.
+21ac5a240f Band memutuskan untuk memainkan lagi lagu kompetisi, {0}, di konser tahunan.
+bbf715e611 Band memutuskan untuk mencoba {0} di konser tahunan.
+0a28f9f3b2 Setelah konser tahunan, {0} siswa kelas tiga pamit dari band.
+ba6d4d85b8 Konser tahunan menutup penampilan tahun ini.
+e396aee4fb Formasi baru
+94028b7212 Perkuat dasar
+2b378c826a Nada panjang dan tangga nada sepanjang musim dingin untuk mengembangkan kelemahan setiap anggota.
+e18c7bad76 Fokus pada ansambel
+45760ba175 Lebih banyak waktu dalam kelompok kecil. Melatih kemampuan saling mendengar dan bersiap untuk kompetisi ansambel.
+611212e916 Seimbangkan dengan belajar
+5a6e99414f Latihan lebih singkat agar ada waktu untuk ujian dan tahun ajaran baru. Semangat dan stamina pulih dengan baik.
+c722d10389 Angkatan pertamamu sudah pamit. Kisah band ini terus berlanjut.
+9284a11fe6 {0} siswa kelas tiga pamit, dan 
+da522c2805 {0}band baru dengan {1} siswa kelas satu dan dua pun dimulai. {2}
+185bcc09eb Rencana musim dingin: {0}. {1}.
+8f46fddbf9 Kompetisi Ansambel {0}
+2f0aeffe43  (wakil provinsi)
+7d7bf72c47 Mengikuti Kompetisi Ansambel {0} dan meraih {1}{2}.
+c1a54480da . Terpilih mewakili provinsi!
+c3f1fe1a1f Mengikuti Kompetisi Ansambel dengan {1} pemain dari {0}. {2}{3} ({4} poin)
+1e998896d4 Bermain untuk melepas anggota yang lulus.
+92bf8bb434 Wisuda. Siswa kelas satu dan dua bermain untuk melepas {0}.
+c43b461eb2 Maret. Di ruang musik saat libur musim semi, band bersiap menyambut tahun baru.
+9911e9bf37 Bermain di panggung kompetisi
+319b2ffc1c Meraih emas di kompetisi
+d6d22c3777 Lolos ke tingkat wilayah
+94e5cc1287 Lolos ke tingkat nasional
+b8de20dc1e Memainkan solo
+2986b21ae0 Menjadi ketua seksi
+54ecac05a3 Ikut kompetisi ansambel
+485d2433f9 Menguasai dua keahlian
+60bf469178 Bermain sebagus kakak kelas yang kukagumi
+f970b60b32 Mengalahkan rasa gugup di panggung
+9a9c1253b4 Menjadi kakak kelas yang bisa mengajari adik kelas
+87431895f2 Menyampaikan perasaanku kepada seseorang
+c6bdbecc97 Bermain sebagus {0}, kakak kelas yang kukagumi
+03c028311b Impian “{0}” terwujud.
+68b22f0420 Impian berikutnya: {0}.
+e13610ba60 Impian {0} terwujud: {1}. {2}
+9946aa1aaf SMA Kazekawa
+98d350b7ca SMA Sakuragaoka
+6b34ba16a7 SMA Aohama
+37d3f062f6 SMA Shirasagi Gakuen
+74ee96f4e4 SMA Tsukimidai
+ef27a7ae80 SMA
+c214faf82f Emas pertama
+6290fe9e3a Meraih emas di kompetisi band
+9dc7fb7b1d Lolos pertama
+ef9bcfb33a Terpilih di tingkat provinsi untuk lolos ke tingkat wilayah
+cd2c7d57d1 Menuju divisi A
+c583074050 Ikut divisi A dengan sedikitnya lima belas anggota
+01ad6a31cd Panggung tingkat wilayah
+5c69c6d580 Tampil di tingkat wilayah
+509225fd9b Panggung nasional
+6c4917504d Tampil di tingkat nasional
+86915518a3 Emas tingkat nasional
+c478b4c41e Meraih emas di tingkat nasional
+3fa22e16fc Musim panas emas
+b494bd186c Ikut sedikitnya dua kompetisi dalam setahun dan meraih emas di semuanya
+0ffb53ad28 Ke-39 kursi terisi
+6de41a1b34 Setiap kursi terisi anggota
+4836fd3884 Emas ansambel
+45a5f52658 Meraih emas di Kompetisi Ansambel
+053176bb05 Ansambel mewakili provinsi

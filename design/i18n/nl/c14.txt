@@ -1,0 +1,120 @@
+2cc6b94390 Speelde in een verzorgingshuis terwijl de bewoners meeklapten.
+5534f727f1 Na afloop werd {0} keer op keer bedankt en straalde van blijdschap.
+5249d127bc Gebeurtenis: {0}
+d23401a224  klonken perfect samen, zonder zweving.
+75504f9a0d Zwevingen horen is nog moeilijk.
+67a9a844f2 Oefende stemmen op het gehoor. {0}
+82d8b5a803 Werd niet gekozen voor de concoursbezetting van {0}.
+e0f79c23af Werd later alsnog gekozen voor de concoursbezetting van {0}.
+65821a8b5c Werd als eerstejaars gekozen voor de concoursbezetting van {0}.
+3d5f088a55  (iedereen speelt mee)
+d116e625e7 De bezetting voor {0} staat vast. Er spelen {1} muzikanten mee{2}.
+12ffcf9646 {0} {1} · verplicht werk
+bdab1b1739  en 
+e009cbc424 Sommige leerlingen kregen stralende ogen bij het zien van {0}.
+600b9398c8 Na afloop klonk een luid applaus. {0} eerstejaars denken erover lid te worden.
+59a9e13c68 Het applaus was mager, maar {0} eerstejaars leken geïnteresseerd.
+c2d144a215 De klank was nog ongelijk, maar de band speelde het stuk uit. Misschien komen {0} eerstejaars kijken.
+9c5c3544d3 Mensen uit de winkelstraat klapten mee. Iedereen kwam glimlachend terug.
+321bc3158d Voorbijgangers bleven staan om te luisteren. De band leerde hoe lastig spelen buiten is.
+56b51f3055 Buiten, zonder galm die het verzacht, was elk ruw randje te horen.
+fb6726fb11 De gymzaal liep vol en het publiek riep om een toegift. Klasgenoten kwamen zeggen hoe goed het was.
+f8f1edaa94 Familie en klasgenoten gaven een warm applaus.
+6105919b6c De galm van de gymzaal overweldigde de band, maar het publiek luisterde tot het eind.
+cd4403db93 Het applaus in de volle zaal leek niet op te houden. Mensen zeiden dat ze nu al uitkeken naar volgend jaar.
+ac25841bcd Het publiek applaudisseerde hartelijk. Iedereen verliet het podium met een stralend gezicht.
+685809e9e6 Niet alles ging zoals gehoopt, maar de band speelde het stuk uit en kreeg een warm applaus.
+4fb3855c6c Het applaus in de volle zaal leek niet op te houden. De derdejaars hadden rode ogen.
+95804b4352 Het publiek gaf een groot applaus. De derdejaars verlieten trots het podium.
+ab9d575d3d Niet alles ging zoals gehoopt, maar de derdejaars speelden het stuk uit en kregen een warm applaus.
+8bac1e2215 Een docent van een andere school gaf commentaar: “{0}”
+921af80c97 Door ervaring op het podium heeft {0} de vaardigheid {1}{2} geleerd. {3}.
+a3f04397f8 Bevroor van de zenuwen bij {0}.
+09ee296c67 Haalde bij {0} de mooiste klank tot nu toe.
+3490ce40f3 {0} werd overmand door podiumzenuwen.
+cc7371c918 {0} speelde boven het gewone niveau.
+9ad09688e7 is gestegen
+e8cdcb96cd is gedaald
+b877066be4 De reputatie van de band {0} ({1} → {2}).
+eb81a76c35 {0}e jaar: {1}
+9403ae547f Na het optreden kwam {0} naar het muzieklokaal. “Ik wil ook lid worden.”
+2949b49469  (divisie B)
+6f7f92a720  (divisie A)
+231a2363f3  (verplicht {0} · keuze {1})
+dc2f8aeb3c . Door naar {0}!
+fcc5a47300 . Divisie B stopt bij de provinciale ronde.
+a289136c9b . Niet door.
+bb6aade238 Uitslag {0}{1}: {2}{3}{4}
+a6c4bd09d2 Dit jaar was jullie band de betere!
+2c0fea2fb9 Nog niet.
+a468c0c577 Rivaal {0}: {1} (gemiddeld {2}). {3}
+0d3cefbafd Rivaal {0} behaalde {1}{2} in de provinciale ronde van divisie A.
+b5220eba96 De reserves van het concours spelen in het najaar weer met iedereen mee.
+c6b82b54a0 het laatste optreden van de derdejaars
+77d4fee7d3 Volgend optreden
+565e7d9e74 Het concoursseizoen is voorbij. {0}: het jaarconcert in {1}.
+54cf81b7f3 De zomervakantie is voorbij en de tweede periode is begonnen.
+21ac5a240f De band besloot het concoursstuk {0} opnieuw te spelen op het jaarconcert.
+bbf715e611 De band besloot {0} te proberen voor het jaarconcert.
+0a28f9f3b2 Na het jaarconcert namen {0} derdejaars afscheid.
+ba6d4d85b8 Het jaarconcert sloot de optredens van dit jaar af.
+e396aee4fb Nieuwe bezetting
+94028b7212 De basis versterken
+2b378c826a De hele winter lange tonen en toonladders, om ieders zwakke punten te ontwikkelen.
+e18c7bad76 Inzetten op ensembles
+45760ba175 Meer tijd in kleine groepjes. Goed naar elkaar leren luisteren en klaar voor het ensembleconcours.
+611212e916 Band en studie combineren
+5a6e99414f Kortere repetities voor toetsen en het nieuwe jaar. Motivatie en uithoudingsvermogen herstellen goed.
+c722d10389 Je eerste lichting heeft afscheid genomen. Het verhaal van de band gaat verder.
+9284a11fe6 {0} derdejaars namen afscheid, en 
+da522c2805 {0}er begon een nieuwe band met {1} eerste- en tweedejaars. {2}
+185bcc09eb Winterplan: {0}. {1}.
+8f46fddbf9 Ensembleconcours {0}
+2f0aeffe43  (provinciale vertegenwoordiger)
+7d7bf72c47 Deed mee aan het ensembleconcours {0} en behaalde {1}{2}.
+c1a54480da . Gekozen om de provincie te vertegenwoordigen!
+c3f1fe1a1f Deed mee aan het ensembleconcours met {1} muzikanten uit {0}. {2}{3} ({4} punten)
+1e998896d4 Speelde ten afscheid voor de vertrekkende leden.
+92bf8bb434 Diploma-uitreiking. De eerste- en tweedejaars speelden ten afscheid voor {0}.
+c43b461eb2 Maart. In het muzieklokaal tijdens de voorjaarsvakantie maakte de band zich klaar voor een nieuw jaar.
+9911e9bf37 Spelen op het concourspodium
+319b2ffc1c Goud winnen op een concours
+d6d22c3777 De regionale ronde halen
+94e5cc1287 De landelijke ronde halen
+b8de20dc1e Een solo spelen
+2986b21ae0 Sectieleider worden
+54ecac05a3 Meedoen aan het ensembleconcours
+485d2433f9 Twee vaardigheden leren
+60bf469178 Zo goed spelen als een ouderejaars die ik bewonder
+f970b60b32 Mijn podiumzenuwen overwinnen
+9a9c1253b4 Iemand worden die jongere leden kan lesgeven
+87431895f2 Iemand vertellen wat ik voel
+c6bdbecc97 Zo goed spelen als {0}, een ouderejaars die ik bewonder
+03c028311b De droom “{0}” is uitgekomen.
+68b22f0420 Volgende droom: {0}.
+e13610ba60 De droom van {0} is uitgekomen: {1}. {2}
+9946aa1aaf Kazekawa-school
+98d350b7ca Sakuragaoka-school
+6b34ba16a7 Aohama-school
+37d3f062f6 Shirasagi Gakuen-school
+74ee96f4e4 Tsukimidai-school
+ef27a7ae80 school
+c214faf82f Eerste goud
+6290fe9e3a Goud winnen op een bandconcours
+9dc7fb7b1d Eerste keer door
+ef9bcfb33a In de provinciale ronde doorgaan naar de regionale ronde
+cd2c7d57d1 Naar divisie A
+c583074050 Meedoen in divisie A met minstens vijftien leden
+01ad6a31cd Het regionale podium
+5c69c6d580 Meedoen aan de regionale ronde
+509225fd9b Het landelijke podium
+6c4917504d Meedoen aan de landelijke ronde
+86915518a3 Landelijk goud
+c478b4c41e Goud winnen in de landelijke ronde
+3fa22e16fc Een gouden zomer
+b494bd186c In één jaar minstens twee concoursen spelen en overal goud winnen
+0ffb53ad28 Alle 39 plaatsen bezet
+6de41a1b34 Op elke plaats een lid
+4836fd3884 Ensemblegoud
+45a5f52658 Goud winnen op het ensembleconcours
+053176bb05 Ensemblevertegenwoordiger

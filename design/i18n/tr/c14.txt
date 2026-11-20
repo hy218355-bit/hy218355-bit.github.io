@@ -1,0 +1,120 @@
+2cc6b94390 Bir huzurevinde çaldı; sakinler ritme uyup el çırptı.
+5534f727f1 Konserden sonra herkes {0} adlı üyeye tekrar tekrar teşekkür etti. Çok mutlu görünüyordu.
+5249d127bc Olay: {0}
+d23401a224  — sesler tam oturdu, hiç vuru kalmadı.
+75504f9a0d Vuruları duymak hâlâ zor.
+67a9a844f2 Kulakla akort çalıştı. {0}
+82d8b5a803 {0} yarışma kadrosuna seçilmedi.
+e0f79c23af Sonradan {0} yarışma kadrosuna seçildi.
+65821a8b5c Birinci sınıftayken {0} yarışma kadrosuna seçildi.
+3d5f088a55  (herkes çalıyor)
+d116e625e7 Kadro belli oldu: {0}. Çalacak müzisyen sayısı: {1}{2}.
+12ffcf9646 {0} {1} · zorunlu eser
+bdab1b1739  ve 
+e009cbc424 Bazı öğrencilerin gözleri şunları görünce parladı: {0}.
+600b9398c8 Performansın ardından büyük bir alkış koptu. {0} birinci sınıf öğrencisi katılmayı düşünüyor gibi.
+59a9e13c68 Alkış cılızdı ama {0} birinci sınıf öğrencisi ilgilenmiş görünüyordu.
+c2d144a215 Ses henüz dengeli değildi ama bando sonuna kadar çaldı. {0} birinci sınıf öğrencisi izlemeye gelebilir.
+9c5c3544d3 Çarşı esnafı ritme uyup el çırptı. Herkes gülümseyerek döndü.
+321bc3158d Yoldan geçenler durup dinledi. Bando açık havada çalmanın zorluğunu öğrendi.
+56b51f3055 Açık havada sesi yumuşatan yankı olmadığından her pürüz net duyuldu.
+fb6726fb11 Spor salonu doldu, seyirci bis istedi. Sınıf arkadaşları ne kadar güzel olduğunu söylemeye geldi.
+f8f1edaa94 Aileler ve sınıf arkadaşları sıcak bir alkış verdi.
+6105919b6c Spor salonunun yankısı bandoyu bastırdı ama seyirci sonuna kadar dinledi.
+cd4403db93 Dolu salonun alkışı hiç bitmeyecek gibiydi. İnsanlar seneyi şimdiden dört gözle beklediklerini söyledi.
+ac25841bcd Seyirci içtenlikle alkışladı. Herkes sahneden pırıl pırıl yüzlerle indi.
+685809e9e6 Her şey istendiği gibi gitmedi ama bando sonuna kadar çaldı ve sıcak bir alkış aldı.
+4fb3855c6c Dolu salonun alkışı hiç bitmeyecek gibiydi. Son sınıfların gözleri kızarmıştı.
+95804b4352 Seyirci büyük bir alkış verdi. Son sınıflar sahneden gururla indi.
+ab9d575d3d Her şey istendiği gibi gitmedi ama son sınıflar sonuna kadar çaldı ve sıcak bir alkış aldı.
+8bac1e2215 Başka bir okulun öğretmeni yorum yaptı: “{0}”
+921af80c97 Sahne deneyimiyle {0}, {1}{2} yeteneğini kazandı. {3}.
+a3f04397f8 Şu performansta heyecandan donup kaldı: {0}.
+09ee296c67 Şu performansta şimdiye kadarki en iyi sesini çıkardı: {0}.
+3490ce40f3 {0} sahne heyecanına yenik düştü.
+cc7371c918 {0} her zamankinden daha iyi çaldı.
+9ad09688e7 yükseldi
+e8cdcb96cd düştü
+b877066be4 Bandonun itibarı {0} ({1} → {2}).
+eb81a76c35 {0}. sınıf: {1}
+9403ae547f Performansı dinleyen {0} müzik odasına geldi. “Ben de katılmak istiyorum.”
+2949b49469  (B kategorisi)
+6f7f92a720  (A kategorisi)
+231a2363f3  (zorunlu {0} · serbest {1})
+dc2f8aeb3c . Üst tura çıktı: {0}!
+fcc5a47300 . B kategorisi il yarışmasında biter.
+a289136c9b . Üst tura çıkamadı.
+bb6aade238 {0}{1} sonucu: {2}{3}{4}
+a6c4bd09d2 Bu yıl siz öndeydiniz!
+2c0fea2fb9 Henüz yetişemedik.
+a468c0c577 Rakip {0}: {1} (ortalama {2}). {3}
+0d3cefbafd Rakip {0}, A kategorisi il yarışmasında {1}{2} aldı.
+b5220eba96 Yarışmanın yedekleri sonbaharda yeniden herkesle birlikte çalacak.
+c6b82b54a0 son sınıfların son performansı
+77d4fee7d3 Sonraki performans
+565e7d9e74 Yarışma sezonu bitti. {0}: yıllık konser ({1}).
+54cf81b7f3 Yaz tatili bitti ve ikinci dönem başladı.
+21ac5a240f Bando, yarışmada çaldığı eseri ({0}) yıllık konserde yeniden çalmaya karar verdi.
+bbf715e611 Bando yıllık konser için yeni bir esere girişmeye karar verdi: {0}.
+0a28f9f3b2 Yıllık konserin ardından {0} son sınıf öğrencisi bandoya veda etti.
+ba6d4d85b8 Yıllık konser, yılın performanslarını tamamladı.
+e396aee4fb Yeni kadro
+94028b7212 Temeli sağlamlaştır
+2b378c826a Kış boyunca uzun sesler ve gamlar; her üyenin zayıf yanı gelişir.
+e18c7bad76 Topluluklara ağırlık ver
+45760ba175 Küçük gruplarla daha çok çalışma. Birbirini dinleme becerisi gelişir, topluluk yarışmasına hazırlanılır.
+611212e916 Dersle dengele
+5a6e99414f Sınavlar ve yeni yıl için daha kısa çalışma. Motivasyon ve dayanıklılık iyi toparlanır.
+c722d10389 İlk dönem öğrencileriniz veda etti. Bandonun hikâyesi sürüyor.
+9284a11fe6 {0} son sınıf öğrencisi veda etti ve 
+da522c2805 {0}birinci ve ikinci sınıflardan {1} kişilik yeni bir bando başladı. {2}
+185bcc09eb Kış planı: {0}. {1}.
+8f46fddbf9 {0} Topluluk Yarışması
+2f0aeffe43  (il temsilcisi)
+7d7bf72c47 {0} Topluluk Yarışması'na katıldı ve {1}{2} aldı.
+c1a54480da . İli temsil etmek üzere seçildi!
+c3f1fe1a1f Topluluk Yarışması'na katıldı: {0}, {1} kişi. {2}{3} ({4} puan)
+1e998896d4 Mezun olan üyeler için veda müziği çaldı.
+92bf8bb434 Mezuniyet. Birinci ve ikinci sınıflar veda için çaldı: {0}.
+c43b461eb2 Mart. Bahar tatilindeki müzik odasında bando yeni yıla hazırlandı.
+9911e9bf37 Yarışma sahnesinde çalmak
+319b2ffc1c Bir yarışmada altın almak
+d6d22c3777 Bölge yarışmasına çıkmak
+94e5cc1287 Ulusal yarışmaya çıkmak
+b8de20dc1e Solo çalmak
+2986b21ae0 Bölüm şefi olmak
+54ecac05a3 Topluluk yarışmasına katılmak
+485d2433f9 İki yetenek kazanmak
+60bf469178 Hayran olduğum bir büyüğüm kadar iyi çalmak
+f970b60b32 Sahne heyecanını yenmek
+9a9c1253b4 Küçüklere öğretebilen biri olmak
+87431895f2 Birine duygularımı söylemek
+c6bdbecc97 Hayran olduğum büyüğüm {0} kadar iyi çalmak
+03c028311b “{0}” hayali gerçek oldu.
+68b22f0420 Sıradaki hayal: {0}.
+e13610ba60 {0} adlı üyenin hayali gerçek oldu: {1}. {2}
+9946aa1aaf Kazekawa Lisesi
+98d350b7ca Sakuragaoka Lisesi
+6b34ba16a7 Aohama Lisesi
+37d3f062f6 Shirasagi Gakuen Lisesi
+74ee96f4e4 Tsukimidai Lisesi
+ef27a7ae80 Lisesi
+c214faf82f İlk altın
+6290fe9e3a Bando yarışmasında altın almak
+9dc7fb7b1d İlk üst tur
+ef9bcfb33a İl yarışmasında bölgeye çıkmak üzere seçilmek
+cd2c7d57d1 A kategorisine
+c583074050 En az on beş üyeyle A kategorisinde yarışmak
+01ad6a31cd Bölge sahnesi
+5c69c6d580 Bölge yarışmasına katılmak
+509225fd9b Ulusal sahne
+6c4917504d Ulusal yarışmaya katılmak
+86915518a3 Ulusalda altın
+c478b4c41e Ulusal yarışmada altın almak
+3fa22e16fc Altın bir yaz
+b494bd186c Bir yılda en az iki yarışmaya katılıp hepsinde altın almak
+0ffb53ad28 39 koltuğun hepsi dolu
+6de41a1b34 Her koltukta bir üye olsun
+4836fd3884 Topluluk altını
+45a5f52658 Topluluk Yarışması'nda altın almak
+053176bb05 Topluluk il temsilcisi
