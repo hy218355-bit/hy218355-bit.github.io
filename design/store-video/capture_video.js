@@ -53,8 +53,8 @@
    adv=practiceWeek(adv);
   }
   if(adv.pending?.kind!=='contest')throw Error('県大会まで進めなかった');
-  // 節目・スキルなどの知らせ（○○Up）は、以前の週の出来事なので動画では出さない
-  const show=st=>{for(const k of Object.keys(st))if(/Up$/.test(k))delete st[k];commit(st);U.onboarding={club:onboardingClub(S),active:false,heard:true};renderAll();refreshNow();setTab('play');window.scrollTo(0,0);};
+  // 節目・スキル・実績などの知らせは、以前の週の出来事なので動画では出さない（実績は記録だけする）
+  const show=st=>{for(const k of Object.keys(st))if(/Up$/.test(k))delete st[k];checkAch(st,true);commit(st);U.onboarding={club:onboardingClub(S),active:false,heard:true};renderAll();refreshNow();setTab('play');window.scrollTo(0,0);};
   show(fresh);
   const end=Date.now()+60000;
   while(!SAMPLES.ready||!VIR.man){

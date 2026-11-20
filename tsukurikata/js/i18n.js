@@ -211,6 +211,8 @@
    for(const delimiters of ['／/','・','：:','【】','（）'])if(parts.length===1)parts=splitTop(trim,delimiters);
    const at=trim.indexOf('。');
    if(parts.length===1&&at>=0&&at<trim.length-1&&balanced(trim.slice(0,at+1)))parts=[trim.slice(0,at+1),' ',trim.slice(at+1).trim()];
+   // 知らせの「見出し　名前」は、名前の中の○◎で切らないよう、全角の空白で先に分ける
+   if(parts.length===1&&trim.includes('　'))parts=splitAfter(trim);
    if(parts.length===1)parts=splitTop(trim,'「」○◎→、\n');
    if(parts.length===1)parts=splitAfter(trim);
    if(parts.length>1)result=parts.map(part=>({ '・':' · ','／':' / ','：':': ','「':'“','」':'”','【':'[','】':']','（':' (','）':')','→':'→ ' }[part]??translate(part,depth+1))).join('');
