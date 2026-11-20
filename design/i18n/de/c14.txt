@@ -1,0 +1,90 @@
+4e3d9af358 {6}Speichern
+50ae5cf137 {7}Noch einmal dirigieren
+ba891d3b33 Noch einmal hören
+f978c7ae0b Fortschritt hören
+5e7cd88f0c Hör die Aufnahme vom April im selben Tempo, mit derselben Phrasierung, im selben Saal und mit demselben kurzen Ausschnitt wie heute. Spieler und Instrumente bleiben wie damals. Auch Änderungen bei Ausdauer und Besetzung sind zu hören. Aufnahmen und Mitgliederdaten ändern sich nicht.
+9132989c73 {0}Fortschritt hören
+2393f05577 April → jetzt{1}
+779183c174 So vergleichst du
+8241c09ae4 Klang im April
+75af64c110 Wird geladen. Abbrechen
+d9ec5d32db {0}: {1} · {2} · Vergleich
+51982a73f5 Erfolge
+77710ad27a Ein Anfang im Frühling
+4ad1b07629 Frisches Grün im Mai
+0b8ca42368 Regen am Musikraum
+bc171fd1a1 Sommer, auf zum Wettbewerb
+beb51cd534 Wettbewerbssommer
+0566301e72 Ein neues Halbjahr beginnt
+a7cd3bb536 Herbst der Früchte
+5e33c09bda Der Winter beginnt
+7775d2757f Der Musikraum im Winter
+d98f86b455 Frühling des Abschieds
+eb562d2fff Diesen Monat: {0}
+d9b59879f3 Monat
+1e2b1eba87 Frühling. Ein neues Jahr beginnt
+912b133843 Frühling. Die Band erwacht wieder
+fd2caf083c {0} Mitglieder warten auf die neuen Erstklässler
+7cbd6e4ee3 Erstklässler betreten den lange stillen Musikraum
+034671e64b Ein neues Schuljahr
+74ba6d25c6 Schuljahr
+f440414770 Das Jahr ist fast vorbei
+3e7814c46e Blicken wir auf dieses Jahr zurück.
+f91dd3fd14 Band der Minato-Oberschule
+425ebb6bc4 Das Publikum wird still. Gleich hebt sich der Vorhang.
+b9054307c6 Der Vorhang hebt sich. Die Mitglieder betreten die Bühne.
+695135512e Der Dirigent verbeugt sich und hebt den Taktstock.
+55b393a231 Der letzte Ton verklingt. Applaus brandet auf.
+fd1e74ea5e Minato-Oberschule
+55349ae0eb Goldpreis
+74a86de535 Sakura
+845d1da87f Ao
+f22758bf8f Midori
+4a1ae3cda4 Shira
+8dc76cebb0 Waka
+695aad811a Asa
+396fddaec6 Yu
+92ae747cc7 Hoshi
+423297ef3d Shio
+761d601520 Shio
+0b70303973 Kaze
+a8c9c860fb Matsu
+0dc062bfee Yanagi
+093a6f6e57 Ume
+3fe9eed870 Fuji
+beaea61052 Kaede
+a6f570e8d5 Tsubaki
+7ba87f3b8b Aoi
+50b54a5b0a Suzu
+455ff40498 Kasumi
+6fd777e1bf Hagi
+a6d00f6e1a gaoka
+dda4f85fa0 dai
+ea52312558 hama
+eb184a32b2 no
+c4a3fa9696 gahara
+6291ee32cc zaka
+0f6a7e280c kawa
+262de5c3ca saki
+7ac94c1ab9 mi
+c5a8f40bc0 sato
+d92836b0d9 mori
+39268871fe sawa
+feacf71d93 Landes-
+1c0248dd4c Städtische
+fd27ce102a Private
+4d2e8f09ab Oberschule
+5e23aebacd {0}{1} · Bekanntgabe der Ergebnisse
+98b9eb5270 Rivale
+9d144c6b39 Wir geben nun die Schulen bekannt, die zum {0} weiterkommen.
+f975e10f09 Weiter
+8bb9d5694a Programm Nr. {0}
+0de064cbec Gold, aber nicht weitergekommen.
+d811075c94 Nicht weitergekommen.
+7c61762d26 Programm Nr. {1}
+0690606921 Weiter zum {0}
+380de8ced2 Unbekannter Notenname:
+1f823351e8 Unbekannte Note:
+8f3cb55aa0 Unbekannter Akkord:
+0230feb649 Instrumentenverzeichnis: HTTP
+4cf48e919b Instrumentenaufnahme nicht gefunden.

@@ -1,0 +1,90 @@
+4e3d9af358 {6}Salvar
+50ae5cf137 {7}Reger de novo
+ba891d3b33 Ouvir de novo
+f978c7ae0b Ouvir a evolução
+5e7cd88f0c Ouça a gravação de abril com o mesmo andamento, fraseado, local e trecho curto de hoje. Músicos e instrumentos ficam como eram. Mudanças de energia e de número de integrantes também aparecem no som. As gravações e os registros dos integrantes não mudam.
+9132989c73 {0}Ouvir a evolução
+2393f05577 Abril → agora{1}
+779183c174 Como comparar o som
+8241c09ae4 Som de abril
+75af64c110 Carregando. Cancelar
+d9ec5d32db {0}: {1} · {2} · comparação
+51982a73f5 Conquistas
+77710ad27a Um começo na primavera
+4ad1b07629 Maio de verde novo
+0b8ca42368 Chuva na sala de música
+bc171fd1a1 Verão, rumo ao concurso
+beb51cd534 O verão do concurso
+0566301e72 Começa um novo semestre
+a7cd3bb536 Os frutos do outono
+5e33c09bda Chega o inverno
+7775d2757f A sala de música no inverno
+d98f86b455 Primavera de despedidas
+eb562d2fff Este mês: {0}
+d9b59879f3 Mês
+1e2b1eba87 Primavera. Começa um novo ano
+912b133843 Primavera. A banda volta à vida
+fd2caf083c {0} integrantes esperam os novos do 1º ano
+7cbd6e4ee3 Os do 1º ano chegam à sala de música que estava em silêncio
+034671e64b Um novo ano letivo
+74ba6d25c6 Ano letivo
+f440414770 O ano está quase acabando
+3e7814c46e Vamos relembrar este ano.
+f91dd3fd14 Banda do Colégio Minato
+425ebb6bc4 A plateia vai silenciando. Logo as cortinas vão se abrir.
+b9054307c6 As cortinas se abrem. Os integrantes entram no palco.
+695135512e O regente se curva e ergue a batuta.
+55b393a231 A última nota termina. Os aplausos tomam a plateia.
+fd1e74ea5e Colégio Minato
+55349ae0eb Prêmio de ouro
+74a86de535 Sakura
+845d1da87f Ao
+f22758bf8f Midori
+4a1ae3cda4 Shira
+8dc76cebb0 Waka
+695aad811a Asa
+396fddaec6 Yu
+92ae747cc7 Hoshi
+423297ef3d Shio
+761d601520 Shio
+0b70303973 Kaze
+a8c9c860fb Matsu
+0dc062bfee Yanagi
+093a6f6e57 Ume
+3fe9eed870 Fuji
+beaea61052 Kaede
+a6f570e8d5 Tsubaki
+7ba87f3b8b Aoi
+50b54a5b0a Suzu
+455ff40498 Kasumi
+6fd777e1bf Hagi
+a6d00f6e1a gaoka
+dda4f85fa0 dai
+ea52312558 hama
+eb184a32b2 no
+c4a3fa9696 gahara
+6291ee32cc zaka
+0f6a7e280c kawa
+262de5c3ca saki
+7ac94c1ab9 mi
+c5a8f40bc0 sato
+d92836b0d9 mori
+39268871fe sawa
+feacf71d93 Estadual
+1c0248dd4c Municipal
+fd27ce102a Particular
+4d2e8f09ab Colégio
+5e23aebacd {0}{1} · Anúncio dos resultados
+98b9eb5270 Rival
+9d144c6b39 Agora anunciamos as escolas classificadas para o {0}.
+f975e10f09 Classificado
+8bb9d5694a Programa nº {0}
+0de064cbec Ouro, mas não se classificaram.
+d811075c94 Não se classificaram.
+7c61762d26 Programa nº {1}
+0690606921 Classificados para o {0}
+380de8ced2 Nome de nota não reconhecido:
+1f823351e8 Nota não reconhecida:
+8f3cb55aa0 Acorde não reconhecido:
+0230feb649 Catálogo de instrumentos: HTTP
+4cf48e919b Gravação do instrumento não encontrada.

@@ -1,0 +1,90 @@
+4e3d9af358 {6}Enregistrer
+50ae5cf137 {7}Diriger à nouveau
+ba891d3b33 Réécouter
+f978c7ae0b Entendre les progrès
+5e7cd88f0c Écoutez l'enregistrement d'avril au même tempo, avec le même phrasé, la même salle et le même court passage qu'aujourd'hui. Musiciens et instruments restent ceux de l'époque. Les changements d'énergie et d'effectif s'entendent aussi. Les enregistrements et les fiches des membres ne changent pas.
+9132989c73 {0}Entendre les progrès
+2393f05577 Avril → maintenant{1}
+779183c174 Comment comparer
+8241c09ae4 Le son d'avril
+75af64c110 Chargement. Annuler
+d9ec5d32db {0} : {1} · {2} · comparaison
+51982a73f5 Succès
+77710ad27a Un printemps pour commencer
+4ad1b07629 Mai, le vert tendre
+0b8ca42368 Pluie sur la salle de musique
+bc171fd1a1 L'été, cap sur le concours
+beb51cd534 L'été des concours
+0566301e72 Un nouveau trimestre commence
+a7cd3bb536 L'automne des fruits
+5e33c09bda L'hiver arrive
+7775d2757f La salle de musique en hiver
+d98f86b455 Printemps des adieux
+eb562d2fff Ce mois-ci : {0}
+d9b59879f3 Mois
+1e2b1eba87 Printemps. Une nouvelle année commence
+912b133843 Printemps. L'orchestre reprend vie
+fd2caf083c {0} membres attendent les nouveaux de première année
+7cbd6e4ee3 Des élèves de première année entrent dans la salle de musique longtemps silencieuse
+034671e64b Une nouvelle année scolaire
+74ba6d25c6 Année scolaire
+f440414770 L'année touche à sa fin
+3e7814c46e Revenons sur cette année.
+f91dd3fd14 Orchestre du lycée Minato
+425ebb6bc4 La salle se fait silencieuse. Le rideau va bientôt se lever.
+b9054307c6 Le rideau se lève. Les membres entrent en scène.
+695135512e Le chef salue et lève sa baguette.
+55b393a231 La dernière note s'éteint. Les applaudissements montent de la salle.
+fd1e74ea5e Lycée Minato
+55349ae0eb Prix d'or
+74a86de535 Sakura
+845d1da87f Ao
+f22758bf8f Midori
+4a1ae3cda4 Shira
+8dc76cebb0 Waka
+695aad811a Asa
+396fddaec6 Yu
+92ae747cc7 Hoshi
+423297ef3d Shio
+761d601520 Shio
+0b70303973 Kaze
+a8c9c860fb Matsu
+0dc062bfee Yanagi
+093a6f6e57 Ume
+3fe9eed870 Fuji
+beaea61052 Kaede
+a6f570e8d5 Tsubaki
+7ba87f3b8b Aoi
+50b54a5b0a Suzu
+455ff40498 Kasumi
+6fd777e1bf Hagi
+a6d00f6e1a gaoka
+dda4f85fa0 dai
+ea52312558 hama
+eb184a32b2 no
+c4a3fa9696 gahara
+6291ee32cc zaka
+0f6a7e280c kawa
+262de5c3ca saki
+7ac94c1ab9 mi
+c5a8f40bc0 sato
+d92836b0d9 mori
+39268871fe sawa
+feacf71d93 Public
+1c0248dd4c Municipal
+fd27ce102a Privé
+4d2e8f09ab Lycée
+5e23aebacd {0}{1} · Annonce des résultats
+98b9eb5270 Rival
+9d144c6b39 Nous annonçons maintenant les lycées qualifiés pour {0}.
+f975e10f09 Qualifié
+8bb9d5694a Programme n° {0}
+0de064cbec L'or, mais pas de qualification.
+d811075c94 Pas de qualification.
+7c61762d26 Programme n° {1}
+0690606921 Qualifiés pour {0}
+380de8ced2 Nom de note non reconnu :
+1f823351e8 Note non reconnue :
+8f3cb55aa0 Accord non reconnu :
+0230feb649 Catalogue des instruments : HTTP
+4cf48e919b Enregistrement d'instrument introuvable.

@@ -1,0 +1,90 @@
+4e3d9af358 {6}Guardar
+50ae5cf137 {7}Dirigir de nuevo
+ba891d3b33 Escuchar de nuevo
+f978c7ae0b Escuchar el progreso
+5e7cd88f0c Escucha la grabación de abril con el mismo tempo, fraseo, sala y fragmento corto que hoy. Los músicos y sus instrumentos son los de entonces. Los cambios de energía y de número también se notan en el sonido. Las grabaciones y los datos de los miembros no cambian.
+9132989c73 {0}Escuchar el progreso
+2393f05577 Abril → ahora{1}
+779183c174 Cómo comparar el sonido
+8241c09ae4 Sonido de abril
+75af64c110 Cargando. Cancelar
+d9ec5d32db {0}: {1} · {2} · comparación
+51982a73f5 Logros
+77710ad27a Un comienzo en primavera
+4ad1b07629 Mayo de verde nuevo
+0b8ca42368 Lluvia en el aula de música
+bc171fd1a1 Verano, rumbo al concurso
+beb51cd534 El verano del concurso
+0566301e72 Empieza un nuevo trimestre
+a7cd3bb536 Los frutos del otoño
+5e33c09bda Llega el invierno
+7775d2757f El aula de música en invierno
+d98f86b455 Primavera de despedidas
+eb562d2fff Este mes: {0}
+d9b59879f3 Mes
+1e2b1eba87 Primavera. Empieza un nuevo año
+912b133843 Primavera. La banda vuelve a la vida
+fd2caf083c {0} miembros esperan a los nuevos de primero
+7cbd6e4ee3 Los de primero llegan al aula de música que estaba en silencio
+034671e64b Un nuevo curso
+74ba6d25c6 Curso
+f440414770 El año está a punto de terminar
+3e7814c46e Repasemos este año.
+f91dd3fd14 Banda del Instituto Minato
+425ebb6bc4 El público se va callando. Pronto se alzará el telón.
+b9054307c6 Se alza el telón. Los músicos salen al escenario.
+695135512e El director saluda y levanta la batuta.
+55b393a231 Termina la interpretación. Estalla el aplauso.
+fd1e74ea5e Instituto Minato
+55349ae0eb Premio de oro
+74a86de535 Sakura
+845d1da87f Ao
+f22758bf8f Midori
+4a1ae3cda4 Shira
+8dc76cebb0 Waka
+695aad811a Asa
+396fddaec6 Yu
+92ae747cc7 Hoshi
+423297ef3d Shio
+761d601520 Shio
+0b70303973 Kaze
+a8c9c860fb Matsu
+0dc062bfee Yanagi
+093a6f6e57 Ume
+3fe9eed870 Fuji
+beaea61052 Kaede
+a6f570e8d5 Tsubaki
+7ba87f3b8b Aoi
+50b54a5b0a Suzu
+455ff40498 Kasumi
+6fd777e1bf Hagi
+a6d00f6e1a gaoka
+dda4f85fa0 dai
+ea52312558 hama
+eb184a32b2 no
+c4a3fa9696 gahara
+6291ee32cc zaka
+0f6a7e280c kawa
+262de5c3ca saki
+7ac94c1ab9 mi
+c5a8f40bc0 sato
+d92836b0d9 mori
+39268871fe sawa
+feacf71d93 Provincial
+1c0248dd4c Municipal
+fd27ce102a Privado
+4d2e8f09ab Instituto
+5e23aebacd {0}{1} · Anuncio de resultados
+98b9eb5270 Rival
+9d144c6b39 A continuación anunciamos las escuelas que pasan a {0}.
+f975e10f09 Pasa de ronda
+8bb9d5694a Programa n.º {0}
+0de064cbec Oro, pero no pasaron de ronda.
+d811075c94 No pasaron de ronda.
+7c61762d26 Programa n.º {1}
+0690606921 Pasan a {0}
+380de8ced2 Nombre de nota no reconocido:
+1f823351e8 Nota no reconocida:
+8f3cb55aa0 Acorde no reconocido:
+0230feb649 Catálogo de instrumentos: HTTP
+4cf48e919b No se encontró la grabación del instrumento.
