@@ -1,0 +1,130 @@
+28eb6dae83 Sua primeira semana.\nVamos tocar juntos.
+fc6e2755c4 Nesta semana você pode deixar o treino no Automático. Use o botão ao lado de cada rosto para mudar o treino de alguém.
+f31bfe1101 Planejar o treino da semana
+783c0fb6a1 Vamos ouvir\no que o treino mudou.
+0cb6f866d4 Compare o som de abril com o de hoje. Ouça o quanto sua banda cresceu.
+5c7d30a86b Comparar o som
+10ed6765df Aqui começa\nsua banda.
+2afc07be76 O treino muda o som de cada músico. Toque num rosto para ouvir esse integrante sozinho.
+d691656529 Rumo à primeira apresentação
+101a314559 Quatro passos\npara fazer uma banda crescer.
+04a63b28be Desenvolva habilidades no treino e ouça no ensaio. Repita, e o som da banda vai crescer.
+2ec07e7dfa Agora todos estão na reserva. Defina lugares em Integrantes para ouvi-los tocar.
+6c8c528676 Definir lugares
+dcdf62402c Voltar para esta semana
+a91a8a6ac7 Pular
+b238b9fbf3 Pronto
+19e5479073 {0}Ver integrantes
+e95a1a2af1 {1}Ver esta semana
+27ae51ac98 {2}Abrir ensaio
+27540a2580 Primeiros dias
+4564233c45 A professora assistente Asano
+d720c51d38 Primeiros passos
+8d07454be2 Vamos encontrar os instrumentos certos para os novatos.
+6a28b3a7bd Nossos cinco primeiros. Vamos distribuir os instrumentos.
+25a3542c88 Sou a professora Asano, sua orientadora assistente. Vamos fazer esta banda crescer juntos. Toque num rosto para ver o instrumento preferido e a experiência. Confirmar esta distribuição é um bom começo. Depois dá para trocar os lugares pelo cartão de cada integrante.
+54aade1b31 Escolha uma música de que você goste, com dificuldade adequada à banda.
+0708ca9de1 Quanto mais estrelas, mais tempo para aprender as partes. Se quiser, comece com uma peça mais fácil. Compare Banda modelo e Banda atual para achar o som que você quer desenvolver. Fundamentos mais fortes ajudam a aprender músicas novas mais rápido.
+3b192fc6b3 Duas peças este ano. Vamos dividir o tempo de treino.
+cc1dabe55a A obrigatória e a livre precisam cada uma da sua preparação. Mude a divisão no treino da semana. Dê mais tempo à peça menos conhecida e junte tudo no ensaio.
+51433eb2fe Que tal comparar o som de abril com o de hoje?
+c536ff4378 O diário guarda as gravações das apresentações. Ouça a evolução de cada integrante, não só as notas. No inverno vem uma nova formação, e março é hora de relembrar o ano.
+858445ad78 Mandaram bem. Vamos ouvir a apresentação primeiro.
+004a6c03db Dá para ouvir de novo depois de ver os resultados. Toque no rosto de um integrante para ouvir a parte dele sozinha.
+38fb4caa8b O som de hoje é o ponto de partida do próximo treino.
+4ae0277c1e Não se preocupe se a banda ainda não está redondinha. Ouça a gravação e use o que ouvir para planejar o próximo treino. A qualidade do concerto e a nota do concurso são medidas diferentes.
+5832c67959 O resultado é só uma referência. No que vamos trabalhar agora?
+1b60651fce Leia os comentários ouvindo a gravação. Fundamentos trabalham afinação e ritmo, o treino de peças a leitura e o ensaio o entrosamento. Quem ficou na reserva também evolui com o treino semanal.
+81b4e5030a Quanto mais músicos confiáveis, mais cheio o som.
+75983f6455 Não é só questão de número. Um som instável pode bagunçar o conjunto, e músicos mais evoluídos dão profundidade. Comece pela Recomendada e depois troque rostos para comparar o som e a previsão. Quem fica na reserva continua treinando para a próxima chance.
+098b5221f0 Algumas palavras nos bastidores podem ajudar quem está nervoso.
+86a6899ec8 Olhe os rostos. Dá para encorajar ou respirar fundo todos juntos. Reger ajuda, mas o que mais conta é o treino dos músicos. Só ouvir já é um bom começo.
+29f640bf7b A semana de provas também serve para recuperar.
+7317f11d9d Nesta semana é hora de estudar. O fôlego vai voltar, então já pense no próximo ensaio.
+31109322d2 Vamos começar juntando o som destes cinco.
+bfae808ee8 Toque em Treinar uma semana para começar. A primeira apresentação é na semana que vem. Mesmo que a banda ainda esteja aprendendo, o som de hoje é o começo da evolução.
+f417fa5346 Ouvir seus integrantes também importa.
+17e5e8e5c0 Conversas e passeios moldam os pontos fortes e as memórias de cada um. Eles passam quando você avança o treino, então ouça primeiro o que chamar sua atenção.
+4b0f18e490 Uma pausa ajuda a próxima nota.
+7323c7b5c9 A banda descansa nesta semana. Recupere fôlego e motivação para o próximo treino ou apresentação. A política Descansar dura uma semana e depois volta ao Automático.
+8129470974 Vamos dar um descanso aos cansados nesta semana.
+2d89c50f0f Músicos cansados aproveitam menos o treino. Toque no rosto de quem tem pouco fôlego e escolha Descansar. Cada um pode descansar separadamente.
+e6fa7933bb Vamos guardar fôlego para a apresentação da semana que vem.
+c31e7b52f2 Com este plano, a banda pode chegar cansada à apresentação. Se quem tem pouco fôlego descansar nesta semana, vai mostrar melhor o que aprendeu. Escolha o treino ao lado do rosto.
+b4884000a1 Ouça seus fundamentos no ensaio também.
+2323d8b83a Fundamentos fortes deixam o som mais estável e aceleram o aprendizado de peças novas. Mas sozinhos não criam entrosamento. Misture treino de peças e ensaio para transformar essas habilidades em música.
+0d3eef77f4 Uma peça nova começa pela própria parte.
+80bc6c1b5e Escolha Treino de peça ao lado de um rosto para aprender as notas. O cartão do integrante mostra quais trechos ainda não estão familiares. Os melhores aprendem mais rápido, mas peças com mais estrelas ainda pedem tempo.
+c75543fe5f As notas estão entrando. Agora vamos tocar juntos.
+19e6781d62 Saber a própria parte e tocar em grupo são coisas diferentes. Quando a leitura individual empacar, tente o ensaio de conjunto. Quanto mais gente participar, mais rápido cresce o entrosamento.
+3ab3971145 Vamos trabalhar os pontos fracos de cada um.
+23890964e8 Afinar trabalha a afinação, o metrônomo o ritmo e as notas longas o timbre. Comece por esses três enquanto os fundamentos estiverem fracos. Quando estiverem mais estáveis, passe ao treino de frases para a expressão. Use o Automático como base e escolha treinos individuais ao lado de cada rosto. Ouça a evolução no ensaio.
+bb6c219887 Notas longas
+ea06dec0b9 Timbre ↑↑ · Afinação ↑
+96585e9419 Afinar
+634fc51d9d Afinação ↑↑
+9db0d665e2 Metrônomo
+d5db353b63 Ritmo ↑↑
+2a2a04bed6 Treino de frases
+ecfcc5c078 Expressão ↑↑ · precisa de fundamentos
+e87d88be42 Treino de peça
+84410abcdb Leitura ↑↑ · até 70%
+8d281faa61 Tudo ↑ · Entrosamento ↑↑ · Leitura ↑
+14122f5f8e Ensaio no local
+2bf1408367 Experiência de palco ↑↑ · Entrosamento ↑
+e9e6d98e67 Descansar
+99dedae755 Recupera fôlego e motivação
+261979684c Foco nos pontos fracos. Ensaio a cada três semanas e antes das apresentações.
+e5966b2f31 Fundamentos
+d1226123d1 Notas longas, afinar e metrônomo, começando pelo mais fraco.
+854492aaf8 Todos descansam nesta semana para recuperar fôlego e motivação. O Automático volta na semana que vem.
+cc5eddb054 Concerto de boas-vindas
+dfd0c3aae0 Apresente a banda no ginásio. A apresentação influencia quantos alunos do primeiro ano vão entrar. Eles tendem a querer os instrumentos em destaque.
+485e81fd5c Apresente sua banda, pequena e recém-formada, no ginásio. Uma boa apresentação pode trazer novos amigos.
+0241a8764d Visitas de teste
+98f1dacb28 Alunos do primeiro ano visitaram a sala de música. Sentir-se veterano animou todo mundo.
+ca746cb4af Alunos do primeiro ano em dúvida passaram pela sala de música. A chance de novos amigos levantou o ânimo.
+46b3106bac Novos integrantes e instrumentos
+15bf3e3753 Os alunos do primeiro ano entraram oficialmente. Distribua os instrumentos. O instrumento preferido aumenta a motivação.
+ae0d2bd216 Os alunos do primeiro ano que viram a apresentação entraram. Distribua os instrumentos. O instrumento preferido aumenta a motivação.
+630ff7af3a Dia de treino no feriado
+a12abaf8d2 Um dia inteiro de treino. Benefício 1,5×, mas gasta mais fôlego.
+7bab281725 Festa de Minato
+01deed8512 Uma apresentação ao ar livre na festa do comércio local. Sem reverberação, qualquer detalhe aparece.
+1cf74ac73b Provas bimestrais
+dcad3cc6ce A banda para por causa das provas. Sem treino, mas o fôlego volta.
+69114a2611 Um desentendimento no naipe
+31613f6a21 Os trompetes estão brigando por quem toca a primeira voz. A motivação caiu.
+80dbf53468 Concerto conjunto
+376ece95f2 Toque com colégios vizinhos no centro cultural. Um professor de outra escola dá seus comentários.
+4d65f36e6c Audições do concurso
+3026ae7720 Escolha a formação do concurso. Cada integrante toca um trecho da peça livre. Mais músicos confiáveis dão corpo, mas quem ainda não está pronto pode desestabilizar o som.
+146f0b51fd Acampamento de verão
+9d5a892dbe Ensaio o dia todo no salão do acampamento. Benefício do treino 1,6× e gasto de fôlego 1,3×.
+26b2260945 Acampamento de verão · segunda metade
+159784dc8b A segunda metade do acampamento. O cansaço aumenta, mas o conjunto vai se unindo.
+4242f34789 Festival da escola
+6f3001beaa Suba ao palco do ginásio no festival da escola. Colegas e famílias vêm ouvir.
+b250e297b2 Concurso de bandas · Estadual
+9089d796a8 Concurso de bandas · Regional
+dda3325b2c Concurso Nacional de Bandas do Japão
+1599d79262 Concerto anual · despedida do terceiro ano
+b6b63f6e55 A última apresentação do terceiro ano. Famílias, ex-alunos e vizinhos lotam o centro cultural.
+880f4d1a90 Concerto anual
+1e6e38bc1c A última apresentação do ano, para mostrar o resultado do treino. Famílias e vizinhos lotam o centro cultural.
+53960c4e9a Os ataques estão mais estáveis. Menos notas falham.
+4e50c2d62a Os batimentos no uníssono estão ficando mais lentos.
+667eda3c9e Os músicos começam a sustentar as notas longas até o fim.
+c8cc9f0bab Agora todos conversam sobre onde cada frase chega ao auge.
+bef5db2d6c De repente, um acorde soou de verdade no ensaio. Parece que tocar a terça um pouco mais baixa ajuda.
+964a8ed7e2 O andamento não dispara mais. As entradas estão juntas.
+788000833f O som está ficando caloroso e focado.
+c927ce1436 Agora os músicos conseguem moldar o andamento juntos, com naturalidade, mesmo sem olhar a regência.
+a33c30fc9c Mês {0} · semana {1}
+41e92fbd38 Mês {0} · semana {1}
+4b3b9ec193 Em {0}, você virou o professor responsável pela banda do Colégio Minato. A banda estava parada, mas cinco alunos do primeiro ano entraram. Comece distribuindo os instrumentos.
+addc85bff6 Mais peça livre
+bb3bb1e4a0 Metade de cada
+ba3dfe2937 Mais obrigatória
+e6a027b772 {0} foi escolhida como peça livre, e o primeiro ensaio foi gravado.
+de39a5d9bd Com pelo menos {0} integrantes, a banda compete na categoria A. Obrigatória e livre abrem caminho para o regional e o nacional.

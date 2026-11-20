@@ -1,0 +1,130 @@
+28eb6dae83 Votre première semaine.\nJouons ensemble.
+fc6e2755c4 Vous pouvez laisser l'entraînement en Auto cette semaine. Le bouton à côté d'un visage change l'exercice de chacun.
+f31bfe1101 Préparer l'entraînement de la semaine
+783c0fb6a1 Écoutons\nce que l'entraînement a changé.
+0cb6f866d4 Comparez le son d'avril à celui d'aujourd'hui. Écoutez comment l'orchestre a grandi.
+5c7d30a86b Comparer le son
+10ed6765df Ici commence\nvotre orchestre.
+2afc07be76 L'entraînement change le son de chacun. Touchez un visage pour écouter ce membre seul.
+d691656529 Vers le premier concert
+101a314559 Quatre étapes\npour faire grandir un orchestre.
+04a63b28be Développez les compétences à l'entraînement, écoutez-les en répétition. Répétez, et le son de l'orchestre grandira.
+2ec07e7dfa Tout le monde est remplaçant pour l'instant. Attribuez des places depuis Membres pour les entendre.
+6c8c528676 Attribuer des places
+dcdf62402c Retour à cette semaine
+a91a8a6ac7 Passer
+b238b9fbf3 Terminé
+19e5479073 {0}Voir les membres
+e95a1a2af1 {1}Voir cette semaine
+27ae51ac98 {2}Ouvrir la répétition
+27540a2580 Premiers jours
+4564233c45 Mme Asano, professeure adjointe
+d720c51d38 Premiers pas
+8d07454be2 Trouvons les bons instruments pour nos nouveaux membres.
+6a28b3a7bd Nos cinq premiers. Répartissons leurs instruments.
+25a3542c88 Je suis Mme Asano, votre professeure adjointe. Faisons grandir cet orchestre ensemble. Touchez un visage pour voir l'instrument souhaité et l'expérience. Valider cette répartition est un bon début. Vous pourrez changer les places plus tard depuis la fiche d'un membre.
+54aade1b31 Choisissez une musique qui vous plaît, à la difficulté adaptée à l'orchestre.
+0708ca9de1 Plus il y a d'étoiles, plus il faut de temps pour apprendre les parties. Commencez par un morceau plus facile si vous le souhaitez. Comparez Orchestre modèle et Orchestre actuel pour trouver le son que vous voulez développer. De meilleures bases aident à apprendre plus vite.
+3b192fc6b3 Deux morceaux cette année. Partageons le temps de travail.
+cc1dabe55a Le morceau imposé et le morceau libre demandent chacun leur préparation. Changez la répartition dans l'entraînement de la semaine. Donnez plus de temps au morceau le moins su, puis rassemblez tout en répétition.
+51433eb2fe Et si on comparait le son d'avril à celui d'aujourd'hui ?
+c536ff4378 Le journal garde les enregistrements de vos concerts. Écoutez la progression de chacun, pas seulement les notes. L'hiver amène une nouvelle équipe, et mars est l'occasion de faire le bilan de l'année.
+858445ad78 Bien joué. Écoutons d'abord l'interprétation.
+004a6c03db Vous pourrez réécouter après avoir vu les résultats. Touchez le visage d'un membre pour entendre sa partie seule.
+38fb4caa8b Le son d'aujourd'hui est le point de départ du prochain entraînement.
+4ae0277c1e Pas d'inquiétude si l'orchestre n'est pas encore au point. Réécoutez et servez-vous de ce que vous entendez pour la suite. La qualité d'un concert et la note d'un concours sont deux mesures différentes.
+5832c67959 Le résultat est un repère. Sur quoi travaillons-nous ensuite ?
+1b60651fce Lisez les commentaires en écoutant l'enregistrement. Les bases travaillent justesse et rythme, le travail du morceau la lecture, la répétition la cohésion. Les remplaçants progressent aussi chaque semaine.
+81b4e5030a Plus il y a de musiciens sûrs, plus le son est plein.
+75983f6455 Ce n'est pas qu'une question de nombre. Un jeu instable peut troubler l'ensemble, tandis que des musiciens plus avancés apportent de la profondeur. Partez de Recommandé, puis changez les visages pour comparer son et prévision. Les remplaçants continuent à s'entraîner pour leur prochaine chance.
+098b5221f0 Quelques mots en coulisses peuvent aider un musicien nerveux.
+86a6899ec8 Regardez leurs visages. Vous pouvez les encourager ou respirer tous ensemble. Diriger aide, mais c'est le travail des musiciens qui compte le plus. Se contenter d'écouter est un bon début.
+29f640bf7b La semaine d'examens permet aussi de récupérer.
+7317f11d9d Cette semaine, on révise. L'endurance va revenir : pensez déjà à la prochaine répétition.
+31109322d2 Commençons par réunir le son de ces cinq-là.
+bfae808ee8 Touchez S'entraîner une semaine pour commencer. Le premier concert est la semaine prochaine. Même si l'orchestre apprend encore, le son d'aujourd'hui est le début de sa progression.
+f417fa5346 Écouter vos membres compte aussi.
+17e5e8e5c0 Les discussions et les sorties façonnent les points forts et les souvenirs de chacun. Elles passent si vous avancez, alors écoutez d'abord ce qui vous intéresse.
+4b0f18e490 Un peu de repos aidera la prochaine note.
+7323c7b5c9 L'orchestre se repose cette semaine. Retrouvez endurance et motivation pour le prochain entraînement ou concert. La politique Repos dure une semaine, puis revient à Auto.
+8129470974 Laissons souffler les musiciens fatigués cette semaine.
+2d89c50f0f Les musiciens fatigués profitent moins de l'entraînement. Touchez le visage d'un musicien peu endurant et choisissez Repos. Chacun peut se reposer séparément.
+e6fa7933bb Gardons de l'endurance pour le concert de la semaine prochaine.
+c31e7b52f2 Avec ce programme, l'orchestre risque d'arriver fatigué au concert. Faire reposer les moins endurants cette semaine les aidera à montrer leurs progrès. Choisissez leur exercice à côté de leur visage.
+b4884000a1 Écoutez aussi vos bases en répétition.
+2323d8b83a De solides bases stabilisent le son et accélèrent l'apprentissage des nouveaux morceaux. Mais elles ne créent pas la cohésion à elles seules. Alternez avec le travail du morceau et la répétition pour en faire de la musique.
+0d3eef77f4 Un nouveau morceau commence par sa propre partie.
+80bc6c1b5e Choisissez Travail du morceau à côté d'un visage pour apprendre les notes. La fiche du membre montre les passages encore mal connus. Les meilleurs apprennent plus vite, mais les morceaux à plusieurs étoiles demandent du temps.
+c75543fe5f Les notes rentrent. Maintenant, jouons ensemble.
+19e6781d62 Connaître sa partie et jouer en groupe sont deux choses différentes. Quand la lecture individuelle plafonne, passez à la répétition d'ensemble. Plus il y a de monde, plus la cohésion grandit vite.
+3ab3971145 Travaillons les points faibles de chacun.
+23890964e8 L'accordage travaille la justesse, le métronome le rythme et les sons filés le timbre. Commencez par ces trois-là tant que les bases sont fragiles. Une fois plus stables, passez au travail des phrases pour l'expression. Gardez Auto comme base et choisissez des exercices à côté de chaque visage. Écoutez les progrès en répétition.
+bb6c219887 Sons filés
+ea06dec0b9 Timbre ↑↑ · Justesse ↑
+96585e9419 Accordage
+634fc51d9d Justesse ↑↑
+9db0d665e2 Métronome
+d5db353b63 Rythme ↑↑
+2a2a04bed6 Travail des phrases
+ecfcc5c078 Expression ↑↑ · demande des bases
+e87d88be42 Travail du morceau
+84410abcdb Lecture ↑↑ · jusqu'à 70 %
+8d281faa61 Tout ↑ · Cohésion ↑↑ · Lecture ↑
+14122f5f8e Répétition sur scène
+2bf1408367 Habitude de la scène ↑↑ · Cohésion ↑
+e9e6d98e67 Repos
+99dedae755 Récupère endurance et motivation
+261979684c Cibler les points faibles. Répétition toutes les trois semaines et avant les concerts.
+e5966b2f31 Bases
+d1226123d1 Sons filés, accordage et métronome, en commençant par le plus faible.
+854492aaf8 Tout le monde se repose cette semaine pour retrouver endurance et motivation. Auto revient la semaine prochaine.
+cc5eddb054 Concert d'accueil
+dfd0c3aae0 Présentez l'orchestre au gymnase. La prestation influe sur le nombre d'élèves de 1re année qui rejoignent. Ils demanderont plus volontiers les instruments mis en avant.
+485e81fd5c Présentez votre petit orchestre tout neuf au gymnase. Une belle prestation peut attirer de nouveaux amis.
+0241a8764d Visites d'essai
+98f1dacb28 Des élèves de 1re année sont venus voir la salle de musique. Se sentir les aînés a motivé tout le monde.
+ca746cb4af Des élèves de 1re année qui hésitent sont passés à la salle de musique. L'idée de nouveaux amis a remonté le moral.
+46b3106bac Nouveaux membres et instruments
+15bf3e3753 Les élèves de 1re année ont officiellement rejoint l'orchestre. Répartissez leurs instruments. L'instrument souhaité augmente la motivation.
+ae0d2bd216 Les élèves de 1re année qui ont vu votre présentation ont rejoint l'orchestre. Répartissez leurs instruments. L'instrument souhaité augmente la motivation.
+630ff7af3a Journée de travail pendant les congés
+a12abaf8d2 Une journée entière d'entraînement. Bénéfice ×1,5, mais plus d'endurance dépensée.
+7bab281725 Fête de Minato
+01deed8512 Un concert en plein air à la fête des commerçants. Sans réverbération, chaque détail s'entend.
+1cf74ac73b Examens de mi-trimestre
+dcad3cc6ce L'orchestre fait une pause pour les examens. Pas d'entraînement, mais l'endurance revient.
+69114a2611 Un désaccord dans le pupitre
+31613f6a21 Les trompettes se disputent la première partie. La motivation a baissé.
+80dbf53468 Concert commun
+376ece95f2 Jouez avec des lycées voisins à la salle municipale. Un professeur d'un autre lycée donne son avis.
+4d65f36e6c Auditions du concours
+3026ae7720 Choisissez l'effectif du concours. Chaque membre joue un passage du morceau libre. Des musiciens fiables donnent de l'ampleur, mais ceux qui ne sont pas prêts peuvent troubler le son.
+146f0b51fd Stage d'été
+9d5a892dbe Répétition toute la journée dans la salle du stage. Bénéfice ×1,6 et endurance ×1,3.
+26b2260945 Stage d'été · seconde partie
+159784dc8b La seconde partie du stage. La fatigue s'accumule, mais l'ensemble se soude.
+4242f34789 Fête du lycée
+6f3001beaa Montez sur la scène du gymnase pour la fête du lycée. Camarades et familles viennent écouter.
+b250e297b2 Concours d'orchestres · Départemental
+9089d796a8 Concours d'orchestres · Régional
+dda3325b2c Concours national des orchestres du Japon
+1599d79262 Concert annuel · adieux des terminales
+b6b63f6e55 Le dernier concert des terminales. Familles, anciens élèves et voisins remplissent la salle municipale.
+880f4d1a90 Concert annuel
+1e6e38bc1c Le dernier concert de l'année, pour partager les fruits du travail. Familles et voisins remplissent la salle municipale.
+53960c4e9a Les attaques sont plus stables. Moins de notes cassées.
+4e50c2d62a Les battements à l'unisson ralentissent.
+667eda3c9e Les musiciens commencent à tenir les notes longues jusqu'au bout.
+c8cc9f0bab On discute désormais ensemble de l'endroit où chaque phrase culmine.
+bef5db2d6c Soudain, un accord a vraiment sonné en répétition. Jouer la tierce un peu plus bas semble aider.
+964a8ed7e2 Le tempo ne se précipite plus. Les attaques sont ensemble.
+788000833f Le son devient chaleureux et centré.
+c927ce1436 Les musiciens savent désormais façonner le tempo ensemble, même sans regarder le chef.
+a33c30fc9c Mois {0} · semaine {1}
+41e92fbd38 Mois {0} · semaine {1}
+4b3b9ec193 En {0}, vous êtes devenu le professeur responsable de l'orchestre du lycée Minato. L'orchestre était en sommeil, mais cinq élèves de 1re année l'ont rejoint. Commencez par répartir leurs instruments.
+addc85bff6 Priorité au libre
+bb3bb1e4a0 Moitié-moitié
+ba3dfe2937 Priorité à l'imposé
+e6a027b772 {0} a été choisi comme morceau libre, et la première répétition a été enregistrée.
+de39a5d9bd Avec au moins {0} membres, l'orchestre concourt en division A. Imposé et libre ouvrent la voie au régional et au national.

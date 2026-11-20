@@ -1,0 +1,130 @@
+28eb6dae83 Deine erste Woche.\nSpielen wir zusammen.
+fc6e2755c4 Diese Woche kannst du das Training auf Automatisch lassen. Mit dem Knopf neben einem Gesicht änderst du die Übung einzelner Spieler.
+f31bfe1101 Wochentraining planen
+783c0fb6a1 Hören wir,\nwas das Training verändert hat.
+0cb6f866d4 Vergleiche den Klang aus dem April mit dem von heute. Hör, wie deine Band gewachsen ist.
+5c7d30a86b Klang vergleichen
+10ed6765df Hier beginnt\ndeine Band.
+2afc07be76 Training verändert den Klang jedes Spielers. Tippe auf ein Gesicht, um dieses Mitglied allein zu hören.
+d691656529 Zum ersten Auftritt
+101a314559 Vier Schritte,\num eine Band wachsen zu lassen.
+04a63b28be Fähigkeiten im Training aufbauen, in der Probe anhören. Wiederhole das, und der Klang der Band wächst.
+2ec07e7dfa Gerade sind alle auf der Ersatzbank. Verteile unter Mitglieder Plätze, um sie spielen zu hören.
+6c8c528676 Plätze verteilen
+dcdf62402c Zurück zu dieser Woche
+a91a8a6ac7 Überspringen
+b238b9fbf3 Fertig
+19e5479073 {0}Mitglieder ansehen
+e95a1a2af1 {1}Diese Woche ansehen
+27ae51ac98 {2}Probe öffnen
+27540a2580 Die ersten Tage
+4564233c45 Co-Betreuerin Frau Asano
+d720c51d38 Erste Schritte
+8d07454be2 Suchen wir die passenden Instrumente für die Neuen.
+6a28b3a7bd Unsere ersten fünf. Teilen wir ihre Instrumente zu.
+25a3542c88 Ich bin Frau Asano, deine Co-Betreuerin. Lass uns diese Band gemeinsam wachsen lassen. Tippe auf ein Gesicht, um Wunschinstrument und Erfahrung zu sehen. Diese Verteilung bestätigen ist ein guter Anfang. Plätze kannst du später über die Mitgliederkarte ändern.
+54aade1b31 Wähle Musik, die du magst, in einer Schwierigkeit, die zur Band passt.
+0708ca9de1 Je mehr Sterne, desto länger dauert das Lernen der Stimmen. Fang gern mit einem leichteren Stück an. Vergleiche Vorbild-Band und Aktuelle Band, um den Klang zu finden, den du aufbauen willst. Bessere Grundlagen helfen, neue Musik schneller zu lernen.
+3b192fc6b3 Dieses Jahr zwei Stücke. Teilen wir die Übungszeit auf.
+cc1dabe55a Pflicht- und Selbstwahlstück brauchen jeweils eigene Vorbereitung. Ändere die Aufteilung im Wochentraining. Gib dem weniger vertrauten Stück mehr Zeit und füge dann alles in der Probe zusammen.
+51433eb2fe Wie wäre es, den Klang aus dem April mit dem von heute zu vergleichen?
+c536ff4378 Das Journal bewahrt die Aufnahmen deiner Auftritte. Hör auf den Fortschritt jedes Mitglieds, nicht nur auf die Punkte. Im Winter kommt eine neue Besetzung, und im März blickst du auf das Jahr zurück.
+858445ad78 Gut gespielt. Hören wir uns zuerst den Auftritt an.
+004a6c03db Du kannst nach den Ergebnissen noch einmal reinhören. Tippe auf das Gesicht eines Mitglieds, um seine Stimme allein zu hören.
+38fb4caa8b Der Klang von heute ist der Ausgangspunkt fürs nächste Training.
+4ae0277c1e Keine Sorge, wenn die Band noch nicht ausgefeilt ist. Hör noch einmal hin und plane das nächste Training danach. Konzertqualität und Wettbewerbswertung sind verschiedene Maßstäbe.
+5832c67959 Das Ergebnis ist ein Anhaltspunkt. Woran arbeiten wir als Nächstes?
+1b60651fce Lies die Kommentare und hör dabei die Aufnahme. Grundlagen stärken Intonation und Rhythmus, Stückübung das Notenlesen und Proben den Zusammenhalt. Auch Ersatzspieler wachsen durch das Wochentraining.
+81b4e5030a Je mehr verlässliche Spieler, desto voller der Klang.
+75983f6455 Es geht nicht nur um die Zahl. Unsicheres Spiel kann das Ensemble stören, während weiter entwickelte Spieler Tiefe geben. Beginne mit Empfohlen und tausche dann Gesichter, um Klang und Prognose zu vergleichen. Ersatzspieler üben weiter für ihre nächste Chance.
+098b5221f0 Ein paar Worte hinter der Bühne können nervösen Spielern helfen.
+86a6899ec8 Schau in ihre Gesichter. Du kannst Mut machen oder alle gemeinsam durchatmen lassen. Dirigieren hilft, aber am wichtigsten ist das Training der Spieler. Nur zuzuhören ist ein guter Anfang.
+29f640bf7b Die Prüfungswoche ist auch eine Zeit zum Erholen.
+7317f11d9d Diese Woche wird gelernt. Die Kondition kommt zurück, also denk schon an die nächste Probe.
+31109322d2 Bringen wir zuerst den Klang dieser fünf zusammen.
+bfae808ee8 Tippe auf Eine Woche trainieren, um zu beginnen. Der erste Auftritt ist nächste Woche. Auch wenn die Band noch lernt, ist der Klang von heute der Anfang ihres Wachstums.
+f417fa5346 Deinen Mitgliedern zuzuhören ist auch wichtig.
+17e5e8e5c0 Gespräche und Ausflüge prägen Stärken und Erinnerungen. Sie verfallen, wenn du weitertrainierst, also hör dir zuerst an, was dich interessiert.
+4b0f18e490 Eine kleine Pause hilft dem nächsten Ton.
+7323c7b5c9 Die Band ruht diese Woche. Hol Kondition und Motivation für das nächste Training oder den nächsten Auftritt zurück. Die Richtlinie Pause gilt eine Woche, dann gilt wieder Automatisch.
+8129470974 Gönnen wir den Müden diese Woche eine Pause.
+2d89c50f0f Müde Spieler haben weniger vom Training. Tippe auf das Gesicht eines Spielers mit wenig Kondition und wähle Pause. Jeder kann einzeln pausieren.
+e6fa7933bb Heben wir Kondition für den Auftritt nächste Woche auf.
+c31e7b52f2 Mit diesem Plan könnte die Band müde zum Auftritt kommen. Wenn Spieler mit wenig Kondition diese Woche pausieren, zeigen sie ihr Können besser. Wähle ihre Übung neben dem Gesicht.
+b4884000a1 Hör deine Grundlagen auch in der Probe.
+2323d8b83a Starke Grundlagen machen das Spiel stabiler und neue Stimmen schneller lernbar. Zusammenhalt entsteht dadurch allein aber nicht. Mische Stückübung und Ensembleprobe ein, um daraus Musik zu machen.
+0d3eef77f4 Ein neues Stück beginnt mit der eigenen Stimme.
+80bc6c1b5e Wähle neben einem Gesicht Stückübung, um die Noten zu lernen. Die Mitgliederkarte zeigt, welche Abschnitte noch unsicher sind. Gute Spieler lernen schneller, aber Stücke mit mehr Sternen brauchen trotzdem Zeit.
+c75543fe5f Die Noten sitzen langsam. Jetzt spielen wir zusammen.
+19e6781d62 Die eigene Stimme zu kennen und gemeinsam zu spielen sind zwei Dinge. Wenn das Einzellernen stockt, probier die Ensembleprobe. Je mehr mitmachen, desto schneller wächst der Zusammenhalt.
+3ab3971145 Arbeiten wir an den Schwächen jedes Spielers.
+23890964e8 Stimmen stärkt die Intonation, das Metronom den Rhythmus und lange Töne den Klang. Beginne mit diesen dreien, solange die Grundlagen schwach sind. Wenn sie stabiler sind, folgt Phrasenübung für den Ausdruck. Nutze Automatisch als Basis und wähle neben jedem Gesicht eigene Übungen. Den Fortschritt hörst du in der Probe.
+bb6c219887 Lange Töne
+ea06dec0b9 Klang ↑↑ · Intonation ↑
+96585e9419 Stimmen
+634fc51d9d Intonation ↑↑
+9db0d665e2 Metronom
+d5db353b63 Rhythmus ↑↑
+2a2a04bed6 Phrasenübung
+ecfcc5c078 Ausdruck ↑↑ · braucht Grundlagen
+e87d88be42 Stückübung
+84410abcdb Notenlesen ↑↑ · bis 70 %
+8d281faa61 Alles ↑ · Zusammenhalt ↑↑ · Notenlesen ↑
+14122f5f8e Probe am Auftrittsort
+2bf1408367 Bühnenerfahrung ↑↑ · Zusammenhalt ↑
+e9e6d98e67 Pause
+99dedae755 Stellt Kondition und Motivation wieder her
+261979684c Schwächen in den Mittelpunkt. Alle drei Wochen und vor Auftritten proben.
+e5966b2f31 Grundlagen
+d1226123d1 Lange Töne, Stimmen und Metronom, beginnend beim Schwächsten.
+854492aaf8 Alle ruhen diese Woche, um Kondition und Motivation zurückzugewinnen. Ab nächster Woche gilt wieder Automatisch.
+cc5eddb054 Begrüßungskonzert
+dfd0c3aae0 Stell die Band in der Turnhalle vor. Der Auftritt beeinflusst, wie viele Erstjährige beitreten. Sie wünschen sich eher die vorgestellten Instrumente.
+485e81fd5c Stell deine kleine, neue Band in der Turnhalle vor. Ein guter Auftritt bringt vielleicht neue Freunde.
+0241a8764d Schnupperbesuche
+98f1dacb28 Erstjährige schauten im Musikraum vorbei. Als Ältere hat das alle motiviert.
+ca746cb4af Erstjährige, die noch überlegen, schauten im Musikraum vorbei. Die Aussicht auf neue Freunde hob die Stimmung.
+46b3106bac Neue Mitglieder und Instrumente
+15bf3e3753 Die Erstjährigen sind offiziell beigetreten. Teile ihre Instrumente zu. Das Wunschinstrument steigert die Motivation.
+ae0d2bd216 Erstjährige, die eure Vorstellung gesehen haben, sind beigetreten. Teile ihre Instrumente zu. Das Wunschinstrument steigert die Motivation.
+630ff7af3a Übungstag in den Feiertagen
+a12abaf8d2 Ein ganzer Übungstag. Effekt ×1,5, aber auch mehr Konditionsverbrauch.
+7bab281725 Minato-Fest
+01deed8512 Ein Auftritt unter freiem Himmel beim Fest der Einkaufsstraße. Ohne Nachhall hört man jedes Detail.
+1cf74ac73b Zwischenprüfungen
+dcad3cc6ce Die Band pausiert wegen der Prüfungen. Kein Training, aber die Kondition erholt sich.
+69114a2611 Streit im Register
+31613f6a21 Die Trompeten streiten, wer die erste Stimme spielt. Die Motivation ist gesunken.
+80dbf53468 Gemeinschaftskonzert
+376ece95f2 Spiel mit Schulen aus der Nähe in der Stadthalle. Eine Lehrkraft einer anderen Schule gibt Rückmeldung.
+4d65f36e6c Vorspiele für den Wettbewerb
+3026ae7720 Wähle die Wettbewerbsbesetzung. Jedes Mitglied spielt eine Stelle aus dem Selbstwahlstück. Mehr verlässliche Spieler geben Fülle, aber wer noch nicht so weit ist, kann den Klang stören.
+146f0b51fd Sommerlager
+9d5a892dbe Proben von früh bis spät im Saal des Lagers. Trainingseffekt ×1,6, Konditionsverbrauch ×1,3.
+26b2260945 Sommerlager · zweite Hälfte
+159784dc8b Die zweite Hälfte des Lagers. Die Müdigkeit wächst, aber das Ensemble wächst zusammen.
+4242f34789 Schulfest
+6f3001beaa Steht beim Schulfest auf der Bühne der Turnhalle. Mitschüler und Familien hören zu.
+b250e297b2 Bandwettbewerb · Landeswettbewerb
+9089d796a8 Bandwettbewerb · Regionalwettbewerb
+dda3325b2c Gesamtjapanischer Bandwettbewerb
+1599d79262 Jahreskonzert · Abschied der Drittjährigen
+b6b63f6e55 Der letzte Auftritt der Drittjährigen. Familien, Ehemalige und Nachbarn füllen die Stadthalle.
+880f4d1a90 Jahreskonzert
+1e6e38bc1c Der letzte Auftritt des Schuljahres, um zu zeigen, was das Training gebracht hat. Familien und Nachbarn füllen die Stadthalle.
+53960c4e9a Die Ansätze werden sicherer. Weniger Töne kieksen.
+4e50c2d62a Die Schwebungen im Unisono werden langsamer.
+667eda3c9e Die Spieler halten lange Töne langsam bis zum Ende.
+c8cc9f0bab Jetzt besprechen alle gemeinsam, wo jede Phrase ihren Höhepunkt hat.
+bef5db2d6c Plötzlich klang in der Probe ein Akkord richtig. Die Terz etwas tiefer zu nehmen, scheint zu helfen.
+964a8ed7e2 Das Tempo eilt nicht mehr. Die Einsätze sind zusammen.
+788000833f Der Klang wird warm und fokussiert.
+c927ce1436 Die Spieler gestalten das Tempo jetzt gemeinsam und natürlich, sogar ohne auf das Dirigat zu schauen.
+a33c30fc9c Monat {0} · Woche {1}
+41e92fbd38 Monat {0} · Woche {1}
+4b3b9ec193 {0} wurdest du Betreuer der Band der Minato-Oberschule. Die Band ruhte, doch fünf Erstjährige sind beigetreten. Teile zuerst ihre Instrumente zu.
+addc85bff6 Mehr Selbstwahlstück
+bb3bb1e4a0 Halb und halb
+ba3dfe2937 Mehr Pflichtstück
+e6a027b772 {0} wurde als Selbstwahlstück gewählt und die erste Probe aufgenommen.
+de39a5d9bd Mit mindestens {0} Mitgliedern tritt die Band in Klasse A an. Pflicht- und Selbstwahlstück öffnen den Weg zu Regional- und Bundeswettbewerb.

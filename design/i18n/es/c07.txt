@@ -1,0 +1,130 @@
+28eb6dae83 Tu primera semana.\nA tocar juntos.
+fc6e2755c4 Esta semana puedes dejar la práctica en Automático. Usa el botón junto a cada cara para cambiar la práctica de cada uno.
+f31bfe1101 Planear la práctica de la semana
+783c0fb6a1 Escuchemos\nlo que cambió la práctica.
+0cb6f866d4 Compara el sonido de abril con el de hoy. Escucha en qué ha crecido tu banda.
+5c7d30a86b Comparar el sonido
+10ed6765df Aquí empieza\ntu banda.
+2afc07be76 La práctica cambia el sonido de cada músico. Toca una cara para escuchar a ese miembro por separado.
+d691656529 A la primera actuación
+101a314559 Cuatro pasos\npara hacer crecer una banda.
+04a63b28be Desarrolla habilidades en la práctica y escúchalas en el ensayo. Repítelo y el sonido de la banda crecerá.
+2ec07e7dfa Ahora todos están en reserva. Asigna puestos desde Miembros para oírlos tocar.
+6c8c528676 Asignar puestos
+dcdf62402c Volver a esta semana
+a91a8a6ac7 Omitir
+b238b9fbf3 Hecho
+19e5479073 {0}Ver miembros
+e95a1a2af1 {1}Ver esta semana
+27ae51ac98 {2}Abrir ensayo
+27540a2580 Primeros días
+4564233c45 La profesora adjunta Asano
+d720c51d38 Primeros pasos
+8d07454be2 Busquemos los instrumentos adecuados para los nuevos.
+6a28b3a7bd Nuestros primeros cinco. Asignemos sus instrumentos.
+25a3542c88 Soy la profesora Asano, tu asesora adjunta. Hagamos crecer esta banda juntos. Toca una cara para ver su instrumento preferido y su experiencia. Confirmar esta distribución es un buen punto de partida. Más tarde podrás cambiar puestos desde la ficha de cada miembro.
+54aade1b31 Elige música que te guste, con una dificultad adecuada a la banda.
+0708ca9de1 Cuantas más estrellas, más tiempo cuesta aprender las partes. Si quieres, empieza con una obra más fácil. Compara Banda modelo con Banda actual para encontrar el sonido que quieres desarrollar. Con mejores fundamentos, las obras nuevas se aprenden antes.
+3b192fc6b3 Este año, dos obras. Repartamos el tiempo de práctica.
+cc1dabe55a La obligatoria y la libre necesitan cada una su preparación. Cambia el reparto en la práctica de la semana. Dedica más tiempo a la obra menos conocida y únela luego en el ensayo.
+51433eb2fe ¿Comparamos el sonido de abril con el de hoy?
+c536ff4378 El diario guarda las grabaciones de tus actuaciones. Escucha el progreso de cada miembro además de mirar las notas. En invierno llega una nueva formación, y marzo es momento de repasar el año.
+858445ad78 Buen trabajo. Escuchemos primero la actuación.
+004a6c03db Puedes volver a escucharla después de ver los resultados. Toca la cara de un miembro para oír su parte por separado.
+38fb4caa8b El sonido de hoy es el punto de partida de la próxima práctica.
+4ae0277c1e No te preocupes si la banda aún no está pulida. Escucha la grabación y usa lo que oigas para planear la siguiente práctica. La calidad de un concierto y la nota de un concurso son medidas distintas.
+5832c67959 El resultado es una guía. ¿En qué trabajamos ahora?
+1b60651fce Lee los comentarios mientras escuchas la grabación. Los fundamentos trabajan afinación y ritmo, la práctica de obra la lectura y el ensayo la cohesión. Los reservas también crecen con la práctica semanal.
+81b4e5030a Cuantos más músicos fiables, más lleno el sonido.
+75983f6455 No es solo cuestión de número. Un sonido inestable puede desordenar el conjunto, y los músicos más formados añaden profundidad. Empieza por Recomendada y luego cambia caras para comparar el sonido y la previsión. Los reservas siguen practicando para su próxima oportunidad.
+098b5221f0 Unas palabras entre bastidores pueden ayudar a alguien nervioso.
+86a6899ec8 Mira sus caras. Puedes darles ánimos o respirar hondo todos juntos. Dirigir ayuda, pero lo que más cuenta es la práctica de los músicos. Solo escuchar ya es un buen comienzo.
+29f640bf7b La semana de exámenes también sirve para recuperarse.
+7317f11d9d Esta semana toca estudiar. La resistencia se recuperará, así que piensa ya en el próximo ensayo.
+31109322d2 Empecemos por juntar el sonido de estos cinco.
+bfae808ee8 Toca Practicar una semana para empezar. La primera actuación es la semana que viene. Aunque la banda aún esté aprendiendo, el sonido de hoy es el inicio de su crecimiento.
+f417fa5346 Escuchar a tus miembros también importa.
+17e5e8e5c0 Las charlas y salidas forman los puntos fuertes y los recuerdos de cada uno. Se pierden al avanzar la práctica, así que atiende primero lo que te llame la atención.
+4b0f18e490 Un pequeño descanso ayudará a la siguiente nota.
+7323c7b5c9 La banda descansa esta semana. Recupera resistencia y motivación para la próxima práctica o actuación. La política Descansar dura una semana y luego vuelve a Automático.
+8129470974 Demos un respiro a los cansados esta semana.
+2d89c50f0f Los músicos cansados aprovechan menos la práctica. Toca la cara de alguien con poca resistencia y elige Descansar. Puedes hacer descansar a cada uno por separado.
+e6fa7933bb Guardemos resistencia para la actuación de la semana que viene.
+c31e7b52f2 Con este plan la banda podría llegar cansada a la actuación. Si los que tienen poca resistencia descansan esta semana, mostrarán mejor lo que han aprendido. Elige su práctica junto a su cara.
+b4884000a1 Escucha también tus fundamentos en el ensayo.
+2323d8b83a Unos fundamentos sólidos estabilizan el sonido y aceleran el aprendizaje de obras nuevas. Pero no crean cohesión por sí solos. Intercala práctica de obra y ensayo para convertir esas habilidades en música.
+0d3eef77f4 Una obra nueva empieza por aprender tu propia parte.
+80bc6c1b5e Elige Práctica de obra junto a una cara para aprender las notas. La ficha del miembro muestra qué fragmentos aún no conoce. Los más avanzados aprenden antes, pero las obras con más estrellas necesitan tiempo.
+c75543fe5f Las notas van saliendo. Ahora toquemos juntos.
+19e6781d62 Saber tu parte y tocar en grupo son cosas distintas. Cuando la lectura individual se estanque, prueba el ensayo de conjunto. Cuantos más participen, más rápido crece la cohesión.
+3ab3971145 Trabajemos las habilidades más débiles de cada uno.
+23890964e8 La afinación se trabaja con Afinar, el ritmo con el metrónomo y el timbre con notas largas. Empieza por esos tres mientras los fundamentos sean débiles. Cuando estén más estables, pasa a la práctica de frases para la expresión. Usa Automático como base y elige prácticas individuales junto a cada cara. Escucha el progreso en el ensayo.
+bb6c219887 Notas largas
+ea06dec0b9 Timbre ↑↑ · Afinación ↑
+96585e9419 Afinar
+634fc51d9d Afinación ↑↑
+9db0d665e2 Metrónomo
+d5db353b63 Ritmo ↑↑
+2a2a04bed6 Práctica de frases
+ecfcc5c078 Expresión ↑↑ · requiere fundamentos
+e87d88be42 Práctica de obra
+84410abcdb Lectura ↑↑ · hasta el 70 %
+8d281faa61 Todo ↑ · Cohesión ↑↑ · Lectura ↑
+14122f5f8e Ensayo en el escenario
+2bf1408367 Experiencia en escenario ↑↑ · Cohesión ↑
+e9e6d98e67 Descansar
+99dedae755 Recupera resistencia y motivación
+261979684c Centrarse en los puntos débiles. Ensayo cada tres semanas y antes de actuar.
+e5966b2f31 Fundamentos
+d1226123d1 Notas largas, afinación y metrónomo, empezando por lo más débil.
+854492aaf8 Todos descansan esta semana para recuperar resistencia y motivación. Automático vuelve la semana que viene.
+cc5eddb054 Concierto de bienvenida
+dfd0c3aae0 Presenta la banda en el gimnasio. La actuación influye en cuántos alumnos de primero se unen. Es más probable que quieran los instrumentos que destaques.
+485e81fd5c Presenta tu banda, pequeña y recién formada, en el gimnasio. Una buena actuación puede traer nuevos compañeros.
+0241a8764d Visitas de prueba
+98f1dacb28 Alumnos de primero visitaron el aula de música. Sentirse veteranos animó a todos.
+ca746cb4af Alumnos de primero que dudan si unirse se asomaron al aula de música. La posibilidad de nuevos compañeros levantó el ánimo.
+46b3106bac Nuevos miembros e instrumentos
+15bf3e3753 Los de primero se han unido oficialmente. Asigna sus instrumentos. Su instrumento preferido aumenta la motivación.
+ae0d2bd216 Los de primero que vieron la presentación se han unido. Asigna sus instrumentos. Su instrumento preferido aumenta la motivación.
+630ff7af3a Día de práctica en vacaciones
+a12abaf8d2 Un día entero de práctica. El beneficio es 1,5×, pero también gasta más resistencia.
+7bab281725 Festival de Minato
+01deed8512 Una actuación al aire libre en la fiesta del barrio comercial. Sin apenas reverberación, se oye cada detalle.
+1cf74ac73b Exámenes parciales
+dcad3cc6ce La banda para por los exámenes. No hay práctica, pero se recupera resistencia.
+69114a2611 Un desacuerdo en la sección
+31613f6a21 Las trompetas discuten por quién toca la primera voz. La motivación ha bajado.
+80dbf53468 Concierto conjunto
+376ece95f2 Toca con institutos cercanos en el auditorio municipal. Un profesor de otro centro da sus comentarios.
+4d65f36e6c Audiciones del concurso
+3026ae7720 Elige la formación del concurso. Cada miembro toca un pasaje de la obra libre. Más músicos fiables dan cuerpo, pero quienes aún no están listos pueden desestabilizar el sonido.
+146f0b51fd Campamento de verano
+9d5a892dbe Ensayo de todo el día en la sala del campamento. Beneficio de práctica 1,6× y gasto de resistencia 1,3×.
+26b2260945 Campamento de verano · segunda parte
+159784dc8b La segunda parte del campamento. El cansancio se acumula, pero el conjunto empieza a sonar unido.
+4242f34789 Festival escolar
+6f3001beaa Sube al escenario del gimnasio en el festival escolar. Compañeros y familias vienen a escuchar.
+b250e297b2 Concurso de bandas · Provincial
+9089d796a8 Concurso de bandas · Regional
+dda3325b2c Concurso Nacional de Bandas de Japón
+1599d79262 Concierto anual · despedida de los de tercero
+b6b63f6e55 La última actuación de los de tercero. Familias, antiguos alumnos y vecinos llenan el auditorio municipal.
+880f4d1a90 Concierto anual
+1e6e38bc1c La última actuación del curso, para compartir los frutos de la práctica. Familias y vecinos llenan el auditorio municipal.
+53960c4e9a Los ataques son más estables. Se quiebran menos notas.
+4e50c2d62a Los batimientos en los unísonos se están haciendo más lentos.
+667eda3c9e Empiezan a sostener las notas largas hasta el final.
+c8cc9f0bab Ahora hablan entre todos sobre dónde culmina cada frase.
+bef5db2d6c De pronto, un acorde sonó de verdad en el ensayo. Al parecer, tocar la tercera un poco más baja ayuda.
+964a8ed7e2 El tempo ya no se precipita. Las entradas van juntas.
+788000833f El sonido se está volviendo cálido y centrado.
+c927ce1436 Ya son capaces de moldear el tempo juntos con naturalidad, incluso sin mirar al director.
+a33c30fc9c Mes {0} · semana {1}
+41e92fbd38 Mes {0} · semana {1}
+4b3b9ec193 En {0} te convertiste en el profesor responsable de la banda del Instituto Minato. La banda estaba inactiva, pero se han unido cinco alumnos de primero. Empieza por asignar sus instrumentos.
+addc85bff6 Más obra libre
+bb3bb1e4a0 Mitad y mitad
+ba3dfe2937 Más obligatoria
+e6a027b772 Se eligió {0} como obra libre y se grabó el primer ensayo.
+de39a5d9bd Con al menos {0} miembros, la banda compite en la categoría A. Obligatoria y libre abren el camino al regional y al nacional.
