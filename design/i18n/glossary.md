@@ -44,3 +44,46 @@
 | 顧問の指導力 | coaching | 지도력 | 指导力 | 指導力 | experiencia docente | savoir-faire | Erfahrung | experiência |
 | ライバル | rival | 라이벌 | 对手 | 對手 | rival | rival | Rivale | rival |
 | 学年 | Year 1/2/3 | 1학년 | 一年级 | 一年級 | 1.º curso | 1re année | 1. Jahr | 1º ano |
+
+## 続きの7言語（2026年11月20日〜）
+
+名前は英語名（ラテン文字）のまま。ロシア語・タイ語でも名前と学校名のローマ字は変えない。
+
+| 日本語 | イタリア語 | オランダ語 | ロシア語 | トルコ語 | インドネシア語 | ベトナム語 | タイ語 |
+|---|---|---|---|---|---|---|---|
+| 吹奏楽部 | banda | harmonie (orkest) | оркестр | bando | band | ban nhạc | วงดุริยางค์ |
+| 顧問 | insegnante responsabile | begeleider | руководитель | danışman öğretmen | guru pembina | giáo viên phụ trách | ครูที่ปรึกษา |
+| 副顧問・朝野先生 | vice responsabile · prof.ssa Asano | assistent-begeleider · mevrouw Asano | помощник руководителя · Асано-сэнсэй | yardımcı öğretmen · Asano Hoca | asisten pembina · Bu Asano | cô phó phụ trách · cô Asano | ครูผู้ช่วย · ครูอาซาโนะ |
+| 部員 | membro/musicista | lid/muzikant | участник/музыкант | üye/müzisyen | anggota/pemain | thành viên | สมาชิก |
+| 部長・副部長 | capobanda / vice | bandleider / vice | староста / заместитель | bando başkanı / yardımcısı | ketua / wakil ketua | trưởng ban / phó ban | ประธานวง / รองประธาน |
+| 今週 | questa settimana | deze week | эта неделя | bu hafta | minggu ini | tuần này | สัปดาห์นี้ |
+| 合奏 | prova | repetitie | репетиция | prova | latihan bersama | hợp tấu | ซ้อมรวมวง |
+| 部員（タブ）・日誌 | Membri / Diario | Leden / Dagboek | Участники / Дневник | Üyeler / Günlük | Anggota / Jurnal | Thành viên / Nhật ký | สมาชิก / บันทึก |
+| 本番 | esibizione | optreden | выступление | performans | penampilan | buổi diễn | การแสดง |
+| 指揮 | dirigere | dirigeren | дирижировать | şeflik etmek | memimpin (dirigen) | chỉ huy | อำนวยเพลง |
+| 音程・リズム・音色・表現 | intonazione, ritmo, timbro, espressione | intonatie, ritme, klank, expressie | строй, ритм, тембр, выразительность | entonasyon, ritim, ton, ifade | nada, ritme, warna suara, ekspresi | cao độ, nhịp, âm sắc, biểu cảm | ระดับเสียง จังหวะ น้ำเสียง การแสดงออก |
+| 譜読み | lettura | notenlezen | разбор нот | nota okuma | membaca partitur | đọc bản nhạc | การอ่านโน้ต |
+| 体力・やる気 | resistenza, motivazione | uithoudingsvermogen, motivatie | выносливость, мотивация | dayanıklılık, motivasyon | stamina, semangat | thể lực, động lực | แรง แรงจูงใจ |
+| まとまり・評判・会場慣れ | coesione, reputazione, esperienza di palco | samenhang, reputatie, podiumervaring | сплочённость, репутация, опыт сцены | uyum, itibar, sahne deneyimi | kekompakan, reputasi, pengalaman panggung | gắn kết, danh tiếng, kinh nghiệm sân khấu | ความเป็นหนึ่งเดียว ชื่อเสียง ความคุ้นเวที |
+| おまかせ | automatico | automatisch | авто | otomatik | otomatis | tự động | อัตโนมัติ |
+| 控え | riserva | reserve | запасной | yedek | cadangan | dự bị | ตัวสำรอง |
+| 課題曲・自由曲 | brano d'obbligo / brano a scelta | verplicht werk / eigen keuze | обязательная пьеса / пьеса по выбору | zorunlu eser / serbest eser | lagu wajib / lagu pilihan | bài bắt buộc / bài tự chọn | เพลงบังคับ / เพลงเลือก |
+| 定期演奏会 | concerto annuale | jaarconcert | ежегодный концерт | yıllık konser | konser tahunan | buổi hòa nhạc thường niên | คอนเสิร์ตประจำปี |
+| コンクール | concorso | concours | конкурс | yarışma | kompetisi | cuộc thi | การประกวด |
+| 県・支部・全国大会 | provinciale, regionale, nazionale | provinciaal, regionaal, landelijk | областной, региональный, национальный | il, bölge, ulusal | provinsi, wilayah, nasional | cấp tỉnh, khu vực, toàn quốc | ระดับจังหวัด ภาค ประเทศ |
+| 金・銀・銅賞 | oro, argento, bronzo | goud, zilver, brons | золото, серебро, бронза | altın, gümüş, bronz | emas, perak, perunggu | vàng, bạc, đồng | เหรียญทอง เงิน ทองแดง |
+| 代表 | qualificati | door | проход дальше | üst tura çıkış | lolos | đi tiếp | ผ่านเข้ารอบ |
+| A部門・B部門 | categoria A/B | divisie A/B | категория A/B | A/B kategorisi | divisi A/B | bảng A/B | ประเภท A/B |
+| オーディション | audizione | auditie | прослушивание | seçme | audisi | thử giọng | ออดิชัน |
+| パート | sezione | sectie | группа | bölüm | seksi | bè | กลุ่มเครื่อง |
+| 相談・行事・できごと | chiacchierata, uscita, evento | gesprek, uitje, gebeurtenis | разговор, выход, событие | sohbet, etkinlik, olay | obrolan, kegiatan, kejadian | tâm sự, hoạt động, sự kiện | ปรึกษา กิจกรรม เหตุการณ์ |
+| スキル・夢・思い出 | abilità, sogno, ricordi | vaardigheid, droom, herinneringen | навык, мечта, воспоминания | yetenek, hayal, anılar | keahlian, impian, kenangan | kỹ năng, ước mơ, kỷ niệm | ทักษะ ความฝัน ความทรงจำ |
+| 録音・お手本 | registrazione, banda modello | opname, voorbeeldorkest | запись, образцовый оркестр | kayıt, örnek bando | rekaman, band contoh | bản thu, ban nhạc mẫu | การบันทึก วงตัวอย่าง |
+| 新入生歓迎演奏 | concerto di benvenuto | welkomstconcert | приветственный концерт | hoş geldin konseri | konser penyambutan | buổi diễn chào đón | การแสดงต้อนรับ |
+| 文化祭 | festa della scuola | schoolfeest | школьный фестиваль | okul şenliği | festival sekolah | lễ hội trường | งานโรงเรียน |
+| アンサンブルコンテスト | concorso d'ensemble | ensembleconcours | конкурс ансамблей | topluluk yarışması | kompetisi ansambel | cuộc thi hòa tấu nhóm | การประกวดวงเล็ก |
+| 卒業式・引退 | diploma, congedo | diploma-uitreiking, afscheid | выпускной, прощание | mezuniyet, veda | wisuda, pamit | lễ tốt nghiệp, chia tay | พิธีจบการศึกษา อำลา |
+| 今週の重点 | focus della settimana | weekfocus | фокус недели | haftanın odağı | fokus minggu ini | trọng tâm tuần | จุดเน้นสัปดาห์นี้ |
+| 顧問の指導力 | esperienza | ervaring | опыт | deneyim | pengalaman | kinh nghiệm | ประสบการณ์ |
+| ライバル | rivale | rivaal | соперник | rakip | rival | đối thủ | คู่แข่ง |
+| 学年 | 1° anno | 1e jaar | 1-й год | 1. sınıf | kelas 1 | năm 1 | ปี 1 |

@@ -16,6 +16,7 @@
    if(tag.startsWith('ja'))return 'ja';
    if(tag.startsWith('zh')){const l=/hant|-tw|-hk|-mo/.test(tag)?'zh-Hant':'zh-Hans';if(LANGS.includes(l))return l;continue;}
    if(tag.startsWith('pt')&&LANGS.includes('pt-BR'))return 'pt-BR';
+   if(tag.startsWith('in')&&LANGS.includes('id'))return 'id';
    const hit=LANGS.find(l=>l.toLowerCase()===tag.split('-')[0]);if(hit)return hit;
   }
   return 'en';
@@ -54,7 +55,16 @@
   es:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],
   fr:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],
   de:['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'],
-  'pt-BR':['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro']};
+  'pt-BR':['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],
+  it:['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'],
+  nl:['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'],
+  ru:['январь','февраль','март','апрель','май','июнь','июль','август','сентябрь','октябрь','ноябрь','декабрь'],
+  ruOf:['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'],
+  tr:['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'],
+  id:['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'],
+  th:['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม']};
+ // ロシア語の数のかたち（1・2〜4・5以上）
+ const ruN=(n,one,few,many)=>{const k=Math.abs(Number(String(n).replace(/[^0-9]/g,'')))||0,a=k%10,b=k%100;return a===1&&b!==11?one:a>=2&&a<=4&&(b<12||b>14)?few:many;};
  const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
  const FMT={
   en:{date:(y,m,w)=>MONTHS.en[m-1]+(y?' '+y:'')+(w?' · Week '+w:''),joined:(y,m)=>'Since joining in '+MONTHS.en[m-1]+' '+y,people:n=>n+' players',school:r=>r+' High School'},
@@ -65,12 +75,22 @@
   fr:{date:(y,m,w)=>cap(MONTHS.fr[m-1])+(y?' '+y:'')+(w?' · semaine '+w:''),joined:(y,m)=>'Depuis son arrivée en '+MONTHS.fr[m-1]+' '+y,people:n=>n+(n==='1'?' musicien':' musiciens'),school:r=>'Lycée '+r},
   de:{date:(y,m,w)=>MONTHS.de[m-1]+(y?' '+y:'')+(w?' · Woche '+w:''),joined:(y,m)=>'Seit dem Eintritt im '+MONTHS.de[m-1]+' '+y,people:n=>n+' Spieler',school:r=>r+'-Oberschule'},
   'pt-BR':{date:(y,m,w)=>cap(MONTHS['pt-BR'][m-1])+(y?' de '+y:'')+(w?' · semana '+w:''),joined:(y,m)=>'Desde a entrada em '+MONTHS['pt-BR'][m-1]+' de '+y,people:n=>n+(n==='1'?' músico':' músicos'),school:r=>'Colégio '+r},
+  it:{date:(y,m,w)=>cap(MONTHS.it[m-1])+(y?' '+y:'')+(w?' · settimana '+w:''),joined:(y,m)=>"Dall'ingresso a "+MONTHS.it[m-1]+' '+y,people:n=>n+(n==='1'?' musicista':' musicisti'),school:r=>'Liceo '+r},
+  nl:{date:(y,m,w)=>cap(MONTHS.nl[m-1])+(y?' '+y:'')+(w?' · week '+w:''),joined:(y,m)=>'Lid sinds '+MONTHS.nl[m-1]+' '+y,people:n=>n+(n==='1'?' muzikant':' muzikanten'),school:r=>r+'-school'},
+  ru:{date:(y,m,w)=>cap(MONTHS.ru[m-1])+(y?' '+y:'')+(w?' · неделя '+w:''),joined:(y,m)=>'В оркестре с '+MONTHS.ruOf[m-1]+' '+y,people:n=>n+' '+ruN(n,'участник','участника','участников'),school:r=>'школа '+r},
+  tr:{date:(y,m,w)=>MONTHS.tr[m-1]+(y?' '+y:'')+(w?' · '+w+'. hafta':''),joined:(y,m)=>'Katılış: '+MONTHS.tr[m-1]+' '+y,people:n=>n+' müzisyen',school:r=>r+' Lisesi'},
+  id:{date:(y,m,w)=>MONTHS.id[m-1]+(y?' '+y:'')+(w?' · Minggu '+w:''),joined:(y,m)=>'Sejak bergabung '+MONTHS.id[m-1]+' '+y,people:n=>n+' pemain',school:r=>'SMA '+r},
+  vi:{date:(y,m,w)=>'Tháng '+m+(y?' năm '+y:'')+(w?' · Tuần '+w:''),joined:(y,m)=>'Vào ban nhạc từ tháng '+m+'/'+y,people:n=>n+' người',school:r=>'Trường '+r},
+  th:{date:(y,m,w)=>MONTHS.th[m-1]+(y?' '+y:'')+(w?' · สัปดาห์ที่ '+w:''),joined:(y,m)=>'เข้าวงตั้งแต่ '+MONTHS.th[m-1]+' '+y,people:n=>n+' คน',school:r=>'โรงเรียน '+r},
  };
  const fmt=()=>FMT[language]||FMT.en;
  const CONTEST_SHORT={en:{'県':'P','支部':'R','全国':'N'},ko:{'県':'현','支部':'지','全国':'전'},'zh-Hans':{'県':'县','支部':'支','全国':'全'},'zh-Hant':{'県':'縣','支部':'支','全国':'全'},
-  es:{'県':'P','支部':'R','全国':'N'},fr:{'県':'D','支部':'R','全国':'N'},de:{'県':'L','支部':'R','全国':'B'},'pt-BR':{'県':'E','支部':'R','全国':'N'}};
+  es:{'県':'P','支部':'R','全国':'N'},fr:{'県':'D','支部':'R','全国':'N'},de:{'県':'L','支部':'R','全国':'B'},'pt-BR':{'県':'E','支部':'R','全国':'N'},
+  it:{'県':'P','支部':'R','全国':'N'},nl:{'県':'P','支部':'R','全国':'L'},ru:{'県':'О','支部':'Р','全国':'Н'},tr:{'県':'İ','支部':'B','全国':'U'},id:{'県':'P','支部':'W','全国':'N'},vi:{'県':'T','支部':'K','全国':'Q'},th:{'県':'จ','支部':'ภ','全国':'ป'}};
  const HEAD_SHORT={en:{'体力':'Sta.','リズム':'Rhy.','譜読み':'Read.'},ko:{'体力':'체력','リズム':'리듬','譜読み':'악보'},'zh-Hans':{'体力':'体力','リズム':'节奏','譜読み':'读谱'},'zh-Hant':{'体力':'體力','リズム':'節奏','譜読み':'讀譜'},
-  es:{'体力':'Res.','リズム':'Rit.','譜読み':'Lect.'},fr:{'体力':'Énd.','リズム':'Ryt.','譜読み':'Lect.'},de:{'体力':'Kond.','リズム':'Rhy.','譜読み':'Lesen'},'pt-BR':{'体力':'Fôl.','リズム':'Rit.','譜読み':'Leit.'}};
+  es:{'体力':'Res.','リズム':'Rit.','譜読み':'Lect.'},fr:{'体力':'Énd.','リズム':'Ryt.','譜読み':'Lect.'},de:{'体力':'Kond.','リズム':'Rhy.','譜読み':'Lesen'},'pt-BR':{'体力':'Fôl.','リズム':'Rit.','譜読み':'Leit.'},
+  it:{'体力':'Res.','リズム':'Rit.','譜読み':'Lett.'},nl:{'体力':'Uith.','リズム':'Ritme','譜読み':'Lezen'},ru:{'体力':'Вын.','リズム':'Ритм','譜読み':'Ноты'},tr:{'体力':'Day.','リズム':'Ritim','譜読み':'Okuma'},
+  id:{'体力':'Stam.','リズム':'Ritme','譜読み':'Baca'},vi:{'体力':'Sức','リズム':'Nhịp','譜読み':'Đọc'},th:{'体力':'แรง','リズム':'จังหวะ','譜読み':'อ่าน'}};
  // 学校名のかけら（ライバル校）。英語などはローマ字、韓国語はハングル、中国語は元の字で「高中」
  const SCHOOL_HEAD={'桜':['Sakura','사쿠라'],'青':['Ao','아오'],'緑':['Midori','미도리'],'白':['Shira','시라'],'若':['Waka','와카'],'朝':['Asa','아사'],'夕':['Yu','유'],'星':['Hoshi','호시'],'月':['Tsuki','쓰키'],
   '汐':['Shio','시오'],'潮':['Shio','시오'],'風':['Kaze','가제'],'松':['Matsu','마쓰'],'柳':['Yanagi','야나기'],'梅':['Ume','우메'],'藤':['Fuji','후지'],'楓':['Kaede','가에데'],'椿':['Tsubaki','쓰바키'],
