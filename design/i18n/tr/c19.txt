@@ -1,0 +1,120 @@
+5e495995ae Holst · Gezegenler'den Jüpiter · orta tema
+739877fd79 G. Holst · 1916
+2a35b9a8a6 Mi♭ majör
+f8a5b26adb Jüpiter'in sonradan ilahiye de dönüşen geniş orta melodisi. Önce kornolar onu pes bir bölgede yumuşakça söyler. İkinci kez bir oktavdan fazla yükselir ve tüm bandoya açılır. Uzun nefes, dolgun ton ve topluluğun doğru entonasyonu şarttır.
+b5abbfea5c Birinci kez · yumuşak kornolar
+4fa665bdd0 Birinci kezin sonu · bir oktav yukarıda
+8fd7b8193e Tiz bölge
+90513807d3 İkinci kez · güçlü ve dolgun
+2382c29af3 Müzik acele etti ve melodinin geniş, ferah karakterini yitirdi.
+7acbcd40ea Yavaş tempoda nefes yetmedi ve uzun melodi parçalandı.
+6aeb8a22fe Cümle sonlarında nefes alınmadığı için şarkı hep ileri koştu.
+398f9467be Çiçekler Valsi
+ec3cefa353 Çaykovski · Fındıkkıran balesinden Çiçekler Valsi
+7d3733a7d2 P. Çaykovski · 1892
+82d71f2cd0 Fındıkkıran'dan çiçeklerin valsi. Tokmaklı vurmalıların kısa girişinden sonra dört korno yumuşak bir melodi söyler, klarnetler cevap verir. Tahta üflemeliler ve saksafonlar ikinci yarının geniş temasını taşır. Üçlü eşliği hafif ve eşit tutun, melodiyi akıcı bağlayın.
+bea5bd8365 İfade · denge · ritim
+ed565d21c2 Giriş ve vals teması · kornolar ve klarnetler
+21951aebc2 Vals teması
+4e2fdf12b4 İkinci yarının geniş melodisi · birinci kez
+9dfd5ddf94 İkinci yarının melodisi
+1b187e9d02 Geniş melodi · tekrar ve bitiş
+36da466e61 Tekrar
+0a71e32a0d Bu hızda üçlü eşlik ileri yuvarlandı ve dans dengesini kaybetti.
+ff1b8327f0 Yavaş tempo taşınamadı; melodi ağır duyuldu.
+f33e6c903d Giriş ve bitiş biraz daha zaman istiyor.
+ee102d0126 Eşlik büyük tempo değişimlerine yetişemedi ve melodiden ayrıldı.
+de6ed93f49 See, the Conqu'ring Hero Comes
+8cd6b05343 Händel · Judas Maccabaeus oratoryosundan See, the Conqu'ring Hero Comes
+e1e2c9c068 G. F. Händel · 1747
+71041b049f Händel'in tören korosu. Melodi üç kez duyulur: önce küçük bir klarnet ve saksafon grubunda sessizce, sonra flüt ve obuayla, en sonunda kornolar ve timpaniyle tüm bandoda. Küçük grup güzel entonasyon ve ton ister; tam kadroda melodi net kalmalıdır.
+b423cbe85f Entonasyon · ton · denge
+ae3ab3ac3f Gençlerin korosu · küçük grup
+ffce1cbab8 Gençlerin korosu
+37c7106359 Genç kızların korosu · flütlerle
+9a807a6644 Genç kızların korosu
+fd9310b149 Tüm koro
+2afcb736a6 Hızlı tempoda sekizlikler tökezledi ve tören havasını yitirdi.
+46226d606a Yavaş tempo taşınamadı; melodi sürüklendi.
+15fd02abe1 Tempoyla fazla oynanınca düzgün adımlar bozuldu.
+1f07a4fd02 Son koro yeterince büyümedi; eserin yavaş yavaş büyüyen biçimi hissedilmedi.
+e30b245042 Kuğu Gölü · Sahne
+c9535766d9 Çaykovski · Kuğu Gölü balesinden Sahne
+809a6cc443 P. Çaykovski · 1876
+827049012a Kuğuların gece gölde belirdiği sahnenin müziği. Arp gibi çalan tokmaklı vurmalılar ve klarnetlerin sessizce tekrarlanan notaları üstünde obua hüzünlü kuğu temasını söyler. Müzik, kornolar temayı tüm bandoya taşıyana dek büyür; ardından kalın sesler temanın başını sessizce tekrarlar ve müzik söner. Hafif tonu özenle biçimleyin ve doruktaki korno melodisini duyulur tutun.
+dfe59322b2 Ton · ifade · denge
+9e109fe426 Obua teması
+30a7d24b35 Yavaş yavaş büyüyen
+f65a614280 Büyüme
+c473624595 Kornolar, tüm bando ve bitiş
+9df2ce7c42 Sahne, kuğu temasının sakince söylenmesi için fazla hızlıydı.
+6bc810e44b Yavaş tempo taşınamadı; obuanın şarkısı kesik kesik kaldı.
+ce9865e6ef Mekanik cümleleme kuğu temasının hüznünü iletmedi.
+5205d3fca9 Wilhelm Tell Uvertürü
+08803dfe0b Rossini · Wilhelm Tell Uvertürü'nden İsviçre Askerlerinin Marşı
+0849bd9317 G. Rossini · 1829
+cf5332c46d Mi majör
+c693fa9e06 Dörtnala koşan bir at gibi hızlı bir eser. Trompet ve korno fanfarları sessiz ve sık bir temaya geçer. Tüm bando büyür ve son bir hamleyle bitirir. Hızlı notaları ve girişleri sonuna kadar birlikte tutun.
+6fe65aafa4 Ritim · denge · ifade
+8ee9109273 Fanfar ve tema
+07c5a0693c Tüm bando güçlü · minör tema
+77d716a906 Tüm bando
+5e0d2a52a6 Bitiş · son hamle
+5340aa5b4d Parmaklar ve dil yetişemedi; hızlı tekrarlanan figürler bulanıklaştı.
+ad933d8a54 Adımlar ağırdı. Eserin daha dörtnala bir enerjiye ihtiyacı var.
+62863d4245 Eşliğin temposuyla fazla oynanınca bandonun uyumu bozuldu.
+88396ddd27 Dört Mevsim'den İlkbahar
+5fb302e0b0 Vivaldi · Dört Mevsim'den İlkbahar · 1. bölüm
+730a242be3 A. Vivaldi · 1725
+cc0d45c723 Ünlü keman konçertosu ilkbaharı parlak bir tema ve kuş cıvıltılarıyla kutlar. Güçlü cümleler hemen hafif yankılar olarak döner. Ortada flüt, obua ve klarnet üç kuş olup triller ve hızlı figürlerle karşılıklı öter. Hafif, kısa notaları birlikte tutun ve her kuşun özgürce ötmesine izin verin.
+9ae0e4df67 Ritim · ton · ifade
+922e060f32 Tema · güçlü, sonra hafif bir yankı
+8e87512bf1 Kuş cıvıltısı · karşılıklı üç ses
+ce2fcd616f Kuş cıvıltısı
+42ee05a9c6 Tema · bitiş
+a1c0069773 Hızlı notalar yetişemedi. Telaş, ilkbaharın hafifliğinin önüne geçti.
+d7c5ff828b Yavaş tempo müziğin parlak sıçrayışını söndürdü.
+4b9cad3c8c Büyük tempo dalgalanmaları vuruş akışını kesti.
+5709e383fd {0} yılı · {1}
+187b33fef6 {0} için bu haftanın çalışmalarını gör
+31eecb3ddc Dil
+cc689a97f2 Ayarlar · dil, ses ve efektler
+554d30a47c Ses dışa aktarılıyor… %0
+1d787a3a13 Ses dışa aktarılıyor… %{0}
+6cf04e6970 Kaydetmeye hazırlanıyor…
+c019c70790 Dışa aktarma hazır
+1812714861 Kaydedilemedi
+d9ae327ef4 Kaydedilemedi.
+ddee62b4a0 Kayıt yeri: {0}
+a8deb5e846 {0}
+7af0a0e765 {0}
+c5573c0adb {0}. sınıf
+807e364d7a {0} karakter
+90e0527bfe {0} yer
+0744e5ba69 Gelişimi dinle
+9aeb47e04c Nisan → şimdi
+9c23e544d1 Yeni üyelerle ilk prova
+76650eba66 Bir yıl önce
+b8dde05d9f Çalışmaları gözden geçir
+daf84f7c7d Birinci yarı
+fc93ea8e0c Bando Yarışması
+daab28265e Katılış: {1}/{0}
+eda9d74740 Bandonun dayanıklılığı
+2980c50384 Uyum
+106f510e71 Kankan
+4d7f4de475 {0}. müzisyen
+ea6faabf56 Hayal
+9bce8cb3c6 Zafer Marşı
+4e778c2c95 Resmî katılım
+9d0f427a6c Bandonun nota okuması
+44308d91d1 Bandonun motivasyonu
+5ebdddb57d İl yarışması · Gümüş
+4559eee5a0 İl yarışması · Bronz
+7fa7fafbf4 İl yarışması · Altın
+35cfdff5a1 Veda konseri
+92eafcb8f9 Veda eden son sınıflar
+07c7ababe9 Tsukimidai Lisesi
+17e207b861 Shirasagi Gakuen Lisesi
+ef7fe62544 klarnet ve kalın sesler
+46ef0f193d Birinci ve ikinci sınıflardan {0} kişilik yeni bir bando oldu.
+7c71989554 klarnet ve saksofon

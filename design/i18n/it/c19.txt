@@ -1,0 +1,120 @@
+5e495995ae Holst · Giove da I pianeti · tema centrale
+739877fd79 G. Holst · 1916
+2a35b9a8a6 Mi♭ maggiore
+f8a5b26adb L'ampia melodia centrale di Giove, poi adattata come inno. Prima i corni la cantano dolcemente in un registro grave. La seconda volta sale di oltre un'ottava e si apre a tutta la banda. Fiato sostenuto, suono pieno e intonazione precisa d'insieme sono essenziali.
+b5abbfea5c Prima volta · corni dolci
+4fa665bdd0 Fine della prima volta · un'ottava sopra
+8fd7b8193e Registro acuto
+90513807d3 Seconda volta · piena e forte
+2382c29af3 La musica aveva fretta e ha perso il carattere ampio e disteso della melodia.
+7acbcd40ea Al tempo lento è mancato il fiato e la lunga melodia si è spezzata.
+6aeb8a22fe Senza respirare alla fine delle frasi, il canto correva sempre avanti.
+398f9467be Valzer dei fiori
+ec3cefa353 Čajkovskij · Valzer dei fiori dallo Schiaccianoci
+7d3733a7d2 P. Čajkovskij · 1892
+82d71f2cd0 Il valzer dei fiori dallo Schiaccianoci. Dopo una breve introduzione delle tastiere a percussione, quattro corni cantano una melodia dolce a cui rispondono i clarinetti. Legni e sassofoni portano il tema più ampio della seconda parte. Tieni leggero e regolare l'accompagnamento in tre e lega la melodia con fluidità.
+bea5bd8365 Espressione · equilibrio · ritmo
+ed565d21c2 Introduzione e tema del valzer · corni e clarinetti
+21951aebc2 Tema del valzer
+4e2fdf12b4 Ampia melodia della seconda parte · prima volta
+9dfd5ddf94 Melodia della seconda parte
+1b187e9d02 Ampia melodia · ripresa e finale
+36da466e61 Ripresa
+0a71e32a0d A questa velocità l'accompagnamento in tre è rotolato avanti, scomponendo la danza.
+ff1b8327f0 Il tempo lento non è stato sostenuto e la melodia è sembrata pesante.
+f33e6c903d L'introduzione e il finale chiedono un po' più di respiro.
+ee102d0126 L'accompagnamento non ha seguito i grandi cambi di tempo e si è staccato dalla melodia.
+de6ed93f49 See, the Conqu'ring Hero Comes
+8cd6b05343 Händel · See, the Conqu'ring Hero Comes da Judas Maccabaeus
+e1e2c9c068 G. F. Händel · 1747
+71041b049f Il coro celebrativo di Händel. La melodia si sente tre volte: piano in un piccolo gruppo di clarinetti e sassofoni, poi con flauto e oboe, e infine con tutta la banda, corni e timpani. Il piccolo gruppo ha bisogno di bella intonazione e bel timbro; a pieno organico la melodia deve restare chiara.
+b423cbe85f Intonazione · timbro · equilibrio
+ae3ab3ac3f Coro dei giovani · piccolo gruppo
+ffce1cbab8 Coro dei giovani
+37c7106359 Coro delle fanciulle · con i flauti
+9a807a6644 Coro delle fanciulle
+fd9310b149 Coro di tutti
+2afcb736a6 Le crome sono inciampate nel tempo veloce e hanno perso il carattere solenne.
+46226d606a Il tempo lento non è stato sostenuto e la melodia si è trascinata.
+15fd02abe1 Troppe variazioni di tempo hanno scomposto il passo regolare.
+1f07a4fd02 Il coro finale non è cresciuto abbastanza e la crescita graduale del brano non si è sentita.
+e30b245042 Il lago dei cigni · Scena
+c9535766d9 Čajkovskij · Scena dal Lago dei cigni
+809a6cc443 P. Čajkovskij · 1876
+827049012a La musica dei cigni che appaiono sul lago di notte. Sopra le tastiere a percussione, come un'arpa, e le note ripetute piano dei clarinetti, l'oboe canta il triste tema del cigno. La musica cresce finché i corni portano il tema attraverso tutta la banda, poi le voci gravi ne ripetono piano l'inizio mentre svanisce. Cura il timbro piano e tieni udibile la melodia dei corni nel culmine.
+dfe59322b2 Timbro · espressione · equilibrio
+9e109fe426 Tema dell'oboe
+30a7d24b35 Crescendo graduale
+f65a614280 Crescendo
+c473624595 Corni, tutta la banda e finale
+9df2ce7c42 La Scena era troppo veloce perché il tema del cigno potesse cantare con calma.
+6bc810e44b Il tempo lento non è stato sostenuto e il canto dell'oboe si è interrotto.
+ce9865e6ef Un fraseggio meccanico ha impedito alla tristezza del tema del cigno di arrivare.
+5205d3fca9 Ouverture del Guglielmo Tell
+08803dfe0b Rossini · Marcia dei soldati svizzeri dall'ouverture del Guglielmo Tell
+0849bd9317 G. Rossini · 1829
+cf5332c46d Mi maggiore
+c693fa9e06 Un brano veloce e galoppante. Le fanfare di trombe e corni introducono un tema piano e fitto. La banda cresce prima di una corsa finale a perdifiato. Tieni allineati le note veloci e gli attacchi fino alla fine.
+6fe65aafa4 Ritmo · equilibrio · espressione
+8ee9109273 Fanfara e tema
+07c5a0693c Tutta la banda forte · tema in minore
+77d716a906 Tutta la banda
+5e0d2a52a6 Finale · lo scatto conclusivo
+5340aa5b4d Dita e lingue non tenevano il passo e le rapide figure ripetute si sono impastate.
+ad933d8a54 L'andatura era pesante. Il brano ha bisogno di più energia al galoppo.
+62863d4245 Troppe variazioni nel tempo dell'accompagnamento hanno disallineato la banda.
+88396ddd27 La primavera dalle Quattro stagioni
+5fb302e0b0 Vivaldi · La primavera dalle Quattro stagioni · primo movimento
+730a242be3 A. Vivaldi · 1725
+cc0d45c723 Il celebre concerto per violino festeggia la primavera con un tema luminoso e il canto degli uccelli. Le frasi forti tornano subito come echi piano. Al centro flauto, oboe e clarinetto diventano tre uccelli che si rispondono con trilli e figure rapide. Allinea le note brevi e leggere e lascia cantare liberamente ogni uccello.
+9ae0e4df67 Ritmo · timbro · espressione
+922e060f32 Tema · forte, poi un'eco piano
+8e87512bf1 Canto degli uccelli · tre voci che si rispondono
+ce2fcd616f Canto degli uccelli
+42ee05a9c6 Tema · finale
+a1c0069773 Le note veloci non tenevano il passo. La fretta ha oscurato la leggerezza della primavera.
+d7c5ff828b Il tempo lento ha spento il brio luminoso della musica.
+4b9cad3c8c Grandi oscillazioni di tempo hanno interrotto il flusso del battito.
+5709e383fd Anno {0} · {1}
+187b33fef6 Vedi gli esercizi di {0} di questa settimana
+31eecb3ddc Lingua
+cc689a97f2 Impostazioni · lingua, suoni ed effetti
+554d30a47c Esportazione audio… 0%
+1d787a3a13 Esportazione audio… {0}%
+6cf04e6970 Preparazione del salvataggio…
+c019c70790 Esportazione pronta
+1812714861 Impossibile salvare
+d9ae327ef4 Impossibile salvare.
+ddee62b4a0 Registrato a {0}
+a8deb5e846 {0}
+7af0a0e765 {0}
+c5573c0adb {0}º anno
+807e364d7a {0} caratteri
+90e0527bfe {0} posti
+0744e5ba69 Ascolta i progressi
+9aeb47e04c Aprile → ora
+9c23e544d1 Prima prova con i nuovi membri
+76650eba66 Un anno fa
+b8dde05d9f Rivedi gli esercizi
+daf84f7c7d Prima parte
+fc93ea8e0c Concorso per bande
+daab28265e Dall'ingresso a {1}/{0}
+eda9d74740 Resistenza della banda
+2980c50384 Coesione
+106f510e71 Can-can
+4d7f4de475 musicista {0}
+ea6faabf56 Sogno
+9bce8cb3c6 Marcia trionfale
+4e778c2c95 Iscrizione ufficiale
+9d0f427a6c Lettura della banda
+44308d91d1 Motivazione della banda
+5ebdddb57d Provinciale · Argento
+4559eee5a0 Provinciale · Bronzo
+7fa7fafbf4 Provinciale · Oro
+35cfdff5a1 Concerto d'addio
+92eafcb8f9 Terzo anno congedato
+07c7ababe9 Liceo Tsukimidai
+17e207b861 Liceo Shirasagi Gakuen
+ef7fe62544 clarinetto e bassi
+46ef0f193d È nata una nuova banda di {0} studenti del primo e secondo anno.
+7c71989554 clarinetto e sassofono

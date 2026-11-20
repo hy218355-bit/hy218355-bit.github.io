@@ -1,0 +1,120 @@
+5e495995ae Holst · Jupiter dari The Planets · tema tengah
+739877fd79 G. Holst · 1916
+2a35b9a8a6 E♭ mayor
+f8a5b26adb Melodi tengah Jupiter yang lebar, yang kemudian juga dijadikan himne. Mula-mula horn menyanyikannya dengan lembut di register rendah. Kali kedua melodi naik lebih dari satu oktaf dan dimainkan seluruh band. Napas panjang, suara penuh, dan nada yang kompak sangat penting.
+b5abbfea5c Kali pertama · horn yang lembut
+4fa665bdd0 Akhir kali pertama · satu oktaf lebih tinggi
+8fd7b8193e Register tinggi
+90513807d3 Kali kedua · penuh dan kuat
+2382c29af3 Musiknya terburu-buru dan kehilangan karakter melodi yang lebar dan lapang.
+7acbcd40ea Napas tidak cukup di tempo lambat, sehingga melodi panjang terputus-putus.
+6aeb8a22fe Tanpa mengambil napas di akhir frasa, nyanyiannya terus terburu-buru.
+398f9467be Waltz of the Flowers
+ec3cefa353 Tchaikovsky · Waltz of the Flowers dari The Nutcracker
+7d3733a7d2 P. Tchaikovsky · 1892
+82d71f2cd0 Waltz bunga-bunga dari balet The Nutcracker. Setelah pembuka singkat perkusi bernada, empat horn menyanyikan melodi lembut yang dijawab klarinet. Tiup kayu dan saksofon membawakan tema lebar di paruh kedua. Jaga iringan tiga ketukan tetap ringan dan rata, dan sambung melodi dengan mulus.
+bea5bd8365 Ekspresi · keseimbangan · ritme
+ed565d21c2 Pembuka dan tema waltz · horn dan klarinet
+21951aebc2 Tema waltz
+4e2fdf12b4 Melodi lebar paruh kedua · kali pertama
+9dfd5ddf94 Melodi paruh kedua
+1b187e9d02 Melodi lebar · ulangan dan akhir
+36da466e61 Ulangan
+0a71e32a0d Pada kecepatan ini iringan tiga ketukan terguling ke depan dan tariannya goyah.
+ff1b8327f0 Tempo lambat tidak tertopang, melodinya terdengar berat.
+f33e6c903d Pembuka dan akhir perlu sedikit lebih banyak ruang.
+ee102d0126 Iringan tidak bisa mengikuti perubahan tempo yang besar dan terpisah dari melodi.
+de6ed93f49 See, the Conqu'ring Hero Comes
+8cd6b05343 Händel · See, the Conqu'ring Hero Comes dari oratorio Judas Maccabaeus
+e1e2c9c068 G. F. Händel · 1747
+71041b049f Paduan suara upacara karya Händel. Melodinya terdengar tiga kali: pelan oleh kelompok kecil klarinet dan saksofon, lalu bersama flute dan obo, dan akhirnya oleh seluruh band dengan horn dan timpani. Kelompok kecil butuh nada dan warna suara yang indah; saat seluruh band bermain, melodi harus tetap jelas.
+b423cbe85f Nada · warna suara · keseimbangan
+ae3ab3ac3f Paduan suara pemuda · kelompok kecil
+ffce1cbab8 Paduan suara pemuda
+37c7106359 Paduan suara gadis · bersama flute
+9a807a6644 Paduan suara gadis
+fd9310b149 Paduan suara lengkap
+2afcb736a6 Not seperdelapan tersandung di tempo cepat dan kehilangan nuansa upacaranya.
+46226d606a Tempo lambat tidak tertopang, melodinya terseret.
+15fd02abe1 Tempo terlalu banyak diubah sehingga langkah yang tenang jadi kacau.
+1f07a4fd02 Paduan suara terakhir kurang membesar, sehingga bentuk lagu yang tumbuh perlahan tidak tersampaikan.
+e30b245042 Swan Lake · Adegan
+c9535766d9 Tchaikovsky · Adegan dari Swan Lake
+809a6cc443 P. Tchaikovsky · 1876
+827049012a Musik saat angsa-angsa muncul di danau pada malam hari. Di atas perkusi bernada yang mirip harpa dan nada klarinet yang diulang pelan, obo menyanyikan tema angsa yang sedih. Musik membesar sampai horn membawa tema itu ke seluruh band, lalu suara rendah mengulang awal tema dengan pelan sampai menghilang. Bentuk suara lembut dengan cermat dan jaga melodi horn tetap terdengar di puncak.
+dfe59322b2 Warna suara · ekspresi · keseimbangan
+9e109fe426 Tema obo
+30a7d24b35 Makin lama makin besar
+f65a614280 Membesar
+c473624595 Horn, seluruh band, dan akhir
+9df2ce7c42 Adegan ini terlalu cepat untuk menyanyikan tema angsa dengan tenang.
+6bc810e44b Tempo lambat tidak tertopang, nyanyian obo sering terputus.
+ce9865e6ef Frasa yang mekanis membuat kesedihan tema angsa tidak tersampaikan.
+5205d3fca9 Overture William Tell
+08803dfe0b Rossini · Mars Tentara Swiss dari Overture William Tell
+0849bd9317 G. Rossini · 1829
+cf5332c46d E mayor
+c693fa9e06 Lagu cepat seperti kuda yang berderap. Fanfare trompet dan horn mengantar ke tema yang pelan dan rapat. Seluruh band membesar sebelum melesat ke akhir. Jaga nada cepat dan masuknya pemain tetap kompak sampai akhir.
+6fe65aafa4 Ritme · keseimbangan · ekspresi
+8ee9109273 Fanfare dan tema
+07c5a0693c Seluruh band kuat · tema minor
+77d716a906 Seluruh band
+5e0d2a52a6 Akhir · melesat sampai garis finis
+5340aa5b4d Jari dan lidah tidak bisa mengikuti, sehingga figur cepat yang diulang terdengar kabur.
+ad933d8a54 Langkahnya terasa berat. Lagu ini butuh energi kuda berderap.
+62863d4245 Tempo iringan terlalu banyak diubah sehingga langkah seluruh band kacau.
+88396ddd27 Musim Semi dari Empat Musim
+5fb302e0b0 Vivaldi · Musim Semi dari Empat Musim · gerakan I
+730a242be3 A. Vivaldi · 1725
+cc0d45c723 Konserto biola terkenal ini merayakan musim semi dengan tema cerah dan kicau burung. Frasa yang kuat langsung kembali sebagai gema yang pelan. Di tengah, flute, obo, dan klarinet menjadi tiga burung yang saling menjawab dengan trill dan figur cepat. Kompakkan nada pendek yang ringan dan biarkan tiap burung bernyanyi bebas.
+9ae0e4df67 Ritme · warna suara · ekspresi
+922e060f32 Tema · kuat, lalu gema pelan
+8e87512bf1 Kicau burung · tiga suara saling menjawab
+ce2fcd616f Kicau burung
+42ee05a9c6 Tema · akhir
+a1c0069773 Nada cepat tidak terkejar. Ketergesaan menutupi keringanan musim semi.
+d7c5ff828b Tempo lambat meredupkan keceriaan musik yang memantul.
+4b9cad3c8c Ayunan tempo yang besar memutus aliran ketukan.
+5709e383fd Tahun {0} · {1}
+187b33fef6 Lihat latihan {0} minggu ini
+31eecb3ddc Bahasa
+cc689a97f2 Pengaturan · bahasa, suara, dan efek
+554d30a47c Mengekspor audio… 0%
+1d787a3a13 Mengekspor audio… {0}%
+6cf04e6970 Menyiapkan penyimpanan…
+c019c70790 Ekspor siap
+1812714861 Tidak bisa menyimpan
+d9ae327ef4 Tidak bisa menyimpan.
+ddee62b4a0 Direkam di {0}
+a8deb5e846 {0}
+7af0a0e765 {0}
+c5573c0adb Kelas {0}
+807e364d7a {0} karakter
+90e0527bfe {0} kursi
+0744e5ba69 Dengar perkembangannya
+9aeb47e04c April → sekarang
+9c23e544d1 Latihan bersama pertama dengan anggota baru
+76650eba66 Setahun lalu
+b8dde05d9f Tinjau latihan
+daf84f7c7d Paruh pertama
+fc93ea8e0c Kompetisi Band
+daab28265e Sejak bergabung {1}/{0}
+eda9d74740 Stamina band
+2980c50384 Kekompakan
+106f510e71 Can-Can
+4d7f4de475 pemain ke-{0}
+ea6faabf56 Impian
+9bce8cb3c6 Mars Kemenangan
+4e778c2c95 Resmi bergabung
+9d0f427a6c Pembacaan partitur band
+44308d91d1 Semangat band
+5ebdddb57d Tingkat provinsi · Perak
+4559eee5a0 Tingkat provinsi · Perunggu
+7fa7fafbf4 Tingkat provinsi · Emas
+35cfdff5a1 Konser perpisahan
+92eafcb8f9 Kelas tiga yang sudah pamit
+07c7ababe9 SMA Tsukimidai
+17e207b861 SMA Shirasagi Gakuen
+ef7fe62544 klarinet dan suara rendah
+46ef0f193d Band baru dengan {0} siswa kelas satu dan dua pun dimulai.
+7c71989554 klarinet dan saksofon

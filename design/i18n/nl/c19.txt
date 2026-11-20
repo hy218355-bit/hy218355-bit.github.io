@@ -1,0 +1,120 @@
+5e495995ae Holst · Jupiter uit The Planets · middenthema
+739877fd79 G. Holst · 1916
+2a35b9a8a6 Es majeur
+f8a5b26adb De brede middenmelodie van Jupiter, later bewerkt tot hymne. Eerst zingen de hoorns haar zacht in een laag register. De tweede keer gaat ze ruim een octaaf hoger en klinkt de hele band. Gedragen adem, volle klank en zuivere samenklank zijn essentieel.
+b5abbfea5c Eerste keer · zachte hoorns
+4fa665bdd0 Einde van de eerste keer · een octaaf hoger
+8fd7b8193e Hoog register
+90513807d3 Tweede keer · vol en krachtig
+2382c29af3 De muziek haastte en verloor het brede, ruime karakter van de melodie.
+7acbcd40ea In het langzame tempo raakte de adem op en brak de lange melodie in stukken.
+6aeb8a22fe Zonder adem te halen aan het eind van de frases haastte het zingen vooruit.
+398f9467be Bloemenwals
+ec3cefa353 Tsjaikovski · Bloemenwals uit De Notenkraker
+7d3733a7d2 P. Tsjaikovski · 1892
+82d71f2cd0 De wals van de bloemen uit De Notenkraker. Na een korte inleiding van het melodisch slagwerk zingen vier hoorns een zachte melodie, beantwoord door klarinetten. Houtblazers en saxofoons dragen het bredere thema later. Houd de begeleiding in drieën licht en gelijk, en verbind de melodie soepel.
+bea5bd8365 Expressie · balans · ritme
+ed565d21c2 Inleiding en walsthema · hoorns en klarinetten
+21951aebc2 Walsthema
+4e2fdf12b4 Brede melodie in het tweede deel · eerste keer
+9dfd5ddf94 Melodie tweede deel
+1b187e9d02 Brede melodie · herhaling en slot
+36da466e61 Herhaling
+0a71e32a0d In dit tempo rolde de begeleiding in drieën vooruit en raakte de dans onrustig.
+ff1b8327f0 Het langzame tempo werd niet gedragen; de melodie klonk zwaar.
+f33e6c903d De inleiding en het slot vragen iets meer ruimte.
+ee102d0126 De begeleiding kon de grote tempowisselingen niet volgen en raakte los van de melodie.
+de6ed93f49 See, the Conqu'ring Hero Comes
+8cd6b05343 Händel · See, the Conqu'ring Hero Comes uit Judas Maccabaeus
+e1e2c9c068 G. F. Händel · 1747
+71041b049f Händels feestelijke koor. De melodie klinkt drie keer: zacht in een kleine groep klarinetten en saxofoons, dan met fluit en hobo, en tot slot met de hele band, hoorns en pauken. De kleine groep vraagt mooie intonatie en klank; in de volle band moet de melodie helder blijven.
+b423cbe85f Intonatie · klank · balans
+ae3ab3ac3f Koor van de jongens · kleine groep
+ffce1cbab8 Koor van de jongens
+37c7106359 Koor van de meisjes · met fluiten
+9a807a6644 Koor van de meisjes
+fd9310b149 Volledig koor
+2afcb736a6 De achtsten struikelden in het snelle tempo en verloren hun feestelijke karakter.
+46226d606a Het langzame tempo werd niet gedragen; de melodie sleepte.
+15fd02abe1 Te veel tempoverandering verstoorde de rustige pas.
+1f07a4fd02 Het slotkoor groeide te weinig, waardoor de geleidelijke opbouw van het stuk niet overkwam.
+e30b245042 Zwanenmeer · Scène
+c9535766d9 Tsjaikovski · Scène uit Het zwanenmeer
+809a6cc443 P. Tsjaikovski · 1876
+827049012a Muziek voor de zwanen die 's nachts op het meer verschijnen. Boven harpachtig melodisch slagwerk en zachte herhaalde klarinetnoten zingt de hobo het droevige zwanenthema. De muziek groeit tot de hoorns het thema door de hele band dragen; daarna herhalen de lage stemmen zacht het begin terwijl het wegsterft. Vorm de zachte klank zorgvuldig en houd de hoornmelodie hoorbaar op het hoogtepunt.
+dfe59322b2 Klank · expressie · balans
+9e109fe426 Hobothema
+30a7d24b35 Geleidelijke opbouw
+f65a614280 Opbouw
+c473624595 Hoorns, hele band en slot
+9df2ce7c42 De Scène was te snel om het zwanenthema rustig te laten zingen.
+6bc810e44b Het langzame tempo werd niet gedragen; het lied van de hobo haperde.
+ce9865e6ef Mechanische frasering liet het verdriet van het zwanenthema niet doorkomen.
+5205d3fca9 Ouverture Wilhelm Tell
+08803dfe0b Rossini · Mars van de Zwitserse soldaten uit de ouverture Wilhelm Tell
+0849bd9317 G. Rossini · 1829
+cf5332c46d E majeur
+c693fa9e06 Een snel, galopperend stuk. Fanfares van trompetten en hoorns leiden naar een zacht, druk thema. De hele band bouwt op naar een onstuimige eindsprint. Houd de snelle noten en inzetten tot het eind gelijk.
+6fe65aafa4 Ritme · balans · expressie
+8ee9109273 Fanfare en thema
+07c5a0693c Hele band krachtig · thema in mineur
+77d716a906 Hele band
+5e0d2a52a6 Slot · de eindsprint
+5340aa5b4d Vingers en tongen konden het niet bijhouden; de snelle herhaalde figuren vervaagden.
+ad933d8a54 De pas voelde zwaar. Het stuk vraagt meer galopperende energie.
+62863d4245 Te veel beweging in het begeleidingstempo bracht de band uit de pas.
+88396ddd27 De lente uit De vier jaargetijden
+5fb302e0b0 Vivaldi · De lente uit De vier jaargetijden · eerste deel
+730a242be3 A. Vivaldi · 1725
+cc0d45c723 Het beroemde vioolconcert viert de lente met een helder thema en vogelgezang. Krachtige frases keren meteen terug als zachte echo's. In het midden worden fluit, hobo en klarinet drie vogels die elkaar antwoorden met trillers en snelle figuren. Laat de lichte, korte noten samenvallen en elke vogel vrij zingen.
+9ae0e4df67 Ritme · klank · expressie
+922e060f32 Thema · krachtig, dan een zachte echo
+8e87512bf1 Vogelgezang · drie stemmen die antwoorden
+ce2fcd616f Vogelgezang
+42ee05a9c6 Thema · slot
+a1c0069773 De snelle noten konden het niet bijhouden. Haast overschaduwde de lichtheid van de lente.
+d7c5ff828b Het langzame tempo dempte de heldere veerkracht van de muziek.
+4b9cad3c8c Grote tempowisselingen onderbraken de stroom van de tel.
+5709e383fd Jaar {0} · {1}
+187b33fef6 Bekijk de oefeningen van {0} deze week
+31eecb3ddc Taal
+cc689a97f2 Instellingen · taal, geluid en effecten
+554d30a47c Audio exporteren… 0%
+1d787a3a13 Audio exporteren… {0}%
+6cf04e6970 Opslaan voorbereiden…
+c019c70790 Export klaar
+1812714861 Kon niet opslaan
+d9ae327ef4 Kon niet opslaan.
+ddee62b4a0 Opgenomen in {0}
+a8deb5e846 {0}
+7af0a0e765 {0}
+c5573c0adb {0}e jaar
+807e364d7a {0} tekens
+90e0527bfe {0} plaatsen
+0744e5ba69 Hoor de vooruitgang
+9aeb47e04c April → nu
+9c23e544d1 Eerste repetitie met nieuwe leden
+76650eba66 Een jaar geleden
+b8dde05d9f Oefeningen bekijken
+daf84f7c7d Eerste deel
+fc93ea8e0c Bandconcours
+daab28265e Lid sinds {1}/{0}
+eda9d74740 Uithoudingsvermogen van de band
+2980c50384 Samenhang
+106f510e71 Cancan
+4d7f4de475 speler {0}
+ea6faabf56 Droom
+9bce8cb3c6 Triomfmars
+4e778c2c95 Officieel lid
+9d0f427a6c Notenlezen van de band
+44308d91d1 Motivatie van de band
+5ebdddb57d Provinciaal · zilver
+4559eee5a0 Provinciaal · brons
+7fa7fafbf4 Provinciaal · goud
+35cfdff5a1 Afscheidsconcert
+92eafcb8f9 Vertrokken derdejaars
+07c7ababe9 Tsukimidai-school
+17e207b861 Shirasagi Gakuen-school
+ef7fe62544 klarinet en lage stemmen
+46ef0f193d Er is een nieuwe band van {0} eerste- en tweedejaars.
+7c71989554 klarinet en saxofoon
