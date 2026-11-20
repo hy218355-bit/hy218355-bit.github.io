@@ -33,3 +33,9 @@ App Storeへの差し替えと再提出の最終結果は`store-update.json`へ�
 ## 登録と再提出の結果
 
 11月3日19:52（日本時間）、全20枚の登録とApple側の処理完了後に1.0 (2)を再提出した。「1 Item Submitted」と「Waiting for Review」を確認。提出IDは`74aecbfc-068f-46bc-8b84-f5c489dca802`。承認後の手動公開を保ち、一般公開はまだ行っていない。`store-waiting-review.png`と`store-update.json`を参照。
+
+## 各言語の掲載画像（2026年11月20日）
+
+オーナーの「各国語作って」で、英語版の実画面に各言語の見出し・説明を添えた画像を14言語（フランス語・ドイツ語・スペイン語（スペインとメキシコ）・ポルトガル語（ブラジル）・イタリア語・オランダ語・ロシア語・トルコ語・インドネシア語・ベトナム語・韓国語・中国語の簡体と繁体・タイ語）で作った。ゲーム内は日本語と英語だけなので、画面は英語版を使う。配置・色・寸法は`build.py`と同じ。文字はタイ語の結合文字や中国語の字形のため`l10n/text_png.swift`（CoreText）で組み、見出しの2行は同じ大きさにそろえる。
+
+再生成：`swiftc -O -o <場所>/text_png design/store-features/l10n/text_png.swift` のあと `python3 design/store-features/l10n/build_l10n.py <出力先> <場所>/text_png`。150枚で約100MBあるので、出力はリポジトリに入れない。見本は`l10n/overview-iphone.jpg`・`l10n/overview-ipad.jpg`。英語の各地域（イギリス・オーストラリア・カナダ）には英語の画像を使う。
