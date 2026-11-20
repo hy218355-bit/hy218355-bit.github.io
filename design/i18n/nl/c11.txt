@@ -1,0 +1,120 @@
+c9344dc2ac De volgende dag konden {0} en de anderen over weinig anders praten dan de klank die ze gehoord hadden.
+0d0fd2531a 
+648586e3d2 Vertelde {0} wat er gevoeld werd, en ze kregen verkering.
+74435571ee {0} vertelde wat er gevoeld werd, en ze kregen verkering.
+ea8c995b21 {0} verklaarde de liefde aan {1}. Ze hebben nu verkering.
+13c2030c21 Verklaarde de liefde aan {0}. Het antwoord was een zacht nee.
+a0beccf01c {0} verklaarde de liefde aan {1}, maar kreeg een nee.
+3cbc48ed4b Maakte het uit met {0}.
+ad6cdc2465 Het lijkt erop dat {0} en {1} uit elkaar zijn.
+44f1983954 Ging met {0} naar het zomerfeest, allebei in yukata.
+5a33493532 Je zag {0} en {1} in yukata op het zomerfeest.
+309caca829 Na de diploma-uitreiking hield {0} {1} even staande.
+ed284a24ca {0} ({1}) zei zachtjes: “Ik denk dat ik gevoelens heb voor {2}{3}… In de repetitie blijf ik steeds kijken.”
+4d436e5102 Probeer dat gevoel in de muziek te leggen
+9797c822ae Werd verliefd en probeerde dat gevoel in de melodie te spelen.
+6d964c76e3 {0} bloosde en knikte. De melodie klonk die dag iets zachter.
+06bb9d265e Focus voorlopig op het oefenen
+64d8d68f4c “Je hebt vast gelijk…” {0} glimlachte en zette de metronoom aan.
+3e35b9feb6 Blijf dichtbij als goede vriend
+a1cc2e9b5b {0} leek opgelucht en ging met de rest van de sectie naar huis.
+ebc53bb1ef Derdejaars {0} ({1}) kwam praten over de toekomst. “Ik zei thuis dat ik muziek wil studeren, maar ze zijn ertegen…”
+e8b200485a Laat het eerst zien met je spel
+456d9d39fd Onzeker over de toekomst, kreeg te horen het met de eigen klank te laten zien.
+196d10ee47 Sindsdien was {0} elke ochtend als eerste in het muzieklokaal.
+8cd2003e37 Samen met de familie praten
+d5170cf6d6 De begeleider sprak met de familie over de toekomst.
+18500e24be Jullie praatten met z'n drieën. Er is nog niets besloten, maar de familie komt naar het jaarconcert.
+1cefeab541 Hecht waarde aan zowel muziek als studie
+e64058ac44 {0} leert woordjes in de ochtendtrein en speelt na schooltijd.
+2974be6cd9 {0} ({1}) zei zachtjes: “Eigenlijk wilde ik {2} spelen.”
+49b7a75bc5 Ontdek samen het mooie van het huidige instrument
+cdb9430dae Wilde eigenlijk {0} spelen, maar ontdekte wat er mooi is aan het eigen instrument.
+5c38554770 Jullie zochten het instrument in de originele opname. “Was dat geluid {0}?” klonk het met grote ogen.
+21f92c768d Laat het in een pauze proberen
+0d279ff9aa {0} probeerde in de lunchpauze {1} en ging daarna tevreden terug naar het eigen instrument.
+a83afcdb11 Eerstejaars {0} ({1}) kwam stiekem om advies. “{2} is een beetje eng. Ik durf niets te vragen als ik iets niet snap.”
+8ddd5ff395 Praat met de ouderejaars over lesgeven
+81724f245d Sprak met de begeleider over hoe jongeren te steunen.
+5ac9c00834 “Zo kwam ik over?” zei {0} verbaasd. Vanaf de volgende dag werd er zelf eerst toenadering gezocht.
+0b6fa8cc52 Moedig aan om dapper te vragen
+606edd2837 Vond de moed om een ouderejaars die eng leek iets te vragen.
+47a6661401 Toen de vraag eindelijk kwam, legde de ouderejaars het geduldig uit. “Helemaal niet eng,” klonk het met een glimlach.
+9f253bae91 {0} ({1}) vroeg: “Ik weet niet hoe ik de jongeren les moet geven.”
+dfa8eb1c47 Denk aan wat jou hielp bij het leren
+b1a8e56c27 Worstelde met lesgeven en dacht terug aan wat als beginner hielp.
+4b0e773621 {0} dacht even na. “Ik begin met naast ze te spelen.”
+417136cc94 Begin met een mooie klank voordoen
+a4d4140f62 {0} begon met lange tonen naast de jongerejaars. De klank van de sectie kwam dichter bij die van {1}.
+886cdb6f7f {0} ({1}) liet je een telefoon zien. “Ik plaatste een oefenvideo en een onbekende schreef dat ik een mooie klank heb!”
+aabd2bba7d Laat meer mensen je horen
+35b20894ec {0} dacht blij na over wat er hierna gespeeld wordt. Voor anderen spelen wordt leuk.
+d3f5d3d1fe Gebruik opnamen om jezelf terug te horen
+a10af95c1d Door terug te luisteren begon het zelf intonatieproblemen op te merken.
+ccff122d2f {0} ({1}) zei: “Ik ben helemaal into jazz. Ik swing het eigen keuze-stuk zonder het te willen.”
+ad4f26516d Houd dat ritmegevoel vast
+be9a0c2b5c {0} luisterde in pauzes aandachtig naar jazz. In de repetitie kreeg het ritme meer leven.
+7b3bc43ecc Leer het ook strak te spelen
+9ce17efb3b “Het zou gaaf zijn om allebei te kunnen, toch?” zei {0} en zette de metronoom aan.
+c5904b1ce5 {0} ({1}) vroeg: “Bij lange tonen houd ik mijn adem niet vol.”
+1a8eea1486 Probeer elke ochtend een stukje te rennen
+bf45ab067e Worstelde met de adem en begon elke ochtend te rennen.
+b4fe6c1cbe {0} rent nu twee rondjes over het veld voor het muzieklokaal.
+6840664f69 Samen ademhaling oefenen
+2579f1116e Liggend met een schoolboek op de buik oefenden ze het inademen. “Mijn buik beweegt!” werd er gelachen.
+b2d5e42d4d {0} ({1}) zei: “Als mijn klank luid is, voelt het alsof ik iedereen stoor.”
+c8a2fc5b3d Zeg dat je die klank wilt horen
+e6d999bf42 Kreeg te horen: “Ik wil jouw klank horen.”
+88667c90b2 In de volgende repetitie kwam de klank van {0} voor het eerst duidelijk door.
+6fa49c41d6 Om de beurt alleen spelen in de sectie
+c4aeeba39b Iedereen speelde om de beurt alleen, met applaus na elke speler.
+62cfcb2c52 {0} ({1}) zag er slaperig uit. “Ik game 's nachts steeds… Het ochtendoefenen valt zwaar.”
+05b95366dd Gamen alleen in het weekend
+9eed42f576 “Ik zal het proberen…” zei {0} en zette een timer op de telefoon.
+f02bb5104c Misschien helpen ritmegames bij het spelen
+bfbfa2f11d “Echt?” De ogen lichtten op. De volgende dag waren de afslagen veel vaster.
+a17f2d9d6b {0} ({1}) vroeg: “Ik wil een bijbaantje. Mag ik één keer per week het oefenen missen?”
+35a7eac8a6 Eén keer per week is goed
+ca09ac4966 {0} leek opgelucht en oefent op de andere dagen extra geconcentreerd.
+a3a9434d7b Vraag tot het concours op de band te focussen
+ea76138fcf {0} leek wat teleurgesteld. “Ik begin na het concours.”
+be925f2b4b {0} ({1}) kwam bleek binnen. “Mijn toetsen gingen slecht. Mijn ouders zeggen dat ik moet stoppen met de band…”
+69c7f7cfcd Organiseer een studiesessie met de band
+53c32990d8 Na slechte toetsresultaten organiseerde de band een studiesessie.
+f4f0e3b87e Na de repetitie hielpen leden die goed zijn in een vak de anderen. Bij de volgende toets ging iedereen een beetje vooruit.
+93535cd7b9 Praat als begeleider met de familie
+f74036260a Je belde en legde uit hoe hard {0} elke dag werkt. Lid blijven mag.
+3e5ebaec88 We zijn uit elkaar
+fa443c0a0f Ik kreeg een nee
+276dc711b4 {0} ({1}) ziet er somber uit. Op de vraag wat er is, een zwakke glimlach: “{2}…”
+16992f756f Misschien kun je nu een bitterzoete melodie spelen
+dbdff31bed Speelde in de week van het liefdesverdriet de melodie met dat gevoel.
+618d5a5efc {0} huilde even en speelde daarna steeds opnieuw de langzame passage. De klank kreeg diepte.
+b425d5d23a Ga karaoken met je vrienden
+6dd5832c5d Ging met de sectie uit en zong uit volle borst. De volgende dag stond er een opgeluchte blik.
+0628ce6ce6 {0} ({1}) kwam vuurrood naar je toe. “Ik wil {2} vertellen wat ik voel… Wat vindt u?”
+643a1352f5 Trek je stoute schoenen aan
+99e7849a25 De volgende dag droegen {0} en {1} naast elkaar de instrumenten, allebei een beetje verlegen.
+583c17047c “Ik kreeg een nee,” zei {0} met een glimlach. Maar in de repetitie werd gewoon gespeeld zoals altijd.
+e152d9f4df Probeer een brief te schrijven
+cd9ed74535 Het antwoord op de brief was: “Ik ook.” {0} krabbelde de hele dag in de partij.
+33c01d63ee Het antwoord was: “Sorry, maar ik ben blij dat je het zei.” {0} stopte de kladversie stilletjes in de muziekmap.
+86e1156d13 Wacht tot na het concours
+e471fc6190 “Oké… Tot dan focus ik op het oefenen,” zei {0}.
+403ee19952 Tijdens de repetitie wisselden {0} en {1} blikken. De hele band weet al dat ze verkering hebben.
+af22b258b8 Kijk er liefdevol naar
+e0205d9bd7 Hun spel klonk blij, en de sfeer werd wat zachter.
+4f22a1bb1c Tijdens het oefenen: focus op de muziek
+a42d3219f5 “Ja,” antwoordden ze samen. Daarna waren ze tijdens het oefenen alerter.
+60d39a2093 Stel een duet voor
+b320a48bf3 Oefende een duet samen met {0}.
+1449936197 Na schooltijd begonnen de twee in een hoek van het muzieklokaal een duet in te studeren. Hun adem liep perfect gelijk.
+40df6f4705 Het lijkt erop dat {0} en {1} ruzie hebben. Ze kijken elkaar niet aan en de anderen lopen op hun tenen.
+977490e0c3 Luister apart naar allebei
+d52d74ecc8 Je luisterde rustig, maar ze kozen elk een eigen weg. In de repetitie speelden ze toch netjes.
+fa78044019 Na het gesprek lijken ze het bijgelegd te hebben. De volgende dag liepen ze samen naar huis.
+76a5e9bce4 Vraag het buiten de band te houden
+9c12754e22 In de band speelden ze weer gewoon, maar ze lijken uit elkaar te zijn.
+46484874bd Tijdens het oefenen deden ze gewoon en op weg naar huis legden ze het blijkbaar bij.
+d9aa9e825f Laat de tijd het oplossen
+907ce79d23 Na een gespannen periode gingen ze uit elkaar.

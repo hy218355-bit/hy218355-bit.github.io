@@ -1,0 +1,120 @@
+c9344dc2ac Keesokan harinya, {0} dan yang lain hampir tak membicarakan hal lain selain suara yang mereka dengar.
+0d0fd2531a 
+648586e3d2 Menyatakan perasaan kepada {0}, dan mereka mulai berpacaran.
+74435571ee {0} menyatakan perasaannya, dan mereka mulai berpacaran.
+ea8c995b21 {0} menyatakan perasaan kepada {1}. Kini keduanya berpacaran.
+13c2030c21 Menyatakan perasaan kepada {0}. Jawabannya penolakan yang lembut.
+a0beccf01c {0} menyatakan perasaan kepada {1}, tapi ditolak.
+3cbc48ed4b Putus dengan {0}.
+ad6cdc2465 Sepertinya {0} dan {1} sudah putus.
+44f1983954 Pergi ke festival musim panas bersama {0}, keduanya memakai yukata.
+5a33493532 Kamu melihat {0} dan {1} memakai yukata di festival musim panas.
+309caca829 Setelah wisuda, {0} memanggil {1}.
+ed284a24ca {0} ({1}) berbicara pelan. “Sepertinya aku suka sama {2}{3}… Waktu latihan bersama, mataku terus mengikutinya.”
+4d436e5102 Coba tuangkan perasaan itu ke musik
+9797c822ae Jatuh hati pada seseorang dan mencoba memainkan perasaan itu lewat melodi.
+6d964c76e3 {0} tersipu dan mengangguk. Hari itu melodinya terdengar sedikit lebih lembut.
+06bb9d265e Untuk sekarang fokus latihan dulu
+64d8d68f4c “Mungkin Bapak/Ibu benar…” {0} tersenyum dan menyalakan metronom.
+3e35b9feb6 Tetap dekat sebagai teman baik
+a1cc2e9b5b {0} tampak lega dan pulang bersama anggota seksi lainnya.
+ebc53bb1ef {0} ({1}) dari kelas 3 datang membicarakan masa depan. “Aku bilang ke keluarga ingin kuliah musik, tapi mereka tidak setuju…”
+e8b200485a Tunjukkan dulu lewat permainanmu
+456d9d39fd Saat ragu akan masa depan, diminta menunjukkan kemampuannya lewat suara.
+196d10ee47 Sejak itu {0} selalu jadi yang pertama tiba di ruang musik setiap pagi.
+8cd2003e37 Bicara bersama keluarganya
+d5170cf6d6 Pembina berbicara dengan keluarganya tentang masa depan.
+18500e24be Kalian bertiga berbicara. Belum ada keputusan, tapi keluarganya bersedia datang ke konser tahunan.
+1cefeab541 Hargai musik dan belajar sekaligus
+e64058ac44 {0} menghafal kosakata di kereta pagi dan bermain sepulang sekolah.
+2974be6cd9 {0} ({1}) berkata pelan, “Sebenarnya aku ingin memainkan {2}.”
+49b7a75bc5 Temukan sisi baik instrumennya sekarang bersama-sama
+cdb9430dae Dulu ingin memainkan {0}, tapi menemukan hal yang disukai dari instrumennya sekarang.
+5c38554770 Kalian mencari suara instrumennya di rekaman asli. “Suara itu {0}?” katanya dengan mata membulat.
+21f92c768d Biarkan mencobanya saat istirahat
+0d279ff9aa {0} mencoba {1} saat makan siang, lalu kembali ke instrumennya sendiri dengan puas.
+a83afcdb11 {0} ({1}) dari kelas 1 diam-diam datang minta saran. “{2} agak menakutkan. Aku tidak berani bertanya kalau tidak paham.”
+8ddd5ff395 Bicarakan cara mengajar dengan kakak kelas
+81724f245d Berbicara dengan pembina soal cara mendukung adik kelas.
+5ac9c00834 “Aku terlihat begitu?” kata {0} terkejut. Sejak keesokan harinya, ia mulai menyapa lebih dulu.
+0b6fa8cc52 Semangati untuk berani bertanya
+606edd2837 Memberanikan diri bertanya kepada kakak kelas yang dikira menakutkan.
+47a6661401 Saat akhirnya bertanya, kakak kelasnya menjelaskan dengan sabar. “Ternyata sama sekali tidak menakutkan,” katanya sambil tersenyum.
+9f253bae91 {0} ({1}) bertanya, “Aku tidak tahu cara mengajari adik kelas.”
+dfa8eb1c47 Ingat apa yang membantumu saat belajar
+b1a8e56c27 Kesulitan mengajar, lalu mengingat apa yang membantunya saat pemula.
+4b0e773621 {0} berpikir sejenak. “Aku akan mulai dengan bermain di sebelah mereka.”
+417136cc94 Mulailah dengan memberi contoh suara yang bagus
+a4d4140f62 {0} mulai memainkan nada panjang di samping adik kelas. Warna suara seksi makin mendekati milik {1}.
+886cdb6f7f {0} ({1}) menunjukkan ponselnya. “Aku unggah video latihan, dan orang yang tak kukenal bilang suaraku indah!”
+aabd2bba7d Perdengarkan ke lebih banyak orang
+35b20894ec {0} dengan senang memikirkan mau memainkan apa berikutnya. Bermain untuk orang lain mulai terasa menyenangkan.
+d3f5d3d1fe Dengarkan ulang suaramu lewat rekaman
+a10af95c1d Dengan mendengarkan ulang, ia mulai menyadari sendiri masalah nadanya.
+ccff122d2f {0} ({1}) berkata, “Akhir-akhir ini aku keranjingan jazz. Tanpa sadar lagu pilihan kumainkan swing.”
+ad4f26516d Pertahankan rasa ritme itu
+be9a0c2b5c {0} mendengarkan jazz dengan saksama saat istirahat. Permainannya di latihan bersama jadi lebih hidup.
+7b3bc43ecc Belajar memainkannya lurus juga
+9ce17efb3b “Keren kalau bisa dua-duanya, kan?” kata {0} sambil menyalakan metronom.
+c5904b1ce5 {0} ({1}) bertanya, “Napasku tidak cukup untuk nada panjang.”
+1a8eea1486 Coba lari sedikit tiap pagi
+bf45ab067e Kesulitan napas, lalu memutuskan mulai lari tiap pagi.
+b4fe6c1cbe {0} mulai lari dua putaran lapangan sebelum ke ruang musik.
+6840664f69 Latihan pernapasan bersama
+2579f1116e Berbaring dengan buku pelajaran di perut, mereka berlatih menarik napas. “Perutku bergerak!” katanya sambil tertawa.
+b2d5e42d4d {0} ({1}) berkata, “Kalau suaraku keras, rasanya aku mengganggu semua orang.”
+c8a2fc5b3d Katakan kamu ingin mendengar suaranya
+e6d999bf42 Diberi tahu, “Aku ingin mendengar suaramu.”
+88667c90b2 Di latihan bersama berikutnya, suara {0} untuk pertama kalinya terdengar jelas.
+6fa49c41d6 Bermain sendiri bergiliran di seksi
+c4aeeba39b Semua bermain sendiri bergiliran, dan tiap selesai disambut tepuk tangan.
+62cfcb2c52 {0} ({1}) tampak mengantuk. “Aku terus main game tiap malam… Latihan pagi berat.”
+05b95366dd Main game di akhir pekan saja
+9eed42f576 “Akan kucoba…” kata {0} sambil memasang pengatur waktu di ponsel.
+f02bb5104c Mungkin game ritme bisa membantu permainanmu
+bfbfa2f11d “Sungguh?” Matanya berbinar. Besoknya ketukan offbeat-nya jauh lebih mantap.
+a17f2d9d6b {0} ({1}) bertanya, “Aku ingin kerja paruh waktu. Bolehkah aku absen latihan seminggu sekali?”
+35a7eac8a6 Seminggu sekali tidak apa-apa
+ca09ac4966 {0} tampak lega. Di hari lain ia berlatih lebih sungguh-sungguh.
+a3a9434d7b Minta fokus ke band sampai kompetisi
+ea76138fcf {0} tampak sedikit kecewa. “Aku mulai setelah kompetisi saja.”
+be925f2b4b {0} ({1}) datang dengan wajah pucat. “Nilai ujianku jelek. Orang tuaku menyuruhku keluar dari band…”
+69c7f7cfcd Adakan belajar bersama dengan band
+53c32990d8 Saat nilai ujian jelek, band mengadakan belajar bersama.
+f4f0e3b87e Setelah latihan, anggota yang pandai di tiap pelajaran membantu yang lain. Nilai ujian berikutnya semua naik sedikit.
+93535cd7b9 Bicara dengan keluarganya sebagai pembina
+f74036260a Kamu menelepon dan menjelaskan betapa gigih {0} setiap hari. Ia boleh tetap di band.
+3e5ebaec88 Kami sudah putus
+fa443c0a0f Aku ditolak
+276dc711b4 {0} ({1}) tampak murung. Saat ditanya, ia tersenyum tipis: “{2}…”
+16992f756f Mungkin kini kamu bisa memainkan melodi yang getir
+dbdff31bed Di minggu patah hati, memainkan melodi dengan perasaan itu.
+618d5a5efc {0} menangis sedikit, lalu memainkan bagian lambat berulang kali. Suaranya jadi lebih dalam.
+b425d5d23a Pergi karaoke bersama teman-teman
+6dd5832c5d Ia pergi bersama seksi dan bernyanyi sekeras-kerasnya. Keesokan harinya wajahnya cerah.
+0628ce6ce6 {0} ({1}) datang dengan wajah merah padam. “Aku mau menyatakan perasaan ke {2}… Bagaimana menurut Bapak/Ibu?”
+643a1352f5 Beranikan diri dan katakan
+99e7849a25 Keesokan harinya {0} dan {1} membawa instrumen berdampingan, keduanya agak malu-malu.
+583c17047c “Aku ditolak,” kata {0} sambil tersenyum. Tapi di latihan bersama ia bermain seperti biasa.
+e152d9f4df Coba tulis surat
+cd9ed74535 Balasan suratnya: “Aku juga.” {0} seharian mencorat-coret partiturnya.
+33c01d63ee Balasannya: “Maaf, tapi aku senang kamu bilang.” {0} diam-diam menyimpan draf suratnya di map partitur.
+86e1156d13 Tunggu sampai kompetisi selesai
+e471fc6190 “Baiklah… Sampai saat itu aku fokus latihan,” kata {0}.
+403ee19952 Saat latihan bersama, {0} dan {1} saling bertukar pandang. Seluruh band sudah tahu mereka berpacaran.
+af22b258b8 Awasi dengan hangat
+e0205d9bd7 Permainan mereka terdengar gembira, dan suasana sedikit melunak.
+4f22a1bb1c Saat latihan, fokus ke musik
+a42d3219f5 “Ya,” jawab mereka bersamaan. Setelah itu mereka lebih fokus saat latihan.
+60d39a2093 Sarankan mereka bermain duet
+b320a48bf3 Berlatih duet berdua dengan {0}.
+1449936197 Sepulang sekolah, keduanya mulai berlatih duet di sudut ruang musik. Napas mereka benar-benar seirama.
+40df6f4705 Sepertinya {0} dan {1} bertengkar. Mereka tak saling menatap, dan yang lain jadi serba canggung.
+977490e0c3 Dengarkan keduanya terpisah
+d52d74ecc8 Kamu mendengarkan dengan tenang, tapi mereka memilih jalan masing-masing. Di latihan bersama mereka tetap bermain dengan baik.
+fa78044019 Setelah bicara, tampaknya mereka berbaikan. Besoknya mereka pulang bersama.
+76a5e9bce4 Minta jangan dibawa ke band
+9c12754e22 Di band mereka bermain seperti biasa, tapi tampaknya sudah putus.
+46484874bd Saat latihan mereka bersikap biasa, dan tampaknya berbaikan di jalan pulang.
+d9aa9e825f Biarkan waktu yang menyelesaikan
+907ce79d23 Setelah masa yang tegang, mereka putus.

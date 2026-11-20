@@ -1,0 +1,120 @@
+c9344dc2ac Ertesi gün {0} ve diğerleri duydukları sesten başka pek bir şey konuşmadı.
+0d0fd2531a 
+648586e3d2 {0} adlı kişiye duygularını açtı ve çıkmaya başladılar.
+74435571ee {0} duygularını açtı ve çıkmaya başladılar.
+ea8c995b21 {0}, {1} adlı kişiye duygularını açtı. Artık birlikteler.
+13c2030c21 {0} adlı kişiye duygularını açtı. Cevap nazik bir hayırdı.
+a0beccf01c {0}, {1} adlı kişiye duygularını açtı ama hayır cevabı aldı.
+3cbc48ed4b Ayrıldı: {0}.
+ad6cdc2465 Görünüşe göre {0} ve {1} ayrılmış.
+44f1983954 Yaz şenliğine {0} ile, ikisi de yukata giyerek gitti.
+5a33493532 Yaz şenliğinde {0} ve {1} yukatalı gördün.
+309caca829 Mezuniyetten sonra {0}, {1} adlı kişiyi durdurdu.
+ed284a24ca {0} ({1}) alçak sesle konuştu. “Sanırım {2}{3} adlı kişiye karşı bir şeyler hissediyorum… Provada gözüm hep ona kayıyor.”
+4d436e5102 O duyguyu müziğe katmayı dene
+9797c822ae Birine âşık oldu ve o duyguyu melodide çalmayı denedi.
+6d964c76e3 {0} kızarıp başını salladı. O gün melodisi biraz daha yumuşaktı.
+06bb9d265e Şimdilik çalışmaya odaklan
+64d8d68f4c “Sanırım haklısınız…” {0} gülümseyip metronomu açtı.
+3e35b9feb6 İyi bir arkadaş olarak yakın dur
+a1cc2e9b5b {0} rahatlamış göründü ve bölümün geri kalanıyla eve gitti.
+ebc53bb1ef Son sınıf {0} ({1}) gelecek hakkında konuşmaya geldi. “Ailemle müzik okumak istediğimi söyledim ama karşı çıkıyorlar…”
+e8b200485a Önce onlara çalışınla göster
+456d9d39fd Gelecekten emin değilken, ne yapabildiğini sesiyle göstermesi söylendi.
+196d10ee47 O günden beri {0} her sabah müzik odasına ilk gelen oldu.
+8cd2003e37 Aileyle birlikte konuşun
+d5170cf6d6 Danışman gelecek hakkında aileyle konuştu.
+18500e24be Üçünüz konuştunuz. Henüz bir şey kararlaştırılmadı ama aile yıllık konsere gelmeyi kabul etti.
+1cefeab541 Hem müziğe hem derslere değer ver
+e64058ac44 {0} sabah treninde kelime çalışıyor, okuldan sonra da çalıyor.
+2974be6cd9 {0} ({1}) sessizce söyledi: “Aslında {2} çalmak istiyordum.”
+49b7a75bc5 Şimdiki enstrümanın güzel yanını birlikte bulun
+cdb9430dae {0} çalmak istiyordu ama kendi enstrümanında sevdiği şeyleri keşfetti.
+5c38554770 Orijinal kayıtta onun enstrümanını aradınız. “O ses {0} muydu?” dedi gözleri büyüyerek.
+21f92c768d Bir arada denesin
+0d279ff9aa {0} öğle arasında {1} denedi, sonra memnun bir şekilde kendi enstrümanına döndü.
+a83afcdb11 Birinci sınıf {0} ({1}) gizlice danışmaya geldi. “{2} biraz korkutucu. Anlamadığımda soramıyorum.”
+8ddd5ff395 Öğretme konusunu büyükle konuş
+81724f245d Küçüklere nasıl destek olunacağını danışmanla konuştu.
+5ac9c00834 “Öyle mi görünüyordum?” dedi {0} şaşırarak. Ertesi günden itibaren ilk adımı atmaya başladı.
+0b6fa8cc52 Cesaretle sormasını teşvik et
+606edd2837 Korkutucu sandığı büyüğüne sormaya cesaret etti.
+47a6661401 Sonunda sorduğunda büyüğü sabırla anlattı. “Hiç de korkutucu değilmiş,” dedi gülümseyerek.
+9f253bae91 {0} ({1}) sordu: “Küçüklere nasıl öğreteceğimi bilmiyorum.”
+dfa8eb1c47 Öğrenirken sana neyin yardım ettiğini hatırla
+b1a8e56c27 Öğretmekte zorlandı, sonra yeni başladığında neyin işe yaradığını düşündü.
+4b0e773621 {0} biraz düşündü. “Onların yanında çalarak başlayacağım.”
+417136cc94 İyi bir ses göstererek başla
+a4d4140f62 {0} küçüğün yanında uzun seslere başladı. Bölümün tonu {1} kişisininkine yaklaştı.
+886cdb6f7f {0} ({1}) sana telefonunu gösterdi. “Çalışma videosu paylaştım, tanımadığım biri sesimin çok güzel olduğunu yazmış!”
+aabd2bba7d Daha çok kişi seni duysun
+35b20894ec {0} sırada ne çalacağını mutlulukla düşündü. Başkaları için çalmak eğlenceli olmaya başladı.
+d3f5d3d1fe Kayıtlarla kendi sesini dinle
+a10af95c1d Geri dinledikçe entonasyon sorunlarını kendi fark etmeye başladı.
+ccff122d2f {0} ({1}) dedi ki: “Son zamanlarda caza kaptırdım. Serbest eseri istemeden swing çalıyorum.”
+ad4f26516d O ritim duygusunu koru
+be9a0c2b5c {0} aralarda dikkatle caz dinledi. Provada ritmi canlandı.
+7b3bc43ecc Düz çalmayı da öğren
+9ce17efb3b “İkisini de yapabilmek havalı olur, değil mi?” dedi {0} ve metronomu açtı.
+c5904b1ce5 {0} ({1}) sordu: “Uzun seslerde nefesim yetmiyor.”
+1a8eea1486 Her sabah biraz koşmayı dene
+bf45ab067e Nefes sorunu yaşayınca her sabah koşmaya karar verdi.
+b4fe6c1cbe {0} müzik odasına gelmeden önce sahada iki tur koşmaya başladı.
+6840664f69 Birlikte nefes çalışın
+2579f1116e Karnına ders kitabı koyup yatarak nefes almayı çalıştılar. “Karnım hareket ediyor!” diye güldü.
+b2d5e42d4d {0} ({1}) dedi ki: “Sesim yüksek olunca herkesi rahatsız ediyormuşum gibi geliyor.”
+c8a2fc5b3d Sesini duymak istediğini söyle
+e6d999bf42 “Senin sesini duymak istiyorum” sözünü duydu.
+88667c90b2 Sonraki provada sesi ilk kez net duyuldu: {0}.
+6fa49c41d6 Bölümde sırayla tek başına çalın
+c4aeeba39b Herkes sırayla tek başına çaldı; her birinin ardından alkışlandı.
+62cfcb2c52 {0} ({1}) uykulu görünüyordu. “Geceleri hep oyun oynuyorum… Sabah çalışması zor geliyor.”
+05b95366dd Oyunu hafta sonuna bırak
+9eed42f576 “Deneyeceğim…” dedi {0} ve telefonuna zamanlayıcı kurdu.
+f02bb5104c Ritim oyunları çalışına yardımcı olabilir
+bfbfa2f11d “Gerçekten mi?” Gözleri parladı. Ertesi gün arka vuruşları çok daha sağlamdı.
+a17f2d9d6b {0} ({1}) sordu: “Yarı zamanlı bir iş istiyorum. Haftada bir çalışmayı kaçırabilir miyim?”
+35a7eac8a6 Haftada bir olur
+ca09ac4966 {0} rahatlamış göründü. Diğer günlerde daha yoğun çalışıyor.
+a3a9434d7b Yarışmaya kadar bandoya odaklanmasını iste
+ea76138fcf {0} biraz hayal kırıklığına uğramış göründü. “Yarışmadan sonra başlarım.”
+be925f2b4b {0} ({1}) bembeyaz geldi. “Sınavlarım kötü geçti. Ailem bandoyu bırakmamı söyledi…”
+69c7f7cfcd Bandoyla ders çalışma oturumu düzenle
+53c32990d8 Sınav sonuçları kötü olunca bando bir ders çalışma oturumu düzenledi.
+f4f0e3b87e Provadan sonra her derste iyi olanlar diğerlerine yardım etti. Sonraki sınavda herkesin notu biraz yükseldi.
+93535cd7b9 Danışman olarak aileyle konuş
+f74036260a Telefon edip {0} adlı üyenin her gün ne kadar çalıştığını anlattın. Bandoda kalabilecek.
+3e5ebaec88 Ayrıldık
+fa443c0a0f Hayır cevabı aldım
+276dc711b4 {0} ({1}) keyifsiz görünüyor. Sorunca hafifçe gülümsedi: “{2}…”
+16992f756f Artık buruk bir melodiyi çalabilirsin belki
+dbdff31bed Kalbinin kırıldığı hafta melodiyi o duyguyla çaldı.
+618d5a5efc {0} biraz ağladı, sonra yavaş pasajı tekrar tekrar çaldı. Ses derinleşti.
+b425d5d23a Arkadaşlarınla karaokeye git
+6dd5832c5d Bölümle çıkıp avazı çıktığı kadar şarkı söyledi. Ertesi gün yüzü ferahlamıştı.
+0628ce6ce6 {0} ({1}) kıpkırmızı bir yüzle geldi. “{2} adlı kişiye duygularımı söylemek istiyorum… Siz ne dersiniz?”
+643a1352f5 Cesaretini topla ve söyle
+99e7849a25 Ertesi gün {0} ve {1} enstrümanları yan yana taşıyordu; ikisi de biraz utangaçtı.
+583c17047c “Hayır cevabı aldım,” dedi {0} gülümseyerek. Ama provada her zamanki gibi çaldı.
+e152d9f4df Bir mektup yazmayı dene
+cd9ed74535 Mektubun cevabı “Ben de” oldu. {0} bütün gün partisine bir şeyler karaladı.
+33c01d63ee Cevap şuydu: “Üzgünüm ama söylediğine sevindim.” {0} mektup taslağını sessizce nota dosyasına koydu.
+86e1156d13 Yarışma bitene kadar bekle
+e471fc6190 “Tamam… O zamana kadar çalışmaya odaklanacağım,” dedi {0}.
+403ee19952 Provada {0} ve {1} bakıştı. Bütün bando birlikte olduklarını zaten biliyor.
+af22b258b8 Şefkatle izle
+e0205d9bd7 Çalışları mutlu duyuluyordu ve ortam biraz yumuşadı.
+4f22a1bb1c Çalışmada odak müzikte olsun
+a42d3219f5 “Tamam,” diye birlikte cevap verdiler. Sonrasında çalışmada daha dikkatliydiler.
+60d39a2093 Düet önermeyi dene
+b320a48bf3 {0} ile baş başa bir düet çalıştı.
+1449936197 Okuldan sonra ikisi müzik odasının bir köşesinde düet provasına başladı. Nefesleri mükemmel uyuyordu.
+40df6f4705 Görünüşe göre {0} ve {1} tartışmış. Birbirlerinin yüzüne bakmıyorlar, diğerleri tedirgin.
+977490e0c3 İkisini ayrı ayrı dinle
+d52d74ecc8 Sakince dinledin ama ayrı yollar seçtiler. Provada yine de düzgün çaldılar.
+fa78044019 Konuştuktan sonra barışmış görünüyorlar. Ertesi gün eve birlikte döndüler.
+76a5e9bce4 Bunu bandoya taşımamalarını iste
+9c12754e22 Bandoda her zamanki gibi çaldılar ama ayrılmış gibiler.
+46484874bd Çalışmada normal davrandılar ve eve dönerken barıştılar gibi.
+d9aa9e825f Zamana bırak
+907ce79d23 Gergin bir dönemden sonra ayrıldılar.

@@ -1,0 +1,120 @@
+c9344dc2ac Il giorno dopo {0} e gli altri non parlavano quasi d'altro che del suono ascoltato.
+0d0fd2531a 
+648586e3d2 Ha dichiarato i suoi sentimenti a {0}, e si sono messi insieme.
+74435571ee {0} ha dichiarato i suoi sentimenti, e si sono messi insieme.
+ea8c995b21 {0} si è dichiarato a {1}. Ora stanno insieme.
+13c2030c21 Si è dichiarato a {0}. La risposta è stata un no gentile.
+a0beccf01c {0} si è dichiarato a {1}, ma ha ricevuto un no.
+3cbc48ed4b Si è lasciato con {0}.
+ad6cdc2465 Pare che {0} e {1} si siano lasciati.
+44f1983954 È andato alla festa estiva con {0}, entrambi in yukata.
+5a33493532 Hai visto {0} e {1} in yukata alla festa estiva.
+309caca829 Dopo il diploma, {0} ha fermato {1}.
+ed284a24ca {0} ({1}) ha parlato sottovoce. «Credo di provare qualcosa per {2}{3}… In prova continuo a cercarlo con gli occhi.»
+4d436e5102 Prova a mettere quel sentimento nella musica
+9797c822ae Si è innamorato e ha provato a suonare quel sentimento nella melodia.
+6d964c76e3 {0} è arrossito e ha annuito. Quel giorno la sua melodia suonava un po' più dolce.
+06bb9d265e Per ora concentrati sullo studio
+64d8d68f4c «Forse hai ragione…» {0} ha sorriso e ha acceso il metronomo.
+3e35b9feb6 Stagli vicino da buon amico
+a1cc2e9b5b {0} è sembrato sollevato ed è tornato a casa con il resto della sezione.
+ebc53bb1ef {0} ({1}), di terzo anno, è venuto a parlare del futuro. «Ho detto alla mia famiglia che voglio studiare musica, ma sono contrari…»
+e8b200485a Comincia a mostrarglielo col tuo suono
+456d9d39fd Incerto sul futuro, si è sentito dire di mostrare ciò che sa fare con il suono.
+196d10ee47 Da allora {0} è stato il primo ad arrivare in aula di musica ogni mattina.
+8cd2003e37 Parlate insieme con la famiglia
+d5170cf6d6 Il responsabile ha parlato del futuro con la famiglia.
+18500e24be Avete parlato in tre. Non si è ancora deciso nulla, ma la famiglia ha accettato di venire al concerto annuale.
+1cefeab541 Dai valore sia alla musica sia allo studio
+e64058ac44 {0} ripassa i vocaboli sul treno del mattino e suona dopo le lezioni.
+2974be6cd9 {0} ({1}) ha detto piano: «A dire il vero, volevo suonare {2}.»
+49b7a75bc5 Scoprite insieme il bello del suo strumento attuale
+cdb9430dae Avrebbe voluto suonare {0}, ma ha scoperto cosa gli piace del suo strumento.
+5c38554770 Avete cercato il suo strumento nella registrazione originale. «Quel suono era {0}?» ha detto con gli occhi sgranati.
+21f92c768d Lascialo provare durante una pausa
+0d279ff9aa {0} ha provato {1} a pranzo, poi è tornato al suo strumento soddisfatto.
+a83afcdb11 {0} ({1}), di primo anno, è venuto di nascosto a chiedere consiglio. «{2} mi mette un po' paura. Non riesco a chiedere quando non capisco.»
+8ddd5ff395 Parla dell'insegnamento con il più grande
+81724f245d Ha parlato con il responsabile di come sostenere i più giovani.
+5ac9c00834 «Davvero sembravo così?» ha detto {0} sorpreso. Dal giorno dopo ha cominciato a farsi avanti per primo.
+0b6fa8cc52 Incoraggialo a chiedere con coraggio
+606edd2837 Ha trovato il coraggio di chiedere a un più grande che credeva severo.
+47a6661401 Quando finalmente ha chiesto, il più grande ha spiegato con pazienza. «Non faceva per niente paura», ha detto sorridendo.
+9f253bae91 {0} ({1}) ha chiesto: «Non so come insegnare ai più giovani.»
+dfa8eb1c47 Ricorda cosa ti ha aiutato quando imparavi
+b1a8e56c27 Ha faticato a insegnare, poi ha ripensato a cosa lo aveva aiutato da principiante.
+4b0e773621 {0} ci ha pensato un attimo. «Comincerò suonando accanto a loro.»
+417136cc94 Comincia mostrando un bel suono
+a4d4140f62 {0} ha iniziato le note lunghe accanto al più giovane. Il timbro della sezione si è avvicinato a quello di {1}.
+886cdb6f7f {0} ({1}) ti ha mostrato il telefono. «Ho pubblicato un video di studio e uno sconosciuto ha scritto che ho un bel suono!»
+aabd2bba7d Fatti ascoltare da più persone
+35b20894ec {0} pensava felice a cosa suonare dopo. Suonare per gli altri sta diventando divertente.
+d3f5d3d1fe Usa le registrazioni per riascoltarti
+a10af95c1d Riascoltandosi, ha cominciato ad accorgersi da solo dei problemi d'intonazione.
+ccff122d2f {0} ({1}) ha detto: «Ultimamente sono fissato col jazz. Senza volerlo swingo il brano a scelta.»
+ad4f26516d Tieni quel senso del ritmo
+be9a0c2b5c {0} ascoltava jazz con attenzione nelle pause. In prova il suo ritmo ha preso vita.
+7b3bc43ecc Impara a suonarlo anche dritto
+9ce17efb3b «Sarebbe forte saper fare entrambe le cose, no?» ha detto {0}, accendendo il metronomo.
+c5904b1ce5 {0} ({1}) ha chiesto: «Nelle note lunghe il fiato non mi basta.»
+1a8eea1486 Prova a correre un po' ogni mattina
+bf45ab067e Faticando col fiato, ha deciso di iniziare a correre ogni mattina.
+b4fe6c1cbe {0} ha cominciato a fare due giri del campo prima di venire in aula di musica.
+6840664f69 Fate esercizi di respirazione insieme
+2579f1116e Sdraiato con un libro sulla pancia, ha esercitato l'inspirazione. «La pancia si muove!» ha riso.
+b2d5e42d4d {0} ({1}) ha detto: «Quando il mio suono è forte mi sembra di dare fastidio a tutti.»
+c8a2fc5b3d Digli che vuoi sentire il suo suono
+e6d999bf42 Si è sentito dire: «Voglio sentire il tuo suono.»
+88667c90b2 Alla prova successiva, per la prima volta il suono di {0} si è sentito chiaramente.
+6fa49c41d6 A turno, suonate da soli in sezione
+c4aeeba39b Ognuno ha suonato da solo a turno, con un applauso dopo ciascuno.
+62cfcb2c52 {0} ({1}) aveva sonno. «La sera continuo a giocare ai videogiochi… Lo studio del mattino è dura.»
+05b95366dd Videogiochi solo nel weekend
+9eed42f576 «Ci provo…» ha detto {0}, impostando un timer sul telefono.
+f02bb5104c Forse i giochi ritmici aiutano a suonare
+bfbfa2f11d «Davvero?» Gli si sono illuminati gli occhi. Il giorno dopo i contrattempi erano molto più stabili.
+a17f2d9d6b {0} ({1}) ha chiesto: «Vorrei un lavoretto. Posso saltare lo studio una volta a settimana?»
+35a7eac8a6 Una volta a settimana va bene
+ca09ac4966 {0} è sembrato sollevato. Negli altri giorni studia con più intensità.
+a3a9434d7b Chiedigli di concentrarsi sulla banda fino al concorso
+ea76138fcf {0} è sembrato un po' deluso. «Comincerò dopo il concorso.»
+be925f2b4b {0} ({1}) è entrato pallido. «Il compito è andato male. I miei mi hanno detto di lasciare la banda…»
+69c7f7cfcd Organizza uno studio di gruppo con la banda
+53c32990d8 Dopo un brutto voto, la banda ha organizzato uno studio di gruppo.
+f4f0e3b87e Dopo la prova, chi era bravo in ogni materia ha aiutato gli altri. Al compito successivo i voti di tutti sono saliti un po'.
+93535cd7b9 Parla con la famiglia come responsabile
+f74036260a Hai telefonato e spiegato quanto {0} si impegna ogni giorno. Potrà restare nella banda.
+3e5ebaec88 Ci siamo lasciati
+fa443c0a0f Mi ha detto di no
+276dc711b4 {0} ({1}) sembra giù. Quando gli chiedi, sorride appena: «{2}…»
+16992f756f Forse ora sei pronto per una melodia agrodolce
+dbdff31bed Nella settimana della delusione d'amore ha suonato la melodia con quel sentimento.
+618d5a5efc {0} ha pianto un po', poi ha suonato più volte il passaggio lento. Il suono ha acquistato profondità.
+b425d5d23a Vai a cantare al karaoke con gli amici
+6dd5832c5d È uscito con la sezione e ha cantato a squarciagola. Il giorno dopo aveva un'altra faccia.
+0628ce6ce6 {0} ({1}) è venuto da te tutto rosso. «Voglio dire a {2} cosa provo… Cosa ne pensa?»
+643a1352f5 Coraggio, diglielo
+99e7849a25 Il giorno dopo {0} e {1} portavano gli strumenti fianco a fianco, un po' timidi.
+583c17047c «Mi ha detto di no», ha detto {0} sorridendo. Ma in prova ha suonato come sempre.
+e152d9f4df Prova a scrivere una lettera
+cd9ed74535 La risposta alla lettera è stata «Anch'io». {0} ha passato la giornata a scarabocchiare sulla parte.
+33c01d63ee La risposta è stata: «Mi dispiace, ma sono contento che tu me l'abbia detto.» {0} ha riposto in silenzio la brutta copia nella cartella degli spartiti.
+86e1156d13 Aspetta che finisca il concorso
+e471fc6190 «Va bene… Fino ad allora mi concentro sullo studio», ha detto {0}.
+403ee19952 Durante la prova, {0} e {1} si scambiavano sguardi. Tutta la banda sa già che stanno insieme.
+af22b258b8 Guardali con affetto
+e0205d9bd7 Il loro modo di suonare sembrava felice, e l'atmosfera si è un po' addolcita.
+4f22a1bb1c Durante lo studio, testa sulla musica
+a42d3219f5 «Sì», hanno risposto insieme. Da allora sono stati più attenti durante lo studio.
+60d39a2093 Proponi loro un duetto
+b320a48bf3 Ha studiato un duetto da solo con {0}.
+1449936197 Dopo le lezioni, i due hanno cominciato a provare un duetto in un angolo dell'aula di musica. I loro respiri erano perfettamente in sintonia.
+40df6f4705 Pare che {0} e {1} abbiano litigato. Non si guardano negli occhi e gli altri camminano sulle uova.
+977490e0c3 Ascoltali separatamente
+d52d74ecc8 Li hai ascoltati con calma, ma hanno preso strade diverse. In prova hanno comunque suonato bene.
+fa78044019 Dopo aver parlato, sembra che abbiano fatto pace. Il giorno dopo sono tornati a casa insieme.
+76a5e9bce4 Chiedi di lasciarlo fuori dalla banda
+9c12754e22 Nella banda hanno suonato come al solito, ma sembra che si siano lasciati.
+46484874bd Durante lo studio si sono comportati normalmente e, pare, hanno fatto pace tornando a casa.
+d9aa9e825f Lascia fare al tempo
+907ce79d23 Dopo un periodo teso, si sono lasciati.

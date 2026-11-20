@@ -1,0 +1,120 @@
+c9344dc2ac Hôm sau, {0} và mọi người hầu như chỉ nói về âm thanh đã nghe.
+0d0fd2531a 
+648586e3d2 Đã bày tỏ với {0}, và hai người bắt đầu hẹn hò.
+74435571ee {0} đã bày tỏ tình cảm, và hai người bắt đầu hẹn hò.
+ea8c995b21 {0} đã bày tỏ với {1}. Giờ hai người đang hẹn hò.
+13c2030c21 Đã bày tỏ với {0}. Câu trả lời là một lời từ chối nhẹ nhàng.
+a0beccf01c {0} đã bày tỏ với {1} nhưng bị từ chối.
+3cbc48ed4b Đã chia tay với {0}.
+ad6cdc2465 Có vẻ {0} và {1} đã chia tay.
+44f1983954 Đi lễ hội mùa hè cùng {0}, cả hai mặc yukata.
+5a33493532 Bạn thấy {0} và {1} mặc yukata ở lễ hội mùa hè.
+309caca829 Sau lễ tốt nghiệp, {0} gọi {1} lại.
+ed284a24ca {0} ({1}) khẽ nói: “Hình như em để ý {2}{3}… Lúc hợp tấu mắt em cứ dõi theo bạn ấy.”
+4d436e5102 Thử đưa cảm xúc đó vào âm nhạc
+9797c822ae Đem lòng thích một người và thử thổi cảm xúc ấy vào giai điệu.
+6d964c76e3 {0} đỏ mặt gật đầu. Hôm ấy giai điệu của bạn ấy nghe dịu hơn.
+06bb9d265e Giờ thì tập trung luyện tập đã
+64d8d68f4c “Chắc thầy/cô nói đúng…” {0} mỉm cười rồi bật máy đếm nhịp.
+3e35b9feb6 Ở bên như một người bạn tốt
+a1cc2e9b5b {0} trông nhẹ nhõm và cùng cả bè ra về.
+ebc53bb1ef {0} ({1}) năm ba đến nói chuyện về tương lai. “Em bảo gia đình em muốn học nhạc, nhưng họ phản đối…”
+e8b200485a Trước hết hãy cho họ thấy qua tiếng đàn
+456d9d39fd Khi còn băn khoăn về tương lai, được khuyên hãy chứng tỏ bằng âm thanh của mình.
+196d10ee47 Từ đó, sáng nào {0} cũng là người đến phòng nhạc sớm nhất.
+8cd2003e37 Cùng nói chuyện với gia đình
+d5170cf6d6 Giáo viên phụ trách đã nói chuyện với gia đình về tương lai.
+18500e24be Ba người đã nói chuyện. Chưa quyết định gì, nhưng gia đình đồng ý đến buổi hòa nhạc thường niên.
+1cefeab541 Coi trọng cả âm nhạc lẫn học tập
+e64058ac44 {0} học từ vựng trên tàu buổi sáng và chơi nhạc sau giờ học.
+2974be6cd9 {0} ({1}) khẽ nói: “Thật ra em muốn chơi {2}.”
+49b7a75bc5 Cùng tìm điểm hay của nhạc cụ hiện tại
+cdb9430dae Từng muốn chơi {0}, nhưng đã tìm ra điều mình thích ở nhạc cụ hiện tại.
+5c38554770 Hai người tìm tiếng nhạc cụ ấy trong bản thu gốc. “Âm thanh đó là {0} ạ?” bạn ấy tròn mắt.
+21f92c768d Cho thử trong giờ nghỉ
+0d279ff9aa {0} thử {1} vào giờ trưa, rồi quay lại nhạc cụ của mình với vẻ mãn nguyện.
+a83afcdb11 {0} ({1}) năm nhất lén đến xin lời khuyên. “Anh/chị {2} hơi đáng sợ. Em không dám hỏi khi không hiểu.”
+8ddd5ff395 Nói chuyện với đàn anh chị về cách dạy
+81724f245d Đã bàn với giáo viên phụ trách về cách hỗ trợ đàn em.
+5ac9c00834 “Mình trông như vậy à?” {0} ngạc nhiên. Từ hôm sau, bạn ấy bắt đầu chủ động bắt chuyện.
+0b6fa8cc52 Khích lệ mạnh dạn hỏi
+606edd2837 Đã lấy hết can đảm hỏi đàn anh chị mà mình tưởng là đáng sợ.
+47a6661401 Khi cuối cùng cũng hỏi, đàn anh chị giải thích rất kiên nhẫn. “Hóa ra chẳng đáng sợ chút nào,” bạn ấy cười.
+9f253bae91 {0} ({1}) hỏi: “Em không biết dạy đàn em thế nào.”
+dfa8eb1c47 Nhớ lại điều đã giúp mình khi mới học
+b1a8e56c27 Loay hoay với việc dạy, rồi nhớ lại điều đã giúp mình hồi mới bắt đầu.
+4b0e773621 {0} suy nghĩ một lát. “Em sẽ bắt đầu bằng việc chơi bên cạnh các bạn ấy.”
+417136cc94 Bắt đầu bằng việc làm mẫu một âm thanh đẹp
+a4d4140f62 {0} bắt đầu chơi âm dài bên cạnh đàn em. Âm sắc của cả bè dần giống {1}.
+886cdb6f7f {0} ({1}) cho bạn xem điện thoại. “Em đăng video luyện tập, có người lạ khen tiếng em hay!”
+aabd2bba7d Cho nhiều người nghe hơn
+35b20894ec {0} vui vẻ nghĩ xem sẽ chơi gì tiếp. Chơi cho người khác nghe đang trở nên thú vị.
+d3f5d3d1fe Dùng bản thu để nghe lại tiếng mình
+a10af95c1d Nghe lại, bạn ấy bắt đầu tự nhận ra vấn đề cao độ.
+ccff122d2f {0} ({1}) nói: “Dạo này em mê jazz quá. Không để ý là lại chơi bài tự chọn theo kiểu swing.”
+ad4f26516d Giữ lấy cảm nhịp đó
+be9a0c2b5c {0} chăm chú nghe jazz trong giờ nghỉ. Khi hợp tấu, nhịp của bạn ấy sống động hẳn.
+7b3bc43ecc Học cả cách chơi thẳng nhịp
+9ce17efb3b “Làm được cả hai thì ngầu nhỉ?” {0} nói rồi bật máy đếm nhịp.
+c5904b1ce5 {0} ({1}) hỏi: “Em không đủ hơi cho âm dài.”
+1a8eea1486 Thử chạy bộ chút ít mỗi sáng
+bf45ab067e Gặp khó về hơi thở nên quyết định chạy bộ mỗi sáng.
+b4fe6c1cbe {0} bắt đầu chạy hai vòng sân trước khi đến phòng nhạc.
+6840664f69 Cùng tập thở
+2579f1116e Nằm với cuốn sách giáo khoa trên bụng, hai người tập hít vào. “Bụng em động đậy này!” bạn ấy bật cười.
+b2d5e42d4d {0} ({1}) nói: “Khi tiếng em to, em thấy như mình làm phiền mọi người.”
+c8a2fc5b3d Nói rằng bạn muốn nghe tiếng của em ấy
+e6d999bf42 Được nghe: “Thầy/cô muốn nghe tiếng của em.”
+88667c90b2 Ở buổi hợp tấu sau, lần đầu tiên tiếng của {0} nghe thật rõ.
+6fa49c41d6 Lần lượt chơi một mình trong bè
+c4aeeba39b Mọi người lần lượt chơi một mình, ai xong cũng được vỗ tay.
+62cfcb2c52 {0} ({1}) trông buồn ngủ. “Tối nào em cũng chơi game… Tập sáng mệt quá.”
+05b95366dd Chỉ chơi game cuối tuần thôi
+9eed42f576 “Em sẽ thử…” {0} nói và đặt hẹn giờ trên điện thoại.
+f02bb5104c Có khi game nhịp điệu lại giúp em chơi nhạc
+bfbfa2f11d “Thật ạ?” Mắt bạn ấy sáng lên. Hôm sau, phách nghịch đã vững hơn hẳn.
+a17f2d9d6b {0} ({1}) hỏi: “Em muốn đi làm thêm. Mỗi tuần nghỉ tập một buổi được không ạ?”
+35a7eac8a6 Mỗi tuần một buổi thì được
+ca09ac4966 {0} trông nhẹ nhõm. Những ngày còn lại bạn ấy tập tập trung hơn.
+a3a9434d7b Nhờ tập trung cho ban nhạc đến hết cuộc thi
+ea76138fcf {0} hơi thất vọng. “Sau cuộc thi em mới bắt đầu.”
+be925f2b4b {0} ({1}) bước vào mặt tái nhợt. “Bài kiểm tra của em tệ lắm. Bố mẹ bảo em bỏ ban nhạc…”
+69c7f7cfcd Tổ chức buổi học nhóm của ban nhạc
+53c32990d8 Khi điểm kiểm tra kém, cả ban tổ chức học nhóm.
+f4f0e3b87e Sau buổi hợp tấu, ai giỏi môn nào giúp người khác môn ấy. Lần kiểm tra sau, điểm của mọi người đều tăng một chút.
+93535cd7b9 Nói chuyện với gia đình với tư cách giáo viên phụ trách
+f74036260a Bạn đã gọi điện và kể {0} chăm chỉ thế nào mỗi ngày. Bạn ấy được ở lại ban nhạc.
+3e5ebaec88 Tụi em chia tay rồi
+fa443c0a0f Em bị từ chối rồi
+276dc711b4 {0} ({1}) trông buồn. Khi được hỏi, bạn ấy cười nhẹ: “{2}…”
+16992f756f Có lẽ giờ em chơi được một giai điệu man mác
+dbdff31bed Tuần thất tình, đã thổi giai điệu với chính cảm xúc ấy.
+618d5a5efc {0} khóc một chút, rồi chơi đi chơi lại đoạn chậm. Âm thanh sâu hơn hẳn.
+b425d5d23a Đi hát karaoke với bạn bè đi
+6dd5832c5d Đi chơi cùng cả bè và hát hết cỡ. Hôm sau trông sảng khoái hẳn.
+0628ce6ce6 {0} ({1}) đến với khuôn mặt đỏ bừng. “Em định bày tỏ với {2}… Thầy/cô thấy sao ạ?”
+643a1352f5 Mạnh dạn nói ra đi
+99e7849a25 Hôm sau {0} và {1} cùng khiêng nhạc cụ bên nhau, cả hai đều hơi ngượng.
+583c17047c “Em bị từ chối rồi,” {0} cười nói. Nhưng khi hợp tấu vẫn chơi như mọi khi.
+e152d9f4df Thử viết thư xem
+cd9ed74535 Thư hồi âm ghi “Mình cũng vậy”. {0} cả ngày cứ viết vẽ gì đó lên bản nhạc.
+33c01d63ee Hồi âm là: “Xin lỗi, nhưng mình vui vì bạn đã nói.” {0} lặng lẽ cất bản nháp vào bìa đựng nhạc.
+86e1156d13 Đợi đến sau cuộc thi
+e471fc6190 “…Vâng. Đến lúc đó em sẽ tập trung luyện tập,” {0} nói.
+403ee19952 Trong buổi hợp tấu, {0} và {1} trao nhau ánh mắt. Cả ban đều đã biết hai người đang hẹn hò.
+af22b258b8 Dõi theo một cách ấm áp
+e0205d9bd7 Tiếng chơi của hai người nghe thật vui, không khí cả ban cũng dịu đi.
+4f22a1bb1c Khi luyện tập thì tập trung vào âm nhạc
+a42d3219f5 “Vâng,” cả hai đồng thanh. Từ đó họ chú tâm hơn khi luyện tập.
+60d39a2093 Gợi ý hai người song tấu
+b320a48bf3 Đã luyện song tấu riêng với {0}.
+1449936197 Sau giờ học, hai người bắt đầu tập song tấu ở góc phòng nhạc. Hơi thở khớp nhau hoàn hảo.
+40df6f4705 Có vẻ {0} và {1} cãi nhau. Họ không nhìn nhau, khiến mọi người xung quanh dè dặt.
+977490e0c3 Nghe riêng từng người
+d52d74ecc8 Bạn đã lắng nghe kỹ, nhưng hai người chọn những con đường riêng. Dù vậy khi hợp tấu vẫn chơi đàng hoàng.
+fa78044019 Nói chuyện xong, có vẻ hai người đã làm lành. Hôm sau họ cùng nhau về.
+76a5e9bce4 Nhắc đừng mang chuyện này vào ban nhạc
+9c12754e22 Trong ban họ vẫn chơi bình thường, nhưng có vẻ đã chia tay.
+46484874bd Khi luyện tập họ cư xử bình thường, và hình như đã làm lành trên đường về.
+d9aa9e825f Để thời gian giải quyết
+907ce79d23 Sau một thời gian căng thẳng, hai người chia tay.
