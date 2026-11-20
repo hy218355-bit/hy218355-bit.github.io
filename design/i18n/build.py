@@ -28,7 +28,7 @@ for lang in ORDER:
       text = text.replace('\\n', '\n')
       if i not in master: bad.append(f'{f.name}:{n} 知らない番号 {i}'); continue
       ja, en = master[i]
-      if not text.strip(): bad.append(f'{f.name}:{n} 空 {i}'); continue
+      if not text.strip() and en.strip(): bad.append(f'{f.name}:{n} 空 {i}'); continue
       if not slots(text) <= slots(ja): bad.append(f'{f.name}:{n} 変数 {i} {sorted(slots(text))} / {sorted(slots(ja))}'); continue
       if slots(en) - slots(text): bad.append(f'{f.name}:{n} 変数が足りない {i} {sorted(slots(en) - slots(text))}')
       out[ja] = text

@@ -29,7 +29,7 @@ cfefd88f5b Keine Veränderung
 ed04d6af2f und {0} weitere
 c5fade94c5 Nach dem Training blieb {0} ({1}) aus dem ersten Jahr im Musikraum. „Ich kann nicht so spielen wie die anderen … Vielleicht ist das nichts für mich.“
 35b25ccba4 Gemeinsam lange Töne spielen
-46a8acd753 An einem Tag voller Zweifel spielte {0} allein mit dem Betreuer lange Töne.
+46a8acd753 An einem Tag voller Zweifel allein mit dem Betreuer lange Töne gespielt.
 7ecd3a335a Ihr habt eine Weile gemeinsam lange Töne gespielt. Beim Gehen sagte {0}: „Ich komme morgen wieder.“
 3da89555a9 Ein älteres Registermitglied zuhören lassen
 e09424f86b An einem Tag voller Zweifel hörte das ältere Mitglied {0} zu.
@@ -42,7 +42,7 @@ c553c05d4c Zu hören, dass keine Eile nötig ist, machte es etwas leichter.
 6510e22fdc Der Hausmeister erzählte dir, dass {0} ({1}) jeden Morgen ab sieben Uhr allein übt.
 d16b140fe6 Vor allen loben
 699f9062ad Wurde vor der Band für das tägliche Morgentraining gelobt.
-769ab96970 Es war {0} etwas peinlich, aber am nächsten Tag kamen mehr Mitglieder zum Morgentraining des Registers.
+769ab96970 Es war etwas peinlich, aber am nächsten Tag kamen mehr Mitglieder zum Morgentraining des Registers.
 7beaa9d2a3 Leise ein Wort sagen
 6e96adf16e Der Betreuer bemerkte das Morgentraining und machte leise Mut.
 521f6b816a „Sie haben das gesehen?“, sagte {0} lächelnd.
@@ -122,7 +122,7 @@ f5aa2fbb86 Begann, die Pauken nach Gehör zu stimmen.
 b04ba00781 Sie steckte in der Tasche des Koffers. Ihr habt beide laut gelacht.
 bbdcd6ebe5 Eine Kopie geben und die Eintragungen abschreiben lassen
 47b5900584 Schrieb die Eintragungen aus den Noten eines Älteren ab, nachdem die eigenen verloren waren.
-7449fa694f Beim Abschreiben der Eintragungen verstand {0} die Phrasierung besser.
+7449fa694f Das Abschreiben der Eintragungen half, die Phrasierung zu verstehen.
 b6b50e89e2 In der Woche vor {0} fragte Bandsprecher {1}: „Bitte, dürfen wir es noch ein letztes Mal durchspielen?“
 a84ce2fac9 Vor dem Gehen noch durchspielen lassen
 227b7a489b Bat als Bandsprecher in der Woche vor {0} um einen letzten Durchlauf.
@@ -142,7 +142,7 @@ d7b03cb231 vorauseilt
 86253aef38 {0} ({1}) macht sich Sorgen, dass das eigene Tempo in der Probe {2}. „Mit dem Metronom höre ich, wie sehr ich daneben liege. Das macht mir Angst.“
 886a1d5c04 Beim Metronomtraining mitmachen
 d956716b9b Als das Tempo Angst machte, übte der Betreuer gemeinsam mit dem Metronom.
-ae26e6ff5b Ihr habt langsam begonnen und das Tempo nach und nach gesteigert. Am Ende hörte {0} selbst, wann es passte.
+ae26e6ff5b Ihr habt langsam begonnen und das Tempo nach und nach gesteigert. Am Ende war auch ohne Hilfe zu hören, wann es passte.
 be768496e7 Erst singen und den Rhythmus spüren lassen
 d5f3a8b2f2 Lernte Rhythmen, indem sie zuerst gesungen wurden.
 39ba66eb3b {0} klatschte zur gesungenen Melodie und spielte sie dann. Der Puls kommt jetzt natürlicher.

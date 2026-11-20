@@ -1,0 +1,137 @@
+1d23d8a26b Combinaram usar os primeiros quinze minutos para ensinar e depois cada um treinar a própria parte.
+ab99b35fe3 {0} ({1}) está abatido. Parece que treina em casa até tarde da noite.
+a2df19f497 Deixar descansar nesta semana
+db1380ea29 Exagerou e ouviu do professor que devia tirar uma semana de descanso.
+25b2cbe87c Você explicou que descansar faz parte do treino. Na semana seguinte, {0} tirou o instrumento com cara de renovado.
+e92c045472 Replanejar juntos a quantidade de treino
+17007b1df7 Replanejou o tempo de treino com o professor.
+ede17cd0e7 Prometeu limitar o treino em casa a trinta minutos. Agora se concentra mais na sala de música.
+88fe51b626 {0} ({1}) não tira os olhos do ponteiro do afinador enquanto toca.
+853dd9481a Virar o afinador e afinar de ouvido
+c153671a2e Treinou afinar de ouvido com o afinador virado.
+5a5f65c337 No começo parecia inseguro, mas aos poucos passou a ouvir os batimentos com o colega.
+9731bdeafc Afinar acordes sustentados no naipe
+8a6ce621c7 O naipe treinou sustentar e afinar acordes juntos.
+9a9f35a968 O naipe de {0} sustentou um acorde. Quando finalmente soou junto, o rosto de todos se iluminou.
+23e0dbe00f os pistos estão pesados
+7e32c4eb7d escapa ar pelas chaves
+dac671bafb O instrumento de {0} não está bom ({1}). Diz que {2}, e os graves custam a sair.
+4506b34cd8 Mandar para o conserto e usar um reserva
+311b3e37b7 Ficou surpreso com o som do instrumento ao voltar do conserto.
+9a71b2779c Uma semana depois, {0} experimentou o instrumento consertado: “Não sabia que podia soar tão fácil.”
+79e8e08185 Aprender a cuidar dos instrumentos
+fb017ceff8 O naipe aprendeu a cuidar dos instrumentos.
+4ca4e8946b O naipe aprendeu a manutenção junto. Os outros instrumentos também estão melhores.
+c2faf614d6 {0} ({1}) veio pedir conselho: “Sempre que subo no palco, dá um branco.”
+4360bc515d Treinar tocando sozinho para a banda
+e21902d93c Tinha medo das apresentações, então treinou tocando sozinho para a banda.
+dd3f7434f9 Todos tocaram na sua vez. Depois de {0}, os aplausos vieram naturalmente.
+237d1b5bbc Escolher um ritual antes de tocar
+afceac2d4b Decidiu respirar fundo e imaginar só a primeira nota antes de tocar.
+b9cc1b6634 Escolheu respirar fundo e imaginar a primeira nota. Parece mais tranquilo.
+9f2ac46519 Parece que {0} ({1}) ouve todo dia a versão original de {2}.
+41a232fb03 Ouvir o original com a banda toda
+91a07c53a8 Ouviu com todos a versão original da peça livre.
+4f70b4e20a Depois de ouvir o original, a banda entendeu melhor onde a música devia cantar.
+b80ca636c1 Descobrir qual instrumento original toca a sua linha
+cd97fd0c5c Pesquisou qual instrumento toca a sua parte na partitura original.
+278007ef1e {0} anotou na parte quais instrumentos tocam essas linhas no original.
+4a9d2f03d5 O regente estudantil {0} pediu: “Queria reger o ensaio de naipe. Você poderia assistir?”
+722658444d Ensinar os gestos
+fc5e2a72ab Aprendeu os gestos de regência com o professor.
+094e95ca63 Treinou marcar bem os pontos do tempo. As entradas do naipe começaram a ficar juntas.
+96f96f07a1 Deixar que conduza os fundamentos do conjunto
+571b507269 Recebeu a regência do ensaio de fundamentos.
+25d1b2dc28 A banda ensaiou fundamentos sob a regência de {0}. Todos pareciam mais sérios que de costume.
+48deec7226 Uma banda sinfônica profissional vai tocar aqui perto. {0} e os outros do {1}º ano querem ir.
+614b089872 Levar a banda toda
+1f083a7c05 Foi com todos ouvir uma banda profissional.
+cca5dc9fc6 No trem de volta, alguém cantarolava uma melodia que tinha acabado de ouvir. No dia seguinte, todos soavam mais brilhantes.
+8d91e315b2 Deixar ir só quem quiser
+cf451a277a Foi ouvir uma banda profissional.
+c9344dc2ac No dia seguinte, {0} e os outros só falavam do som que tinham ouvido.
+0d0fd2531a 
+648586e3d2 Se declarou para {0}, e os dois começaram a namorar.
+74435571ee {0} se declarou, e os dois começaram a namorar.
+ea8c995b21 {0} se declarou para {1}. Agora os dois estão namorando.
+13c2030c21 Se declarou para {0}. A resposta foi um não gentil.
+a0beccf01c {0} se declarou para {1}, mas levou um fora.
+3cbc48ed4b Terminou com {0}.
+ad6cdc2465 Parece que {0} e {1} terminaram.
+44f1983954 Foi à festa de verão com {0}, os dois de yukata.
+5a33493532 Você viu {0} e {1} de yukata na festa de verão.
+309caca829 Depois da formatura, {0} chamou {1}.
+ed284a24ca {0} ({1}) falou baixinho: “Acho que estou gostando de {2}{3}… No ensaio, não consigo parar de olhar.”
+4d436e5102 Tente colocar esse sentimento na música
+9797c822ae Começou a gostar de alguém e tentou expressar isso pela melodia.
+6d964c76e3 {0} ficou vermelho e concordou. Naquele dia, a melodia soou um pouco mais terna.
+06bb9d265e Foque no treino por enquanto
+64d8d68f4c “Acho que você tem razão…”, {0} sorriu e ligou o metrônomo.
+3e35b9feb6 Ficar por perto como um bom amigo
+a1cc2e9b5b {0} pareceu aliviado e foi para casa com o resto do naipe.
+ebc53bb1ef {0} ({1}), do terceiro ano, veio falar do futuro: “Disse à minha família que quero estudar música, mas eles são contra…”
+e8b200485a Comece mostrando pelo seu jeito de tocar
+456d9d39fd Na dúvida sobre o futuro, ouviu que devia mostrar pelo próprio som.
+196d10ee47 Daí em diante, {0} passou a ser o primeiro a chegar à sala de música toda manhã.
+8cd2003e37 Conversar junto com a família
+d5170cf6d6 O professor conversou com a família sobre o futuro.
+18500e24be Vocês conversaram os três. Nada foi decidido ainda, mas a família vai ao concerto anual.
+1cefeab541 Valorizar a música e os estudos
+e64058ac44 {0} estuda vocabulário no trem da manhã e toca depois da aula.
+2974be6cd9 {0} ({1}) disse baixinho: “Na verdade, eu queria tocar {2}.”
+49b7a75bc5 Procurar juntos o lado bom do instrumento atual
+cdb9430dae Queria tocar {0}, mas descobriu do que gosta no instrumento atual.
+5c38554770 Vocês procuraram o instrumento na gravação original. “Aquele som era {0}?”, disse de olhos arregalados.
+21f92c768d Pode experimentar no intervalo
+0d279ff9aa {0} experimentou {1} na hora do almoço e voltou satisfeito para o próprio instrumento.
+a83afcdb11 {0} ({1}), do primeiro ano, veio baixinho: “{2} me dá um pouco de medo. Não tenho coragem de perguntar quando não entendo.”
+8ddd5ff395 Conversar com o veterano sobre o jeito de ensinar
+81724f245d Conversou com o professor sobre como apoiar os mais novos.
+5ac9c00834 “É assim que eu pareço?”, disse {0}, surpreso. No dia seguinte, passou a puxar conversa primeiro.
+0b6fa8cc52 Incentivar a perguntar com coragem
+606edd2837 Criou coragem para perguntar a um veterano que parecia intimidador.
+47a6661401 Quando finalmente perguntou, o veterano explicou com paciência. “Nem dava medo”, disse sorrindo.
+9f253bae91 {0} ({1}) perguntou: “Não sei como ensinar os mais novos.”
+dfa8eb1c47 Lembre o que te ajudou quando aprendia
+b1a8e56c27 Teve dificuldade para ensinar e lembrou o que ajudou no começo.
+4b0e773621 {0} pensou um pouco: “Vou começar tocando do lado dele.”
+417136cc94 Começar mostrando um som bonito
+a4d4140f62 {0} começou notas longas ao lado do mais novo. O som do naipe foi se aproximando do de {1}.
+886cdb6f7f {0} ({1}) mostrou o celular: “Postei um vídeo treinando e um desconhecido disse que meu som é lindo!”
+aabd2bba7d Deixar mais gente ouvir
+35b20894ec {0} pensava animado no que tocar a seguir. Tocar para os outros está ficando divertido.
+d3f5d3d1fe Usar as gravações para se ouvir
+a10af95c1d Ouvindo de novo, começou a notar sozinho os problemas de afinação.
+ccff122d2f {0} ({1}) disse: “Ando viciado em jazz. Sem querer, toco a peça livre com swing.”
+ad4f26516d Guardar esse senso de ritmo
+be9a0c2b5c {0} ouvia jazz com atenção nos intervalos. O ritmo no ensaio ganhou vida.
+7b3bc43ecc Aprender também a tocar reto
+9ce17efb3b “Seria legal saber os dois, né?”, disse {0}, ligando o metrônomo.
+c5904b1ce5 {0} ({1}) perguntou: “Não consigo manter o ar nas notas longas.”
+1a8eea1486 Correr um pouco toda manhã
+bf45ab067e Faltava ar, então decidiu correr toda manhã.
+b4fe6c1cbe {0} passou a dar duas voltas no campo antes de ir para a sala de música.
+6840664f69 Treinar a respiração juntos
+2579f1116e Deitado com um livro na barriga, treinou a inspiração. “Minha barriga está mexendo!”, riu.
+b2d5e42d4d {0} ({1}) disse: “Sinto que atrapalho todo mundo quando toco alto.”
+c8a2fc5b3d Dizer que você quer ouvir o som dele
+e6d999bf42 Ouviu: “Quero ouvir o seu som.”
+88667c90b2 No ensaio seguinte, o som de {0} apareceu claramente pela primeira vez.
+6fa49c41d6 Tocar sozinho por vez no naipe
+c4aeeba39b Todos tocaram sozinhos na sua vez, com aplausos depois de cada um.
+62cfcb2c52 {0} ({1}) estava com sono: “À noite eu fico jogando… O treino de manhã é difícil.”
+05b95366dd Videogame só no fim de semana
+9eed42f576 “Vou tentar…”, disse {0}, programando um timer no celular.
+f02bb5104c Talvez jogos de ritmo ajudem a tocar
+bfbfa2f11d “Sério?” Os olhos brilharam. No dia seguinte, os contratempos estavam bem mais estáveis.
+a17f2d9d6b {0} ({1}) perguntou: “Queria arrumar um trabalho de meio período. Posso faltar ao treino uma vez por semana?”
+35a7eac8a6 Uma vez por semana pode
+ca09ac4966 {0} pareceu aliviado. Nos outros dias, toca com mais intensidade.
+a3a9434d7b Pedir foco na banda até o concurso
+ea76138fcf {0} pareceu um pouco decepcionado: “Começo depois do concurso.”
+be925f2b4b {0} ({1}) chegou pálido: “Fui mal nas provas. Meus pais querem que eu saia da banda…”
+69c7f7cfcd Fazer um grupo de estudos da banda
+53c32990d8 Quando foi mal nas provas, a banda organizou um grupo de estudos.
+f4f0e3b87e Depois do ensaio, quem era bom em cada matéria ajudou os outros. Na prova seguinte, todos subiram um pouco a nota.
+93535cd7b9 Falar com a família como professor
+f74036260a Você ligou e explicou o quanto {0} se esforça todo dia. Pode continuar na banda.

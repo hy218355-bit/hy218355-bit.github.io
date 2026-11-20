@@ -1,0 +1,137 @@
+1d23d8a26b Ils ont convenu de consacrer les quinze premières minutes à l'enseignement, puis de travailler chacun leur partie.
+ab99b35fe3 {0} ({1}) a mauvaise mine. Il semble s'entraîner tard le soir chez lui.
+a2df19f497 Le faire se reposer cette semaine
+db1380ea29 En a trop fait, et le professeur lui a demandé de prendre une semaine de repos.
+25b2cbe87c Vous avez expliqué que le repos fait partie de l'entraînement. La semaine suivante, {0} a sorti son instrument l'air reposé.
+e92c045472 Revoir ensemble la quantité de travail
+17007b1df7 A revu son temps de travail avec le professeur.
+ede17cd0e7 Il a promis de limiter le travail à la maison à trente minutes. Il est plus concentré en salle de musique.
+88fe51b626 {0} ({1}) fixe l'aiguille de l'accordeur pendant tout le temps où il joue.
+853dd9481a Retourner l'accordeur et écouter
+c153671a2e S'est entraîné à accorder à l'oreille, accordeur retourné.
+5a5f65c337 Il semblait inquiet au début, mais il a peu à peu entendu les battements avec son voisin.
+9731bdeafc Accorder des accords tenus en pupitre
+8a6ce621c7 Le pupitre s'est entraîné à tenir et accorder des accords ensemble.
+9a9f35a968 Le pupitre {0} a tenu un accord. Quand il a enfin sonné juste, tous les visages se sont illuminés.
+23e0dbe00f les pistons sont durs
+7e32c4eb7d l'air fuit autour des clés
+dac671bafb L'instrument de {0} ne va pas bien ({1}). Il dit que {2}, et les graves sortent mal.
+4506b34cd8 L'envoyer en réparation et utiliser un instrument de rechange
+311b3e37b7 A été surpris par le son de son instrument au retour de la réparation.
+9a71b2779c Une semaine plus tard, {0} a essayé l'instrument réparé : « Je ne savais pas qu'il pouvait sonner si facilement. »
+79e8e08185 Apprendre à entretenir les instruments
+fb017ceff8 Le pupitre a appris à entretenir ses instruments.
+4ca4e8946b Le pupitre a appris l'entretien ensemble. Les autres instruments fonctionnent mieux aussi.
+c2faf614d6 {0} ({1}) est venu demander conseil : « Dès que je suis sur scène, j'ai un trou noir. »
+4360bc515d S'entraîner à jouer seul devant l'orchestre
+e21902d93c Avait peur des concerts, alors s'est entraîné à jouer seul devant l'orchestre.
+dd3f7434f9 Chacun a joué à son tour. Après {0}, les applaudissements sont venus tout seuls.
+237d1b5bbc Choisir un rituel avant de jouer
+afceac2d4b A décidé de respirer profondément et d'imaginer seulement la première note avant de jouer.
+b9cc1b6634 Il a choisi une grande respiration et l'image de la première note. Il semble rassuré.
+9f2ac46519 {0} ({1}) écouterait chaque jour la version originale de {2}.
+41a232fb03 Écouter l'original avec tout l'orchestre
+91a07c53a8 A écouté avec tout le monde la version originale du morceau libre.
+4f70b4e20a Après l'écoute de l'original, l'orchestre savait mieux où la musique devait chanter.
+b80ca636c1 Chercher quel instrument joue sa ligne à l'origine
+cd97fd0c5c A cherché quel instrument joue sa partie dans la partition originale.
+278007ef1e {0} a noté sur sa partie les instruments qui jouent les mêmes lignes dans l'original.
+4a9d2f03d5 Le chef étudiant {0} a demandé : « J'aimerais diriger le travail de pupitre. Vous pourriez regarder ? »
+722658444d Lui apprendre la gestique
+fc5e2a72ab A appris la gestique de direction avec le professeur.
+094e95ca63 Il a travaillé des temps bien marqués. Les attaques du pupitre ont commencé à être ensemble.
+96f96f07a1 Lui confier les bases d'ensemble
+571b507269 S'est vu confier la direction de la répétition des bases.
+25d1b2dc28 L'orchestre a travaillé ses bases sous la direction de {0}. Tout le monde avait l'air plus sérieux que d'habitude.
+48deec7226 Un orchestre d'harmonie professionnel joue tout près. {0} et les autres de {1}e année veulent y aller.
+614b089872 Emmener tout l'orchestre
+1f083a7c05 Est allé écouter un orchestre professionnel avec tout le monde.
+cca5dc9fc6 Dans le train du retour, quelqu'un fredonnait une mélodie entendue le soir même. Le lendemain, tout le monde avait un son plus lumineux.
+8d91e315b2 Laisser y aller ceux qui veulent
+cf451a277a Est allé écouter un orchestre professionnel.
+c9344dc2ac Le lendemain, {0} et les autres ne parlaient que du son qu'ils avaient entendu.
+0d0fd2531a 
+648586e3d2 A déclaré ses sentiments à {0}, et ils sortent ensemble.
+74435571ee {0} lui a déclaré ses sentiments, et ils sortent ensemble.
+ea8c995b21 {0} a déclaré ses sentiments à {1}. Ils sortent maintenant ensemble.
+13c2030c21 A déclaré ses sentiments à {0}. La réponse fut un non plein de douceur.
+a0beccf01c {0} a déclaré ses sentiments à {1}, mais a essuyé un refus.
+3cbc48ed4b A rompu avec {0}.
+ad6cdc2465 Il semble que {0} et {1} aient rompu.
+44f1983954 Est allé à la fête d'été avec {0}, tous deux en yukata.
+5a33493532 Vous avez aperçu {0} et {1} en yukata à la fête d'été.
+309caca829 Après la remise des diplômes, {0} a interpellé {1}.
+ed284a24ca {0} ({1}) a parlé tout bas : « Je crois que {2}{3} me plaît… En répétition, je n'arrête pas de le regarder. »
+4d436e5102 Essaie de mettre ce sentiment dans la musique
+9797c822ae Est tombé amoureux et a essayé de faire passer ce sentiment dans la mélodie.
+6d964c76e3 {0} a rougi et hoché la tête. Ce jour-là, sa mélodie était un peu plus tendre.
+06bb9d265e Concentre-toi sur l'entraînement pour l'instant
+64d8d68f4c « Vous avez sans doute raison… » {0} a souri et allumé le métronome.
+3e35b9feb6 Reste proche, en bon ami
+a1cc2e9b5b {0} a eu l'air soulagé et est rentré avec le reste du pupitre.
+ebc53bb1ef {0} ({1}), en terminale, est venu parler de son avenir : « J'ai dit à ma famille que je voulais étudier la musique, mais ils sont contre… »
+e8b200485a Commence par le montrer par ton jeu
+456d9d39fd Dans le doute sur son avenir, on lui a dit de le montrer par son son.
+196d10ee47 Dès lors, {0} a été le premier arrivé en salle de musique chaque matin.
+8cd2003e37 En parler ensemble avec sa famille
+d5170cf6d6 Le professeur a parlé de son avenir avec sa famille.
+18500e24be Vous avez discuté à trois. Rien n'est décidé, mais la famille a accepté de venir au concert annuel.
+1cefeab541 Accorder de l'importance à la musique et aux études
+e64058ac44 {0} révise son vocabulaire dans le train du matin et joue après les cours.
+2974be6cd9 {0} ({1}) a dit doucement : « À vrai dire, j'aurais voulu jouer {2}. »
+49b7a75bc5 Chercher ensemble ce qui est bien dans son instrument
+cdb9430dae Voulait jouer {0}, mais a découvert ce qu'il aime dans son instrument actuel.
+5c38554770 Vous avez cherché son instrument dans l'enregistrement original. « Ce son-là, c'était {0} ? » a-t-il dit, les yeux ronds.
+21f92c768d Il peut l'essayer pendant une pause
+0d279ff9aa {0} a essayé {1} à midi, puis est revenu satisfait à son propre instrument.
+a83afcdb11 {0} ({1}), en 1re année, est venu discrètement : « {2} me fait un peu peur. Je n'ose pas demander quand je ne comprends pas. »
+8ddd5ff395 Parler à l'aîné de sa façon d'enseigner
+81724f245d A discuté avec le professeur de la façon d'aider les plus jeunes.
+5ac9c00834 « C'est comme ça que je parais ? » s'est étonné {0}. Dès le lendemain, il a pris l'initiative d'aller vers eux.
+0b6fa8cc52 L'encourager à oser demander
+606edd2837 A osé questionner un aîné qui l'intimidait.
+47a6661401 Quand il a enfin demandé, l'aîné a expliqué avec patience. « Il ne faisait pas peur du tout », a-t-il dit en souriant.
+9f253bae91 {0} ({1}) a demandé : « Je ne sais pas comment enseigner aux plus jeunes. »
+dfa8eb1c47 Souviens-toi de ce qui t'a aidé quand tu apprenais
+b1a8e56c27 Avait du mal à enseigner et s'est rappelé ce qui l'avait aidé à ses débuts.
+4b0e773621 {0} a réfléchi un instant : « Je vais commencer par jouer à côté de lui. »
+417136cc94 Commencer par montrer un beau son
+a4d4140f62 {0} a commencé des sons filés à côté du plus jeune. Le son du pupitre s'est rapproché de celui de {1}.
+886cdb6f7f {0} ({1}) vous a montré son téléphone : « J'ai posté une vidéo d'entraînement, et un inconnu a dit que j'avais un joli son ! »
+aabd2bba7d Faire écouter à plus de monde
+35b20894ec {0} réfléchissait joyeusement à ce qu'il jouerait ensuite. Jouer pour les autres devient un plaisir.
+d3f5d3d1fe Utiliser les enregistrements pour s'écouter
+a10af95c1d En se réécoutant, il a commencé à repérer seul les problèmes de justesse.
+ccff122d2f {0} ({1}) a dit : « Je suis à fond dans le jazz en ce moment. Je swingue le morceau libre sans le vouloir. »
+ad4f26516d Garder ce sens du rythme
+be9a0c2b5c {0} écoutait du jazz pendant les pauses. Son jeu en répétition a gagné en vie rythmique.
+7b3bc43ecc Apprendre aussi à le jouer tel quel
+9ce17efb3b « Ce serait cool de savoir faire les deux, non ? » a dit {0} en allumant le métronome.
+c5904b1ce5 {0} ({1}) a demandé : « Je n'arrive pas à tenir mon souffle sur les sons filés. »
+1a8eea1486 Courir un peu chaque matin
+bf45ab067e Manquait de souffle et a décidé de courir chaque matin.
+b4fe6c1cbe {0} a commencé à faire deux tours de terrain avant de venir en salle de musique.
+6840664f69 Travailler la respiration ensemble
+2579f1116e Allongé avec un manuel sur le ventre, il s'est entraîné à inspirer. « Mon ventre bouge ! » a-t-il ri.
+b2d5e42d4d {0} ({1}) a dit : « J'ai l'impression de déranger tout le monde quand je joue fort. »
+c8a2fc5b3d Lui dire que vous voulez entendre son son
+e6d999bf42 On lui a dit : « Je veux entendre ton son. »
+88667c90b2 À la répétition suivante, le son de {0} s'est entendu clairement pour la première fois.
+6fa49c41d6 Jouer seul à tour de rôle dans le pupitre
+c4aeeba39b Chacun a joué seul à son tour, et tout le monde applaudissait après chaque passage.
+62cfcb2c52 {0} ({1}) avait l'air endormi : « Je joue aux jeux vidéo le soir… L'entraînement du matin est dur. »
+05b95366dd Jeux vidéo seulement le week-end
+9eed42f576 « Je vais essayer… » a dit {0} en réglant un minuteur sur son téléphone.
+f02bb5104c Les jeux de rythme pourraient peut-être t'aider
+bfbfa2f11d « C'est vrai ? » Ses yeux se sont illuminés. Le lendemain, ses contretemps étaient bien plus stables.
+a17f2d9d6b {0} ({1}) a demandé : « J'aimerais un petit boulot. Je peux manquer l'entraînement une fois par semaine ? »
+35a7eac8a6 Une fois par semaine, c'est d'accord
+ca09ac4966 {0} a eu l'air soulagé. Il joue plus intensément les autres jours.
+a3a9434d7b Lui demander de se concentrer sur l'orchestre jusqu'au concours
+ea76138fcf {0} a eu l'air un peu déçu : « Je commencerai après le concours. »
+be925f2b4b {0} ({1}) est arrivé tout pâle : « J'ai eu de mauvaises notes. Mes parents veulent que je quitte l'orchestre… »
+69c7f7cfcd Organiser une séance de révision
+53c32990d8 Après de mauvaises notes, l'orchestre a organisé une séance de révision.
+f4f0e3b87e Après la répétition, les membres forts dans chaque matière ont aidé les autres. Au contrôle suivant, toutes les notes ont un peu monté.
+93535cd7b9 Parler à sa famille en tant que professeur
+f74036260a Vous avez appelé et expliqué à quel point {0} s'investit chaque jour. Il peut rester dans l'orchestre.

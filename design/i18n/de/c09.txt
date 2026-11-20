@@ -1,0 +1,137 @@
+1d23d8a26b Sie einigten sich, die ersten fünfzehn Minuten zu unterrichten und danach die eigenen Stimmen zu üben.
+ab99b35fe3 {0} ({1}) sieht blass aus. Anscheinend wird zu Hause bis spät in die Nacht geübt.
+a2df19f497 Diese Woche ruhen lassen
+db1380ea29 Hat sich übernommen und vom Betreuer eine Woche Pause verordnet bekommen.
+25b2cbe87c Du hast erklärt, dass Ruhe zum Training gehört. In der Woche darauf packte {0} das Instrument erholt aus.
+e92c045472 Die Übungsmenge gemeinsam neu planen
+17007b1df7 Plante die Übungszeit gemeinsam mit dem Betreuer neu.
+ede17cd0e7 Das Üben zu Hause wurde auf dreißig Minuten begrenzt. Im Musikraum ist die Konzentration jetzt größer.
+88fe51b626 {0} ({1}) starrt beim Spielen die ganze Zeit auf die Nadel des Stimmgeräts.
+853dd9481a Das Stimmgerät umdrehen und nach Gehör spielen
+c153671a2e Übte, mit umgedrehtem Stimmgerät nach Gehör zu intonieren.
+5a5f65c337 Anfangs wirkte {0} unsicher, hörte dann aber nach und nach die Schwebungen zum Nachbarn.
+9731bdeafc Im Register gehaltene Akkorde stimmen
+8a6ce621c7 Das Register übte, Akkorde zu halten und gemeinsam zu stimmen.
+9a9f35a968 Das Register {0} hielt einen Akkord. Als er endlich zusammen klang, strahlten alle.
+23e0dbe00f die Ventile schwergängig sind
+7e32c4eb7d an den Klappen Luft entweicht
+dac671bafb Das Instrument von {0} macht Probleme ({1}). Es heißt, {2}, deshalb kommen tiefe Töne schwer.
+4506b34cd8 Zur Reparatur geben und ein Ersatzinstrument nutzen
+311b3e37b7 War vom Klang überrascht, als das Instrument aus der Reparatur zurückkam.
+9a71b2779c Eine Woche später probierte {0} das reparierte Instrument: „Ich wusste nicht, dass es so leicht anspricht.“
+79e8e08185 Selbst die Pflege lernen
+fb017ceff8 Das Register lernte, die Instrumente zu pflegen.
+4ca4e8946b Das Register lernte gemeinsam die Pflege. Auch die anderen Instrumente laufen jetzt besser.
+c2faf614d6 {0} ({1}) bat um Rat: „Auf der Bühne ist mein Kopf immer wie leergefegt.“
+4360bc515d Üben, allein vor der Band zu spielen
+e21902d93c Hatte Angst vor Auftritten und übte, allein vor der Band zu spielen.
+dd3f7434f9 Alle spielten nacheinander. Nach {0} gab es ganz von selbst Applaus.
+237d1b5bbc Ein Ritual vor dem Auftritt festlegen
+afceac2d4b Beschloss, vor dem Auftritt tief durchzuatmen und sich nur den ersten Ton vorzustellen.
+b9cc1b6634 Tief durchatmen und den ersten Ton vor Augen haben – das wirkte beruhigend.
+9f2ac46519 {0} ({1}) hört sich anscheinend jeden Tag das Original von {2} an.
+41a232fb03 Das Original mit der ganzen Band anhören
+91a07c53a8 Hörte mit allen das Original des Selbstwahlstücks.
+4f70b4e20a Nach dem Original wusste die Band besser, wo die Musik singen sollte.
+b80ca636c1 Herausfinden lassen, welches Originalinstrument die Stimme spielt
+cd97fd0c5c Suchte heraus, welches Instrument die eigene Stimme in der Originalpartitur spielt.
+278007ef1e {0} notierte in der Stimme, welche Instrumente im Original dieselben Linien spielen.
+4a9d2f03d5 Schülerdirigent {0} fragte: „Ich würde gern die Registerprobe dirigieren. Könnten Sie zuschauen?“
+722658444d Die Schlagtechnik zeigen
+fc5e2a72ab Lernte vom Betreuer die Schlagtechnik.
+094e95ca63 Übte, die Schlagpunkte klar zu zeigen. Die Einsätze im Register wurden einheitlicher.
+96f96f07a1 Die Grundlagenprobe leiten lassen
+571b507269 Durfte die Grundlagenprobe der Band dirigieren.
+25d1b2dc28 Die Band probte Grundlagen unter {0}. Alle wirkten ernster als sonst.
+48deec7226 In der Nähe spielt ein professionelles Blasorchester. {0} und die anderen aus dem {1}. Jahr wollen hin.
+614b089872 Mit der ganzen Band hingehen
+1f083a7c05 Hörte mit allen ein professionelles Blasorchester.
+cca5dc9fc6 Im Zug nach Hause summte jemand eine gerade gehörte Melodie. Am nächsten Tag klangen alle heller.
+8d91e315b2 Nur wer will, geht hin
+cf451a277a Hörte ein professionelles Blasorchester.
+c9344dc2ac Am nächsten Tag redeten {0} und die anderen von fast nichts anderem als dem gehörten Klang.
+0d0fd2531a 
+648586e3d2 Hat {0} die eigenen Gefühle gestanden, und die beiden sind jetzt zusammen.
+74435571ee {0} hat Gefühle gestanden, und die beiden sind jetzt zusammen.
+ea8c995b21 {0} hat {1} die eigenen Gefühle gestanden. Die beiden sind jetzt ein Paar.
+13c2030c21 Hat {0} die eigenen Gefühle gestanden. Die Antwort war ein sanftes Nein.
+a0beccf01c {0} hat {1} die eigenen Gefühle gestanden, aber einen Korb bekommen.
+3cbc48ed4b Hat mit {0} Schluss gemacht.
+ad6cdc2465 Anscheinend haben sich {0} und {1} getrennt.
+44f1983954 Ging mit {0} im Yukata zum Sommerfest.
+5a33493532 Du hast {0} und {1} im Yukata beim Sommerfest gesehen.
+309caca829 Nach der Abschlussfeier rief {0} nach {1}.
+ed284a24ca {0} ({1}) sprach leise: „Ich glaube, ich mag {2}{3} … In der Probe schaue ich ständig hin.“
+4d436e5102 Versuch, das Gefühl in die Musik zu legen
+9797c822ae Hat sich verliebt und versucht, dieses Gefühl durch die Melodie auszudrücken.
+6d964c76e3 {0} errötete und nickte. Die Melodie klang an diesem Tag etwas sanfter.
+06bb9d265e Konzentrier dich erst mal aufs Üben
+64d8d68f4c „Da haben Sie wohl recht …“ {0} lächelte und schaltete das Metronom ein.
+3e35b9feb6 Als guter Freund in der Nähe bleiben
+a1cc2e9b5b {0} wirkte erleichtert und ging mit dem Register nach Hause.
+ebc53bb1ef {0} ({1}) aus dem dritten Jahr kam wegen der Zukunft: „Ich habe meiner Familie gesagt, dass ich Musik studieren will, aber sie sind dagegen …“
+e8b200485a Zuerst mit dem eigenen Spiel überzeugen
+456d9d39fd Als die Zukunft unklar war, hieß es, zuerst mit dem eigenen Klang zu überzeugen.
+196d10ee47 Von da an war {0} jeden Morgen als Erstes im Musikraum.
+8cd2003e37 Gemeinsam mit der Familie sprechen
+d5170cf6d6 Der Betreuer sprach mit der Familie über die Zukunft.
+18500e24be Ihr habt zu dritt gesprochen. Entschieden ist noch nichts, aber die Familie kommt zum Jahreskonzert.
+1cefeab541 Musik und Schule gleich wichtig nehmen
+e64058ac44 {0} lernt im Zug morgens Vokabeln und spielt nach dem Unterricht.
+2974be6cd9 {0} ({1}) sagte leise: „Eigentlich wollte ich {2} spielen.“
+49b7a75bc5 Gemeinsam das Gute am jetzigen Instrument finden
+cdb9430dae Wollte eigentlich {0} spielen, fand aber, was am jetzigen Instrument schön ist.
+5c38554770 Ihr habt das Instrument in der Originalaufnahme gesucht. „Dieser Klang war {0}?“ Die Augen wurden ganz groß.
+21f92c768d Es in der Pause ausprobieren lassen
+0d279ff9aa {0} probierte in der Mittagspause {1} aus und kehrte zufrieden zum eigenen Instrument zurück.
+a83afcdb11 {0} ({1}) aus dem ersten Jahr kam leise zu dir: „{2} ist mir etwas unheimlich. Ich traue mich nicht zu fragen, wenn ich etwas nicht verstehe.“
+8ddd5ff395 Mit dem Älteren über das Erklären sprechen
+81724f245d Sprach mit dem Betreuer darüber, wie man Jüngere unterstützt.
+5ac9c00834 „So komme ich rüber?“, staunte {0}. Ab dem nächsten Tag ging {0} von sich aus auf die Jüngeren zu.
+0b6fa8cc52 Mut machen, einfach zu fragen
+606edd2837 Fasste Mut und fragte ein älteres Mitglied, das einschüchternd wirkte.
+47a6661401 Als endlich gefragt wurde, erklärte das ältere Mitglied geduldig. „Gar nicht unheimlich“, hieß es lächelnd.
+9f253bae91 {0} ({1}) fragte: „Ich weiß nicht, wie ich den Jüngeren etwas beibringen soll.“
+dfa8eb1c47 Daran denken, was dir beim Lernen geholfen hat
+b1a8e56c27 Tat sich mit dem Unterrichten schwer und erinnerte sich daran, was als Anfänger geholfen hatte.
+4b0e773621 {0} dachte kurz nach: „Ich fange damit an, neben ihnen zu spielen.“
+417136cc94 Zuerst einen guten Klang vormachen
+a4d4140f62 {0} begann mit langen Tönen neben dem Jüngeren. Der Registerklang näherte sich dem von {1}.
+886cdb6f7f {0} ({1}) zeigte dir das Handy: „Ich habe ein Übungsvideo gepostet, und jemand Fremdes fand meinen Klang schön!“
+aabd2bba7d Mehr Leute zuhören lassen
+35b20894ec {0} überlegte fröhlich, was als Nächstes kommt. Vor anderen zu spielen macht langsam Spaß.
+d3f5d3d1fe Aufnahmen nutzen, um sich selbst zu hören
+a10af95c1d Beim Nachhören fielen Intonationsprobleme jetzt von selbst auf.
+ccff122d2f {0} ({1}) sagte: „Ich höre gerade total viel Jazz. Ich swinge das Selbstwahlstück ganz unbewusst.“
+ad4f26516d Dieses Rhythmusgefühl behalten
+be9a0c2b5c {0} hörte in den Pausen viel Jazz. Das Spiel in der Probe wurde rhythmisch lebendiger.
+7b3bc43ecc Auch gerade spielen lernen
+9ce17efb3b „Wär doch cool, beides zu können, oder?“, sagte {0} und schaltete das Metronom ein.
+c5904b1ce5 {0} ({1}) fragte: „Bei langen Tönen geht mir einfach die Luft aus.“
+1a8eea1486 Jeden Morgen ein bisschen laufen
+bf45ab067e Hatte zu wenig Luft und beschloss, jeden Morgen zu laufen.
+b4fe6c1cbe {0} lief ab da morgens zwei Runden auf dem Sportplatz, bevor es in den Musikraum ging.
+6840664f69 Gemeinsam die Atmung üben
+2579f1116e Auf dem Rücken liegend, ein Schulbuch auf dem Bauch, wurde das Einatmen geübt. „Mein Bauch bewegt sich!“, hieß es lachend.
+b2d5e42d4d {0} ({1}) sagte: „Ich habe das Gefühl, alle zu stören, wenn ich laut spiele.“
+c8a2fc5b3d Sagen, dass du den Klang hören willst
+e6d999bf42 Bekam zu hören: „Ich will deinen Klang hören.“
+88667c90b2 In der nächsten Probe war der Klang von {0} zum ersten Mal deutlich zu hören.
+6fa49c41d6 Im Register reihum allein spielen
+c4aeeba39b Alle spielten nacheinander allein, und nach jedem gab es Applaus.
+62cfcb2c52 {0} ({1}) sah müde aus: „Abends zocke ich immer zu lange … Das Morgentraining ist hart.“
+05b95366dd Gaming nur am Wochenende
+9eed42f576 „Ich versuch's …“, sagte {0} und stellte einen Timer am Handy.
+f02bb5104c Rhythmusspiele könnten beim Spielen helfen
+bfbfa2f11d „Echt?“ Die Augen leuchteten. Am nächsten Tag waren die Offbeats viel stabiler.
+a17f2d9d6b {0} ({1}) fragte: „Ich hätte gern einen Nebenjob. Darf ich einmal pro Woche beim Training fehlen?“
+35a7eac8a6 Einmal pro Woche ist in Ordnung
+ca09ac4966 {0} wirkte erleichtert und spielt an den anderen Tagen umso intensiver.
+a3a9434d7b Bitten, sich bis zum Wettbewerb auf die Band zu konzentrieren
+ea76138fcf {0} wirkte etwas enttäuscht: „Dann fange ich nach dem Wettbewerb an.“
+be925f2b4b {0} ({1}) kam blass herein: „Meine Noten waren schlecht. Meine Eltern sagen, ich soll die Band verlassen …“
+69c7f7cfcd Eine Lerngruppe der Band organisieren
+53c32990d8 Nach schlechten Noten organisierte die Band eine Lerngruppe.
+f4f0e3b87e Nach der Probe halfen die Fachstarken den anderen. Beim nächsten Test stiegen bei allen die Noten ein wenig.
+93535cd7b9 Als Betreuer mit der Familie sprechen
+f74036260a Du hast angerufen und erklärt, wie sehr sich {0} jeden Tag einsetzt. Die Band darf bleiben.
