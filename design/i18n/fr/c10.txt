@@ -1,0 +1,136 @@
+3e5ebaec88 On a rompu
+fa443c0a0f On m'a dit non
+276dc711b4 {0} ({1}) a l'air abattu. Quand vous demandez, un petit sourire : « {2}… »
+16992f756f Tu pourrais jouer une mélodie douce-amère, maintenant
+dbdff31bed La semaine du chagrin d'amour, a joué la mélodie avec ce sentiment.
+618d5a5efc {0} a un peu pleuré, puis a rejoué encore et encore le passage lent. Le son a gagné en profondeur.
+b425d5d23a Va chanter au karaoké avec les autres
+6dd5832c5d Sortie avec le pupitre pour chanter à pleins poumons. Le lendemain, le visage était apaisé.
+0628ce6ce6 {0} ({1}) arrive, rouge écarlate : « Je veux dire à {2} ce que je ressens… Qu'en pensez-vous ? »
+643a1352f5 Lance-toi et dis-le
+99e7849a25 Le lendemain, {0} et {1} portaient les instruments côte à côte, un peu gênés.
+583c17047c « On m'a dit non », dit {0} en souriant. Mais en répétition, le jeu était le même que d'habitude.
+e152d9f4df Et si tu écrivais une lettre ?
+cd9ed74535 La réponse à la lettre : « Moi aussi ». {0} a passé la journée à griffonner sur sa partition.
+33c01d63ee La réponse : « Désolé, mais ça m'a fait plaisir ». {0} a glissé le brouillon de la lettre dans son classeur de partitions.
+86e1156d13 Attends la fin du concours
+e471fc6190 « … D'accord. D'ici là, je me concentre sur le travail », dit {0}.
+403ee19952 Pendant la répétition, vous remarquez que {0} et {1} échangent des regards. Tout l'orchestre sait déjà qu'ils sortent ensemble.
+af22b258b8 Les regarder avec bienveillance
+e0205d9bd7 Leur jeu sonnait joyeux, et l'ambiance s'est un peu adoucie.
+4f22a1bb1c Rester concentrés pendant les répétitions
+a42d3219f5 « Oui », ont-ils répondu ensemble. Ils ont été plus attentifs ensuite.
+60d39a2093 Leur proposer un duo
+b320a48bf3 A travaillé un duo seul à seul avec {0}.
+1449936197 Après les cours, tous les deux ont commencé un duo dans un coin de la salle de musique. Leurs respirations s'accordaient parfaitement.
+40df6f4705 On dirait que {0} et {1} se sont disputés. Ils s'évitent du regard et les autres marchent sur des œufs.
+977490e0c3 Écouter chacun séparément
+d52d74ecc8 Vous les avez écoutés avec attention, mais ils ont choisi des chemins différents. Ils ont tout de même bien joué en répétition.
+fa78044019 Après avoir parlé, ils semblent s'être réconciliés. Le lendemain, ils sont rentrés ensemble.
+76a5e9bce4 Leur demander de laisser ça hors de l'orchestre
+9c12754e22 Ils ont joué normalement en répétition, mais semblent avoir rompu.
+46484874bd Ils se sont comportés normalement en répétition et se sont, semble-t-il, réconciliés sur le chemin du retour.
+d9aa9e825f Laisser faire le temps
+907ce79d23 Après une période tendue, ils ont rompu.
+7c77f977c1 Une semaine de gêne, puis tout est revenu à la normale sans bruit.
+a0422bc285 {0} ({1}) adore astiquer son instrument : « Je ne vois pas le temps passer. »
+2c24161f67 Ce soin se verra aussi dans ton son
+87ea7ac540 Tout content, {0} a commencé les notes tenues sur l'instrument étincelant.
+88a533a371 Lui confier l'entretien des instruments du pupitre
+7ea476b968 {0} a montré au pupitre comment entretenir les instruments. Ils sonnent tous plus librement.
+b7b4b7cd69 {0} ({1}) a dit : « Un ami du collège est dans l'orchestre de {2}. Je ne veux surtout pas perdre contre lui au concours. »
+e2a4a858eb Bel objectif. Planifions le travail ensemble
+b5117c63c3 {0} a prévu un peu de travail chaque jour, en commençant par ses points faibles.
+5a8cf54221 Tu peux aussi apprendre de l'orchestre de ton ami
+c080b1e868 {0} est allé au concert du lycée de son ami et a raconté : « Leurs graves étaient incroyables. »
+5ca800682b Après la répétition, {0} ({1}) a dit timidement : « Cette répétition m'a tellement ému que j'ai failli pleurer. »
+04f02a7253 Ce sentiment, c'est aussi la musique
+5443a3d00d Presque ému aux larmes en répétition, s'est entendu dire que ce sentiment, c'est aussi la musique.
+3ff44706d1 {0} a souri timidement.
+a2d7b41178 Note sur la partition le passage qui t'a ému
+191f9dc875 {0} a entouré l'endroit où la mélodie monte vers l'aigu.
+c9b5a7780b {0} ({1}) a confié : « Un jour, j'aimerais diriger. »
+31dd13a047 Tu veux d'abord lire le conducteur ?
+7d1355355a {0} a emprunté le conducteur : « Je ne savais pas que les autres parties faisaient tout ça. »
+0c3ad92748 Essaie de diriger la répétition de technique
+5fdbedd8db {0} a dirigé la répétition de technique. Les autres ont suivi, très sérieux.
+6d3e4f9546 {0} ({1}) tend un cahier : « J'ai essayé de composer un morceau. C'est bizarre ? »
+c03cd3b10a Faire jouer le pupitre
+b0419e9804 Le pupitre a joué un morceau de sa composition.
+5adb9e3d86 Le pupitre a joué le petit morceau ; {0} écoutait, presque en larmes.
+7bce9bc9be Apprends aussi comment fonctionnent les accords
+46bd85977e Vous avez prêté un livre d'harmonie. « Voilà pourquoi ça sonne ici », dit {0} en hochant la tête.
+547a62e6ac {0} ({1}) est venu s'excuser : « À cause des retards de train, j'arrive souvent en retard le matin. »
+e05cb8be1c Pas besoin de forcer pour le matin
+4f65c6a97d {0} a eu l'air soulagé. En échange, l'arrivée en salle de musique se fait plus tôt après les cours.
+439df3f80e Tu pourrais prendre un train plus tôt ?
+be1b1f8c3c {0} prend maintenant un train plus tôt et joue des notes tenues seul dans la salle de musique silencieuse.
+c9c3fb1ca5 {0} ({1}) a dit : « Je veux m'investir à fond dans la fête de classe et dans l'orchestre. »
+7d48dce532 Faisons bien les deux
+dd21036855 {0} court partout : la classe pendant les pauses, l'orchestre après les cours.
+31553fd684 Mets aussi la musique dans la fête de classe
+57605247ff {0} jouera à la fête de classe. Ça fait aussi de la publicité pour l'orchestre.
+3f67083de0 {0} ({1}) est venu demander conseil : « L'ambiance de l'orchestre est un peu tendue ces temps-ci. »
+074b6eb9d3 Tu peux aider à détendre l'ambiance ?
+73745981cf Le professeur responsable lui a demandé d'aider à améliorer l'ambiance.
+e62c2555a4 {0} a discuté avec tout le monde pendant les pauses. Les rires sont revenus dans la salle de musique.
+45dacb6de0 Prendre un moment pour que tous parlent
+6f299366be Avant la répétition, tout le monde s'est assis en cercle. Quelques choses difficiles à dire sont enfin sorties.
+824ed44638 {0} ({1}) a dit : « Je n'arrive pas à m'accorder avec le pupitre d'à côté. Je ne sais plus où est ma note. »
+288c519c6d Écoute ton propre son sans regarder l'accordeur
+5d16bc1b11 {0} s'est mis à fermer les yeux pour écouter les battements entre sa note et celle de l'accordeur.
+cb017ab75b Accorder des accords entre pupitres
+ff3e03918d Les deux pupitres ont tenu un accord. Quand il s'est accordé, ils se sont regardés en souriant.
+7e1864f176 {0} ({1}) a demandé, hésitant : « Mon artiste préféré donne un concert. Je peux manquer la répétition du week-end… ? »
+3d750b2497 Vas-y et profite
+b5ed453907 Le lundi, {0} ne parlait que du rappel. Même le son était plus lumineux.
+bc9f435c63 Observe comment les pros tiennent la scène
+b8299dabd4 « Les gens sur scène regardent vraiment le public », a raconté {0}.
+70b19b0b7a {0} ({1}) a dit : « Un jour, je veux mon propre instrument. Mais c'est tellement cher… »
+5a709b86bf Prends soin de l'instrument de l'orchestre d'ici là
+a0579dd069 {0} a rangé avec soin l'instrument du lycée : « Celui-ci a un très beau son. »
+8a29ddeea6 Tu veux en essayer au magasin ?
+b50984cd08 Essai d'instruments en magasin pendant le jour de repos. « Les bons instruments prennent le souffle si facilement ! »
+3749f5b66a {0} ({1}) a demandé conseil : « J'ai déjà peur que mes mains tremblent au prochain concert. »
+561da707c8 Choisis un rituel avant de jouer
+c5981422f4 A décidé de respirer profondément et d'imaginer la première note avant de jouer.
+97eec98d72 {0} a écrit « Respirer. Première note. » en marge de sa partition.
+0051c44997 Continue à jouer devant les autres
+8707e590ac A joué une fois par jour devant le pupitre. Au troisième jour, les mains ne tremblaient plus.
+b5c434ac3a {0} ({1}), capitaine, est resté après la répétition : « Je suis capitaine, mais je n'arrive pas à rassembler tout le monde… »
+56c308ca83 Partage le travail avec la vice-capitaine et les chefs de pupitre
+9998fff223 A décidé de partager le travail de capitaine au lieu de tout porter seul.
+7bb44194da Le lendemain, {0} a réuni la vice-capitaine et les chefs de pupitre pour répartir les rôles. L'ambiance s'est allégée.
+0357c32d41 Commence par guider avec ton propre son
+11a4b8b371 {0} est arrivé avant tout le monde et a commencé les notes tenues.
+877516dda8 {0} ({1}), chef de pupitre, a dit : « Le son du pupitre ne s'unifie pas. J'enseigne mal ? »
+bf182a483f Prendre le temps de s'accorder lentement en pupitre
+da1f1d6a3d Le pupitre de {0} s'est mis à s'accorder à l'oreille dans un coin de la salle de musique, sans regarder l'accordeur.
+3d338ea451 Félicite aussi ce qui va bien
+2fd10221c5 Quand {0} a complimenté le son d'un plus jeune, son visage s'est illuminé.
+b2234f38c8 {0} ({1}), tout juste arrivé, a dit à voix basse : « L'orchestre du lycée, c'est plus dur que prévu… Je vais suivre ? »
+da1abd5bfc Tout le monde passe par là. Prends ton temps
+e99112c9f4 Tout juste arrivé, a été rassuré qu'on lui dise de prendre son temps.
+811c16fb2d {0} a semblé se détendre un peu.
+9f9d9dc096 Demande conseil aux aînés du pupitre
+832a01ead5 Un aîné a commencé par montrer comment monter l'instrument. Après la répétition, le pupitre a marché ensemble jusqu'à la gare.
+21ef042271 {0} ({1}) fixait la partie du morceau libre : « C'est un solo… Je vais vraiment y arriver ? »
+38cf9053ff Travaillons-le ensemble, petit à petit
+b6d8b1a908 A travaillé le solo du morceau libre petit à petit avec le professeur responsable.
+0325a2c4b6 Après les cours, {0} a joué le solo lentement, encore et encore.
+8400e750f0 Imagine la scène en jouant
+60ca852ed1 {0} a fermé les yeux et imaginé le public de la salle. Le son s'est un peu affirmé.
+f03f502826 Après l'audition, {0} ({1}), remplaçant de terminale, a dit doucement : « Je voulais jouer à mon dernier concours… »
+ead32bcb19 Donne ton plus beau son au concert annuel
+95d1589cf7 N'a pas pu jouer au dernier concours, mais a décidé de donner son plus beau son au concert annuel.
+46fde01544 Dès ce jour, {0} a commencé à travailler le morceau du concert annuel.
+bd0ee8b6ca Soutiens tout le monde depuis les coulisses
+932cf95310 A soutenu l'orchestre depuis les coulisses au concours.
+661ae8158d « Le transport des instruments et les encouragements, je m'en charge », dit {0} en souriant.
+795017f960 Après le concours, {0} ({1}), en terminale, a dit : « Quelle frustration… et l'an prochain je ne serai plus là. »
+54681305aa Transmets ce sentiment aux plus jeunes
+2ec932cecc A transmis aux plus jeunes la frustration du concours.
+5dd60def83 {0} a réuni les plus jeunes pour partager ce que le concours lui a appris. Tous écoutaient attentivement.
+e97a1ac431 Prends ta revanche au concert annuel
+fdce0ced91 « On fera un super concert annuel », dit {0}, le regard tourné vers l'avenir.
+e6be8c6e5a {0} ({1}) vous regarde droit dans les yeux : « Vous pensez vraiment que cet orchestre peut viser le national ? »

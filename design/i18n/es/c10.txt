@@ -1,0 +1,136 @@
+3e5ebaec88 Lo dejamos
+fa443c0a0f Me rechazaron
+276dc711b4 {0} ({1}) está decaído. Al preguntarle, sonrió apenas: «{2}…»
+16992f756f Quizá ahora puedas tocar una melodía agridulce
+dbdff31bed La semana del desamor, tocó la melodía con ese sentimiento.
+618d5a5efc {0} lloró un poco y luego tocó una y otra vez el pasaje lento. El sonido ganó profundidad.
+b425d5d23a Ve a cantar karaoke con todos
+6dd5832c5d Salió con su sección y cantó a todo pulmón. Al día siguiente tenía otra cara.
+0628ce6ce6 {0} ({1}) vino rojo como un tomate: «Quiero decirle a {2} lo que siento… ¿Qué opina, profe?»
+643a1352f5 Anímate y díselo
+99e7849a25 Al día siguiente, {0} y {1} cargaban los instrumentos lado a lado, algo cohibidos.
+583c17047c «Me rechazaron», dijo {0} sonriendo. Pero en el ensayo tocó como siempre.
+e152d9f4df ¿Y si lo escribes en una carta?
+cd9ed74535 La respuesta a la carta fue «Yo también». {0} pasó el día escribiendo en su partitura.
+33c01d63ee La respuesta fue «Lo siento, pero me alegró saberlo». {0} guardó el borrador de la carta en su carpeta de partituras.
+86e1156d13 Espera a que termine el concurso
+e471fc6190 «…Vale. Hasta entonces me centraré en practicar», dijo {0}.
+403ee19952 Durante el ensayo notaste que {0} y {1} se hacían señas con la mirada. Toda la banda sabe ya que salen juntos.
+af22b258b8 Mirarlos con cariño
+e0205d9bd7 Su forma de tocar sonaba alegre, y el ambiente de la banda se suavizó un poco.
+4f22a1bb1c Que en la práctica se centren en la música
+a42d3219f5 «Sí», respondieron a la vez. Desde entonces estuvieron más atentos en la práctica.
+60d39a2093 Proponles tocar un dúo
+b320a48bf3 Practicó un dúo a solas con {0}.
+1449936197 Después de clase empezaron a ensayar un dúo en un rincón del aula de música. Respiraban a la par.
+40df6f4705 Parece que {0} y {1} se han peleado. No se miran, y los demás andan con pies de plomo.
+977490e0c3 Escuchar a cada uno por separado
+d52d74ecc8 Los escuchaste con calma, pero eligieron caminos distintos. Aun así, tocaron bien en el ensayo.
+fa78044019 Después de hablar parecen haberse reconciliado. Al día siguiente volvieron a casa juntos.
+76a5e9bce4 Pedirles que lo dejen fuera de la banda
+9c12754e22 En la banda tocaron como siempre, pero parece que lo dejaron.
+46484874bd En la práctica se comportaron con normalidad y, al parecer, se reconciliaron de camino a casa.
+d9aa9e825f Dejar que el tiempo lo arregle
+907ce79d23 Tras una temporada tensa, lo dejaron.
+7c77f977c1 Hubo tensión cerca de una semana, y luego todo volvió a la normalidad sin más.
+a0422bc285 A {0} ({1}) le encanta pulir su instrumento: «Se me pasa el tiempo volando».
+2c24161f67 Ese cuidado también se nota en tu sonido
+87ea7ac540 Contento, {0} empezó notas largas con el instrumento reluciente.
+88a533a371 Encárgale el cuidado de los instrumentos de la sección
+7ea476b968 {0} enseñó a la sección a mantener sus instrumentos. Ahora todos suenan con más soltura.
+b7b4b7cd69 {0} ({1}) dijo: «Un amigo de secundaria está en la banda de {2}. No quiero perder contra él en el concurso».
+e2a4a858eb Buena meta. Planeemos la práctica juntos
+b5117c63c3 {0} hizo un plan para practicar un poco cada día, empezando por sus puntos débiles.
+5a8cf54221 También puedes aprender de la banda de tu amigo
+c080b1e868 {0} fue al concierto de la escuela de su amigo y contó: «Sus graves eran impresionantes».
+5ca800682b Tras el ensayo, {0} ({1}) dijo con timidez: «Ese ensayo me emocionó tanto que casi lloro».
+04f02a7253 Ese sentimiento también es música
+5443a3d00d Casi lloró de emoción en el ensayo y le dijeron que ese sentimiento también es música.
+3ff44706d1 {0} sonrió con timidez.
+a2d7b41178 Marca en la partitura el momento que te emocionó
+191f9dc875 {0} marcó con un círculo el punto donde la melodía sube a la nota aguda.
+c9b5a7780b {0} ({1}) confesó: «Algún día me gustaría dirigir».
+31dd13a047 ¿Quieres leer primero la partitura general?
+7d1355355a {0} pidió prestada la partitura general: «No sabía que las otras partes hacían todo esto».
+0c3ad92748 Prueba a dirigir el ensayo de técnica
+5fdbedd8db {0} dirigió el ensayo de técnica. Los demás lo siguieron muy concentrados.
+6d3e4f9546 {0} ({1}) te tendió un cuaderno: «He intentado componer una pieza. ¿Suena rara?»
+c03cd3b10a Que la sección la toque
+b0419e9804 La sección tocó una pieza que había compuesto.
+5adb9e3d86 La sección tocó la pieza corta mientras {0} escuchaba, al borde de las lágrimas.
+7bce9bc9be Aprende también cómo funcionan los acordes
+46bd85977e Le prestaste un libro de armonía. «Por eso suena así aquí», dijo {0}, asintiendo.
+547a62e6ac {0} ({1}) vino a disculparse: «Por los retrasos del tren llego tarde a la práctica de la mañana».
+e05cb8be1c No te fuerces con la práctica de la mañana
+4f65c6a97d {0} se quedó aliviado. A cambio, ahora llega antes al aula de música por la tarde.
+439df3f80e ¿Puedes probar con un tren antes?
+be1b1f8c3c {0} empezó a tomar un tren antes y a tocar notas largas en el aula de música, en silencio.
+c9c3fb1ca5 {0} ({1}) dijo: «Quiero darlo todo tanto en el acto de la clase como en la banda».
+7d48dce532 Hagamos bien las dos cosas
+dd21036855 {0} corría de un lado a otro: la clase en los recreos y la banda por la tarde.
+31553fd684 Usa la música también en el acto de la clase
+57605247ff {0} tocará en el acto de la clase. Parece que también sirve de publicidad para la banda.
+3f67083de0 {0} ({1}) vino a consultarte: «Últimamente el ambiente de la banda está algo tenso».
+074b6eb9d3 ¿Me ayudas a mejorar el ambiente?
+73745981cf El profesor responsable le pidió que ayudara a animar el ambiente de la banda.
+e62c2555a4 {0} charló con todos en los descansos. Las risas volvieron al aula de música.
+45dacb6de0 Buscar un rato para que hablen todos
+6f299366be Antes de practicar se sentaron en círculo. Salieron algunas cosas que costaba decir.
+824ed44638 {0} ({1}) dijo: «No consigo afinar con la sección de al lado. Ya no sé cuál es mi nota».
+288c519c6d Escucha tu propio sonido sin mirar el afinador
+5d16bc1b11 {0} empezó a cerrar los ojos y escuchar los batimentos entre su nota y la del afinador.
+cb017ab75b Afinar acordes entre secciones
+ff3e03918d Las dos secciones sostuvieron un acorde. Cuando quedó afinado, se miraron y sonrieron.
+7e1864f176 {0} ({1}) preguntó con timidez: «Mi artista favorito da un concierto. ¿Puedo faltar al ensayo del fin de semana…?»
+3d750b2497 Ve y disfrútalo
+b5ed453907 El lunes, {0} no paraba de hablar del bis. Hasta su sonido era más alegre.
+bc9f435c63 Aprende de cómo se mueven los profesionales en el escenario
+b8299dabd4 «Los de arriba del escenario miran de verdad al público», contó {0}.
+70b19b0b7a {0} ({1}) dijo: «Algún día quiero tener mi propio instrumento. Pero son carísimos…»
+5a709b86bf Cuida el instrumento de la banda hasta ese día
+a0579dd069 {0} guardó con cuidado el instrumento de la escuela: «Este tiene un sonido precioso».
+8a29ddeea6 ¿Quieres probar algunos en la tienda?
+b50984cd08 En su día libre probó instrumentos en una tienda. «Los buenos se llevan el aire sin esfuerzo», dijo emocionado.
+3749f5b66a {0} ({1}) vino a consultarte: «Ya me preocupa que me tiemblen las manos en la próxima actuación».
+561da707c8 Elige una rutina para antes de actuar
+c5981422f4 Decidió respirar hondo e imaginar la primera nota antes de actuar.
+97eec98d72 {0} escribió «Respirar hondo. Primera nota.» en el margen de su partitura.
+0051c44997 Sigue practicando delante de los demás
+8707e590ac Tocó una vez al día delante de su sección. Al tercer día ya no le temblaban las manos.
+b5c434ac3a {0} ({1}), a cargo de la capitanía, se quedó tras la práctica: «Me toca guiar la banda, pero no logro unir a todos…»
+56c308ca83 Reparte el trabajo con la subcapitanía y los jefes de sección
+9998fff223 Decidió repartir el trabajo de capitán en vez de cargar con todo.
+7bb44194da Al día siguiente, {0} reunió a la subcapitanía y a los jefes de sección para repartir tareas. El ambiente se aligeró.
+0357c32d41 Empieza por guiar con tu propio sonido
+11a4b8b371 {0} llegó antes que nadie y empezó con las notas largas.
+877516dda8 {0} ({1}), al frente de su sección, dijo: «El sonido de la sección no empasta. ¿Enseño mal?»
+bf182a483f Buscar tiempo para afinar despacio en sección
+da1f1d6a3d La sección de {0} empezó a afinar de oído en un rincón del aula de música, sin mirar el afinador.
+3d338ea451 Elogia también lo que va bien
+2fd10221c5 Cuando {0} elogió el sonido de un compañero menor, a este se le iluminó la cara.
+b2234f38c8 {0} ({1}), recién llegado, dijo en voz baja: «La banda del instituto es más dura de lo que creía… ¿Podré seguir el ritmo?»
+da1abd5bfc Todos empiezan así. Ve a tu ritmo
+e99112c9f4 Recién llegado, se tranquilizó al oír que podía ir a su ritmo.
+811c16fb2d {0} pareció relajarse un poco.
+9f9d9dc096 Pregunta a los mayores de tu sección
+832a01ead5 Un compañero mayor empezó por enseñarle a montar el instrumento. Al salir, la sección fue junta hasta la estación.
+21ef042271 {0} ({1}) miraba la partitura de la obra libre: «Aquí hay un solo… ¿De verdad podré tocarlo?»
+38cf9053ff Practiquémoslo juntos, poco a poco
+b6d8b1a908 Practicó el solo de la obra libre poco a poco con el profesor responsable.
+0325a2c4b6 Después de clase, {0} tocó el solo despacio, una y otra vez.
+8400e750f0 Imagina el escenario mientras tocas
+60ca852ed1 {0} cerró los ojos e imaginó el público de la sala. El sonido creció un poco.
+f03f502826 Tras la audición, {0} ({1}), de tercero y en la reserva, dijo en voz baja: «Quería tocar en mi último concurso…»
+ead32bcb19 Da tu mejor sonido en el concierto anual
+95d1589cf7 No pudo tocar en el último concurso, pero decidió dar su mejor sonido en el concierto anual.
+46fde01544 Desde ese día, {0} empezó a practicar la obra del concierto anual.
+bd0ee8b6ca Apoya a todos desde bastidores
+932cf95310 Apoyó a la banda desde bastidores en el concurso.
+661ae8158d «Dejen en mis manos cargar los instrumentos y animar», dijo {0} sonriendo.
+795017f960 Tras el concurso, {0} ({1}), de tercero, dijo: «Qué rabia… y el año que viene ya no estaré».
+54681305aa Transmite ese sentimiento a los menores
+2ec932cecc Confió a los menores la espina del concurso.
+5dd60def83 {0} reunió a los menores y les contó lo que aprendió en el concurso. Todos escucharon con atención.
+e97a1ac431 Que el concierto anual sea tu respuesta
+fdce0ced91 «Haremos un gran concierto anual», dijo {0}, mirando al frente.
+e6be8c6e5a {0} ({1}) te miró a los ojos: «¿De verdad cree que esta banda puede aspirar al nacional?»

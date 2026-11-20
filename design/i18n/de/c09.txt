@@ -9,7 +9,7 @@ ede17cd0e7 Das Üben zu Hause wurde auf dreißig Minuten begrenzt. Im Musikraum 
 88fe51b626 {0} ({1}) starrt beim Spielen die ganze Zeit auf die Nadel des Stimmgeräts.
 853dd9481a Das Stimmgerät umdrehen und nach Gehör spielen
 c153671a2e Übte, mit umgedrehtem Stimmgerät nach Gehör zu intonieren.
-5a5f65c337 Anfangs wirkte {0} unsicher, hörte dann aber nach und nach die Schwebungen zum Nachbarn.
+5a5f65c337 Anfangs wirkte es unsicher, doch nach und nach waren die Schwebungen zum Nachbarn zu hören.
 9731bdeafc Im Register gehaltene Akkorde stimmen
 8a6ce621c7 Das Register übte, Akkorde zu halten und gemeinsam zu stimmen.
 9a9f35a968 Das Register {0} hielt einen Akkord. Als er endlich zusammen klang, strahlten alle.

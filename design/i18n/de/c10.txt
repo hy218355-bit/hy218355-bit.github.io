@@ -1,0 +1,136 @@
+3e5ebaec88 Wir haben Schluss gemacht
+fa443c0a0f Ich habe einen Korb bekommen
+276dc711b4 {0} ({1}) wirkt niedergeschlagen. Auf Nachfrage kommt nur ein schwaches Lächeln: „{2} …“
+16992f756f Jetzt gelingt dir vielleicht eine wehmütige Melodie
+dbdff31bed In der Woche des Liebeskummers die Melodie mit genau diesem Gefühl gespielt.
+618d5a5efc {0} weinte ein wenig und spielte dann immer wieder die langsame Stelle. Der Klang wurde tiefer.
+b425d5d23a Geh mit den anderen zum Karaoke
+6dd5832c5d Mit dem Register ausgegangen und aus voller Kehle gesungen. Am nächsten Tag ein ganz befreites Gesicht.
+0628ce6ce6 {0} ({1}) kommt mit knallrotem Gesicht: „Ich will {2} sagen, was ich fühle … Was meinen Sie?“
+643a1352f5 Trau dich und sag es
+99e7849a25 Am nächsten Tag trugen {0} und {1} nebeneinander die Instrumente, beide etwas verlegen.
+583c17047c „Ich habe einen Korb bekommen“, sagte {0} lächelnd. In der Probe wurde aber gespielt wie immer.
+e152d9f4df Wie wäre es mit einem Brief?
+cd9ed74535 Die Antwort auf den Brief war „Ich auch“. {0} kritzelte den ganzen Tag in die Noten.
+33c01d63ee Die Antwort war: „Tut mir leid, aber ich habe mich gefreut.“ {0} steckte den Briefentwurf leise in die Notenmappe.
+86e1156d13 Warte bis nach dem Wettbewerb
+e471fc6190 „… Mach ich. Bis dahin konzentriere ich mich aufs Üben“, sagte {0}.
+403ee19952 In der Probe fällt dir auf, dass {0} und {1} sich Blicke zuwerfen. Die ganze Band weiß längst, dass die beiden zusammen sind.
+af22b258b8 Wohlwollend zusehen
+e0205d9bd7 Ihr Spiel klang irgendwie fröhlich, und die Stimmung in der Band wurde etwas weicher.
+4f22a1bb1c Beim Üben bitte bei der Sache bleiben
+a42d3219f5 „Ja“, antworteten beide gleichzeitig. Danach waren sie beim Üben aufmerksamer.
+60d39a2093 Schlag ihnen ein Duett vor
+b320a48bf3 Mit {0} zu zweit ein Duett geübt.
+1449936197 Nach dem Unterricht probten die beiden in einer Ecke des Musikraums ein Duett. Ihr Atem passte perfekt zusammen.
+40df6f4705 Anscheinend haben sich {0} und {1} gestritten. Sie sehen sich nicht an, und die anderen sind vorsichtig.
+977490e0c3 Beide einzeln anhören
+d52d74ecc8 Du hast in Ruhe zugehört, doch die beiden gingen getrennte Wege. In der Probe spielten sie trotzdem ordentlich.
+fa78044019 Nach dem Gespräch haben sie sich wohl versöhnt. Am nächsten Tag gingen sie zusammen nach Hause.
+76a5e9bce4 Bitten, es aus der Band herauszuhalten
+9c12754e22 In der Band spielten sie wieder normal, aber sie haben sich wohl getrennt.
+46484874bd Beim Üben verhielten sie sich normal und haben sich anscheinend auf dem Heimweg versöhnt.
+d9aa9e825f Der Zeit überlassen
+907ce79d23 Nach einer angespannten Zeit trennten sich die beiden.
+7c77f977c1 Etwa eine Woche war es unangenehm, dann war alles still wieder wie vorher.
+a0422bc285 {0} ({1}) poliert das Instrument wohl leidenschaftlich gern: „Dabei vergesse ich die Zeit.“
+2c24161f67 Diese Sorgfalt hört man auch im Klang
+87ea7ac540 Zufrieden begann {0} mit langen Tönen auf dem glänzenden Instrument.
+88a533a371 Die Instrumentenpflege des Registers übertragen
+7ea476b968 {0} zeigte dem Register, wie man die Instrumente pflegt. Alle Instrumente klingen jetzt freier.
+b7b4b7cd69 {0} ({1}) sagte: „Ein Freund aus der Mittelschule spielt in der Band von {2}. Beim Wettbewerb will ich auf keinen Fall verlieren.“
+e2a4a858eb Gutes Ziel. Lass uns gemeinsam einen Übeplan machen
+b5117c63c3 {0} plante, jeden Tag ein wenig zu üben, angefangen bei den Schwächen.
+5a8cf54221 Du kannst auch von der Band deines Freundes lernen
+c080b1e868 {0} besuchte das Konzert der Schule des Freundes und berichtete: „Ihre tiefen Stimmen waren unglaublich.“
+5ca800682b Nach der Probe sagte {0} ({1}) verlegen: „Die Probe hat mich so berührt, dass ich fast geweint hätte.“
+04f02a7253 Genau dieses Gefühl ist Musik
+5443a3d00d Bei der Probe fast zu Tränen gerührt und gehört, dass genau dieses Gefühl Musik ist.
+3ff44706d1 {0} lächelte verlegen.
+a2d7b41178 Markier die berührende Stelle in den Noten
+191f9dc875 {0} kreiste die Stelle ein, an der die Melodie zum hohen Ton aufsteigt.
+c9b5a7780b {0} ({1}) gestand: „Irgendwann möchte ich dirigieren.“
+31dd13a047 Willst du zuerst die Partitur lesen?
+7d1355355a {0} lieh sich die Partitur: „Ich wusste nicht, dass die anderen Stimmen all das machen.“
+0c3ad92748 Probier, die Grundlagenprobe zu dirigieren
+5fdbedd8db {0} dirigierte die Grundlagenprobe. Die anderen folgten mit ernsten Gesichtern.
+6d3e4f9546 {0} ({1}) reicht dir ein Heft: „Ich habe versucht, ein Stück zu schreiben. Klingt das komisch?“
+c03cd3b10a Das Register spielt es mal
+b0419e9804 Das Register spielte ein selbst geschriebenes Stück.
+5adb9e3d86 Das Register spielte das kurze Stück, während {0} den Tränen nahe zuhörte.
+7bce9bc9be Lern auch, wie Akkorde funktionieren
+46bd85977e Du hast ein Harmonielehrebuch geliehen. „Darum klingt es hier so“, sagte {0} nickend.
+547a62e6ac {0} ({1}) entschuldigte sich: „Wegen Zugverspätungen komme ich oft zu spät zur Morgenprobe.“
+e05cb8be1c Die Morgenprobe muss nicht sein
+4f65c6a97d {0} wirkte erleichtert und kommt dafür nach dem Unterricht früher in den Musikraum.
+439df3f80e Wie wäre es mit einem früheren Zug?
+be1b1f8c3c {0} nimmt jetzt einen früheren Zug und spielt allein lange Töne im stillen Musikraum.
+c9c3fb1ca5 {0} ({1}) sagte: „Ich will mich beim Klassenauftritt und in der Band voll einsetzen.“
+7d48dce532 Lass uns beides richtig machen
+dd21036855 {0} pendelte hin und her: in den Pausen die Klasse, nach dem Unterricht die Band.
+31553fd684 Bring die Musik auch in den Klassenauftritt ein
+57605247ff {0} spielt beim Klassenauftritt. Das ist wohl auch gute Werbung für die Band.
+3f67083de0 {0} ({1}) bat um Rat: „In der Band ist die Stimmung in letzter Zeit etwas angespannt.“
+074b6eb9d3 Kannst du helfen, die Stimmung aufzulockern?
+73745981cf Wurde vom Betreuer gebeten, für gute Stimmung in der Band zu sorgen.
+e62c2555a4 {0} plauderte in den Pausen mit allen. Im Musikraum wurde wieder gelacht.
+45dacb6de0 Zeit schaffen, in der alle reden
+6f299366be Vor der Probe saßen alle im Kreis. Manches, was schwer zu sagen war, kam endlich heraus.
+824ed44638 {0} ({1}) sagte: „Ich treffe die Stimmung des Nachbarregisters nicht. Ich weiß nicht mehr, wo mein Ton ist.“
+288c519c6d Hör auf deinen eigenen Klang, ohne aufs Stimmgerät zu schauen
+5d16bc1b11 {0} begann, mit geschlossenen Augen auf die Schwebungen zwischen dem eigenen Ton und dem des Stimmgeräts zu hören.
+cb017ab75b Akkorde zwischen den Registern stimmen
+ff3e03918d Die beiden Register hielten einen Akkord. Als er rein klang, sahen sich alle lächelnd an.
+7e1864f176 {0} ({1}) fragte zögernd: „Mein Lieblingsstar gibt ein Konzert. Darf ich die Wochenendprobe auslassen …?“
+3d750b2497 Geh hin und genieß es
+b5ed453907 Am Montag redete {0} nur von der Zugabe. Sogar der Klang war heller.
+bc9f435c63 Schau dir an, wie Profis auf der Bühne auftreten
+b8299dabd4 „Die Leute auf der Bühne schauen wirklich ins Publikum“, erzählte {0}.
+70b19b0b7a {0} ({1}) sagte: „Irgendwann will ich ein eigenes Instrument. Aber die sind so teuer …“
+5a709b86bf Pfleg bis dahin das Instrument der Band
+a0579dd069 {0} legte das Schulinstrument sorgfältig in den Koffer: „Das hier hat einen schönen Klang.“
+8a29ddeea6 Willst du im Laden ein paar ausprobieren?
+b50984cd08 Am freien Tag im Laden Instrumente ausprobiert. „Gute Instrumente nehmen den Atem so leicht an!“, hieß es begeistert.
+3749f5b66a {0} ({1}) bat um Rat: „Ich habe jetzt schon Angst, dass beim nächsten Auftritt meine Hände zittern.“
+561da707c8 Ein Ritual für vor dem Auftritt festlegen
+c5981422f4 Beschlossen, vor dem Auftritt tief durchzuatmen und sich den ersten Ton vorzustellen.
+97eec98d72 {0} schrieb „Tief atmen. Erster Ton.“ an den Rand der Noten.
+0051c44997 Weiter vor anderen spielen
+8707e590ac Jeden Tag einmal vor dem Register gespielt. Am dritten Tag zitterten die Hände nicht mehr.
+b5c434ac3a {0} ({1}) aus der Bandleitung blieb nach der Probe: „Ich soll die Band führen, aber ich kriege nicht alle zusammen …“
+56c308ca83 Teil die Arbeit mit Vize und Registerführern
+9998fff223 Beschlossen, die Arbeit als Bandsprecher zu teilen, statt alles allein zu tragen.
+7bb44194da Am nächsten Tag rief {0} Vize und Registerführer zusammen und verteilte die Aufgaben. Die Stimmung wurde leichter.
+0357c32d41 Führ zuerst mit deinem eigenen Klang
+11a4b8b371 {0} kam vor allen anderen und begann mit langen Tönen.
+877516dda8 {0} ({1}), zuständig fürs Register, sagte: „Unser Register klingt nicht zusammen. Unterrichte ich schlecht?“
+bf182a483f Zeit schaffen, im Register langsam zu stimmen
+da1f1d6a3d Das Register von {0} begann in einer Ecke des Musikraums, nur nach Gehör zu stimmen, ohne aufs Stimmgerät zu schauen.
+3d338ea451 Lob auch, was gut läuft
+2fd10221c5 Als {0} den Klang eines Jüngeren lobte, strahlte dessen Gesicht.
+b2234f38c8 Neuzugang {0} ({1}) sagte leise: „Die Schulband ist härter als gedacht … Komme ich da mit?“
+da1abd5bfc Am Anfang geht es allen so. Lass dir Zeit
+e99112c9f4 Als Neuzugang beruhigt, weil es hieß: Lass dir Zeit.
+811c16fb2d {0} schien sich etwas zu entspannen.
+9f9d9dc096 Frag die Älteren im Register
+832a01ead5 Ein Älterer zeigte zuerst, wie man das Instrument zusammenbaut. Nach der Probe ging das Register gemeinsam zum Bahnhof.
+21ef042271 {0} ({1}) starrte auf die Stimme des Selbstwahlstücks: „Das ist ein Solo … Kann ich das wirklich spielen?“
+38cf9053ff Lass es uns Stück für Stück zusammen üben
+b6d8b1a908 Das Solo im Selbstwahlstück Stück für Stück mit dem Betreuer geübt.
+0325a2c4b6 Nach dem Unterricht spielte {0} die Solostelle langsam, immer wieder.
+8400e750f0 Stell dir beim Spielen die Bühne vor
+60ca852ed1 {0} schloss die Augen und stellte sich das Publikum im Saal vor. Der Klang wurde etwas kräftiger.
+f03f502826 Nach dem Vorspiel sagte {0} ({1}), Ersatz aus der Abschlussklasse, leise: „Ich wollte bei meinem letzten Wettbewerb spielen …“
+ead32bcb19 Gib beim Jahreskonzert deinen schönsten Klang
+95d1589cf7 Konnte beim letzten Wettbewerb nicht spielen, will aber beim Jahreskonzert den schönsten Klang geben.
+46fde01544 Ab diesem Tag übte {0} das Stück für das Jahreskonzert.
+bd0ee8b6ca Unterstütz alle hinter der Bühne
+932cf95310 Hat die Band beim Wettbewerb hinter der Bühne unterstützt.
+661ae8158d „Instrumente tragen und anfeuern – das übernehme ich“, sagte {0} lächelnd.
+795017f960 Nach dem Wettbewerb sagte {0} ({1}) aus der Abschlussklasse: „So ärgerlich … und nächstes Jahr bin ich nicht mehr da.“
+54681305aa Gib dieses Gefühl an die Jüngeren weiter
+2ec932cecc Den Ärger über den Wettbewerb an die Jüngeren weitergegeben.
+5dd60def83 {0} rief die Jüngeren zusammen und erzählte, was der Wettbewerb gelehrt hatte. Alle hörten aufmerksam zu.
+e97a1ac431 Mach das Jahreskonzert zu deiner Antwort
+fdce0ced91 „Wir geben ein tolles Jahreskonzert“, sagte {0} mit Blick nach vorn.
+e6be8c6e5a {0} ({1}) sieht dich direkt an: „Glauben Sie wirklich, diese Band kann auf den Bundeswettbewerb hinarbeiten?“

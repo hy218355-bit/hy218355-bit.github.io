@@ -1,0 +1,136 @@
+3e5ebaec88 A gente terminou
+fa443c0a0f Levei um fora
+276dc711b4 {0} ({1}) está desanimado. Quando você pergunta, um sorriso fraco: “{2}…”
+16992f756f Talvez agora você consiga tocar uma melodia agridoce
+dbdff31bed Na semana da desilusão amorosa, tocou a melodia com esse sentimento.
+618d5a5efc {0} chorou um pouco e depois tocou de novo e de novo o trecho lento. O som ganhou profundidade.
+b425d5d23a Vá cantar no karaokê com a turma
+6dd5832c5d Saiu com o naipe e cantou a plenos pulmões. No dia seguinte, estava com outra cara.
+0628ce6ce6 {0} ({1}) chega vermelho como um pimentão: “Quero contar para {2} o que sinto… O que você acha?”
+643a1352f5 Crie coragem e conte
+99e7849a25 No dia seguinte, {0} e {1} carregavam os instrumentos lado a lado, meio sem graça.
+583c17047c “Levei um fora”, disse {0}, sorrindo. Mas no ensaio tocou como sempre.
+e152d9f4df Que tal escrever uma carta?
+cd9ed74535 A resposta da carta foi “Eu também”. {0} passou o dia rabiscando na partitura.
+33c01d63ee A resposta foi: “Desculpa, mas fiquei feliz”. {0} guardou o rascunho da carta na pasta de partituras.
+86e1156d13 Espere o concurso acabar
+e471fc6190 “…Tá bom. Até lá, vou me concentrar no treino”, disse {0}.
+403ee19952 Durante o ensaio, você percebe {0} e {1} trocando olhares. A banda toda já sabe que os dois estão namorando.
+af22b258b8 Observar com carinho
+e0205d9bd7 O jeito de tocar dos dois soava alegre, e o clima da banda ficou mais leve.
+4f22a1bb1c Na hora do treino, foco na música
+a42d3219f5 “Sim”, responderam juntos. Depois disso, ficaram mais atentos nos treinos.
+60d39a2093 Sugerir um dueto aos dois
+b320a48bf3 Ensaiou um dueto só com {0}.
+1449936197 Depois da aula, os dois começaram a ensaiar um dueto num canto da sala de música. A respiração batia perfeitamente.
+40df6f4705 Parece que {0} e {1} brigaram. Nem se olham, e os outros andam pisando em ovos.
+977490e0c3 Ouvir cada um separadamente
+d52d74ecc8 Você ouviu com calma, mas os dois escolheram caminhos diferentes. Mesmo assim, tocaram direitinho no ensaio.
+fa78044019 Depois da conversa, parece que fizeram as pazes. No dia seguinte voltaram juntos para casa.
+76a5e9bce4 Pedir que deixem isso fora da banda
+9c12754e22 Na banda voltaram a tocar normalmente, mas parece que terminaram.
+46484874bd No treino agiram normalmente e, pelo jeito, fizeram as pazes no caminho de casa.
+d9aa9e825f Deixar o tempo resolver
+907ce79d23 Depois de um período tenso, os dois terminaram.
+7c77f977c1 Ficou um clima estranho por uma semana, e depois tudo voltou ao normal sem alarde.
+a0422bc285 {0} ({1}) adora polir o instrumento: “Perco a noção do tempo.”
+2c24161f67 Esse cuidado também aparece no seu som
+87ea7ac540 Todo contente, {0} começou as notas longas no instrumento reluzente.
+88a533a371 Pedir que cuide da manutenção dos instrumentos do naipe
+7ea476b968 {0} ensinou o naipe a cuidar dos instrumentos. Agora todos soam com mais liberdade.
+b7b4b7cd69 {0} ({1}) disse: “Um amigo do fundamental está na banda da {2}. Não quero perder para ele no concurso de jeito nenhum.”
+e2a4a858eb Ótima meta. Vamos planejar o treino juntos
+b5117c63c3 {0} montou um plano para treinar um pouco por dia, começando pelos pontos fracos.
+5a8cf54221 Dá para aprender com a banda do seu amigo também
+c080b1e868 {0} foi ao concerto da escola do amigo e contou: “Os graves deles eram incríveis.”
+5ca800682b Depois do ensaio, {0} ({1}) disse, tímido: “Esse ensaio me emocionou tanto que quase chorei.”
+04f02a7253 Esse sentimento também é música
+5443a3d00d Quase chorou de emoção no ensaio e ouviu que esse sentimento também é música.
+3ff44706d1 {0} sorriu, tímido.
+a2d7b41178 Marque na partitura o momento que te emocionou
+191f9dc875 {0} circulou o ponto em que a melodia sobe para a nota aguda.
+c9b5a7780b {0} ({1}) confessou: “Um dia eu queria reger.”
+31dd13a047 Quer ler a grade primeiro?
+7d1355355a {0} pegou a grade emprestada: “Não sabia que as outras partes faziam tudo isso.”
+0c3ad92748 Experimente reger o ensaio de técnica
+5fdbedd8db {0} regeu o ensaio de técnica. Os outros acompanharam com cara séria.
+6d3e4f9546 {0} ({1}) estende um caderno: “Tentei compor uma música. Ficou estranho?”
+c03cd3b10a Deixar o naipe tocar
+b0419e9804 O naipe tocou uma música que compôs.
+5adb9e3d86 O naipe tocou a pequena peça enquanto {0} ouvia, quase chorando.
+7bce9bc9be Aprenda também como funcionam os acordes
+46bd85977e Você emprestou um livro de harmonia. “É por isso que soa assim aqui”, disse {0}, concordando com a cabeça.
+547a62e6ac {0} ({1}) veio pedir desculpas: “Com os atrasos do trem, ando chegando tarde no treino da manhã.”
+e05cb8be1c Não precisa se forçar no treino da manhã
+4f65c6a97d {0} ficou aliviado. Em troca, agora chega mais cedo à sala de música depois da aula.
+439df3f80e Dá para tentar um trem mais cedo?
+be1b1f8c3c {0} passou a pegar um trem mais cedo e a tocar notas longas sozinho na sala de música silenciosa.
+c9c3fb1ca5 {0} ({1}) disse: “Quero me dedicar tanto à apresentação da turma quanto à banda.”
+7d48dce532 Vamos fazer as duas coisas direito
+dd21036855 {0} corria de um lado para o outro: a turma nos intervalos, a banda depois da aula.
+31553fd684 Use a música na apresentação da turma também
+57605247ff {0} vai tocar na apresentação da turma. Parece que também serve de divulgação para a banda.
+3f67083de0 {0} ({1}) veio pedir conselho: “O clima da banda anda meio tenso.”
+074b6eb9d3 Pode me ajudar a melhorar o clima?
+73745981cf O professor responsável pediu ajuda para animar o clima da banda.
+e62c2555a4 {0} conversou com todo mundo nos intervalos. As risadas voltaram à sala de música.
+45dacb6de0 Abrir um tempo para todos conversarem
+6f299366be Antes do treino, todos sentaram em roda. Algumas coisas difíceis de dizer finalmente saíram.
+824ed44638 {0} ({1}) disse: “Não consigo afinar com o naipe do lado. Já nem sei qual é a minha nota.”
+288c519c6d Ouça o próprio som sem olhar o afinador
+5d16bc1b11 {0} passou a fechar os olhos e ouvir os batimentos entre a própria nota e a do afinador.
+cb017ab75b Afinar acordes entre os naipes
+ff3e03918d Os dois naipes sustentaram um acorde. Quando afinou, todos se olharam e sorriram.
+7e1864f176 {0} ({1}) perguntou, hesitante: “Meu artista favorito vai fazer show. Posso faltar ao ensaio do fim de semana…?”
+3d750b2497 Vá e aproveite
+b5ed453907 Na segunda, {0} só falava do bis. Até o som estava mais alegre.
+bc9f435c63 Aprenda com a presença de palco dos profissionais
+b8299dabd4 “As pessoas no palco olham de verdade para a plateia”, contou {0}.
+70b19b0b7a {0} ({1}) disse: “Um dia quero ter meu próprio instrumento. Mas é tão caro…”
+5a709b86bf Cuide do instrumento da banda até lá
+a0579dd069 {0} guardou com cuidado o instrumento da escola: “Este aqui tem um som lindo.”
+8a29ddeea6 Quer experimentar alguns na loja?
+b50984cd08 Na folga, experimentou instrumentos numa loja. “Instrumento bom recebe o ar com tanta facilidade!”, contou, empolgado.
+3749f5b66a {0} ({1}) veio pedir conselho: “Já estou com medo de as mãos tremerem na próxima apresentação.”
+561da707c8 Escolher um ritual para antes de tocar
+c5981422f4 Decidiu respirar fundo e imaginar a primeira nota antes de tocar.
+97eec98d72 {0} escreveu “Respirar fundo. Primeira nota.” na margem da partitura.
+0051c44997 Continuar treinando na frente dos outros
+8707e590ac Tocou uma vez por dia na frente do naipe. No terceiro dia, as mãos já não tremiam.
+b5c434ac3a {0} ({1}), à frente da banda, ficou depois do treino: “Eu devia liderar, mas não consigo unir todo mundo…”
+56c308ca83 Dividir o trabalho com a vice-capitania e os líderes de naipe
+9998fff223 Decidiu dividir o trabalho da capitania em vez de carregar tudo sozinho.
+7bb44194da No dia seguinte, {0} reuniu a vice-capitania e os líderes de naipe para dividir as funções. O clima ficou mais leve.
+0357c32d41 Comece liderando com o próprio som
+11a4b8b371 {0} chegou antes de todo mundo e começou as notas longas.
+877516dda8 {0} ({1}), líder de naipe, disse: “O som do naipe não se encaixa. Será que eu ensino mal?”
+bf182a483f Abrir um tempo para o naipe afinar devagar
+da1f1d6a3d O naipe de {0} começou a afinar de ouvido num canto da sala de música, sem olhar o afinador.
+3d338ea451 Elogiar também o que está indo bem
+2fd10221c5 Quando {0} elogiou o som de um mais novo, o rosto dele se iluminou.
+b2234f38c8 {0} ({1}), recém-chegado, disse baixinho: “A banda do colégio é mais puxada do que eu pensava… Será que eu acompanho?”
+da1abd5bfc Todo mundo começa assim. Vá no seu ritmo
+e99112c9f4 Recém-chegado, ficou aliviado ao ouvir que podia ir no seu ritmo.
+811c16fb2d {0} pareceu relaxar um pouco.
+9f9d9dc096 Perguntar as coisas aos veteranos do naipe
+832a01ead5 Um veterano começou ensinando a montar o instrumento. Depois do treino, o naipe foi junto até a estação.
+21ef042271 {0} ({1}) encarava a partitura da peça livre: “Aqui é solo… Será que eu consigo?”
+38cf9053ff Vamos treinar juntos, aos poucos
+b6d8b1a908 Treinou o solo da peça livre aos poucos com o professor responsável.
+0325a2c4b6 Depois da aula, {0} tocou o solo devagar, de novo e de novo.
+8400e750f0 Imagine o palco enquanto toca
+60ca852ed1 {0} fechou os olhos e imaginou a plateia do teatro. O som ficou um pouco mais forte.
+f03f502826 Depois da audição, {0} ({1}), do terceiro ano e na reserva, disse baixinho: “Eu queria tocar no meu último concurso…”
+ead32bcb19 Dê o seu melhor som no concerto anual
+95d1589cf7 Não pôde tocar no último concurso, mas decidiu dar o seu melhor som no concerto anual.
+46fde01544 A partir daquele dia, {0} começou a treinar a peça do concerto anual.
+bd0ee8b6ca Apoie todo mundo dos bastidores
+932cf95310 Apoiou a banda dos bastidores no concurso.
+661ae8158d “Carregar os instrumentos e torcer, deixa comigo”, disse {0}, sorrindo.
+795017f960 Depois do concurso, {0} ({1}), do terceiro ano, disse: “Que raiva… e no ano que vem eu nem vou estar aqui.”
+54681305aa Passe esse sentimento para os mais novos
+2ec932cecc Confiou aos mais novos a frustração do concurso.
+5dd60def83 {0} reuniu os mais novos e contou o que aprendeu no concurso. Todos ouviram com atenção.
+e97a1ac431 Faça do concerto anual a sua resposta
+fdce0ced91 “Vamos fazer um concerto anual incrível”, disse {0}, olhando para a frente.
+e6be8c6e5a {0} ({1}) olha bem nos seus olhos: “Você acha mesmo que esta banda pode mirar o nacional?”
