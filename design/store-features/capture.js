@@ -60,6 +60,8 @@
   drawIdle();
   if(scene==='member')window.scrollTo(0,$('#memberCard').getBoundingClientRect().top+scrollY-88);
   else if(scene==='week'){
+   // 練習の指示はふだんたたんであるので、開いてから部員ごとの指示を写す
+   const plan=$('details.plan-body');if(plan&&!plan.open){plan.querySelector('summary').click();await new Promise(r=>setTimeout(r,400));}
    const first=$('.psecd');if(!first.open)first.querySelector('summary').click();
    window.scrollTo(0,$('.psecs').getBoundingClientRect().top+scrollY-88);
   }

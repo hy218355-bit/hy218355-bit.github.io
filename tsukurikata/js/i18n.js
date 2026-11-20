@@ -87,10 +87,11 @@
  const CONTEST_SHORT={en:{'県':'P','支部':'R','全国':'N'},ko:{'県':'현','支部':'지','全国':'전'},'zh-Hans':{'県':'县','支部':'支','全国':'全'},'zh-Hant':{'県':'縣','支部':'支','全国':'全'},
   es:{'県':'P','支部':'R','全国':'N'},fr:{'県':'D','支部':'R','全国':'N'},de:{'県':'L','支部':'R','全国':'B'},'pt-BR':{'県':'E','支部':'R','全国':'N'},
   it:{'県':'P','支部':'R','全国':'N'},nl:{'県':'P','支部':'R','全国':'L'},ru:{'県':'О','支部':'Р','全国':'Н'},tr:{'県':'İ','支部':'B','全国':'U'},id:{'県':'P','支部':'W','全国':'N'},vi:{'県':'T','支部':'K','全国':'Q'},th:{'県':'จ','支部':'ภ','全国':'ป'}};
+ // 練習の欄の列見出しはスマホで21pxしかないので、名簿の表の見出しも、各言語で4〜5字に縮める（ベトナム語は2行に折り返す。index.htmlの html:lang(vi)）
  const HEAD_SHORT={en:{'体力':'Sta.','リズム':'Rhy.','譜読み':'Read.'},ko:{'体力':'체력','リズム':'리듬','譜読み':'악보'},'zh-Hans':{'体力':'体力','リズム':'节奏','譜読み':'读谱'},'zh-Hant':{'体力':'體力','リズム':'節奏','譜読み':'讀譜'},
-  es:{'体力':'Res.','リズム':'Rit.','譜読み':'Lect.'},fr:{'体力':'Énd.','リズム':'Ryt.','譜読み':'Lect.'},de:{'体力':'Kond.','リズム':'Rhy.','譜読み':'Lesen'},'pt-BR':{'体力':'Fôl.','リズム':'Rit.','譜読み':'Leit.'},
-  it:{'体力':'Res.','リズム':'Rit.','譜読み':'Lett.'},nl:{'体力':'Uith.','リズム':'Ritme','譜読み':'Lezen'},ru:{'体力':'Вын.','リズム':'Ритм','譜読み':'Ноты'},tr:{'体力':'Day.','リズム':'Ritim','譜読み':'Okuma'},
-  id:{'体力':'Stam.','リズム':'Ritme','譜読み':'Baca'},vi:{'体力':'Sức','リズム':'Nhịp','譜読み':'Đọc'},th:{'体力':'แรง','リズム':'จังหวะ','譜読み':'อ่าน'}};
+  es:{'体力':'Res.','リズム':'Rit.','譜読み':'Lect.','音程':'Afin.','音色':'Timb.','表現':'Expr.'},fr:{'体力':'Énd.','リズム':'Ryt.','譜読み':'Lect.','音程':'Just.','音色':'Timb.','表現':'Expr.'},de:{'体力':'Kond.','リズム':'Rhy.','譜読み':'Lesen','音程':'Int.','音色':'Klang','表現':'Ausd.'},'pt-BR':{'体力':'Fôl.','リズム':'Rit.','譜読み':'Leit.','音程':'Afin.','音色':'Timb.','表現':'Expr.'},
+  it:{'体力':'Res.','リズム':'Rit.','譜読み':'Lett.','音程':'Int.','音色':'Timb.','表現':'Espr.'},nl:{'体力':'Uith.','リズム':'Ritme','譜読み':'Lezen','音程':'Int.','音色':'Klank','表現':'Expr.'},ru:{'体力':'Вын.','リズム':'Ритм','譜読み':'Ноты','音程':'Стр.','音色':'Тем.','表現':'Выр.'},tr:{'体力':'Day.','リズム':'Ritim','譜読み':'Nota','音程':'Ent.','音色':'Ton','表現':'İfade'},
+  id:{'体力':'Stam.','リズム':'Ritme','譜読み':'Baca','音程':'Nada','音色':'Warna','表現':'Eks.'},vi:{'体力':'Sức','リズム':'Nhịp','譜読み':'Đọc','音程':'Cao độ','音色':'Âm sắc','表現':'Biểu cảm'},th:{'体力':'แรง','リズム':'จังหวะ','譜読み':'อ่าน','音程':'ระดับ','音色':'โทน','表現':'อารมณ์'}};
  // 学校名のかけら（ライバル校）。英語などはローマ字、韓国語はハングル、中国語は元の字で「高中」
  const SCHOOL_HEAD={'桜':['Sakura','사쿠라'],'青':['Ao','아오'],'緑':['Midori','미도리'],'白':['Shira','시라'],'若':['Waka','와카'],'朝':['Asa','아사'],'夕':['Yu','유'],'星':['Hoshi','호시'],'月':['Tsuki','쓰키'],
   '汐':['Shio','시오'],'潮':['Shio','시오'],'風':['Kaze','가제'],'松':['Matsu','마쓰'],'柳':['Yanagi','야나기'],'梅':['Ume','우메'],'藤':['Fuji','후지'],'楓':['Kaede','가에데'],'椿':['Tsubaki','쓰바키'],
@@ -235,7 +236,7 @@
   const parent=node.parentElement;if(!parent||parent.closest('script,style,pre,textarea,input,[data-no-i18n]'))return;
   const current=node.nodeValue,source=original(node,current,rawText);
   const short=language!=='ja'&&parent.matches?.('.cal .contest')?(CONTEST_SHORT[language]||CONTEST_SHORT.en)[source.trim()]:undefined;
-  const heading=language!=='ja'&&parent.closest('.rkhead')?(HEAD_SHORT[language]||HEAD_SHORT.en)[source.trim()]:undefined;
+  const heading=language!=='ja'&&parent.closest('.rkhead,#rosterTable th.num')?(HEAD_SHORT[language]||HEAD_SHORT.en)[source.trim()]:undefined;
   const person=cast&&parent.matches?.('.pm .who b')?englishName(source,true):undefined;
   const next=joins(person??short??heading??translate(source));
   if(current!==next)node.nodeValue=next;

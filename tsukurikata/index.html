@@ -376,7 +376,7 @@ select{background:var(--sheet);border:1.5px solid var(--rule);border-radius:8px;
 .panel>h2 small{font-size:12px;font-weight:500;color:var(--ink-soft);letter-spacing:0}
 .stats{display:grid;gap:11px}
 .stat{display:grid;grid-template-columns:5.4em minmax(0,1fr) 2.6em;align-items:center;gap:2px 10px}
-.stat .nm{font-weight:700;font-size:14px}
+.stat .nm{font-weight:700;font-size:14px;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
 .stat .val{font-family:var(--f-lcd);font-size:17px;text-align:right;font-variant-numeric:tabular-nums}
 .stat.rkrow .val{line-height:0}
 .track{height:10px;background:var(--rule);border-radius:2px;position:relative;overflow:hidden}
@@ -622,6 +622,8 @@ button.prep-person{cursor:pointer}.prep-person>b{min-width:0;font-size:12px;over
 .rkhead{position:sticky;top:0;z-index:2;padding:6px 0 5px;background:var(--paper);border-bottom:1.5px solid var(--rule);font-size:9.5px;line-height:1.2;color:var(--ink-soft);cursor:help}
 .rkhead > span:nth-child(2){text-align:center;font-size:10px}
 .rkhead .rks i{font-style:normal;text-align:center;letter-spacing:-.04em;white-space:nowrap}
+/* ベトナム語の列見出し（Cao độ など2語）は2行に折り返す */
+html:lang(vi) .rkhead .rks i,html:lang(vi) #rosterTable th.num{white-space:normal;line-height:1.1}
 /* ランクの文字：ランクの色の札に1文字（S は金色に光る）。up はその週に上がった力 */
 .rk{position:relative;display:inline-grid;place-items:center;width:1.9rem;height:1.45rem;border-radius:5px;font-family:var(--f-display);font-style:normal;font-weight:400;font-size:13px;line-height:1;color:var(--rk-ink)}
 .rk-g{background:var(--rk-g)} .rk-f{background:var(--rk-f)} .rk-e{background:var(--rk-e)} .rk-d{background:var(--rk-d)}
@@ -1120,7 +1122,7 @@ button.wr-person:focus-visible{outline:2px solid var(--brass);outline-offset:2px
 #secGrid .sec-tile:hover{border-color:var(--rule)}
 #secGrid .sec-tile[aria-pressed="true"]{border-color:var(--brass);background:color-mix(in srgb,var(--brass) 10%,var(--sheet))}
 #rosterTable{table-layout:fixed}
-#rosterTable th.num{width:36px;font-size:10px;padding:9px 1px}
+#rosterTable th.num{width:36px;font-size:10px;padding:9px 1px;white-space:nowrap}
 #rosterTable td{padding:8px 3px}
 #rosterTable td:first-child{padding-left:8px}
 #rosterTable .num .rk{width:24px;height:25px;font-size:13px}
@@ -2410,7 +2412,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/i18n-names.js?v=english-names-1"></script>
 <script src="js/i18n-names-ko.js?v=langs-1"></script>
 <script src="js/i18n/langs.js?v=langs-4"></script>
-<script src="js/i18n.js?v=langs-4"></script>
+<script src="js/i18n.js?v=langs-5"></script>
 <script src="js/util.js"></script>
 <script src="js/icons.js?v=beat-note-1"></script>
 <script src="js/instrument-icons.js?v=selection-polish-1"></script>
