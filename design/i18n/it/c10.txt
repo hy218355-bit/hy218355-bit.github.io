@@ -1,0 +1,120 @@
+321d693ded Guardatelo insieme
+d37ab3f062 Ha pianificato lo studio di sezione insieme al responsabile.
+8483b4d7fc Con il quaderno avete riorganizzato insieme l'ordine dello studio.
+4a9437d27c Sono venuti a trovarvi alcuni diplomati, con dei dolci per la banda.
+d3d4a4d111 Fagli ascoltare l'insieme
+5beea32639 Ha suonato per i diplomati, che hanno trovato la banda più unita dell'anno scorso.
+ba2f5999ed «Siete più uniti dell'anno scorso.» I ragazzi di terzo anno erano felicissimi. È stato anche un buon allenamento a suonare davanti a un pubblico.
+b4038c65b8 Chiedi loro di insegnare alle sezioni
+66fd7e3a9d I diplomati hanno mostrato a ogni sezione come studiavano.
+49e1c0f036 {0} ({1}), entrato da principiante, per la prima volta ha suonato tutta la prova senza perdersi.
+eed29d40d1 Per la prima volta ha suonato tutta la prova senza perdersi ed è stato applaudito.
+036866bb90 L'applauso è partito spontaneo dalla banda. {0} è diventato tutto rosso.
+ea91bce272 Parlagli con calma dopo
+a903aa0351 Il giorno in cui ha finito la prova senza perdersi, il responsabile gli ha detto una parola di lode.
+3a76b8e00e «Davvero?» ha detto {0}, stringendo felice lo strumento.
+3f118ebf1e {0} ({1}), di terzo anno, sembra preoccupato di conciliare lo studio per gli esami d'ammissione con la banda.
+64fd70d1cd Chiedigli di arrivare insieme fino al concorso
+3ee6092753 Ha faticato a conciliare esami e banda, poi ha deciso di arrivare fino in fondo.
+51a4538d1a «Continuo fino alla fine», ha detto {0} con decisione.
+26bdf133cb Lascialo uscire prima dallo studio
+15ae7816d2 Ha suonato fino alla fine, uscendo prima per studiare.
+5759e1ddfc {0} parteciperà solo alla prima metà dello studio pomeridiano. Sta facendo fruttare quel tempo.
+c0b1b386f1 {0} delle percussioni dice che le pelli dei timpani si stanno consumando.
+bd71f967b2 Sostituisci le pelli
+6b48ff9b6c È rimasto stupito dal cambio di suono dopo la sostituzione delle pelli dei timpani.
+6ced93b2f3 Con le pelli nuove l'intonazione dei timpani è sorprendentemente chiara.
+6d4104388e Studia l'accordatura a orecchio
+f5aa2fbb86 Ha cominciato a studiare l'accordatura a orecchio dei timpani.
+2a2747ac6e {0} ha iniziato ad accordare a orecchio prima della prova.
+863d2b4f70 {0} ({1}) è pallido: ha perso la parte del brano a scelta.
+127a1c52f4 Aiutalo a cercarla
+5459c0900a Ha perso la parte del brano a scelta, nel panico. Era nella tasca della custodia.
+b04ba00781 Era nella tasca della custodia. Avete riso tutti e due.
+bbdcd6ebe5 Dagli una copia e fagli copiare le indicazioni
+47b5900584 Ha copiato le indicazioni dalla parte di un più grande dopo aver perso la sua.
+7449fa694f Copiare le indicazioni di un più grande l'ha aiutato a capire il fraseggio.
+b6b50e89e2 La settimana prima di {0}, il capobanda {1} ha chiesto: «Per favore, possiamo farlo tutto ancora una volta?»
+a84ce2fac9 Lasciali suonare tutto prima di andare
+227b7a489b Da capobanda, ha chiesto un'ultima esecuzione completa la settimana prima di {0}.
+f79dc80174 Dopo l'ultima nota, tutti hanno riposto gli strumenti in silenzio. Sembravano pronti.
+b7491f1ad6 Mandali a casa presto a riposare
+8ea151e774 La settimana prima di {0}, è tornato a casa presto dopo aver sentito che il riposo fa parte dello studio.
+3680b248d8 Hai detto che riposare per domani conta come studio. Sono tornati tutti a casa volentieri.
+d79f362ee6 La settimana prima del concerto annuale, {0} e gli altri del terzo anno passavano ai più giovani parti annotate e quaderni di studio.
+f91a1630ed Un'ultima prova con il terzo anno
+a415c079d7 Ha provato con i più giovani un'ultima volta prima del concerto annuale.
+650d66496a L'ultima nota è rimasta sospesa nell'aula di musica come il riverbero di una sala. Nessuno ha abbassato subito lo strumento.
+22204769a7 Fai dire qualche parola a ciascuno del terzo anno
+3cd87f0d69 Ha detto qualche parola ai più giovani prima del concerto annuale.
+9a1d5d119d {0} ha parlato per primo e a metà si è commosso. I più giovani ascoltavano attentamente.
+d7b03cb231 corra avanti
+25eecbc853 resti indietro
+86253aef38 {0} ({1}) teme che in prova il suo tempo {2}. «Col metronomo sento quanto sono fuori. Fa paura.»
+886a1d5c04 Studia col metronomo insieme a lui
+d956716b9b Quando il tempo faceva paura, il responsabile ha studiato con lui al metronomo.
+ae26e6ff5b Avete cominciato piano e aumentato il tempo poco a poco. Alla fine riusciva a sentire da solo quando era a tempo.
+be768496e7 Fallo prima cantare per sentire il ritmo
+d5f3a8b2f2 Ha cominciato a imparare i ritmi cantandoli prima.
+39ba66eb3b {0} ha battuto le mani cantando la melodia, poi l'ha suonata. Ora il tempo viene più naturale.
+6e5ab01406 Chiedigli di ascoltare il vicino
+f230dcb630 Gli è stato detto di ascoltare i vicini, non solo il metronomo.
+06edddb918 La sezione ha studiato ad ascoltarsi e ad allineare gli attacchi.
+5b827bf36b {1}, del {0}° anno, usa il proprio tempo di studio per insegnare le basi a {2} ({3}), di primo anno.
+5503dd6a59 Lascia che continui a insegnare
+524522822d Ha insegnato le basi a {0}, più giovane.
+47afc0977b Ha imparato le basi da {0}, più grande.
+907e21e479 Insegnare sembra aver fatto riflettere {0} sul proprio modo di suonare. I due suoni cominciano a somigliarsi.
+cc7e17b429 Proteggi anche il tempo di studio del più grande
+f673cca92b Ha continuato il proprio studio mentre aiutava un più giovane.
+1d23d8a26b Hanno deciso di dedicare i primi quindici minuti all'insegnamento, poi di studiare ciascuno la propria parte.
+ab99b35fe3 {0} ({1}) è pallido. Sembra che studi a casa fino a tarda notte.
+a2df19f497 Fallo riposare questa settimana
+db1380ea29 Ha esagerato e il responsabile gli ha chiesto di prendersi una settimana di pausa.
+25b2cbe87c Hai spiegato che il riposo fa parte dello studio. La settimana dopo {0} ha tirato fuori lo strumento con aria riposata.
+e92c045472 Riorganizzate insieme gli orari di studio
+17007b1df7 Ha ripianificato il tempo di studio insieme al responsabile.
+ede17cd0e7 Ha promesso di limitare lo studio a casa a trenta minuti. Ora in aula di musica è più concentrato.
+88fe51b626 {0} ({1}) guarda l'ago dell'accordatore per tutto il tempo in cui suona.
+853dd9481a Gira l'accordatore e usa le orecchie
+c153671a2e Ha studiato l'intonazione a orecchio con l'accordatore girato.
+5a5f65c337 All'inizio sembrava a disagio, ma poco a poco ha cominciato a sentire i battimenti con la nota del vicino.
+9731bdeafc Accordare accordi tenuti in sezione
+8a6ce621c7 La sezione ha studiato a tenere e accordare insieme gli accordi.
+9a9f35a968 La sezione {0} ha tenuto un accordo. Quando finalmente ha risuonato insieme, tutti si sono illuminati.
+23e0dbe00f i pistoni sono duri
+7e32c4eb7d perde aria dalle chiavi
+dac671bafb Lo strumento di {0} non funziona bene ({1}). Dice che {2}, e le note gravi sono difficili.
+4506b34cd8 Mandalo a riparare e usa uno di riserva
+311b3e37b7 È rimasto sorpreso dal suono quando lo strumento è tornato dalla riparazione.
+9a71b2779c Una settimana dopo {0} ha provato lo strumento riparato. «Non sapevo che potesse suonare così facilmente.»
+79e8e08185 Imparate a fare manutenzione da soli
+fb017ceff8 La sezione ha imparato a curare gli strumenti.
+4ca4e8946b La sezione ha imparato insieme la manutenzione. Anche gli altri strumenti funzionano meglio.
+c2faf614d6 {0} ({1}) è venuto a chiedere un consiglio. «Ogni volta che sono sul palco mi si svuota la testa.»
+4360bc515d Studia a suonare da solo davanti alla banda
+e21902d93c Aveva paura delle esibizioni, così ha studiato a suonare da solo davanti alla banda.
+dd3f7434f9 A turno hanno suonato tutti. Dopo {0}, è partito un applauso spontaneo.
+237d1b5bbc Scegli una routine prima di suonare
+afceac2d4b Ha deciso di fare un respiro profondo e immaginare solo la prima nota prima di suonare.
+b9cc1b6634 Ha scelto un respiro profondo e un'immagine chiara della prima nota. Sembra averlo rassicurato.
+9f2ac46519 Pare che {0} ({1}) ascolti ogni giorno la versione originale di {2}.
+41a232fb03 Ascolta l'originale con tutta la banda
+91a07c53a8 Ha ascoltato con tutti la versione originale del brano a scelta.
+4f70b4e20a Dopo aver ascoltato l'originale, la banda aveva più chiaro dove la musica deve cantare.
+b80ca636c1 Scopri quale strumento originale suona la sua linea
+cd97fd0c5c Ha cercato quale strumento suona la sua parte nella partitura originale.
+278007ef1e {0} ha annotato sulla parte gli strumenti che suonano le stesse linee nell'originale.
+4a9d2f03d5 Il direttore studente {0} ha chiesto: «Vorrei provare a dirigere lo studio di sezione. Potresti guardare?»
+722658444d Insegnagli i gesti
+fc5e2a72ab Ha imparato i gesti della direzione dal responsabile.
+094e95ca63 Ha studiato a rendere chiari i punti del battito. Gli attacchi della sezione hanno cominciato ad allinearsi.
+96f96f07a1 Fagli dirigere le prove di base
+571b507269 Gli è stata affidata la direzione delle prove di base della banda.
+25d1b2dc28 La banda ha provato le basi sotto la guida di {0}. Tutti erano più seri del solito.
+48deec7226 Una banda professionista suona qui vicino. {0} e gli altri del {1}° anno vogliono andarci.
+614b089872 Porta tutta la banda
+1f083a7c05 È andato con tutti ad ascoltare una banda professionista.
+cca5dc9fc6 Sul treno di ritorno qualcuno canticchiava una melodia appena ascoltata. Il giorno dopo il suono di tutti era più luminoso.
+8d91e315b2 Lascia andare chi vuole
+cf451a277a È andato ad ascoltare una banda professionista.

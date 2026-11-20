@@ -1,0 +1,120 @@
+321d693ded Birlikte gözden geçirin
+d37ab3f062 Bölüm çalışmasını danışmanla birlikte planladı.
+8483b4d7fc Defterden yola çıkarak çalışma sırasını birlikte yeniden düzenlediniz.
+4a9437d27c Mezunlar bando için ikramlıklarla ziyarete geldi.
+d3d4a4d111 Topluluğu dinlemelerine izin ver
+5beea32639 Mezunlar için çalındı; bandonun geçen yıldan daha uyumlu olduğunu söylediler.
+ba2f5999ed “Geçen yıldan daha uyumlu çalıyorsunuz.” Son sınıflar çok sevindi. Seyirci önünde çalmak için de iyi bir alıştırma oldu.
+b4038c65b8 Bölümlere ders vermelerini iste
+66fd7e3a9d Mezunlar her bölüme eskiden nasıl çalıştıklarını gösterdi.
+49e1c0f036 Yeni başlayan olarak katılan {0} ({1}), ilk kez provanın tamamını şaşırmadan çaldı.
+eed29d40d1 İlk kez provanın tamamını şaşırmadan çaldı ve alkış aldı.
+036866bb90 Alkış bandodan kendiliğinden geldi. {0} kıpkırmızı oldu.
+ea91bce272 Sonra sakince konuş
+a903aa0351 Provayı ilk kez şaşırmadan bitirdiği gün danışman bir övgü sözü söyledi.
+3a76b8e00e “Gerçekten mi?” dedi {0}, enstrümanına mutlulukla sarılarak.
+3f118ebf1e Son sınıf {0} ({1}), üniversite sınavı çalışmasıyla bandoyu dengelemekten endişeli görünüyor.
+64fd70d1cd Yarışmayı birlikte bitirmesini iste
+3ee6092753 Sınavlar ve bando arasında zorlandı, sonra sonuna kadar devam etmeye karar verdi.
+51a4538d1a “Sonuna kadar devam edeceğim,” dedi {0} kararlılıkla.
+26bdf133cb Çalışmadan erken çıkmasına izin ver
+15ae7816d2 Ders çalışmak için erken çıkarak sonuna kadar çalmaya devam etti.
+5759e1ddfc {0} okul sonrası çalışmanın yalnızca ilk yarısına katılacak ve o zamanı en iyi şekilde kullanıyor.
+c0b1b386f1 Vurmalılardan {0}, timpani derilerinin aşındığını söylüyor.
+bd71f967b2 Derileri değiştir
+6b48ff9b6c Timpani derileri değişince sesteki farka şaşırdı.
+6ced93b2f3 Yeni derilerle timpaninin perdesi şaşırtıcı derecede net.
+6d4104388e Kulakla akort etmeyi çalış
+f5aa2fbb86 Timpaniyi kulakla akort etmeyi çalışmaya başladı.
+2a2747ac6e {0} provadan önce kulakla akort etmeye başladı.
+863d2b4f70 {0} ({1}) bembeyaz: serbest eserin partisi kaybolmuş.
+127a1c52f4 Aramasına yardım et
+5459c0900a Serbest eser partisini kaybetti, panik oldu. Enstrüman kutusunun cebindeymiş.
+b04ba00781 Enstrüman kutusunun cebindeymiş. İkiniz de güldünüz.
+bbdcd6ebe5 Bir kopya ver ve işaretleri geçirsin
+47b5900584 Kendi partisini kaybedince bir büyüğünün partisinden işaretleri geçirdi.
+7449fa694f Büyüğünün işaretlerini geçirmek cümlelemeyi anlamasına yardım etti.
+b6b50e89e2 {0} öncesindeki hafta, bando başkanı {1} sordu: “Lütfen, bir kez daha baştan sona çalabilir miyiz?”
+a84ce2fac9 Gitmeden baştan sona çalsınlar
+227b7a489b Bando başkanı olarak {0} öncesindeki hafta bir kez daha baştan sona çalmayı istedi.
+f79dc80174 Son notadan sonra herkes sessizce toplandı. Hazır görünüyorlardı.
+b7491f1ad6 Dinlensinler diye erken gönder
+8ea151e774 {0} öncesindeki hafta, dinlenmenin de çalışmanın parçası olduğunu duyunca eve erken gitti.
+3680b248d8 Yarın için dinlenmenin de çalışma sayıldığını söyledin. Herkes isteyerek eve gitti.
+d79f362ee6 Yıllık konserden önceki hafta son sınıf {0} ve diğerleri işaretli partilerini ve çalışma defterlerini küçüklere devrediyordu.
+f91a1630ed Son sınıflarla son bir prova
+a415c079d7 Yıllık konserden önce küçüklerle son kez prova yaptı.
+650d66496a Son nota bir salonun yankısı gibi müzik odasında asılı kaldı. Kimse enstrümanını hemen indirmedi.
+22204769a7 Her son sınıf birkaç söz söylesin
+3cd87f0d69 Yıllık konserden önce küçüklere birkaç söz söyledi.
+9a1d5d119d İlk konuşan {0} oldu ve yarısında sesi titredi. Küçükler dikkatle dinledi.
+d7b03cb231 öne kaçtığından
+25eecbc853 geride kaldığından
+86253aef38 {0} ({1}), provada temposunun {2} endişeleniyor. “Metronomla ne kadar kaydığımı duyuyorum. Korkutucu.”
+886a1d5c04 Metronom çalışmasına katıl
+d956716b9b Zamanlama korkutucu gelince danışman metronom çalışmasına katıldı.
+ae26e6ff5b Yavaş başlayıp tempoyu azar azar artırdınız. Sonunda ne zaman oturduğunu kendisi duyabiliyordu.
+be768496e7 Önce söyleyip ritmi hissetsin
+d5f3a8b2f2 Ritimleri önce söyleyerek öğrenmeye başladı.
+39ba66eb3b {0} melodiyi söylerken el çırptı, sonra çaldı. Vuruş artık daha doğal hissettiriyor.
+6e5ab01406 Yanındakini dinlemesini iste
+f230dcb630 Sadece metronomu değil, yanındakileri de dinlemesi söylendi.
+06edddb918 Bölüm birbirini dinlemeyi ve girişleri eşleştirmeyi çalıştı.
+5b827bf36b {0}. sınıftan {1}, kendi çalışma zamanını birinci sınıf {2} ({3}) kişisine temel öğretmek için kullanıyor.
+5503dd6a59 Öğretmeye devam etsin
+524522822d Küçükleri {0} kişisine temel öğretti.
+47afc0977b Büyükleri {0} kişisinden temel öğrendi.
+907e21e479 Öğretmek {0} kişisinin kendi çalışını gözden geçirmesini sağlamış. İkisinin sesi biraz benzemeye başladı.
+cc7e17b429 Büyüğün çalışma zamanını da koru
+f673cca92b Küçüğe yardım ederken kendi çalışmasını sürdürdü.
+1d23d8a26b İlk on beş dakikayı öğretmeye ayırıp sonra herkesin kendi partisini çalışmasına karar verdiler.
+ab99b35fe3 {0} ({1}) solgun görünüyor. Evde gece geç saatlere kadar çalışıyor gibi.
+a2df19f497 Bu hafta dinlensin
+db1380ea29 Fazla yüklendi ve danışman bir hafta ara vermesini istedi.
+25b2cbe87c Dinlenmenin de çalışmanın parçası olduğunu anlattın. Ertesi hafta {0} enstrümanını dinlenmiş bir yüzle çıkardı.
+e92c045472 Çalışma programını birlikte yeniden düzenle
+17007b1df7 Çalışma zamanını danışmanla birlikte yeniden planladı.
+ede17cd0e7 Evde çalışmayı otuz dakikayla sınırlamaya söz verdi. Müzik odasında artık daha odaklı.
+88fe51b626 {0} ({1}) çalarken sürekli akort cihazının ibresine bakıyor.
+853dd9481a Akort cihazını ters çevir ve kulaklarını kullan
+c153671a2e Akort cihazı ters çevrilmişken kulakla perde tutturmayı çalıştı.
+5a5f65c337 Önce tedirgin görünüyordu ama yavaş yavaş yanındakinin notasıyla vuruları duymaya başladı.
+9731bdeafc Bölüm olarak uzun akorları akort et
+8a6ce621c7 Bölüm akorları birlikte tutup akort etmeyi çalıştı.
+9a9f35a968 {0} bölümü bir akor tuttu. Sonunda birlikte tınladığında herkesin yüzü aydınlandı.
+23e0dbe00f pistonlar ağır çalışıyor
+7e32c4eb7d tuşlardan hava kaçıyor
+dac671bafb Enstrüman sorunlu: {0} ({1}). Söylediğine göre {2}; kalın notalar zor çıkıyor.
+4506b34cd8 Tamire gönder, yedeği kullan
+311b3e37b7 Enstrüman tamirden dönünce sesine şaşırdı.
+9a71b2779c Bir hafta sonra {0} tamir edilmiş enstrümanı denedi. “Bu kadar kolay çalabildiğini bilmiyordum.”
+79e8e08185 Enstrüman bakımını kendiniz öğrenin
+fb017ceff8 Bölüm enstrümanlara bakmayı öğrendi.
+4ca4e8946b Bölüm bakımı birlikte öğrendi. Diğer enstrümanlar da daha iyi çalışıyor.
+c2faf614d6 {0} ({1}) danışmaya geldi. “Sahnede her seferinde aklım boşalıyor.”
+4360bc515d Bandonun önünde tek başına çalmayı çalış
+e21902d93c Performanslardan korktuğu için bandonun önünde tek başına çalmayı çalıştı.
+dd3f7434f9 Herkes sırayla çaldı. {0} çaldıktan sonra alkış kendiliğinden geldi.
+237d1b5bbc Çalmadan önceki ritüeli seç
+afceac2d4b Çalmadan önce derin nefes alıp sadece ilk notayı düşünmeye karar verdi.
+b9cc1b6634 Derin bir nefes ve ilk notanın net bir resmini seçti. Bu onu rahatlatmış gibi.
+9f2ac46519 Anlaşılan {0} ({1}) her gün {2} eserinin orijinalini dinliyor.
+41a232fb03 Orijinali tüm bandoyla dinle
+91a07c53a8 Serbest eserin orijinalini herkesle dinledi.
+4f70b4e20a Orijinali dinledikten sonra bando, müziğin nerede şarkı söylemesi gerektiğini daha iyi anladı.
+b80ca636c1 Orijinalde o çizgiyi hangi enstrümanın çaldığını bul
+cd97fd0c5c Orijinal partisyonda kendi partisini hangi enstrümanın çaldığını araştırdı.
+278007ef1e {0} partisine, orijinalde aynı çizgileri çalan enstrümanları not etti.
+4a9d2f03d5 Öğrenci şef {0} sordu: “Bölüm çalışmasını yönetmeyi denemek istiyorum. İzler misiniz?”
+722658444d Hareketleri öğret
+fc5e2a72ab Şeflik hareketlerini danışmandan öğrendi.
+094e95ca63 Vuruş noktalarını netleştirmeyi çalıştılar. Bölümün girişleri hizalanmaya başladı.
+96f96f07a1 Temel provayı yönetsin
+571b507269 Bandonun temel provasını yönetmesi için güvenildi.
+25d1b2dc28 Bando {0} yönetiminde temel çalıştı. Herkes her zamankinden ciddiydi.
+48deec7226 Yakında profesyonel bir nefesli orkestra çalıyor. {0} ve diğer {1}. sınıflar gitmek istiyor.
+614b089872 Tüm bandoyu götür
+1f083a7c05 Herkesle birlikte profesyonel bir nefesli orkestrayı dinlemeye gitti.
+cca5dc9fc6 Dönüş treninde biri az önce duyduğu bir melodiyi mırıldandı. Ertesi gün herkesin sesi daha parlaktı.
+8d91e315b2 İsteyenler gitsin
+cf451a277a Profesyonel bir nefesli orkestrayı dinlemeye gitti.

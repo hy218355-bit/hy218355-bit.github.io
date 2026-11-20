@@ -1,0 +1,120 @@
+321d693ded Tinjau bersama
+d37ab3f062 Merencanakan latihan seksi bersama pembina.
+8483b4d7fc Dengan buku catatan itu, kalian menyusun ulang urutan latihan bersama.
+4a9437d27c Para alumni datang berkunjung, membawa camilan untuk band.
+d3d4a4d111 Perdengarkan ansambel kepada mereka
+5beea32639 Bermain untuk alumni, yang bilang band terdengar lebih kompak dari tahun lalu.
+ba2f5999ed “Kalian lebih kompak dari tahun lalu.” Kelas 3 tampak sangat senang. Sekaligus latihan bagus bermain di depan penonton.
+b4038c65b8 Minta mereka mengajari seksi
+66fd7e3a9d Para alumni menunjukkan cara mereka dulu berlatih kepada tiap seksi.
+49e1c0f036 {0} ({1}), yang masuk sebagai pemula, untuk pertama kalinya memainkan seluruh latihan bersama tanpa tersesat.
+eed29d40d1 Pertama kali memainkan seluruh latihan bersama tanpa tersesat dan mendapat tepuk tangan.
+036866bb90 Tepuk tangan datang dengan sendirinya dari band. Wajah {0} langsung merah padam.
+ea91bce272 Ajak bicara pelan setelahnya
+a903aa0351 Di hari pertama menyelesaikan latihan bersama tanpa tersesat, pembina memberi pujian.
+3a76b8e00e “Sungguh?” kata {0}, memeluk instrumennya dengan gembira.
+3f118ebf1e {0} ({1}) dari kelas 3 tampak cemas membagi waktu antara belajar ujian masuk dan band.
+64fd70d1cd Ajak menuntaskan kompetisi bersama
+3ee6092753 Kesulitan membagi waktu antara ujian dan band, lalu memutuskan untuk bertahan sampai akhir.
+51a4538d1a “Aku akan bertahan sampai akhir,” kata {0} dengan tegas.
+26bdf133cb Izinkan pulang lebih awal
+15ae7816d2 Tetap bermain sampai akhir sambil pulang lebih awal untuk belajar.
+5759e1ddfc {0} hanya ikut paruh pertama latihan sepulang sekolah dan memanfaatkan waktu itu sebaik-baiknya.
+c0b1b386f1 {0} dari perkusi bilang kulit timpani mulai aus.
+bd71f967b2 Ganti kulitnya
+6b48ff9b6c Takjub dengan perubahan suara setelah kulit timpani diganti.
+6ced93b2f3 Dengan kulit baru, nada timpani terdengar sangat jelas.
+6d4104388e Latih menyetem dengan telinga
+f5aa2fbb86 Mulai berlatih menyetem timpani dengan telinga.
+2a2747ac6e {0} mulai menyetem dengan telinga sebelum latihan bersama.
+863d2b4f70 {0} ({1}) pucat: partitur lagu pilihan hilang.
+127a1c52f4 Bantu mencari
+5459c0900a Partitur lagu pilihan hilang, panik. Ternyata ada di saku tas instrumen.
+b04ba00781 Ternyata ada di saku tas instrumen. Kalian berdua tertawa.
+bbdcd6ebe5 Beri fotokopi dan salin tandanya
+47b5900584 Menyalin tanda dari partitur kakak kelas setelah kehilangan miliknya.
+7449fa694f Menyalin tanda kakak kelas membantunya memahami frasering.
+b6b50e89e2 Seminggu sebelum {0}, ketua band {1} bertanya, “Bolehkah kami memainkannya sekali lagi dari awal sampai akhir?”
+a84ce2fac9 Biarkan mereka main penuh sebelum pulang
+227b7a489b Sebagai ketua, meminta satu kali main penuh lagi seminggu sebelum {0}.
+f79dc80174 Setelah nada terakhir, semua berkemas dalam diam. Mereka tampak siap.
+b7491f1ad6 Suruh pulang awal untuk istirahat
+8ea151e774 Seminggu sebelum {0}, pulang awal setelah diberi tahu bahwa istirahat bagian dari latihan.
+3680b248d8 Kamu bilang istirahat untuk besok juga termasuk latihan. Semua pulang dengan senang hati.
+d79f362ee6 Seminggu sebelum konser tahunan, {0} dan kelas 3 lainnya mewariskan partitur bertanda dan buku latihan kepada adik kelas.
+f91a1630ed Latihan bersama terakhir dengan kelas 3
+a415c079d7 Berlatih bersama adik kelas untuk terakhir kalinya sebelum konser tahunan.
+650d66496a Nada terakhir menggantung di ruang musik seperti gema aula. Tak ada yang langsung menurunkan instrumennya.
+22204769a7 Biarkan tiap kelas 3 berbicara sedikit
+3cd87f0d69 Menyampaikan beberapa kata kepada adik kelas sebelum konser tahunan.
+9a1d5d119d {0} berbicara pertama dan tercekat di tengah. Adik-adik kelas mendengarkan dengan saksama.
+d7b03cb231 terburu-buru
+25eecbc853 tertinggal
+86253aef38 {0} ({1}) khawatir temponya {2} saat latihan bersama. “Kalau pakai metronom, aku bisa dengar seberapa melesetnya. Menakutkan.”
+886a1d5c04 Ikut latihan metronomnya
+d956716b9b Saat ketepatan waktu terasa menakutkan, pembina ikut latihan metronomnya.
+ae26e6ff5b Kalian mulai pelan lalu menaikkan tempo sedikit demi sedikit. Di akhir, ia bisa mendengar sendiri kapan sudah pas.
+be768496e7 Nyanyikan dulu untuk merasakan ritme
+d5f3a8b2f2 Mulai mempelajari ritme dengan menyanyikannya dulu.
+39ba66eb3b {0} bertepuk tangan sambil menyanyikan melodi, lalu memainkannya. Ketukannya kini terasa lebih alami.
+6e5ab01406 Minta mendengarkan pemain di sebelah
+f230dcb630 Diminta mendengarkan pemain di sebelah, bukan hanya metronom.
+06edddb918 Seksi berlatih saling mendengarkan dan menyamakan masuk nada.
+5b827bf36b {1} dari kelas {0} memakai waktu latihannya sendiri untuk mengajari dasar kepada {2} ({3}) dari kelas 1.
+5503dd6a59 Biarkan terus mengajar
+524522822d Mengajari dasar kepada adik kelas {0}.
+47afc0977b Belajar dasar dari kakak kelas {0}.
+907e21e479 Mengajar tampaknya membuat {0} memikirkan ulang permainannya sendiri. Suara keduanya mulai sedikit mirip.
+cc7e17b429 Jaga juga waktu latihan kakak kelas
+f673cca92b Tetap berlatih sendiri sambil membantu adik kelas.
+1d23d8a26b Mereka sepakat memakai lima belas menit pertama untuk mengajar, lalu berlatih bagian masing-masing.
+ab99b35fe3 {0} ({1}) tampak pucat. Sepertinya berlatih di rumah sampai larut malam.
+a2df19f497 Suruh istirahat minggu ini
+db1380ea29 Memaksakan diri dan diminta pembina beristirahat seminggu.
+25b2cbe87c Kamu menjelaskan bahwa istirahat bagian dari latihan. Minggu berikutnya, {0} mengeluarkan instrumennya dengan wajah segar.
+e92c045472 Susun ulang jadwal latihan bersama
+17007b1df7 Merencanakan ulang waktu latihan bersama pembina.
+ede17cd0e7 Berjanji membatasi latihan di rumah tiga puluh menit. Kini lebih fokus di ruang musik.
+88fe51b626 {0} ({1}) terus menatap jarum tuner selama bermain.
+853dd9481a Balikkan tuner dan pakai telinga
+c153671a2e Berlatih menyamakan nada dengan telinga, tuner dibalik.
+5a5f65c337 Awalnya tampak canggung, tapi perlahan dengung dengan nada pemain sebelah mulai terdengar.
+9731bdeafc Setem akor panjang sebagai seksi
+8a6ce621c7 Seksi berlatih menahan dan menyetem akor bersama.
+9a9f35a968 Seksi {0} menahan sebuah akor. Saat akhirnya bergema bersama, wajah semua berbinar.
+23e0dbe00f pistonnya seret
+7e32c4eb7d ada udara bocor di sekitar klep
+dac671bafb Instrumen {0} bermasalah ({1}). Katanya {2}, jadi nada rendah sulit keluar.
+4506b34cd8 Kirim ke servis dan pakai cadangan
+311b3e37b7 Terkejut dengan suaranya setelah instrumen kembali dari servis.
+9a71b2779c Seminggu kemudian {0} mencoba instrumen yang sudah diperbaiki. “Aku tak tahu bisa semudah ini dimainkan.”
+79e8e08185 Belajar merawat instrumen sendiri
+fb017ceff8 Seksi belajar merawat instrumen.
+4ca4e8946b Seksi belajar perawatan bersama. Instrumen lain pun jadi lebih baik.
+c2faf614d6 {0} ({1}) datang minta saran. “Setiap di panggung, pikiranku langsung kosong.”
+4360bc515d Latih bermain sendirian di depan band
+e21902d93c Takut tampil, jadi berlatih bermain sendirian di depan band.
+dd3f7434f9 Semua mendapat giliran. Setelah {0} bermain, tepuk tangan muncul dengan sendirinya.
+237d1b5bbc Pilih ritual sebelum tampil
+afceac2d4b Memutuskan menarik napas dalam dan membayangkan nada pertama saja sebelum tampil.
+b9cc1b6634 Memilih napas dalam dan bayangan jelas nada pertama. Tampaknya itu menenangkan.
+9f2ac46519 Kabarnya {0} ({1}) mendengarkan versi asli {2} setiap hari.
+41a232fb03 Dengarkan versi asli bersama seluruh band
+91a07c53a8 Mendengarkan versi asli lagu pilihan bersama semua.
+4f70b4e20a Setelah mendengar versi asli, band lebih paham di mana musik harus bernyanyi.
+b80ca636c1 Cari instrumen asli yang memainkan bagiannya
+cd97fd0c5c Mencari instrumen yang memainkan bagiannya di partitur asli.
+278007ef1e {0} mencatat di partiturnya instrumen yang memainkan garis yang sama di versi asli.
+4a9d2f03d5 Dirigen siswa {0} bertanya, “Aku ingin mencoba memimpin latihan seksi. Bisa tolong melihat?”
+722658444d Ajari gerakannya
+fc5e2a72ab Belajar gerakan memimpin dari pembina.
+094e95ca63 Mereka berlatih memperjelas titik ketukan. Masuk nada seksi mulai serempak.
+96f96f07a1 Biarkan memimpin latihan dasar
+571b507269 Dipercaya memimpin latihan dasar band.
+25d1b2dc28 Band berlatih dasar dipimpin {0}. Semua tampak lebih serius dari biasanya.
+48deec7226 Ada band tiup profesional tampil di dekat sini. {0} dan anggota kelas {1} lainnya ingin pergi.
+614b089872 Ajak seluruh band
+1f083a7c05 Pergi menonton band tiup profesional bersama semua.
+cca5dc9fc6 Di kereta pulang, seseorang menyenandungkan melodi yang baru didengar. Besoknya suara semua lebih cerah.
+8d91e315b2 Biarkan yang mau saja pergi
+cf451a277a Pergi menonton band tiup profesional.

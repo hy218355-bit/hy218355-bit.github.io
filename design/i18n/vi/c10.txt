@@ -1,0 +1,120 @@
+321d693ded Cùng xem qua
+d37ab3f062 Đã cùng giáo viên phụ trách lên kế hoạch tập bè.
+8483b4d7fc Dựa vào cuốn sổ, hai người cùng sắp xếp lại thứ tự luyện tập.
+4a9437d27c Các cựu thành viên ghé thăm, mang quà vặt cho ban nhạc.
+d3d4a4d111 Cho họ nghe cả ban chơi
+5beea32639 Chơi cho các cựu thành viên nghe, họ bảo ban nhạc nghe ăn ý hơn năm ngoái.
+ba2f5999ed “Năm nay nghe ăn ý hơn năm ngoái đấy.” Năm ba vui ra mặt. Cũng là dịp tốt để tập chơi trước khán giả.
+b4038c65b8 Nhờ họ chỉ dạy từng bè
+66fd7e3a9d Các cựu thành viên chỉ cho từng bè cách họ từng luyện tập.
+49e1c0f036 {0} ({1}), vào ban khi chưa biết gì, lần đầu chơi hết buổi hợp tấu mà không bị lạc.
+eed29d40d1 Lần đầu chơi hết buổi hợp tấu mà không bị lạc và được vỗ tay.
+036866bb90 Tràng vỗ tay tự nhiên vang lên. {0} đỏ bừng mặt.
+ea91bce272 Nói nhỏ với bạn ấy sau buổi tập
+a903aa0351 Vào ngày lần đầu hợp tấu không bị lạc, giáo viên phụ trách đã khen một câu.
+3a76b8e00e “Thật ạ?” {0} vui vẻ ôm lấy nhạc cụ.
+3f118ebf1e {0} ({1}) năm ba có vẻ lo việc cân bằng ôn thi đại học với ban nhạc.
+64fd70d1cd Rủ cùng nhau đi hết cuộc thi
+3ee6092753 Chật vật cân bằng thi cử và ban nhạc, rồi quyết định đi đến cùng.
+51a4538d1a “Em sẽ theo đến cùng,” {0} nói chắc nịch.
+26bdf133cb Cho về sớm
+15ae7816d2 Vẫn chơi đến cùng, về sớm để ôn bài.
+5759e1ddfc {0} chỉ tham gia nửa đầu buổi tập sau giờ học và tận dụng tối đa khoảng thời gian đó.
+c0b1b386f1 {0} bên bộ gõ nói mặt trống timpani đang mòn.
+bd71f967b2 Thay mặt trống
+6b48ff9b6c Ngạc nhiên vì âm thanh thay đổi sau khi thay mặt trống timpani.
+6ced93b2f3 Với mặt trống mới, cao độ timpani rõ đến bất ngờ.
+6d4104388e Luyện lên dây bằng tai
+f5aa2fbb86 Bắt đầu luyện lên dây timpani bằng tai.
+2a2747ac6e {0} bắt đầu lên dây bằng tai trước buổi hợp tấu.
+863d2b4f70 {0} ({1}) mặt tái mét: làm mất phần bài tự chọn.
+127a1c52f4 Giúp tìm
+5459c0900a Làm mất phần bài tự chọn, cuống cả lên. Hóa ra nằm trong túi hộp đàn.
+b04ba00781 Hóa ra nằm trong túi hộp đàn. Hai người cùng bật cười.
+bbdcd6ebe5 Đưa bản sao và chép lại ghi chú
+47b5900584 Chép lại ghi chú từ phần của đàn anh chị sau khi làm mất phần của mình.
+7449fa694f Chép ghi chú của đàn anh chị giúp hiểu sắc thái câu nhạc.
+b6b50e89e2 Tuần trước {0}, trưởng ban {1} xin: “Cho tụi em chơi trọn một lần nữa được không ạ?”
+a84ce2fac9 Cho chơi trọn trước khi về
+227b7a489b Với tư cách trưởng ban, đã xin chơi trọn thêm một lần vào tuần trước {0}.
+f79dc80174 Sau nốt cuối, mọi người lặng lẽ cất nhạc cụ. Trông ai cũng đã sẵn sàng.
+b7491f1ad6 Cho về sớm nghỉ ngơi
+8ea151e774 Tuần trước {0}, về sớm sau khi được nói rằng nghỉ ngơi cũng là luyện tập.
+3680b248d8 Bạn bảo nghỉ ngơi cho ngày mai cũng là luyện tập. Mọi người vui vẻ ra về.
+d79f362ee6 Tuần trước buổi hòa nhạc thường niên, {0} và các bạn năm ba trao lại cho đàn em những bản nhạc đầy ghi chú và sổ luyện tập.
+f91a1630ed Buổi hợp tấu cuối cùng với năm ba
+a415c079d7 Hợp tấu với đàn em lần cuối trước buổi hòa nhạc thường niên.
+650d66496a Nốt cuối ngân lại trong phòng nhạc như tiếng vang của hội trường. Không ai hạ nhạc cụ xuống ngay.
+22204769a7 Để mỗi bạn năm ba nói vài lời
+3cd87f0d69 Nói vài lời với đàn em trước buổi hòa nhạc thường niên.
+9a1d5d119d {0} nói đầu tiên và nghẹn lại giữa chừng. Đàn em lắng nghe chăm chú.
+d7b03cb231 bị vội
+25eecbc853 bị chậm
+86253aef38 {0} ({1}) lo tempo của mình {2} trong hợp tấu. “Dùng máy đếm nhịp thì nghe rõ mình lệch bao nhiêu. Sợ lắm.”
+886a1d5c04 Cùng luyện với máy đếm nhịp
+d956716b9b Khi việc giữ nhịp trở nên đáng sợ, giáo viên phụ trách đã cùng luyện với máy đếm nhịp.
+ae26e6ff5b Hai người bắt đầu chậm rồi tăng tempo từng chút. Cuối cùng bạn ấy tự nghe được khi nào khớp.
+be768496e7 Hát trước để cảm nhịp
+d5f3a8b2f2 Bắt đầu học tiết tấu bằng cách hát trước.
+39ba66eb3b {0} vừa hát giai điệu vừa vỗ tay, rồi chơi. Phách giờ đã tự nhiên hơn.
+6e5ab01406 Bảo lắng nghe người bên cạnh
+f230dcb630 Được dặn hãy nghe người bên cạnh, không chỉ máy đếm nhịp.
+06edddb918 Cả bè luyện lắng nghe nhau và vào nhịp cùng lúc.
+5b827bf36b {1} năm {0} dùng thời gian luyện tập của mình để dạy cơ bản cho {2} ({3}) năm nhất.
+5503dd6a59 Để bạn ấy tiếp tục dạy
+524522822d Đã dạy cơ bản cho đàn em {0}.
+47afc0977b Đã học cơ bản từ đàn anh chị {0}.
+907e21e479 Có vẻ việc dạy đã khiến {0} nghĩ lại cách chơi của mình. Âm thanh hai người dần giống nhau.
+cc7e17b429 Giữ cả thời gian luyện tập của đàn anh chị
+f673cca92b Vẫn giữ việc luyện tập của mình trong khi giúp đàn em.
+1d23d8a26b Hai người thống nhất dành mười lăm phút đầu để dạy, sau đó ai luyện phần nấy.
+ab99b35fe3 {0} ({1}) trông xanh xao. Hình như tập ở nhà đến khuya.
+a2df19f497 Cho nghỉ tuần này
+db1380ea29 Quá sức và được giáo viên phụ trách bảo nghỉ một tuần.
+25b2cbe87c Bạn giải thích rằng nghỉ ngơi là một phần của luyện tập. Tuần sau, {0} lấy nhạc cụ ra với vẻ tươi tỉnh.
+e92c045472 Cùng sắp xếp lại lịch luyện tập
+17007b1df7 Đã cùng giáo viên phụ trách lên lại thời gian luyện tập.
+ede17cd0e7 Hứa chỉ tập ở nhà ba mươi phút. Giờ ở phòng nhạc tập trung hơn hẳn.
+88fe51b626 {0} ({1}) cứ nhìn kim máy lên dây suốt lúc chơi.
+853dd9481a Úp máy lên dây và dùng tai
+c153671a2e Luyện chỉnh cao độ bằng tai với máy lên dây úp xuống.
+5a5f65c337 Ban đầu có vẻ lúng túng, nhưng dần dần đã nghe được phách với nốt của người bên cạnh.
+9731bdeafc Cả bè luyện lên dây hợp âm ngân dài
+8a6ce621c7 Cả bè luyện giữ và chỉnh hợp âm cùng nhau.
+9a9f35a968 Bè {0} giữ một hợp âm. Khi nó cuối cùng vang lên đồng đều, gương mặt ai cũng rạng rỡ.
+23e0dbe00f piston bị nặng
+7e32c4eb7d bị xì hơi quanh phím bấm
+dac671bafb Nhạc cụ của {0} có vấn đề ({1}). Bạn ấy nói {2}, nên nốt trầm khó ra.
+4506b34cd8 Gửi sửa và dùng cái dự phòng
+311b3e37b7 Ngạc nhiên với âm thanh khi nhạc cụ sửa xong trở về.
+9a71b2779c Một tuần sau, {0} thử nhạc cụ đã sửa. “Em không biết nó có thể kêu dễ thế này.”
+79e8e08185 Tự học cách bảo dưỡng nhạc cụ
+fb017ceff8 Cả bè học cách chăm sóc nhạc cụ.
+4ca4e8946b Cả bè cùng học bảo dưỡng. Các nhạc cụ khác cũng chạy tốt hơn.
+c2faf614d6 {0} ({1}) đến xin lời khuyên. “Cứ lên sân khấu là đầu em trống rỗng.”
+4360bc515d Luyện chơi một mình trước cả ban
+e21902d93c Sợ biểu diễn nên đã luyện chơi một mình trước cả ban.
+dd3f7434f9 Ai cũng lần lượt chơi. Sau khi {0} chơi, tiếng vỗ tay tự nhiên vang lên.
+237d1b5bbc Chọn thói quen trước khi chơi
+afceac2d4b Quyết định hít thở sâu và chỉ hình dung nốt đầu tiên trước khi chơi.
+b9cc1b6634 Bạn ấy chọn hít thở sâu và hình dung rõ nốt đầu tiên. Có vẻ đã yên tâm hơn.
+9f2ac46519 Nghe nói {0} ({1}) ngày nào cũng nghe bản gốc của {2}.
+41a232fb03 Cả ban cùng nghe bản gốc
+91a07c53a8 Đã cùng mọi người nghe bản gốc của bài tự chọn.
+4f70b4e20a Nghe bản gốc xong, cả ban hiểu rõ hơn chỗ nào âm nhạc cần hát lên.
+b80ca636c1 Tìm nhạc cụ nào chơi bè ấy trong bản gốc
+cd97fd0c5c Tra xem trong tổng phổ gốc nhạc cụ nào chơi phần của mình.
+278007ef1e {0} ghi vào phần của mình những nhạc cụ chơi cùng giai điệu trong bản gốc.
+4a9d2f03d5 Học sinh chỉ huy {0} hỏi: “Em muốn thử chỉ huy buổi tập bè. Thầy/cô xem giúp em được không?”
+722658444d Dạy động tác
+fc5e2a72ab Học động tác chỉ huy từ giáo viên phụ trách.
+094e95ca63 Hai người luyện làm rõ điểm phách. Vào nhịp của bè bắt đầu đều hơn.
+96f96f07a1 Để bạn ấy chỉ huy buổi tập cơ bản
+571b507269 Được giao chỉ huy buổi tập cơ bản của ban nhạc.
+25d1b2dc28 Cả ban tập cơ bản dưới sự chỉ huy của {0}. Ai cũng nghiêm túc hơn mọi ngày.
+48deec7226 Có ban nhạc kèn chuyên nghiệp biểu diễn gần đây. {0} và các bạn năm {1} muốn đi.
+614b089872 Đưa cả ban đi
+1f083a7c05 Đã cùng mọi người đi nghe ban nhạc kèn chuyên nghiệp.
+cca5dc9fc6 Trên chuyến tàu về, có người ngân nga giai điệu vừa nghe. Hôm sau âm thanh của mọi người sáng hơn.
+8d91e315b2 Ai muốn thì đi
+cf451a277a Đã đi nghe ban nhạc kèn chuyên nghiệp.

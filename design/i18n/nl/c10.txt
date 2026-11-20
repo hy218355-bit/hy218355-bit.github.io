@@ -1,0 +1,120 @@
+321d693ded Samen doornemen
+d37ab3f062 Plande de sectieoefening samen met de begeleider.
+8483b4d7fc Met het schrift erbij zetten jullie samen de oefenvolgorde opnieuw op.
+4a9437d27c Oud-leden kwamen langs, met traktaties voor de band.
+d3d4a4d111 Laat ze het ensemble horen
+5beea32639 Speelde voor oud-leden, die vonden dat de band meer samen klonk dan vorig jaar.
+ba2f5999ed “Jullie klinken meer samen dan vorig jaar.” De derdejaars glunderden. Het was ook goede oefening om voor publiek te spelen.
+b4038c65b8 Vraag ze de secties les te geven
+66fd7e3a9d De oud-leden lieten elke sectie zien hoe zij vroeger oefenden.
+49e1c0f036 {0} ({1}), als beginner gestart, speelde voor het eerst de hele repetitie zonder de draad kwijt te raken.
+eed29d40d1 Speelde voor het eerst de hele repetitie door en kreeg applaus.
+036866bb90 Het applaus kwam vanzelf uit de band. {0} werd knalrood.
+ea91bce272 Spreek hem daarna rustig aan
+a903aa0351 Op de dag van de eerste repetitie zonder de draad kwijt te raken, gaf de begeleider een compliment.
+3a76b8e00e “Echt?” zei {0}, blij het instrument omklemmend.
+3f118ebf1e Derdejaars {0} ({1}) maakt zich zorgen over het combineren van examenstudie en de band.
+64fd70d1cd Vraag om samen het concours af te maken
+3ee6092753 Worstelde met examens en band, en besloot het toch af te maken.
+51a4538d1a “Ik ga door tot het eind,” zei {0} vastberaden.
+26bdf133cb Laat eerder vertrekken
+15ae7816d2 Bleef spelen tot het eind, maar vertrok eerder om te leren.
+5759e1ddfc {0} doet alleen de eerste helft van de middagoefening mee en haalt alles uit die tijd.
+c0b1b386f1 {0} van het slagwerk zegt dat de vellen van de pauken verslijten.
+bd71f967b2 Vervang de vellen
+6b48ff9b6c Was verbaasd over het klankverschil na nieuwe paukenvellen.
+6ced93b2f3 Met de nieuwe vellen klinkt de toonhoogte van de pauken verrassend helder.
+6d4104388e Op gehoor stemmen oefenen
+f5aa2fbb86 Begon de pauken op gehoor te stemmen.
+2a2747ac6e {0} begon voor de repetitie op gehoor te stemmen.
+863d2b4f70 {0} ({1}) ziet bleek: de partij van het eigen keuze-stuk is kwijt.
+127a1c52f4 Help zoeken
+5459c0900a De partij van het eigen keuze-stuk kwijt, paniek. Hij zat in het vak van de koffer.
+b04ba00781 Hij zat in het vak van de koffer. Jullie moesten allebei lachen.
+bbdcd6ebe5 Geef een kopie en laat de aantekeningen overnemen
+47b5900584 Nam na het verlies de aantekeningen over uit de partij van een ouderejaars.
+7449fa694f De aantekeningen van een ouderejaars overnemen hielp de frasering te begrijpen.
+b6b50e89e2 De week voor {0} vroeg bandleider {1}: “Mogen we het alsjeblieft nog één keer doorspelen?”
+a84ce2fac9 Laat ze doorspelen voor ze gaan
+227b7a489b Vroeg als bandleider de week voor {0} om nog één doorloop.
+f79dc80174 Na de laatste noot pakte iedereen zwijgend in. Ze leken klaar.
+b7491f1ad6 Stuur ze vroeg naar huis om te rusten
+8ea151e774 Ging de week voor {0} vroeg naar huis, na te horen dat rust bij het oefenen hoort.
+3680b248d8 Je zei dat rusten voor morgen ook oefenen is. Iedereen ging graag naar huis.
+d79f362ee6 De week voor het jaarconcert gaven derdejaars {0} en de anderen hun aantekende partijen en oefenschriften door aan de jongeren.
+f91a1630ed Nog één repetitie met de derdejaars
+a415c079d7 Repeteerde voor het jaarconcert nog één keer met de jongeren.
+650d66496a De laatste noot bleef in het muzieklokaal hangen als de nagalm van een zaal. Niemand liet meteen het instrument zakken.
+22204769a7 Laat elke derdejaars een paar woorden zeggen
+3cd87f0d69 Zei voor het jaarconcert een paar woorden tegen de jongeren.
+9a1d5d119d {0} sprak als eerste en schoot halverwege vol. De jongeren luisterden aandachtig.
+d7b03cb231 voorloopt
+25eecbc853 achterblijft
+86253aef38 {0} ({1}) maakt zich zorgen dat het tempo in de repetitie {2}. “Met de metronoom hoor ik hoe ver ik ernaast zit. Dat is eng.”
+886a1d5c04 Doe mee met de metronoomoefening
+d956716b9b Toen timing eng voelde, deed de begeleider mee met de metronoomoefening.
+ae26e6ff5b Jullie begonnen langzaam en verhoogden het tempo stap voor stap. Op het eind hoorde hij zelf wanneer het klopte.
+be768496e7 Laat eerst zingen om het ritme te voelen
+d5f3a8b2f2 Begon ritmes te leren door ze eerst te zingen.
+39ba66eb3b {0} klapte terwijl de melodie gezongen werd en speelde haar daarna. De tel voelt nu natuurlijker.
+6e5ab01406 Vraag naar de buren te luisteren
+f230dcb630 Kreeg te horen naar de buren te luisteren, niet alleen naar de metronoom.
+06edddb918 De sectie oefende naar elkaar te luisteren en de inzetten gelijk te maken.
+5b827bf36b {1} (jaar {0}) gebruikt de eigen oefentijd om eerstejaars {2} ({3}) de basis te leren.
+5503dd6a59 Laat doorgaan met lesgeven
+524522822d Leerde jongerejaars {0} de basis.
+47afc0977b Leerde de basis van ouderejaars {0}.
+907e21e479 Lesgeven liet {0} blijkbaar nadenken over het eigen spel. Hun klanken gaan een beetje op elkaar lijken.
+cc7e17b429 Bescherm ook de oefentijd van de ouderejaars
+f673cca92b Bleef zelf oefenen terwijl een jongerejaars geholpen werd.
+1d23d8a26b Ze spraken af de eerste vijftien minuten les te geven en daarna ieder de eigen partij te oefenen.
+ab99b35fe3 {0} ({1}) ziet bleek. Er wordt blijkbaar thuis tot laat in de nacht geoefend.
+a2df19f497 Deze week laten rusten
+db1380ea29 Ging te ver en kreeg van de begeleider een week rust.
+25b2cbe87c Je legde uit dat rust bij het oefenen hoort. De week erna pakte {0} uitgerust het instrument uit.
+e92c045472 Samen het oefenschema herzien
+17007b1df7 Plande de oefentijd opnieuw samen met de begeleider.
+ede17cd0e7 Beloofde thuis maximaal dertig minuten te oefenen. In het muzieklokaal is de focus nu groter.
+88fe51b626 {0} ({1}) kijkt tijdens het spelen de hele tijd naar de naald van het stemapparaat.
+853dd9481a Draai het stemapparaat om en gebruik je oren
+c153671a2e Oefende op gehoor te stemmen met het stemapparaat omgedraaid.
+5a5f65c337 Eerst leek het onwennig, maar langzaam begonnen de zwevingen met de buurtoon hoorbaar te worden.
+9731bdeafc Als sectie aangehouden akkoorden stemmen
+8a6ce621c7 De sectie oefende samen akkoorden aanhouden en stemmen.
+9a9f35a968 De sectie {0} hield een akkoord aan. Toen het eindelijk samen klonk, straalde iedereen.
+23e0dbe00f de ventielen stroef zijn
+7e32c4eb7d er lucht lekt bij de kleppen
+dac671bafb Het instrument van {0} werkt niet goed ({1}). Het lijkt erop dat {2}, waardoor lage tonen lastig zijn.
+4506b34cd8 Laat repareren en gebruik een reserve
+311b3e37b7 Was verrast door de klank toen het instrument terugkwam van reparatie.
+9a71b2779c Een week later probeerde {0} het gerepareerde instrument. “Ik wist niet dat het zo makkelijk kon klinken.”
+79e8e08185 Leer zelf de instrumenten te onderhouden
+fb017ceff8 De sectie leerde de instrumenten te verzorgen.
+4ca4e8946b De sectie leerde samen onderhoud. Ook de andere instrumenten werken beter.
+c2faf614d6 {0} ({1}) kwam om advies. “Op het podium wordt mijn hoofd altijd leeg.”
+4360bc515d Oefen alleen spelen voor de band
+e21902d93c Was bang voor optredens en oefende daarom alleen te spelen voor de band.
+dd3f7434f9 Iedereen kwam aan de beurt. Na {0} volgde vanzelf applaus.
+237d1b5bbc Kies een ritueel voor het spelen
+afceac2d4b Besloot voor het spelen diep adem te halen en alleen aan de eerste noot te denken.
+b9cc1b6634 De keuze viel op diep ademhalen en een helder beeld van de eerste noot. Dat lijkt gerust te stellen.
+9f2ac46519 {0} ({1}) luistert blijkbaar elke dag naar de originele versie van {2}.
+41a232fb03 Met de hele band naar het origineel luisteren
+91a07c53a8 Luisterde met iedereen naar de originele versie van het eigen keuze-stuk.
+4f70b4e20a Na het origineel wist de band beter waar de muziek moet zingen.
+b80ca636c1 Zoek welk origineel instrument die lijn speelt
+cd97fd0c5c Zocht op welk instrument de eigen partij in de originele partituur speelt.
+278007ef1e {0} noteerde in de partij welke instrumenten dezelfde lijnen spelen in het origineel.
+4a9d2f03d5 Leerling-dirigent {0} vroeg: “Ik wil de sectieoefening eens dirigeren. Wil je meekijken?”
+722658444d Leer de gebaren
+fc5e2a72ab Leerde dirigeergebaren van de begeleider.
+094e95ca63 Er werd geoefend op duidelijke slagpunten. De inzetten van de sectie begonnen gelijk te vallen.
+96f96f07a1 Laat de basisrepetitie leiden
+571b507269 Kreeg de basisrepetitie van de band toevertrouwd.
+25d1b2dc28 De band oefende de basis onder leiding van {0}. Iedereen keek serieuzer dan anders.
+48deec7226 Er speelt een professioneel blaasorkest in de buurt. {0} en de andere leden van jaar {1} willen erheen.
+614b089872 Neem de hele band mee
+1f083a7c05 Ging met iedereen naar een professioneel blaasorkest.
+cca5dc9fc6 In de trein terug neuriede iemand een net gehoorde melodie. De volgende dag klonk iedereen helderder.
+8d91e315b2 Laat gaan wie wil
+cf451a277a Ging naar een professioneel blaasorkest.
