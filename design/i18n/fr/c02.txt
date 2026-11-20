@@ -1,0 +1,128 @@
+6ffe19e3d1 {1} {2} {3}. Voir l'entraînement de la semaine
+e8f1048355 {6}e année · {7}
+e2d88f6344 {0}Revoir l'entraînement
+1914035a03 Point à revoir
+26f29328e8 À propos de la révision de l'entraînement
+b6f7344e4f Tout le monde a respiré profondément. L'ambiance s'est détendue.
+9eca034f43 Tout l'orchestre est tendu. Presque personne ne parle.
+92df0df704 Tout le monde a bonne mine. On ose même plaisanter à voix basse.
+111361cb27 Chacun attend son tour en silence.
+bbdee9a960 {0} ({1}) a respiré profondément et s'est un peu calmé.
+3c9b25f2e6 Les mains de {0} tremblent ({1}).
+de095adcd0 Dire quelques mots
+a3e2129858 Respirer tous ensemble
+fec92ecb35 Coulisses
+f622b3ee43 Vous pouvez encourager deux fois en tout. L'aisance sur scène grandit avec l'expérience.
+be2ba08169 Paralysé par le trac : {0}
+d067a271a8 Au-dessus de son niveau : {0}
+e1ccee4084 Un concert détendu. Il devrait être facile de jouer comme d'habitude.
+68980340bd Un concert important. Le trac pourrait faire perdre un peu.
+304c88fd80 Un grand rendez-vous. Le trac pourrait empêcher certains de donner leur meilleur.
+62da934c58 Entraînement de la semaine
+ba29998029 Les premiers membres
+76091db964 Nouveaux membres
+72a63aa93d Mois {0} · {1}
+9bcbe086dc Division A
+743ee1cdb4 Division B
+8b353991e5 Avec au moins {0} musiciens, l'orchestre concourt cette année en division A. Choisissez un morceau libre, puis un morceau imposé. Les deux permettent de viser le régional et le national.
+28d75427a1 Avec moins de {0} musiciens, l'orchestre concourt en division B : un morceau libre, jusqu'au départemental. Commencez une année avec au moins {1} musiciens pour passer en division A et viser le national.
+74ce4f48fc Choisissez votre morceau libre. Orchestre modèle joue une version soignée ; Orchestre actuel utilise vos musiciens. Les morceaux adaptés à l'orchestre valorisent ses points forts.
+930bc18a3d Adapté à l'orchestre ({0})
+b98148951f Choisir
+f2afb73ab9 Les morceaux imposés de l'année sont annoncés. Choisissez-en un parmi trois. Au concours, on joue le morceau imposé puis {0}. Le jury compte {1}/10 pour l'imposé et {2}/10 pour le libre.
+01f994ed01 Choisir comme imposé
+18a50f3a7e Après le concert annuel
+b6f9fafe9b Les élèves de terminale partent
+3269548817 Les concerts de l'année sont terminés
+20e6674cc0 {0} musiciens de terminale partent après ce concert.
+b7793f6797 L'orchestre compte {0} membres. Personne ne part encore.
+db29f8058c Les élèves de terminale qui partent
+6f0fd6c7ef Touchez un visage pour revivre sa progression et son son.
+18ea650b66 Passer à l'hiver · départ des terminales
+6dc9bdf83d Passer à l'hiver
+58a4ed4edf {1}En hiver, le nouvel orchestre participera au concours d'ensembles, puis fera le bilan de l'année en mars.
+2d6cb2dd0b Concours
+95b226465d Auditions
+d8c70e85a6 Événement
+f23f577944  (division {0})
+92be3ae513  (l'an dernier : {0}{1})
+6cdc0998a2 Le lycée rival {0}{1} participe aussi.
+9d1322c6e5 Imposé : {0} → Libre : {1} · enchaînés
+aeb05a7acd Morceau libre : {0}
+c5ef32081e . La division B s'arrête au départemental
+4b0d9dc5bb Presque aucune réverbération
+db49d44c46 Réverbération : environ {0} s
+a2be8cf492 Habitude de la scène : {0}.
+7bfe3119ec Lieu et concert
+f45169efb3 Lieu : {5} ({6}). {7}
+314a7aa242 Si vous dirigez, c'est cette interprétation qui est jugée. Les grands écarts de tempo sont plus durs à suivre pour les musiciens moins rythmés.
+33761f736d Commencer le concert
+579c33b8c1 Diriger soi-même
+0d9af288a3 Se concentrer sur les examens
+39746f6339 Avancer d'une semaine · récupérer de l'endurance
+fb1306b018 le dernier concert des terminales, 
+d67604ae1b Choisissez un morceau pour le concert annuel, {0}{1}. Reprenez le morceau du concours ou essayez-en un nouveau. Un nouveau morceau part d'une lecture faible.
+c737713f61 Le morceau du concours
+c62a84cd42 Lecture {0}
+0ab5320763 {0}e année · {1} · {2}
+db00a568fa Que faites-vous en tant que responsable ?
+6c3fe52f0f Discussion
+1b22a97f87 Votre réponse influence la progression de {0}. La discussion passe si vous avancez sans répondre.
+0ff5645b8a {2}{3}e année · {4}{5}
+6218229d82  · particulièrement utile
+8c73f349ee {2} {3}e année · {4}{5}
+2b8be60edb {9}e année
+fadc771a23 Sortie
+08c954aaee ★ indique les musiciens à qui cette sortie profitera le plus. {0}. L'invitation passe si vous avancez sans choisir.
+d9d1257f40 {0}Particulièrement utile
+dc0f27c89d Choisir d'autres membres
+3d127adea8 Choisir des membres
+b3ca69f7b7 {1} ({2} musiciens)
+e72fd3ff77 À propos des sorties
+c653985abe Choisir des membres
+b7a00c7fd8 Ce qui a changé
+e9d7051772 ♪ Accorder à l'oreille
+7146098272 Une fois par semaine : jouez le son de l'accordeur avec la note d'un musicien et ajustez jusqu'à ce que les battements disparaissent. Sa justesse progresse.
+698b659b79 {0}/{1} musiciens
+94b7869799 {0} choisis{1}
+7eab4ba6b5 Emmener ces {0}
+f21e41c586 Choisissez jusqu'à {0} musiciens
+20fc245982 Aucun membre disponible
+c4890d7f7e  · qualifié
+57b30247cc  : imposé {0} · libre {1}
+6c9e4d8186 {0}{1} · {2}{3} (moyenne {4} points{5})
+ea2d1eb2ce  · représentant départemental
+ec55d831d7 Concours d'ensembles · {0}{1} ({2} points · {3} musiciens)
+34f56790e6 Moyenne de l'orchestre {0} → {1} · 
+731eb5bdc5 {0}Savoir-faire niv. {1} ({2})
+15cf3a0b25 ▶ Enregistrement d'avril
+b51e36cb22 ▶ Dernier concert
+bb7b5c0295 ⤓ Enregistrer
+2edc9daed8 Bilan de l'année {0}
+9c0915b763 {0} musiciens de plus
+a9ea60014b {0} de plus
+24b93a9584 de {3} à {4}
+0316819f28 Plus forte progression
+889963805b Compétences acquises
+50a4a35699 A acquis une compétence
+6e0fb65bf5 Les membres ont acquis {0} compétences de plus. Voir le journal.
+5a59e0ad2a Le bénéfice d'entraînement est maintenant de +{0} %
+ea54f49aad Succès débloqué
+0800c5870c Face au rival ({0})
+091a5dee16 Victoire !
+042b31cc21 Pas encore
+a4d8c691c2 Votre orchestre : {0} / {1} : {2}
+4e264bdb1e Tout ce travail a porté ses fruits.
+f61a2c8c9f L'an prochain. L'écart se resserre.
+4c0cdeae15 Un rêve réalisé
+e8896b49b1 Prochain rêve : {0}
+2f3a41b403 Affaires de cœur
+b7fafe2ae8 Ils sortent maintenant ensemble
+d1a128f100 {0} et {1}
+ecb7c9610e Une étape pour l'orchestre
+5c9d31a552 {0} de l'orchestre a atteint {1}
+eaf6fbb769 Résultats de {0} semaines d'entraînement
+deea304989 Entraînement de la semaine dernière
+32c7a85f19 depuis
+a6892d91a6 Beaux progrès
+3b3210883d  (n° {0})

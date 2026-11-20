@@ -1,0 +1,129 @@
+656480181a Auf {1} zurückblicken
+1e1ab4a6d5 Nicht teilgenommen
+55a0e76c27 {0} · {1}
+9aa524d3be Monat {1} im {0}. Jahr
+24585e066c im Laufe des {0}. Jahres
+88822dcbfd im 1. Jahr
+8a0be2e456 Spielte schon in der Mittelschule.
+a11b4aeada Hatte noch nie ein Instrument gespielt.
+4ebf209459 Eingetreten {2}, im Monat {1} von {0}. {3}
+9c0a4090bc Fähigkeiten: {0}
+ec1bbc392c Erfüllte Träume: {0}
+dc531b9107 {1}
+f5f105d5fc Traum: {0} · die Geschichte geht weiter
+ad9949d2fa {1} Jahre
+ba2c9b1edb Erinnerungen an die Band
+b04e39ad41 Wettbewerbe: {10}
+bc1177c9ba Abschlussjahrgang {0}
+3a3de11c43 Blicken wir auf diese {1} Mitglieder zurück.
+7c24ec9d26 Herzlichen Glückwunsch zum Abschluss
+b030a66b57 Danke für alles
+cbaab06743 Die Erst- und Zweitjährigen verabschiedeten sie mit Musik. Im Frühling beginnt eine neue Band.
+469b308862 {0} · bei der Abschlussfeier
+a0fedf5f3a April · ein neues Schuljahr
+e572295bb2 Weiter
+f973b9906a Mit diesen {0} antreten
+83d1602fda Noch {0} wählen
+d48067dcc1 {0} Spieler werden geladen. Tippen zum Abbrechen
+1db94519fd Vorhören der {0} Spieler stoppen
+393c4d2584 Die {0} Ausgewählten anhören
+ee219683a2 Ensemble vorhören · {0} Spieler · Stadthalle
+bd439d9a55 {0} ausgewählt{1}
+9b741f03d0 {0} Drittjährige haben sich verabschiedet.
+a172ce9619 November · eine neue Besetzung
+2942820118 {0}Eine neue Band mit {1} Erst- und Zweitjährigen. {2}Wie üben wir diesen Winter?
+3294d7a073 Januar · Ensemblewettbewerb
+5d9a11fab5 Ein Winterwettbewerb für Gruppen von drei bis acht Spielern mit dem Selbstwahlstück des Jahres. Bei so wenigen hört man Intonation, Rhythmus, Klang und Ausdruck jedes Einzelnen. Wer teilnimmt, schult sein Gehör und gewinnt Selbstvertrauen.
+1190131a19 {0} {1}. Jahr · {2} · {3}
+6b84f325e0 {8}. Jahr
+0a4238d1f2 Ein Winterwettbewerb für Gruppen von drei bis acht Spielern mit dem Selbstwahlstück des Jahres. Jeder Ton zählt, und die Teilnahme schult Gehör und Selbstvertrauen. G–S sind die Ränge. Zum Start wurden fünf Spieler aus deinen stärksten Registern gewählt. Mit Abspielen hörst du die Gruppe vor der Anmeldung.
+91916b3b98 Wähle {0}–{1} Spieler
+1f85e884fb Die {4} Ausgewählten anhören
+8488c653e0 Dieses Jahr nicht antreten
+3b4729a474 Weiter zum März
+f9f660a061 {2} Spieler von {1} betreten die Bühne.
+055125bd34 Das Spiel anhören
+afb565fba7 Ausgewählt, das Land zu vertreten!
+41b995e948 Ensemble-Gold!
+c70484df12 Silber. Eine kleine Gruppe, gut aufeinander eingespielt.
+f83e7d8605 Bronze. Kleine Ensembles haben ihre eigenen Tücken.
+92e1648623 {4} ({5} Spieler) · {6} Punkte
+540cf0b908 ▶ Anhören
+cabebb00b0 Tag der Abschlussfeier. Lass die Erst- und Zweitjährigen diese {0} Mitglieder mit Musik verabschieden.
+58b399ca1e März. Bereite dich im Musikraum auf ein neues Jahr vor.
+d5210e0ed1 Auf {0} Mitglieder zurückblicken und verabschieden
+e3f20359a0 Ohne Rückblick verabschieden
+4d96b42242 Mit Musik verabschieden
+00d5ead9f6 Auf das Jahr zurückblicken
+5189a157e1 März · Abschlussfeier
+e7cc66679b {0} Erstjährige sind der ruhenden Band beigetreten.
+f3b1e0c86c Die Erstjährigen sind jetzt offiziell dabei.
+d985a960d1 Neue Mitglieder sind dazugekommen.
+7219899347 Eintritt in die Band
+90a74c91e1 Instrumente zuteilen
+d59b0381e3 {2}Auf der Bühne ansehen
+92094dfba5 Wähle ein Mitglied und tippe auf einen freien Platz, um es dorthin zu setzen.
+e6779c0bf7 Auf die Ersatzbank · ohne Platz
+1a85938f7d Diese Verteilung bestätigen
+16c90cd95d Erfolge in der Mittelschule
+c1bfec1585 Erfahren
+be26042c8f Anfänger
+58107142d3 Erste Wahl
+7490582161 Ersatz · ohne Platz
+1d07c4160a {4}. Jahr · {5}
+e895e44af9 Wunsch
+bdee5c9eaf Wähle ein Mitglied und dann einen freien Platz. Das Wunschinstrument steigert die Motivation. Mitglieder ohne Platz kommen auf die Ersatzbank.
+c2670e069e Vorheriges Mitglied
+d9d0081f9b Nächstes Mitglied
+b598dd3b10 Instrument wählen
+b052c50e88 Über die Instrumentenzuteilung
+0b046e7f28 {8}Wunsch: {9}
+df25bfdbd4 Wunschinstrument
+bb4406a636 {4} Plätze
+c0a3367af4 Keine freien Plätze
+f2357abe24 Hervorgehoben: Wunsch von {0} ({1})
+33950fde27 ♪: Plätze mit der Melodie
+e6e1433c68 Aktuelle Mitglieder
+fc819298f1 Melodie
+c599b21cfb Solo
+fb9ceb8dd4 Platz von {0} · {1}. Jahr · {2}
+90e4574071  (erste Wahl)
+62960e2943  (alle)
+23cd30767b {0} Spieler{1}
+47b920cba5 Noch offen · vorerst spielen alle {0}
+17c416c215 Besetzung ändern
+eaf1ef15e8 Besetzung wählen
+dae0798776 Wettbewerbsbesetzung: {0}
+c32ac303a7 Pflicht
+4c974ea89d Wahl
+51d9e2f1a1 Notenlesen {0}stück {1}
+af934458e6 Alle {0} Mitglieder mit Platz spielen, auch die Wettbewerbsersatzleute.
+d60161086d {0}stück
+c48531ac4e Notenlesen der Mitwirkenden.
+80d725fd66 Tippe auf ein Gesicht, um das Wochentraining zu wählen.
+5f456b28a4 Mitglieder
+87a979c4b6 Auch die allgemeine Müdigkeit der Band kann den Auftritt beeinflussen.
+78d45bdfd4 Spieler dieser Besetzung mit wenig Kondition.
+59070439d4 Niemand in dieser Besetzung hat wenig Kondition.
+858a1996f8 Heute
+cc4e2f9e0e Noch {0} Wochen
+deb2631ca5 Auftrittsvorbereitung
+4972663f97 Prüfe Besetzung, Notenlesen und Kondition. Notenlesen ist der Durchschnitt der Mitwirkenden, von G bis S. Du siehst auch Spieler unter 30 Kondition und die allgemeine Müdigkeit.
+d401a1c25c Besetzung
+9b91b89141 Ausgewählte Spieler
+6459bbad1f Noch offen
+1bf092ed43 Pflicht / Wahl
+016766e767 Spielerdurchschnitt
+221c5932a4 Müde
+33e0823e6b Müdigkeit der Band
+5710970547 Nicht müde
+a601b6bc4e Über die Auftrittsvorbereitung
+5af892d11c Von Nervosität erschüttert
+003207d5d0 Besser als sonst
+f95fd9a2c7 Spielt
+20ef74e4e2 {3} in der Besetzung
+d4335a24bd {7}{8}. Jahr · {9}
+94192baeb7 Am Tag: {11}
+06885f8a58 Vorspiel von {15} anhören
+df368738de {3} Spieler
+54132f0729 Unsichere Intonation und unsicherer Rhythmus können die Wertung des ganzen Ensembles senken. Mehr verlässliche Spieler machen den Klang voller. Fehlende Instrumente kosten ebenfalls Punkte. Setze und entferne Häkchen, um die Prognosen zu vergleichen. Das Vorhören nutzt das Selbstwahlstück mit aktuellem Können und Notenlesen. Die Prognose schätzt das Ergebnis nach dem Training bis zum Wettbewerb. Die Leistung jedes Spielers hängt von den Anforderungen des Selbstwahlstücks ({0}) und der Nervosität am Tag ab. Mitglieder ohne Häkchen sind Ersatz: Sie üben weiter und spielen ab Herbst wieder mit allen.

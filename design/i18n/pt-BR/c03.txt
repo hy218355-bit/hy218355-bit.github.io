@@ -1,0 +1,129 @@
+656480181a Relembrar {1}
+1e1ab4a6d5 Não participou
+55a0e76c27 {0} · {1}
+9aa524d3be Mês {1} do {0}º ano
+24585e066c durante o {0}º ano
+88822dcbfd no 1º ano
+8a0be2e456 Já tocava no fundamental.
+a11b4aeada Nunca tinha tocado um instrumento.
+4ebf209459 Entrou {2}, no mês {1} de {0}. {3}
+9c0a4090bc Habilidades: {0}
+ec1bbc392c Sonhos realizados: {0}
+dc531b9107 {1}
+f5f105d5fc Sonho: {0} · a história continua
+ad9949d2fa {1} anos
+ba2c9b1edb Memórias da banda
+b04e39ad41 Concursos: {10}
+bc1177c9ba Formandos de {0}
+3a3de11c43 Vamos relembrar estes {1} integrantes.
+7c24ec9d26 Parabéns, formandos
+b030a66b57 Obrigado por tudo
+cbaab06743 O primeiro e o segundo ano se despediram deles tocando. Na primavera começa uma nova banda.
+469b308862 {0} · na formatura
+a0fedf5f3a Abril · um novo ano letivo
+e572295bb2 Próximo
+f973b9906a Participar com estes {0}
+83d1602fda Escolha mais {0}
+d48067dcc1 Carregando {0} músicos. Toque para cancelar
+1db94519fd Parar a prévia de {0} músicos
+393c4d2584 Ouvir os {0} escolhidos
+ee219683a2 Prévia do conjunto · {0} músicos · Centro cultural
+bd439d9a55 {0} escolhidos{1}
+9b741f03d0 {0} músicos do terceiro ano se despediram.
+a172ce9619 Novembro · nova formação
+2942820118 {0}Uma nova banda com {1} músicos do primeiro e segundo ano. {2}Como vamos treinar neste inverno?
+3294d7a073 Janeiro · Concurso de conjuntos
+5d9a11fab5 Um concurso de inverno para grupos de três a oito músicos, com a peça livre do ano. Com tão poucos, dá para ouvir claramente a afinação, o ritmo, o timbre e a expressão de cada um. Quem participa desenvolve o ouvido e a confiança.
+1190131a19 {0} {1}º ano · {2} · {3}
+6b84f325e0 {8}º ano
+0a4238d1f2 Um concurso de inverno para grupos de três a oito músicos, com a peça livre do ano. Cada som conta, e participar desenvolve o ouvido e a confiança. G–S são os níveis de habilidade. Para começar, cinco músicos foram escolhidos dos seus melhores naipes. Use Tocar para ouvir o grupo antes de inscrevê-lo.
+91916b3b98 Escolha de {0} a {1} músicos
+1f85e884fb Ouvir os {4} escolhidos
+8488c653e0 Não participar este ano
+3b4729a474 Ir para março
+f9f660a061 {2} músicos de {1} sobem ao palco.
+055125bd34 Ouvir a apresentação
+afb565fba7 Escolhidos para representar o estado!
+41b995e948 Ouro nos conjuntos!
+c70484df12 Prata. Um grupo pequeno, bem entrosado.
+f83e7d8605 Bronze. Grupos pequenos têm suas dificuldades.
+92e1648623 {4} ({5} músicos) · {6} pontos
+540cf0b908 ▶ Ouvir
+cabebb00b0 Dia da formatura. Deixe o primeiro e o segundo ano se despedirem destes {0} integrantes tocando.
+58b399ca1e Março. Na sala de música, prepare-se para um novo ano.
+d5210e0ed1 Relembrar e se despedir de {0} integrantes
+e3f20359a0 Despedir sem relembrar
+4d96b42242 Despedir tocando
+00d5ead9f6 Relembrar o ano
+5189a157e1 Março · Formatura
+e7cc66679b {0} alunos do primeiro ano entraram na banda, que estava parada.
+f3b1e0c86c Os alunos do primeiro ano entraram oficialmente.
+d985a960d1 Novos integrantes chegaram.
+7219899347 Entrada na banda
+90a74c91e1 Distribuir instrumentos
+d59b0381e3 {2}Ver no palco
+92094dfba5 Escolha um integrante e toque num lugar vazio para colocá-lo ali.
+e6779c0bf7 Mandar para a reserva · sem lugar
+1a85938f7d Confirmar esta distribuição
+16c90cd95d Conquistas no fundamental
+c1bfec1585 Experiente
+be26042c8f Iniciante
+58107142d3 Primeira opção
+7490582161 Reserva · sem lugar
+1d07c4160a {4}º ano · {5}
+e895e44af9 Preferência
+bdee5c9eaf Escolha um integrante e depois um lugar vazio. O instrumento preferido aumenta a motivação. Quem fica sem lugar vai para a reserva.
+c2670e069e Integrante anterior
+d9d0081f9b Próximo integrante
+b598dd3b10 Escolher instrumento
+b052c50e88 Sobre a distribuição de instrumentos
+0b046e7f28 {8}Preferência: {9}
+df25bfdbd4 Instrumento preferido
+bb4406a636 {4} lugares
+c0a3367af4 Não há lugares vazios
+f2357abe24 Em destaque: preferência de {0} ({1})
+33950fde27 ♪: lugares que tocam a melodia
+e6e1433c68 Integrantes atuais
+fc819298f1 Melodia
+c599b21cfb Solo
+fb9ceb8dd4 Lugar de {0} · {1}º ano · {2}
+90e4574071  (primeira opção)
+62960e2943  (todos)
+23cd30767b {0} músicos{1}
+47b920cba5 Ainda não definido · por enquanto tocam os {0}
+17c416c215 Mudar formação
+eaf1ef15e8 Escolher formação
+dae0798776 Formação do concurso: {0}
+c32ac303a7 Obrig.
+4c974ea89d Livre
+51d9e2f1a1 Leitura da peça {0} {1}
+af934458e6 Todos os {0} integrantes com lugar vão tocar, incluindo a reserva do concurso.
+d60161086d Peça {0}
+c48531ac4e Leitura de quem vai tocar.
+80d725fd66 Toque num rosto para escolher o treino da semana.
+5f456b28a4 Integrantes
+87a979c4b6 O cansaço geral da banda também pode afetar a apresentação.
+78d45bdfd4 Músicos desta formação com pouco fôlego.
+59070439d4 Ninguém nesta formação está com pouco fôlego.
+858a1996f8 Hoje
+cc4e2f9e0e Faltam {0} semanas
+deb2631ca5 Preparação da apresentação
+4972663f97 Confira a formação, a leitura e o fôlego. A leitura é a média de quem toca, de G a S. Também dá para ver quem está abaixo de 30 de fôlego e o cansaço geral.
+d401a1c25c Formação
+9b91b89141 Músicos escolhidos
+6459bbad1f Ainda não definido
+1bf092ed43 Obrig. / livre
+016766e767 Média dos músicos
+221c5932a4 Cansaço
+33e0823e6b Cansaço da banda
+5710970547 Sem cansaço
+a601b6bc4e Sobre a preparação
+5af892d11c Abalado pelo nervosismo
+003207d5d0 Acima do normal
+f95fd9a2c7 Toca
+20ef74e4e2 Participação de {3}
+d4335a24bd {7}{8}º ano · {9}
+94192baeb7 No dia: {11}
+06885f8a58 Ouvir a audição de {15}
+df368738de {3} músicos
+54132f0729 Afinação ou ritmo instáveis podem baixar a nota de todo o conjunto. Mais músicos confiáveis dão corpo ao som. Instrumentos faltando também tiram pontos. Marque e desmarque para comparar as previsões. A prévia usa a peça livre com o nível e a leitura atuais. A previsão estima o resultado depois de treinar até o concurso. O desempenho de cada um depende do que a peça livre exige ({0}) e do nervosismo no dia. Quem fica desmarcado vai para a reserva: continua treinando e volta a tocar com todos no outono.

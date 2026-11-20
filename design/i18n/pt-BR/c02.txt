@@ -1,0 +1,128 @@
+6ffe19e3d1 {1} {2} {3}. Ver o treino da semana
+e8f1048355 {6}º ano · {7}
+e2d88f6344 {0}Rever o treino
+1914035a03 Foco do treino
+26f29328e8 Sobre rever o treino
+b6f7344e4f Todos respiraram fundo. O clima ficou um pouco mais leve.
+9eca034f43 A banda inteira está tensa. Quase ninguém fala.
+92df0df704 Todos parecem prontos. Dá até para fazer uma piada baixinho.
+111361cb27 Todos esperam a sua vez em silêncio.
+bbdee9a960 {0} ({1}) respirou fundo e se acalmou um pouco.
+3c9b25f2e6 As mãos de {0} estão tremendo ({1}).
+de095adcd0 Dizer algumas palavras
+a3e2129858 Respirar fundo juntos
+fec92ecb35 Bastidores
+f622b3ee43 Você pode dar apoio duas vezes no total. A segurança no palco cresce com a experiência.
+be2ba08169 Travou de nervoso: {0}
+d067a271a8 Acima do próprio nível: {0}
+e1ccee4084 Uma apresentação tranquila. Deve ser fácil tocar como sempre.
+68980340bd Uma apresentação importante. O nervosismo pode atrapalhar um pouco.
+304c88fd80 Uma grande ocasião. O nervosismo pode impedir alguns de darem o melhor.
+62da934c58 Treino da semana
+ba29998029 Os primeiros integrantes
+76091db964 Novos integrantes
+72a63aa93d Mês {0} · {1}
+9bcbe086dc Categoria A
+743ee1cdb4 Categoria B
+8b353991e5 Com pelo menos {0} músicos, a banda compete este ano na categoria A. Escolha uma peça livre e depois uma obrigatória. Com as duas, dá para mirar no regional e no nacional.
+28d75427a1 Com menos de {0} músicos, a banda compete na categoria B: uma peça livre, até o estadual. Comece um ano com pelo menos {1} músicos para entrar na categoria A e mirar no nacional.
+74ce4f48fc Escolha sua peça livre. Banda modelo toca uma versão caprichada; Banda atual usa seus músicos. Peças que combinam com a banda dão mais peso aos pontos fortes dela.
+930bc18a3d Combina com a banda ({0})
+b98148951f Escolher
+f2afb73ab9 As peças obrigatórias do ano foram anunciadas. Escolha uma entre três. No concurso, toca-se a obrigatória e depois {0}. O júri pesa {1}/10 a obrigatória e {2}/10 a livre.
+01f994ed01 Escolher como obrigatória
+18a50f3a7e Depois do concerto anual
+b6f9fafe9b Os do terceiro ano se despedem
+3269548817 As apresentações do ano terminaram
+20e6674cc0 {0} músicos do terceiro ano se despedem depois deste concerto.
+b7793f6797 A banda tem {0} integrantes. Ninguém do terceiro ano se despede ainda.
+db29f8058c Os do terceiro ano que se despedem
+6f0fd6c7ef Toque num rosto para relembrar a evolução e o som de cada um.
+18ea650b66 Começar o inverno · despedida do terceiro ano
+6dc9bdf83d Começar o inverno
+58a4ed4edf {1}No inverno, a nova banda vai ao concurso de conjuntos e, em março, relembra o ano.
+2d6cb2dd0b Concurso
+95b226465d Audições
+d8c70e85a6 Evento
+f23f577944  (Categoria {0})
+92be3ae513  (ano passado: {0}{1})
+6cdc0998a2 O colégio rival {0}{1} também participa.
+9d1322c6e5 Obrigatória: {0} → Livre: {1} · em sequência
+aeb05a7acd Peça livre: {0}
+c5ef32081e . A categoria B vai até o estadual
+4b0d9dc5bb Quase sem reverberação
+db49d44c46 Reverberação: cerca de {0} s
+a2be8cf492 Experiência de palco: {0}.
+7bfe3119ec Local e apresentação
+f45169efb3 Local: {5} ({6}). {7}
+314a7aa242 Se você reger, essa execução é que será julgada. Grandes oscilações de andamento são mais difíceis para quem tem ritmo mais fraco.
+33761f736d Começar a apresentação
+579c33b8c1 Reger você mesmo
+0d9af288a3 Focar nas provas
+39746f6339 Avançar uma semana · recuperar fôlego
+fb1306b018 a última apresentação do terceiro ano, 
+d67604ae1b Escolha uma peça para o concerto anual, {0}{1}. Repita a peça do concurso ou tente algo novo. Uma peça nova começa com pouca leitura.
+c737713f61 A peça do concurso
+c62a84cd42 Leitura {0}
+0ab5320763 {0}º ano · {1} · {2}
+db00a568fa O que você fará como professor responsável?
+6c3fe52f0f Conversa
+1b22a97f87 Sua resposta muda como {0} vai evoluir. A conversa passa se você avançar o treino sem responder.
+0ff5645b8a {2}{3}º ano · {4}{5}
+6218229d82  · ajuda especialmente
+8c73f349ee {2} {3}º ano · {4}{5}
+2b8be60edb {9}º ano
+fadc771a23 Passeio
+08c954aaee ★ indica quem vai aproveitar mais este passeio. {0}. O convite passa se você avançar o treino sem escolher.
+d9d1257f40 {0}Ajuda especialmente
+dc0f27c89d Escolher outros integrantes
+3d127adea8 Escolher integrantes
+b3ca69f7b7 {1} ({2} músicos)
+e72fd3ff77 Sobre os passeios
+c653985abe Escolher integrantes
+b7a00c7fd8 O que mudou
+e9d7051772 ♪ Afinar de ouvido
+7146098272 Uma vez por semana: toque o som do afinador junto com a nota de um músico e ajuste a altura até os batimentos sumirem. A afinação dele melhora.
+698b659b79 {0}/{1} músicos
+94b7869799 {0} escolhidos{1}
+7eab4ba6b5 Levar estes {0}
+f21e41c586 Escolha até {0} músicos
+20fc245982 Nenhum integrante disponível
+c4890d7f7e  · classificado
+57b30247cc : Obrigatória {0} · Livre {1}
+6c9e4d8186 {0}{1} · {2}{3} (média {4} pontos{5})
+ea2d1eb2ce  · representante estadual
+ec55d831d7 Concurso de conjuntos · {0}{1} ({2} pontos · {3} músicos)
+34f56790e6 Média da banda {0} → {1} · 
+731eb5bdc5 {0}Experiência nv. {1} ({2})
+15cf3a0b25 ▶ Gravação de abril
+b51e36cb22 ▶ Última apresentação
+bb7b5c0295 ⤓ Salvar
+2edc9daed8 Resumo do ano {0}
+9c0915b763 Mais {0} músicos
+a9ea60014b Mais {0}
+24b93a9584 de {3} para {4}
+0316819f28 Quem mais evoluiu
+889963805b Habilidades aprendidas
+50a4a35699 Aprendeu uma habilidade
+6e0fb65bf5 Os integrantes aprenderam mais {0} habilidades. Veja o diário.
+5a59e0ad2a O benefício do treino agora é +{0}%
+ea54f49aad Conquista desbloqueada
+0800c5870c Contra o rival ({0})
+091a5dee16 Vitória!
+042b31cc21 Ainda não
+a4d8c691c2 Sua banda: {0} / {1}: {2}
+4e264bdb1e Todo esse treino deu resultado.
+f61a2c8c9f No ano que vem. A diferença está diminuindo.
+4c0cdeae15 Um sonho realizado
+e8896b49b1 Próximo sonho: {0}
+2f3a41b403 Coisas do coração
+b7fafe2ae8 Agora eles estão namorando
+d1a128f100 {0} e {1}
+ecb7c9610e Um marco da banda
+5c9d31a552 {0} da banda chegou a {1}
+eaf6fbb769 Resultados de {0} semanas de treino
+deea304989 Treino da semana passada
+32c7a85f19 desde
+a6892d91a6 Boa evolução
+3b3210883d  (nº {0})

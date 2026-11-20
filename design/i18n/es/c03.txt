@@ -1,0 +1,129 @@
+656480181a Repasar a {1}
+1e1ab4a6d5 No participó
+55a0e76c27 {0} · {1}
+9aa524d3be Mes {1} de {0}.º curso
+24585e066c durante {0}.º curso
+88822dcbfd en 1.º curso
+8a0be2e456 Ya tocaba en secundaria.
+a11b4aeada Nunca había tocado un instrumento.
+4ebf209459 Ingresó {2}, en el mes {1} de {0}. {3}
+9c0a4090bc Habilidades: {0}
+ec1bbc392c Sueños cumplidos: {0}
+dc531b9107 {1}
+f5f105d5fc Sueño: {0} · la historia continúa
+ad9949d2fa {1} años
+ba2c9b1edb Recuerdos de la banda
+b04e39ad41 Concursos: {10}
+bc1177c9ba Promoción de {0}
+3a3de11c43 Repasemos a estos {1} miembros.
+7c24ec9d26 Felicidades, graduados
+b030a66b57 Gracias por todo
+cbaab06743 Los de primero y segundo los despidieron tocando. En primavera empieza una nueva banda.
+469b308862 {0} · en la graduación
+a0fedf5f3a Abril · un nuevo curso
+e572295bb2 Siguiente
+f973b9906a Participar con estos {0}
+83d1602fda Elige {0} más
+d48067dcc1 Cargando {0} músicos. Toca para cancelar
+1db94519fd Detener la escucha de {0} músicos
+393c4d2584 Escuchar a los {0} elegidos
+ee219683a2 Escucha del conjunto · {0} músicos · Auditorio municipal
+bd439d9a55 {0} elegidos{1}
+9b741f03d0 Se despidieron {0} músicos de tercero.
+a172ce9619 Noviembre · nueva etapa
+2942820118 {0}Una nueva banda de {1} músicos de primero y segundo. {2}¿Cómo practicaremos este invierno?
+3294d7a073 Enero · Concurso de conjuntos
+5d9a11fab5 Un concurso de invierno para grupos de tres a ocho músicos, con la obra libre de este año. Con tan pocos, se oye claramente la afinación, el ritmo, el timbre y la expresión de cada uno. Quienes participan desarrollan el oído y la seguridad.
+1190131a19 {0} {1}.º curso · {2} · {3}
+6b84f325e0 {8}.º curso
+0a4238d1f2 Un concurso de invierno para grupos de tres a ocho músicos, con la obra libre de este año. Cada sonido cuenta, y participar desarrolla el oído y la seguridad. G–S son los niveles de habilidad. Para empezar, se han elegido cinco músicos de tus mejores secciones. Usa Reproducir para escuchar al grupo antes de inscribirlo.
+91916b3b98 Elige entre {0} y {1} músicos
+1f85e884fb Escuchar a los {4} elegidos
+8488c653e0 No participar este año
+3b4729a474 Ir a marzo
+f9f660a061 {2} músicos de {1} salen al escenario.
+055125bd34 Escuchar la actuación
+afb565fba7 ¡Elegidos para representar a la provincia!
+41b995e948 ¡Oro en conjuntos!
+c70484df12 Plata. Un grupo pequeño muy compenetrado.
+f83e7d8605 Bronce. Los grupos pequeños tienen sus dificultades.
+92e1648623 {4} ({5} músicos) · {6} puntos
+540cf0b908 ▶ Escuchar
+cabebb00b0 Día de graduación. Que los de primero y segundo despidan tocando a estos {0} miembros.
+58b399ca1e Marzo. En el aula de música, prepárate para un nuevo año.
+d5210e0ed1 Repasar y despedir a {0} miembros
+e3f20359a0 Despedir sin repasar
+4d96b42242 Despedir tocando
+00d5ead9f6 Repasar el año
+5189a157e1 Marzo · Graduación
+e7cc66679b {0} alumnos de primero se unieron a la banda, que estaba inactiva.
+f3b1e0c86c Los de primero ya son miembros oficiales.
+d985a960d1 Han llegado nuevos miembros.
+7219899347 Ingreso en la banda
+90a74c91e1 Asignar instrumentos
+d59b0381e3 {2}Ver en el escenario
+92094dfba5 Elige un miembro y toca un puesto libre para sentarlo.
+e6779c0bf7 Pasar a reserva · sin puesto
+1a85938f7d Confirmar esta distribución
+16c90cd95d Logros en secundaria
+c1bfec1585 Con experiencia
+be26042c8f Principiante
+58107142d3 Su primera opción
+7490582161 Reserva · sin puesto
+1d07c4160a {4}.º curso · {5}
+e895e44af9 Preferencia
+bdee5c9eaf Elige un miembro y luego un puesto libre. Su instrumento preferido aumenta la motivación. Quien no tenga puesto queda en reserva.
+c2670e069e Miembro anterior
+d9d0081f9b Miembro siguiente
+b598dd3b10 Elegir instrumento
+b052c50e88 Sobre la asignación de instrumentos
+0b046e7f28 {8}Preferencia: {9}
+df25bfdbd4 Instrumento preferido
+bb4406a636 {4} puestos
+c0a3367af4 No hay puestos libres
+f2357abe24 Resaltado: preferencia de {0} ({1})
+33950fde27 ♪: puestos que tocan la melodía
+e6e1433c68 Miembros actuales
+fc819298f1 Melodía
+c599b21cfb Solo
+fb9ceb8dd4 Puesto de {0} · {1}.º curso · {2}
+90e4574071  (su primera opción)
+62960e2943  (todos)
+23cd30767b {0} músicos{1}
+47b920cba5 Sin decidir · por ahora tocarán los {0}
+17c416c215 Cambiar formación
+eaf1ef15e8 Elegir formación
+dae0798776 Formación del concurso: {0}
+c32ac303a7 Oblig.
+4c974ea89d Libre
+51d9e2f1a1 Lectura de la obra {0} {1}
+af934458e6 Tocarán los {0} miembros con puesto, incluidos los reservas del concurso.
+d60161086d Obra {0}
+c48531ac4e Lectura de los músicos que actúan.
+80d725fd66 Toca una cara para elegir la práctica de esta semana.
+5f456b28a4 Miembros
+87a979c4b6 El cansancio general de la banda también puede afectar a la actuación.
+78d45bdfd4 Músicos de esta formación con poca resistencia.
+59070439d4 Nadie de esta formación tiene poca resistencia.
+858a1996f8 Hoy
+cc4e2f9e0e Faltan {0} semanas
+deb2631ca5 Preparación de la actuación
+4972663f97 Revisa la formación, la lectura y la resistencia. La lectura es la media de quienes actúan, de G a S. También puedes ver a quienes están por debajo de 30 de resistencia y el cansancio general.
+d401a1c25c Formación
+9b91b89141 Músicos elegidos
+6459bbad1f Sin decidir
+1bf092ed43 Oblig. / libre
+016766e767 Media de los músicos
+221c5932a4 Cansancio
+33e0823e6b Cansancio de la banda
+5710970547 Sin cansancio
+a601b6bc4e Sobre la preparación
+5af892d11c Afectado por los nervios
+003207d5d0 Por encima de lo habitual
+f95fd9a2c7 Toca
+20ef74e4e2 Participación de {3}
+d4335a24bd {7}{8}.º curso · {9}
+94192baeb7 En el día: {11}
+06885f8a58 Escuchar la audición de {15}
+df368738de {3} músicos
+54132f0729 Un ritmo o una afinación inestables pueden bajar la nota de todo el conjunto. Más músicos fiables añaden cuerpo al sonido. Que falten instrumentos también resta. Cambia las casillas para comparar previsiones. La escucha usa la obra libre con el nivel y la lectura actuales. La previsión estima el resultado tras practicar hasta el concurso. El rendimiento de cada uno depende de lo que exige la obra libre ({0}) y de sus nervios ese día. Quienes quedan sin marcar son reservas: siguen practicando y vuelven a tocar todos juntos en otoño.

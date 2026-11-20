@@ -1,0 +1,129 @@
+656480181a Revoir {1}
+1e1ab4a6d5 Pas de participation
+55a0e76c27 {0} · {1}
+9aa524d3be Mois {1} de la {0}e année
+24585e066c pendant la {0}e année
+88822dcbfd en 1re année
+8a0be2e456 Jouait déjà au collège.
+a11b4aeada N'avait jamais joué d'un instrument.
+4ebf209459 Arrivé {2}, au mois {1} de {0}. {3}
+9c0a4090bc Compétences : {0}
+ec1bbc392c Rêves réalisés : {0}
+dc531b9107 {1}
+f5f105d5fc Rêve : {0} · l'histoire continue
+ad9949d2fa {1} ans
+ba2c9b1edb Souvenirs de l'orchestre
+b04e39ad41 Concours : {10}
+bc1177c9ba Promotion {0}
+3a3de11c43 Revenons sur ces {1} membres.
+7c24ec9d26 Félicitations aux diplômés
+b030a66b57 Merci pour tout
+cbaab06743 Les plus jeunes les ont accompagnés en musique. Au printemps, un nouvel orchestre commence.
+469b308862 {0} · à la remise des diplômes
+a0fedf5f3a Avril · une nouvelle année scolaire
+e572295bb2 Suivant
+f973b9906a Participer avec ces {0}
+83d1602fda Encore {0} à choisir
+d48067dcc1 Chargement de {0} musiciens. Touchez pour annuler
+1db94519fd Arrêter l'écoute des {0} musiciens
+393c4d2584 Écouter les {0} choisis
+ee219683a2 Écoute de l'ensemble · {0} musiciens · salle municipale
+bd439d9a55 {0} choisis{1}
+9b741f03d0 {0} musiciens de terminale sont partis.
+a172ce9619 Novembre · une nouvelle équipe
+2942820118 {0}Un nouvel orchestre de {1} élèves de 1re et 2e année. {2}Comment allons-nous travailler cet hiver ?
+3294d7a073 Janvier · Concours d'ensembles
+5d9a11fab5 Un concours d'hiver pour des groupes de trois à huit musiciens, sur le morceau libre de l'année. En si petit nombre, on entend nettement la justesse, le rythme, le timbre et l'expression de chacun. Les participants développent leur écoute et leur aplomb.
+1190131a19 {0} {1}e année · {2} · {3}
+6b84f325e0 {8}e année
+0a4238d1f2 Un concours d'hiver pour des groupes de trois à huit musiciens, sur le morceau libre de l'année. Chaque son compte, et participer développe l'écoute et l'aplomb. G à S sont les rangs de compétence. Cinq musiciens ont été choisis autour de vos meilleurs pupitres pour commencer. Utilisez Lecture pour écouter le groupe avant de l'inscrire.
+91916b3b98 Choisissez de {0} à {1} musiciens
+1f85e884fb Écouter les {4} choisis
+8488c653e0 Ne pas participer cette année
+3b4729a474 Passer à mars
+f9f660a061 {2} musiciens de {1} entrent en scène.
+055125bd34 Écouter l'interprétation
+afb565fba7 Sélectionnés pour représenter le département !
+41b995e948 Or en ensemble !
+c70484df12 Argent. Un petit groupe bien soudé.
+f83e7d8605 Bronze. Les petits ensembles ont leurs difficultés.
+92e1648623 {4} ({5} musiciens) · {6} points
+540cf0b908 ▶ Écouter
+cabebb00b0 Jour de la remise des diplômes. Que les 1re et 2e année accompagnent ces {0} membres en musique.
+58b399ca1e Mars. Dans la salle de musique, préparez une nouvelle année.
+d5210e0ed1 Revenir sur {0} membres et leur dire au revoir
+e3f20359a0 Dire au revoir sans rétrospective
+4d96b42242 Jouer un adieu
+00d5ead9f6 Revenir sur l'année
+5189a157e1 Mars · Remise des diplômes
+e7cc66679b {0} élèves de 1re année ont rejoint l'orchestre, qui était en sommeil.
+f3b1e0c86c Les élèves de 1re année sont officiellement membres.
+d985a960d1 De nouveaux membres sont arrivés.
+7219899347 Arrivée dans l'orchestre
+90a74c91e1 Répartir les instruments
+d59b0381e3 {2}Voir sur scène
+92094dfba5 Choisissez un membre, puis touchez une place libre pour l'y asseoir.
+e6779c0bf7 Mettre en remplaçant · sans place
+1a85938f7d Valider cette répartition
+16c90cd95d Résultats au collège
+c1bfec1585 Expérimenté
+be26042c8f Débutant
+58107142d3 Son premier choix
+7490582161 Remplaçant · sans place
+1d07c4160a {4}e année · {5}
+e895e44af9 Souhait
+bdee5c9eaf Choisissez un membre, puis une place libre. Son instrument souhaité augmente sa motivation. Les membres sans place deviennent remplaçants.
+c2670e069e Membre précédent
+d9d0081f9b Membre suivant
+b598dd3b10 Choisir un instrument
+b052c50e88 À propos de la répartition
+0b046e7f28 {8}Souhait : {9}
+df25bfdbd4 Instrument souhaité
+bb4406a636 {4} places
+c0a3367af4 Aucune place libre
+f2357abe24 En surbrillance : souhait de {0} ({1})
+33950fde27 ♪ : places qui jouent la mélodie
+e6e1433c68 Membres actuels
+fc819298f1 Mélodie
+c599b21cfb Solo
+fb9ceb8dd4 Place de {0} · {1}e année · {2}
+90e4574071  (son premier choix)
+62960e2943  (tout le monde)
+23cd30767b {0} musiciens{1}
+47b920cba5 Pas encore décidé · pour l'instant, les {0} joueront
+17c416c215 Changer l'effectif
+eaf1ef15e8 Choisir l'effectif
+dae0798776 Effectif du concours : {0}
+c32ac303a7 Imposé
+4c974ea89d Libre
+51d9e2f1a1 Lecture du morceau {0} {1}
+af934458e6 Les {0} membres placés joueront, y compris les remplaçants du concours.
+d60161086d Morceau {0}
+c48531ac4e Lecture des musiciens qui jouent.
+80d725fd66 Touchez un visage pour choisir l'entraînement de la semaine.
+5f456b28a4 Membres
+87a979c4b6 La fatigue générale de l'orchestre peut aussi peser sur le concert.
+78d45bdfd4 Musiciens de cet effectif avec peu d'endurance.
+59070439d4 Personne dans cet effectif ne manque d'endurance.
+858a1996f8 Aujourd'hui
+cc4e2f9e0e Dans {0} semaines
+deb2631ca5 Préparation du concert
+4972663f97 Vérifiez l'effectif, la lecture et l'endurance. La lecture est la moyenne des musiciens qui jouent, de G à S. Vous voyez aussi ceux sous 30 d'endurance et la fatigue générale.
+d401a1c25c Effectif
+9b91b89141 Musiciens choisis
+6459bbad1f Pas encore décidé
+1bf092ed43 Imposé / libre
+016766e767 Moyenne des musiciens
+221c5932a4 Fatigué
+33e0823e6b Fatigue de l'orchestre
+5710970547 Pas de fatigue
+a601b6bc4e À propos de la préparation
+5af892d11c Déstabilisé par le trac
+003207d5d0 Au-dessus de son niveau
+f95fd9a2c7 Joue
+20ef74e4e2 Place de {3} dans l'effectif
+d4335a24bd {7}{8}e année · {9}
+94192baeb7 Le jour J : {11}
+06885f8a58 Écouter l'audition de {15}
+df368738de {3} musiciens
+54132f0729 Une justesse ou un rythme instables peuvent faire baisser la note de tout l'ensemble. Des musiciens plus sûrs donnent de l'ampleur au son. Les instruments manquants coûtent aussi des points. Cochez et décochez pour comparer les prévisions. L'écoute utilise le morceau libre avec le niveau et la lecture actuels. La prévision estime le résultat après l'entraînement jusqu'au concours. La prestation de chacun dépend des exigences du morceau libre ({0}) et du trac du jour. Les membres décochés sont remplaçants : ils continuent à s'entraîner et rejouent avec tout le monde à l'automne.
