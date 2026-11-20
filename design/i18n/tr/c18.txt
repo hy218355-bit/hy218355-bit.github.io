@@ -1,0 +1,120 @@
+91571d17e2 Daha pes
+2c5c5266ae Daha tiz
+30e9229616 Tuttu!
+68ec68cfd1 Salonun ışıkları kararıyor
+6f681ec55a Jüri sonuçları
+fcf35e8132 Görünümü değiştir
+332878be3c Günlük
+c7cdc7462c Carmen Prelüdü
+2ff6640804 Bizet · Carmen operasından Prelüd
+57621a03da G. Bizet · 1875
+735ada1367 La majör · Toreador Şarkısı Fa majör
+0dabd9b07a Boğa güreşi arenasına giden alayın müziği. Bütün bandonun parlak, hafifçe sekerek çalınan hızlı notalarıyla açılır. Ardından Toreador Şarkısı gelir; hafif ama net şekillenmiş. Dinamikteki hızlı değişimler ve eşit hızlı notalar zordur.
+07db193928 Ritim · ifade · denge
+35cb29ca7c Marş teması · alay
+1e0d569901 Marş
+c32e962ff8 Toreador Şarkısı
+94b05c3564 Marş teması dönüyor
+56d7bfdfe1 Dönüş
+3dffa86a71 Parmaklar hızlı tempoya yetişemedi; marşın küçük notaları bulanıklaştı.
+6d81cfb662 Adımlar ağırdı. Bu esere daha şenlikli bir canlılık yakışır.
+e6002aef83 Tempoyla fazla oynanınca marşın adımları bozuldu.
+9f6aa13ef6 Kankan
+c42afac05b Offenbach · Cehennemdeki Orfeus'tan Cehennem Galopu
+8871f1886a J. Offenbach · 1858
+5c32259c9b Sol majör · ikinci yarısı Re majör
+ecf808220d Ünlü hızlı kankan. Melodinin arkasında bando, kalın kuvvetli vuruşları ve kıvrak zayıf vuruşları sürdürür. Zamanlamadaki küçük bir kayma bile dansı hantal gösterir.
+08f9addc16 Ritim · denge · ton
+64fc6d42b0 Açılış · Sol majör tema
+7f7ffc93b0 Orta bölüm
+217c17cec4 Final · Re majör tema
+740955cc5f Parmaklar hıza yetişemedi; hızlı notalar bulanıklaştı.
+0c98b9f8e4 Adımlar ağırdı. Müziğin daha ışıltılı bir enerjiye ihtiyacı var.
+d638330a82 Kanon
+d88bb6fedb Pachelbel · Üç keman ve sürekli bas için Re majör Kanon
+dcb84c494c J. Pachelbel · 1680 civarı
+a633490f4c Re majör
+99610153c5 Düğünlerin sevilen eseri. Tekrarlanan sekiz notalık basın üstünde üç grup aynı melodiyi iki ölçü arayla izler. Uzun notalar giderek sıklaşır. Her melodi çizgisi duyulmalı, bas da adımını sonuna dek düzgün sürdürmeli.
+1029e61b4a Denge · ritim · entonasyon
+a3dc04e034 Açılış · geniş melodi
+0cfac540d5 Açılış
+9636cb0a25 Orta · akan on altılıklar
+56ff654433 Orta
+49ebc934b0 İkinci yarı · en bilinen hızlı melodi
+50a0ae0175 İkinci yarı
+0dcf60c3b6 Bu hızda hızlı notalar kaydı ve birbirini kovalayan üç çizgi dağıldı.
+2060489318 Yavaş tempo taşınamadı; müzik duracakmış gibi duyuldu.
+a60a082ef5 Düzgün bir bas üzerine kurulu eserde tempoyla fazla oynandı.
+88132b4b75 Valkürlerin Uçuşu
+b8c42960f8 Wagner · Valküre operasından Valkürlerin Uçuşu
+90d8fbbd26 R. Wagner · 1856
+438c8770e2 Si minör
+c6023ca124 Film ve televizyondan bilinen, cesur ve göğe yükselen bir eser. Tahta üflemeliler trilleri birbirine aktarırken klarnet ve saksafonlar hızlı yükselen figürleri durmadan döndürür. Üstlerinde noktalı tema kornolardan trombonlara ve trompetlere geçer. Hızlı figürler net kalmalı, yoksa uğultuya dönüşür.
+5a427a9d7f Giriş · triller ve yükselen figürler
+9c1f7ed831 Giriş
+fd35b95164 Tema · kornolardan trompetlere
+0ea3052878 Tema
+d4f1909686 Trombon teması ve bitiş
+2d7e56996f Bitiş
+bcfb175691 Tempo parmakları geçti; hızlı yükselen figürler bulanıklaştı.
+c087d351d6 Adımlar ağırdı. Müziğin daha coşkulu bir enerjiye ihtiyacı var.
+adade3332f Tempoyla fazla oynanınca at koşusunun nabzı bozuldu.
+7b8b7832c4 Macar Dansı No. 5
+d50d504cb4 Brahms · Macar Dansı No. 5
+3c2e275803 J. Brahms · 1869
+a18e065369 Sol minör · ortası Sol majör
+648236bec9 Tutkulu bir Macar dansı. Karanlık ana melodiden sonra yavaş ve aniden hızlanan bölümler iki ölçüde bir değişir. Her değişimde bando birlikte nefes almalı ve şefi tek vücut olarak izlemeli.
+ce889f30a2 İfade · ritim · denge
+059cc10ebd Ana bölüm · Sol minör melodi
+79f3b175ae Ana bölüm
+ccb45957a5 Orta · güçlü, sonra rahat
+9128233ae0 Orta
+bdce9ac79d Vivace'den sona · değişen hızlar
+3ea45afc8b Ana melodi ağırdı ve bir dansın coşkusundan yoksundu.
+8c3d4824c8 Bu tempoda Vivace'nin hızlı notaları birbirine girdi.
+f9fdbcb7f1 Yorum çekingendi; yavaş yerlerle ani hızlanmalar arasındaki fark çok küçüktü.
+de2343a6c1 Zafer Marşı
+b3fb76fbc6 Verdi · Aida operasından Zafer Marşı
+969d6577cf G. Verdi · 1871
+e8c156869e La♭ majör · ikinci kez Si majör
+860a0c6131 Trompetin ünlü tören marşı. Hafif zayıf vuruşların üstünde başlar; ikinci kez daha parlak bir tona yükselir. Sonra tüm bando hafiften güçlüye doğru büyür. Trompet net, zayıf vuruş eşliği hafif ve birlikte olmalı.
+17981c7f37 Denge · ton · ritim
+9feaaa29ca Birinci kez · trompet ve zayıf vuruşlar
+6bfc9fce0e Birinci kez
+7249c7c155 İkinci kez · daha yüksek bir ton
+5c4e7a8808 İkinci kez
+3e94bc9034 Final · tüm bando büyüyor
+7dedb581c1 Final
+5913c0d1a6 Hızlı tempoda zayıf vuruşlar acele etti ve marş vakarını yitirdi.
+34c37cdfd8 Yavaş tempo taşınamadı; melodi uzayıp durgunlaştı.
+1ed3e2daea Tempoyla fazla oynanınca marş bozuldu.
+fd19b157b1 Pomp and Circumstance
+bf9e4c5006 Elgar · Pomp and Circumstance, 1 No.lu Marş · trio
+c80abbad99 E. Elgar · 1901
+6018832255 Sol majör
+6dd2a8a91b Mezuniyetlerde sık duyulan vakur melodi. İlk kez sakin dörtlük eşlik üstünde yumuşakça çalınır. İkinci kez bir oktav yükselir ve vurmalılarla tüm bandoya açılır. Uzun notalar desteklenmiş bir ses ve tınlayan akorlar ister.
+3380d4efa3 Ton · entonasyon · denge
+9d3154dab5 Birinci kez · yumuşakça
+c8a7b542b4 İkinci kez · tüm bando
+bdd9390fda Melodi acele etti ve vakarını yitirdi.
+e9922f39ad Cümle sonları biraz daha cömert nefes istiyor.
+1725cb82de Neşeye Övgü
+76d2d6b0f8 Beethoven · 9. Senfoni, 4. bölümden Neşeye Övgü
+ad80e94a79 L. van Beethoven · 1824
+68ae64e4b2 Sakin bir melodi kalın seslerde başlar. Karşı ezgi ve tiz enstrümanlar yavaş yavaş katılır; sonunda tüm bando birlikte söyler. Melodiyi akıcı şekilde aktarın ve tam kadroda bile net tutun.
+eb9c900be8 Ritim · denge · entonasyon
+961052c343 Birinci yarı · kalın melodi ve karşı ezgi
+40f615dd2c İkinci yarı · tiz melodiden tüm bandoya
+449cd9a207 Bando hızlı tempoya yetişemedi; eşlik ve melodi ayrıştı.
+14216eefff Tempo ağırdı ve melodi ilerlemedi.
+bff2a205da Yeni Dünya Senfonisi · Largo
+af9e5b6285 Dvořák · 9. Senfoni “Yeni Dünya'dan” · Largo
+4fa5e868d7 A. Dvořák · 1893
+caa3935365 Re♭ majör
+f79e921c94 Yavaşça söylenen bir eser. Açılıştaki obua solosunu, sürdinli yaylılar gibi yumuşak klarnetler sarar. İkinci yarıda herkes birlikte söyler, doruğa yükselir ve sessizce biter. Entonasyon, ton ve cümlelerin biçimi açıkça duyulur.
+26c962d3af Entonasyon · ton · ifade
+24df6c7795 Birinci yarı · obua solosu
+f7459658c6 İkinci yarı · tüm bando
+bacba04c7e Tempo bir Largo için hızlıydı ve sükûnetten yoksundu.
+51d54eee15 Yavaş tempo taşınamadı ve müzik ivmesini kaybetti.
+2c7385598c Jüpiter

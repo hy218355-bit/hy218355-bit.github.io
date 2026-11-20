@@ -1,0 +1,120 @@
+91571d17e2 Più basso
+2c5c5266ae Più alto
+30e9229616 Intonato!
+68ec68cfd1 Le luci della sala si abbassano
+6f681ec55a Risultati della giuria
+fcf35e8132 Cambia vista
+332878be3c Diario
+c7cdc7462c Preludio della Carmen
+2ff6640804 Bizet · Preludio dalla Carmen
+57621a03da G. Bizet · 1875
+735ada1367 La maggiore · Canzone del toreador in Fa maggiore
+0dabd9b07a La musica del corteo verso l'arena. Si apre con note veloci, brillanti e leggermente saltellanti di tutta la banda. Segue la Canzone del toreador, piano ma ben disegnata. La sfida sono i rapidi cambi di dinamica e le note veloci ben allineate.
+07db193928 Ritmo · espressione · equilibrio
+35cb29ca7c Tema di marcia · il corteo
+1e0d569901 Marcia
+c32e962ff8 Canzone del toreador
+94b05c3564 Ritorno del tema di marcia
+56d7bfdfe1 Ritorno
+3dffa86a71 Le dita non tenevano il tempo veloce e le note piccole della marcia si sono impastate.
+6d81cfb662 Il passo era pesante. Ci vorrebbe più slancio festoso.
+e6002aef83 Troppe variazioni di tempo hanno scomposto il passo della marcia.
+9f6aa13ef6 Can-can
+c42afac05b Offenbach · Galop infernale da Orfeo all'inferno
+8871f1886a J. Offenbach · 1858
+5c32259c9b Sol maggiore · Re maggiore nella seconda parte
+ecf808220d Il celebre can-can veloce. Dietro la melodia, la banda tiene vivi i bassi sui tempi forti e i contrattempi secchi. Basta un piccolo sfasamento per rendere goffa la danza.
+08f9addc16 Ritmo · equilibrio · timbro
+64fc6d42b0 Inizio · tema in Sol maggiore
+7f7ffc93b0 Parte centrale
+217c17cec4 Finale · tema in Re maggiore
+740955cc5f Le dita non tenevano la velocità e le note rapide si sono impastate.
+0c98b9f8e4 Il passo era pesante. La musica ha bisogno di più energia frizzante.
+d638330a82 Canone
+d88bb6fedb Pachelbel · Canone in Re per tre violini e basso continuo
+dcb84c494c J. Pachelbel · 1680 circa
+a633490f4c Re maggiore
+99610153c5 Il celebre brano dei matrimoni. Sopra un basso di otto note ripetuto, tre gruppi seguono la stessa melodia a due battute di distanza. Le note lunghe diventano via via più fitte. Ogni linea deve restare udibile e il basso deve mantenere il suo passo regolare.
+1029e61b4a Equilibrio · ritmo · intonazione
+a3dc04e034 Inizio · melodia ampia
+0cfac540d5 Inizio
+9636cb0a25 Centro · semicrome scorrevoli
+56ff654433 Centro
+49ebc934b0 Seconda parte · la celebre melodia veloce
+50a0ae0175 Seconda parte
+0dcf60c3b6 A questa velocità le note rapide si sono sfasate e le tre linee che si inseguono si sono sfaldate.
+2060489318 Il tempo lento non è stato sostenuto e la musica sembrava sul punto di fermarsi.
+a60a082ef5 Troppe variazioni di tempo hanno scomposto un brano costruito su un basso regolare.
+88132b4b75 Cavalcata delle Valchirie
+b8c42960f8 Wagner · Cavalcata delle Valchirie da La Valchiria
+90d8fbbd26 R. Wagner · 1856
+438c8770e2 Si minore
+c6023ca124 Un brano audace e travolgente, noto da film e televisione. I legni si passano i trilli mentre clarinetti e sassofoni fanno girare senza sosta rapide figure ascendenti. Sopra di loro, il tema puntato passa tra corni, tromboni e trombe. Le figure veloci devono restare nitide, o diventano un brusio.
+5a427a9d7f Preludio · trilli e figure ascendenti
+9c1f7ed831 Preludio
+fd35b95164 Tema · dai corni alle trombe
+0ea3052878 Tema
+d4f1909686 Tema dei tromboni e finale
+2d7e56996f Finale
+bcfb175691 Il tempo ha superato le dita e le rapide figure ascendenti si sono impastate.
+c087d351d6 L'andatura era pesante. La musica ha bisogno di più slancio.
+adade3332f Troppe variazioni di tempo hanno scomposto il passo della cavalcata.
+7b8b7832c4 Danza ungherese n. 5
+d50d504cb4 Brahms · Danza ungherese n. 5
+3c2e275803 J. Brahms · 1869
+a18e065369 Sol minore · Sol maggiore al centro
+648236bec9 Un'appassionata danza ungherese. Dopo la cupa melodia principale, passaggi lenti e improvvisamente veloci si alternano ogni due battute. A ogni cambio la banda deve respirare insieme, seguendo il direttore come una cosa sola.
+ce889f30a2 Espressione · ritmo · equilibrio
+059cc10ebd Parte principale · melodia in Sol minore
+79f3b175ae Parte principale
+ccb45957a5 Centro · forte, poi disteso
+9128233ae0 Centro
+bdce9ac79d Dal Vivace alla fine · velocità che cambiano
+3ea45afc8b La melodia principale era pesante e mancava lo slancio di una danza.
+8c3d4824c8 A questo tempo le note veloci del Vivace si sono ingarbugliate.
+f9fdbcb7f1 L'interpretazione era trattenuta; il contrasto tra i passaggi lenti e le accelerazioni improvvise era troppo piccolo.
+de2343a6c1 Marcia trionfale
+b3fb76fbc6 Verdi · Marcia trionfale dall'Aida
+969d6577cf G. Verdi · 1871
+e8c156869e La♭ maggiore · seconda volta in Si maggiore
+860a0c6131 La celebre marcia solenne delle trombe. Inizia su contrattempi leggeri; la seconda volta sale in una tonalità più luminosa. Poi tutta la banda cresce dal piano al forte. Tieni chiara la tromba e l'accompagnamento in contrattempo leggero e unito.
+17981c7f37 Equilibrio · timbro · ritmo
+9feaaa29ca Prima volta · tromba e contrattempi
+6bfc9fce0e Prima volta
+7249c7c155 Seconda volta · una tonalità più alta
+5c4e7a8808 Seconda volta
+3e94bc9034 Finale · cresce tutta la banda
+7dedb581c1 Finale
+5913c0d1a6 Con il tempo veloce i contrattempi hanno corso e la marcia ha perso la sua dignità.
+34c37cdfd8 Il tempo lento non è stato sostenuto e la melodia è risultata dilatata e ferma.
+1ed3e2daea Troppe variazioni di tempo hanno scomposto la marcia.
+fd19b157b1 Pomp and Circumstance
+bf9e4c5006 Elgar · Pomp and Circumstance, Marcia n. 1 · trio
+c80abbad99 E. Elgar · 1901
+6018832255 Sol maggiore
+6dd2a8a91b La melodia solenne che si sente spesso alle cerimonie di diploma. La prima volta è dolce, su un accompagnamento leggero in semiminime. La seconda sale di un'ottava e si apre a tutta la banda con le percussioni. Le note lunghe chiedono un suono sostenuto e accordi risonanti.
+3380d4efa3 Timbro · intonazione · equilibrio
+9d3154dab5 Prima volta · con dolcezza
+c8a7b542b4 Seconda volta · tutta la banda
+bdd9390fda La melodia aveva fretta e ha perso la sua solennità.
+e9922f39ad Le fini delle frasi chiedono un respiro un po' più generoso.
+1725cb82de Inno alla gioia
+76d2d6b0f8 Beethoven · Inno alla gioia dalla Sinfonia n. 9, quarto movimento
+ad80e94a79 L. van Beethoven · 1824
+68ae64e4b2 Una melodia tranquilla inizia nelle voci gravi. Controcanto e strumenti più acuti si aggiungono poco a poco, finché tutta la banda canta insieme. Passa la melodia con fluidità e tienila chiara anche a pieno organico.
+eb9c900be8 Ritmo · equilibrio · intonazione
+961052c343 Prima parte · melodia grave e controcanto
+40f615dd2c Seconda parte · dalla melodia acuta a tutta la banda
+449cd9a207 La banda non teneva il tempo veloce; accompagnamento e melodia si sono separati.
+14216eefff Il tempo era pesante e la melodia non andava avanti.
+bff2a205da Sinfonia «Dal Nuovo Mondo» · Largo
+af9e5b6285 Dvořák · Sinfonia n. 9 «Dal Nuovo Mondo» · Largo
+4fa5e868d7 A. Dvořák · 1893
+caa3935365 Re♭ maggiore
+f79e921c94 Un brano cantato lentamente. L'assolo iniziale dell'oboe è avvolto da clarinetti delicati, come archi con sordina. La seconda parte riunisce tutti e cresce fino al punto più alto prima di chiudersi in silenzio. Intonazione, timbro e forma delle frasi restano scoperti.
+26c962d3af Intonazione · timbro · espressione
+24df6c7795 Prima parte · assolo d'oboe
+f7459658c6 Seconda parte · tutta la banda
+bacba04c7e Il tempo era veloce per un Largo e mancava di calma.
+51d54eee15 Il tempo lento non è stato sostenuto e la musica ha perso slancio.
+2c7385598c Giove

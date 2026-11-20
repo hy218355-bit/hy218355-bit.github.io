@@ -1,0 +1,120 @@
+91571d17e2 Lebih rendah
+2c5c5266ae Lebih tinggi
+30e9229616 Pas!
+68ec68cfd1 Lampu aula meredup
+6f681ec55a Hasil penjurian
+fcf35e8132 Ganti tampilan
+332878be3c Jurnal
+c7cdc7462c Prelude Carmen
+2ff6640804 Bizet · Prelude dari opera Carmen
+57621a03da G. Bizet · 1875
+735ada1367 A mayor · Lagu Toreador dalam F mayor
+0dabd9b07a Musik arak-arakan menuju arena adu banteng. Dibuka dengan nada-nada cepat yang cerah dan sedikit melompat dari seluruh band. Lalu muncul Lagu Toreador, lembut tetapi jelas bentuknya. Tantangannya adalah perubahan dinamika yang cepat dan nada cepat yang rata.
+07db193928 Ritme · ekspresi · keseimbangan
+35cb29ca7c Tema mars · arak-arakan
+1e0d569901 Mars
+c32e962ff8 Lagu Toreador
+94b05c3564 Tema mars kembali
+56d7bfdfe1 Kembali
+3dffa86a71 Jari tidak bisa mengikuti tempo cepat, sehingga nada-nada kecil mars terdengar kabur.
+6d81cfb662 Langkahnya terasa berat. Lagu ini butuh semangat yang lebih meriah.
+e6002aef83 Tempo terlalu banyak diubah sehingga langkah mars jadi kacau.
+9f6aa13ef6 Can-Can
+c42afac05b Offenbach · Infernal Galop dari Orpheus in the Underworld
+8871f1886a J. Offenbach · 1858
+5c32259c9b G mayor · paruh kedua D mayor
+ecf808220d Can-can cepat yang terkenal. Di belakang melodi, band terus menjaga ketukan berat yang rendah dan ketukan sela yang renyah. Sedikit saja meleset, tariannya terdengar kaku.
+08f9addc16 Ritme · keseimbangan · warna suara
+64fc6d42b0 Awal · tema G mayor
+7f7ffc93b0 Bagian tengah
+217c17cec4 Akhir · tema D mayor
+740955cc5f Jari tidak bisa mengikuti kecepatannya, sehingga nada cepat terdengar kabur.
+0c98b9f8e4 Langkahnya terasa berat. Musiknya butuh energi yang lebih meletup.
+d638330a82 Canon
+d88bb6fedb Pachelbel · Canon dalam D untuk tiga biola dan basso continuo
+dcb84c494c J. Pachelbel · sekitar 1680
+a633490f4c D mayor
+99610153c5 Lagu favorit di pernikahan. Di atas bas delapan nada yang diulang, tiga kelompok mengikuti melodi yang sama berselang dua birama. Nada panjang perlahan menjadi makin rapat. Setiap melodi harus tetap terdengar, dan bas harus terus melangkah dengan stabil.
+1029e61b4a Keseimbangan · ritme · nada
+a3dc04e034 Awal · melodi lebar
+0cfac540d5 Awal
+9636cb0a25 Tengah · not seperenambelas yang mengalir
+56ff654433 Tengah
+49ebc934b0 Paruh kedua · melodi cepat yang terkenal
+50a0ae0175 Paruh kedua
+0dcf60c3b6 Pada kecepatan ini nada cepat tidak lagi sejajar, dan tiga melodi yang saling mengejar berantakan.
+2060489318 Tempo lambat tidak tertopang, musiknya terdengar hampir berhenti.
+a60a082ef5 Tempo terlalu banyak diubah pada lagu yang bertumpu pada bas yang stabil.
+88132b4b75 Ride of the Valkyries
+b8c42960f8 Wagner · Ride of the Valkyries dari Die Walküre
+90d8fbbd26 R. Wagner · 1856
+438c8770e2 B minor
+c6023ca124 Lagu gagah yang seolah melesat di langit, akrab dari film dan televisi. Tiup kayu saling mengoper trill, sementara klarinet dan saksofon terus memutar figur naik yang cepat. Di atasnya, tema bertitik berpindah dari horn ke trombon dan trumpet. Figur cepat harus tetap jelas, kalau tidak hanya jadi riuh.
+5a427a9d7f Pembuka · trill dan figur naik
+9c1f7ed831 Pembuka
+fd35b95164 Tema · dari horn ke trumpet
+0ea3052878 Tema
+d4f1909686 Tema trombon dan akhir
+2d7e56996f Akhir
+bcfb175691 Tempo mendahului jari, sehingga figur naik yang cepat terdengar kabur.
+c087d351d6 Langkahnya terasa berat. Musiknya butuh energi yang lebih melesat.
+adade3332f Tempo terlalu banyak diubah sehingga denyut derapnya kacau.
+7b8b7832c4 Tarian Hongaria No. 5
+d50d504cb4 Brahms · Tarian Hongaria No. 5
+3c2e275803 J. Brahms · 1869
+a18e065369 G minor · bagian tengah G mayor
+648236bec9 Tarian Hongaria yang penuh gairah. Setelah melodi utama yang muram, bagian lambat dan tiba-tiba cepat bergantian setiap dua birama. Di setiap pergantian, band harus bernapas bersama dan mengikuti dirigen sebagai satu kesatuan.
+ce889f30a2 Ekspresi · ritme · keseimbangan
+059cc10ebd Bagian utama · melodi G minor
+79f3b175ae Bagian utama
+ccb45957a5 Tengah · kuat, lalu santai
+9128233ae0 Tengah
+bdce9ac79d Vivace sampai akhir · kecepatan berganti
+3ea45afc8b Melodi utama terasa berat dan kurang greget sebuah tarian.
+8c3d4824c8 Pada tempo ini nada cepat Vivace jadi kusut.
+f9fdbcb7f1 Permainannya tertahan; perbedaan antara bagian lambat dan percepatan mendadak terlalu kecil.
+de2343a6c1 Mars Kemenangan
+b3fb76fbc6 Verdi · Mars Kemenangan dari opera Aida
+969d6577cf G. Verdi · 1871
+e8c156869e A♭ mayor · kali kedua B mayor
+860a0c6131 Mars upacara trumpet yang terkenal. Dimulai di atas ketukan sela yang lembut; kali kedua naik ke nada dasar yang lebih cerah. Lalu seluruh band membesar dari lembut ke kuat. Jaga trumpet tetap jelas dan iringan ketukan sela ringan serta kompak.
+17981c7f37 Keseimbangan · warna suara · ritme
+9feaaa29ca Kali pertama · trumpet dan ketukan sela
+6bfc9fce0e Kali pertama
+7249c7c155 Kali kedua · nada dasar lebih tinggi
+5c4e7a8808 Kali kedua
+3e94bc9034 Akhir · seluruh band membesar
+7dedb581c1 Akhir
+5913c0d1a6 Pada tempo cepat, ketukan sela terburu-buru dan mars kehilangan wibawanya.
+34c37cdfd8 Tempo lambat tidak tertopang, melodinya molor dan diam.
+1ed3e2daea Tempo terlalu banyak diubah sehingga mars jadi kacau.
+fd19b157b1 Pomp and Circumstance
+bf9e4c5006 Elgar · Pomp and Circumstance, Mars No. 1 · trio
+c80abbad99 E. Elgar · 1901
+6018832255 G mayor
+6dd2a8a91b Melodi agung yang sering terdengar di wisuda. Kali pertama lembut di atas iringan not seperempat yang tenang. Kali kedua naik satu oktaf dan terbuka ke seluruh band dengan perkusi. Nada panjang butuh suara yang tertopang dan akor yang bergema.
+3380d4efa3 Warna suara · nada · keseimbangan
+9d3154dab5 Kali pertama · lembut
+c8a7b542b4 Kali kedua · seluruh band
+bdd9390fda Melodinya terburu-buru dan kehilangan keagungannya.
+e9922f39ad Akhir frasa perlu napas yang sedikit lebih lapang.
+1725cb82de Ode to Joy
+76d2d6b0f8 Beethoven · Ode to Joy dari Simfoni No. 9, gerakan IV
+ad80e94a79 L. van Beethoven · 1824
+68ae64e4b2 Melodi tenang dimulai di suara rendah. Kontra-melodi dan alat musik yang lebih tinggi perlahan ikut, hingga seluruh band bernyanyi bersama. Oper melodi dengan mulus dan jaga tetap jelas meski seluruh band bermain.
+eb9c900be8 Ritme · keseimbangan · nada
+961052c343 Paruh pertama · melodi rendah dan kontra-melodi
+40f615dd2c Paruh kedua · melodi tinggi sampai seluruh band
+449cd9a207 Band tidak bisa mengikuti tempo cepat; iringan dan melodi terpisah.
+14216eefff Tempo terasa berat dan melodinya tidak maju.
+bff2a205da Simfoni Dunia Baru · Largo
+af9e5b6285 Dvořák · Simfoni No. 9 “Dari Dunia Baru” · Largo
+4fa5e868d7 A. Dvořák · 1893
+caa3935365 D♭ mayor
+f79e921c94 Lagu yang dinyanyikan perlahan. Solo obo di awal dibalut klarinet yang lembut, seperti gesek bersurdina. Paruh kedua mempertemukan semua pemain, naik ke puncak, lalu berakhir dengan tenang. Nada, warna suara, dan bentuk frasa terdengar apa adanya.
+26c962d3af Nada · warna suara · ekspresi
+24df6c7795 Paruh pertama · solo obo
+f7459658c6 Paruh kedua · seluruh band
+bacba04c7e Tempo terlalu cepat untuk Largo dan kurang tenang.
+51d54eee15 Tempo lambat tidak tertopang dan musiknya kehilangan daya gerak.
+2c7385598c Jupiter

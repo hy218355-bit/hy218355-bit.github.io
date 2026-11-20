@@ -1,0 +1,120 @@
+91571d17e2 Thấp hơn
+2c5c5266ae Cao hơn
+30e9229616 Khớp rồi!
+68ec68cfd1 Đèn hội trường tắt dần
+6f681ec55a Bảng kết quả chấm thi
+fcf35e8132 Chuyển màn hình
+332878be3c Nhật ký
+c7cdc7462c Khúc dạo đầu Carmen
+2ff6640804 Bizet · Khúc dạo đầu trong nhạc kịch Carmen
+57621a03da G. Bizet · 1875
+735ada1367 La trưởng · Bài ca đấu sĩ bò tót ở Fa trưởng
+0dabd9b07a Âm nhạc của đoàn diễu hành tiến vào đấu trường bò tót, quen thuộc ở hội thao và trên tivi. Mở đầu bằng những nốt nhanh rộn ràng, nảy nhẹ của cả ban nhạc. Rồi “Bài ca đấu sĩ bò tót” xuất hiện, nhỏ nhưng rõ nét. Thử thách là chuyển đổi to nhỏ thật nhanh và các nốt nhanh đều nhau.
+07db193928 Nhịp · biểu cảm · cân bằng
+35cb29ca7c Chủ đề hành khúc · đoàn diễu hành
+1e0d569901 Hành khúc
+c32e962ff8 Bài ca đấu sĩ bò tót
+94b05c3564 Chủ đề hành khúc trở lại
+56d7bfdfe1 Trở lại
+3dffa86a71 Ngón tay không theo kịp nhịp độ nhanh, các nốt nhỏ của hành khúc bị nhòe.
+6d81cfb662 Bước đi hơi nặng nề. Bài này cần thêm không khí lễ hội rộn ràng.
+e6002aef83 Thay đổi nhịp độ quá nhiều khiến bước hành khúc bị rối.
+9f6aa13ef6 Can-Can
+c42afac05b Offenbach · Galop địa ngục trong Orpheus ở địa ngục
+8871f1886a J. Offenbach · 1858
+5c32259c9b Sol trưởng · nửa sau Rê trưởng
+ecf808220d Bản can-can nhanh nổi tiếng, quen thuộc ở các cuộc chạy đua ngày hội thao. Phía sau giai điệu, cả ban nhạc liên tục giữ tiếng “bùm” ở âm trầm và tiếng “chát” ở phách nghịch. Chỉ lệch một chút là điệu nhảy nghe lề mề ngay.
+08f9addc16 Nhịp · cân bằng · âm sắc
+64fc6d42b0 Nửa đầu · chủ đề Sol trưởng
+7f7ffc93b0 Đoạn giữa
+217c17cec4 Cuối · chủ đề Rê trưởng
+740955cc5f Ngón tay không theo kịp tốc độ, các nốt nhanh bị nhòe.
+0c98b9f8e4 Bước đi hơi nặng nề. Bài nhạc cần thêm năng lượng bùng nổ.
+d638330a82 Canon
+d88bb6fedb Pachelbel · Canon Rê trưởng cho ba violin và bè trầm liên tục
+dcb84c494c J. Pachelbel · khoảng 1680
+a633490f4c Rê trưởng
+99610153c5 Bản nhạc quen thuộc trong đám cưới. Trên bè trầm lặp lại cùng tám nốt, ba nhóm đuổi theo cùng một giai điệu, cách nhau hai ô nhịp. Nốt dài dần dần chuyển sang nốt nhanh. Cả ba giai điệu đều phải nghe rõ, và bè trầm phải bước đều đến cuối.
+1029e61b4a Cân bằng · nhịp · cao độ
+a3dc04e034 Mở đầu · giai điệu chậm rãi
+0cfac540d5 Mở đầu
+9636cb0a25 Đoạn giữa · nốt móc kép trôi chảy
+56ff654433 Đoạn giữa
+49ebc934b0 Nửa sau · giai điệu nhanh nổi tiếng nhất
+50a0ae0175 Nửa sau
+0dcf60c3b6 Ở nhịp độ nhanh, các nốt nhanh không đều, cuộc rượt đuổi của ba giai điệu bị vỡ.
+2060489318 Không giữ nổi nhịp độ chậm, âm nhạc nghe như sắp dừng lại.
+a60a082ef5 Bài nhạc dựa trên bè trầm bước đều mà nhịp độ lại dao động quá nhiều.
+88132b4b75 Cuộc phi ngựa của các nữ thần Valkyrie
+b8c42960f8 Wagner · Cuộc phi ngựa của các nữ thần Valkyrie trong nhạc kịch Die Walküre
+90d8fbbd26 R. Wagner · 1856
+438c8770e2 Si thứ
+c6023ca124 Bản nhạc hùng dũng như phi trên bầu trời, thường nghe trong phim và trên tivi. Bộ gỗ chuyền nhau những tiếng láy rền, còn clarinet và saxophone không ngừng chạy những chuỗi nốt đi lên. Phía trên, chủ đề nhịp chấm dôi được chuyền từ horn sang trombone và trumpet. Các nốt nhanh không đều sẽ chỉ còn là tiếng ồn.
+5a427a9d7f Dạo đầu · láy rền và chuỗi đi lên
+9c1f7ed831 Dạo đầu
+fd35b95164 Chủ đề · từ horn sang trumpet
+0ea3052878 Chủ đề
+d4f1909686 Chủ đề trombone và kết
+2d7e56996f Kết
+bcfb175691 Nhịp độ nhanh hơn ngón tay, các chuỗi nốt đi lên bị nhòe.
+c087d351d6 Bước đi hơi nặng nề. Bài nhạc cần năng lượng như đang phi trên trời.
+adade3332f Nhịp độ dao động quá nhiều khiến nhịp phi ngựa bị rối.
+7b8b7832c4 Vũ khúc Hungary số 5
+d50d504cb4 Brahms · Vũ khúc Hungary số 5
+3c2e275803 J. Brahms · 1869
+a18e065369 Sol thứ · đoạn giữa Sol trưởng
+648236bec9 Điệu múa Hungary nồng nàn, quen thuộc trên tivi và quảng cáo. Sau giai điệu chính u buồn, đoạn giữa luân phiên “chậm” và “bỗng nhanh” mỗi hai ô nhịp. Thử thách là cả ban nhạc cùng thở ở chỗ đổi tốc độ và hòa làm một với người chỉ huy.
+ce889f30a2 Biểu cảm · nhịp · cân bằng
+059cc10ebd Phần chính · giai điệu Sol thứ
+79f3b175ae Phần chính
+ccb45957a5 Đoạn giữa · mạnh mẽ rồi dịu lại
+9128233ae0 Đoạn giữa
+bdce9ac79d Vivace đến cuối · tốc độ luân phiên
+3ea45afc8b Giai điệu chính nặng nề, thiếu sức bật của một điệu múa.
+8c3d4824c8 Ở nhịp độ nhanh, các nốt nhanh của Vivace bị rối.
+f9fdbcb7f1 Cách chơi quá dè dặt; chỗ chậm lại và chỗ bỗng nhanh nghe chênh lệch quá ít.
+de2343a6c1 Khúc khải hoàn
+b3fb76fbc6 Verdi · Khúc khải hoàn trong nhạc kịch Aida
+969d6577cf G. Verdi · 1871
+e8c156869e La♭ trưởng · lần hai Si trưởng
+860a0c6131 Hành khúc kèn trumpet vang dội, quen thuộc khi cổ vũ bóng đá. Lần đầu trên nền phách nghịch nhẹ nhàng, lần hai nâng giọng sáng hơn, cuối cùng cả ban nhạc dâng trào từ nhỏ đến to. Thử thách là giữ trumpet rõ đến cuối và phách nghịch nhẹ, đều.
+17981c7f37 Cân bằng · âm sắc · nhịp
+9feaaa29ca Lần đầu · trumpet và phách nghịch
+6bfc9fce0e Lần đầu
+7249c7c155 Lần hai · nâng giọng
+5c4e7a8808 Lần hai
+3e94bc9034 Cuối · cả ban nhạc dâng trào
+7dedb581c1 Cuối
+5913c0d1a6 Nhịp độ nhanh khiến phách nghịch bị vội, hành khúc mất vẻ uy nghi.
+34c37cdfd8 Không giữ nổi nhịp độ chậm, giai điệu bị kéo lê.
+1ed3e2daea Nhịp độ dao động quá nhiều khiến bước hành khúc bị rối.
+fd19b157b1 Pomp and Circumstance
+bf9e4c5006 Elgar · Pomp and Circumstance, hành khúc số 1 · đoạn trio
+c80abbad99 E. Elgar · 1901
+6018832255 Sol trưởng
+6dd2a8a91b Giai điệu trang nghiêm quen thuộc ở lễ tốt nghiệp. Lần đầu nhẹ nhàng trên nền đệm nốt đen yên tĩnh. Lần hai cao hơn một quãng tám, cả ban nhạc cùng bộ gõ hát vang. Nốt dài cần âm sắc được giữ bằng hơi và hợp âm vang đầy.
+3380d4efa3 Âm sắc · cao độ · cân bằng
+9d3154dab5 Lần đầu · nhẹ nhàng
+c8a7b542b4 Lần hai · cả ban nhạc
+bdd9390fda Giai điệu nghe vội vã, mất vẻ trang nghiêm.
+e9922f39ad Cuối câu nhạc nên dùng hơi đầy đặn hơn một chút.
+1725cb82de Khúc hoan ca
+76d2d6b0f8 Beethoven · Khúc hoan ca trong Giao hưởng số 9, chương IV
+ad80e94a79 L. van Beethoven · 1824
+68ae64e4b2 Giai điệu bắt đầu lặng lẽ ở âm trầm, rồi bè phụ và giai điệu âm cao dần dần gia nhập, cuối cùng cả ban nhạc cùng hát vang. Thử thách là chuyền giai điệu mượt mà và giữ giai điệu rõ ngay cả khi cả ban cùng chơi.
+eb9c900be8 Nhịp · cân bằng · cao độ
+961052c343 Nửa đầu · giai điệu trầm và bè phụ
+40f615dd2c Nửa sau · từ giai điệu cao đến cả ban
+449cd9a207 Ban nhạc không theo kịp nhịp độ nhanh, phần đệm và giai điệu bị lệch nhau.
+14216eefff Nhịp độ hơi nặng, giai điệu không tiến lên được.
+bff2a205da Giao hưởng Từ Thế giới mới · Largo
+af9e5b6285 Dvořák · Giao hưởng số 9 “Từ Thế giới mới” · Largo
+4fa5e868d7 A. Dvořák · 1893
+caa3935365 Rê♭ trưởng
+f79e921c94 Bản nhạc hát chậm rãi. Nửa đầu, các clarinet khẽ bao bọc phần solo oboe như dàn dây gắn hãm tiếng. Nửa sau cả ban cùng hát, dâng lên đỉnh cao nhất rồi kết thúc lặng lẽ. Cao độ, âm sắc và sắc thái đều lộ rõ.
+26c962d3af Cao độ · âm sắc · biểu cảm
+24df6c7795 Nửa đầu · solo oboe
+f7459658c6 Nửa sau · cả ban nhạc
+bacba04c7e Nhịp độ quá nhanh cho một Largo, thiếu sự điềm tĩnh.
+51d54eee15 Không giữ nổi nhịp độ chậm, âm nhạc bị trì trệ.
+2c7385598c Sao Mộc
