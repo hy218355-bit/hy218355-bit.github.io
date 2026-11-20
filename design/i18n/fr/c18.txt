@@ -1,0 +1,79 @@
+eb9c900be8 Rythme · équilibre · justesse
+961052c343 Première moitié · mélodie grave et contrechant
+40f615dd2c Seconde moitié · mélodie aiguë jusqu'au tutti
+449cd9a207 L'orchestre n'a pas suivi le tempo rapide ; accompagnement et mélodie se sont décalés.
+14216eefff Le tempo était lourd et la mélodie n'avançait plus.
+bff2a205da Symphonie du Nouveau Monde · Largo
+af9e5b6285 Dvořák · Symphonie n° 9 « Du Nouveau Monde » · Largo
+4fa5e868d7 A. Dvořák · 1893
+caa3935365 Ré♭ majeur
+f79e921c94 Une pièce chantée lentement. Le solo de hautbois du début est enveloppé de clarinettes douces, comme des cordes avec sourdine. La seconde moitié réunit tout le monde, monte jusqu'au sommet puis s'éteint doucement. Justesse, timbre et forme des phrases sont mis à nu.
+26c962d3af Justesse · timbre · expression
+24df6c7795 Première moitié · solo de hautbois
+f7459658c6 Seconde moitié · tutti
+bacba04c7e Le tempo était rapide pour un Largo et manquait de calme.
+51d54eee15 Le tempo lent n'a pas été soutenu et la musique s'est enlisée.
+2c7385598c Jupiter
+5e495995ae Holst · Jupiter, des Planètes · thème central
+739877fd79 G. Holst · 1916
+2a35b9a8a6 Mi♭ majeur
+f8a5b26adb La grande mélodie centrale de Jupiter, devenue plus tard un hymne. Les cors la chantent d'abord doucement dans le grave. La deuxième fois, elle monte de plus d'une octave et passe à tout l'orchestre. Souffle tenu, son plein et justesse d'ensemble sont essentiels.
+b5abbfea5c Première fois · cors doux
+4fa665bdd0 Fin de la première fois · une octave plus haut
+8fd7b8193e Registre aigu
+90513807d3 Deuxième fois · ample et fort
+2382c29af3 La musique s'est précipitée et a perdu l'ampleur de cette mélodie.
+7acbcd40ea Le souffle a manqué au tempo lent et la longue mélodie s'est morcelée.
+6aeb8a22fe Faute de respirer en fin de phrase, le chant s'est précipité.
+398f9467be Valse des fleurs
+ec3cefa353 Tchaïkovski · Valse des fleurs, de Casse-Noisette
+7d3733a7d2 P. Tchaïkovski · 1892
+82d71f2cd0 La valse des fleurs de Casse-Noisette. Après une courte introduction aux claviers, quatre cors chantent une douce mélodie à laquelle répondent les clarinettes. Bois et saxophones portent ensuite le grand thème. L'accompagnement à trois temps doit rester léger et régulier, et la mélodie bien liée.
+bea5bd8365 Expression · équilibre · rythme
+ed565d21c2 Introduction et thème de valse · cors et clarinettes
+21951aebc2 Thème de valse
+4e2fdf12b4 Grande mélodie de la seconde moitié · première fois
+9dfd5ddf94 Mélodie de la seconde moitié
+1b187e9d02 Grande mélodie · reprise et fin
+36da466e61 Reprise
+0a71e32a0d À cette vitesse, l'accompagnement à trois temps a déboulé et la danse a perdu son assise.
+ff1b8327f0 Le tempo lent n'a pas été soutenu et la mélodie a paru lourde.
+f33e6c903d L'introduction et la fin demandent un peu plus d'espace.
+ee102d0126 L'accompagnement n'a pas suivi les grands changements de tempo et s'est décalé de la mélodie.
+de6ed93f49 À toi la gloire
+8cd6b05343 Haendel · See, the Conqu'ring Hero Comes, de Judas Maccabée
+e1e2c9c068 G. F. Haendel · 1747
+71041b049f Le chœur de cérémonie de Haendel. La mélodie revient trois fois : doucement par un petit groupe de clarinettes et saxophones, puis avec flûte et hautbois, enfin par tout l'orchestre avec cors et timbales. Le petit groupe demande justesse et beau timbre ; le tutti doit garder la mélodie claire.
+b423cbe85f Justesse · timbre · équilibre
+ae3ab3ac3f Chœur des jeunes gens · petit groupe
+ffce1cbab8 Jeunes gens
+37c7106359 Chœur des jeunes filles · avec flûtes
+9a807a6644 Jeunes filles
+fd9310b149 Chœur complet
+2afcb736a6 Les croches ont trébuché au tempo rapide et perdu leur caractère solennel.
+46226d606a Le tempo lent n'a pas été soutenu et la mélodie s'est traînée.
+15fd02abe1 Trop de variations de tempo ont rompu le pas régulier.
+1f07a4fd02 Le chœur final n'a pas assez grandi, masquant la progression du morceau.
+e30b245042 Le Lac des cygnes · Scène
+c9535766d9 Tchaïkovski · Scène du Lac des cygnes
+809a6cc443 P. Tchaïkovski · 1876
+827049012a La musique des cygnes apparaissant sur le lac la nuit. Sur des claviers imitant la harpe et de douces notes répétées aux clarinettes, le hautbois chante le triste thème du cygne. La musique monte jusqu'à ce que les cors portent le thème à travers tout l'orchestre, puis les graves en reprennent doucement le début et tout s'éteint. Soignez le timbre doux et gardez le chant des cors audible au sommet.
+dfe59322b2 Timbre · expression · équilibre
+9e109fe426 Thème du hautbois
+30a7d24b35 Montée progressive
+f65a614280 Montée
+c473624595 Cors, tutti et fin
+9df2ce7c42 La Scène était trop rapide pour que le thème du cygne chante calmement.
+6bc810e44b Le tempo lent n'a pas été soutenu et le chant du hautbois s'interrompait.
+ce9865e6ef Un phrasé mécanique a empêché la tristesse du thème du cygne de passer.
+5205d3fca9 Ouverture de Guillaume Tell
+08803dfe0b Rossini · Marche des soldats suisses, de l'ouverture de Guillaume Tell
+0849bd9317 G. Rossini · 1829
+cf5332c46d Mi majeur
+c693fa9e06 Une pièce rapide au galop. Les fanfares des trompettes et des cors mènent à un thème léger et affairé. Tout l'orchestre grandit avant un final ventre à terre. Gardez les notes rapides et les attaques ensemble jusqu'au bout.
+6fe65aafa4 Rythme · équilibre · expression
+8ee9109273 Fanfare et thème
+07c5a0693c Tutti fort · thème mineur
+77d716a906 Tutti
+5e0d2a52a6 Fin · le sprint final
+5340aa5b4d Doigts et langue n'ont pas suivi, et les figures répétées rapides sont devenues floues.

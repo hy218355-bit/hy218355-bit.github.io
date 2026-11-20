@@ -1,0 +1,79 @@
+eb9c900be8 Ritmo · equilíbrio · afinação
+961052c343 Primeira metade · melodia grave e contracanto
+40f615dd2c Segunda metade · melodia aguda até a banda inteira
+449cd9a207 A banda não acompanhou o andamento rápido; acompanhamento e melodia se desencontraram.
+14216eefff O andamento ficou pesado e a melodia não avançou.
+bff2a205da Sinfonia do Novo Mundo · Largo
+af9e5b6285 Dvořák · Sinfonia nº 9, Do Novo Mundo · Largo
+4fa5e868d7 A. Dvořák · 1893
+caa3935365 Ré♭ maior
+f79e921c94 Uma peça cantada com calma. O solo de oboé do início é envolvido por clarinetes suaves, como cordas com surdina. A segunda metade reúne todos, cresce até o ponto mais alto e termina em silêncio. Afinação, timbre e forma das frases ficam expostos.
+26c962d3af Afinação · timbre · expressão
+24df6c7795 Primeira metade · solo de oboé
+f7459658c6 Segunda metade · banda inteira
+bacba04c7e O andamento estava rápido para um Largo e faltou calma.
+51d54eee15 O andamento lento não se sustentou e a música estagnou.
+2c7385598c Júpiter
+5e495995ae Holst · Júpiter de Os planetas · tema central
+739877fd79 G. Holst · 1916
+2a35b9a8a6 Mi♭ maior
+f8a5b26adb A ampla melodia central de Júpiter, que depois virou hino. Primeiro as trompas a cantam suavemente no grave. Na segunda vez, ela sobe mais de uma oitava e passa para a banda inteira. Ar sustentado, som cheio e afinação de conjunto precisa são essenciais.
+b5abbfea5c Primeira vez · trompas suaves
+4fa665bdd0 Fim da primeira vez · uma oitava acima
+8fd7b8193e Registro agudo
+90513807d3 Segunda vez · cheia e forte
+2382c29af3 A música correu e perdeu a amplitude desta melodia.
+7acbcd40ea Faltou ar no andamento lento e a melodia longa ficou picada.
+6aeb8a22fe Sem respirar no fim das frases, o canto foi correndo cada vez mais.
+398f9467be Valsa das flores
+ec3cefa353 Tchaikovsky · Valsa das flores de O quebra-nozes
+7d3733a7d2 P. Tchaikovsky · 1892
+82d71f2cd0 A valsa das flores de O quebra-nozes. Depois de uma breve introdução nos teclados de percussão, quatro trompas cantam uma melodia suave respondida pelos clarinetes. Madeiras e saxofones levam o tema amplo seguinte. O acompanhamento em três tempos deve ficar leve e regular, e a melodia, bem ligada.
+bea5bd8365 Expressão · equilíbrio · ritmo
+ed565d21c2 Introdução e tema da valsa · trompas e clarinetes
+21951aebc2 Tema da valsa
+4e2fdf12b4 Melodia ampla da segunda metade · primeira vez
+9dfd5ddf94 Melodia da segunda metade
+1b187e9d02 Melodia ampla · repetição e final
+36da466e61 Repetição
+0a71e32a0d Nessa velocidade, o acompanhamento em três tempos disparou e a dança perdeu o equilíbrio.
+ff1b8327f0 O andamento lento não se sustentou e a melodia soou pesada.
+f33e6c903d A introdução e o final pedem um pouco mais de tempo.
+ee102d0126 O acompanhamento não acompanhou as grandes mudanças de andamento e se desencontrou da melodia.
+de6ed93f49 Eis que vem o herói
+8cd6b05343 Händel · See, the Conqu'ring Hero Comes de Judas Macabeu
+e1e2c9c068 G. F. Händel · 1747
+71041b049f O coro cerimonial de Händel. A melodia aparece três vezes: baixinho num grupo pequeno de clarinetes e saxofones, depois com flauta e oboé, e por fim com a banda inteira, trompas e tímpanos. O grupo pequeno precisa de afinação e timbre bonitos; a banda inteira deve manter a melodia clara.
+b423cbe85f Afinação · timbre · equilíbrio
+ae3ab3ac3f Coro dos jovens · grupo pequeno
+ffce1cbab8 Jovens
+37c7106359 Coro das donzelas · com flautas
+9a807a6644 Donzelas
+fd9310b149 Coro completo
+2afcb736a6 As colcheias tropeçaram no andamento rápido e perderam o caráter solene.
+46226d606a O andamento lento não se sustentou e a melodia se arrastou.
+15fd02abe1 Mexer demais no andamento desfez o passo firme.
+1f07a4fd02 O coro final não cresceu o bastante e o crescimento gradual da peça se perdeu.
+e30b245042 O lago dos cisnes · Cena
+c9535766d9 Tchaikovsky · Cena de O lago dos cisnes
+809a6cc443 P. Tchaikovsky · 1876
+827049012a A música dos cisnes que surgem no lago à noite. Sobre teclados que imitam a harpa e notas repetidas suaves dos clarinetes, o oboé canta o triste tema do cisne. A música cresce até as trompas levarem o tema pela banda inteira; depois os graves repetem baixinho o começo enquanto tudo se apaga. Cuide do timbre suave e mantenha a melodia das trompas audível no clímax.
+dfe59322b2 Timbre · expressão · equilíbrio
+9e109fe426 Tema do oboé
+30a7d24b35 Crescendo aos poucos
+f65a614280 Crescendo
+c473624595 Trompas, banda inteira e final
+9df2ce7c42 A Cena ficou rápida demais para o tema do cisne cantar com calma.
+6bc810e44b O andamento lento não se sustentou e o canto do oboé se interrompia.
+ce9865e6ef Um fraseado mecânico impediu que a tristeza do tema do cisne aparecesse.
+5205d3fca9 Abertura de Guilherme Tell
+08803dfe0b Rossini · Marcha dos soldados suíços da abertura de Guilherme Tell
+0849bd9317 G. Rossini · 1829
+cf5332c46d Mi maior
+c693fa9e06 Uma peça rápida e galopante. Fanfarras de trompetes e trompas levam a um tema suave e agitado. A banda inteira cresce antes de um final em disparada. Mantenha as notas rápidas e as entradas juntas até o fim.
+6fe65aafa4 Ritmo · equilíbrio · expressão
+8ee9109273 Fanfarra e tema
+07c5a0693c Banda inteira forte · tema em menor
+77d716a906 Banda inteira
+5e0d2a52a6 Final · a disparada final
+5340aa5b4d Dedos e língua não acompanharam e as figuras repetidas rápidas ficaram embaralhadas.

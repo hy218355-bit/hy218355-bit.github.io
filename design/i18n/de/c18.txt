@@ -1,0 +1,79 @@
+eb9c900be8 Rhythmus · Balance · Intonation
+961052c343 Erste Hälfte · tiefe Melodie und Gegenstimme
+40f615dd2c Zweite Hälfte · hohe Melodie bis zum Tutti
+449cd9a207 Die Band kam beim schnellen Tempo nicht mit; Begleitung und Melodie liefen auseinander.
+14216eefff Das Tempo war schwer, die Melodie kam nicht voran.
+bff2a205da Aus der Neuen Welt · Largo
+af9e5b6285 Dvořák · 9. Sinfonie „Aus der Neuen Welt“ · Largo
+4fa5e868d7 A. Dvořák · 1893
+caa3935365 Des-Dur
+f79e921c94 Ein langsam gesungenes Stück. Das Oboensolo zu Beginn wird von leisen Klarinetten umhüllt, wie gedämpfte Streicher. In der zweiten Hälfte singen alle gemeinsam, steigern sich zum Höhepunkt und enden leise. Intonation, Klang und Phrasengestaltung liegen offen.
+26c962d3af Intonation · Klang · Ausdruck
+24df6c7795 Erste Hälfte · Oboensolo
+f7459658c6 Zweite Hälfte · Tutti
+bacba04c7e Für ein Largo war das Tempo zu schnell; es fehlte die Ruhe.
+51d54eee15 Das langsame Tempo wurde nicht getragen, die Musik stockte.
+2c7385598c Jupiter
+5e495995ae Holst · Jupiter aus „Die Planeten“ · Mittelthema
+739877fd79 G. Holst · 1916
+2a35b9a8a6 Es-Dur
+f8a5b26adb Die breite Mittelmelodie aus Jupiter, später zu einer Hymne geworden. Zuerst singen die Hörner sie sanft in tiefer Lage. Beim zweiten Mal steigt sie über eine Oktave und erklingt in der ganzen Band. Getragener Atem, voller Klang und genaue gemeinsame Intonation sind entscheidend.
+b5abbfea5c Erstes Mal · sanfte Hörner
+4fa665bdd0 Ende des ersten Mals · eine Oktave höher
+8fd7b8193e Hohe Lage
+90513807d3 Zweites Mal · voll und kräftig
+2382c29af3 Die Musik eilte und verlor die Weite dieser Melodie.
+7acbcd40ea Im langsamen Tempo ging der Atem aus, die lange Melodie zerfiel in Stücke.
+6aeb8a22fe Ohne Atem an den Phrasenenden eilte der Gesang immer weiter voraus.
+398f9467be Blumenwalzer
+ec3cefa353 Tschaikowski · Blumenwalzer aus „Der Nussknacker“
+7d3733a7d2 P. Tschaikowski · 1892
+82d71f2cd0 Der Blumenwalzer aus dem Nussknacker. Nach einer kurzen Einleitung der Stabspiele singen vier Hörner eine sanfte Melodie, auf die die Klarinetten antworten. Holzbläser und Saxofone tragen das spätere breite Thema. Die Dreierbegleitung soll leicht und gleichmäßig bleiben, die Melodie gebunden.
+bea5bd8365 Ausdruck · Balance · Rhythmus
+ed565d21c2 Einleitung und Walzerthema · Hörner und Klarinetten
+21951aebc2 Walzerthema
+4e2fdf12b4 Breite Melodie der zweiten Hälfte · erstes Mal
+9dfd5ddf94 Melodie der zweiten Hälfte
+1b187e9d02 Breite Melodie · Wiederholung und Schluss
+36da466e61 Wiederholung
+0a71e32a0d Bei diesem Tempo stolperte die Dreierbegleitung voran, der Tanz verlor seinen Halt.
+ff1b8327f0 Das langsame Tempo wurde nicht getragen, die Melodie klang schwer.
+f33e6c903d Einleitung und Schluss brauchen etwas mehr Raum.
+ee102d0126 Die Begleitung kam bei den großen Tempowechseln nicht mit und löste sich von der Melodie.
+de6ed93f49 Seht, er kommt mit Preis gekrönt
+8cd6b05343 Händel · See, the Conqu'ring Hero Comes aus „Judas Maccabaeus“
+e1e2c9c068 G. F. Händel · 1747
+71041b049f Händels festlicher Chor. Die Melodie erklingt dreimal: leise in einer kleinen Gruppe aus Klarinetten und Saxofonen, dann mit Flöte und Oboe, schließlich mit der ganzen Band samt Hörnern und Pauken. Die kleine Gruppe braucht schöne Intonation und Klang; im Tutti muss die Melodie klar bleiben.
+b423cbe85f Intonation · Klang · Balance
+ae3ab3ac3f Chor der Jünglinge · kleine Gruppe
+ffce1cbab8 Jünglinge
+37c7106359 Chor der Jungfrauen · mit Flöten
+9a807a6644 Jungfrauen
+fd9310b149 Voller Chor
+2afcb736a6 Die Achtel stolperten beim schnellen Tempo und verloren ihren festlichen Charakter.
+46226d606a Das langsame Tempo wurde nicht getragen, die Melodie schleppte sich.
+15fd02abe1 Zu viel Tempogestaltung brachte den ruhigen Schritt durcheinander.
+1f07a4fd02 Der Schlusschor steigerte sich zu wenig, das allmähliche Wachsen des Stücks ging verloren.
+e30b245042 Schwanensee · Szene
+c9535766d9 Tschaikowski · Szene aus „Schwanensee“
+809a6cc443 P. Tschaikowski · 1876
+827049012a Musik für die Schwäne, die nachts auf dem See erscheinen. Über harfenartigen Stabspielen und leise wiederholten Klarinettentönen singt die Oboe das traurige Schwanenthema. Die Musik steigert sich, bis die Hörner das Thema durch die ganze Band tragen; dann wiederholen die tiefen Stimmen leise seinen Anfang, bis alles verklingt. Achte auf den leisen Klang und darauf, dass die Hornmelodie im Höhepunkt hörbar bleibt.
+dfe59322b2 Klang · Ausdruck · Balance
+9e109fe426 Oboenthema
+30a7d24b35 Allmähliche Steigerung
+f65a614280 Steigerung
+c473624595 Hörner, Tutti und Schluss
+9df2ce7c42 Die Szene war zu schnell, um das Schwanenthema ruhig singen zu lassen.
+6bc810e44b Das langsame Tempo wurde nicht getragen, der Gesang der Oboe riss immer wieder ab.
+ce9865e6ef Mechanische Phrasierung ließ die Traurigkeit des Schwanenthemas nicht durchdringen.
+5205d3fca9 Wilhelm-Tell-Ouvertüre
+08803dfe0b Rossini · Marsch der Schweizer Soldaten aus der Ouvertüre zu „Wilhelm Tell“
+0849bd9317 G. Rossini · 1829
+cf5332c46d E-Dur
+c693fa9e06 Ein schnelles, galoppierendes Stück. Fanfaren von Trompeten und Hörnern führen zu einem leisen, geschäftigen Thema. Die ganze Band steigert sich vor einem Schluss im Sturmlauf. Halte schnelle Noten und Einsätze bis zum Ende zusammen.
+6fe65aafa4 Rhythmus · Balance · Ausdruck
+8ee9109273 Fanfare und Thema
+07c5a0693c Kräftiges Tutti · Mollthema
+77d716a906 Tutti
+5e0d2a52a6 Schluss · der Endspurt
+5340aa5b4d Finger und Zunge kamen nicht mit, die schnellen Tonwiederholungen verschwammen.
