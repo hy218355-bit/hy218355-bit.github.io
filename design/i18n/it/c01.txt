@@ -69,7 +69,7 @@ d90720a284 Aprile {0} · {1}
 1baf830972 {0} · Mese {1}
 72c9a05a29 Inverno ({0}/{1})
 2ce6fe2fae Esibizione di questa settimana: {0}
-46007c69ab {1} settimane a {0}
+46007c69ab Settimane a {0}: {1}
 4bf292f072 Brano a scelta
 343b13c648 Brano d'obbligo
 2c1a68c1c8 Banda modello

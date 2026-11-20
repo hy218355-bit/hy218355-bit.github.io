@@ -39,82 +39,82 @@ f2d70b11cf {0} en de sectie hielden een akkoord aan en pasten het beetje bij bee
 8ec8115e2b Je hebt bij een loterij van de winkelstraat drie kaartjes gewonnen voor een concert van een beroepsorkest. Neem maximaal drie leden mee.
 9c902f6c2e Fluiten, hobo's, fagotten, klarinetten en hoorns kunnen hun eigen instrument van dichtbij horen
 783265aa66 Ging naar een orkestconcert en hoorde hoe het eigen instrument zingt tussen de strijkers.
-67dfe03f25 {0} praatte de hele terugweg over het concert. Bij de volgende repetitie klonk de frasering net iets anders.
+67dfe03f25 {0}: op de hele terugweg ging het alleen over het concert. Bij de volgende repetitie klonk de frasering net iets anders.
 3a8574a57f Een concert van een koperkwintet
 59ed9c6a12 Er kwamen twee uitnodigingen voor een concert van een professioneel koperkwintet. Neem maximaal twee leden mee.
 d580f0ca46 Trompetten, hoorns, trombones en lage stemmen horen een voorbeeldklank van dichtbij
 ff9970675d Hoorde een professioneel koperkwintet en wilde zelf ook zo'n klank maken.
-39a2d0bf70 Vanaf de volgende dag besteedde {0} meer tijd aan lange tonen.
+39a2d0bf70 {0}: vanaf de volgende dag meer tijd voor lange tonen.
 43f109e29f Een korte les van een prof
 280988e363 Een muziekwinkel biedt een korte les van een beroepsmusicus. Er mag één lid heen.
 6e177f5edf Wie nog veel kan groeien, haalt er het meest uit
 61b12a1d27 Kreeg les van een beroepsmusicus, met veel aandacht voor de zwakke punten.
-40296f010a {0} schreef de partij vol met aantekeningen over wat er geleerd was.
+40296f010a {0}: de partij raakte vol met aantekeningen over wat er geleerd was.
 73237ef9dd Afsteldag voor instrumenten
 0c58609ebf Een muziekwinkel houdt een afsteldag. Maximaal drie leden kunnen hun instrument laten nakijken.
 0178d45482 Wie nog moeite heeft om klank te maken, merkt misschien dat het instrument veel makkelijker speelt
 ed141996bf Liet het instrument afstellen en merkte dat de adem er nu soepel in gaat.
-17323c63b5 “Ik wist niet dat het zo makkelijk kon klinken,” zei {0} verrast.
+17323c63b5 “Ik wist niet dat het zo makkelijk kon klinken.” Grote verrassing voor {0}.
 ad4f685a17 Instrumentenworkshop op de basisschool
 9b5f0a6308 Een basisschool in de buurt vroeg hulp bij een instrumentenworkshop. Er kunnen twee leden heen.
 f00715c687 Tweede- en derdejaars leren door les te geven ook over hun eigen spel
 dd20e36193 Leerde kinderen een instrument bespelen bij een workshop op de basisschool.
-18547aeac8 Een kind dat les kreeg van {0} sprong op van blijdschap na de eerste toon. “Lesgeven is moeilijk, maar leuk,” klonk het daarna.
+18547aeac8 {0}: een kind uit de workshop haalde de eerste toon en sprong op van blijdschap. Op de terugweg: “Lesgeven is moeilijk, maar leuk.”
 d78d7ba235 Live jazz
 2344ac3653 Een zaal bij het station heeft een jazzoptreden voor alle leeftijden. Neem maximaal drie leden mee.
 f85dd5003c Saxofoons, trompetten, trombones, lage stemmen en slagwerk voelen de groove live
 99f1f4a0d7 Hoorde live jazz en voelde het ritme door het hele lijf.
-e2fa6443e7 {0} tikte de hele weg naar huis het ritme mee.
+e2fa6443e7 {0}: de hele weg naar huis het ritme meetikken.
 e1badfc4df Oefenen met het koor
 a7d73eb639 Het koor nodigde leden uit om samen te zingen. Er kunnen er maximaal vier heen.
 5e2251285a Wie moeite heeft met intonatie, kan tonen voelen met de eigen stem
 e8c0991362 Zong met het koor mee en vond de toonhoogte met de eigen stem.
-2ab85b8244 {0} begint de eigen toon binnen een akkoord te horen.
+2ab85b8244 {0}: de eigen toon begint binnen een akkoord hoorbaar te worden.
 48a49254a0 Een radio-interview
 0531c86da6 De lokale radio wil twee leden interviewen voor een item over de band.
 4d89668ade Een nuttige ervaring voor wie het spannend vindt voor anderen te staan
 3d8e9f5aa4 Stelde de band voor op de radio. Zenuwachtig, maar het lukte om duidelijk te praten.
-480df1235f Op de dag van de uitzending zat iedereen rond de radio in het muzieklokaal. Toen de stem van {0} klonk, volgde applaus.
+480df1235f Op de dag van de uitzending zat iedereen rond de radio in het muzieklokaal. Toen de stemmen klonken ({0}), volgde applaus.
 433307039c Open dag van het conservatorium
 2957d4fae2 Een conservatorium houdt een open dag. Neem twee leden mee.
 20d8b0f364 Een extra belangrijke dag voor derdejaars die over hun toekomst nadenken
 5b0e183d11 Bezocht een conservatorium en zag mensen die elke dag urenlang oefenen.
-e29ff72e02 Meteen bij terugkomst dook {0} het muzieklokaal in. “Die oefenen elke dag urenlang.”
+e29ff72e02 {0}: meteen na terugkomst het muzieklokaal in. “Die oefenen elke dag urenlang.”
 3a81c5695a Het concert van een oud-lid
 68ab31a75f Een oud-lid nodigde de band uit voor het concert van de harmonie van de universiteit. Er kunnen maximaal drie leden heen.
 656a53207c De klank van de ouderen is een goed voorbeeld voor eerstejaars
 9ddbf07a36 Hoorde een oud-lid spelen bij een universiteitsconcert.
-6739aa5927 {0} keek blij toen het oud-lid zei: “Je werkt hard, hè.”
+6739aa5927 {0}: het oud-lid zei “Je werkt hard, hè”, en de blijdschap was te zien.
 57c9bc5403 Slagwerkworkshop
 5b5ebaab35 De Stadsschouwburg houdt een slagwerkworkshop. Er kunnen twee leden heen.
 10227452cd Het kan het ritmegevoel veranderen, voor slagwerkers én andere spelers
 ce6f209d83 Deed mee aan een slagwerkworkshop en oefende de stroom tussen de tellen te voelen, niet alleen de punten.
-bcbdce14a2 {0} klapte mee met de metronoom om de beweging binnen elke tel te voelen.
+bcbdce14a2 {0}: meeklappen met de metronoom om de beweging binnen elke tel te voelen.
 8a4233fa46 Rondleiding in de concourszaal
 a6d0fdcc3b De concourszaal biedt een rondleiding achter de schermen. Er kunnen maximaal drie leden mee.
 724e606cda Het podium van tevoren zien kan zenuwachtige spelers rust geven
 a15dcdb87a Kreeg een rondleiding in de concourszaal, stond op het podium en keek de zaal in.
-f580d3d026 “Daar gaan we staan,” zei {0}, met een iets andere blik.
+f580d3d026 “Daar gaan we staan.” De blik van {0} veranderde een beetje.
 6d7422d081 Masterclass op het conservatorium
 f4c6b6f151 Een conservatorium in de buurt geeft een openbare les voor scholieren. Er kunnen twee leden heen.
 bb344ebcef Wie al goed is, leert de fijnere details
 71c6a6419e Volgde een masterclass op het conservatorium en leerde frases vormgeven.
-9dcd68965b {0} probeerde het geleerde meteen uit bij de volgende repetitie.
+9dcd68965b {0}: het geleerde meteen uitgeprobeerd bij de volgende repetitie.
 550be75ace Het jaarconcert van een andere school
 c1ee1bcb3f Een school in de buurt nodigde de band uit voor het jaarconcert. Neem maximaal vier leden mee.
 644daf96d9 Een andere school horen kan eerstejaars inspireren
 fa697de5ab Bezocht het jaarconcert van een andere school.
-805d05a11d “Hun lage stemmen waren geweldig,” zei {0} met stralende ogen.
+805d05a11d “Hun lage stemmen waren geweldig,” met stralende ogen ({0}).
 51ad6fbf41 Gezamenlijke sectierepetitie
 7527005f85 Een school in de buurt nodigde leden uit voor een gezamenlijke sectierepetitie. Er kunnen er maximaal drie heen.
 2dfff1907f Kleine secties kunnen oefenen met meer spelers op hetzelfde instrument
 fef3b46798 Deed mee aan een gezamenlijke sectierepetitie en maakte vrienden met hetzelfde instrument.
-bcc08cb8f9 {0} kwam terug na contactgegevens te hebben geruild met leerlingen van de andere school.
+bcc08cb8f9 {0}: terug na het uitwisselen van contactgegevens met leerlingen van de andere school.
 72a99e998f Uitproberen op de instrumentenbeurs
 c1e1974e4f Op een instrumentenbeurs bij het station mogen scholieren instrumenten uitproberen. Er kunnen twee leden heen.
 bd00b261b0 Wie al vanaf de vorige school speelt, hoort de verschillen tussen instrumenten goed
 d5409aa19e Probeerde verschillende instrumenten uit op een beurs.
-a3bbf61592 “Instrumenten kunnen zo verschillend klinken,” zei {0}.
+a3bbf61592 “Instrumenten kunnen zo verschillend klinken” ({0}).
 2bdb97d3d6 Een concert in een verzorgingshuis
 d00c2ee33c Een verzorgingshuis in de buurt vroeg om een optreden. Er kunnen vijf leden heen.
 18c637f76a Een warm publiek is een goede ervaring voor zenuwachtige spelers

@@ -82,7 +82,7 @@ e6ed81a22f Met de nadruk op {0}:
 3f279d678c {0}, een oud-lid, kwam langs in het muzieklokaal: “Laat mij de jongere spelers lesgeven.” {1}maximaal vier leden kunnen meedoen.
 c23e959794 Spelers in dezelfde sectie als het oud-lid leren de kneepjes van het instrument uit eerste hand
 b63a7375d9 Leerde van een oud-lid dat terugkwam om les te geven.
-7e11a08168 {0} hoorde de klank van het oud-lid van dichtbij. Iemand zei: “Later wil ik ook terugkomen om les te geven.”
+7e11a08168 {0}: de klank van het oud-lid van dichtbij gehoord. Iemand zei: “Later wil ik ook terugkomen om les te geven.”
 300ef73fd2 {0} {1} · eerste stuk
 4ff78d5f9e  (tweede stuk)
 bbea1532fa Eerste stuk

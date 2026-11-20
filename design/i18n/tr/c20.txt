@@ -82,7 +82,7 @@ e6ed81a22f Odak: {0}.
 3f279d678c Mezun {0} müzik odasına uğradı: “Küçüklere ders vermeme izin verin.” {1}En fazla dört üye katılabilir.
 c23e959794 Mezunla aynı bölümdekiler enstrümanın püf noktalarını birinci elden öğrenir
 b63a7375d9 Ders vermek için dönen bir mezundan öğrendi.
-7e11a08168 {0}, mezunun sesini yakından duydu. Biri şöyle dedi: “Bir gün ben de ders vermeye gelmek istiyorum.”
+7e11a08168 {0}: mezunun sesi yakından duyuldu. Biri şöyle dedi: “Bir gün ben de ders vermeye gelmek istiyorum.”
 300ef73fd2 {0} {1} · birinci eser
 4ff78d5f9e  (ikinci eser)
 bbea1532fa Birinci eser

@@ -26,7 +26,7 @@ f92b36134b Reputação
 b4cce67026 Leitura {0}
 9576d12fba Chefe de naipe
 61d1fe17fe Capitão da banda
-1fc8c86a57 Regente estudantil
+1fc8c86a57 Regente aluno
 75c072ecc6  ({0} na reserva)
 0d144fb595  (peça livre)
 ae969e88bb  (classificado)
@@ -69,7 +69,7 @@ d90720a284 Abril de {0} · {1}
 1baf830972 {0} · mês {1}
 72c9a05a29 Inverno ({0}/{1})
 2ce6fe2fae Apresentação desta semana: {0}
-46007c69ab Faltam {1} semanas para {0}
+46007c69ab Semanas até {0}: {1}
 4bf292f072 Peça livre
 343b13c648 Peça obrigatória
 2c1a68c1c8 Banda modelo

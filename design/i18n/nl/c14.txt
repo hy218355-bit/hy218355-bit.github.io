@@ -1,5 +1,5 @@
 2cc6b94390 Speelde in een verzorgingshuis terwijl de bewoners meeklapten.
-5534f727f1 Na afloop werd {0} keer op keer bedankt en straalde van blijdschap.
+5534f727f1 Na afloop regende het bedankjes voor {0}. De blijdschap was duidelijk te zien.
 5249d127bc Gebeurtenis: {0}
 d23401a224  klonken perfect samen, zonder zweving.
 75504f9a0d Zwevingen horen is nog moeilijk.

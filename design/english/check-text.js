@@ -12,7 +12,7 @@ for(const file of ['i18n-en.js','i18n-names.js','i18n.js'])vm.runInContext(fs.re
 handlers.DOMContentLoaded();
 const t=s=>ctx.SuibuLanguage.text(s);
 ctx.SuibuLanguage.names(['佐藤 葵','佐藤 陽菜']);
-const cases=[['今週','This week'],['2027年6月','June 2027'],['5月2週','May · Week 2'],['自由曲：「天国と地獄」','Free piece: Can-Can'],['音楽室・39人','Music room · 39 players'],['4/4人','4/4 players'],['夢：支部大会に出たい','Dream: Reach regionals'],['5人','5 players'],['葵の今週の練習を見る','View Ava\'s practice this week'],['次の本番「定期演奏会」まで3週','3 weeks until Annual concert'],['録音を書き出しています… 43%','Exporting audio… 43%'],['3年・フルート 1st','Year 3 · Flute 1st'],['佐藤 陽菜','Emma Smith'],['佐藤 陽菜の今週の練習を見る',"View Emma Smith's practice this week"]];
+const cases=[['今週','This week'],['2027年6月','June 2027'],['5月2週','May · Week 2'],['自由曲：「天国と地獄」','Free piece: Can-Can'],['音楽室・39人','Music room · 39 players'],['4/4人','4/4 players'],['夢：支部大会に出たい','Dream: Reach regionals'],['5人','5 players'],['葵の今週の練習を見る','View Ava\'s practice this week'],['次の本番「定期演奏会」まで3週','Weeks until Annual concert: 3'],['録音を書き出しています… 43%','Exporting audio… 43%'],['3年・フルート 1st','Year 3 · Flute 1st'],['佐藤 陽菜','Emma Smith'],['佐藤 陽菜の今週の練習を見る',"View Emma Smith's practice this week"]];
 for(const [ja,en]of cases)assert.equal(t(ja),en,ja);
 const cv=new Canvas(),measured=cv.measureText('指揮',7);assert.equal(measured.text,'Conduct');assert.equal(measured.context,cv);assert.deepEqual(measured.args,[7]);
 ctx.SuibuLanguage.set('ja');for(const [ja]of cases)assert.equal(t(ja),ja);

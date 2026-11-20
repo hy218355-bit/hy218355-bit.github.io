@@ -25,8 +25,8 @@ f92b36134b Reputación
 6e87d5aa46 Experiencia en escenario
 b4cce67026 Lectura {0}
 9576d12fba Jefe de sección
-61d1fe17fe Capitán de la banda
-1fc8c86a57 Director estudiantil
+61d1fe17fe Capitán
+1fc8c86a57 Director alumno
 75c072ecc6  ({0} en reserva)
 0d144fb595  (obra libre)
 ae969e88bb  (clasificado)
@@ -69,7 +69,7 @@ d90720a284 Abril de {0} · {1}
 1baf830972 {0} · mes {1}
 72c9a05a29 Invierno ({0}/{1})
 2ce6fe2fae Actuación de esta semana: {0}
-46007c69ab Faltan {1} semanas para {0}
+46007c69ab Semanas para {0}: {1}
 4bf292f072 Obra libre
 343b13c648 Obra obligatoria
 2c1a68c1c8 Banda modelo

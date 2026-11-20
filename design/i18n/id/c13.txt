@@ -59,7 +59,7 @@ ad4f685a17 Lokakarya alat musik di SD
 9b5f0a6308 SD terdekat meminta bantuan untuk lokakarya alat musik. Dua anggota bisa pergi.
 f00715c687 Kelas dua dan tiga bisa belajar tentang permainannya sendiri dengan mengajar
 dd20e36193 Mengajari anak-anak bermain alat musik di lokakarya SD.
-18547aeac8 Anak yang diajari {0} melompat kegirangan setelah berhasil membunyikan nada pertamanya. “Mengajar itu sulit, tapi menyenangkan,” katanya kemudian.
+18547aeac8 Anak yang diajari {0} melompat kegirangan setelah berhasil membunyikan nada pertamanya. Dalam perjalanan pulang: “Mengajar itu sulit, tapi menyenangkan.”
 d78d7ba235 Jazz langsung
 2344ac3653 Tempat pertunjukan dekat stasiun mengadakan konser jazz untuk semua umur. Ajak sampai tiga anggota.
 f85dd5003c Pemain saksofon, trumpet, trombon, suara rendah, dan perkusi bisa merasakan groove langsung

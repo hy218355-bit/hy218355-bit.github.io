@@ -82,7 +82,7 @@ e6ed81a22f Con attenzione a {0},
 3f279d678c {0}, un ex membro, è passato dall'aula di musica: «Lasciatemi insegnare ai più giovani». {1}possono partecipare fino a quattro membri.
 c23e959794 Chi è nella stessa sezione dell'ex membro impara direttamente i segreti dello strumento
 b63a7375d9 Ha imparato da un ex membro tornato a insegnare.
-7e11a08168 {0} ha sentito da vicino il suono dell'ex membro. Qualcuno ha detto: «Un giorno voglio tornare anch'io a insegnare».
+7e11a08168 {0}: il suono dell'ex membro, ascoltato da vicino. Qualcuno ha detto: «Un giorno voglio tornare anch'io a insegnare».
 300ef73fd2 {0} {1} · primo brano
 4ff78d5f9e  (secondo brano)
 bbea1532fa Primo brano

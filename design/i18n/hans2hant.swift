@@ -19,7 +19,7 @@ let words: [(String, String)] = [
 ]
 for (a, b) in words { out = out.replacingOccurrences(of: a, with: b) }
 // 「〜周」は週の意味でだけ使っているので、数字や「第〜周」のあとの周を週にそろえる
-if let re = try? NSRegularExpression(pattern: "([0-9０-９一二三四五六七八九十幾每第這那上下本])周") {
+if let re = try? NSRegularExpression(pattern: "([0-9０-９一二三四五六七八九十幾每第這那上下本}])周") {
   out = re.stringByReplacingMatches(in: out, range: NSRange(out.startIndex..., in: out), withTemplate: "$1週")
 }
 // 「中」の意味の里は裡に（公里・千里・里程と、地名の一字の行はそのまま）

@@ -69,7 +69,7 @@ d90720a284 April {0} · {1}
 1baf830972 {0} · Monat {1}
 72c9a05a29 Winter ({0}/{1})
 2ce6fe2fae Auftritt diese Woche: {0}
-46007c69ab Noch {1} Wochen bis {0}
+46007c69ab Wochen bis {0}: {1}
 4bf292f072 Selbstwahlstück
 343b13c648 Pflichtstück
 2c1a68c1c8 Vorbild-Band

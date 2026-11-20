@@ -1,5 +1,5 @@
 2cc6b94390 Bermain di panti wreda sementara para penghuni bertepuk tangan mengikuti irama.
-5534f727f1 Setelah itu, orang-orang berkali-kali berterima kasih kepada {0}. Ia tampak sangat senang.
+5534f727f1 Setelah itu, ucapan terima kasih terus mengalir untuk {0}. Kegembiraannya terlihat jelas.
 5249d127bc Kejadian: {0}
 d23401a224  — nadanya pas sempurna, tanpa dengungan.
 75504f9a0d Mendengar dengungan masih sulit.

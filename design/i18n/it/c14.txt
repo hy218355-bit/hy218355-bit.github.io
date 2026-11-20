@@ -1,5 +1,5 @@
 2cc6b94390 Ha suonato in una casa di riposo mentre gli ospiti battevano le mani a tempo.
-5534f727f1 Dopo il concerto, tutti ringraziavano {0} più e più volte. Sembrava felicissimo.
+5534f727f1 Dopo il concerto, tanti «grazie» per {0}. Si vedeva la gioia.
 5249d127bc Evento: {0}
 d23401a224  si sono accordati perfettamente, senza battimenti.
 75504f9a0d Sentire i battimenti è ancora difficile.

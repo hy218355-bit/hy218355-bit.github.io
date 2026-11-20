@@ -69,7 +69,7 @@ d90720a284 Avril {0} · {1}
 1baf830972 {0} · mois {1}
 72c9a05a29 Hiver ({0}/{1})
 2ce6fe2fae Concert de la semaine : {0}
-46007c69ab Encore {1} semaines avant {0}
+46007c69ab Semaines avant {0} : {1}
 4bf292f072 Morceau libre
 343b13c648 Morceau imposé
 2c1a68c1c8 Orchestre modèle

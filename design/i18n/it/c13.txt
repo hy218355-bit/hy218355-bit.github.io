@@ -39,82 +39,82 @@ f2d70b11cf {0} e la sezione hanno tenuto un accordo, aggiustandolo poco a poco. 
 8ec8115e2b Hai vinto tre biglietti per un concerto di un'orchestra professionale alla lotteria dei negozi. Puoi portare fino a tre membri.
 9c902f6c2e Flauti, oboi, fagotti, clarinetti e corni possono ascoltare da vicino il proprio strumento
 783265aa66 È andato a un concerto d'orchestra e ha sentito come canta il suo strumento in mezzo agli archi.
-67dfe03f25 {0} ha parlato del concerto per tutto il viaggio di ritorno. Alla prova successiva il suo fraseggio era un po' cambiato.
+67dfe03f25 {0}: per tutto il viaggio di ritorno non si è parlato d'altro che del concerto. Dalla prova successiva il fraseggio è cambiato un po'.
 3a8574a57f Un concerto di quintetto di ottoni
 59ed9c6a12 Sono arrivati due inviti per un concerto di un quintetto di ottoni professionale. Puoi portare fino a due membri.
 d580f0ca46 Trombe, corni, tromboni e voci gravi possono ascoltare da vicino un suono modello
 ff9970675d Ha ascoltato un quintetto di ottoni professionale e ha desiderato fare un suono così.
-39a2d0bf70 Dal giorno dopo, {0} ha dedicato più tempo alle note lunghe.
+39a2d0bf70 {0}: dal giorno dopo, più tempo per le note lunghe.
 43f109e29f Una breve lezione con un professionista
 280988e363 Un negozio di strumenti offre una breve lezione con un professionista. Può partecipare un solo membro.
 6e177f5edf Chi ha più margine di crescita ne trarrà di più
 61b12a1d27 Ha fatto lezione con un professionista, che ha seguito con cura i suoi punti deboli.
-40296f010a {0} ha riempito la parte di appunti su ciò che aveva imparato.
+40296f010a {0}: la parte si è riempita di appunti su ciò che è stato imparato.
 73237ef9dd Giornata di regolazione degli strumenti
 0c58609ebf Un negozio di strumenti organizza una giornata di regolazione. Fino a tre membri possono far controllare lo strumento.
 0178d45482 Chi fa ancora fatica a far suonare lo strumento potrebbe trovarlo molto più facile
 ed141996bf Ha fatto regolare lo strumento e il fiato ora entra con facilità.
-17323c63b5 «Non sapevo che potesse suonare così facilmente», ha detto {0} sorpreso.
+17323c63b5 «Non sapevo che potesse suonare così facilmente». Grande sorpresa per {0}.
 ad4f685a17 Laboratorio di strumenti alla scuola elementare
 9b5f0a6308 Una scuola elementare vicina ha chiesto aiuto per un laboratorio di strumenti. Possono andare due membri.
 f00715c687 Gli studenti di secondo e terzo anno possono capire meglio il proprio modo di suonare insegnando
 dd20e36193 Ha insegnato a suonare ai bambini in un laboratorio alla scuola elementare.
-18547aeac8 Un bambino seguito da {0} è saltato di gioia dopo il primo suono. «Insegnare è difficile, ma divertente», ha detto poi.
+18547aeac8 {0}: un bambino del laboratorio ha emesso il primo suono e ha saltato di gioia. Al ritorno: «Insegnare è difficile, ma divertente».
 d78d7ba235 Jazz dal vivo
 2344ac3653 Un locale vicino alla stazione ospita un concerto jazz aperto a tutte le età. Puoi portare fino a tre membri.
 f85dd5003c Sassofoni, trombe, tromboni, voci gravi e percussioni possono sentire il groove dal vivo
 99f1f4a0d7 Ha ascoltato jazz dal vivo e ha sentito il ritmo in tutto il corpo.
-e2fa6443e7 {0} ha continuato a battere il ritmo con le mani per tutta la strada di casa.
+e2fa6443e7 {0}: per tutta la strada di casa, il ritmo battuto con le mani.
 e1badfc4df Prova con il coro
 a7d73eb639 Il coro ha invitato i membri a cantare insieme. Possono partecipare fino a quattro.
 5e2251285a Chi ha un'intonazione più debole può sentire le note con la propria voce
 e8c0991362 Ha cantato con il coro e ha trovato l'intonazione con la propria voce.
-2ab85b8244 {0} comincia a sentire la propria nota dentro l'accordo.
+2ab85b8244 {0}: la propria nota comincia a sentirsi dentro l'accordo.
 48a49254a0 Un'intervista alla radio
 0531c86da6 La radio locale vuole intervistare due membri per un servizio sulla banda.
 4d89668ade Un'esperienza utile per chi si sente a disagio davanti agli altri
 3d8e9f5aa4 Ha presentato la banda alla radio. Era nervoso, ma è riuscito a parlare chiaramente.
-480df1235f Il giorno della trasmissione, tutti si sono radunati intorno alla radio dell'aula di musica. Quando si è sentita la voce di {0}, è scoppiato un applauso.
+480df1235f Il giorno della trasmissione, tutti si sono radunati intorno alla radio dell'aula di musica. Quando si sono sentite le voci ({0}), è scoppiato un applauso.
 433307039c Open day al conservatorio
 2957d4fae2 Un conservatorio organizza un open day. Puoi portare due membri a visitarlo.
 20d8b0f364 Una giornata importante soprattutto per chi al terzo anno pensa al futuro
 5b0e183d11 Ha visitato un conservatorio e ha visto persone che si esercitano per ore ogni giorno.
-e29ff72e02 Appena tornato, {0} si è chiuso nell'aula di musica. «Loro suonano per ore ogni singolo giorno.»
+e29ff72e02 {0}: al ritorno, subito in aula di musica. «Quelli suonano per ore ogni singolo giorno».
 3a81c5695a Il concerto di un ex membro
 68ab31a75f Un ex membro ha invitato la banda al concerto della banda della sua università. Possono andare fino a tre membri.
 656a53207c Il suono dei più grandi è un buon modello per il primo anno
 9ddbf07a36 Ha ascoltato un ex membro suonare al concerto della sua università.
-6739aa5927 {0} sembrava felice quando l'ex membro gli ha detto: «Ti stai impegnando tanto.»
+6739aa5927 {0}: l'ex membro ha detto «Ti stai impegnando tanto», e si vedeva la gioia.
 57c9bc5403 Laboratorio di percussioni
 5b5ebaab35 Il Teatro civico ospita un laboratorio di percussioni. Possono partecipare due membri.
 10227452cd Può cambiare il senso del ritmo sia ai percussionisti sia agli altri
 ce6f209d83 Ha partecipato a un laboratorio di percussioni, esercitandosi a sentire il flusso tra i battiti e non solo i punti.
-bcbdce14a2 {0} batteva le mani con il metronomo, cercando di sentire il movimento dentro ogni battito.
+bcbdce14a2 {0}: battiti di mani con il metronomo per sentire nel corpo il movimento dentro ogni battito.
 8a4233fa46 Visita alla sala del concorso
 a6d0fdcc3b La sala del concorso offre una visita dietro le quinte. Possono partecipare fino a tre membri.
 724e606cda Vedere il palco in anticipo può aiutare chi si agita a sentirsi più calmo
 a15dcdb87a Ha visitato la sala del concorso, è salito sul palco e ha guardato la platea.
-f580d3d026 «Saremo su quel palco», ha detto {0}, con un'espressione un po' diversa.
+f580d3d026 «Saremo su quel palco». L'espressione di {0} è un po' cambiata.
 6d7422d081 Masterclass al conservatorio
 f4c6b6f151 Un conservatorio vicino offre una lezione aperta per studenti delle superiori. Possono partecipare due membri.
 bb344ebcef Chi è già bravo può imparare dettagli più fini
 71c6a6419e Ha seguito una masterclass al conservatorio e ha imparato a dare forma alle frasi.
-9dcd68965b {0} ha provato ciò che aveva imparato già alla prova successiva.
+9dcd68965b {0}: quanto imparato è stato provato già alla prova successiva.
 550be75ace Il concerto annuale di un'altra scuola
 c1ee1bcb3f Un liceo vicino ha invitato la banda al suo concerto annuale. Puoi portare fino a quattro membri.
 644daf96d9 Ascoltare un'altra scuola può ispirare chi è al primo anno
 fa697de5ab Ha assistito al concerto annuale di un'altra scuola.
-805d05a11d «Le loro voci gravi erano incredibili», ha detto {0} con gli occhi che brillavano.
+805d05a11d «Le loro voci gravi erano incredibili», con gli occhi che brillavano ({0}).
 51ad6fbf41 Prova di sezione congiunta
 7527005f85 Un liceo vicino ha invitato i membri a una prova di sezione congiunta. Possono andare fino a tre.
 2dfff1907f Le sezioni piccole possono esercitarsi con più musicisti dello stesso strumento
 fef3b46798 Ha partecipato a una prova di sezione congiunta e ha fatto amicizia con chi suona lo stesso strumento.
-bcc08cb8f9 {0} è tornato dopo aver scambiato i contatti con gli studenti dell'altra scuola.
+bcc08cb8f9 {0}: ritorno dopo aver scambiato i contatti con gli studenti dell'altra scuola.
 72a99e998f Prove alla fiera degli strumenti
 c1e1974e4f Una fiera degli strumenti vicino alla stazione permette agli studenti delle superiori di provare gli strumenti. Possono andare due membri.
 bd00b261b0 Chi suona dalle medie sa apprezzare le differenze tra strumenti
 d5409aa19e Ha provato diversi strumenti a una fiera.
-a3bbf61592 «Strumenti diversi possono suonare così diversi», ha detto {0}.
+a3bbf61592 «Strumenti diversi possono suonare così diversi» ({0}).
 2bdb97d3d6 Un concerto in una casa di riposo
 d00c2ee33c Una casa di riposo vicina ha chiesto un concerto. Possono andare cinque membri.
 18c637f76a Un pubblico caloroso è una buona esperienza per chi si agita
