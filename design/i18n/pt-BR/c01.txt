@@ -1,0 +1,135 @@
+5ca2bd4e86 Instrumento
+3da5c18551 Fechar
+e7bc156e41 Professora assistente · Prof.ª Asano
+18ca8614b7 Cancelar
+5d6cb4b45e Reger
+87be3f5af3 {0} músicos
+5ede695b38 Apresentação
+1f38d70b81 Ver resultados
+a1d250056a Cancelar carregamento
+75650573b3 Parar
+c4301894a2 Timbre
+c9de0c1088 Afinação
+3829134f74 Ritmo
+e4ce76759d Expr.
+c9877b07ba Leitura
+c0368d15d2 Automático
+988e0cca76 Ouro
+2e0ae5df4a Prata
+0b1bb0462b Bronze
+1a2e920ba7 Nenhum
+45555a5a22 Motivação
+afe71122b1 Entrosamento
+f92b36134b Reputação
+5f5ffadb73 Fôlego
+6e87d5aa46 Experiência de palco
+b4cce67026 Leitura {0}
+9576d12fba Chefe de naipe
+61d1fe17fe Capitão da banda
+1fc8c86a57 Regente estudantil
+75c072ecc6  ({0} na reserva)
+0d144fb595  (peça livre)
+ae969e88bb  (classificado)
+ee3010168a Concurso de conjuntos
+282aa28fdb Formatura
+eba5f77530 {0} é o novo capitão da banda.
+60f196e4bf A banda não participou do concurso de conjuntos este ano.
+c47e4f97ac Reserva
+dddf792496 Antes de escolher a peça
+5a8ab2df1a Mês {0}
+a813f7f50b Som atual ({0} · {1})
+930bb763c2 Não foi possível carregar os sons dos instrumentos. Usando som sintetizado.
+52eb7c0494 Recarregar instrumentos
+b0f4a3a7e7 Tentar de novo
+55e6c4ac25 Carregando instrumentos {0}%
+e82372fa94 Carregando a gravação… Ela toca assim que estiver pronta.
+b6085aa0ce Tocando
+74e85ece37 Exibindo: {0}
+12aefc01c6 Só {0}
+7267ab5119 Carregando
+00b2f5233c Carregando sons dos instrumentos
+ddc47822a5 , carregando gravação
+8cde846017 {0}{1}{2}. Abrir ensaio
+94c65cf6c7 Este navegador não consegue tocar som.
+778fc8f994 Peça inteira
+e667d15418 Trecho gravado
+84ff37517f Fraseado
+2190a28799 {0} · Leitura {1}
+1a127c395d Banda do Colégio Minato · {0}
+7800f7c4e4 Est.
+ecf21c2a52 Regional
+5625e7e3b3 Nacional
+a17a5d0d53 Mês {0}: {1}
+d5ca75a91f Inverno
+4591f8d3c5 Distribuir instrumentos
+8b455aab28 Escolher a peça
+d90720a284 Abril de {0} · {1}
+8f7f4e593d 16 semanas até o estadual
+8789d20082 Todas as apresentações de {0} terminaram
+1baf830972 {0} · mês {1}
+72c9a05a29 Inverno ({0}/{1})
+2ce6fe2fae Apresentação desta semana: {0}
+46007c69ab Faltam {1} semanas para {0}
+4bf292f072 Peça livre
+343b13c648 Peça obrigatória
+2c1a68c1c8 Banda modelo
+ea29860810 Prévia do conjunto
+e468ba1b29 Gravação
+e39f8f7ec3 Banda atual
+6cb1921fcf Peça para ouvir
+f4176ea051 Peça do concerto anual
+caeac8b0e5 Peça
+0dd1e72b54 {0} | Habilidades: {1}
+1b313190d7  (Leitura {0})
+4220cd2fb7 Todos
+526d9cd8e8 Ainda não há gravações
+eb2a486a04 {0} gravações
+bc5829dfb4 Ainda não
+58194b07c0 Só {1}
+2423b07bb6 Músicos na melodia
+0209e2cf47 Naipe de {1}
+69e547e90f Ano letivo {0}
+4912771a42 músicos
+b0c5e84048 Salvar {11}
+fadf24dbc5 Salvar
+67f8fb91b6 Ouvir
+036f98b36b {1} {0}
+a032e8fdda Salvando
+e6724c7a35 Níveis
+b8362af760 As habilidades têm oito níveis: G, F, E, D, C, B, A e S. Quanto mais à direita, melhor. Quem acabou de entrar costuma começar em G ou F. No terceiro ano, a maioria chega a B e os melhores a S. O nível brilha na semana em que sobe.
+f890eb02e7 Se o músico afina bem. Afinação ruim deixa os acordes turvos e gera batimentos. Melhora com treino de afinação.
+5460470c12 Se toca no tempo certo. Faz as entradas e o andamento ficarem juntos. Melhora com treino de metrônomo.
+099673f94b Apoio do sopro e som limpo. Se estiver baixo, as notas falham. Melhora com notas longas.
+a9d86f2c2c Dinâmica e fraseado musical. Melhora com treino de frases, depois de ter base em afinação, ritmo e timbre.
+a7ceba76f1 O quanto a banda toca junta. Alinha as entradas dos naipes e ajuda a seguir a regência. Só melhora com ensaios de conjunto.
+329d7ecc0a O quanto cada músico domina a sua parte desta peça (média). Se estiver baixo, há notas erradas e o andamento oscila. O treino individual chega a 70%; depois disso, só ensaios de conjunto.
+fe23ba2818 Leitura da peça obrigatória
+6d16d885df O quanto dominam a peça obrigatória (média). O tempo de treino é dividido entre a peça livre e a obrigatória.
+d71fbb6e51 O treino gasta e o descanso recupera. Abaixo de 30, o músico aproveita só metade do treino.
+b73259e8e3 Quanto mais alta, mais o treino rende. Sobe com descanso, ensaios de conjunto e apresentações bem-sucedidas.
+7b8cade33b Experiência tocando em auditório. Diminui o nervosismo em lugares grandes. Sobe com ensaios no local e cai um pouco a cada semana.
+b1d5e6b79b Sobe com concertos e concursos. Quanto mais alta, mais alunos querem entrar.
+eec3ab2701 Sua experiência
+f68354427b Sua experiência como professor responsável. Cresce com treinos, apresentações e eventos. Níveis mais altos melhoram o treino e acalmam um pouco o nervosismo.
+fe1cc826c2 Habilidade média dos músicos
+7594608854 Média de afinação, ritmo, timbre e expressão dos músicos com lugar. A linha pontilhada mostra a mesma época do ano passado. Na primavera, a chegada dos novatos pode baixar a média.
+398df42007 Leitura da peça livre
+f161ba8bd1 Instrumentos em destaque
+dd0a628e2c Escolha até {0} instrumentos para destacar. Os novatos tendem a pedir esses instrumentos. Contorno pontilhado indica que a banda ainda não tem ninguém nesse instrumento.
+d5bff00e40 Nota de {0} desta execução. Ouvindo: {1}.
+5426931568 Equilíbrio desta execução: se a melodia se destaca do acompanhamento e se os naipes estão equilibrados.
+8dfbb65c6c {3} · Benefício do treino +{4}%
+8b03069e1a Mês {1}
+98be53fca6 Há um ano: {0}
+1fd586b4aa Ano passado
+fe9ea3f070 Este ano
+2eafedbda2 Estadual
+eb3479b81f Evolução da habilidade média este ano e no ano passado
+243506b056 {0} músicos{1} / {2} lugares
+dd228c678b Acima de {0}, mais alunos querem entrar
+d3ba293192 Conhecida em todo o estado
+79b980ce73 Notas falhadas: {0}
+46727d5598 As partes ainda não estão dominadas: {0} notas erradas.
+7eb9a06f4b Nenhum grande problema. Agora é lapidar os detalhes.
+dfa43c4caf Rever o treino
+bf1d4b26d8 Mostra até três músicos atuais com o nível mais baixo nesta área. Fôlego e leitura também influenciam. Toque num rosto para abrir o treino da semana. O treino de peças mantém a divisão atual. Nada muda até você escolher.

@@ -1,20 +1,82 @@
 'use strict';
-/* 表示だけを切り替える。ゲームのデータ・セーブ・操作用の属性は翻訳しない。 */
+/* 表示だけを切り替える。ゲームのデータ・セーブ・操作用の属性は翻訳しない。
+   日本語の原文をかぎに、英語（TSUKURIKATA_EN）とほかの言語（TSUKURIKATA_I18N）の辞書で置き換える。
+   ほかの言語は選んだ言語の辞書だけを読み、その言語に訳のない文は英語で出す。 */
 (function(){
- const KEY='suibu-language-v1', japanese=/[ぁ-んァ-ヶ一-龯]/;
- let language='ja';try{language=localStorage.getItem(KEY)||(/^ja\b/i.test(navigator.language)?'ja':'en');}catch(e){}
- if(!['ja','en'].includes(language))language='ja';
+ const KEY='suibu-language-v1', SAVE='suibu-nisshi-v2', japanese=/[ぁ-んァ-ヶ一-龯]/;
+ // 言語の名前は、その言語で書く（最初の言語選びと設定に出す）
+ const NAMES={ja:'日本語',en:'English',ko:'한국어','zh-Hans':'简体中文','zh-Hant':'繁體中文',es:'Español',fr:'Français',de:'Deutsch','pt-BR':'Português',
+  it:'Italiano',nl:'Nederlands',ru:'Русский',tr:'Türkçe',id:'Bahasa Indonesia',vi:'Tiếng Việt',th:'ไทย'};
+ const LANGS=['ja','en',...(window.SUIBU_LANGS||[])].filter((l,i,a)=>NAMES[l]&&a.indexOf(l)===i);
+ const DICT=window.TSUKURIKATA_I18N=window.TSUKURIKATA_I18N||{};
+ // 端末の言語から選ぶ。用意のない言語は英語
+ function fromDevice(){
+  for(const raw of [...(navigator.languages||[]),navigator.language||'']){
+   const tag=String(raw).toLowerCase();if(!tag)continue;
+   if(tag.startsWith('ja'))return 'ja';
+   if(tag.startsWith('zh')){const l=/hant|-tw|-hk|-mo/.test(tag)?'zh-Hant':'zh-Hans';if(LANGS.includes(l))return l;continue;}
+   if(tag.startsWith('pt')&&LANGS.includes('pt-BR'))return 'pt-BR';
+   const hit=LANGS.find(l=>l.toLowerCase()===tag.split('-')[0]);if(hit)return hit;
+  }
+  return 'en';
+ }
+ let saved=null;try{saved=localStorage.getItem(KEY);}catch(e){}
+ let language=LANGS.includes(saved)?saved:fromDevice();
+ const needs=l=>l!=='ja'&&l!=='en'&&!DICT[l];
+ const src=l=>'js/i18n/'+l+'.js?v='+(window.SUIBU_LANGS_VERSION||'1');
+ // 起動のときは、ほかのスクリプトより先に選んだ言語の辞書を読む
+ if(needs(language)&&document.readyState==='loading')document.write('<script src="'+src(language)+'"><\/script>');
+ function load(l){
+  return new Promise(done=>{
+   if(!needs(l))return done();
+   const s=document.createElement('script');s.src=src(l);s.onload=s.onerror=()=>done();document.head.appendChild(s);
+  });
+ }
  const exact=new Map(),patterns=[],sentences=[],cache=new Map(),rawText=new WeakMap(),rawAttrs=new WeakMap();
  let memberNames=new Set(),customNames=new Set();
- const cast=window.SUIBU_EN_NAMES||{family:{},given:{}};
- const fullNamePattern=new RegExp('('+Object.keys(cast.family).sort((a,b)=>b.length-a.length).join('|')+')[ 　]+('+Object.keys(cast.given).sort((a,b)=>b.length-a.length).join('|')+')','gu');
+ // 名前：英語とヨーロッパなどの言語は英語圏の名前、韓国語は読みのハングル、中国語は元の漢字のまま
+ const castOf=l=>l==='ja'||l.startsWith('zh')?null:l==='ko'?window.SUIBU_KO_NAMES:window.SUIBU_EN_NAMES;
+ let cast=null,fullNamePattern=null;
+ function useCast(){
+  cast=castOf(language)||null;
+  fullNamePattern=cast?new RegExp('('+Object.keys(cast.family).sort((a,b)=>b.length-a.length).join('|')+')[ 　]+('+Object.keys(cast.given).sort((a,b)=>b.length-a.length).join('|')+')','gu'):null;
+ }
+ const castFull=(family,given)=>cast.order==='family'?cast.family[family]+' '+cast.given[given]:cast.given[given]+' '+cast.family[family];
  function englishName(value,short=false){
   const text=String(value??''),trim=text.trim();
-  if(customNames.has(trim))return text;
+  if(!cast||customNames.has(trim))return text;
   const parts=trim.split(/[ 　]+/),family=cast.family[parts[0]],given=cast.given[parts[1]];
-  if(parts.length===2&&family&&given)return short?given:given+' '+family;
+  if(parts.length===2&&family&&given)return short?given:castFull(parts[0],parts[1]);
   return cast.given[trim]||cast.family[trim]||text;
  }
+ // 言語ごとの日付・人数・学校名・短い見出し
+ const MONTHS={en:['January','February','March','April','May','June','July','August','September','October','November','December'],
+  es:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],
+  fr:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],
+  de:['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'],
+  'pt-BR':['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro']};
+ const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+ const FMT={
+  en:{date:(y,m,w)=>MONTHS.en[m-1]+(y?' '+y:'')+(w?' · Week '+w:''),joined:(y,m)=>'Since joining in '+MONTHS.en[m-1]+' '+y,people:n=>n+' players',school:r=>r+' High School'},
+  ko:{date:(y,m,w)=>(y?y+'년 ':'')+m+'월'+(w?' '+w+'주차':''),joined:(y,m)=>y+'년 '+m+'월 입부부터',people:n=>n+'명'},
+  'zh-Hans':{date:(y,m,w)=>(y?y+'年':'')+m+'月'+(w?'第'+w+'周':''),joined:(y,m)=>y+'年'+m+'月入社以来',people:n=>n+'人'},
+  'zh-Hant':{date:(y,m,w)=>(y?y+'年':'')+m+'月'+(w?'第'+w+'週':''),joined:(y,m)=>y+'年'+m+'月入社以來',people:n=>n+'人'},
+  es:{date:(y,m,w)=>cap(MONTHS.es[m-1])+(y?' de '+y:'')+(w?' · semana '+w:''),joined:(y,m)=>'Desde su ingreso en '+MONTHS.es[m-1]+' de '+y,people:n=>n+(n==='1'?' músico':' músicos'),school:r=>'Instituto '+r},
+  fr:{date:(y,m,w)=>cap(MONTHS.fr[m-1])+(y?' '+y:'')+(w?' · semaine '+w:''),joined:(y,m)=>'Depuis son arrivée en '+MONTHS.fr[m-1]+' '+y,people:n=>n+(n==='1'?' musicien':' musiciens'),school:r=>'Lycée '+r},
+  de:{date:(y,m,w)=>MONTHS.de[m-1]+(y?' '+y:'')+(w?' · Woche '+w:''),joined:(y,m)=>'Seit dem Eintritt im '+MONTHS.de[m-1]+' '+y,people:n=>n+' Spieler',school:r=>r+'-Oberschule'},
+  'pt-BR':{date:(y,m,w)=>cap(MONTHS['pt-BR'][m-1])+(y?' de '+y:'')+(w?' · semana '+w:''),joined:(y,m)=>'Desde a entrada em '+MONTHS['pt-BR'][m-1]+' de '+y,people:n=>n+(n==='1'?' músico':' músicos'),school:r=>'Colégio '+r},
+ };
+ const fmt=()=>FMT[language]||FMT.en;
+ const CONTEST_SHORT={en:{'県':'P','支部':'R','全国':'N'},ko:{'県':'현','支部':'지','全国':'전'},'zh-Hans':{'県':'县','支部':'支','全国':'全'},'zh-Hant':{'県':'縣','支部':'支','全国':'全'},
+  es:{'県':'P','支部':'R','全国':'N'},fr:{'県':'D','支部':'R','全国':'N'},de:{'県':'L','支部':'R','全国':'B'},'pt-BR':{'県':'E','支部':'R','全国':'N'}};
+ const HEAD_SHORT={en:{'体力':'Sta.','リズム':'Rhy.','譜読み':'Read.'},ko:{'体力':'체력','リズム':'리듬','譜読み':'악보'},'zh-Hans':{'体力':'体力','リズム':'节奏','譜読み':'读谱'},'zh-Hant':{'体力':'體力','リズム':'節奏','譜読み':'讀譜'},
+  es:{'体力':'Res.','リズム':'Rit.','譜読み':'Lect.'},fr:{'体力':'Énd.','リズム':'Ryt.','譜読み':'Lect.'},de:{'体力':'Kond.','リズム':'Rhy.','譜読み':'Lesen'},'pt-BR':{'体力':'Fôl.','リズム':'Rit.','譜読み':'Leit.'}};
+ // 学校名のかけら（ライバル校）。英語などはローマ字、韓国語はハングル、中国語は元の字で「高中」
+ const SCHOOL_HEAD={'桜':['Sakura','사쿠라'],'青':['Ao','아오'],'緑':['Midori','미도리'],'白':['Shira','시라'],'若':['Waka','와카'],'朝':['Asa','아사'],'夕':['Yu','유'],'星':['Hoshi','호시'],'月':['Tsuki','쓰키'],
+  '汐':['Shio','시오'],'潮':['Shio','시오'],'風':['Kaze','가제'],'松':['Matsu','마쓰'],'柳':['Yanagi','야나기'],'梅':['Ume','우메'],'藤':['Fuji','후지'],'楓':['Kaede','가에데'],'椿':['Tsubaki','쓰바키'],
+  '葵':['Aoi','아오이'],'鈴':['Suzu','스즈'],'霞':['Kasumi','가스미'],'萩':['Hagi','하기']};
+ const SCHOOL_TAIL={'ヶ丘':['gaoka','가오카'],'台':['dai','다이'],'浜':['hama','하마'],'野':['no','노'],'が原':['gahara','가하라'],'坂':['saka','사카'],'川':['kawa','카와'],'崎':['saki','사키'],
+  '見':['mi','미'],'里':['sato','사토'],'森':['mori','모리'],'沢':['sawa','사와']};
  function registerNames(values){
   memberNames=new Set();customNames=new Set();
   for(const value of values){
@@ -67,7 +129,7 @@
   const text=String(value??'');if(language==='ja'||!japanese.test(text))return text;
   if(memberNames.has(text.trim()))return englishName(text);
   // 文中の名前を先に置き換え、姓と名の空白を文章の区切りとして分解しない。
-  const named=text.replace(fullNamePattern,(whole,family,given)=>customNames.has(whole)?whole:cast.given[given]+' '+cast.family[family]);
+  const named=fullNamePattern?text.replace(fullNamePattern,(whole,family,given)=>customNames.has(whole)?whole:castFull(family,given)):text;
   if(named!==text)return translate(named,depth);
   if(cache.has(depth+':'+text))return cache.get(depth+':'+text);
   const trim=text.trim();let result=exact.get(trim);
@@ -76,18 +138,20 @@
   if(result===undefined&&trim.startsWith('→')&&depth<20)result='→ '+translate(trim.slice(1).trim(),depth+1);
   if(result===undefined&&/[。.]+$/.test(trim)&&exact.has(trim.replace(/[。.]+$/,'')))result=exact.get(trim.replace(/[。.]+$/,''))+'.';
   if(result===undefined&&/(?:高等学校|高校)$/.test(trim)){
-   const a={'桜':'Sakura','青':'Ao','緑':'Midori','白':'Shira','若':'Waka','朝':'Asa','夕':'Yu','星':'Hoshi','月':'Tsuki','汐':'Shio','潮':'Shio','風':'Kaze','松':'Matsu','柳':'Yanagi','梅':'Ume','藤':'Fuji','楓':'Kaede','椿':'Tsubaki','葵':'Aoi','鈴':'Suzu','霞':'Kasumi','萩':'Hagi'};
-   const b={'ヶ丘':'gaoka','台':'dai','浜':'hama','野':'no','が原':'gahara','坂':'saka','川':'kawa','崎':'saki','見':'mi','里':'sato','森':'mori','沢':'sawa'};
    const name=trim.replace(/^(県立|市立|私立)/,'').replace(/高等学校$|高校$/,'');
-   for(const [first,reading]of Object.entries(a))if(name.startsWith(first)&&b[name.slice(first.length)])result=reading+b[name.slice(first.length)]+' High School';
+   if(language.startsWith('zh'))result=trim.replace(/高等学校$|高校$/,'高中');
+   else for(const [first,reading]of Object.entries(SCHOOL_HEAD)){
+    const tail=SCHOOL_TAIL[name.slice(first.length)];
+    if(!name.startsWith(first)||!tail)continue;
+    result=language==='ko'?reading[1]+tail[1]+' 고등학교':(fmt().school||FMT.en.school)(reading[0]+tail[0]);
+   }
   }
-  const months=['January','February','March','April','May','June','July','August','September','October','November','December'];
   const date=/^(?:(\d{4})年)?(1[0-2]|[1-9])月(?:\s*第?(\d+)週)?$/.exec(trim);
   const joined=/^(\d{4})年(1[0-2]|[1-9])月の入部から$/.exec(trim);
-  if(joined)result='Since joining in '+months[Number(joined[2])-1]+' '+joined[1];
+  if(joined)result=fmt().joined(joined[1],Number(joined[2]));
   const ranks=/^([GFSABCDE])から([GFSABCDE])$/.exec(trim);
   if(ranks)result=ranks[1]+' → '+ranks[2];
-  if(date)result=months[Number(date[2])-1]+(date[1]?' '+date[1]:'')+(date[3]?' · Week '+date[3]:'');
+  if(date)result=fmt().date(date[1],Number(date[2]),date[3]);
   if(result===undefined&&depth<20){
    for(const p of patterns){const m=p.re.exec(trim);if(m&&m.slice(1).every(balanced)&&p.nameSlots.every(i=>!/[。]/.test(m[i]))){result=p.target.replace(/\{\d+\}(?:\{\d+\})*/g,group=>translate([...group.matchAll(/\{(\d+)\}/g)].map(([,id])=>m[p.ids.indexOf(Number(id))+1]||'').join(''),depth+1));break;}}
   }
@@ -117,11 +181,11 @@
     const stat=/^(.+?)([+−-][0-9.]+)$/.exec(trim);
     if(stat&&exact.has(stat[1]))result=exact.get(stat[1])+stat[2];
     const count=/^([0-9]+(?:[／/][0-9]+)?)人$/.exec(trim);
-    if(count)result=count[1].replace('／','/')+' players';
+    if(count)result=fmt().people(count[1].replace('／','/'));
    }
   }
   if(result===undefined)return text;
-  result=result.replace(/\b1 (players|weeks|recordings|seats|characters)\b/g,(_,word)=>'1 '+word.slice(0,-1));
+  if(language==='en')result=result.replace(/\b1 (players|weeks|recordings|seats|characters)\b/g,(_,word)=>'1 '+word.slice(0,-1));
   result=text.slice(0,text.indexOf(trim))+result+text.slice(text.indexOf(trim)+trim.length);
   if(cache.size>2000)cache.clear();cache.set(depth+':'+text,result);return result;
  }
@@ -132,9 +196,9 @@
  function textNode(node){
   const parent=node.parentElement;if(!parent||parent.closest('script,style,pre,textarea,input,[data-no-i18n]'))return;
   const current=node.nodeValue,source=original(node,current,rawText);
-  const short=language==='en'&&parent.matches?.('.cal .contest')?{'県':'P','支部':'R','全国':'N'}[source.trim()]:undefined;
-  const heading=language==='en'&&parent.closest('.rkhead')?{'体力':'Sta.','リズム':'Rhy.','譜読み':'Read.'}[source.trim()]:undefined;
-  const person=language==='en'&&parent.matches?.('.pm .who b')?englishName(source,true):undefined;
+  const short=language!=='ja'&&parent.matches?.('.cal .contest')?(CONTEST_SHORT[language]||CONTEST_SHORT.en)[source.trim()]:undefined;
+  const heading=language!=='ja'&&parent.closest('.rkhead')?(HEAD_SHORT[language]||HEAD_SHORT.en)[source.trim()]:undefined;
+  const person=cast&&parent.matches?.('.pm .who b')?englishName(source,true):undefined;
   const next=person??short??heading??translate(source);
   if(current!==next)node.nodeValue=next;
   rawText.set(node,{source,last:next});
@@ -163,29 +227,66 @@
  }
  function observe(){observer?.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:attrs});}
  function controls(){
+  const pref=document.getElementById?.('prefLanguage');
+  if(pref&&pref.dataset.langs!==LANGS.join()){pref.dataset.langs=LANGS.join();pref.innerHTML=LANGS.map(l=>'<button type="button" data-language="'+l+'" lang="'+l+'">'+NAMES[l]+'</button>').join('');}
   for(const button of document.querySelectorAll('[data-language]'))button.setAttribute('aria-pressed',String(button.dataset.language===language));
  }
- function setLanguage(next){
-  if(!['ja','en'].includes(next))return;
-  language=next;cache.clear();try{localStorage.setItem(KEY,next);}catch(e){}
-  document.documentElement.lang=next;document.title=translate('吹奏楽部のつくりかた');observer?.disconnect();apply();controls();observe();
-  document.dispatchEvent(new CustomEvent('languagechange',{detail:{language:next}}));
- }
- function boot(){
-  for(const [source,target]of Object.entries(window.TSUKURIKATA_EN||{})){
+ // 辞書を作り直す。英語のあとに選んだ言語を重ね、訳のない文は英語のまま残す
+ function rebuild(){
+  exact.clear();patterns.length=0;sentences.length=0;cache.clear();useCast();
+  if(language==='ja')return;
+  const merged=Object.assign({},window.TSUKURIKATA_EN||{},language==='en'?{}:DICT[language]||{});
+  for(const [source,target]of Object.entries(merged)){
    if(window.SUIBU_SCHOOL_FRAGMENTS?.includes(source))continue;
    add(source,target);
   }
-  patterns.sort((a,b)=>b.weight-a.weight);document.documentElement.lang=language;document.title=translate('吹奏楽部のつくりかた');
+  patterns.sort((a,b)=>b.weight-a.weight);
   sentences.push(...[...exact].filter(([s])=>s.length>=5&&s.endsWith('。')).sort((a,b)=>b[0].length-a[0].length));
+ }
+ function switchTo(next){
+  language=next;try{localStorage.setItem(KEY,next);}catch(e){}
+  rebuild();observer?.disconnect();
+  // 原文へ戻してから訳し直す（前の言語の訳を、次の言語の原文として扱わない）
+  document.documentElement.lang=next;document.title=translate('吹奏楽部のつくりかた');apply();controls();observe();
+  document.dispatchEvent(new CustomEvent('languagechange',{detail:{language:next}}));
+ }
+ // 辞書を読んである言語は、その場で切り替える。まだの言語は読み終えてから
+ function setLanguage(next){
+  if(!LANGS.includes(next))return Promise.resolve();
+  if(!needs(next)){switchTo(next);return Promise.resolve();}
+  return load(next).then(()=>switchTo(next));
+ }
+ // はじめて起動したときだけ、言語を選んでもらう（すでに遊んでいるセーブがあれば出さない）
+ function picker(){
+  let fresh=false;try{fresh=localStorage.getItem(KEY)===null&&localStorage.getItem(SAVE)===null;}catch(e){}
+  if(!fresh||LANGS.length<3)return;
+  const box=document.createElement('div');
+  box.className='lang-picker';box.id='langPicker';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-labelledby','langPickerTitle');box.dataset.noI18n='';
+  box.innerHTML='<div class="lang-picker-card"><img src="icon-180.png" width="72" height="72" alt=""><h2 id="langPickerTitle">Language · 言語</h2><div class="lang-picker-grid">'
+   +LANGS.map(l=>'<button type="button" data-pick-language="'+l+'" lang="'+l+'"'+(l===language?' data-suggest':'')+'>'+NAMES[l]+'</button>').join('')+'</div></div>';
+  const others=[...document.body.children].filter(el=>el!==box&&!el.inert);
+  for(const el of others)el.inert=true;
+  document.body.appendChild(box);
+  box.querySelector('[data-suggest]')?.focus({preventScroll:true});
+  box.addEventListener('click',e=>{
+   const b=e.target.closest('[data-pick-language]');if(!b)return;
+   setLanguage(b.dataset.pickLanguage).then(()=>{
+    for(const el of others)el.inert=false;
+    box.remove();document.dispatchEvent(new CustomEvent('languagepicked',{detail:{language}}));
+   });
+  });
+ }
+ function boot(){
+  rebuild();document.documentElement.lang=language;document.title=translate('吹奏楽部のつくりかた');
   apply();controls();
   observer=new MutationObserver(records=>{
    for(const r of records){if(r.type==='childList')for(const n of r.addedNodes)pending.add(n);else pending.add(r.target);}
    if(!frame)frame=requestAnimationFrame(flush);
   });observe();
   document.addEventListener('click',e=>{const button=e.target.closest('[data-language]');if(button)setLanguage(button.dataset.language);});
+  picker();
  }
- window.SuibuLanguage={get:()=>language,set:setLanguage,text:translate,apply,names:registerNames,name:(value,short=false)=>language==='en'?englishName(value,short):String(value??'')};
+ window.SuibuLanguage={get:()=>language,list:()=>LANGS.slice(),set:setLanguage,text:translate,apply,names:registerNames,name:(value,short=false)=>cast?englishName(value,short):String(value??'')};
  for(const name of ['alert','confirm','prompt']){
   const original=window[name];if(typeof original==='function')window[name]=function(message,...args){return original.call(window,translate(message),...args);};
  }

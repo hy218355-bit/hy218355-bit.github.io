@@ -1,0 +1,135 @@
+5ca2bd4e86 Instrument
+3da5c18551 Schließen
+e7bc156e41 Co-Betreuerin · Frau Asano
+18ca8614b7 Abbrechen
+5d6cb4b45e Dirigieren
+87be3f5af3 {0} Spieler
+5ede695b38 Auftritt
+1f38d70b81 Ergebnisse ansehen
+a1d250056a Laden abbrechen
+75650573b3 Stopp
+c4301894a2 Klang
+c9de0c1088 Intonation
+3829134f74 Rhythmus
+e4ce76759d Ausdr.
+c9877b07ba Notenlesen
+c0368d15d2 Automatisch
+988e0cca76 Gold
+2e0ae5df4a Silber
+0b1bb0462b Bronze
+1a2e920ba7 Keine
+45555a5a22 Motivation
+afe71122b1 Zusammenhalt
+f92b36134b Ruf
+5f5ffadb73 Kondition
+6e87d5aa46 Bühnenerfahrung
+b4cce67026 Notenlesen {0}
+9576d12fba Stimmführer
+61d1fe17fe Bandsprecher
+1fc8c86a57 Schülerdirigent
+75c072ecc6  ({0} Ersatz)
+0d144fb595  (Selbstwahlstück)
+ae969e88bb  (weiter)
+ee3010168a Ensemblewettbewerb
+282aa28fdb Abschlussfeier
+eba5f77530 {0} ist der neue Bandsprecher.
+60f196e4bf Die Band hat dieses Jahr nicht am Ensemblewettbewerb teilgenommen.
+c47e4f97ac Ersatz
+dddf792496 Vor der Stückwahl
+5a8ab2df1a Monat {0}
+a813f7f50b Aktueller Klang ({0} · {1})
+930bb763c2 Die Instrumentenklänge konnten nicht geladen werden. Es wird ein Synthesizerklang verwendet.
+52eb7c0494 Instrumente neu laden
+b0f4a3a7e7 Erneut versuchen
+55e6c4ac25 Instrumente werden geladen {0} %
+e82372fa94 Aufnahme wird geladen… Die Wiedergabe startet, sobald sie bereit ist.
+b6085aa0ce Wiedergabe
+74e85ece37 Anzeige: {0}
+12aefc01c6 Nur {0}
+7267ab5119 Wird geladen
+00b2f5233c Instrumentenklänge werden geladen
+ddc47822a5 , Aufnahme wird geladen
+8cde846017 {0}{1}{2}. Probe öffnen
+94c65cf6c7 Dieser Browser kann keinen Ton abspielen.
+778fc8f994 Ganzes Stück
+e667d15418 Aufgenommener Abschnitt
+84ff37517f Phrasierung
+2190a28799 {0} · Notenlesen {1}
+1a127c395d Band der Minato-Oberschule · {0}
+7800f7c4e4 Land
+ecf21c2a52 Regional
+5625e7e3b3 Bund
+a17a5d0d53 Monat {0}: {1}
+d5ca75a91f Winter
+4591f8d3c5 Instrumente zuteilen
+8b455aab28 Stückwahl
+d90720a284 April {0} · {1}
+8f7f4e593d 16 Wochen bis zum Landeswettbewerb
+8789d20082 Alle Auftritte von {0} sind vorbei
+1baf830972 {0} · Monat {1}
+72c9a05a29 Winter ({0}/{1})
+2ce6fe2fae Auftritt diese Woche: {0}
+46007c69ab Noch {1} Wochen bis {0}
+4bf292f072 Selbstwahlstück
+343b13c648 Pflichtstück
+2c1a68c1c8 Vorbild-Band
+ea29860810 Ensemble anhören
+e468ba1b29 Aufnahme
+e39f8f7ec3 Aktuelle Band
+6cb1921fcf Probestück
+f4176ea051 Stück für das Jahreskonzert
+caeac8b0e5 Stück
+0dd1e72b54 {0} | Gefragt: {1}
+1b313190d7  (Notenlesen {0})
+4220cd2fb7 Alle
+526d9cd8e8 Noch keine Aufnahmen
+eb2a486a04 {0} Aufnahmen
+bc5829dfb4 Noch nicht
+58194b07c0 Nur {1}
+2423b07bb6 Spieler an der Melodie
+0209e2cf47 Register {1}
+69e547e90f Schuljahr {0}
+4912771a42 Spieler
+b0c5e84048 {11} speichern
+fadf24dbc5 Speichern
+67f8fb91b6 Anhören
+036f98b36b {0} {1}
+a032e8fdda Wird gespeichert
+e6724c7a35 Ränge
+b8362af760 Fähigkeiten haben acht Ränge: G, F, E, D, C, B, A und S. Je weiter rechts, desto besser. Neue Spieler beginnen meist bei G oder F. Im dritten Jahr erreichen die meisten B, die Besten S. Ein Rang leuchtet in der Woche, in der er steigt.
+f890eb02e7 Wie sauber der Spieler intoniert. Schlechte Intonation trübt die Akkorde und erzeugt Schwebungen. Wird durch Stimmübungen besser.
+5460470c12 Wie genau der Spieler im Takt bleibt. So passen Einsätze und Tempo zusammen. Wird durch Metronomübungen besser.
+099673f94b Atemstütze und klarer Ton. Ist er schwach, kieksen Töne. Wird durch lange Töne besser.
+a9d86f2c2c Dynamik und musikalische Phrasierung. Wird durch Phrasenübungen besser – mit Grundlagen in Intonation, Rhythmus und Klang.
+a7ceba76f1 Wie gut die Band zusammenspielt. Die Einsätze der Register passen, und alle folgen dem Dirigat. Wächst nur in der Ensembleprobe.
+329d7ecc0a Wie gut jeder seine Stimme in diesem Stück beherrscht (Durchschnitt). Ist es niedrig, gibt es falsche Töne und ein wackliges Tempo. Einzelübung bringt bis 70 %, darüber hinaus hilft nur die Ensembleprobe.
+fe23ba2818 Notenlesen Pflichtstück
+6d16d885df Wie gut das Pflichtstück sitzt (Durchschnitt). Die Übungszeit wird zwischen Selbstwahl- und Pflichtstück aufgeteilt.
+d71fbb6e51 Training verbraucht sie, Ruhe stellt sie wieder her. Unter 30 bringt Training nur halb so viel.
+b73259e8e3 Je höher, desto mehr bringt das Training. Steigt durch Ruhe, Ensembleproben und gelungene Auftritte.
+7b8cade33b Erfahrung mit Auftritten in einem Saal. Senkt das Lampenfieber an großen Orten. Steigt durch Proben am Auftrittsort und sinkt jede Woche ein wenig.
+b1d5e6b79b Steigt durch Konzerte und Wettbewerbe. Je höher, desto mehr Schüler möchten mitmachen.
+eec3ab2701 Deine Erfahrung
+f68354427b Deine Erfahrung als Betreuer. Sie wächst durch Training, Auftritte und Ereignisse. Höhere Stufen machen das Training wirksamer und mildern das Lampenfieber ein wenig.
+fe1cc826c2 Durchschnittliches Können
+7594608854 Durchschnitt aus Intonation, Rhythmus, Klang und Ausdruck der Spieler mit Platz. Die gestrichelte Linie zeigt dieselbe Zeit im Vorjahr. Im Frühling kann der Durchschnitt durch Neue sinken.
+398df42007 Notenlesen Selbstwahlstück
+f161ba8bd1 Vorgestellte Instrumente
+dd0a628e2c Wähle bis zu {0} Instrumente zum Vorstellen. Neue Schüler wünschen sich diese Instrumente dann öfter. Ein gestrichelter Rand heißt: Für dieses Instrument gibt es noch niemanden.
+d5bff00e40 {0}-Wertung dieses Spiels. Du hörst {1}.
+5426931568 Balance dieses Spiels: ob die Melodie über der Begleitung hörbar ist und die Register ausgewogen sind.
+8dfbb65c6c {3} · Trainingseffekt +{4} %
+8b03069e1a Monat {1}
+98be53fca6 Vor einem Jahr: {0}
+1fd586b4aa Letztes Jahr
+fe9ea3f070 Dieses Jahr
+2eafedbda2 Landeswettbewerb
+eb3479b81f Fortschritt des Durchschnitts in diesem und im letzten Jahr
+243506b056 {0} Spieler{1} / {2} Plätze
+dd228c678b Ab {0} möchten mehr Schüler mitmachen
+d3ba293192 Im ganzen Land bekannt
+79b980ce73 Gekiekste Töne: {0}
+46727d5598 Die Stimmen sitzen noch nicht: {0} falsche Töne.
+7eb9a06f4b Keine großen Probleme. Jetzt geht es um den Feinschliff.
+dfa43c4caf Training überprüfen
+bf1d4b26d8 Zeigt bis zu drei aktuelle Spieler mit dem niedrigsten Wert in diesem Bereich. Kondition und Notenlesen wirken sich ebenfalls aus. Tippe auf ein Gesicht, um das Wochentraining zu öffnen. Die Stückübung behält die aktuelle Aufteilung. Bis zu deiner Wahl ändert sich nichts.

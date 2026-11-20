@@ -1,0 +1,135 @@
+5ca2bd4e86 Instrumento
+3da5c18551 Cerrar
+e7bc156e41 Profesora adjunta · Prof. Asano
+18ca8614b7 Cancelar
+5d6cb4b45e Dirigir
+87be3f5af3 {0} músicos
+5ede695b38 Actuación
+1f38d70b81 Ver resultados
+a1d250056a Cancelar carga
+75650573b3 Detener
+c4301894a2 Timbre
+c9de0c1088 Afinación
+3829134f74 Ritmo
+e4ce76759d Expr.
+c9877b07ba Lectura
+c0368d15d2 Automático
+988e0cca76 Oro
+2e0ae5df4a Plata
+0b1bb0462b Bronce
+1a2e920ba7 Ninguno
+45555a5a22 Motivación
+afe71122b1 Cohesión
+f92b36134b Reputación
+5f5ffadb73 Resistencia
+6e87d5aa46 Experiencia en escenario
+b4cce67026 Lectura {0}
+9576d12fba Jefe de sección
+61d1fe17fe Capitán de la banda
+1fc8c86a57 Director estudiantil
+75c072ecc6  ({0} en reserva)
+0d144fb595  (obra libre)
+ae969e88bb  (clasificado)
+ee3010168a Concurso de conjuntos
+282aa28fdb Graduación
+eba5f77530 {0} es el nuevo capitán de la banda.
+60f196e4bf La banda no participó este año en el concurso de conjuntos.
+c47e4f97ac Reserva
+dddf792496 Antes de elegir obra
+5a8ab2df1a Mes {0}
+a813f7f50b Sonido actual ({0} · {1})
+930bb763c2 No se pudieron cargar las muestras de instrumentos. Se usará sonido sintetizado.
+52eb7c0494 Recargar instrumentos
+b0f4a3a7e7 Reintentar
+55e6c4ac25 Cargando instrumentos {0}%
+e82372fa94 Cargando la grabación… Sonará cuando esté lista.
+b6085aa0ce Reproduciendo
+74e85ece37 Mostrando: {0}
+12aefc01c6 Solo {0}
+7267ab5119 Cargando
+00b2f5233c Cargando muestras de instrumentos
+ddc47822a5 , cargando grabación
+8cde846017 {0}{1}{2}. Abrir ensayo
+94c65cf6c7 Este navegador no puede reproducir sonido.
+778fc8f994 Obra completa
+e667d15418 Fragmento grabado
+84ff37517f Fraseo
+2190a28799 {0} · Lectura {1}
+1a127c395d Banda del Instituto Minato · {0}
+7800f7c4e4 Prov.
+ecf21c2a52 Regional
+5625e7e3b3 Nacional
+a17a5d0d53 Mes {0}: {1}
+d5ca75a91f Invierno
+4591f8d3c5 Asignar instrumentos
+8b455aab28 Elegir obra
+d90720a284 Abril de {0} · {1}
+8f7f4e593d 16 semanas para el provincial
+8789d20082 Han terminado todas las actuaciones de {0}
+1baf830972 {0} · mes {1}
+72c9a05a29 Invierno ({0}/{1})
+2ce6fe2fae Actuación de esta semana: {0}
+46007c69ab Faltan {1} semanas para {0}
+4bf292f072 Obra libre
+343b13c648 Obra obligatoria
+2c1a68c1c8 Banda modelo
+ea29860810 Escucha previa del conjunto
+e468ba1b29 Grabación
+e39f8f7ec3 Banda actual
+6cb1921fcf Obra de prueba
+f4176ea051 Obra del concierto anual
+caeac8b0e5 Obra
+0dd1e72b54 {0} | Habilidades: {1}
+1b313190d7  (Lectura {0})
+4220cd2fb7 Todos
+526d9cd8e8 Aún no hay grabaciones
+eb2a486a04 {0} grabaciones
+bc5829dfb4 Aún no
+58194b07c0 Solo {1}
+2423b07bb6 Músicos en la melodía
+0209e2cf47 Sección de {1}
+69e547e90f Curso {0}
+4912771a42 músicos
+b0c5e84048 Guardar {11}
+fadf24dbc5 Guardar
+67f8fb91b6 Escuchar
+036f98b36b {1} {0}
+a032e8fdda Guardando
+e6724c7a35 Niveles
+b8362af760 Las habilidades tienen ocho niveles: G, F, E, D, C, B, A y S. Cuanto más a la derecha, mejor. Los recién llegados suelen empezar en G o F. En tercer curso, la mayoría llega a B y los mejores a S. Un nivel brilla la semana en que sube.
+f890eb02e7 Si el músico afina bien. Una mala afinación ensucia los acordes y produce batimientos. Mejora con práctica de afinación.
+5460470c12 Si toca a tempo. Ayuda a que entradas y tempo vayan juntos. Mejora con práctica de metrónomo.
+099673f94b Apoyo del aire y un sonido limpio. Si es bajo, las notas se quiebran. Mejora con notas largas.
+a9d86f2c2c Matices y fraseo musical. Mejora con práctica de frases, después de tener base de afinación, ritmo y timbre.
+a7ceba76f1 Lo bien que toca la banda en conjunto. Alinea las entradas y ayuda a seguir al director. Solo mejora con ensayos de conjunto.
+329d7ecc0a Cuánto domina cada músico su parte de esta obra (media). Si es baja, hay notas falsas y el tempo vacila. La práctica individual llega al 70 %; más allá hacen falta ensayos de conjunto.
+fe23ba2818 Lectura de la obra obligatoria
+6d16d885df Cuánto dominan la obra obligatoria (media). El tiempo de práctica se reparte entre la obra libre y la obligatoria.
+d71fbb6e51 Practicar la gasta y descansar la recupera. Los músicos por debajo de 30 aprovechan la mitad de la práctica.
+b73259e8e3 Cuanto más alta, más rinde la práctica. Sube con el descanso, los ensayos de conjunto y las actuaciones exitosas.
+7b8cade33b Experiencia tocando en un auditorio. Reduce los nervios en lugares grandes. Sube con el ensayo en el escenario y baja un poco cada semana.
+b1d5e6b79b Sube con conciertos y concursos. Cuanto más alta, más alumnos quieren unirse.
+eec3ab2701 Tu experiencia docente
+f68354427b Tu experiencia como responsable. Crece con la práctica, las actuaciones y los sucesos. Los niveles altos mejoran la práctica y calman un poco los nervios en escena.
+fe1cc826c2 Habilidad media de los músicos
+7594608854 Media de afinación, ritmo, timbre y expresión de los músicos con puesto. La línea punteada es la misma época del año pasado. En primavera baja un poco al llegar los nuevos.
+398df42007 Lectura de la obra libre
+f161ba8bd1 Instrumentos destacados
+dd0a628e2c Elige hasta {0} instrumentos para destacar. Los nuevos alumnos tenderán a pedir esos instrumentos. Un contorno punteado indica que la banda aún no tiene ese instrumento.
+d5bff00e40 Puntuación de {0} de esta interpretación. Escuchando: {1}.
+5426931568 Equilibrio de esta interpretación: si la melodía se oye por encima del acompañamiento y las secciones están equilibradas.
+8dfbb65c6c {3} · Beneficio de práctica +{4}%
+8b03069e1a Mes {1}
+98be53fca6 Hace un año: {0}
+1fd586b4aa El año pasado
+fe9ea3f070 Este año
+2eafedbda2 Provincial
+eb3479b81f Progreso de la habilidad media este año y el anterior
+243506b056 {0} músicos{1} / {2} puestos
+dd228c678b Al superar {0}, más alumnos quieren unirse
+d3ba293192 Conocida en toda la provincia
+79b980ce73 Notas quebradas: {0}
+46727d5598 Aún no dominan las partes: hay {0} notas falsas.
+7eb9a06f4b No hay grandes problemas. Ahora toca pulir los detalles.
+dfa43c4caf Revisar la práctica
+bf1d4b26d8 Muestra hasta tres músicos actuales con el nivel más bajo en esto. La resistencia y la lectura también influyen en la interpretación. Toca una cara para abrir la práctica de esta semana. La práctica de obra mantiene el reparto actual. Nada cambia hasta que elijas.

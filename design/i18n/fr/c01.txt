@@ -1,0 +1,135 @@
+5ca2bd4e86 Instrument
+3da5c18551 Fermer
+e7bc156e41 Professeure adjointe · Mme Asano
+18ca8614b7 Annuler
+5d6cb4b45e Diriger
+87be3f5af3 {0} musiciens
+5ede695b38 Concert
+1f38d70b81 Voir les résultats
+a1d250056a Annuler le chargement
+75650573b3 Arrêter
+c4301894a2 Timbre
+c9de0c1088 Justesse
+3829134f74 Rythme
+e4ce76759d Expr.
+c9877b07ba Lecture
+c0368d15d2 Auto
+988e0cca76 Or
+2e0ae5df4a Argent
+0b1bb0462b Bronze
+1a2e920ba7 Aucun
+45555a5a22 Motivation
+afe71122b1 Cohésion
+f92b36134b Réputation
+5f5ffadb73 Endurance
+6e87d5aa46 Habitude de la scène
+b4cce67026 Lecture {0}
+9576d12fba Chef de pupitre
+61d1fe17fe Capitaine
+1fc8c86a57 Chef étudiant
+75c072ecc6  ({0} remplaçants)
+0d144fb595  (morceau libre)
+ae969e88bb  (qualifié)
+ee3010168a Concours d'ensembles
+282aa28fdb Remise des diplômes
+eba5f77530 {0} est le nouveau capitaine.
+60f196e4bf L'orchestre n'a pas participé cette année au concours d'ensembles.
+c47e4f97ac Remplaçant
+dddf792496 Avant le choix du morceau
+5a8ab2df1a Mois {0}
+a813f7f50b Son actuel ({0} · {1})
+930bb763c2 Impossible de charger les échantillons. Utilisation d'un son de synthèse.
+52eb7c0494 Recharger les instruments
+b0f4a3a7e7 Réessayer
+55e6c4ac25 Chargement des instruments {0} %
+e82372fa94 Chargement de l'enregistrement… La lecture démarrera ensuite.
+b6085aa0ce Lecture en cours
+74e85ece37 Affichage : {0}
+12aefc01c6 {0} seulement
+7267ab5119 Chargement
+00b2f5233c Chargement des échantillons
+ddc47822a5 , chargement de l'enregistrement
+8cde846017 {0}{1}{2}. Ouvrir la répétition
+94c65cf6c7 Ce navigateur ne peut pas lire le son.
+778fc8f994 Morceau entier
+e667d15418 Passage enregistré
+84ff37517f Phrasé
+2190a28799 {0} · Lecture {1}
+1a127c395d Orchestre du lycée Minato · {0}
+7800f7c4e4 Dép.
+ecf21c2a52 Régional
+5625e7e3b3 National
+a17a5d0d53 Mois {0} : {1}
+d5ca75a91f Hiver
+4591f8d3c5 Répartir les instruments
+8b455aab28 Choisir un morceau
+d90720a284 Avril {0} · {1}
+8f7f4e593d 16 semaines avant le départemental
+8789d20082 Tous les concerts de {0} sont terminés
+1baf830972 {0} · mois {1}
+72c9a05a29 Hiver ({0}/{1})
+2ce6fe2fae Concert de la semaine : {0}
+46007c69ab Encore {1} semaines avant {0}
+4bf292f072 Morceau libre
+343b13c648 Morceau imposé
+2c1a68c1c8 Orchestre modèle
+ea29860810 Écoute de l'ensemble
+e468ba1b29 Enregistrement
+e39f8f7ec3 Orchestre actuel
+6cb1921fcf Morceau à l'essai
+f4176ea051 Morceau du concert annuel
+caeac8b0e5 Morceau
+0dd1e72b54 {0} | Compétences : {1}
+1b313190d7  (Lecture {0})
+4220cd2fb7 Tout le monde
+526d9cd8e8 Aucun enregistrement pour l'instant
+eb2a486a04 {0} enregistrements
+bc5829dfb4 Pas encore
+58194b07c0 {1} seulement
+2423b07bb6 Musiciens à la mélodie
+0209e2cf47 Pupitre {1}
+69e547e90f Année {0}
+4912771a42 musiciens
+b0c5e84048 Enregistrer {11}
+fadf24dbc5 Enregistrer
+67f8fb91b6 Écouter
+036f98b36b {1} {0}
+a032e8fdda Enregistrement…
+e6724c7a35 Rangs
+b8362af760 Les compétences ont huit rangs : G, F, E, D, C, B, A et S. Plus on va à droite, meilleur c'est. Les nouveaux commencent souvent à G ou F. En troisième année, la plupart atteignent B et les meilleurs S. Un rang brille la semaine où il monte.
+f890eb02e7 La justesse du musicien. Une mauvaise justesse brouille les accords et crée des battements. Elle progresse avec l'accordage.
+5460470c12 La précision rythmique. Elle aligne les attaques et le tempo. Elle progresse avec le métronome.
+099673f94b Le soutien du souffle et la pureté du son. Trop faible, les notes se cassent. Il progresse avec les sons filés.
+a9d86f2c2c Les nuances et le phrasé. Elle progresse avec le travail des phrases, une fois les bases de justesse, rythme et timbre acquises.
+a7ceba76f1 La capacité à jouer ensemble. Elle aligne les attaques des pupitres et aide à suivre le chef. Seule la répétition d'ensemble la développe.
+329d7ecc0a Dans quelle mesure chacun maîtrise sa partie de ce morceau (moyenne). Trop faible, on entend des fausses notes et un tempo hésitant. Le travail individuel mène à 70 % ; au-delà, il faut répéter ensemble.
+fe23ba2818 Lecture du morceau imposé
+6d16d885df Maîtrise moyenne du morceau imposé. Le temps de travail est partagé avec le morceau libre.
+d71fbb6e51 L'entraînement la consomme, le repos la restaure. Sous 30, un musicien ne profite qu'à moitié de l'entraînement.
+b73259e8e3 Plus elle est haute, plus l'entraînement porte ses fruits. Elle monte avec le repos, les répétitions d'ensemble et les concerts réussis.
+7b8cade33b L'expérience de jouer en salle. Elle réduit le trac dans les grands lieux. Elle monte avec la répétition sur scène et baisse un peu chaque semaine.
+b1d5e6b79b Elle monte avec les concerts et les concours. Plus elle est haute, plus d'élèves veulent rejoindre l'orchestre.
+eec3ab2701 Votre savoir-faire
+f68354427b Votre expérience de professeur responsable. Elle s'accumule avec l'entraînement, les concerts et les événements. Plus le niveau est haut, plus l'entraînement est efficace et le trac un peu moindre.
+fe1cc826c2 Niveau moyen des musiciens
+7594608854 Moyenne de justesse, rythme, timbre et expression des musiciens placés. La ligne pointillée montre la même période l'an dernier. Au printemps, l'arrivée des nouveaux peut faire baisser la moyenne.
+398df42007 Lecture du morceau libre
+f161ba8bd1 Instruments mis en avant
+dd0a628e2c Choisissez jusqu'à {0} instruments à mettre en avant. Les nouveaux élèves demanderont plus souvent ces instruments. Un contour pointillé signifie que l'orchestre n'a encore personne à cet instrument.
+d5bff00e40 Note de {0} pour cette interprétation. À l'écoute : {1}.
+5426931568 Équilibre de l'interprétation : la mélodie ressort-elle de l'accompagnement et les pupitres sont-ils équilibrés ?
+8dfbb65c6c {3} · Bénéfice d'entraînement +{4} %
+8b03069e1a Mois {1}
+98be53fca6 Il y a un an : {0}
+1fd586b4aa L'an dernier
+fe9ea3f070 Cette année
+2eafedbda2 Départemental
+eb3479b81f Progression du niveau moyen cette année et l'an dernier
+243506b056 {0} musiciens{1} / {2} places
+dd228c678b Au-delà de {0}, de nouveaux élèves veulent rejoindre l'orchestre
+d3ba293192 Connu dans tout le département
+79b980ce73 Notes cassées : {0}
+46727d5598 Les parties ne sont pas encore maîtrisées : {0} fausses notes.
+7eb9a06f4b Pas de gros problème. Place aux finitions.
+dfa43c4caf Revoir l'entraînement
+bf1d4b26d8 Affiche jusqu'à trois musiciens actuels les plus faibles dans ce domaine. L'endurance et la lecture comptent aussi. Touchez un visage pour ouvrir l'entraînement de la semaine. Le travail des morceaux garde sa répartition. Rien ne change avant votre choix.
