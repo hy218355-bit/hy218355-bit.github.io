@@ -1,0 +1,120 @@
+8dfbb65c6c {3} · Efek latihan +{4}%
+8b03069e1a Bulan {1}
+98be53fca6 Setahun lalu: {0}
+1fd586b4aa Tahun lalu
+fe9ea3f070 Tahun ini
+2eafedbda2 Tingkat provinsi
+eb3479b81f Rata-rata kenaikan kemampuan tahun ini dan tahun lalu
+243506b056 {0} pemain{1} / {2} kursi
+dd228c678b Setelah reputasi melewati {0}, siswa yang ingin bergabung akan datang
+d3ba293192 Dikenal se-provinsi
+79b980ce73 Nada pecah: {0}
+46727d5598 Bagian belum dikuasai. Ada {0} nada salah.
+7eb9a06f4b Tidak ada masalah besar. Saatnya merapikan detail.
+dfa43c4caf Tinjau latihan
+bf1d4b26d8 Menampilkan hingga tiga pemain saat ini dengan kemampuan terendah di bidang ini. Stamina dan kehafalan juga berpengaruh. Ketuk wajah untuk membuka latihan minggu ini. Pembagian waktu latihan lagu tetap. Tidak ada yang berubah sampai kamu memilih latihan.
+6ffe19e3d1 {1} {2} {3}. Lihat latihan minggu ini
+e8f1048355 Kelas {6} · {7}
+e2d88f6344 {0}Tinjau latihan
+1914035a03 Fokus latihan
+26f29328e8 Tentang meninjau latihan
+b6f7344e4f Semua menarik napas dalam. Suasana jadi lebih lembut.
+9eca034f43 Seluruh band terlihat tegang. Hampir tak ada yang bicara.
+92df0df704 Semua tampak siap. Bahkan ada ruang untuk candaan pelan.
+111361cb27 Semua menunggu giliran masuk dengan tenang.
+bbdee9a960 {0} ({1}) menarik napas dalam dan sedikit tenang.
+3c9b25f2e6 Tangan {0} gemetar ({1}).
+de095adcd0 Ucapkan beberapa kata
+a3e2129858 Tarik napas bersama
+fec92ecb35 Belakang panggung
+f622b3ee43 Kamu bisa memberi dukungan dua kali. Rasa percaya diri di panggung tumbuh dengan pengalaman.
+be2ba08169 Terpaku karena gugup: {0}
+d067a271a8 Tampil melebihi biasanya: {0}
+e1ccee4084 Penampilan santai. Seharusnya mudah bermain seperti biasa.
+68980340bd Penampilan penting. Rasa gugup bisa sedikit menahan band.
+304c88fd80 Momen besar. Rasa gugup bisa membuat sebagian pemain tak tampil maksimal.
+62da934c58 Latihan minggu ini
+ba29998029 Anggota pertama
+76091db964 Anggota baru
+72a63aa93d Bulan {0} · {1}
+9bcbe086dc Divisi A
+743ee1cdb4 Divisi B
+8b353991e5 Dengan minimal {0} pemain, tahun ini band ikut Divisi A. Pilih lagu pilihan, lalu lagu wajib. Mainkan keduanya untuk mengincar tingkat wilayah dan nasional.
+28d75427a1 Dengan kurang dari {0} pemain, band ikut Divisi B: satu lagu pilihan, sampai tingkat provinsi. Mulai tahun dengan minimal {1} pemain untuk masuk Divisi A dan mengincar nasional.
+74ce4f48fc Pilih lagu pilihanmu. Band contoh memainkan versi yang rapi; Band sekarang memakai pemainmu sendiri. Lagu bertanda cocok lebih menonjolkan kekuatan band.
+930bc18a3d Cocok untuk band ({0})
+b98148951f Pilih
+f2afb73ab9 Lagu wajib tahun ini sudah diumumkan. Pilih satu dari tiga. Di kompetisi, lagu wajib dimainkan lalu {0}. Bobot juri {1}/10 untuk lagu wajib dan {2}/10 untuk lagu pilihan.
+01f994ed01 Pilih sebagai lagu wajib
+18a50f3a7e Setelah konser tahunan
+b6f9fafe9b Kelas 3 pamit
+3269548817 Penampilan tahun ini selesai
+20e6674cc0 Setelah konser ini, {0} pemain kelas 3 pamit.
+b7793f6797 Band punya {0} anggota. Belum ada kelas 3 yang pamit.
+db29f8058c Kelas 3 yang pamit
+6f0fd6c7ef Ketuk wajah untuk mengenang perkembangan dan suaranya.
+18ea650b66 Mulai musim dingin · kelas 3 pamit
+6dc9bdf83d Mulai musim dingin
+58a4ed4edf {1}Di musim dingin, band baru akan ikut kompetisi ansambel, lalu di bulan Maret menengok kembali tahun ini.
+2d6cb2dd0b Kompetisi
+95b226465d Audisi
+d8c70e85a6 Kejadian
+f23f577944  (Divisi {0})
+92be3ae513  (tahun lalu: {0}{1})
+6cdc0998a2 Sekolah rival {0}{1} juga ikut.
+9d1322c6e5 Lagu wajib: {0} → Lagu pilihan: {1} · dimainkan berurutan
+aeb05a7acd Lagu pilihan: {0}
+c5ef32081e . Divisi B berakhir di tingkat provinsi
+4b0d9dc5bb Hampir tanpa gema
+db49d44c46 Gema: sekitar {0} dtk
+a2be8cf492 Pengalaman panggung: {0}.
+7bfe3119ec Tempat dan penampilan
+f45169efb3 Tempat: {5} ({6}). {7}
+314a7aa242 Jika kamu memimpin sendiri, penampilan itulah yang dinilai. Perubahan tempo besar lebih sulit diikuti pemain yang ritmenya lemah.
+33761f736d Mulai penampilan
+579c33b8c1 Pimpin sendiri
+0d9af288a3 Fokus ujian
+39746f6339 Maju seminggu · pulihkan stamina
+fb1306b018 penampilan terakhir kelas 3, 
+d67604ae1b Pilih lagu untuk konser tahunan, {0}{1}. Ulangi lagu kompetisi atau coba yang baru. Lagu baru dimulai dengan kehafalan rendah.
+c737713f61 Lagu kompetisi
+c62a84cd42 Baca partitur {0}
+0ab5320763 Kelas {0} · {1} · {2}
+db00a568fa Apa yang akan kamu lakukan sebagai pembina?
+6c3fe52f0f Obrolan
+1b22a97f87 Jawabanmu memengaruhi perkembangan {0}. Jika kamu lanjut latihan tanpa menjawab, obrolan berlalu.
+0ff5645b8a {2}Kelas {3} · {4}{5}
+6218229d82  · sangat membantu
+8c73f349ee {2} Kelas {3} · {4}{5}
+2b8be60edb Kelas {9}
+fadc771a23 Kegiatan
+08c954aaee ★ menandai pemain yang akan sangat terbantu oleh kegiatan ini. {0}. Jika kamu lanjut latihan tanpa memilih, undangan berlalu.
+d9d1257f40 {0}Sangat membantu
+dc0f27c89d Pilih anggota lain
+3d127adea8 Pilih anggota
+b3ca69f7b7 {1} ({2} pemain)
+e72fd3ff77 Tentang kegiatan
+c653985abe Pilih anggota
+b7a00c7fd8 Yang berubah
+e9d7051772 ♪ Setem dengan telinga
+7146098272 Seminggu sekali, bunyikan nada tuner bersama nada seorang anggota. Atur tinggi nada sampai dengungnya hilang. Ini meningkatkan nada pemain tersebut.
+698b659b79 {0}/{1} pemain
+94b7869799 {0} dipilih{1}
+7eab4ba6b5 Ajak {0} pemain ini
+f21e41c586 Pilih hingga {0} pemain
+20fc245982 Tidak ada anggota yang memenuhi syarat
+c4890d7f7e  · lolos
+57b30247cc : lagu wajib {0} · lagu pilihan {1}
+6c9e4d8186 {0}{1} · {2}{3} (rata-rata {4} poin{5})
+ea2d1eb2ce  · wakil provinsi
+ec55d831d7 Kompetisi Ansambel · {0}{1} ({2} poin · {3} pemain)
+34f56790e6 Rata-rata band {0} → {1} · 
+731eb5bdc5 {0}Pengalaman Lv{1} ({2})
+15cf3a0b25 ▶ Rekaman April
+b51e36cb22 ▶ Penampilan terakhir
+bb7b5c0295 ⤓ Simpan
+2edc9daed8 Ringkasan tahun ajaran {0}
+9c0915b763 {0} pemain lagi
+a9ea60014b {0} lagi
+24b93a9584 dari {3} ke {4}
+0316819f28 Paling berkembang

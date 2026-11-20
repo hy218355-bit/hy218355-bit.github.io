@@ -1,0 +1,120 @@
+8dfbb65c6c {3} · Effetto dello studio +{4}%
+8b03069e1a Mese {1}
+98be53fca6 Un anno fa: {0}
+1fd586b4aa L'anno scorso
+fe9ea3f070 Quest'anno
+2eafedbda2 Provinciale
+eb3479b81f Crescita media delle abilità, quest'anno e l'anno scorso
+243506b056 {0} musicisti{1} / {2} posti
+dd228c678b Superato {0} di reputazione, arrivano studenti che vogliono iscriversi
+d3ba293192 Noti in tutta la provincia
+79b980ce73 Note stonate: {0}
+46727d5598 Le parti non sono ancora imparate. Ci sono {0} note sbagliate.
+7eb9a06f4b Nessun problema grave. È il momento di curare i dettagli.
+dfa43c4caf Rivedi lo studio
+bf1d4b26d8 Mostra fino a tre musicisti attuali con l'abilità più bassa in quest'area. Anche resistenza e lettura influiscono. Tocca un volto per aprire lo studio della settimana. Il tempo di studio dei brani resta diviso come ora. Non cambia nulla finché non scegli un esercizio.
+6ffe19e3d1 {1} {2} {3}. Vedi lo studio della settimana
+e8f1048355 Anno {6} · {7}
+e2d88f6344 {0}Rivedi lo studio
+1914035a03 Obiettivo dello studio
+26f29328e8 Come rivedere lo studio
+b6f7344e4f Tutti hanno fatto un respiro profondo. L'atmosfera si è distesa.
+9eca034f43 Tutta la banda sembra tesa. Quasi nessuno parla.
+92df0df704 Tutti sembrano pronti. C'è perfino spazio per una battuta sottovoce.
+111361cb27 Tutti aspettano in silenzio il proprio ingresso.
+bbdee9a960 {0} ({1}) ha fatto un respiro profondo e si è calmato un po'.
+3c9b25f2e6 A {0} tremano le mani ({1}).
+de095adcd0 Di' qualche parola
+a3e2129858 Respirate insieme
+fec92ecb35 Dietro le quinte
+f622b3ee43 Puoi incoraggiare due volte in tutto. La sicurezza sul palco cresce con l'esperienza.
+be2ba08169 Bloccati dall'agitazione: {0}
+d067a271a8 Oltre il proprio livello: {0}
+e1ccee4084 Un'esibizione tranquilla. Dovrebbe essere facile suonare come al solito.
+68980340bd Un'esibizione importante. L'agitazione potrebbe frenare un po' la banda.
+304c88fd80 Una grande occasione. L'agitazione potrebbe impedire ad alcuni di dare il meglio.
+62da934c58 Studio della settimana
+ba29998029 I primi membri
+76091db964 Nuovi membri
+72a63aa93d Mese {0} · {1}
+9bcbe086dc Categoria A
+743ee1cdb4 Categoria B
+8b353991e5 Con almeno {0} musicisti, quest'anno la banda partecipa nella Categoria A. Scegli un brano a scelta e poi un brano d'obbligo. Suonali entrambi per puntare al regionale e al nazionale.
+28d75427a1 Con meno di {0} musicisti, la banda partecipa nella Categoria B: un brano a scelta, fino al provinciale. Inizia un anno con almeno {1} musicisti per entrare nella Categoria A e puntare al nazionale.
+74ce4f48fc Scegli il brano a scelta. Banda modello suona un'esecuzione curata; Banda attuale usa i tuoi musicisti. I brani segnati come adatti valorizzano i punti forti della banda.
+930bc18a3d Adatto alla banda ({0})
+b98148951f Scegli
+f2afb73ab9 Sono usciti i brani d'obbligo di quest'anno. Scegline uno su tre. Al concorso si suona il brano d'obbligo seguito da {0}. Il peso della giuria è {1}/10 per il brano d'obbligo e {2}/10 per quello a scelta.
+01f994ed01 Scegli come brano d'obbligo
+18a50f3a7e Dopo il concerto annuale
+b6f9fafe9b I ragazzi di terzo anno si congedano
+3269548817 Le esibizioni di quest'anno sono finite
+20e6674cc0 Dopo questo concerto si congedano {0} musicisti di terzo anno.
+b7793f6797 La banda ha {0} membri. Nessuno di terzo anno si congeda ancora.
+db29f8058c Terzo anno in congedo
+6f0fd6c7ef Tocca un volto per ripercorrere crescita e suono.
+18ea650b66 Inizia l'inverno · congedo del terzo anno
+6dc9bdf83d Inizia l'inverno
+58a4ed4edf {1}In inverno la nuova banda parteciperà al concorso d'ensemble, poi a marzo ripercorrerà l'anno.
+2d6cb2dd0b Concorso
+95b226465d Audizioni
+d8c70e85a6 Evento
+f23f577944  (Categoria {0})
+92be3ae513  (l'anno scorso: {0}{1})
+6cdc0998a2 Partecipa anche la scuola rivale {0}{1}.
+9d1322c6e5 Brano d'obbligo: {0} → Brano a scelta: {1} · suonati di seguito
+aeb05a7acd Brano a scelta: {0}
+c5ef32081e . La Categoria B si ferma al provinciale
+4b0d9dc5bb Quasi nessun riverbero
+db49d44c46 Riverbero: circa {0} s
+a2be8cf492 Esperienza di palco: {0}.
+7bfe3119ec Sala ed esibizione
+f45169efb3 Sala: {5} ({6}). {7}
+314a7aa242 Se dirigi tu, viene giudicata quell'esecuzione. Grandi oscillazioni di tempo sono più difficili da seguire per chi ha un ritmo debole.
+33761f736d Inizia l'esibizione
+579c33b8c1 Dirigi tu
+0d9af288a3 Concentrati sugli esami
+39746f6339 Avanza di una settimana · recupera resistenza
+fb1306b018 l'ultima esibizione del terzo anno, 
+d67604ae1b Scegli un brano per il concerto annuale, {0}{1}. Riprendi il brano del concorso o prova qualcosa di nuovo. Un brano nuovo parte con una lettura bassa.
+c737713f61 Il brano del concorso
+c62a84cd42 Lettura {0}
+0ab5320763 Anno {0} · {1} · {2}
+db00a568fa Che cosa farai come responsabile?
+6c3fe52f0f Una chiacchierata
+1b22a97f87 La tua risposta influenza la crescita di {0}. Se fai avanzare lo studio senza rispondere, la conversazione passa.
+0ff5645b8a {2}Anno {3} · {4}{5}
+6218229d82  · particolarmente utile
+8c73f349ee {2} Anno {3} · {4}{5}
+2b8be60edb Anno {9}
+fadc771a23 Uscita
+08c954aaee ★ indica chi trarrà un beneficio speciale da questa uscita. {0}. Se fai avanzare lo studio senza scegliere, l'invito passa.
+d9d1257f40 {0}Particolarmente utile
+dc0f27c89d Scegli altri membri
+3d127adea8 Scegli i membri
+b3ca69f7b7 {1} ({2} musicisti)
+e72fd3ff77 Le uscite
+c653985abe Scegli i membri
+b7a00c7fd8 Cosa è cambiato
+e9d7051772 ♪ Accorda a orecchio
+7146098272 Una volta a settimana, suona il tono dell'accordatore insieme alla nota di un membro. Regola l'intonazione finché i battimenti spariscono. Migliora l'intonazione di quel musicista.
+698b659b79 {0}/{1} musicisti
+94b7869799 {0} scelti{1}
+7eab4ba6b5 Porta questi {0} musicisti
+f21e41c586 Scegli fino a {0} musicisti
+20fc245982 Nessun membro idoneo
+c4890d7f7e  · qualificati
+57b30247cc : brano d'obbligo {0} · brano a scelta {1}
+6c9e4d8186 {0}{1} · {2}{3} (media {4} punti{5})
+ea2d1eb2ce  · rappresentante provinciale
+ec55d831d7 Concorso d'ensemble · {0}{1} ({2} punti · {3} musicisti)
+34f56790e6 Media della banda {0} → {1} · 
+731eb5bdc5 {0}Esperienza Lv{1} ({2})
+15cf3a0b25 ▶ Registrazione di aprile
+b51e36cb22 ▶ Ultima esibizione
+bb7b5c0295 ⤓ Salva
+2edc9daed8 L'anno scolastico {0} in sintesi
+9c0915b763 Altri {0} musicisti
+a9ea60014b Altri {0}
+24b93a9584 da {3} a {4}
+0316819f28 I più migliorati

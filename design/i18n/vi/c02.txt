@@ -1,0 +1,120 @@
+8dfbb65c6c {3} · Hiệu quả luyện tập +{4}%
+8b03069e1a Tháng {1}
+98be53fca6 Cùng kỳ năm ngoái: {0}
+1fd586b4aa Năm ngoái
+fe9ea3f070 Năm nay
+2eafedbda2 Vòng tỉnh
+eb3479b81f Mức tăng kỹ năng trung bình năm nay và năm ngoái
+243506b056 {0} người{1} / {2} chỗ
+dd228c678b Khi danh tiếng vượt {0}, học sinh muốn vào sẽ tìm đến
+d3ba293192 Nổi tiếng khắp tỉnh
+79b980ce73 Nốt bị vỡ: {0}
+46727d5598 Các phần chưa thuộc hết. Có {0} nốt sai.
+7eb9a06f4b Không có vấn đề lớn. Đến lúc trau chuốt chi tiết.
+dfa43c4caf Xem lại luyện tập
+bf1d4b26d8 Hiện tối đa ba thành viên hiện tại có kỹ năng thấp nhất ở mục này. Thể lực và mức thuộc bài cũng ảnh hưởng. Chạm vào khuôn mặt để mở bài tập tuần này. Cách chia thời gian luyện bài giữ nguyên. Không có gì thay đổi cho đến khi bạn chọn bài tập.
+6ffe19e3d1 {1} {2} {3}. Xem bài tập tuần này
+e8f1048355 Năm {6} · {7}
+e2d88f6344 {0}Xem lại luyện tập
+1914035a03 Trọng tâm luyện tập
+26f29328e8 Về việc xem lại luyện tập
+b6f7344e4f Mọi người hít một hơi sâu. Không khí dịu lại.
+9eca034f43 Cả ban nhạc trông căng thẳng. Hầu như không ai nói chuyện.
+92df0df704 Mọi người trông đã sẵn sàng. Thậm chí còn có chỗ cho một câu đùa khẽ.
+111361cb27 Mọi người lặng lẽ chờ lượt vào của mình.
+bbdee9a960 {0} ({1}) hít một hơi sâu và bình tĩnh hơn một chút.
+3c9b25f2e6 Tay {0} đang run ({1}).
+de095adcd0 Nói vài lời
+a3e2129858 Cùng hít thở
+fec92ecb35 Hậu trường
+f622b3ee43 Bạn có thể động viên tổng cộng hai lần. Sự tự tin trên sân khấu tăng theo kinh nghiệm.
+be2ba08169 Cứng người vì hồi hộp: {0}
+d067a271a8 Chơi vượt sức: {0}
+e1ccee4084 Một buổi diễn thoải mái. Chơi như bình thường sẽ dễ thôi.
+68980340bd Một buổi diễn quan trọng. Hồi hộp có thể kìm ban nhạc lại đôi chút.
+304c88fd80 Một dịp lớn. Hồi hộp có thể khiến vài người không thể hiện hết sức.
+62da934c58 Luyện tập tuần này
+ba29998029 Những thành viên đầu tiên
+76091db964 Thành viên mới
+72a63aa93d Tháng {0} · {1}
+9bcbe086dc Bảng A
+743ee1cdb4 Bảng B
+8b353991e5 Có từ {0} người trở lên, năm nay ban nhạc thi bảng A. Hãy chọn bài tự chọn rồi đến bài bắt buộc. Chơi cả hai để nhắm tới vòng khu vực và toàn quốc.
+28d75427a1 Dưới {0} người, ban nhạc thi bảng B: một bài tự chọn, tới vòng tỉnh. Bắt đầu năm với ít nhất {1} người để vào bảng A và nhắm tới toàn quốc.
+74ce4f48fc Chọn bài tự chọn. Ban nhạc mẫu chơi bản hoàn chỉnh; Ban nhạc hiện tại dùng chính thành viên của bạn. Bài được đánh dấu là hợp sẽ đề cao điểm mạnh của ban nhạc.
+930bc18a3d Hợp với ban nhạc ({0})
+b98148951f Chọn
+f2afb73ab9 Đã công bố các bài bắt buộc năm nay. Hãy chọn một trong ba. Ở cuộc thi, chơi bài bắt buộc rồi đến {0}. Ban giám khảo tính {1}/10 cho bài bắt buộc và {2}/10 cho bài tự chọn.
+01f994ed01 Chọn làm bài bắt buộc
+18a50f3a7e Sau buổi hòa nhạc thường niên
+b6f9fafe9b Năm ba chia tay
+3269548817 Các buổi diễn năm nay đã kết thúc
+20e6674cc0 Sau buổi hòa nhạc này, {0} thành viên năm ba sẽ chia tay.
+b7793f6797 Ban nhạc có {0} thành viên. Chưa có năm ba nào chia tay.
+db29f8058c Năm ba chia tay
+6f0fd6c7ef Chạm vào khuôn mặt để nhìn lại sự trưởng thành và âm thanh.
+18ea650b66 Bắt đầu mùa đông · năm ba chia tay
+6dc9bdf83d Bắt đầu mùa đông
+58a4ed4edf {1}Mùa đông, ban nhạc mới sẽ dự cuộc thi hòa tấu nhóm, rồi tháng 3 nhìn lại cả năm.
+2d6cb2dd0b Cuộc thi
+95b226465d Thử giọng
+d8c70e85a6 Sự kiện
+f23f577944  (bảng {0})
+92be3ae513  (năm ngoái: {0}{1})
+6cdc0998a2 Trường đối thủ {0}{1} cũng tham gia.
+9d1322c6e5 Bài bắt buộc: {0} → Bài tự chọn: {1} · chơi liền nhau
+aeb05a7acd Bài tự chọn: {0}
+c5ef32081e . Bảng B dừng ở vòng tỉnh
+4b0d9dc5bb Gần như không có tiếng vang
+db49d44c46 Tiếng vang: khoảng {0} giây
+a2be8cf492 Kinh nghiệm sân khấu: {0}.
+7bfe3119ec Địa điểm và buổi diễn
+f45169efb3 Địa điểm: {5} ({6}). {7}
+314a7aa242 Nếu bạn tự chỉ huy, lần chơi đó sẽ được chấm. Tempo dao động lớn sẽ khó theo với người nhịp yếu.
+33761f736d Bắt đầu buổi diễn
+579c33b8c1 Tự chỉ huy
+0d9af288a3 Tập trung thi cử
+39746f6339 Qua một tuần · hồi thể lực
+fb1306b018 buổi diễn cuối của năm ba, 
+d67604ae1b Chọn bài cho buổi hòa nhạc thường niên, {0}{1}. Chơi lại bài dự thi hoặc thử bài mới. Bài mới bắt đầu với mức thuộc thấp.
+c737713f61 Bài dự thi
+c62a84cd42 Đọc bản nhạc {0}
+0ab5320763 Năm {0} · {1} · {2}
+db00a568fa Là giáo viên phụ trách, bạn sẽ làm gì?
+6c3fe52f0f Tâm sự
+1b22a97f87 Câu trả lời của bạn ảnh hưởng đến sự trưởng thành của {0}. Nếu bạn tiếp tục luyện tập mà không trả lời, cuộc trò chuyện sẽ trôi qua.
+0ff5645b8a {2}Năm {3} · {4}{5}
+6218229d82  · đặc biệt có ích
+8c73f349ee {2} Năm {3} · {4}{5}
+2b8be60edb Năm {9}
+fadc771a23 Hoạt động
+08c954aaee ★ đánh dấu người sẽ được lợi đặc biệt từ hoạt động này. {0}. Nếu bạn tiếp tục luyện tập mà không chọn, lời mời sẽ trôi qua.
+d9d1257f40 {0}Đặc biệt có ích
+dc0f27c89d Chọn người khác
+3d127adea8 Chọn thành viên
+b3ca69f7b7 {1} ({2} người)
+e72fd3ff77 Về hoạt động
+c653985abe Chọn thành viên
+b7a00c7fd8 Những gì đã thay đổi
+e9d7051772 ♪ Lên dây bằng tai
+7146098272 Mỗi tuần một lần, phát âm chuẩn của máy lên dây cùng nốt của một thành viên. Chỉnh cao độ đến khi hết phách. Việc này cải thiện cao độ của người đó.
+698b659b79 {0}/{1} người
+94b7869799 Đã chọn {0}{1}
+7eab4ba6b5 Dẫn {0} người này đi
+f21e41c586 Chọn tối đa {0} người
+20fc245982 Không có thành viên phù hợp
+c4890d7f7e  · đi tiếp
+57b30247cc : bài bắt buộc {0} · bài tự chọn {1}
+6c9e4d8186 {0}{1} · {2}{3} (trung bình {4} điểm{5})
+ea2d1eb2ce  · đại diện tỉnh
+ec55d831d7 Cuộc thi hòa tấu nhóm · {0}{1} ({2} điểm · {3} người)
+34f56790e6 Trung bình ban nhạc {0} → {1} · 
+731eb5bdc5 {0}Kinh nghiệm Lv{1} ({2})
+15cf3a0b25 ▶ Bản thu tháng 4
+b51e36cb22 ▶ Buổi diễn cuối
+bb7b5c0295 ⤓ Lưu
+2edc9daed8 Tổng kết năm học {0}
+9c0915b763 Thêm {0} người
+a9ea60014b Thêm {0}
+24b93a9584 từ {3} lên {4}
+0316819f28 Tiến bộ nhất

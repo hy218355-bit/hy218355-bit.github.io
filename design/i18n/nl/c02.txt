@@ -1,0 +1,120 @@
+8dfbb65c6c {3} · Oefeneffect +{4}%
+8b03069e1a Maand {1}
+98be53fca6 Een jaar geleden: {0}
+1fd586b4aa Vorig jaar
+fe9ea3f070 Dit jaar
+2eafedbda2 Provinciale ronde
+eb3479b81f Gemiddelde groei dit jaar en vorig jaar
+243506b056 {0} muzikanten{1} / {2} plaatsen
+dd228c678b Boven {0} reputatie willen meer leerlingen lid worden
+d3ba293192 Bekend in de hele provincie
+79b980ce73 Overslaande tonen: {0}
+46727d5598 De partijen zitten er nog niet in. Er zijn {0} foute noten.
+7eb9a06f4b Geen grote problemen. Tijd om de details te verfijnen.
+dfa43c4caf Oefenen herzien
+bf1d4b26d8 Toont tot drie huidige spelers met de laagste vaardigheid hierin. Ook uithoudingsvermogen en vertrouwdheid tellen mee. Tik op een gezicht om de oefening van deze week te openen. De verdeling van de stukoefentijd blijft zoals nu. Er verandert niets tot je een oefening kiest.
+6ffe19e3d1 {1} {2} {3}. Oefening van deze week bekijken
+e8f1048355 Jaar {6} · {7}
+e2d88f6344 {0}Oefenen herzien
+1914035a03 Oefenfocus
+26f29328e8 Over oefenen herzien
+b6f7344e4f Iedereen haalde diep adem. De sfeer werd zachter.
+9eca034f43 De hele band lijkt gespannen. Bijna niemand praat.
+92df0df704 Iedereen lijkt klaar. Er is zelfs ruimte voor een stil grapje.
+111361cb27 Iedereen wacht stil op de eigen inzet.
+bbdee9a960 {0} ({1}) haalde diep adem en werd iets rustiger.
+3c9b25f2e6 De handen van {0} trillen ({1}).
+de095adcd0 Een paar woorden zeggen
+a3e2129858 Samen ademhalen
+fec92ecb35 Achter het podium
+f622b3ee43 Je kunt in totaal twee keer steunen. Podiumvertrouwen groeit met ervaring.
+be2ba08169 Verlamd door zenuwen: {0}
+d067a271a8 Boven zichzelf uit: {0}
+e1ccee4084 Een ontspannen optreden. Gewoon spelen zou makkelijk moeten gaan.
+68980340bd Een belangrijk optreden. Zenuwen kunnen de band wat afremmen.
+304c88fd80 Een groot moment. Door de zenuwen halen sommigen misschien hun best niet.
+62da934c58 Oefening van deze week
+ba29998029 De eerste leden
+76091db964 Nieuwe leden
+72a63aa93d Maand {0} · {1}
+9bcbe086dc Divisie A
+743ee1cdb4 Divisie B
+8b353991e5 Met minstens {0} muzikanten doet de band dit jaar mee in divisie A. Kies een eigen keuze en daarna een verplicht werk. Speel beide om naar de regionale en landelijke ronde te gaan.
+28d75427a1 Met minder dan {0} muzikanten doet de band mee in divisie B: één eigen keuze, tot de provinciale ronde. Begin een jaar met minstens {1} muzikanten om in divisie A naar de landelijke ronde te gaan.
+74ce4f48fc Kies je eigen keuze. Voorbeeldorkest speelt een verzorgde uitvoering; Huidige band gebruikt je eigen spelers. Stukken die bij de band passen, laten de sterke punten meer meetellen.
+930bc18a3d Past bij de band ({0})
+b98148951f Kiezen
+f2afb73ab9 De verplichte werken van dit jaar zijn bekend. Kies er één van de drie. Op het concours speel je het verplichte werk en daarna {0}. De jury weegt {1}/10 voor het verplichte werk en {2}/10 voor de eigen keuze.
+01f994ed01 Als verplicht werk kiezen
+18a50f3a7e Na het jaarconcert
+b6f9fafe9b De derdejaars nemen afscheid
+3269548817 De optredens van dit jaar zijn voorbij
+20e6674cc0 Na dit concert nemen {0} derdejaars afscheid.
+b7793f6797 De band heeft {0} leden. Er nemen nog geen derdejaars afscheid.
+db29f8058c Vertrekkende derdejaars
+6f0fd6c7ef Tik op een gezicht om terug te kijken op groei en klank.
+18ea650b66 Winter begint · derdejaars nemen afscheid
+6dc9bdf83d Winter begint
+58a4ed4edf {1}In de winter doet de nieuwe band mee aan het ensembleconcours en in maart kijken we terug op het jaar.
+2d6cb2dd0b Concours
+95b226465d Audities
+d8c70e85a6 Gebeurtenis
+f23f577944  (divisie {0})
+92be3ae513  (vorig jaar: {0}{1})
+6cdc0998a2 Rivaliserende school {0}{1} doet ook mee.
+9d1322c6e5 Verplicht werk: {0} → Eigen keuze: {1} · achter elkaar gespeeld
+aeb05a7acd Eigen keuze: {0}
+c5ef32081e . Divisie B stopt bij de provinciale ronde
+4b0d9dc5bb Bijna geen nagalm
+db49d44c46 Nagalm: ongeveer {0} s
+a2be8cf492 Podiumervaring: {0}.
+7bfe3119ec Zaal en optreden
+f45169efb3 Zaal: {5} ({6}). {7}
+314a7aa242 Als je zelf dirigeert, wordt die uitvoering beoordeeld. Grote tempowisselingen zijn lastiger te volgen voor spelers met een zwak ritme.
+33761f736d Optreden starten
+579c33b8c1 Zelf dirigeren
+0d9af288a3 Focus op toetsen
+39746f6339 Eén week verder · uithoudingsvermogen herstellen
+fb1306b018 het laatste optreden van de derdejaars, 
+d67604ae1b Kies een stuk voor het jaarconcert, {0}{1}. Speel het concoursstuk opnieuw of probeer iets nieuws. Een nieuw stuk begint met weinig vertrouwdheid.
+c737713f61 Het concoursstuk
+c62a84cd42 Lezen {0}
+0ab5320763 Jaar {0} · {1} · {2}
+db00a568fa Wat doe je als begeleider?
+6c3fe52f0f Een gesprek
+1b22a97f87 Je antwoord beïnvloedt hoe {0} groeit. Als je verder oefent zonder te antwoorden, verloopt het gesprek.
+0ff5645b8a {2}Jaar {3} · {4}{5}
+6218229d82  · extra nuttig
+8c73f349ee {2} Jaar {3} · {4}{5}
+2b8be60edb Jaar {9}
+fadc771a23 Uitje
+08c954aaee ★ markeert spelers die extra baat hebben bij dit uitje. {0}. Als je verder oefent zonder te kiezen, verloopt de uitnodiging.
+d9d1257f40 {0}Extra nuttig
+dc0f27c89d Andere leden kiezen
+3d127adea8 Leden kiezen
+b3ca69f7b7 {1} ({2} muzikanten)
+e72fd3ff77 Over uitjes
+c653985abe Leden kiezen
+b7a00c7fd8 Wat er veranderde
+e9d7051772 ♪ Op gehoor stemmen
+7146098272 Speel eens per week de toon van het stemapparaat samen met de toon van een lid. Pas de toonhoogte aan tot de zwevingen verdwijnen. Dit verbetert de intonatie van die speler.
+698b659b79 {0}/{1} muzikanten
+94b7869799 {0} gekozen{1}
+7eab4ba6b5 Deze {0} muzikanten meenemen
+f21e41c586 Kies tot {0} muzikanten
+20fc245982 Geen geschikte leden
+c4890d7f7e  · door
+57b30247cc : verplicht werk {0} · eigen keuze {1}
+6c9e4d8186 {0}{1} · {2}{3} (gemiddeld {4} punten{5})
+ea2d1eb2ce  · provinciale vertegenwoordiger
+ec55d831d7 Ensembleconcours · {0}{1} ({2} punten · {3} muzikanten)
+34f56790e6 Bandgemiddelde {0} → {1} · 
+731eb5bdc5 {0}Ervaring Lv{1} ({2})
+15cf3a0b25 ▶ Opname van april
+b51e36cb22 ▶ Laatste optreden
+bb7b5c0295 ⤓ Opslaan
+2edc9daed8 Schooljaar {0} in het kort
+9c0915b763 Nog {0} muzikanten
+a9ea60014b Nog {0}
+24b93a9584 van {3} naar {4}
+0316819f28 Meest gegroeid

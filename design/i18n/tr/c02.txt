@@ -1,0 +1,120 @@
+8dfbb65c6c {3} · Çalışma etkisi +%{4}
+8b03069e1a {1}. ay
+98be53fca6 Geçen yıl bu zaman: {0}
+1fd586b4aa Geçen yıl
+fe9ea3f070 Bu yıl
+2eafedbda2 İl yarışması
+eb3479b81f Bu yıl ve geçen yıl ortalama beceri artışı
+243506b056 {0} müzisyen{1} / {2} yer
+dd228c678b İtibar {0} değerini geçince katılmak isteyen öğrenciler gelir
+d3ba293192 İl çapında tanınıyor
+79b980ce73 Çatlayan notalar: {0}
+46727d5598 Partiler henüz tam oturmadı. {0} yanlış nota var.
+7eb9a06f4b Büyük sorun yok. Ayrıntıları cilalama zamanı.
+dfa43c4caf Çalışmayı gözden geçir
+bf1d4b26d8 Bu alanda becerisi en düşük üç güncel müzisyene kadar gösterir. Dayanıklılık ve aşinalık da performansı etkiler. Bu haftanın çalışmasını açmak için bir yüze dokun. Eser çalışma süresinin dağılımı aynı kalır. Bir alıştırma seçene kadar hiçbir şey değişmez.
+6ffe19e3d1 {1} {2} {3}. Bu haftanın çalışmasını gör
+e8f1048355 {6}. sınıf · {7}
+e2d88f6344 {0}Çalışmayı gözden geçir
+1914035a03 Çalışma odağı
+26f29328e8 Çalışmayı gözden geçirme hakkında
+b6f7344e4f Herkes derin bir nefes aldı. Hava yumuşadı.
+9eca034f43 Tüm bando gergin görünüyor. Neredeyse kimse konuşmuyor.
+92df0df704 Herkes hazır görünüyor. Sessiz bir şakaya bile yer var.
+111361cb27 Herkes sessizce kendi girişini bekliyor.
+bbdee9a960 {0} ({1}) derin bir nefes aldı ve biraz sakinleşti.
+3c9b25f2e6 Eller titriyor: {0} ({1}).
+de095adcd0 Birkaç söz söyle
+a3e2129858 Birlikte nefes alın
+fec92ecb35 Sahne arkası
+f622b3ee43 Toplam iki kez destek verebilirsin. Sahne özgüveni deneyimle artar.
+be2ba08169 Heyecandan donakalanlar: {0}
+d067a271a8 Kendini aşanlar: {0}
+e1ccee4084 Rahat bir performans. Her zamanki gibi çalmak kolay olmalı.
+68980340bd Önemli bir performans. Heyecan bandoyu biraz frenleyebilir.
+304c88fd80 Büyük bir an. Heyecan bazılarının en iyisini vermesini engelleyebilir.
+62da934c58 Bu haftanın çalışması
+ba29998029 İlk üyeler
+76091db964 Yeni üyeler
+72a63aa93d {0}. ay · {1}
+9bcbe086dc A kategorisi
+743ee1cdb4 B kategorisi
+8b353991e5 En az {0} müzisyenle bando bu yıl A kategorisinde yarışıyor. Önce serbest eseri, sonra zorunlu eseri seç. Bölge ve ulusal yarışmayı hedeflemek için ikisini de çal.
+28d75427a1 {0} müzisyenden azla bando B kategorisinde yarışır: tek serbest eser, il yarışmasına kadar. A kategorisine girip ulusalı hedeflemek için yıla en az {1} müzisyenle başla.
+74ce4f48fc Serbest eseri seç. Örnek bando özenli bir yorum çalar; Şimdiki bando senin müzisyenlerini kullanır. Bandoya uygun işaretli eserler güçlü yanları daha çok öne çıkarır.
+930bc18a3d Bandoya uygun ({0})
+b98148951f Seç
+f2afb73ab9 Bu yılın zorunlu eserleri açıklandı. Üçünden birini seç. Yarışmada önce zorunlu eser, ardından {0} çalınır. Jüri ağırlığı zorunlu eser için {1}/10, serbest eser için {2}/10.
+01f994ed01 Zorunlu eser olarak seç
+18a50f3a7e Yıllık konserden sonra
+b6f9fafe9b Son sınıflar ayrılıyor
+3269548817 Bu yılın performansları bitti
+20e6674cc0 Bu konserden sonra {0} son sınıf müzisyen ayrılıyor.
+b7793f6797 Bandonun {0} üyesi var. Henüz ayrılan son sınıf yok.
+db29f8058c Ayrılan son sınıflar
+6f0fd6c7ef Gelişimlerine ve seslerine dönüp bakmak için bir yüze dokun.
+18ea650b66 Kışa başla · son sınıflar ayrılıyor
+6dc9bdf83d Kışa başla
+58a4ed4edf {1}Kışın yeni bando topluluk yarışmasına katılacak, martta da yıla dönüp bakacak.
+2d6cb2dd0b Yarışma
+95b226465d Seçmeler
+d8c70e85a6 Olay
+f23f577944  ({0} kategorisi)
+92be3ae513  (geçen yıl: {0}{1})
+6cdc0998a2 Rakip okul {0}{1} da yarışıyor.
+9d1322c6e5 Zorunlu eser: {0} → Serbest eser: {1} · art arda çalınır
+aeb05a7acd Serbest eser: {0}
+c5ef32081e . B kategorisi il yarışmasında biter
+4b0d9dc5bb Neredeyse hiç yankı yok
+db49d44c46 Yankı: yaklaşık {0} sn
+a2be8cf492 Sahne deneyimi: {0}.
+7bfe3119ec Mekân ve performans
+f45169efb3 Mekân: {5} ({6}). {7}
+314a7aa242 Kendin şeflik edersen o performans değerlendirilir. Büyük tempo dalgalanmalarını ritmi zayıf olanlar zor izler.
+33761f736d Performansı başlat
+579c33b8c1 Kendin şeflik et
+0d9af288a3 Sınavlara odaklan
+39746f6339 Bir hafta ilerle · dayanıklılığı topla
+fb1306b018 son sınıfların son performansı, 
+d67604ae1b Yıllık konser için bir eser seç: {0}{1}. Yarışma eserini tekrar çal ya da yeni bir şey dene. Yeni eser düşük aşinalıkla başlar.
+c737713f61 Yarışma eseri
+c62a84cd42 Okuma {0}
+0ab5320763 {0}. sınıf · {1} · {2}
+db00a568fa Danışman olarak ne yapacaksın?
+6c3fe52f0f Bir sohbet
+1b22a97f87 Cevabın, {0} adlı üyenin gelişimini etkiler. Cevap vermeden çalışmaya devam edersen sohbet geçip gider.
+0ff5645b8a {2}{3}. sınıf · {4}{5}
+6218229d82  · özellikle faydalı
+8c73f349ee {2} {3}. sınıf · {4}{5}
+2b8be60edb {9}. sınıf
+fadc771a23 Etkinlik
+08c954aaee ★ bu etkinlikten özellikle fayda görecekleri gösterir. {0}. Seçim yapmadan çalışmaya devam edersen davet geçip gider.
+d9d1257f40 {0}Özellikle faydalı
+dc0f27c89d Başka üyeler seç
+3d127adea8 Üyeleri seç
+b3ca69f7b7 {1} ({2} müzisyen)
+e72fd3ff77 Etkinlikler hakkında
+c653985abe Üyeleri seç
+b7a00c7fd8 Neler değişti
+e9d7051772 ♪ Kulakla akort
+7146098272 Haftada bir, akort cihazının sesini bir üyenin notasıyla birlikte çal. Vurular kaybolana kadar perdeyi ayarla. Bu, o müzisyenin entonasyonunu geliştirir.
+698b659b79 {0}/{1} müzisyen
+94b7869799 {0} seçildi{1}
+7eab4ba6b5 Bu {0} müzisyeni götür
+f21e41c586 En fazla {0} müzisyen seç
+20fc245982 Uygun üye yok
+c4890d7f7e  · üst tura çıktı
+57b30247cc : zorunlu eser {0} · serbest eser {1}
+6c9e4d8186 {0}{1} · {2}{3} (ortalama {4} puan{5})
+ea2d1eb2ce  · il temsilcisi
+ec55d831d7 Topluluk Yarışması · {0}{1} ({2} puan · {3} müzisyen)
+34f56790e6 Bando ortalaması {0} → {1} · 
+731eb5bdc5 {0}Deneyim Lv{1} ({2})
+15cf3a0b25 ▶ Nisan kaydı
+b51e36cb22 ▶ Son performans
+bb7b5c0295 ⤓ Kaydet
+2edc9daed8 {0} öğretim yılının özeti
+9c0915b763 {0} müzisyen daha
+a9ea60014b {0} daha
+24b93a9584 {3} → {4}
+0316819f28 En çok gelişenler
