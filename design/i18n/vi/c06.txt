@@ -1,0 +1,120 @@
+0ce32fe62c Bè
+61c05304ce  đang tải
+b73f08b5fc  đang phát
+f844e26502 Âm thanh của {0}{1}. Chạm để nghe tất cả
+afe32b8494 Chỉ nghe {0}
+d9cce82cd8 Bản lĩnh sân khấu
+dc4997a7bb {0}Nghe người này
+379d77c418 Năm {0} · 
+6d9ea3aae7 Lúc thu âm
+03c4ae546c Đã đổi chỗ
+c7f325f13f Hoàn tác
+81e830aeda {2}Nghe bè này
+11eb9132fb Tiến bộ từ khi vào ban
+de466d1fb9 Đọc bản nhạc · {0}
+8cc4b47e34 Thói quen: {0}. {1}
+26f177f16a Không có thói quen đáng chú ý.
+a67106acbc {4}Năm {5} · {6}
+a05214e763 Sửa tên
+d54d12f95c Tên
+0ae0692288 Tối đa {8} ký tự
+64f71689e8 Lưu
+3a872d3e71 Đổi chỗ
+67605ec7d0 Đổi nhạc cụ nghĩa là phải xây lại cao độ và âm sắc trên nhạc cụ mới từ cơ bản.
+a40033b637 Kỹ năng và thói quen
+20a7375836 Mọi năm
+a2d92a8803 Năm 1
+7a5db5a1f2 Năm 2
+d069055740 Năm 3
+952d5129ac Mọi nhạc cụ
+c15ccc4dc7 Tất cả
+89130777cc Lọc nhạc cụ: {0}
+729e65c749 Thiếu · −{0} cho bài này
+d56865b62a Thiếu
+c266f53040 {1}: {2}/{3} người
+339345c840 {7}/{8} người
+ab469cc47a Không có thành viên phù hợp
+a38dc9b1c9 Chưa có thành viên
+919d65eb8a  (dự bị cuộc thi)
+fd2125cd62 Năm {0} · {1}{2}
+16e026e7e8 Ban nhạc hiện tại
+2a082e5cf7 Ban nhạc mẫu
+668af16d7e Đang tải. Chạm để hủy
+e72a9bb297 Đang phát. Chạm để dừng
+f4735db860 {1} {0}{2}
+1ca1c622b2 Ban nhạc mẫu: {0} · ai cũng rất giỏi
+fce0bdccee  (chưa học)
+12cdae1ae0 Ban nhạc hiện tại: {0}{1}
+915453a340 Độ khó của bài
+bdf6fbe424 Càng nhiều sao càng cần nhiều thời gian luyện để thuộc bài. Mức thuộc tăng chậm hơn cả khi luyện bài lẫn khi hợp tấu. Người giỏi và người có Đọc nhanh học nhanh hơn. Phần đã thuộc vẫn được giữ.
+64c93413e4 Độ khó của {1}: {2}/5
+5727e5b5f3 Độ khó
+531fc1b754 Năng lực: 
+2a71b52581 Về bài này
+62289758d7 {10}Ban nhạc mẫu
+e48f5bb88b {12}Ban nhạc hiện tại
+66d8da8572 ▶ Nghe ban nhạc mẫu
+fd8a317a7e ▶ Nghe ban nhạc của bạn
+3eea862086  (bài bắt buộc)
+020af8ad7a Xong bài bắt buộc. Tiếp theo là bài tự chọn.
+45290ec359 Bài bắt buộc {0} · Bài tự chọn {1}
+ab63ca1e59 {0}: {1} · bài bắt buộc
+50fafbb8d7 Xong bài bắt buộc. Tiếp tục chỉ huy bài tự chọn.
+5210f68ec3 Cuộc thi hòa tấu nhóm: {0} ({1} người)
+f6dfd8b4b0 {0} người · {1}
+d2624038e2 {0} · thu tại {1}
+5363a89e79 Cho ban nhạc chơi
+81316d2bac Âm thanh hiện tại
+900a8d33c4 Chỉ huy
+d1beddc1a9 Đã tải tệp. Chạm Tiếp tục với bản lưu này.
+edbd5381aa Tiếp tục với bản lưu này
+3b32fdf5c2 Đã đổi chỗ.
+f7504fb98d Đã đổi tên.
+98b42e0c98 Có thành viên muốn tâm sự
+4763ea2f10 Có lời mời ({0})
+3011ef9458 Có thành viên mới
+9b5512b7e6 Chọn bài cho buổi hòa nhạc thường niên
+e0a049ba0c Đã qua {0} tuần{1}
+ec4769f586 Sẽ không có ai chơi. Hãy chọn ít nhất một người.
+68c63cbcb0 Chỉ {0}: {1}
+2a3fa68a87 Chạm lần nữa để bắt đầu lại từ tháng 4 năm đầu
+7b19e48b1d Bắt đầu lại
+384ab4aaa3 Phòng nhạc
+eb0a0dc089 Khoảng 80 m²
+c0c5a1f44d Âm thanh gần và khô. Kèn đồng có thể nghe to, chơi không đều dễ lộ.
+64100eb57b Nhà thể chất
+5721504d4c Trần cao 10 m
+da531d3bfb Trần cao, âm thanh dài và nhòe. Tiếng vọng từ tường khiến người chơi khó nghe nhau.
+421d1badbb Sân khấu ngoài trời
+1cf88623c8 Sân trường
+1e78b3e7cb Gần như không có tiếng vang. Âm thanh tản ra ngoài trời, có tiếng dội trễ từ tòa nhà trường.
+1e49d567bc Nhà văn hóa thành phố
+c54199e1ba 800 chỗ
+fda04074c9 Hội trường đa năng với tiếng vang ngắn hơn, làm lộ rõ chi tiết.
+ff6ead3347 Hội trường trại hè
+439e273cb1 Hội trường gỗ nhỏ
+df1a9c221f Hội trường nhỏ ốp gỗ. Âm thanh ấm, hợp để hợp tấu.
+3d672ff828 Nhà hát tỉnh
+bb7f8bfdfa 1.500 chỗ
+feb00a5f8c Nơi tổ chức vòng tỉnh, với khoảng hai giây tiếng vang ấm và đầy.
+4dc4f6222e Đại sảnh · khu vực / toàn quốc
+2d704a27ca 2.000 chỗ
+77cef7e3ad Nơi tổ chức vòng khu vực và toàn quốc. Tiếng vang dài khiến sân khấu như ở xa.
+4375f1b9e5 Bục chỉ huy
+c34c35c572 Giữa khán phòng
+09ce393eeb Cuối khán phòng
+9cf2ae0f7e Phách đồng âm và độ vang của hợp âm
+df3a935487 Vào nhịp, tempo đều và trường độ
+33fd8ba2b5 Tấn công nốt, hơi thở và nốt bị vỡ
+c68c5ee7f3 Cường độ, co giãn tempo và vibrato
+589ae368e1 Hay cao
+73c670c3d3 Thường chơi hơi cao.
+87e95a2e04 Hay thấp
+0cfea42618 Thường chơi hơi thấp.
+fc9bf96002 Hay vội
+8a3a74ed54 Hay chơi trước phách.
+2772b35192 Hay chậm
+2553781246 Hay vào trễ.
+bb83d9bc68 Chơi to
+b52a3d716a Có thể nổi bật cả khi đệm. Biểu cảm tốt hơn giúp kiểm soát điều này.
+c97f2357c2 Chơi nhỏ

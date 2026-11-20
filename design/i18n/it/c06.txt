@@ -1,0 +1,120 @@
+0ce32fe62c Sezione
+61c05304ce  in caricamento
+b73f08b5fc  in riproduzione
+f844e26502 Suono di {0}{1}. Tocca per sentire tutti
+afe32b8494 Ascolta solo {0}
+d9cce82cd8 Sicurezza sul palco
+dc4997a7bb {0}Ascolta questo musicista
+379d77c418 {0}° anno · 
+6d9ea3aae7 Al momento della registrazione
+03c4ae546c Posti cambiati
+c7f325f13f Annulla
+81e830aeda {2}Ascolta questa sezione
+11eb9132fb Crescita dall'ingresso
+de466d1fb9 Lettura · {0}
+8cc4b47e34 Abitudine: {0}. {1}
+26f177f16a Nessuna abitudine particolare.
+a67106acbc {4}{5}° anno · {6}
+a05214e763 Modifica il nome
+d54d12f95c Nome
+0ae0692288 Fino a {8} caratteri
+64f71689e8 Salva
+3a872d3e71 Cambia posto
+67605ec7d0 Cambiare strumento significa ricostruire da capo intonazione e timbro sul nuovo strumento.
+a40033b637 Abilità e abitudini
+20a7375836 Tutti gli anni
+a2d92a8803 1° anno
+7a5db5a1f2 2° anno
+d069055740 3° anno
+952d5129ac Tutti gli strumenti
+c15ccc4dc7 Tutti
+89130777cc Filtro strumento: {0}
+729e65c749 Mancante · −{0} per questo brano
+d56865b62a Mancante
+c266f53040 {1}: {2}/{3} musicisti
+339345c840 {7}/{8} musicisti
+ab469cc47a Nessun membro corrispondente
+a38dc9b1c9 Ancora nessun membro
+919d65eb8a  (riserva del concorso)
+fd2125cd62 {0}° anno · {1}{2}
+16e026e7e8 Banda attuale
+2a082e5cf7 Banda modello
+668af16d7e Caricamento. Tocca per annullare
+e72a9bb297 In riproduzione. Tocca per fermare
+f4735db860 {1} {0}{2}
+1ca1c622b2 Banda modello: {0} · tutti molto bravi
+fce0bdccee  (non ancora imparato)
+12cdae1ae0 Banda attuale: {0}{1}
+915453a340 Difficoltà del brano
+bdf6fbe424 Più stelle significano più tempo di studio per imparare il brano. La familiarità cresce più lentamente sia nello studio del brano sia nelle prove. I musicisti bravi e chi ha Lettura veloce imparano prima. Quello che un musicista ha già imparato resta.
+64c93413e4 Difficoltà di {1}: {2}/5
+5727e5b5f3 Difficoltà
+531fc1b754 Abilità: 
+2a71b52581 Su questo brano
+62289758d7 {10}Banda modello
+e48f5bb88b {12}Banda attuale
+66d8da8572 ▶ Ascolta la banda modello
+fd8a317a7e ▶ Ascolta la tua banda attuale
+3eea862086  (brano d'obbligo)
+020af8ad7a Brano d'obbligo concluso. Segue il brano a scelta.
+45290ec359 Brano d'obbligo {0} · Brano a scelta {1}
+ab63ca1e59 {0}: {1} · brano d'obbligo
+50fafbb8d7 Brano d'obbligo concluso. Continua a dirigere il brano a scelta.
+5210f68ec3 Concorso d'ensemble: {0} ({1} musicisti)
+f6dfd8b4b0 {0} musicisti · {1}
+d2624038e2 {0} · registrato a {1}
+5363a89e79 Suona la banda
+81316d2bac Suono attuale
+900a8d33c4 Dirigi
+d1beddc1a9 File caricato. Tocca Continua con questo salvataggio.
+edbd5381aa Continua con questo salvataggio
+3b32fdf5c2 Posti cambiati.
+f7504fb98d Nome cambiato.
+98b42e0c98 Un membro ha qualcosa da dirti
+4763ea2f10 È arrivato un invito ({0})
+3011ef9458 Sono arrivati nuovi membri
+9b5512b7e6 Scegli il brano del concerto annuale
+e0a049ba0c Avanzate {0} settimane{1}
+ec4769f586 Non suonerebbe nessuno. Scegli almeno un membro.
+68c63cbcb0 Solo {0}: {1}
+2a3fa68a87 Tocca di nuovo per ricominciare da aprile del primo anno
+7b19e48b1d Ricomincia
+384ab4aaa3 Aula di musica
+eb0a0dc089 Circa 80 m²
+c0c5a1f44d Suono vicino e asciutto. Gli ottoni possono sembrare forti e le imprecisioni si sentono facilmente.
+64100eb57b Palestra
+5721504d4c Soffitto di 10 m
+da531d3bfb Soffitto alto con un suono lungo e confuso. Gli echi delle pareti rendono difficile ascoltarsi a vicenda.
+421d1badbb Palco all'aperto
+1cf88623c8 Cortile della scuola
+1e78b3e7cb Quasi nessun riverbero. Il suono si disperde all'aperto, con un riflesso ritardato dall'edificio scolastico.
+1e49d567bc Teatro civico
+c54199e1ba 800 posti
+fda04074c9 Una sala polivalente con riverbero più breve che rivela i dettagli.
+ff6ead3347 Sala del ritiro
+439e273cb1 Piccola sala in legno
+df1a9c221f Una piccola sala con interni in legno. Il suono caldo è adatto alle prove d'insieme.
+3d672ff828 Teatro provinciale
+bb7f8bfdfa 1.500 posti
+feb00a5f8c La sede del concorso provinciale, con circa due secondi di riverbero ricco e caldo.
+4dc4f6222e Grande sala · regionale / nazionale
+2d704a27ca 2.000 posti
+77cef7e3ad La sede di regionale e nazionale. Il lungo riverbero fa sembrare lontano il palco.
+4375f1b9e5 Podio del direttore
+c34c35c572 Centro della platea
+09ce393eeb Fondo della platea
+9cf2ae0f7e Battimenti all'unisono e risonanza degli accordi
+df3a935487 Attacchi, tempo stabile e durata delle note
+33fd8ba2b5 Attacchi, sostegno del fiato e note stonate
+c68c5ee7f3 Dinamiche, agogica e vibrato
+589ae368e1 Tende a crescere
+73c670c3d3 Spesso suona un po' crescente.
+87e95a2e04 Tende a calare
+0cfea42618 Spesso suona un po' calante.
+fc9bf96002 Corre
+8a3a74ed54 Tende a suonare prima del tempo.
+2772b35192 Rallenta
+2553781246 Tende a entrare in ritardo.
+bb83d9bc68 Suona forte
+b52a3d716a Può emergere anche nell'accompagnamento. Migliorare l'espressione aiuta a controllarlo.
+c97f2357c2 Suona piano

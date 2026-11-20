@@ -1,0 +1,120 @@
+0ce32fe62c Seksi
+61c05304ce  sedang dimuat
+b73f08b5fc  sedang diputar
+f844e26502 Suara {0}{1}. Ketuk untuk mendengar semua
+afe32b8494 Dengarkan hanya {0}
+d9cce82cd8 Ketangguhan di panggung
+dc4997a7bb {0}Dengarkan pemain ini
+379d77c418 Kelas {0} · 
+6d9ea3aae7 Saat rekaman
+03c4ae546c Kursi diubah
+c7f325f13f Urungkan
+81e830aeda {2}Dengarkan seksi ini
+11eb9132fb Perkembangan sejak bergabung
+de466d1fb9 Baca partitur · {0}
+8cc4b47e34 Kebiasaan: {0}. {1}
+26f177f16a Tidak ada kebiasaan khusus.
+a67106acbc {4}Kelas {5} · {6}
+a05214e763 Ubah nama
+d54d12f95c Nama
+0ae0692288 Hingga {8} karakter
+64f71689e8 Simpan
+3a872d3e71 Ganti kursi
+67605ec7d0 Berganti instrumen berarti membangun ulang nada dan warna suara dari dasar di instrumen baru.
+a40033b637 Keahlian dan kebiasaan
+20a7375836 Semua kelas
+a2d92a8803 Kelas 1
+7a5db5a1f2 Kelas 2
+d069055740 Kelas 3
+952d5129ac Semua instrumen
+c15ccc4dc7 Semua
+89130777cc Filter instrumen: {0}
+729e65c749 Kosong · −{0} untuk lagu ini
+d56865b62a Kosong
+c266f53040 {1}: {2}/{3} pemain
+339345c840 {7}/{8} pemain
+ab469cc47a Tidak ada anggota yang cocok
+a38dc9b1c9 Belum ada anggota
+919d65eb8a  (cadangan kompetisi)
+fd2125cd62 Kelas {0} · {1}{2}
+16e026e7e8 Band sekarang
+2a082e5cf7 Band contoh
+668af16d7e Memuat. Ketuk untuk batal
+e72a9bb297 Sedang diputar. Ketuk untuk berhenti
+f4735db860 {1} {0}{2}
+1ca1c622b2 Band contoh: {0} · semua pemain sangat mahir
+fce0bdccee  (belum dipelajari)
+12cdae1ae0 Band sekarang: {0}{1}
+915453a340 Tingkat kesulitan lagu
+bdf6fbe424 Makin banyak bintang, makin lama latihan untuk menguasai lagu. Kehafalan tumbuh lebih lambat baik saat latihan lagu maupun latihan bersama. Pemain mahir dan yang punya Cepat Membaca belajar lebih cepat. Yang sudah dikuasai tetap tersimpan.
+64c93413e4 Kesulitan {1}: {2}/5
+5727e5b5f3 Kesulitan
+531fc1b754 Kemampuan: 
+2a71b52581 Tentang lagu ini
+62289758d7 {10}Band contoh
+e48f5bb88b {12}Band sekarang
+66d8da8572 ▶ Dengarkan band contoh
+fd8a317a7e ▶ Dengarkan band-mu sekarang
+3eea862086  (lagu wajib)
+020af8ad7a Lagu wajib selesai. Berikutnya lagu pilihan.
+45290ec359 Lagu wajib {0} · Lagu pilihan {1}
+ab63ca1e59 {0}: {1} · lagu wajib
+50fafbb8d7 Lagu wajib selesai. Lanjutkan memimpin lagu pilihan.
+5210f68ec3 Kompetisi Ansambel: {0} ({1} pemain)
+f6dfd8b4b0 {0} pemain · {1}
+d2624038e2 {0} · direkam di {1}
+5363a89e79 Mainkan band
+81316d2bac Suara sekarang
+900a8d33c4 Pimpin
+d1beddc1a9 File dimuat. Ketuk Lanjutkan dengan simpanan ini.
+edbd5381aa Lanjutkan dengan simpanan ini
+3b32fdf5c2 Kursi diubah.
+f7504fb98d Nama diubah.
+98b42e0c98 Ada anggota yang ingin bercerita
+4763ea2f10 Ada undangan ({0})
+3011ef9458 Anggota baru datang
+9b5512b7e6 Pilih lagu konser tahunan
+e0a049ba0c Maju {0} minggu{1}
+ec4769f586 Tidak ada yang bermain. Pilih minimal satu anggota.
+68c63cbcb0 Hanya {0}: {1}
+2a3fa68a87 Ketuk lagi untuk mulai ulang dari April tahun pertama
+7b19e48b1d Mulai ulang
+384ab4aaa3 Ruang musik
+eb0a0dc089 Sekitar 80 m²
+c0c5a1f44d Suara dekat dan kering. Brass bisa terdengar keras dan permainan yang tak rata mudah terdengar.
+64100eb57b Aula olahraga
+5721504d4c Plafon 10 m
+da531d3bfb Plafon tinggi dengan suara panjang dan kabur. Gema dinding menyulitkan pemain saling mendengar.
+421d1badbb Panggung terbuka
+1cf88623c8 Halaman sekolah
+1e78b3e7cb Hampir tanpa gema. Suara menyebar di udara terbuka, dengan pantulan terlambat dari gedung sekolah.
+1e49d567bc Gedung Kesenian Kota
+c54199e1ba 800 kursi
+fda04074c9 Aula serbaguna dengan gema lebih pendek yang menonjolkan detail.
+ff6ead3347 Aula perkemahan
+439e273cb1 Aula kayu kecil
+df1a9c221f Aula kecil berinterior kayu. Suaranya hangat, cocok untuk latihan bersama.
+3d672ff828 Gedung Kesenian Provinsi
+bb7f8bfdfa 1.500 kursi
+feb00a5f8c Tempat kompetisi provinsi, dengan sekitar dua detik gema yang kaya dan hangat.
+4dc4f6222e Aula Besar · wilayah / nasional
+2d704a27ca 2.000 kursi
+77cef7e3ad Tempat kompetisi wilayah dan nasional. Gema panjang membuat panggung terasa jauh.
+4375f1b9e5 Podium dirigen
+c34c35c572 Tengah penonton
+09ce393eeb Belakang penonton
+9cf2ae0f7e Dengung unisono dan resonansi akor
+df3a935487 Masuk nada, tempo stabil, dan panjang nada
+33fd8ba2b5 Serangan nada, dukungan napas, dan nada pecah
+c68c5ee7f3 Dinamika, tempo luwes, dan vibrato
+589ae368e1 Cenderung tinggi
+73c670c3d3 Sering bermain sedikit terlalu tinggi.
+87e95a2e04 Cenderung rendah
+0cfea42618 Sering bermain sedikit terlalu rendah.
+fc9bf96002 Terburu-buru
+8a3a74ed54 Cenderung bermain mendahului ketukan.
+2772b35192 Terseret
+2553781246 Cenderung masuk terlambat.
+bb83d9bc68 Bermain keras
+b52a3d716a Bisa menonjol bahkan di iringan. Ekspresi yang lebih baik membantu mengendalikannya.
+c97f2357c2 Bermain pelan

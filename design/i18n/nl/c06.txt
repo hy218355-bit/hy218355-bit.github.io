@@ -1,0 +1,120 @@
+0ce32fe62c Sectie
+61c05304ce  laden
+b73f08b5fc  speelt
+f844e26502 Klank van {0}{1}. Tik om iedereen te horen
+afe32b8494 Alleen {0} beluisteren
+d9cce82cd8 Podiumvertrouwen
+dc4997a7bb {0}Deze speler beluisteren
+379d77c418 Jaar {0} · 
+6d9ea3aae7 Bij de opname
+03c4ae546c Plaatsen gewijzigd
+c7f325f13f Ongedaan maken
+81e830aeda {2}Deze sectie beluisteren
+11eb9132fb Groei sinds de start
+de466d1fb9 Lezen · {0}
+8cc4b47e34 Gewoonte: {0}. {1}
+26f177f16a Geen opvallende gewoonten.
+a67106acbc {4}Jaar {5} · {6}
+a05214e763 Naam wijzigen
+d54d12f95c Naam
+0ae0692288 Maximaal {8} tekens
+64f71689e8 Opslaan
+3a872d3e71 Plaats wijzigen
+67605ec7d0 Van instrument wisselen betekent intonatie en klank op het nieuwe instrument vanaf de basis opbouwen.
+a40033b637 Vaardigheden en gewoonten
+20a7375836 Alle jaren
+a2d92a8803 Jaar 1
+7a5db5a1f2 Jaar 2
+d069055740 Jaar 3
+952d5129ac Alle instrumenten
+c15ccc4dc7 Alle
+89130777cc Instrumentfilter: {0}
+729e65c749 Ontbreekt · −{0} voor dit stuk
+d56865b62a Ontbreekt
+c266f53040 {1}: {2}/{3} muzikanten
+339345c840 {7}/{8} muzikanten
+ab469cc47a Geen leden gevonden
+a38dc9b1c9 Nog geen leden
+919d65eb8a  (concoursreserve)
+fd2125cd62 Jaar {0} · {1}{2}
+16e026e7e8 Huidige band
+2a082e5cf7 Voorbeeldorkest
+668af16d7e Laden. Tik om te annuleren
+e72a9bb297 Speelt. Tik om te stoppen
+f4735db860 {1} {0}{2}
+1ca1c622b2 Voorbeeldorkest: {0} · allemaal zeer bekwaam
+fce0bdccee  (nog niet geleerd)
+12cdae1ae0 Huidige band: {0}{1}
+915453a340 Moeilijkheid van het stuk
+bdf6fbe424 Meer sterren betekent meer oefentijd om het stuk te leren. Vertrouwdheid groeit langzamer, zowel bij stukoefening als bij repetities. Bekwame spelers en wie Snel lezen heeft, leren sneller. Wat een speler al geleerd heeft, blijft behouden.
+64c93413e4 Moeilijkheid {1}: {2}/5
+5727e5b5f3 Moeilijkheid
+531fc1b754 Vaardigheden: 
+2a71b52581 Over dit stuk
+62289758d7 {10}Voorbeeldorkest
+e48f5bb88b {12}Huidige band
+66d8da8572 ▶ Voorbeeldorkest beluisteren
+fd8a317a7e ▶ Je huidige band beluisteren
+3eea862086  (verplicht werk)
+020af8ad7a Verplicht werk klaar. Nu volgt de eigen keuze.
+45290ec359 Verplicht werk {0} · Eigen keuze {1}
+ab63ca1e59 {0}: {1} · verplicht werk
+50fafbb8d7 Verplicht werk klaar. Dirigeer verder met de eigen keuze.
+5210f68ec3 Ensembleconcours: {0} ({1} muzikanten)
+f6dfd8b4b0 {0} muzikanten · {1}
+d2624038e2 {0} · opgenomen in {1}
+5363a89e79 Band laten spelen
+81316d2bac Huidige klank
+900a8d33c4 Dirigeren
+d1beddc1a9 Bestand geladen. Tik op Doorgaan met deze save.
+edbd5381aa Doorgaan met deze save
+3b32fdf5c2 Plaatsen gewijzigd.
+f7504fb98d Naam gewijzigd.
+98b42e0c98 Een lid wil iets met je delen
+4763ea2f10 Er kwam een uitnodiging ({0})
+3011ef9458 Er zijn nieuwe leden
+9b5512b7e6 Kies het stuk voor het jaarconcert
+e0a049ba0c {0} weken verder{1}
+ec4769f586 Er zou niemand spelen. Kies minstens één lid.
+68c63cbcb0 Alleen {0}: {1}
+2a3fa68a87 Tik nogmaals om opnieuw te beginnen vanaf april van het eerste jaar
+7b19e48b1d Opnieuw beginnen
+384ab4aaa3 Muzieklokaal
+eb0a0dc089 Ongeveer 80 m²
+c0c5a1f44d Een dichtbije, droge klank. Koper kan luid lijken en ongelijk spel is goed te horen.
+64100eb57b Gymzaal
+5721504d4c Plafond van 10 m
+da531d3bfb Een hoog plafond met een lange, wazige klank. Echo's van de muren maken het lastig elkaar te horen.
+421d1badbb Buitenpodium
+1cf88623c8 Schoolplein
+1e78b3e7cb Bijna geen nagalm. Het geluid verdwijnt in de open lucht, met een vertraagde weerkaatsing van het schoolgebouw.
+1e49d567bc Stadsschouwburg
+c54199e1ba 800 plaatsen
+fda04074c9 Een multifunctionele zaal met kortere nagalm die details laat horen.
+ff6ead3347 Kampzaal
+439e273cb1 Kleine houten zaal
+df1a9c221f Een kleine zaal met een houten interieur. De warme klank past bij samenrepetities.
+3d672ff828 Provinciaal cultuurhuis
+bb7f8bfdfa 1.500 plaatsen
+feb00a5f8c De zaal van het provinciale concours, met zo'n twee seconden rijke, warme nagalm.
+4dc4f6222e Grote zaal · regionaal / landelijk
+2d704a27ca 2.000 plaatsen
+77cef7e3ad De zaal van de regionale en landelijke ronde. De lange nagalm laat het podium ver weg voelen.
+4375f1b9e5 Dirigentenbok
+c34c35c572 Midden van de zaal
+09ce393eeb Achter in de zaal
+9cf2ae0f7e Zwevingen in unisono en klank van akkoorden
+df3a935487 Inzetten, vast tempo en nootlengtes
+33fd8ba2b5 Aanzet, ademsteun en overslaande tonen
+c68c5ee7f3 Dynamiek, tempovrijheid en vibrato
+589ae368e1 Speelt te hoog
+73c670c3d3 Speelt vaak iets te hoog.
+87e95a2e04 Speelt te laag
+0cfea42618 Speelt vaak iets te laag.
+fc9bf96002 Jaagt
+8a3a74ed54 Speelt vaak voor de tel.
+2772b35192 Sleept
+2553781246 Zet vaak te laat in.
+bb83d9bc68 Speelt luid
+b52a3d716a Kan ook in de begeleiding opvallen. Betere expressie helpt het te beheersen.
+c97f2357c2 Speelt zacht

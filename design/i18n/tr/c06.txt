@@ -1,0 +1,120 @@
+0ce32fe62c Bölüm
+61c05304ce  yükleniyor
+b73f08b5fc  çalıyor
+f844e26502 Ses: {0}{1}. Herkesi duymak için dokun
+afe32b8494 Yalnızca {0} dinle
+d9cce82cd8 Sahne özgüveni
+dc4997a7bb {0}Bu müzisyeni dinle
+379d77c418 {0}. sınıf · 
+6d9ea3aae7 Kayıt anında
+03c4ae546c Yerler değişti
+c7f325f13f Geri al
+81e830aeda {2}Bu bölümü dinle
+11eb9132fb Katılıştan bu yana gelişim
+de466d1fb9 Okuma · {0}
+8cc4b47e34 Alışkanlık: {0}. {1}
+26f177f16a Dikkat çeken bir alışkanlık yok.
+a67106acbc {4}{5}. sınıf · {6}
+a05214e763 Adı düzenle
+d54d12f95c Ad
+0ae0692288 En fazla {8} karakter
+64f71689e8 Kaydet
+3a872d3e71 Yer değiştir
+67605ec7d0 Enstrüman değiştirmek, yeni enstrümanda entonasyonu ve tonu temelden yeniden kurmak demektir.
+a40033b637 Yetenekler ve alışkanlıklar
+20a7375836 Tüm sınıflar
+a2d92a8803 1. sınıf
+7a5db5a1f2 2. sınıf
+d069055740 3. sınıf
+952d5129ac Tüm enstrümanlar
+c15ccc4dc7 Tümü
+89130777cc Enstrüman filtresi: {0}
+729e65c749 Eksik · bu eser için −{0}
+d56865b62a Eksik
+c266f53040 {1}: {2}/{3} müzisyen
+339345c840 {7}/{8} müzisyen
+ab469cc47a Eşleşen üye yok
+a38dc9b1c9 Henüz üye yok
+919d65eb8a  (yarışma yedeği)
+fd2125cd62 {0}. sınıf · {1}{2}
+16e026e7e8 Şimdiki bando
+2a082e5cf7 Örnek bando
+668af16d7e Yükleniyor. İptal için dokun
+e72a9bb297 Çalıyor. Durdurmak için dokun
+f4735db860 {1} {0}{2}
+1ca1c622b2 Örnek bando: {0} · herkes çok yetenekli
+fce0bdccee  (henüz öğrenilmedi)
+12cdae1ae0 Şimdiki bando: {0}{1}
+915453a340 Eser zorluğu
+bdf6fbe424 Daha çok yıldız, eseri öğrenmek için daha çok çalışma demektir. Aşinalık hem eser çalışmasında hem provada daha yavaş artar. Yetenekli müzisyenler ve Hızlı okuma yeteneği olanlar daha çabuk öğrenir. Öğrenilen kısım korunur.
+64c93413e4 Zorluk ({1}): {2}/5
+5727e5b5f3 Zorluk
+531fc1b754 Beceriler: 
+2a71b52581 Bu eser hakkında
+62289758d7 {10}Örnek bando
+e48f5bb88b {12}Şimdiki bando
+66d8da8572 ▶ Örnek bandoyu dinle
+fd8a317a7e ▶ Şimdiki bandonu dinle
+3eea862086  (zorunlu eser)
+020af8ad7a Zorunlu eser bitti. Sırada serbest eser var.
+45290ec359 Zorunlu eser {0} · Serbest eser {1}
+ab63ca1e59 {0}: {1} · zorunlu eser
+50fafbb8d7 Zorunlu eser bitti. Serbest esere şeflik etmeye devam et.
+5210f68ec3 Topluluk Yarışması: {0} ({1} müzisyen)
+f6dfd8b4b0 {0} müzisyen · {1}
+d2624038e2 {0} · kayıt yeri: {1}
+5363a89e79 Bandoyu çaldır
+81316d2bac Şimdiki ses
+900a8d33c4 Şeflik et
+d1beddc1a9 Dosya yüklendi. Bu kayıtla devam et'e dokun.
+edbd5381aa Bu kayıtla devam et
+3b32fdf5c2 Yerler değişti.
+f7504fb98d Ad değişti.
+98b42e0c98 Bir üyenin anlatacakları var
+4763ea2f10 Bir davet geldi ({0})
+3011ef9458 Yeni üyeler geldi
+9b5512b7e6 Yıllık konser eserini seç
+e0a049ba0c {0} hafta ilerlendi{1}
+ec4769f586 Kimse çalmayacak. En az bir üye seç.
+68c63cbcb0 Yalnızca {0}: {1}
+2a3fa68a87 İlk yılın nisanından yeniden başlamak için tekrar dokun
+7b19e48b1d Baştan başla
+384ab4aaa3 Müzik odası
+eb0a0dc089 Yaklaşık 80 m²
+c0c5a1f44d Yakın ve kuru bir ses. Bakırlar yüksek gelebilir, düzensiz çalış kolayca duyulur.
+64100eb57b Spor salonu
+5721504d4c 10 m tavan
+da531d3bfb Yüksek tavan, uzun ve bulanık bir ses. Duvar yankıları müzisyenlerin birbirini duymasını zorlaştırır.
+421d1badbb Açık hava sahnesi
+1cf88623c8 Okul bahçesi
+1e78b3e7cb Neredeyse hiç yankı yok. Ses açık havada dağılır, okul binasından gecikmeli bir yansıma gelir.
+1e49d567bc Kültür Merkezi
+c54199e1ba 800 koltuk
+fda04074c9 Ayrıntıları ortaya çıkaran, daha kısa yankılı çok amaçlı bir salon.
+ff6ead3347 Kamp salonu
+439e273cb1 Küçük ahşap salon
+df1a9c221f Ahşap iç mekânlı küçük bir salon. Sıcak sesi toplu provaya uygundur.
+3d672ff828 İl Kültür Merkezi
+bb7f8bfdfa 1.500 koltuk
+feb00a5f8c İl yarışmasının salonu; yaklaşık iki saniyelik zengin ve sıcak yankı.
+4dc4f6222e Büyük Salon · bölge / ulusal
+2d704a27ca 2.000 koltuk
+77cef7e3ad Bölge ve ulusal yarışmanın salonu. Uzun yankı sahneyi uzak hissettirir.
+4375f1b9e5 Şef kürsüsü
+c34c35c572 Salonun ortası
+09ce393eeb Salonun arkası
+9cf2ae0f7e Unison vuruları ve akor tınısı
+df3a935487 Girişler, sabit tempo ve nota süreleri
+33fd8ba2b5 Atak, nefes desteği ve çatlayan notalar
+c68c5ee7f3 Dinamikler, tempo esnekliği ve vibrato
+589ae368e1 Tiz çalar
+73c670c3d3 Sık sık biraz tiz çalar.
+87e95a2e04 Pes çalar
+0cfea42618 Sık sık biraz pes çalar.
+fc9bf96002 Acele eder
+8a3a74ed54 Vuruştan önce çalma eğiliminde.
+2772b35192 Ağırdan alır
+2553781246 Geç girme eğiliminde.
+bb83d9bc68 Yüksek sesle çalar
+b52a3d716a Eşlikte bile öne çıkabilir. İfadeyi geliştirmek bunu kontrol etmeye yardım eder.
+c97f2357c2 Hafif çalar
