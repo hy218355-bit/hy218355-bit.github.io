@@ -1,0 +1,100 @@
+75504f9a0d Distinguir los batimentos aún le cuesta.
+67a9a844f2 Practicó afinar de oído. {0}
+82d8b5a803 No fue seleccionado en la audición para el concurso de {0}.
+e0f79c23af Más tarde fue seleccionado para el concurso de {0}.
+65821a8b5c Fue seleccionado ya en primero para el concurso de {0}.
+3d5f088a55  (toca todo el mundo)
+d116e625e7 Ya está la formación para {0}. Tocarán {1} músicos{2}.
+12ffcf9646 {0} {1} · obra obligatoria
+bdab1b1739  y 
+e009cbc424 A algunos se les iluminaron los ojos al ver {0}.
+600b9398c8 Al terminar sonó un gran aplauso. Parece que {0} alumnos de primero piensan en unirse.
+59a9e13c68 Los aplausos fueron escasos, pero {0} alumnos de primero parecen interesados.
+c2d144a215 El sonido aún no empastaba, pero tocaron hasta el final. Puede que {0} alumnos de primero vengan a ver.
+9c5c3544d3 La gente del barrio comercial acompañó con palmas. Todos volvieron sonriendo.
+321bc3158d Los transeúntes se pararon a escuchar. También descubrieron lo difícil que es tocar al aire libre.
+56b51f3055 Al aire libre, sin reverberación, se oía cada imperfección.
+fb6726fb11 El gimnasio se llenó y pidieron un bis. Los compañeros de clase vinieron a decir que fue increíble.
+f8f1edaa94 Familias y compañeros de clase dieron un cálido aplauso.
+6105919b6c La reverberación del gimnasio pudo con la banda, pero el público escuchó hasta el final.
+cd4403db93 Desde la sala llena, el aplauso no terminaba nunca. Se oyó a gente decir que esperaba con ganas el año que viene.
+ac25841bcd El público aplaudió con fuerza. Todos bajaron del escenario radiantes.
+685809e9e6 No salió todo como esperaban, pero tocaron hasta el final y recibieron un cálido aplauso.
+4fb3855c6c Desde la sala llena, el aplauso no terminaba nunca. Los de tercero tenían los ojos rojos.
+95804b4352 El público aplaudió con fuerza. Los de tercero bajaron del escenario radiantes.
+ab9d575d3d No salió todo como esperaban, pero los de tercero tocaron hasta el final y recibieron un cálido aplauso.
+8bac1e2215 El profesor de otra escuela dejó un comentario: «{0}»
+921af80c97 A fuerza de actuaciones, {0} aprendió la habilidad {1}{2}. {3}.
+a3f04397f8 En {0}, los nervios le dejaron la mente en blanco.
+09ee296c67 En {0} sacó su mejor sonido hasta la fecha.
+3490ce40f3 A {0} le pudieron los nervios en la actuación.
+cc7371c918 {0} tocó por encima de su nivel habitual en la actuación.
+9ad09688e7 subió
+e8cdcb96cd bajó
+b877066be4 La reputación de la banda {0} ({1} → {2}).
+eb81a76c35 {0}.º año: {1}
+9403ae547f Tras oír la actuación, {0} vino al aula de música: «Yo también quiero entrar».
+2949b49469  (Categoría B)
+6f7f92a720  (Categoría A)
+231a2363f3  (obligatoria {0} · libre {1})
+dc2f8aeb3c . ¡Seleccionados para {0}!
+fcc5a47300 . La Categoría B termina en el provincial.
+a289136c9b . No lograron pasar de ronda.
+bb6aade238 Resultado de {0}{1}: {2}{3}{4}
+a6c4bd09d2 ¡Este año quedamos por encima!
+2c0fea2fb9 Todavía no los alcanzamos.
+a468c0c577 Rival {0}: {1} (media {2}). {3}
+0d3cefbafd El rival {0} obtuvo {1}{2} en el provincial de la Categoría A.
+b5220eba96 Los que fueron reserva en el concurso vuelven a tocar con todos desde el otoño.
+c6b82b54a0 la última actuación de los de tercero
+77d4fee7d3 Próxima actuación
+565e7d9e74 Terminó la temporada de concursos. {0}: el concierto anual en {1}.
+54cf81b7f3 Terminaron las vacaciones de verano y empezó el segundo trimestre.
+21ac5a240f Decidieron volver a tocar en el concierto anual la obra del concurso, {0}.
+bbf715e611 Decidieron estrenar {0} en el concierto anual.
+0a28f9f3b2 Tras el concierto anual, se retiraron {0} alumnos de tercero.
+ba6d4d85b8 El concierto anual cerró las actuaciones del año.
+e396aee4fb Nueva formación
+94028b7212 Fundamentos a fondo
+2b378c826a Notas largas y escalas todo el invierno. Mejora el punto débil de cada miembro
+e18c7bad76 Apostar por los conjuntos
+45760ba175 Más práctica en grupos pequeños. Prepara el concurso de conjuntos y educa el oído para escucharse
+611212e916 Compaginarlo con los estudios
+5a6e99414f Prácticas más cortas por los exámenes y el cambio de curso. La motivación y la energía se recuperan bien
+c722d10389 Se retiró la primera generación que entró contigo como responsable. La historia de la banda continúa.
+9284a11fe6 Se retiraron {0} alumnos de tercero y 
+da522c2805 {0}comenzó una nueva banda con {1} alumnos de primero y segundo. {2}
+185bcc09eb Plan de invierno: {0}. {1}.
+8f46fddbf9 Concurso de conjuntos {0}
+2f0aeffe43  (representante provincial)
+7d7bf72c47 Participó en el Concurso de conjuntos de {0} y obtuvo {1}{2}.
+c1a54480da . ¡Seleccionados para representar a la provincia!
+c3f1fe1a1f Participaron en el Concurso de conjuntos con {1} músicos ({0}). {2}{3} ({4} puntos)
+1e998896d4 Despidieron con música a los mayores en la graduación.
+92bf8bb434 Graduación. Los de primero y segundo despidieron con música a {0}.
+c43b461eb2 Marzo. En el aula de música, durante las vacaciones de primavera, se prepararon para el nuevo año.
+9911e9bf37 Tocar en el escenario del concurso
+319b2ffc1c Ganar oro en un concurso
+d6d22c3777 Llegar al regional
+94e5cc1287 Llegar al nacional
+b8de20dc1e Tocar un solo
+2986b21ae0 Ser jefe de sección
+54ecac05a3 Participar en el concurso de conjuntos
+485d2433f9 Tener dos habilidades
+60bf469178 Tocar tan bien como un mayor al que admiro
+f970b60b32 Que no me puedan los nervios en las actuaciones
+9a9c1253b4 Ser un mayor que sepa enseñar a los menores
+87431895f2 Decirle a alguien lo que siento
+c6bdbecc97 Tocar tan bien como {0}, a quien admiro
+03c028311b Se cumplió el sueño: {0}.
+68b22f0420 Siguiente sueño: {0}.
+e13610ba60 Se cumplió el sueño de {0}: {1}. {2}
+9946aa1aaf Instituto Kazekawa
+98d350b7ca Instituto Sakuragaoka
+6b34ba16a7 Instituto Aohama
+37d3f062f6 Instituto Shirasagi Gakuen
+74ee96f4e4 Instituto Tsukimidai
+ef27a7ae80 Instituto
+c214faf82f Primer oro
+6290fe9e3a Ganar oro en un concurso de bandas
+9dc7fb7b1d Primera clasificación

@@ -1,0 +1,100 @@
+75504f9a0d Die Schwebungen herauszuhören, fällt noch schwer.
+67a9a844f2 Nach Gehör gestimmt. {0}
+82d8b5a803 Beim Vorspiel für den Wettbewerb {0} nicht ausgewählt.
+e0f79c23af Nachträglich für den Wettbewerb {0} ausgewählt.
+65821a8b5c Schon als Erstklässler für den Wettbewerb {0} ausgewählt.
+3d5f088a55  (alle spielen mit)
+d116e625e7 Die Besetzung für {0} steht. {1} Spieler treten an{2}.
+12ffcf9646 {0} {1} · Pflichtstück
+bdab1b1739  und 
+e009cbc424 Manche bekamen beim Anblick von {0} leuchtende Augen.
+600b9398c8 Nach dem Spiel gab es großen Applaus. {0} Erstklässler überlegen wohl, beizutreten.
+59a9e13c68 Der Applaus war spärlich, aber {0} Erstklässler scheinen interessiert.
+c2d144a215 Der Klang war noch nicht einheitlich, aber die Band spielte bis zum Schluss. {0} Erstklässler kommen vielleicht vorbei.
+9c5c3544d3 Die Leute aus der Einkaufsstraße klatschten mit. Alle kamen lächelnd zurück.
+321bc3158d Passanten blieben stehen und hörten zu. Die Band lernte, wie schwer es draußen ist.
+56b51f3055 Draußen ohne Nachhall war jede Unsauberkeit zu hören.
+fb6726fb11 Die Turnhalle war voll, und es gab Zugaberufe. Mitschüler kamen und sagten, wie toll es war.
+f8f1edaa94 Familien und Mitschüler spendeten herzlichen Applaus.
+6105919b6c Der Hall der Turnhalle verschluckte die Band, aber das Publikum hörte bis zum Ende zu.
+cd4403db93 Im vollen Saal wollte der Applaus nicht enden. Man hörte, dass sich viele schon aufs nächste Jahr freuen.
+ac25841bcd Das Publikum applaudierte kräftig. Alle verließen strahlend die Bühne.
+685809e9e6 Nicht alles lief nach Plan, aber die Band spielte bis zum Schluss und bekam herzlichen Applaus.
+4fb3855c6c Im vollen Saal wollte der Applaus nicht enden. Die Drittklässler hatten rote Augen.
+95804b4352 Das Publikum applaudierte kräftig. Die Drittklässler verließen strahlend die Bühne.
+ab9d575d3d Nicht alles lief nach Plan, aber die Drittklässler spielten bis zum Schluss und bekamen herzlichen Applaus.
+8bac1e2215 Die Lehrkraft einer anderen Schule gab eine Rückmeldung: „{0}“
+921af80c97 Durch viele Auftritte hat {0} die Fähigkeit {1}{2} erlernt. {3}.
+a3f04397f8 Bei {0} vor Lampenfieber einen Blackout gehabt.
+09ee296c67 Bei {0} den bisher besten Klang erzeugt.
+3490ce40f3 {0} wurde vom Lampenfieber überwältigt.
+cc7371c918 {0} spielte beim Auftritt über dem gewohnten Niveau.
+9ad09688e7 ist gestiegen
+e8cdcb96cd ist gesunken
+b877066be4 Der Ruf der Band {0} ({1} → {2}).
+eb81a76c35 {0}. Klasse: {1}
+9403ae547f Nach dem Konzert kam {0} in den Musikraum: „Ich will auch mitmachen.“
+2949b49469  (Klasse B)
+6f7f92a720  (Klasse A)
+231a2363f3  (Pflicht {0} · Wahl {1})
+dc2f8aeb3c . Weiter zum {0}!
+fcc5a47300 . Klasse B endet beim Landeswettbewerb.
+a289136c9b . Nicht weitergekommen.
+bb6aade238 Ergebnis {0}{1}: {2}{3}{4}
+a6c4bd09d2 Dieses Jahr lagen wir vorn!
+2c0fea2fb9 Noch nicht ganz dran.
+a468c0c577 Rivale {0}: {1} (Schnitt {2}). {3}
+0d3cefbafd Rivale {0} erreichte beim Landeswettbewerb Klasse A {1}{2}.
+b5220eba96 Wer beim Wettbewerb Ersatz war, spielt ab Herbst wieder mit allen.
+c6b82b54a0 der letzte Auftritt der Drittklässler
+77d4fee7d3 Nächster Auftritt
+565e7d9e74 Die Wettbewerbssaison ist vorbei. {0}: das Jahreskonzert im {1}.
+54cf81b7f3 Die Sommerferien sind vorbei, das zweite Halbjahr beginnt.
+21ac5a240f Beim Jahreskonzert soll das Wettbewerbsstück {0} noch einmal erklingen.
+bbf715e611 Fürs Jahreskonzert wagt sich die Band neu an {0}.
+0a28f9f3b2 Nach dem Jahreskonzert haben sich {0} Drittklässler verabschiedet.
+ba6d4d85b8 Das Jahreskonzert beschloss die Auftritte des Jahres.
+e396aee4fb Neue Besetzung
+94028b7212 Grundlagen vertiefen
+2b378c826a Den ganzen Winter lange Töne und Tonleitern. Die Schwächen aller wachsen
+e18c7bad76 Auf Ensembles setzen
+45760ba175 Mehr Üben in kleinen Gruppen. Stärkt für den Ensemblewettbewerb und schult das Aufeinanderhören
+611212e916 Mit der Schule vereinbaren
+5a6e99414f Kürzere Proben wegen Prüfungen und Versetzung. Motivation und Ausdauer erholen sich gut
+c722d10389 Der erste Jahrgang, der mit dir begann, hat sich verabschiedet. Die Geschichte der Band geht weiter.
+9284a11fe6 {0} Drittklässler haben sich verabschiedet, und 
+da522c2805 {0}eine neue Band mit {1} Erst- und Zweitklässlern hat begonnen. {2}
+185bcc09eb Winterplan: {0}. {1}.
+8f46fddbf9 Ensemblewettbewerb {0}
+2f0aeffe43  (Landesvertreter)
+7d7bf72c47 Beim Ensemblewettbewerb {0} angetreten und {1}{2} erreicht.
+c1a54480da . Als Landesvertreter ausgewählt!
+c3f1fe1a1f Beim Ensemblewettbewerb mit {1} Spielern angetreten ({0}). {2}{3} ({4} Punkte)
+1e998896d4 Die Abschlussklasse bei der Abschlussfeier mit Musik verabschiedet.
+92bf8bb434 Abschlussfeier. Die Erst- und Zweitklässler verabschiedeten {0} mit Musik.
+c43b461eb2 März. In den Frühjahrsferien bereitete sich die Band im Musikraum auf das neue Jahr vor.
+9911e9bf37 Auf der Wettbewerbsbühne stehen
+319b2ffc1c Gold bei einem Wettbewerb gewinnen
+d6d22c3777 Zum Regionalwettbewerb kommen
+94e5cc1287 Zum Bundeswettbewerb kommen
+b8de20dc1e Ein Solo spielen
+2986b21ae0 Registerführung übernehmen
+54ecac05a3 Beim Ensemblewettbewerb antreten
+485d2433f9 Zwei Fähigkeiten haben
+60bf469178 So gut spielen wie ein älteres Vorbild
+f970b60b32 Das Lampenfieber besiegen
+9a9c1253b4 Jüngeren etwas beibringen können
+87431895f2 Jemandem sagen, was ich fühle
+c6bdbecc97 So gut spielen wie {0}, mein Vorbild
+03c028311b Der Traum ist wahr geworden: {0}.
+68b22f0420 Nächster Traum: {0}.
+e13610ba60 Der Traum von {0} ist wahr geworden: {1}. {2}
+9946aa1aaf Kazekawa-Oberschule
+98d350b7ca Sakuragaoka-Oberschule
+6b34ba16a7 Aohama-Oberschule
+37d3f062f6 Shirasagi-Gakuen-Oberschule
+74ee96f4e4 Tsukimidai-Oberschule
+ef27a7ae80 Oberschule
+c214faf82f Erstes Gold
+6290fe9e3a Gold bei einem Bandwettbewerb gewinnen
+9dc7fb7b1d Erstes Weiterkommen

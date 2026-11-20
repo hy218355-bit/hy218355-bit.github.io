@@ -1,0 +1,100 @@
+75504f9a0d Entendre les battements reste difficile.
+67a9a844f2 S'est exercé à accorder à l'oreille. {0}
+82d8b5a803 N'a pas été retenu à l'audition pour le concours {0}.
+e0f79c23af A été retenu plus tard pour le concours {0}.
+65821a8b5c A été retenu dès la première année pour le concours {0}.
+3d5f088a55  (tout le monde joue)
+d116e625e7 La formation pour {0} est fixée. {1} musiciens joueront{2}.
+12ffcf9646 {0} {1} · morceau imposé
+bdab1b1739  et 
+e009cbc424 Certains avaient les yeux brillants en voyant {0}.
+600b9398c8 De grands applaudissements ont suivi. {0} élèves de première année semblent envisager de rejoindre l'orchestre.
+59a9e13c68 Les applaudissements étaient clairsemés, mais {0} élèves de première année semblent intéressés.
+c2d144a215 Le son manquait encore d'unité, mais l'orchestre a joué jusqu'au bout. {0} élèves de première année pourraient venir voir.
+9c5c3544d3 Les commerçants du quartier ont tapé dans leurs mains. Tout le monde est revenu le sourire aux lèvres.
+321bc3158d Les passants se sont arrêtés pour écouter. L'orchestre a découvert la difficulté de jouer en plein air.
+56b51f3055 En plein air, sans réverbération, chaque imperfection s'entendait.
+fb6726fb11 Le gymnase était plein et le public a réclamé un rappel. Des camarades de classe sont venus dire que c'était génial.
+f8f1edaa94 Familles et camarades de classe ont applaudi chaleureusement.
+6105919b6c La réverbération du gymnase a submergé l'orchestre, mais le public a écouté jusqu'au bout.
+cd4403db93 Dans la salle comble, les applaudissements n'en finissaient pas. Certains disaient avoir hâte d'être à l'an prochain.
+ac25841bcd Le public a chaleureusement applaudi. Tout le monde a quitté la scène le visage rayonnant.
+685809e9e6 Tout ne s'est pas passé comme prévu, mais l'orchestre a joué jusqu'au bout sous de chaleureux applaudissements.
+4fb3855c6c Dans la salle comble, les applaudissements n'en finissaient pas. Les terminales avaient les yeux rouges.
+95804b4352 Le public a chaleureusement applaudi. Les terminales ont quitté la scène, rayonnants.
+ab9d575d3d Tout ne s'est pas passé comme prévu, mais les terminales ont joué jusqu'au bout sous de chaleureux applaudissements.
+8bac1e2215 Le professeur d'un autre lycée a laissé un commentaire : « {0} »
+921af80c97 À force de concerts, {0} a acquis la compétence {1}{2}. {3}.
+a3f04397f8 Le trac a tout effacé de sa tête lors de {0}.
+09ee296c67 A sorti son plus beau son à ce jour lors de {0}.
+3490ce40f3 {0} s'est laissé submerger par le trac.
+cc7371c918 {0} a joué au-dessus de son niveau habituel.
+9ad09688e7 a augmenté
+e8cdcb96cd a baissé
+b877066be4 La réputation de l'orchestre {0} ({1} → {2}).
+eb81a76c35 {0}e année : {1}
+9403ae547f Après avoir entendu le concert, {0} est venu en salle de musique : « Je veux rejoindre l'orchestre moi aussi. »
+2949b49469  (Division B)
+6f7f92a720  (Division A)
+231a2363f3  (imposé {0} · libre {1})
+dc2f8aeb3c . Qualifiés pour {0} !
+fcc5a47300 . La Division B s'arrête au départemental.
+a289136c9b . Pas de qualification.
+bb6aade238 Résultat de {0}{1} : {2}{3}{4}
+a6c4bd09d2 Cette année, c'est nous qui sommes devant !
+2c0fea2fb9 Pas encore à leur niveau.
+a468c0c577 Rival {0} : {1} (moyenne {2}). {3}
+0d3cefbafd Le rival {0} a obtenu {1}{2} au départemental en Division A.
+b5220eba96 Les remplaçants du concours rejoueront avec tout le monde dès l'automne.
+c6b82b54a0 le dernier concert des terminales
+77d4fee7d3 Prochain concert
+565e7d9e74 La saison des concours est finie. {0} : le concert annuel en {1}.
+54cf81b7f3 Les vacances d'été sont finies, le deuxième trimestre commence.
+21ac5a240f L'orchestre a décidé de rejouer le morceau du concours, {0}, au concert annuel.
+bbf715e611 L'orchestre a décidé de s'attaquer à {0} pour le concert annuel.
+0a28f9f3b2 Après le concert annuel, {0} terminales ont pris leur retraite.
+ba6d4d85b8 Le concert annuel a clôturé les concerts de l'année.
+e396aee4fb Nouvelle formation
+94028b7212 Bases en profondeur
+2b378c826a Sons filés et gammes tout l'hiver. Le point faible de chacun progresse
+e18c7bad76 Miser sur les ensembles
+45760ba175 Plus de travail en petits groupes. Prépare le concours d'ensembles et développe l'écoute mutuelle
+611212e916 Concilier avec les études
+5a6e99414f Répétitions plus courtes pour les examens et le passage en classe supérieure. Motivation et énergie se rétablissent bien
+c722d10389 La première promo arrivée avec vous a pris sa retraite. L'histoire de l'orchestre continue.
+9284a11fe6 {0} terminales ont pris leur retraite, et 
+da522c2805 {0}un nouvel orchestre de {1} élèves de 1re et 2e année a commencé. {2}
+185bcc09eb Programme d'hiver : {0}. {1}.
+8f46fddbf9 Concours d'ensembles {0}
+2f0aeffe43  (représentant départemental)
+7d7bf72c47 A participé au Concours d'ensembles {0} et obtenu {1}{2}.
+c1a54480da . Sélectionnés pour représenter le département !
+c3f1fe1a1f Participation au Concours d'ensembles avec {1} musiciens ({0}). {2}{3} ({4} points)
+1e998896d4 A joué pour dire au revoir aux aînés à la remise des diplômes.
+92bf8bb434 Remise des diplômes. Les 1re et 2e années ont joué pour dire au revoir à {0}.
+c43b461eb2 Mars. Dans la salle de musique, pendant les vacances de printemps, l'orchestre a préparé la nouvelle année.
+9911e9bf37 Jouer sur la scène du concours
+319b2ffc1c Gagner l'or à un concours
+d6d22c3777 Aller au régional
+94e5cc1287 Aller au national
+b8de20dc1e Jouer un solo
+2986b21ae0 Devenir chef de pupitre
+54ecac05a3 Participer au concours d'ensembles
+485d2433f9 Avoir deux compétences
+60bf469178 Jouer aussi bien qu'un aîné que j'admire
+f970b60b32 Ne plus me laisser vaincre par le trac
+9a9c1253b4 Devenir un aîné capable d'enseigner aux plus jeunes
+87431895f2 Dire à quelqu'un ce que je ressens
+c6bdbecc97 Jouer aussi bien que {0}, que j'admire
+03c028311b Le rêve s'est réalisé : {0}.
+68b22f0420 Prochain rêve : {0}.
+e13610ba60 Le rêve de {0} s'est réalisé : {1}. {2}
+9946aa1aaf Lycée Kazekawa
+98d350b7ca Lycée Sakuragaoka
+6b34ba16a7 Lycée Aohama
+37d3f062f6 Lycée Shirasagi Gakuen
+74ee96f4e4 Lycée Tsukimidai
+ef27a7ae80 Lycée
+c214faf82f Premier or
+6290fe9e3a Gagner l'or à un concours d'orchestres
+9dc7fb7b1d Première qualification
