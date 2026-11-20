@@ -32,6 +32,17 @@ const SAMPLE_TUNE = A4 / 440;
 // 録音ごとの音程のくせ（目録の c：その録音が名目の高さより何セント高いか。ゆっくり吹いた部分を測った）を打ち消す倍率
 const smpTune = smp => SAMPLE_TUNE * Math.pow(2, -(smp.c || 0) / 1200);
 const SUS_GAIN = 5, HIT_GAIN = 1.31;
+/* 強さと音色：管楽器は強く吹くほど高い倍音が増えて明るくなり、弱く吹くほどやわらかくなる。
+   録音の強弱段（弱い録音・強い録音）は強さ 0.35〜0.75 のあいだでしか入れかわらないので、その外（f より上・mp より下）と、
+   段が1つしかない録音（アルトサックス・ピッコロなど）では、どれだけ強く吹いても同じ音色のまま音量だけが変わっていた。
+   高い倍音の量（基音の約3.5倍より上）を、強さにつれて足し引きする。値は「強さ1あたり何dB」（楽器の種類ごと）。
+   TILT_ONE は段が1つの録音の 0.35〜0.75 のあいだの傾き（段のある録音では、録音の入れかわりがその役をする）。
+   聞こえる大きさ（K特性）が変わらないよう、明るくしたぶん全体を少し下げ、やわらかくしたぶん少し上げる
+   （TILT_COMP：足し引きしたdBのうち大きさに出る割合。[引くとき, 足すとき]。楽器ごとに3つの高さで、響きなしの1音を測った平均）。
+   聴くときの音だけで、採点には関わらない */
+const TILT = {brass: 14, sax: 12, reed: 12, clar: 12, fl: 10, string: 8}, TILT_ONE = 18;
+const TILT_COMP = {brass: [0.08, 0.45], sax: [0.2, 0.4], reed: [0.2, 0.3], clar: [0.15, 0.4], fl: [0.03, 0.08], string: [0.1, 0.12]};
+const TILT_LO = 0.35, TILT_HI = 0.75;
 
 function decodeBuf(ac, ab){
   return new Promise((res, rej) => {
@@ -201,7 +212,13 @@ class SampleVoice {
     this.in = ac.createGain();
     this.lp = ac.createBiquadFilter(); this.lp.type = 'lowpass'; this.lp.Q.value = 0.5; this.lp.frequency.value = 16000;
     this.in.connect(this.lp);
-    let node = this.lp;
+    // 強さにつれて動かす高い倍音の量（128サンプルごとに計算すれば足りるので、端末に負担をかけない）
+    this.tilt = ac.createBiquadFilter(); this.tilt.type = 'highshelf'; this.tilt.frequency.value = 2000; this.tilt.gain.value = 0;
+    try{ this.tilt.gain.automationRate = 'k-rate'; this.tilt.frequency.automationRate = 'k-rate'; }catch(e){}
+    this.tiltK = TILT[this.inst.fam] || 0; this.tiltComp = TILT_COMP[this.inst.fam] || [0, 0];
+    this.tiltT = 0; this.tiltDb = null; this.tiltFc = 2000; this.layered = new Map();
+    this.lp.connect(this.tilt);
+    let node = this.tilt;
     if(this.cfg.form){
       const [f, db, q] = this.cfg.form, pk = ac.createBiquadFilter();
       pk.type = 'peaking'; pk.frequency.value = f; pk.gain.value = db; pk.Q.value = q;
@@ -217,6 +234,33 @@ class SampleVoice {
   }
   start(){}
   stop(t){ for(const s of this.srcs){ try{ s.stop(t); }catch(e){} } }
+  // その高さに、弱い録音と強い録音の両方があるか（なければ、強弱の全域で音色を動かす）
+  hasLayers(bank, midi){
+    const key = (bank === this.stac ? 's' : 'b') + Math.round(midi);
+    if(!this.layered.has(key)) this.layered.set(key, bank.layers.length > 1 && pickSample(bank, midi, 0, {rank: this.rank}) !== pickSample(bank, midi, 1, {rank: this.rank}));
+    return this.layered.get(key);
+  }
+  // 強さ v のときに足し引きする高い倍音の量（dB）
+  tiltAt(v, layered){
+    const c = clamp(v, TILT_LO, TILT_HI);
+    return this.tiltK * (v - c) + (layered ? 0 : TILT_ONE * (c - (TILT_LO + TILT_HI) / 2));
+  }
+  // 音の出だしで音色を置く。つながる音は、前の音の音色からなめらかに移す。予約の時刻は前へ戻さない
+  setTilt(db, fc, t, glide){
+    t = Math.max(t, this.tiltT + 0.001);
+    const g = this.tilt.gain, f = this.tilt.frequency;
+    if(glide && this.tiltDb != null){
+      g.setValueAtTime(this.tiltDb, t); g.linearRampToValueAtTime(db, t + 0.03);
+      f.setValueAtTime(this.tiltFc, t); f.linearRampToValueAtTime(fc, t + 0.03);
+      t += 0.03;
+    } else { g.setValueAtTime(db, t); f.setValueAtTime(fc, t); }
+    this.tiltDb = db; this.tiltFc = fc; this.tiltT = t;
+  }
+  rampTilt(db, t){
+    if(t <= this.tiltT + 0.001) return;
+    this.tilt.gain.linearRampToValueAtTime(db, t);
+    this.tiltDb = db; this.tiltT = t;
+  }
 
   play(n, next, T0){
     const ac = this.ac, tb = this.tb, cfg = this.cfg;
@@ -225,7 +269,10 @@ class SampleVoice {
     const smooth = joined && (n.slur || n.art === 'tie');
     // 短い音はスタッカートの録音をそのまま鳴らす
     const short = this.stac && !smooth && (n.art === 'stac' || n.d < 0.3);
-    const env = n.env, vMax = env.reduce((a, [, v]) => Math.max(a, v), 0);
+    // 歌い方の仕上げ（n.sg：出だしと終わりのdB）は、その音を吹く強さに直して使う（強く吹けば音色も明るくなる）。音量は強さの1.8乗なので、36dBで10倍
+    // いちばん強い音（強さ1）より上へはふくらませない
+    const sg = n.sg, env = sg ? n.env.map(([dt, v]) => [dt, clamp(v * Math.pow(10, (sg[0] + (sg[1] - sg[0]) * (n.d > 0 ? Math.min(1, dt / n.d) : 0)) / 36), 0.04, 1)]) : n.env;
+    const vMax = env.reduce((a, [, v]) => Math.max(a, v), 0);
     let smp = short ? pickSample(this.stac, n.midi - (cfg.shift || 0), vMax, {key: n.key}) : pickSample(this.bank, n.midi - (cfg.shift || 0), vMax, {rank: this.rank});
     // 短い音で鳴らす録音（強弱の段を混ぜるときは2つ）。同じ高さの短い音が続くとき、同じ録音をくり返すと機械的に聞こえる（マシンガン）。
     // 直前に使った録音なら、近くの別の録音にかえる
@@ -238,8 +285,11 @@ class SampleVoice {
     const legNext = !!(next && next.join);
     const endT = Math.max(s + 0.03, Math.min(T0 + n.t + n.d, nextS - 0.004));
     const v0 = env[0][1], vEnd = env[env.length - 1][1];
-    const lv = v => this.gain * (0.03 + 0.97 * Math.pow(v, 1.8));
     const f = mtof(n.midi);
+    // 強さと音色：明るくしたぶんは音量で引いて、聞こえる大きさを保つ
+    const layered = this.hasLayers(short ? this.stac : this.bank, n.midi - (cfg.shift || 0));
+    const td = v => this.tiltAt(v, layered), fc = clamp(3.5 * f, 700, 4500);
+    const lv = v => { const db = td(v); return this.gain * (0.03 + 0.97 * Math.pow(v, 1.8)) * Math.pow(10, -this.tiltComp[db > 0 ? 1 : 0] * db / 20); };
     // 明るさ：弱い音・音色の育っていない奏者ほどこもる。低く下げて使う録音（バスクラなど）は lp で丸める
     const cut = clamp(f * (cfg.lp || 40) * lerp(0.55, 1, vMax) * (0.45 + 0.55 * (n.T ?? 1)), 300, 16000);
     // つながる音では、前の音の尾を急に別の明るさへ切り替えない。
@@ -249,6 +299,7 @@ class SampleVoice {
     // 出だしの張り（金管のアタック）。録音を借りている楽器は、その楽器らしい強さに（cfg.blat）
     const blat = 1 + (n.blat - 1) * (cfg.blat ?? 1);
     if(short){
+      this.setTilt(td(vMax), fc, s, false);
       const one = (sm, w) => {
         const rate = Math.pow(2, (n.midi - sm.m) / 12) * smpTune(sm) * Math.pow(2, (n.cents + this.det + (n.crack ? n.crack : 0)) / 1200);
         const src = ac.createBufferSource(); src.buffer = this.stac.buf;
@@ -290,14 +341,19 @@ class SampleVoice {
       if(!smooth && blat > 1.02) G.linearRampToValueAtTime(lv(v0), s + att + n.att * 2);
     }
     const after = s + att + n.att * 2 + 0.03;
+    // 音の中で強さが変わる（cresc.・抜く）ときは、音色もいっしょに動かす
+    const tds = env.map(([, v]) => td(v)), vary = Math.max(...tds) - Math.min(...tds) > 0.15;
+    this.setTilt(tds[0], fc, s, joined);
     let k = 0;
     for(const [dt, v] of env){
       const tt = s + dt;
       if(tt <= after || tt >= endT - 0.002 || (k++ % 2)) continue;
       G.linearRampToValueAtTime(lv(v), tt);
+      if(vary) this.rampTilt(td(v), tt);
     }
     const tEnd = Math.max(endT, after + 0.002);
     G.linearRampToValueAtTime(lv(vEnd), tEnd);
+    if(vary) this.rampTilt(td(vEnd), tEnd);
     const nextSmooth = legNext && (next.slur || next.art === 'tie');
     if(nextSmooth && tEnd < nextS - 0.001) G.setValueCurveAtTime(EQ_POW.down.map(x => x * lv(vEnd)), nextS, LEG_XF);
     else if(legNext){ G.setValueAtTime(lv(vEnd), nextS); G.linearRampToValueAtTime(0, nextS + (next.slur ? LEG_XF : 0.03)); }

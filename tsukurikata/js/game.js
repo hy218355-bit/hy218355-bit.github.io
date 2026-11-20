@@ -339,6 +339,25 @@ function setPlanSpan(s0, mid, i){
   if(i == null) delete s.planSpan[mid]; else s.planSpan[mid] = i;
   return s;
 }
+/* ===== 今週の重点 =====
+   顧問が今週とくに見るところを、1つだけ選べる（s.weekFocus。その週かぎり。選ばなければ、これまでとまったく同じ）。
+   力（音程・リズム・音色・表現）：練習した全員が、どの練習でもその力に気をつける。その力の伸びが stat 倍になり、
+     その力を伸ばさない練習でも floor ぶんは伸びる（表現は、フレーズ練習と同じく基礎が要る）。
+   パート：顧問がそのパートに付いて見る。そのパートの部員は、力も譜読みも sec 倍伸びる。
+   どちらも、効いた部員は体力を多く使う（statCost・secCost 倍）。休んだ部員には何も起きない */
+const FOCUS = {stat: 1.4, floor: 4, statCost: 1.25, sec: 2, secCost: 1.25};
+const focusOf = s => STAT_KEYS.includes(s.weekFocus) ? {k: 'stat', id: s.weekFocus, name: STAT_LABEL[s.weekFocus]}
+  : SEC[s.weekFocus] && s.members.some(m => secOf(m) === s.weekFocus) ? {k: 'sec', id: s.weekFocus, name: SEC[s.weekFocus].name} : null;
+// この部員の今週の練習（menu）に、重点が効くか
+const focusHit = (fo, m, menu) => !!fo && menu !== 'rest' && (fo.k === 'stat' || secOf(m) === fo.id);
+// 練習1週ぶんの体力の消費（休むはマイナス）。副顧問の見込みも同じ式を使う
+const practiceCost = (s, m, menu, ev = eventAt(s, s.week) || {}, fo = focusOf(s)) => { const mu = MENU_BY[menu];
+  return mu.cost > 0 ? mu.cost * (ev.costMult || 1) * (1 - SKILLS.tough.cost * skillLv(m, 'tough')) * (focusHit(fo, m, menu) ? FOCUS[fo.k + 'Cost'] : 1) : mu.cost; };
+function setFocus(s0, id){
+  const s = clone(s0);
+  if(id && (STAT_KEYS.includes(id) || SEC[id])) s.weekFocus = id; else delete s.weekFocus;
+  return s;
+}
 // 部の方針を変えると、部員ごとに出していた今週の指示は取り消す
 function setPolicy(s0, pol){
   const s = clone(s0);
@@ -358,12 +377,12 @@ function practiceWeek(s0, plan){
     s.morale += 2; s.lastDelta = {};
     for(const m of s.members){ m.stats.pitch = Math.max(0, m.stats.pitch - 1); m.last = {menu: 'test', d: {pitch: -1}}; }
     addLog(s, 'テスト期間。楽器に触れない日が続いて、少し音程の感覚が鈍った。');
-    s.plan = {}; s.planSpan = {};
+    s.plan = {}; s.planSpan = {}; delete s.weekFocus;
     return nextWeek(s);
   }
   if(typeof plan === 'string') s.plan = Object.fromEntries(s.members.map(m => [m.id, plan]));
   else if(plan) s.plan = {...s.plan, ...plan};
-  const ms = s.members, n = ms.length || 1, cmul = coachMult(s);
+  const ms = s.members, n = ms.length || 1, cmul = coachMult(s), fo = focusOf(s);
   const pick = Object.fromEntries(ms.map(m => [m.id, planFor(s, m)]));
   const count = id => ms.filter(m => pick[m.id] === id).length;
   // 合奏は2人以上いないとできない。出た人の割合だけ、部全体に効く
@@ -376,11 +395,15 @@ function practiceWeek(s0, plan){
     const tired = m.sta < 30;
     if(tired && id !== 'rest') tiredN++;
     const eff = (0.6 + 0.4 * s.morale / 100) * (tired ? 0.5 : 1) * (ev.mult || 1) * (mu.group && !share(id) ? 0.5 : 1) * cmul;
-    const basics = basicsOf(m) / 100;
+    const basics = basicsOf(m) / 100, hit = focusHit(fo, m, id);
     const d = {};
-    for(const [k, g] of Object.entries(mu.gain)){
+    const gains = Object.entries(mu.gain), lift = hit && fo.k === 'stat';
+    if(lift && !(fo.id in mu.gain)) gains.push([fo.id, 0]);
+    for(const [k, g0] of gains){
+      const g = lift && k === fo.id ? Math.max(g0, FOCUS.floor) : g0;
       let x = 0.72 * g * eff * growRoom(m.stats[k]) * (0.85 + 0.3 * hash(m.id, s.year, s.week, id, k)) * (m.grade === 1 ? 1.3 : 1) * growMult(s, m, k);
-      if(mu.basics) x *= clamp((basics - 0.1) / 0.5, 0.1, 1);
+      if(mu.basics || (g > g0 && k === 'expr')) x *= clamp((basics - 0.1) / 0.5, 0.1, 1);
+      if(hit && (fo.k === 'sec' || k === fo.id)) x *= FOCUS[fo.k];
       const before = m.stats[k];
       m.stats[k] = Math.round(clamp(before + x, 0, 100) * 10) / 10;
       d[k] = Math.round((m.stats[k] - before) * 10) / 10;
@@ -396,7 +419,7 @@ function practiceWeek(s0, plan){
       const units = readUnits(pid), cur = readOf(m, pid), before = readMean(m, pid);
       const sp = id === 'piece' ? practiceSpan(s, m, pid) : null;
       if(pid === s.pieceId) span = sp;
-      const rate = sh * mu.read * eff * (0.5 + avgStat(m) / 100) * (1 + SKILLS.reader.read * skillLv(m, 'reader')) / readingLoad(pid);
+      const rate = sh * mu.read * eff * (0.5 + avgStat(m) / 100) * (1 + SKILLS.reader.read * skillLv(m, 'reader')) / readingLoad(pid) * (hit && fo.k === 'sec' ? FOCUS.sec : 1);
       // 同じ曲なら1週間に覚えられる量は同じなので、打ちこんだ区間が短いほど大きく進む（くり返しの区間は数えない）
       const len = u => u.to - u.from, total = units.reduce((a, u) => a + len(u), 0);
       const next = cur.slice(), ease = readEase(pid, m.seat ? SEAT[m.seat].part : null);
@@ -407,11 +430,11 @@ function practiceWeek(s0, plan){
       (m.fam ||= {})[pid] = next;
       if(pid === s.pieceId) d.fam = Math.round((readMean(m, pid) - before) * 10) / 10;
     }
-    m.last = {menu: id, d, ...(span != null ? {span} : {})};
+    m.last = {menu: id, d, ...(span != null ? {span} : {}), ...(hit ? {focus: 1} : {})};
     // 同じ練習を続けると、それに合ったスキルが育つ。合奏を重ねた2・3年生のうまい部員は、パートの柱になっていく
     if(PRACTICE_SKILL[id] && !tired) addSkill(s, m, PRACTICE_SKILL[id], 0.06);
     if((id === 'tutti' || id === 'hall') && share(id) && m.grade >= 2 && avgStat(m) >= 55) addSkill(s, m, 'pillar', 0.03);
-    m.sta = clamp(m.sta - (mu.cost > 0 ? mu.cost * (ev.costMult || 1) * (1 - SKILLS.tough.cost * skillLv(m, 'tough')) : mu.cost), 0, 100);
+    m.sta = clamp(m.sta - practiceCost(s, m, id, ev, fo), 0, 100);
     moraleSum += (mu.morale || 0) - (id === 'rest' ? 0 : tired ? 8 : 3);
     if(mu.hallExp && share(id)) m.mental = clamp((m.mental ?? 40) + 1.5, 0, 100);
   }
@@ -430,6 +453,7 @@ function practiceWeek(s0, plan){
   const used = MENU.filter(mu => count(mu.id)).map(mu => `${mu.name}${count(mu.id) < n ? ` ${count(mu.id)}人` : ''}`).join('・');
   const gains = Object.entries(s.lastDelta).filter(([k, v]) => v > 0 && STAT_LABEL[k]).map(([k, v]) => `${STAT_LABEL[k]}+${v.toFixed(1)}`).join('　');
   addLog(s, `今週の練習：${used || 'なし'}。部の平均 ${gains || '変化なし'}`);
+  if(fo && ms.some(m => m.last.focus)) addLog(s, `今週の重点：${fo.name}`);
   if(tiredN) addLog(s, tiredN >= n / 2 ? '疲れがたまっていて、みんな身が入らなかった。' : `疲れがたまっている部員が${tiredN}人いて、身が入らなかった。`);
   if(count('tutti') === 1 || count('hall') === 1) addLog(s, '合奏に出たのが1人だけで、合奏にならなかった。');
   const lowBasics = ms.filter(m => pick[m.id] === 'phrase' && basicsOf(m) < 35);
@@ -439,7 +463,7 @@ function practiceWeek(s0, plan){
     const f = `${s.year}:${st.k}${st.at}`;
     if(!s.flags[f] && bandAvg(s, st.k) >= st.at){ s.flags[f] = true; addLog(s, st.text); (s.mileUp ||= []).push({k: st.k, at: st.at, text: st.text}); }
   }
-  s.plan = {}; s.planSpan = {};
+  s.plan = {}; s.planSpan = {}; delete s.weekFocus;
   // 「休む」は1週だけ。次の週からはおまかせにもどる
   if(s.policy === 'rest') s.policy = 'auto';
   // 夢：パートリーダー・◎のスキル・うまくなる（練習のあと）
@@ -1570,7 +1594,7 @@ function projectToContest(s0){
   // 同じ週でも、席や曲を変えた部には前の予想を使わない。
   if(projMemo?.source === s0 && projMemo.key === key) return projMemo.s;
   let s = clone(s0), guard = 0;
-  s.plan = {};
+  s.plan = {}; delete s.weekFocus;
   while(s.week < w && guard++ < 24){
     if(recruitsDue(s) && !s.pending){ s = assignRecruits(s, autoAssign(s)); continue; }
     if(episodeView(s)){ s = resolveEpisode(s, 0); continue; }
@@ -1708,7 +1732,10 @@ function concertOutcome(s, ev, q, perf, a){
     // 入部する1年生の数は、部の評判と今日の演奏しだい（席が足りなければ控えに入る）
     const empty = SEATS.filter(x => !s.members.some(m => m.seat === x.id)).length;
     const n = clamp(Math.round(1.5 + (s.rep ?? 30) / 8 + (q - 40) / 12 + (s.morale > 70 ? 1 : 0)), 1, Math.max(1, empty + 2));
-    const show = showSecs(s), shown = show.length ? `${show.map(x => SEC[x].name).join('や')}を見て、目をかがやかせている子もいた。` : '';
+    // 見せた楽器に目をかがやかせる。いまの部にいない楽器（選ばなかったときの、足りない楽器）は、見せられないので「やってみたい」
+    const show = showSecs(s), names = list => list.map(x => SEC[x].name).join('や');
+    const here = show.filter(x => seated(s).some(m => SEAT[m.seat].sec === x)), away = show.filter(x => !here.includes(x));
+    const shown = (here.length ? `${names(here)}を見て、目をかがやかせている子もいた。` : '') + (away.length ? `${names(away)}をやってみたい、という子もいた。` : '');
     return {recruits: n, show, text: (q >= 60 ? `演奏が終わると大きな拍手が起きた。${n}人の1年生が入部を考えてくれているらしい。`
       : q >= 35 ? `拍手はまばらだったが、${n}人の1年生が興味を持ってくれたようだ。` : `音はまだそろわなかったが、最後まで吹ききった。${n}人の1年生が見学に来てくれそうだ。`) + shown};
   }
@@ -2154,7 +2181,7 @@ function newYear(s0){
   }
   // 会場で積んだ経験は年度をまたいで残す。週ごとの減少はこれまでどおり。
   s.hallExp = clamp(s.hallExp ?? 0, 0, 100);
-  s.cohesion = Math.round(s.cohesion * 0.6); s.morale = 70; s.lastDelta = {}; s.plan = {}; s.planSpan = {}; s.recruitWhen = null;
+  s.cohesion = Math.round(s.cohesion * 0.6); s.morale = 70; s.lastDelta = {}; s.plan = {}; s.planSpan = {}; delete s.weekFocus; s.recruitWhen = null;
   // 評判は、年が変わると少しだけ忘れられる
   s.rep = Math.round((s.rep ?? 30) * 0.9 * 10) / 10;
   for(const m of s.members){ m.sta = 100; for(const k of STAT_KEYS) m.stats[k] = Math.round(Math.max(0, m.stats[k] - 2) * 10) / 10; }

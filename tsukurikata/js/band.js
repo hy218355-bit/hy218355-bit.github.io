@@ -239,6 +239,55 @@ function leadAtTaps(taps, b){
   // 直前の2打をならす（1打だけ外しても、すぐには崩れない）
   return i > 0 && taps[i].k - taps[i - 1].k <= 2 ? (2 * tapLead(taps[i]) + tapLead(taps[i - 1])) / 3 : tapLead(taps[i]);
 }
+/* ===== 歌い方の仕上げ（聴くときの音だけ） =====
+   楽譜の強弱が同じところでも、うまい奏者は1音ずつ同じ強さでは吹かない。一人ぶんの旋律・対旋律を休みで区切ったフレーズごとに見て、
+   音の高い山へ向かって少しふくらませ、細かい音は拍の頭に重みを置き、フレーズの終わりののばす音は静かに抜く。
+   効き目は表現の力（n.E）に比例するので、育つ前の部ではほとんど平らなまま。
+   n.sg（[出だし, 終わり] のdB）として音にだけ渡し、採点・図・保存には使わない（n.env は変えない） */
+const SING = {contour: 0.22, contourMax: 2, arch: 1.2, pulse: 0.6, off: -0.4, bar: 0.3, taper: 3, lo: -3, hi: 2.5};
+function singLine(list, pc){
+  const lineNote = n => LINE_ROLES.has(n.role) || n.solo;
+  const mel = [], orn = new Set();
+  list.forEach((n, i) => { if(!lineNote(n)) return; if(n.orn) orn.add(n.b); else mel.push({n, i}); });
+  for(let a = 0; a < mel.length;){
+    let z = a + 1;
+    while(z < mel.length && mel[z].n.b - (mel[z-1].n.b + mel[z-1].n.db) < 0.2) z++;
+    const P = mel.slice(a, z).map(x => x.n), first = P[0], last = P[P.length - 1];
+    const t0 = first.t, span = last.t + last.d - t0, win = 2 * pc.meter;
+    const short = n => n && n.db < 0.99;
+    const raw = P.map((n, k) => {
+      // 音の高さ：前後2小節の平均より高い音は少し強く、低い音は少し弱く
+      let sw = 0, sm = 0;
+      for(const q of P){ if(Math.abs(q.b - n.b) > win) continue; const w = Math.min(2, q.db); sw += w; sm += w * q.midi; }
+      let g = clamp(SING.contour * (n.midi - sm / sw), -SING.contourMax, SING.contourMax);
+      // フレーズの山：まん中あたりへ向かってふくらみ、終わりへ向かって収める（息ひとつぶんの長さのフレーズだけ）
+      if(P.length >= 3 && span >= 1.5 && span <= 12) g += SING.arch * (Math.sin(Math.PI * (n.t - t0) / span) - 2 / Math.PI);
+      // 細かい音の並び：拍の頭に重みを置く（楽譜にアクセントのある音は、そのアクセントに任せる）
+      if(!n.acc && short(n) && (short(P[k-1]) || short(P[k+1]))){
+        const fr = n.b - Math.floor(n.b + 1e-6), bar = n.b / pc.meter;
+        g += fr < 0.02 ? SING.pulse + (Math.abs(bar - Math.round(bar)) < 1e-6 ? SING.bar : 0) : Math.abs(fr - 0.5) < 0.02 ? 0 : SING.off;
+      }
+      return g;
+    });
+    // フレーズ全体の大きさは変えない（伴奏とのバランスを保つ）
+    const dur = P.reduce((s, n) => s + n.d, 0) || 1, mean = P.reduce((s, n, k) => s + raw[k] * n.d, 0) / dur;
+    P.forEach((n, k) => { const g = clamp((raw[k] - mean) * n.E, SING.lo, SING.hi); if(Math.abs(g) > 0.05) n.sg = [g, g]; });
+    // フレーズの終わり：休みの前ののばす音は、後ろへ向かって抜く（曲の最後の音、cresc. の途中、トリルは抜かない）
+    const after = list[mel[z-1].i + 1], rest = !after || after.orn || after.b - (last.b + last.db) > 0.2;
+    const ev = last.env;
+    if(rest && last.b + last.db < pc.beats - 1e-6 && last.db >= 1 && last.d >= 0.45 && !last.acc && last.art !== 'stac' && !orn.has(last.b)
+      && ev[ev.length - 1][1] <= ev[0][1] * 1.03){
+      const g0 = last.sg ? last.sg[0] : 0;
+      last.sg = [g0, g0 - SING.taper * last.E];
+    }
+    a = z;
+  }
+  // 前打音・トリルの細かい音は、もとの音の出だしと同じ強さで
+  if(orn.size){
+    const at = new Map(mel.filter(x => x.n.sg).map(x => [x.n.b, x.n.sg[0]]));
+    for(const n of list) if(n.orn && lineNote(n) && at.has(n.b)) n.sg = [at.get(n.b), at.get(n.b)];
+  }
+}
 function perform(ctx){
   const pc = PIECES[ctx.pieceId];
   const seed = ctx.seed || 'band';
@@ -420,7 +469,7 @@ function perform(ctx){
         att: tb.att * (1 + 0.9 * iT),
         blat: 1 + (tb.brass ? 0.6 : 0.4) * Math.pow(iT, 1.2),
         bright: 1 + 0.4 * iT,
-        art: e.art, slur: !!e.slur, leg: !!e.leg, env,
+        art: e.art, slur: !!e.slur, leg: !!e.leg, acc: !!e.acc, env,
         weight: (ROLE_WEIGHT[e.role] || 1) * (e.solo ? 1.5 : 1),
       };
       // 前打音：拍の少し前に短く入れる（リズムの力があるほど短く、はっきり）
@@ -448,6 +497,7 @@ function perform(ctx){
       n.join = !!(pr && pr.leg && n.t - (pr.t + pr.d) < 0.12);
       notes.push(n);
     }
+    singLine(mine, pc);
   }
   hits.sort((a, b) => a.t - b.t);
   const bars = [];
@@ -672,7 +722,8 @@ function commentFor(dim, a, good){
       const s = worstSec(a, 'tone', -1);
       return a.cracks > 3 ? `音が裏返る場面が${a.cracks > 20 ? '何度も' : a.cracks + '回'}ありました。${s || ''}は息の支えを見直しましょう。` : `${s || '全体'}の音の出だしが不安定で、響きが薄く感じます。`;
     }
-    case 'expr': return '正確ですが、音楽が平板に聞こえます。フレーズの山をどこに作るか、全員で共有しましょう。';
+    // 「正確ですが」は、音程とリズムがそろい、間違いや裏返りがほとんどない演奏にだけ言う
+    case 'expr': return (a.score.pitch >= 70 && a.score.rhythm >= 70 && a.wrong <= 2 && a.cracks <= 3 ? '正確ですが、' : '') + '音楽が平板に聞こえます。フレーズの山をどこに作るか、全員で共有しましょう。';
     case 'balance': {
       const loud = worstSec(a, 'loud', 1);
       return `${loud || '伴奏'}が大きく、旋律が埋もれてしまう場面がありました。`;

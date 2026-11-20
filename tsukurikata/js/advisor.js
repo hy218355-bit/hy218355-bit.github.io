@@ -40,8 +40,7 @@ function advisorHint(s, lineup = false){
   if(stageIn(s, 1)?.w === 1 && s.members.length){
     // 今選んでいる練習の消費量と毎週の回復だけを見る。来週の出来事や調子は先読みしない。
     const stamina = s.members.reduce((v, m) => {
-      const mu = MENU_BY[planFor(s, m)];
-      const cost = mu.cost > 0 ? mu.cost * (ev?.costMult || 1) * (1 - SKILLS.tough.cost * skillLv(m, 'tough')) : mu.cost;
+      const cost = practiceCost(s, m, planFor(s, m), ev || {});
       return v + clamp(clamp((m.sta ?? s.stamina) - cost, 0, 100) + 6, 0, 100);
     }, 0) / s.members.length;
     if(stamina < 50) return hint('before-rest', '来週の本番へ、体力も残しましょう。',

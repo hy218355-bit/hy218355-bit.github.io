@@ -3,17 +3,28 @@
 function growthReference(s, pid){
   return s.recs.find(r=>r.year===s.year && r.week===0 && r.pieceId===pid && !r.conduct && !r.result && r.snap?.members?.length);
 }
+// 去年の最後のコンクールの記録（年をまたいで育った音を聴く）。録音の整理（game.js の pruneRecs）でも、年ごとに1つ残る
+function growthLastYear(s){
+  return s.recs.filter(r=>r.year===s.year-1 && r.keep && r.result && !/アンサンブル|課題曲/.test(r.label) && r.snap?.members?.length).sort((a,b)=>a.week-b.week).pop();
+}
+// 去年の部員が、いまの曲を吹いたら。力と担当はその日のまま。譜読みは区間ごとに今の部の平均にそろえ、本番の緊張とその日の調子は外して、力と人数の違いだけを聴く
+function growthLastContext(s, rec, same){
+  const now=stagers(s).map(m=>readOf(m,same.pieceId)),read=PIECES[same.pieceId].spans.map((x,i)=>now.length?now.reduce((a,r)=>a+r[i],0)/now.length:0);
+  const members=rec.snap.members.map(m=>{const {pfams,pfam,fam,...rest}=m;return {...rest,pfams:read};});
+  return {...recCtx(rec),...same,members,lead:undefined,nerves:0,form:undefined,fatigue:fatigueOf(s)};
+}
+const GROWTH_SIDE={last:'去年の音',before:'4月の音',now:'いまの音'};
 function growthExcerpt(pc, range, interp){
   const span=range!=='all' && pc.spans[Number(range)],from=span?.from ?? 0,end=span?.to ?? pc.beats;
   const bpm=pc.tempi[interp.tempo ?? 1],meter=pc.meter;
   const beats=Math.max(2*meter,Math.round(10*bpm/60/meter)*meter);
   return {from,to:Math.min(end,from+beats)};
 }
-function growthContexts(s, rec, pid, venue, range){
+function growthContexts(s, rec, pid, venue, range, last){
   const excerpt=growthExcerpt(PIECES[pid],range,s.interp);
   // 速さ・抑揚・揺れの条件をそろえ、同じ音のさいころで育った力を比べる。
-  const same={pieceId:pid,venue,interp:{...s.interp},take:rec.snap.take ?? `growth-${rec.id}`,...excerpt};
-  return {before:{...recCtx(rec),...same,lead:undefined},now:perfCtx(s,same)};
+  const ref=rec||last,same={pieceId:pid,venue,interp:{...s.interp},take:ref.snap.take ?? `growth-${ref.id}`,...excerpt};
+  return {...(rec?{before:{...recCtx(rec),...same,lead:undefined}}:{}),now:perfCtx(s,same),...(last?{last:growthLastContext(s,last,same)}:{})};
 }
 function growthChanges(s, rec){
   const old=new Map(rec.snap.members.map(m=>[m.id,m]));
@@ -25,7 +36,7 @@ function growthChanges(s, rec){
   }).sort((a,b)=>b.gain-a.gain).slice(0,3);
 }
 function growthAvailable(){
-  return !!(S.pieceId && S.phase!=='choose' && S.phase!=='chooseSet' && !(foundingYear(S)&&S.week===0) && seated(S).length && growthReference(S,playPiece()));
+  return !!(S.pieceId && S.phase!=='choose' && S.phase!=='chooseSet' && !(foundingYear(S)&&S.week===0) && seated(S).length && (growthReference(S,playPiece()) || growthLastYear(S)));
 }
 function growthListening(){
   const x=U.growthListen,active=U.waitPlay?.perf || (U.playing?U.shown:null);
@@ -34,41 +45,43 @@ function growthListening(){
 function renderGrowthListening(){
   const box=document.querySelector('#growthListen');if(!box)return;
   box.hidden=!growthAvailable();if(box.hidden)return;
-  const pid=playPiece(),rec=growthReference(S,pid),listening=growthListening();
-  const key=`${S.recruitSeed}:${S.year}:${S.week}:${pid}:${rec.id}`;
+  const pid=playPiece(),rec=growthReference(S,pid),last=growthLastYear(S),listening=growthListening();
+  const key=`${S.recruitSeed}:${S.year}:${S.week}:${pid}:${rec?.id}:${last?.id}`;
   if(box.dataset.content!==key || U.growthCardState!==S){
     U.growthCardState=S;box.dataset.content=key;
-    const faces=growthChanges(S,rec);
-    box.innerHTML=`<summary><b>${uiIcon('note')}音の成長を聴く</b><span>4月 → いま${uiIcon('chevron')}</span></summary><div class="growth-body">
-      <div class="growth-heading"><span>${esc(PIECES[pid].title)}</span><button class="help-button" type="button" aria-label="聴き比べの見方"${tipAttr('音の成長','4月の記録を、今と同じテンポ・抑揚・会場・短い範囲で聴きます。部員と担当は、その時のまま。体力や人数の変化も音に出ます。録音と部員の記録は変わりません。')}>?</button></div>
-      <div class="growth-buttons"><button class="btn" type="button" data-growth="before" aria-pressed="false">${uiIcon('play')}<span>4月の音</span></button><button class="btn" type="button" data-growth="now" aria-pressed="false">${uiIcon('play')}<span>いまの音</span></button></div>
+    const faces=growthChanges(S,rec||last),sides=[...(last?['last']:[]),...(rec?['before']:[]),'now'];
+    const tip=(rec?'4月の記録を、今と同じテンポ・抑揚・会場・短い範囲で聴きます。部員と担当は、その時のまま。体力や人数の変化も音に出ます。':'')+(last?'「去年の音」は、去年の最後のコンクールの部員が、いまの曲を今と同じ譜読みで吹いた音です。':'')+'録音と部員の記録は変わりません。';
+    box.innerHTML=`<summary><b>${uiIcon('note')}音の成長を聴く</b><span>${last?'去年':'4月'} → いま${uiIcon('chevron')}</span></summary><div class="growth-body">
+      <div class="growth-heading"><span>${esc(PIECES[pid].title)}</span><button class="help-button" type="button" aria-label="聴き比べの見方"${tipAttr('音の成長',tip)}>?</button></div>
+      <div class="growth-buttons${sides.length>2?' three':''}">${sides.map(side=>`<button class="btn" type="button" data-growth="${side}" aria-pressed="false">${uiIcon('play')}<span>${GROWTH_SIDE[side]}</span></button>`).join('')}</div>
       ${faces.length?`<div class="growth-people">${faces.map(x=>{const up=rankOf(x.before)!==rankOf(x.now);return `<span class="growth-person">${memberFace(x.m,36)}<b>${esc(x.m.name)}</b><small>${STAT_LABEL[x.k]}</small><span class="growth-ranks" aria-label="${STAT_LABEL[x.k]} ${up?rankOf(x.before)+'から':''}${rankOf(x.now)}">${up?rankBadge(x.before)+uiIcon('chevron'):''}${rankBadge(x.now)}</span></span>`;}).join('')}</div>`:''}</div>`;
   }
   for(const b of box.querySelectorAll('[data-growth]')){
     const on=!!listening && listening.side===b.dataset.growth,waiting=on&&!!U.waitPlay&&!U.playing;
     b.setAttribute('aria-pressed',String(on));b.disabled=busy() || CD.phase!=='idle';
-    const label=waiting?'読み込み中':on?'止める':b.dataset.growth==='before'?'4月の音':'いまの音';
+    const label=waiting?'読み込み中':on?'止める':GROWTH_SIDE[b.dataset.growth];
     const html=uiIcon(on?'stop':'play')+`<span>${label}</span>`;
     if(b.innerHTML!==html)b.innerHTML=html;
-    b.setAttribute('aria-label',`${b.dataset.growth==='before'?'4月の音':'いまの音'}を${waiting?'読み込み中。中止する':on?'止める':'聴く'}`);
+    b.setAttribute('aria-label',`${GROWTH_SIDE[b.dataset.growth]}を${waiting?'読み込み中。中止する':on?'止める':'聴く'}`);
   }
 }
 function openGrowthListening(){
   renderGrowthListening();const box=document.querySelector('#growthListen');
   if(!box || box.hidden)return false;
-  box.open=true;box.querySelector('[data-growth="before"]').focus({preventScroll:true});
+  box.open=true;box.querySelector('[data-growth]').focus({preventScroll:true});
   box.scrollIntoView({block:'center',behavior:'auto'});return true;
 }
 function listenGrowth(side){
-  if(!['before','now'].includes(side) || !growthAvailable() || libraryBlocked())return;
+  if(!GROWTH_SIDE[side] || !growthAvailable() || libraryBlocked())return;
+  const pid=playPiece(),rec=growthReference(S,pid),last=growthLastYear(S),range=U.range,venue=U.venue;
+  if(side==='before'&&!rec || side==='last'&&!last)return;
   const listening=growthListening();
   if(listening?.side===side){stopPlay();return;}
   stopPlay();soloAll();clearRecordedMember();U.sel=null;renderMemberCard();
-  const pid=playPiece(),rec=growthReference(S,pid),range=U.range,venue=U.venue;
   let pair=U.growthPair;
-  if(!pair || pair.state!==S || pair.pid!==pid || pair.range!==range || pair.venue!==venue || pair.rec!==rec){
-    const contexts=growthContexts(S,rec,pid,venue,range);
-    pair=U.growthPair={state:S,pid,range,venue,rec,contexts,perfs:{}};
+  if(!pair || pair.state!==S || pair.pid!==pid || pair.range!==range || pair.venue!==venue || pair.rec!==rec || pair.last!==last){
+    const contexts=growthContexts(S,rec,pid,venue,range,last);
+    pair=U.growthPair={state:S,pid,range,venue,rec,last,contexts,perfs:{}};
   }
   if(!pair.perfs[side]){
     const ctx=pair.contexts[side],members=clone(ctx.members);
@@ -76,7 +89,7 @@ function listenGrowth(side){
   }
   const perf=pair.perfs[side],token=U.growthListen={pair,side,perf};
   const done=()=>{if(U.growthListen===token){U.growthListen=null;renderGrowthListening();}};
-  const label=`${side==='before'?'4月の音':'いまの音'}：${PIECES[pid].title}（${VENUE[venue].name}・聴き比べ）`;
+  const label=`${GROWTH_SIDE[side]}：${PIECES[pid].title}（${VENUE[venue].name}・聴き比べ）`;
   playPerf(perf,label,done,{},done);
   if(!U.playing&&!U.waitPlay)done();
   renderSelectors();renderGrowthListening();

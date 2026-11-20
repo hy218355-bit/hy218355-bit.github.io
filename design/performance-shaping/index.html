@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>演奏の聴き比べ（歌い方・強さと音色）</title>
+<style>
+  :root{--paper:#f4efe4;--sheet:#fffdf7;--ink:#1f2a44;--soft:#5b6478;--rule:#d9d1bf;--brass:#a8843a}
+  @media (prefers-color-scheme: dark){:root{--paper:#17232b;--sheet:#1f2e37;--ink:#f1ece0;--soft:#a9b3bd;--rule:#33454f;--brass:#e3c58a}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif}
+  main{max-width:720px;margin:0 auto;padding:24px 16px 64px}
+  h1{font-size:22px;line-height:1.4;margin:0 0 4px}
+  p.lead{color:var(--soft);margin:0 0 20px}
+  section{background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:16px;margin:0 0 14px}
+  h2{font-size:17px;margin:0 0 2px}
+  .note{color:var(--soft);font-size:14px;margin:0 0 10px}
+  .pair{display:grid;grid-template-columns:5.5em 1fr;gap:8px 10px;align-items:center}
+  .tag{font-size:13px;font-weight:700;border:1px solid var(--rule);border-radius:999px;padding:2px 0;text-align:center}
+  .tag.after{border-color:var(--brass);color:var(--brass)}
+  audio{width:100%;height:40px}
+</style>
+</head>
+<body>
+<main>
+<h1>演奏の聴き比べ</h1>
+<p class="lead">全員の力が100の部（お手本）・ホール。直す前と直した後を、同じ音量で書き出したもの。イヤホンで聴くと違いが分かりやすい。</p>
+
+<section>
+  <h2>「情景」 はじめの9小節</h2>
+  <p class="note">聴きどころ：全体が弱い音の場面。弱く吹く音色がやわらかくなり、オーボエの旋律に音の高さに沿った小さな起伏がつく（±1dBほど）。</p>
+  <div class="pair">
+    <span class="tag">直す前</span><audio controls preload="none" src="audio/swan_before.m4a"></audio>
+    <span class="tag after">直した後</span><audio controls preload="none" src="audio/swan_after.m4a"></audio>
+  </div>
+</section>
+
+<section>
+  <h2>「木星」 はじめの16小節</h2>
+  <p class="note">聴きどころ：同じ強さで並んでいた旋律（アルトサックス・ホルン・ユーフォニアムなど）に、フレーズごとの山ができ、休みの前ののばす音を抜く（22か所）。5つの中で、大きさの流れの差がいちばん大きい。</p>
+  <div class="pair">
+    <span class="tag">直す前</span><audio controls preload="none" src="audio/holst_before.m4a"></audio>
+    <span class="tag after">直した後</span><audio controls preload="none" src="audio/holst_after.m4a"></audio>
+  </div>
+</section>
+
+<section>
+  <h2>「ウィリアム・テル」序曲 ギャロップ</h2>
+  <p class="note">聴きどころ：細かい音の並びで、拍の頭に重みがつく。金管は6割の音が f より強く、そのぶん明るくなる。</p>
+  <div class="pair">
+    <span class="tag">直す前</span><audio controls preload="none" src="audio/tell_before.m4a"></audio>
+    <span class="tag after">直した後</span><audio controls preload="none" src="audio/tell_after.m4a"></audio>
+  </div>
+</section>
+
+<section>
+  <h2>「天国と地獄」 はじめの20小節</h2>
+  <p class="note">聴きどころ：スタッカートの旋律で、拍の頭の音が少し強く、裏の音が軽くなる。</p>
+  <div class="pair">
+    <span class="tag">直す前</span><audio controls preload="none" src="audio/galop_before.m4a"></audio>
+    <span class="tag after">直した後</span><audio controls preload="none" src="audio/galop_after.m4a"></audio>
+  </div>
+</section>
+
+<section>
+  <h2>「歓喜の歌」 はじめの18小節</h2>
+  <p class="note">聴きどころ：半分の音が弱い音の場面。歌い出しの音色がやわらかくなり、4分音符が続く旋律（ユーフォニアム）に山ができる。</p>
+  <div class="pair">
+    <span class="tag">直す前</span><audio controls preload="none" src="audio/ode_before.m4a"></audio>
+    <span class="tag after">直した後</span><audio controls preload="none" src="audio/ode_after.m4a"></audio>
+  </div>
+</section>
+
+<section>
+  <h2>アルトサックス1本　弱く → 強く（響きなし）</h2>
+  <p class="note">聴きどころ：直す前は、強く吹いても音色が変わらず音量だけが上がる。直した後は、強くなるにつれて明るくなる。</p>
+  <div class="pair">
+    <span class="tag">直す前</span><audio controls preload="none" src="audio/asax_cresc_before.m4a"></audio>
+    <span class="tag after">直した後</span><audio controls preload="none" src="audio/asax_cresc_after.m4a"></audio>
+  </div>
+</section>
+</main>
+</body>
+</html>

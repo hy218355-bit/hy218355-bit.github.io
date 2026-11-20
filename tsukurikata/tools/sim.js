@@ -1,7 +1,8 @@
 // 部の何年分かを、画面なしで早送りする（育成・評判・オーディションのバランスを見る）
 //   node tsukurikata/tools/sim.js [年数] [方針] [曲] [メンバー]
 //   例：node tsukurikata/tools/sim.js 5 auto galop best
-// 方針は auto / basics / manual、メンバーは all（全員出る）か best（オーディションでおすすめを選ぶ）
+// 方針は auto / basics / manual / focus、メンバーは all（全員出る）か best（オーディションでおすすめを選ぶ）
+// focusは検証用。練習はおまかせのまま、毎週「今週の重点」だけを選ぶ（SIM_FOCUS=stat / sec でどちらかだけ、always で体力を見ずに毎週、worst はいちばん育っている所をわざと選ぶ）。
 // manualは検証用。予定と今の力・譜読み・体力だけを見て、画面から選べる練習を指示する。
 const fs = require('fs'), vm = require('vm'), path = require('path');
 const [YEARS = '3', POL = 'auto', PIECE = 'galop', LINEUP = 'all'] = process.argv.slice(2);
@@ -9,16 +10,42 @@ const [YEARS = '3', POL = 'auto', PIECE = 'galop', LINEUP = 'all'] = process.arg
 const simMath = Object.create(Math);
 if(process.env.SIM_SEED){let seed=(Number(process.env.SIM_SEED)+Number(process.env.SIM_RUN||0))>>>0;simMath.random=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};}
 const ctx = vm.createContext({console, Math:simMath, JSON, Object, Array, Set, Map, WeakMap, Float32Array, Number, String, Error, Infinity, NaN, setTimeout,
-  YEARS: +YEARS, POL, PIECE, LINEUP});
+  YEARS: +YEARS, POL, PIECE, LINEUP, FOCUS_MODE: process.env.SIM_FOCUS || 'mix'});
 // 曲（js/pieces/*.js）は index.html に書いた順に読む
 const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
 const pieces = [...html.matchAll(/src="js\/(pieces\/[^"?]+)\.js(?:\?[^ "]*)?"/g)].map(m => m[1]);
 for(const f of ['util', 'instruments', 'venues', 'scores', ...pieces, 'band', 'game'])
   vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'js', f + '.js'), 'utf8'), ctx, {filename: f + '.js'});
 
+// 検証用：重点の数字を変えて比べる（例 SIM_FOCUS_K=stat=1.5,sec=2.5）
+if(process.env.SIM_FOCUS_K) vm.runInContext('Object.assign(FOCUS,' + JSON.stringify(Object.fromEntries(process.env.SIM_FOCUS_K.split(',').map(x => x.split('=')).map(([k, v]) => [k, +v]))) + ')', ctx);
 vm.runInContext(`
 let s = freshState(2026), guard = 0, done = 0;
-const policy = POL === 'manual' ? 'auto' : POL;
+const policy = POL === 'manual' || POL === 'focus' ? 'auto' : POL;
+// 今の画面で見えるもの（今週の練習・部とパートのランク・体力・次の本番までの週）だけで重点を選ぶ。
+const pickFocus = s => {
+  // worst は確かめ用：いちばん育っている力・パートをわざと選ぶ
+  const dir = FOCUS_MODE === 'worst' ? -1 : 1, mode = FOCUS_MODE === 'worst' ? 'mix' : FOCUS_MODE, ms = s.members, menus = ms.map(m => planFor(s, m));
+  const staOf = list => list.reduce((a, m) => a + m.sta, 0) / (list.length || 1);
+  const next = stageIn(s, 1);
+  if(mode !== 'always'){
+    // 本番の週と前の週は、体力が減っていたら重点を置かない
+    if(next && staOf(ms) < 70) return null;
+  }
+  const group = menus.filter(id => id === 'tutti' || id === 'hall').length >= ms.length / 2;
+  // 部でいちばん低い力（表現は、基礎が育ってから）
+  const stat = () => STAT_KEYS.filter(k => k !== 'expr' || STAT_KEYS.every(b => bandAvg(s, b) >= 45)).sort((a, b) => (bandAvg(s, a) - bandAvg(s, b)) * dir)[0];
+  const sec = () => {
+    const secs = SECTIONS.map(x => ({id: x.id, ms: ms.filter((m, i) => secOf(m) === x.id && menus[i] !== 'rest')})).filter(x => x.ms.length && (mode === 'always' || staOf(x.ms) >= 45));
+    if(!secs.length) return null;
+    // 伸びしろの合計が大きいパート（人数が多く、まだ育っていないパート）
+    const room = x => x.ms.reduce((a, m) => a + STAT_KEYS.reduce((v, k) => v + growRoom(m.stats[k]), 0), 0);
+    return secs.sort((a, b) => (room(b) - room(a)) * dir)[0].id;
+  };
+  if(mode === 'stat') return stat();
+  if(mode === 'sec') return sec();
+  return group ? stat() : sec();
+};
 const manualPlan = s => {
   const next = stageIn(s, 3), left = next ? next.w : 99;
   const plan = Object.fromEntries(s.members.map(m => {
@@ -63,6 +90,7 @@ while(guard++ < 2000 && done < YEARS){
   // 相談には、ふつうの顧問のように、どれかの答えを選ぶ
   if(s.consult){ const v = consultView(s); s = v ? resolveConsult(s, v.choices[Math.floor(Math.random() * v.choices.length)].k) : {...s, consult: null}; continue; }
   s.policy = policy;
+  if(POL === 'focus'){ const f = pickFocus(s); if(f) s = setFocus(s, f); }
   s = practiceWeek(s, POL === 'manual' ? manualPlan(s) : undefined);
 }
 `, ctx);

@@ -1354,6 +1354,10 @@ details>summary::after{transition:transform .22s ease}
 .plan .pm .who{gap:3px;font-size:13px;align-items:center;white-space:nowrap}
 .plan .pm .who>.member-face{width:30px;height:30px;border-radius:6px}
 .plan .pick{align-items:center;min-height:44px;padding:8px 10px;gap:7px}
+.wfocus{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px 10px;font-size:13px;color:var(--ink-soft)}
+.wfocus>.pick{grid-area:auto}.wfocus>.pgrid,.wfocus>.small{grid-area:auto;grid-column:1/-1;margin:0}
+.wfocus.own .pick{border-color:var(--brass)}.wfocus.own .pick b{color:var(--brass)}
+.wfocus .pchip small{display:flex;align-items:center;gap:4px}.wfocus .pchip .rk{width:1.5rem;height:1.15rem;font-size:10.5px}
 .plan .pick>.ui-icon{width:18px;height:18px;color:var(--brass)}
 .plan .pick::after{content:'';width:7px;height:7px;flex:none;border-right:1.5px solid var(--ink-soft);border-bottom:1.5px solid var(--ink-soft);transform:rotate(45deg);margin:0 2px 4px auto}
 .plan .pick[aria-expanded="true"]::after{transform:rotate(225deg);margin-bottom:0}
@@ -1613,7 +1617,10 @@ html[data-fx-mode="full"] .recording-save[data-saving="true"]::after{animation:f
 @media (prefers-reduced-motion:no-preference){.cd-guide .g-light{animation:cd-guide-light 1.4s linear infinite}}
 @keyframes cd-guide-light{from{transform:translateX(0)}70%,to{transform:translateX(-33px)}}
 #conduct .cd-top .eyebrow{color:var(--cd-soft);font-size:10px;margin:0 0 3px}
-#conduct .cd-top h2{font-size:21px;line-height:1.4;letter-spacing:.04em;overflow-wrap:anywhere}
+.cd-span{display:none}#conduct.watch .cd-span{display:block;min-height:1.7em;margin:8px 30px 0;text-align:center;font-size:12px;line-height:1.7;color:var(--cd-soft)}
+.growth-buttons.three>.btn:first-child{grid-column:1/-1}
+.pcard .btn[data-armed]{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--brass)}
+#conduct .cd-top h2{font-size:21px;line-height:1.4;letter-spacing:.04em;word-break:keep-all;overflow-wrap:anywhere}
 #conduct #cdClose{min-height:44px;flex:none;border-color:var(--cd-line);color:var(--cd-ink);border-radius:24px;padding:9px 12px;background:transparent}
 #conduct .cd-band{order:1;flex:none;width:calc(100% + 48px);max-width:768px;margin:0 -24px;border-radius:0;align-self:center;overflow:visible}
 #conduct .cd-stagewrap{border-radius:0 0 42% 42%/0 0 12% 12%;overflow:hidden}
@@ -2322,7 +2329,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
     <div class="cd-top-actions"><button class="help-button cd-help" type="button" aria-label="指揮のしかた" data-tipname="指揮のしかた" data-tip="光に合わせてタップすると、部員がその速さについてくる。上を押すと大きく、下を押すと小さく。ぴったり合うと出だしがそろい、歌い方が少しよくなる。途中で止まっても、演奏は続く。">?</button><button class="btn small quiet" type="button" id="cdClose">やめる</button></div>
   </div>
   <p class="cd-msg" id="cdMsg" aria-live="polite"></p>
-  <div class="cd-band"><div class="cd-stagewrap"><canvas id="cdStage" role="img" tabindex="-1" aria-label="舞台の部員。音を出している部員が光る。"></canvas><div class="cd-curtain" aria-hidden="true"><i></i><i></i><div class="cd-intro"></div></div><div class="cd-stage-meta" aria-hidden="true"><span id="cdVenue"></span><span id="cdPlayers"></span></div></div><div class="cd-prog" aria-hidden="true"><i id="cdProg"></i></div></div>
+  <div class="cd-band"><div class="cd-stagewrap"><canvas id="cdStage" role="img" tabindex="-1" aria-label="舞台の部員。音を出している部員が光る。"></canvas><div class="cd-curtain" aria-hidden="true"><i></i><i></i><div class="cd-intro"></div></div><div class="cd-stage-meta" aria-hidden="true"><span id="cdVenue"></span><span id="cdPlayers"></span></div></div><div class="cd-prog" aria-hidden="true"><i id="cdProg"></i></div><p class="cd-span" id="cdSpan"></p></div>
   <p class="legend stage-key cd-legend"><span data-tip="力は G・F・E・D・C・B・A・S の8段階。右ほどうまい" data-tipname="ランク" role="button" tabindex="0">色：部員の力<i class="rkscale"><i class="rk rk-g">G</i><i class="rk rk-f">F</i><i class="rk rk-e">E</i><i class="rk rk-d">D</i><i class="rk rk-c">C</i><i class="rk rk-b">B</i><i class="rk rk-a">A</i><i class="rk rk-s">S</i></i></span><button class="help-button" type="button" aria-label="舞台の見方" data-tipname="舞台の見方" data-tip="顔の下の絵は楽器。色は力のランク。光る部員はいま音を出している（赤く光ったら音を外した）。点線は空いている席。部員を押すと、その子の様子が出る。">?</button></p>
   <div class="cd-member" id="cdMember" role="region" aria-labelledby="cdMemberName" hidden></div>
   <div class="cd-controls">
@@ -2390,7 +2397,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
   <button type="button" data-tabgo="log"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5c-.8 0-1.5-.7-1.5-1.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></svg><span>日誌</span></button>
 </nav>
 
-<script src="js/i18n-en.js?v=english-1"></script>
+<script src="js/i18n-en.js?v=weekly-focus-1"></script>
 <script src="js/i18n-names.js?v=english-names-1"></script>
 <script src="js/i18n.js?v=english-names-1"></script>
 <script src="js/util.js"></script>
@@ -2400,7 +2407,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/faces.js?v=cast100-1"></script>
 <script src="js/instruments.js"></script>
 <script src="js/venues.js?v=venue-fade-1"></script>
-<script src="js/samples.js?v=natural-audio-1"></script>
+<script src="js/samples.js?v=performance-shaping-1"></script>
 <script src="js/scores.js"></script>
 <script src="js/pieces/largo.js?v=score-balance-1"></script>
 <script src="js/pieces/ode.js?v=score-balance-1"></script>
@@ -2419,17 +2426,17 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/pieces/canon.js?v=score-balance-1"></script>
 <script src="js/pieces/menuet.js?v=menuet-5"></script>
 <script src="js/pieces/seirei.js?v=seirei-5"></script>
-<script src="js/band.js?v=growth-balance-1"></script>
-<script src="js/game.js?v=event-change-1"></script>
+<script src="js/band.js?v=stage-wording-1"></script>
+<script src="js/game.js?v=weekly-focus-1"></script>
 <script src="js/engine.js?v=playback-stop-1"></script>
-<script src="js/conduct.js?v=event-change-1"></script>
+<script src="js/conduct.js?v=stage-wording-1"></script>
 <script src="js/announce.js?v=announce-navigation-1"></script>
 <script src="js/tunegame.js"></script>
 <script src="js/fx.js?v=stage-cast-1"></script>
-<script src="js/advisor.js?v=asano-1"></script>
-<script src="js/growth-listen.js?v=first-sound-1"></script>
+<script src="js/advisor.js?v=weekly-focus-1"></script>
+<script src="js/growth-listen.js?v=stage-wording-1"></script>
 <script src="js/onboarding.js?v=first-sound-1"></script>
-<script src="js/ui.js?v=stage-scroll-1"></script>
+<script src="js/ui.js?v=weekly-focus-1"></script>
 <script src="js/motion.js?v=motion-1"></script>
 <div class="tip" id="tip" role="tooltip" hidden></div>
 </body>
