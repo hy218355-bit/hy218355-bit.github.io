@@ -1,0 +1,120 @@
+4c974ea89d A scelta
+51d9e2f1a1 Lettura del brano {0} {1}
+af934458e6 Suoneranno tutti i {0} membri con un posto, comprese le riserve del concorso.
+d60161086d Brano {0}
+c48531ac4e Familiarità di chi partecipa.
+80d725fd66 Tocca un volto per scegliere lo studio della settimana.
+5f456b28a4 Membri
+87a979c4b6 Anche la stanchezza generale della banda può influire sull'esibizione.
+78d45bdfd4 Musicisti di questa formazione con poca resistenza.
+59070439d4 Nessuno in questa formazione ha poca resistenza.
+858a1996f8 Oggi
+cc4e2f9e0e Tra {0} settimane
+deb2631ca5 Preparazione all'esibizione
+4972663f97 Controlla formazione, familiarità e resistenza. La familiarità è la media di chi suona, in G–S. Puoi vedere anche chi è sotto 30 di resistenza e la stanchezza della banda.
+d401a1c25c Formazione
+9b91b89141 Musicisti scelti
+6459bbad1f Non deciso
+1bf092ed43 Obbligo / scelta
+016766e767 Media di chi suona
+221c5932a4 Stanchi
+33e0823e6b Stanchezza della banda
+5710970547 Nessuna stanchezza
+a601b6bc4e La preparazione all'esibizione
+5af892d11c Scossi dall'agitazione
+003207d5d0 Sopra il loro livello
+f95fd9a2c7 Suona
+20ef74e4e2 Posto di {3} nella formazione
+d4335a24bd {7}{8}° anno · {9}
+94192baeb7 Il giorno stesso: {11}
+06885f8a58 Ascolta l'audizione di {15}
+df368738de {3} musicisti
+54132f0729 Intonazione e ritmo instabili possono abbassare il punteggio di tutto l'insieme. Più musicisti affidabili danno pienezza. Anche gli strumenti mancanti possono abbassare il punteggio. Cambia le spunte per confrontare le previsioni. Gli ascolti usano il brano a scelta con abilità e familiarità attuali. Le previsioni stimano il risultato dopo lo studio fino al concorso. Ogni esecuzione dipende dalle richieste del brano a scelta ({0}) e dall'agitazione del giorno. Chi non è spuntato è riserva: continua a studiare e in autunno torna con tutta la banda.
+a319657e71 Torna senza modifiche
+89231782bf Formazione per {0}
+f3c009df58 Scegliere la formazione
+bedcd33fae {2}Seleziona tutti
+be29c4b04e {3}Consigliati
+2af39a0b99 {4}Ascolta la selezione
+d2d6364587 {5}Ascolta tutti
+4891c83763 Controlla chi partecipa
+2b7c898cc9 Livello del giorno G–S
+9f253d4eb5 Conferma la formazione
+76af0bab92 Suonano tutti
+da71801617 {0} suonano · {1} riserve
+121d191885 Conferma {0} musicisti
+ac43b5e5aa Scegli chi suona
+ec5633b82c Ricerca di una formazione consigliata…
+b200511e28 Ferma l'ascolto di {0}
+f7fc79a8a8 Ascolta con {0}
+c16d37b57f Ferma ({0})
+49b566d70f {1} audizione di {0}
+17edf8e752 Audizione: {0} ({1})
+868631ca7e : tutti
+c82e0653c4  scelti
+f0c450861a Audizione{0}: {1} musicisti ({2})
+bb3e98c9f9 Stabilità
+f3a1ba5f7c Instabile
+78ba8833a3 Un po' disomogeneo
+55acdd3a59 Compatti
+47c6395934 Quando intonazione e ritmo incerti si sommano, possono abbassare il punteggio di tutto l'insieme.
+081e755a9b Pienezza
+5fe39121a1 Sottile
+c62e2294a3 Ricco
+7ca1151244 In crescita
+511ce23d76 I gruppi piccoli hanno un suono più sottile. Più musicisti affidabili aggiungono strati e pienezza.
+2e8c96ac84 Mancanti
+ba54c8140d Copertura insufficiente per {0}.
+774d16987e Tutti gli strumenti con un ruolo in questo brano sono coperti.
+b31a7b60c6 Meglio di tutti insieme
+2da4987cb3 Peggio di tutti insieme
+6eb078445d Come tutti insieme
+d75cb96a7b Tutti insieme: {0} punti. I segni mostrano la differenza rispetto alla banda completa.
+dfb5fe3df3 rispetto a tutti
+1d59ea7cbb punti
+89797a60e8 Punteggio medio stimato della giuria dopo altre {0} settimane di studio con l'impostazione attuale.
+8e91555201 Punteggio medio stimato della giuria.
+32e7d7cbf6 Peso: 40% brano d'obbligo e 60% brano a scelta.
+11b1fe19d5 Per qualificarsi, tutti e tre i giurati devono dare A ({0} punti).
+46482f4fe0 Stima per {0}
+38f6acf1e4 {1} musicisti in scena
+516a1aa2f1 Circa {4}{5}
+02f9f3e1f2 Suono e previsione. {8}
+1cad8e1676 {11}{12}L'oro di solito è intorno a {13} punti. {14}La forma del giorno e la direzione possono cambiare il risultato.
+b1aac80112 Con {0} musicisti…
+eb2489b7c7 Calcolo in corso
+15e03f1040 Resistenza {0}
+6b478c9add Per musicista
+9c1c2fe90a Parti non ancora imparate
+c68c20698e {5}° anno
+4d3fa80107 Studio della settimana di {10}
+4cb8e89872 Scegli per tutta la sezione {2}
+ee5adbed5e  · assegnato
+28b43aa0c1 {0} musicisti stanchi
+a7c16b67cd {0}: {1} musicisti
+388708329e Chi è su Automatico sceglie gli esercizi secondo l'impostazione della banda. Assegna studio individuale solo dove vuoi. Più musicisti alle prove d'insieme fanno crescere prima la coesione.
+b0d4d8c171 In studio: 
+cc940b0b51  (Auto: scelta {0}/10 · obbligo {1}/10)
+c7c1c2e516 Tempo di studio · scelta {0} / obbligo {1}
+fe939f1d3f Lettura: scelta {3} · obbligo {4}. Lo studio dei brani e le prove d'insieme si dividono tra i due{5}
+75db2c6590 Questi musicisti sono sotto 30 di resistenza. Senza riposo il beneficio dello studio si dimezza. Tocca un volto per scegliere l'esercizio.
+d83fd36c8f  (riposo previsto)
+065d84ac25 Vedi lo studio di {1} della settimana{2}
+6c9b490a2f {0}{1} musicisti stanchi
+6d1aff3e46 I musicisti stanchi
+c9b5f1c4d4 Musicisti stanchi
+fc41633d11  (la prova d'insieme richiede almeno due musicisti)
+cddcde2755 Impostazione della banda
+ce617f893f Piano della settimana: {11}{12}
+839cceb6d7 Studia una settimana
+08943f10e5 Vai al prossimo evento
+36170fa325 {0} · {1} · {2}
+e2bfd40300 ▶ La banda quando sono entrati
+88bd7bb45d ▶ Ultimo concerto annuale
+607c80b6f9 Tre anni insieme
+364359cb56 Si diploma la tua prima classe
+614596cd77 Nella primavera del {0}, questi {1} studenti furono i primi a entrare sotto la tua guida. Alcuni non avevano mai preso in mano uno strumento.
+420132d023 «Sono felicissimo di aver suonato in questa banda.»
+d88ee1f8f5 «Abbiate cura della banda per noi, va bene?»
+4b336c46f4 «L'ultima esibizione è stata la mia preferita.»
+8e5b559225 «Grazie per questi tre anni.»

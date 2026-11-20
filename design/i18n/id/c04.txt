@@ -1,0 +1,120 @@
+4c974ea89d Pilihan
+51d9e2f1a1 Baca partitur lagu {0} {1}
+af934458e6 Semua {0} anggota yang punya kursi akan bermain, termasuk cadangan kompetisi.
+d60161086d Lagu {0}
+c48531ac4e Kehafalan pemain yang tampil.
+80d725fd66 Ketuk wajah untuk memilih latihan minggu ini.
+5f456b28a4 Anggota
+87a979c4b6 Kelelahan band secara keseluruhan juga bisa memengaruhi penampilan.
+78d45bdfd4 Pemain di formasi ini dengan stamina rendah.
+59070439d4 Tidak ada pemain di formasi ini yang staminanya rendah.
+858a1996f8 Hari ini
+cc4e2f9e0e {0} minggu lagi
+deb2631ca5 Persiapan penampilan
+4972663f97 Periksa formasi, kehafalan, dan stamina. Kehafalan adalah rata-rata pemain yang tampil, dalam G–S. Kamu juga bisa melihat pemain dengan stamina di bawah 30 dan kelelahan band.
+d401a1c25c Formasi
+9b91b89141 Pemain terpilih
+6459bbad1f Belum ditentukan
+1bf092ed43 Wajib / pilihan
+016766e767 Rata-rata pemain
+221c5932a4 Lelah
+33e0823e6b Kelelahan band
+5710970547 Tidak lelah
+a601b6bc4e Tentang persiapan penampilan
+5af892d11c Goyah karena gugup
+003207d5d0 Di atas biasanya
+f95fd9a2c7 Bermain
+20ef74e4e2 Posisi {3} di formasi
+d4335a24bd {7}Kelas {8} · {9}
+94192baeb7 Pada hari-H: {11}
+06885f8a58 Dengarkan audisi {15}
+df368738de {3} pemain
+54132f0729 Nada dan ritme yang goyah bisa menurunkan nilai seluruh ansambel. Makin banyak pemain andal, makin penuh suaranya. Instrumen yang kosong juga bisa menurunkan nilai. Ubah centang untuk membandingkan prakiraan. Pratinjau memakai lagu pilihan dengan kemampuan dan kehafalan saat ini. Prakiraan menaksir hasil setelah latihan sampai kompetisi. Permainan tiap orang bergantung pada tuntutan lagu pilihan ({0}) dan rasa gugup hari itu. Yang tidak dicentang menjadi cadangan: tetap berlatih dan kembali bermain dengan seluruh band di musim gugur.
+a319657e71 Kembali tanpa perubahan
+89231782bf Formasi untuk {0}
+f3c009df58 Tentang memilih formasi
+bedcd33fae {2}Pilih semua
+be29c4b04e {3}Disarankan
+2af39a0b99 {4}Dengarkan pilihan
+d2d6364587 {5}Dengarkan semua
+4891c83763 Periksa pemain yang tampil
+2b7c898cc9 Peringkat hari-H G–S
+9f253d4eb5 Tetapkan formasi
+76af0bab92 Semua bermain
+da71801617 {0} bermain · {1} cadangan
+121d191885 Tetapkan {0} pemain
+ac43b5e5aa Pilih siapa yang bermain
+ec5633b82c Mencari formasi yang disarankan…
+b200511e28 Hentikan pratinjau {0}
+f7fc79a8a8 Dengarkan dengan {0}
+c16d37b57f Hentikan ({0})
+49b566d70f {1} Audisi {0}
+17edf8e752 Audisi: {0} ({1})
+868631ca7e : semua
+c82e0653c4  dipilih
+f0c450861a Audisi{0}: {1} pemain ({2})
+bb3e98c9f9 Kestabilan
+f3a1ba5f7c Goyah
+78ba8833a3 Agak tidak rata
+55acdd3a59 Kompak
+47c6395934 Saat nada dan ritme yang tidak andal bertumpuk, nilai seluruh ansambel bisa turun.
+081e755a9b Kepenuhan
+5fe39121a1 Tipis
+c62e2294a3 Berlapis
+7ca1151244 Masih tumbuh
+511ce23d76 Grup kecil terdengar lebih tipis. Pemain andal yang lebih banyak menambah lapisan dan kepenuhan.
+2e8c96ac84 Kosong
+ba54c8140d Kurang pemain untuk {0}.
+774d16987e Semua instrumen yang berperan di lagu ini sudah terisi.
+b31a7b60c6 Lebih baik dari semua
+2da4987cb3 Lebih rendah dari semua
+6eb078445d Sama dengan semua
+d75cb96a7b Semua bersama: {0} poin. Tanda menunjukkan selisih dengan band lengkap.
+dfb5fe3df3 dibanding semua
+1d59ea7cbb poin
+89797a60e8 Perkiraan nilai rata-rata juri setelah {0} minggu latihan lagi dengan kebijakan sekarang.
+8e91555201 Perkiraan nilai rata-rata juri.
+32e7d7cbf6 Bobot: 40% lagu wajib dan 60% lagu pilihan.
+11b1fe19d5 Untuk lolos, ketiga juri harus memberi A ({0} poin).
+46482f4fe0 Perkiraan untuk {0}
+38f6acf1e4 {1} pemain tampil
+516a1aa2f1 Sekitar {4}{5}
+02f9f3e1f2 Tentang suara dan prakiraan. {8}
+1cad8e1676 {11}{12}Emas biasanya sekitar {13} poin. {14}Kondisi hari-H dan cara memimpin bisa mengubah hasil.
+b1aac80112 Dengan {0} pemain…
+eb2489b7c7 Menghitung
+15e03f1040 Stamina {0}
+6b478c9add Per pemain
+9c1c2fe90a Bagian yang belum dikuasai
+c68c20698e Kelas {5}
+4d3fa80107 Latihan minggu ini untuk {10}
+4cb8e89872 Pilih untuk seluruh seksi {2}
+ee5adbed5e  · ditetapkan
+28b43aa0c1 {0} pemain lelah
+a7c16b67cd {0}: {1} pemain
+388708329e Anggota dengan Otomatis memilih latihannya sendiri sesuai kebijakan band. Tetapkan latihan pribadi hanya di tempat yang kamu mau. Makin banyak pemain di latihan bersama, makin cepat kekompakan tumbuh.
+b0d4d8c171 Berlatih: 
+cc940b0b51  (Otomatis: pilihan {0}/10 · wajib {1}/10)
+c7c1c2e516 Waktu latihan · pilihan {0} / wajib {1}
+fe939f1d3f Baca partitur: pilihan {3} · wajib {4}. Latihan lagu dan latihan bersama dibagi di antara keduanya{5}
+75db2c6590 Stamina pemain ini di bawah 30. Tanpa istirahat, manfaat latihannya hanya separuh. Ketuk wajah untuk memilih latihannya.
+d83fd36c8f  (istirahat dijadwalkan)
+065d84ac25 Lihat latihan {1} minggu ini{2}
+6c9b490a2f {0}{1} pemain lelah
+6d1aff3e46 Tentang pemain yang lelah
+c9b5f1c4d4 Pemain yang lelah
+fc41633d11  (latihan bersama butuh minimal dua pemain)
+cddcde2755 Kebijakan band
+ce617f893f Rencana minggu ini: {11}{12}
+839cceb6d7 Latihan seminggu
+08943f10e5 Lanjut ke acara berikutnya
+36170fa325 {0} · {1} · {2}
+e2bfd40300 ▶ Band saat mereka bergabung
+88bd7bb45d ▶ Konser tahunan terakhir
+607c80b6f9 Tiga tahun bersama
+364359cb56 Angkatan pertamamu lulus
+614596cd77 Pada musim semi {0}, {1} siswa ini yang pertama bergabung di bawah bimbinganmu. Sebagian bahkan belum pernah memegang instrumen.
+420132d023 “Aku senang sekali bisa bermain di band ini.”
+d88ee1f8f5 “Jaga band ini untuk kami, ya?”
+4b336c46f4 “Penampilan terakhir itu yang paling kusukai.”
+8e5b559225 “Terima kasih untuk tiga tahun ini.”

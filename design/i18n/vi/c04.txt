@@ -1,0 +1,120 @@
+4c974ea89d Tự chọn
+51d9e2f1a1 Đọc bài {0} {1}
+af934458e6 Tất cả {0} thành viên có chỗ ngồi sẽ chơi, kể cả dự bị của cuộc thi.
+d60161086d Bài {0}
+c48531ac4e Mức thuộc bài của người tham gia.
+80d725fd66 Chạm vào khuôn mặt để chọn bài tập tuần này.
+5f456b28a4 Thành viên
+87a979c4b6 Mức mệt chung của ban nhạc cũng có thể ảnh hưởng đến buổi diễn.
+78d45bdfd4 Người trong đội hình này có thể lực thấp.
+59070439d4 Không ai trong đội hình này có thể lực thấp.
+858a1996f8 Hôm nay
+cc4e2f9e0e Còn {0} tuần
+deb2631ca5 Chuẩn bị buổi diễn
+4972663f97 Kiểm tra đội hình, mức thuộc bài và thể lực. Mức thuộc bài là trung bình của người diễn, hiển thị G–S. Bạn cũng xem được ai dưới 30 thể lực và mức mệt chung của ban nhạc.
+d401a1c25c Đội hình
+9b91b89141 Người được chọn
+6459bbad1f Chưa quyết
+1bf092ed43 Bắt buộc / tự chọn
+016766e767 Trung bình người diễn
+221c5932a4 Mệt
+33e0823e6b Mức mệt của ban nhạc
+5710970547 Không mệt
+a601b6bc4e Về chuẩn bị buổi diễn
+5af892d11c Run vì hồi hộp
+003207d5d0 Hơn mức thường ngày
+f95fd9a2c7 Chơi
+20ef74e4e2 Vị trí của {3} trong đội hình
+d4335a24bd {7}Năm {8} · {9}
+94192baeb7 Trong ngày diễn: {11}
+06885f8a58 Nghe phần thử giọng của {15}
+df368738de {3} người
+54132f0729 Cao độ và nhịp không vững có thể kéo điểm cả ban nhạc xuống. Càng nhiều người chơi chắc tay thì âm thanh càng đầy. Thiếu nhạc cụ cũng có thể làm giảm điểm. Đổi dấu chọn để so sánh dự đoán. Nghe thử dùng bài tự chọn với kỹ năng và mức thuộc hiện tại. Dự đoán ước tính kết quả sau khi luyện đến cuộc thi. Phần chơi của mỗi người phụ thuộc yêu cầu của bài tự chọn ({0}) và độ hồi hộp hôm đó. Ai không được chọn sẽ làm dự bị: vẫn luyện tập và mùa thu quay lại chơi cùng cả ban.
+a319657e71 Quay lại không thay đổi
+89231782bf Đội hình cho {0}
+f3c009df58 Về việc chọn đội hình
+bedcd33fae {2}Chọn tất cả
+be29c4b04e {3}Đề xuất
+2af39a0b99 {4}Nghe người đã chọn
+d2d6364587 {5}Nghe tất cả
+4891c83763 Kiểm tra người tham gia
+2b7c898cc9 Hạng trong ngày G–S
+9f253d4eb5 Chốt đội hình
+76af0bab92 Tất cả cùng chơi
+da71801617 {0} người chơi · {1} dự bị
+121d191885 Chốt {0} người
+ac43b5e5aa Chọn ai sẽ chơi
+ec5633b82c Đang tìm đội hình đề xuất…
+b200511e28 Dừng nghe {0}
+f7fc79a8a8 Nghe với {0}
+c16d37b57f Dừng ({0})
+49b566d70f {1} Thử giọng của {0}
+17edf8e752 Thử giọng: {0} ({1})
+868631ca7e : tất cả
+c82e0653c4  đã chọn
+f0c450861a Thử giọng{0}: {1} người ({2})
+bb3e98c9f9 Độ ổn định
+f3a1ba5f7c Chao đảo
+78ba8833a3 Hơi không đều
+55acdd3a59 Ăn ý
+47c6395934 Khi cao độ và nhịp không chắc chồng lên nhau, điểm của cả ban có thể giảm.
+081e755a9b Độ đầy
+5fe39121a1 Mỏng
+c62e2294a3 Nhiều lớp
+7ca1151244 Đang phát triển
+511ce23d76 Nhóm nhỏ nghe mỏng hơn. Nhiều người chơi chắc tay hơn sẽ thêm lớp và làm âm thanh đầy hơn.
+2e8c96ac84 Thiếu
+ba54c8140d Chưa đủ người cho {0}.
+774d16987e Mọi nhạc cụ có vai trò trong bài này đều đã có người.
+b31a7b60c6 Tốt hơn cả ban
+2da4987cb3 Thấp hơn cả ban
+6eb078445d Bằng cả ban
+d75cb96a7b Cả ban cùng chơi: {0} điểm. Dấu hiệu cho thấy chênh lệch so với ban đầy đủ.
+dfb5fe3df3 so với cả ban
+1d59ea7cbb điểm
+89797a60e8 Điểm trung bình dự kiến của giám khảo sau {0} tuần luyện tập nữa với cách hiện tại.
+8e91555201 Điểm trung bình dự kiến của giám khảo.
+32e7d7cbf6 Trọng số 40% bài bắt buộc và 60% bài tự chọn.
+11b1fe19d5 Để đi tiếp, cả ba giám khảo phải cho A ({0} điểm).
+46482f4fe0 Dự đoán cho {0}
+38f6acf1e4 {1} người biểu diễn
+516a1aa2f1 Khoảng {4}{5}
+02f9f3e1f2 Về âm thanh và dự đoán. {8}
+1cad8e1676 {11}{12}Huy chương vàng thường khoảng {13} điểm. {14}Phong độ hôm đó và cách chỉ huy có thể thay đổi kết quả.
+b1aac80112 Với {0} người…
+eb2489b7c7 Đang tính
+15e03f1040 Thể lực {0}
+6b478c9add Từng người
+9c1c2fe90a Phần chưa thuộc
+c68c20698e Năm {5}
+4d3fa80107 Bài tập tuần này của {10}
+4cb8e89872 Chọn cho cả bè {2}
+ee5adbed5e  · đã giao
+28b43aa0c1 {0} người mệt
+a7c16b67cd {0}: {1} người
+388708329e Thành viên để Tự động sẽ tự chọn bài tập theo phương châm của ban. Chỉ giao bài riêng ở chỗ bạn muốn. Càng nhiều người hợp tấu thì gắn kết càng tăng nhanh.
+b0d4d8c171 Đang luyện: 
+cc940b0b51  (Tự động: tự chọn {0}/10 · bắt buộc {1}/10)
+c7c1c2e516 Thời gian luyện · tự chọn {0} / bắt buộc {1}
+fe939f1d3f Đọc bài: tự chọn {3} · bắt buộc {4}. Luyện bài và hợp tấu được chia cho cả hai{5}
+75db2c6590 Những người này có thể lực dưới 30. Không nghỉ thì hiệu quả luyện tập chỉ còn một nửa. Chạm vào khuôn mặt để chọn bài tập.
+d83fd36c8f  (đã định nghỉ)
+065d84ac25 Xem bài tập tuần này của {1}{2}
+6c9b490a2f {0}{1} người mệt
+6d1aff3e46 Về người đang mệt
+c9b5f1c4d4 Người đang mệt
+fc41633d11  (hợp tấu cần ít nhất hai người)
+cddcde2755 Phương châm của ban
+ce617f893f Kế hoạch tuần này: {11}{12}
+839cceb6d7 Luyện một tuần
+08943f10e5 Tới sự kiện tiếp theo
+36170fa325 {0} · {1} · {2}
+e2bfd40300 ▶ Ban nhạc khi họ mới vào
+88bd7bb45d ▶ Buổi hòa nhạc thường niên cuối cùng
+607c80b6f9 Ba năm bên nhau
+364359cb56 Khóa đầu tiên của bạn tốt nghiệp
+614596cd77 Mùa xuân năm {0}, {1} học sinh này là những người đầu tiên vào ban dưới sự hướng dẫn của bạn. Có người còn chưa từng cầm nhạc cụ.
+420132d023 “Mình vui lắm vì được chơi trong ban nhạc này.”
+d88ee1f8f5 “Chăm sóc ban nhạc giúp tụi mình nhé?”
+4b336c46f4 “Buổi diễn cuối là buổi mình thích nhất.”
+8e5b559225 “Cảm ơn vì ba năm qua.”

@@ -1,0 +1,120 @@
+4c974ea89d Eigen keuze
+51d9e2f1a1 Lezen {0}-stuk {1}
+af934458e6 Alle {0} leden met een plaats spelen mee, ook de concoursreserves.
+d60161086d {0}-stuk
+c48531ac4e Vertrouwdheid van wie meespeelt.
+80d725fd66 Tik op een gezicht om de oefening van deze week te kiezen.
+5f456b28a4 Leden
+87a979c4b6 Ook de algemene vermoeidheid van de band kan het optreden beïnvloeden.
+78d45bdfd4 Spelers in deze bezetting met weinig uithoudingsvermogen.
+59070439d4 Niemand in deze bezetting heeft weinig uithoudingsvermogen.
+858a1996f8 Vandaag
+cc4e2f9e0e Over {0} weken
+deb2631ca5 Voorbereiding op het optreden
+4972663f97 Controleer bezetting, vertrouwdheid en uithoudingsvermogen. Vertrouwdheid is het gemiddelde van de spelers, in G–S. Je ziet ook wie onder 30 zit en de vermoeidheid van de band.
+d401a1c25c Bezetting
+9b91b89141 Gekozen spelers
+6459bbad1f Nog niet gekozen
+1bf092ed43 Verplicht / eigen keuze
+016766e767 Gemiddelde van de spelers
+221c5932a4 Moe
+33e0823e6b Vermoeidheid van de band
+5710970547 Geen vermoeidheid
+a601b6bc4e Over de voorbereiding
+5af892d11c Van slag door zenuwen
+003207d5d0 Boven hun niveau
+f95fd9a2c7 Speelt
+20ef74e4e2 Plaats van {3} in de bezetting
+d4335a24bd {7}Jaar {8} · {9}
+94192baeb7 Op de dag zelf: {11}
+06885f8a58 Auditie van {15} beluisteren
+df368738de {3} muzikanten
+54132f0729 Onzekere intonatie en onzeker ritme kunnen de score van het hele ensemble omlaag halen. Meer betrouwbare spelers geven volheid. Ontbrekende instrumenten kunnen de score ook drukken. Verander de vinkjes om voorspellingen te vergelijken. Beluisteren gebruikt het eigen keuze-stuk met de huidige vaardigheid en vertrouwdheid. Voorspellingen schatten het resultaat na oefenen tot het concours. Ieders spel hangt af van wat het eigen keuze-stuk vraagt ({0}) en van de zenuwen op de dag. Wie niet aangevinkt is, is reserve: blijft oefenen en speelt in de herfst weer met de hele band mee.
+a319657e71 Terug zonder wijzigingen
+89231782bf Bezetting voor {0}
+f3c009df58 Over het kiezen van de bezetting
+bedcd33fae {2}Alles selecteren
+be29c4b04e {3}Aanbevolen
+2af39a0b99 {4}Selectie beluisteren
+d2d6364587 {5}Iedereen beluisteren
+4891c83763 Controleer wie meespeelt
+2b7c898cc9 Niveau op de dag G–S
+9f253d4eb5 Bezetting bevestigen
+76af0bab92 Iedereen speelt
+da71801617 {0} spelen · {1} reserves
+121d191885 {0} muzikanten bevestigen
+ac43b5e5aa Kies wie speelt
+ec5633b82c Aanbevolen bezetting zoeken…
+b200511e28 Voorbeeld {0} stoppen
+f7fc79a8a8 Luisteren met {0}
+c16d37b57f Stoppen ({0})
+49b566d70f {1} auditie van {0}
+17edf8e752 Auditie: {0} ({1})
+868631ca7e : iedereen
+c82e0653c4  gekozen
+f0c450861a Auditie{0}: {1} muzikanten ({2})
+bb3e98c9f9 Stabiliteit
+f3a1ba5f7c Wankel
+78ba8833a3 Wat ongelijk
+55acdd3a59 Samen
+47c6395934 Als onzekere intonatie en onzeker ritme samenkomen, kunnen ze de score van het hele ensemble omlaag halen.
+081e755a9b Volheid
+5fe39121a1 Dun
+c62e2294a3 Gelaagd
+7ca1151244 Groeiend
+511ce23d76 Kleine groepen klinken dunner. Meer betrouwbare spelers voegen lagen toe en maken de klank voller.
+2e8c96ac84 Ontbreekt
+ba54c8140d Te weinig dekking voor {0}.
+774d16987e Alle instrumenten met een rol in dit stuk zijn bezet.
+b31a7b60c6 Beter dan iedereen samen
+2da4987cb3 Lager dan iedereen samen
+6eb078445d Gelijk aan iedereen samen
+d75cb96a7b Iedereen samen: {0} punten. De tekens tonen het verschil met de volledige band.
+dfb5fe3df3 t.o.v. iedereen
+1d59ea7cbb punten
+89797a60e8 Geschatte gemiddelde juryscore na nog {0} weken oefenen met het huidige beleid.
+8e91555201 Geschatte gemiddelde juryscore.
+32e7d7cbf6 Weging: 40% verplicht werk en 60% eigen keuze.
+11b1fe19d5 Om door te gaan moeten alle drie juryleden A geven ({0} punten).
+46482f4fe0 Schatting voor {0}
+38f6acf1e4 {1} muzikanten spelen
+516a1aa2f1 Rond {4}{5}
+02f9f3e1f2 Over klank en voorspelling. {8}
+1cad8e1676 {11}{12}Goud ligt meestal rond {13} punten. {14}Vorm op de dag en dirigeren kunnen het resultaat veranderen.
+b1aac80112 Met {0} muzikanten…
+eb2489b7c7 Berekenen
+15e03f1040 Uithoudingsvermogen {0}
+6b478c9add Per speler
+9c1c2fe90a Partijen nog niet geleerd
+c68c20698e Jaar {5}
+4d3fa80107 Oefening van deze week voor {10}
+4cb8e89872 Kiezen voor de hele sectie {2}
+ee5adbed5e  · toegewezen
+28b43aa0c1 {0} vermoeide muzikanten
+a7c16b67cd {0}: {1} muzikanten
+388708329e Leden op Automatisch kiezen zelf hun oefeningen volgens het bandbeleid. Wijs alleen individueel oefenen toe waar je wilt. Meer spelers in de samenrepetitie bouwen sneller samenhang op.
+b0d4d8c171 Oefent: 
+cc940b0b51  (Auto: eigen keuze {0}/10 · verplicht {1}/10)
+c7c1c2e516 Oefentijd · eigen keuze {0} / verplicht {1}
+fe939f1d3f Lezen: eigen keuze {3} · verplicht {4}. Stukoefening en samenrepetitie worden over beide verdeeld{5}
+75db2c6590 Deze spelers zitten onder 30 uithoudingsvermogen. Zonder rust halveert hun oefeneffect. Tik op een gezicht om hun oefening te kiezen.
+d83fd36c8f  (rust gepland)
+065d84ac25 Oefening van {1} deze week bekijken{2}
+6c9b490a2f {0}{1} vermoeide muzikanten
+6d1aff3e46 Over vermoeide spelers
+c9b5f1c4d4 Vermoeide spelers
+fc41633d11  (samenrepetitie vraagt minstens twee spelers)
+cddcde2755 Bandbeleid
+ce617f893f Plan van deze week: {11}{12}
+839cceb6d7 Eén week oefenen
+08943f10e5 Door naar de volgende gebeurtenis
+36170fa325 {0} · {1} · {2}
+e2bfd40300 ▶ De band toen ze begonnen
+88bd7bb45d ▶ Laatste jaarconcert
+607c80b6f9 Drie jaar samen
+364359cb56 Je eerste lichting studeert af
+614596cd77 In het voorjaar van {0} waren deze {1} leerlingen de eersten die onder jouw leiding lid werden. Sommigen hadden nog nooit een instrument vastgehouden.
+420132d023 “Ik ben zo blij dat ik in deze band heb gespeeld.”
+d88ee1f8f5 “Zorg goed voor de band, oké?”
+4b336c46f4 “Dat laatste optreden was mijn favoriet.”
+8e5b559225 “Bedankt voor deze drie jaar.”

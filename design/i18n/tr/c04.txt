@@ -1,0 +1,120 @@
+4c974ea89d Serbest
+51d9e2f1a1 {0} eser okuması {1}
+af934458e6 Yarışma yedekleri dahil, yeri olan {0} üyenin hepsi çalacak.
+d60161086d {0} eser
+c48531ac4e Katılanların aşinalığı.
+80d725fd66 Bu haftanın çalışmasını seçmek için bir yüze dokun.
+5f456b28a4 Üyeler
+87a979c4b6 Bandonun genel yorgunluğu da performansı etkileyebilir.
+78d45bdfd4 Bu kadroda dayanıklılığı düşük olanlar.
+59070439d4 Bu kadroda dayanıklılığı düşük kimse yok.
+858a1996f8 Bugün
+cc4e2f9e0e {0} hafta sonra
+deb2631ca5 Performans hazırlığı
+4972663f97 Kadroyu, aşinalığı ve dayanıklılığı kontrol et. Aşinalık, çalanların ortalamasıdır ve G–S ile gösterilir. Dayanıklılığı 30'un altındakileri ve bandonun genel yorgunluğunu da görebilirsin.
+d401a1c25c Kadro
+9b91b89141 Seçilen müzisyenler
+6459bbad1f Seçilmedi
+1bf092ed43 Zorunlu / serbest
+016766e767 Çalanların ortalaması
+221c5932a4 Yorgun
+33e0823e6b Bandonun yorgunluğu
+5710970547 Yorgunluk yok
+a601b6bc4e Performans hazırlığı hakkında
+5af892d11c Heyecandan sarsılanlar
+003207d5d0 Her zamankinin üstünde
+f95fd9a2c7 Çalıyor
+20ef74e4e2 Kadrodaki yer: {3}
+d4335a24bd {7}{8}. sınıf · {9}
+94192baeb7 O gün: {11}
+06885f8a58 Seçmeyi dinle: {15}
+df368738de {3} müzisyen
+54132f0729 Kararsız entonasyon ve ritim tüm topluluğun puanını düşürebilir. Daha çok güvenilir müzisyen dolgunluk katar. Eksik enstrümanlar da puanı düşürebilir. Tahminleri karşılaştırmak için işaretleri değiştir. Dinlemeler, şimdiki beceri ve aşinalıkla serbest eseri kullanır. Tahminler yarışmaya kadar çalıştıktan sonraki sonucu öngörür. Herkesin çalışı serbest eserin istediklerine ({0}) ve o günkü heyecana bağlıdır. İşaretlenmeyenler yedektir; çalışmaya devam eder ve sonbaharda tüm bandoya geri döner.
+a319657e71 Değiştirmeden dön
+89231782bf Kadro: {0}
+f3c009df58 Kadro seçimi hakkında
+bedcd33fae {2}Tümünü seç
+be29c4b04e {3}Önerilen
+2af39a0b99 {4}Seçileni dinle
+d2d6364587 {5}Herkesi dinle
+4891c83763 Katılanları kontrol et
+2b7c898cc9 O günkü seviye G–S
+9f253d4eb5 Kadroyu onayla
+76af0bab92 Herkes çalıyor
+da71801617 {0} çalıyor · {1} yedek
+121d191885 {0} müzisyeni onayla
+ac43b5e5aa Kimlerin çalacağını seç
+ec5633b82c Önerilen kadro aranıyor…
+b200511e28 Dinlemeyi durdur: {0}
+f7fc79a8a8 Dinle: {0}
+c16d37b57f Durdur ({0})
+49b566d70f {1} Seçme: {0}
+17edf8e752 Seçme: {0} ({1})
+868631ca7e : herkes
+c82e0653c4  seçildi
+f0c450861a Seçme{0}: {1} müzisyen ({2})
+bb3e98c9f9 İstikrar
+f3a1ba5f7c Dengesiz
+78ba8833a3 Biraz düzensiz
+55acdd3a59 Uyumlu
+47c6395934 Güvenilmez entonasyon ve ritim üst üste binince tüm topluluğun puanını düşürebilir.
+081e755a9b Dolgunluk
+5fe39121a1 İnce
+c62e2294a3 Katmanlı
+7ca1151244 Gelişiyor
+511ce23d76 Küçük grupların sesi daha incedir. Daha çok güvenilir müzisyen katman ekler ve dolgunluğu artırır.
+2e8c96ac84 Eksik
+ba54c8140d Yeterli karşılanmıyor: {0}.
+774d16987e Bu eserde görevi olan tüm enstrümanlar karşılanıyor.
+b31a7b60c6 Herkesten daha iyi
+2da4987cb3 Herkesten daha düşük
+6eb078445d Herkesle aynı
+d75cb96a7b Herkes birlikte: {0} puan. İşaretler tam bandoyla farkı gösterir.
+dfb5fe3df3 herkese göre
+1d59ea7cbb puan
+89797a60e8 Şimdiki yaklaşımla {0} hafta daha çalıştıktan sonra tahmini ortalama jüri puanı.
+8e91555201 Tahmini ortalama jüri puanı.
+32e7d7cbf6 Ağırlık: %40 zorunlu eser, %60 serbest eser.
+11b1fe19d5 Üst tura çıkmak için üç jüri üyesinin de A vermesi gerekir ({0} puan).
+46482f4fe0 Tahmin: {0}
+38f6acf1e4 Sahnede {1} müzisyen
+516a1aa2f1 Yaklaşık {4}{5}
+02f9f3e1f2 Ses ve tahmin hakkında. {8}
+1cad8e1676 {11}{12}Altın genelde {13} puan civarındadır. {14}O günkü form ve şeflik sonucu değiştirebilir.
+b1aac80112 {0} müzisyenle…
+eb2489b7c7 Hesaplanıyor
+15e03f1040 Dayanıklılık {0}
+6b478c9add Kişi başına
+9c1c2fe90a Henüz öğrenilmemiş partiler
+c68c20698e {5}. sınıf
+4d3fa80107 Bu haftanın çalışması: {10}
+4cb8e89872 Tüm {2} bölümü için seç
+ee5adbed5e  · atandı
+28b43aa0c1 {0} yorgun müzisyen
+a7c16b67cd {0}: {1} müzisyen
+388708329e Otomatik'teki üyeler alıştırmalarını bando yaklaşımına göre kendileri seçer. Bireysel çalışmayı yalnızca istediğin yerde ata. Toplu provada ne kadar çok müzisyen olursa uyum o kadar hızlı gelişir.
+b0d4d8c171 Çalışıyor: 
+cc940b0b51  (Otomatik: serbest {0}/10 · zorunlu {1}/10)
+c7c1c2e516 Çalışma süresi · serbest {0} / zorunlu {1}
+fe939f1d3f Okuma: serbest {3} · zorunlu {4}. Eser çalışması ve toplu prova ikisi arasında paylaşılır{5}
+75db2c6590 Bu müzisyenlerin dayanıklılığı 30'un altında. Dinlenmeden çalışma faydası yarıya iner. Alıştırmasını seçmek için bir yüze dokun.
+d83fd36c8f  (dinlenme planlandı)
+065d84ac25 Bu haftanın çalışmasını gör: {1}{2}
+6c9b490a2f {0}{1} yorgun müzisyen
+6d1aff3e46 Yorgun müzisyenler hakkında
+c9b5f1c4d4 Yorgun müzisyenler
+fc41633d11  (toplu prova için en az iki müzisyen gerekir)
+cddcde2755 Bando yaklaşımı
+ce617f893f Bu haftanın planı: {11}{12}
+839cceb6d7 Bir hafta çalış
+08943f10e5 Sonraki olaya geç
+36170fa325 {0} · {1} · {2}
+e2bfd40300 ▶ Katıldıkları zamanki bando
+88bd7bb45d ▶ Son yıllık konser
+607c80b6f9 Birlikte üç yıl
+364359cb56 İlk dönemin mezun oluyor
+614596cd77 {0} ilkbaharında bu {1} öğrenci, senin rehberliğinde katılan ilk üyelerdi. Bazıları daha önce eline hiç enstrüman almamıştı.
+420132d023 “Bu bandoda çaldığım için çok mutluyum.”
+d88ee1f8f5 “Bandoya bizim için iyi bakın, tamam mı?”
+4b336c46f4 “En sevdiğim son performanstı.”
+8e5b559225 “Bu üç yıl için teşekkürler.”
