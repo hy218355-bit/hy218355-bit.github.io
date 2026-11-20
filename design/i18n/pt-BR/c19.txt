@@ -1,0 +1,112 @@
+ad933d8a54 O passo ficou pesado. A peça pede mais energia de galope.
+62863d4245 Mexer demais no andamento do acompanhamento desencontrou a banda inteira.
+88396ddd27 A primavera, de As quatro estações
+5fb302e0b0 Vivaldi · A primavera, de As quatro estações · primeiro movimento
+730a242be3 A. Vivaldi · 1725
+cc0d45c723 O famoso concerto para violino celebra a primavera com um tema luminoso e cantos de pássaros. Frases fortes voltam logo como ecos suaves. No meio, flauta, oboé e clarinete viram três pássaros que se respondem com trinados e figuras rápidas. Iguale as notas curtas e leves e deixe cada pássaro cantar à vontade.
+9ae0e4df67 Ritmo · timbre · expressão
+922e060f32 Tema · forte e depois um eco suave
+8e87512bf1 Canto dos pássaros · três vozes que se respondem
+ce2fcd616f Canto dos pássaros
+42ee05a9c6 Tema · final
+a1c0069773 As notas rápidas não acompanharam; a pressa encobriu a leveza da primavera.
+d7c5ff828b O andamento lento apagou o brilho saltitante da música.
+4b9cad3c8c Grandes oscilações de andamento cortaram o fluxo da pulsação.
+5709e383fd Ano {0} · {1}
+187b33fef6 Ver o treino de {0} nesta semana
+31eecb3ddc Idioma
+cc689a97f2 Configurações · idioma, som e efeitos
+554d30a47c Exportando áudio… 0%
+1d787a3a13 Exportando áudio… {0}%
+6cf04e6970 Preparando para salvar…
+c019c70790 Exportação pronta
+1812714861 Não foi possível salvar
+d9ae327ef4 Não foi possível salvar.
+ddee62b4a0 Gravado em {0}
+a8deb5e846 {0}
+7af0a0e765 {0}
+c5573c0adb {0}º ano
+807e364d7a {0} caracteres
+90e0527bfe {0} lugares
+0744e5ba69 Ouvir a evolução
+9aeb47e04c Abril → agora
+9c23e544d1 Primeiro ensaio com os novos integrantes
+76650eba66 Há um ano
+b8dde05d9f Rever o treino
+daf84f7c7d Primeira metade
+fc93ea8e0c Concurso de bandas
+daab28265e Desde a entrada em {1}/{0}
+eda9d74740 Energia da banda
+2980c50384 União
+106f510e71 Can-can
+4d7f4de475 músico {0}
+ea6faabf56 Sonho
+9bce8cb3c6 Marcha triunfal
+4e778c2c95 Entrada oficial
+9d0f427a6c Leitura da banda
+44308d91d1 Motivação da banda
+5ebdddb57d Estadual · Prata
+4559eee5a0 Estadual · Bronze
+7fa7fafbf4 Estadual · Ouro
+35cfdff5a1 Concerto de despedida
+92eafcb8f9 Os do 3º ano que se despediram
+07c7ababe9 Colégio Tsukimidai
+17e207b861 Colégio Shirasagi Gakuen
+ef7fe62544 Clarinete e graves
+46ef0f193d Começa uma nova banda com {0} alunos do 1º e 2º ano.
+7c71989554 Clarinetes e saxofones
+52a22b266a Um professor de outra escola deu sua opinião.
+473ab27256 Aprendeu {0}
+aabbd110d7 [{0}] {1}
+8ecc3d7d56 {0}: {1}
+d4826be19f {0} · Aprendeu {1}
+46599124dd Salvando {0}
+c84cf43cba Salvar {0}
+db05c79996 Parar {0}
+3e0090d4a4 Ouvir {0}
+0cf0e7da49 Cancelar o carregamento de {0}
+9f5bc49361 Ouvir uma execução modelo de {0}
+64c0fe8c83 Ouvir {0} com a sua banda
+d09eb2038a Ver no palco
+604496abde {0} pontos
+03e0a8bcc9 Hino à alegria
+3e25533112 {0} (leitura {1})
+99f2e5f97c Marco da banda · {0}
+54cc614d43 Obras originais: Dvořák, Sinfonia do Novo Mundo, segundo movimento; Beethoven, Hino à alegria; Offenbach, Orfeu no Inferno; Elgar, Pompa e Circunstância; Verdi, Marcha triunfal; Händel, See, the Conqu'ring Hero Comes; Holst, Júpiter; Brahms, Dança húngara nº 5; Tchaikovsky, Valsa das flores e Cena de O lago dos cisnes; Rossini, abertura de Guilherme Tell; Bizet, Prelúdio de Carmen; Wagner, A cavalgada das valquírias; Vivaldi, A primavera; Pachelbel, Cânone; Bizet, Minueto da Suíte nº 2 de L'Arlésienne; e Gluck, Dança dos espíritos abençoados. Foram arranjadas para a banda deste jogo a partir de partituras de domínio público, com consulta parcial ao PDMX (CC0). As execuções são geradas no aparelho conforme o nível dos integrantes.
+044b76703b Minueto
+370560ff9f Bizet · Minueto da Suíte nº 2 de L'Arlésienne
+9d424a48fb G. Bizet, arr. E. Guiraud · 1879
+1918ffc161 Uma melodia querida, cantada pela flauta sobre teclados que imitam a harpa. Depois, o saxofone alto se junta à flauta num dueto delicado.
+2bdbaf99ec Canto da flauta
+d3846ad466 Crescendo até a banda inteira
+850baad8cd Dueto com o sax e final
+e6b0c02acd Dueto
+d39b4e7fb7 Os dedos não acompanharam e as notas rápidas da flauta se atropelaram.
+8e2620cd8a Foi difícil sustentar o andamento lento e o minueto perdeu a leveza.
+8f4208a55a Um fraseado mecânico não deixou a melodia da flauta respirar.
+025e1689b0 Dança dos espíritos abençoados
+4077eb7ed2 Gluck · Dança dos espíritos abençoados de Orfeu e Eurídice
+2b7ed60b4e C. W. Gluck · 1774
+9754f198c8 Fá maior e ré menor
+277535570f Música para os espíritos que dançam nos campos tranquilos do além. Depois de um minueto sereno, a flauta canta um solo cheio de tristeza.
+9b02c3a8d3 Timbre · expressão · afinação
+622bde9660 Minueto
+cb3cb7ac58 Solo de flauta
+3ab5241d2a Minueto de novo
+717905d54a Retorno
+60a1232846 Rápido demais para esta dança; o clima tranquilo se perdeu.
+ed4ec29e3c Foi difícil sustentar o andamento lento e faltou ar à flauta.
+da9aaf8912 Um fraseado mecânico impediu que a tristeza do solo aparecesse.
+3f9040ae67 No concerto anual, a banda vai tocar a peça obrigatória deste ano, {0}, e a peça livre, {1}.
+49c6bc77cb No concerto anual, a banda vai tocar a peça livre deste ano, {0}.
+f8c2ac9670 Evolução em {0}
+eab25c8aea Como reger
+4e282b18a6 A velocidade dos seus toques define o andamento
+b67d314ae3 Toque em cima para forte, embaixo para suave
+3e148fb42d Tocando bem no tempo, as entradas saem juntas. Se você parar, a banda continua.
+2ad3eddc09 Começar
+beab09f076 A música começou. Continue tocando.
+aa3092c3ce Toque com a luz e a banda segue sua velocidade. Em cima para forte, embaixo para suave. Tocando bem no tempo, as entradas saem juntas e o fraseado melhora um pouco. Se você parar, a banda continua.
+91497155f5 A música soou sem relevo. Combinem juntos onde cada frase deve chegar ao ápice.
+53ee472992 Alguns disseram que gostariam de experimentar {0}.
+3c4f162ab6 Apresentação tranquila

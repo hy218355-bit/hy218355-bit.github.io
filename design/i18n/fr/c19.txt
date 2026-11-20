@@ -1,0 +1,112 @@
+ad933d8a54 L'allure était lourde. Le morceau demande plus d'élan au galop.
+62863d4245 Trop de variations de tempo dans l'accompagnement ont désaligné l'orchestre.
+88396ddd27 Le Printemps, des Quatre Saisons
+5fb302e0b0 Vivaldi · Le Printemps, des Quatre Saisons · premier mouvement
+730a242be3 A. Vivaldi · 1725
+cc0d45c723 Le célèbre concerto pour violon célèbre le printemps avec un thème lumineux et des chants d'oiseaux. Les phrases fortes reviennent aussitôt en échos doux. Au centre, flûte, hautbois et clarinette deviennent trois oiseaux qui se répondent par des trilles et des traits rapides. Accordez les notes courtes et légères, et laissez chaque oiseau chanter librement.
+9ae0e4df67 Rythme · timbre · expression
+922e060f32 Thème · fort, puis un écho doux
+8e87512bf1 Chant d'oiseaux · trois voix qui se répondent
+ce2fcd616f Chant d'oiseaux
+42ee05a9c6 Thème · fin
+a1c0069773 Les notes rapides n'ont pas suivi ; la précipitation a masqué la légèreté du printemps.
+d7c5ff828b Le tempo lent a terni l'éclat bondissant de la musique.
+4b9cad3c8c De grands écarts de tempo ont interrompu le flux de la pulsation.
+5709e383fd Année {0} · {1}
+187b33fef6 Voir le travail de {0} cette semaine
+31eecb3ddc Langue
+cc689a97f2 Réglages · langue, son et effets
+554d30a47c Export de l'audio… 0 %
+1d787a3a13 Export de l'audio… {0} %
+6cf04e6970 Préparation de l'enregistrement…
+c019c70790 Export prêt
+1812714861 Échec de l'enregistrement
+d9ae327ef4 Impossible d'enregistrer.
+ddee62b4a0 Enregistré à {0}
+a8deb5e846 {0}
+7af0a0e765 {0}
+c5573c0adb {0}e année
+807e364d7a {0} caractères
+90e0527bfe {0} places
+0744e5ba69 Entendre leurs progrès
+9aeb47e04c Avril → maintenant
+9c23e544d1 Première répétition avec les nouveaux
+76650eba66 Il y a un an
+b8dde05d9f Revoir le travail
+daf84f7c7d Première moitié
+fc93ea8e0c Concours d'orchestres
+daab28265e Depuis son arrivée en {1}/{0}
+eda9d74740 Énergie de l'orchestre
+2980c50384 Cohésion
+106f510e71 French cancan
+4d7f4de475 musicien {0}
+ea6faabf56 Rêve
+9bce8cb3c6 Marche triomphale
+4e778c2c95 Inscription officielle
+9d0f427a6c Déchiffrage de l'orchestre
+44308d91d1 Motivation de l'orchestre
+5ebdddb57d Départemental · Argent
+4559eee5a0 Départemental · Bronze
+7fa7fafbf4 Départemental · Or
+35cfdff5a1 Concert d'adieu
+92eafcb8f9 Terminales partis
+07c7ababe9 Lycée Tsukimidai
+17e207b861 Lycée Shirasagi Gakuen
+ef7fe62544 Clarinette et graves
+46ef0f193d Un nouvel orchestre de {0} élèves de 1re et 2e année commence.
+7c71989554 Clarinettes et saxophones
+52a22b266a Un professeur d'un autre lycée a donné son avis.
+473ab27256 A acquis {0}
+aabbd110d7 [{0}] {1}
+8ecc3d7d56 {0} : {1}
+d4826be19f {0} · A acquis {1}
+46599124dd Enregistrement de {0}
+c84cf43cba Enregistrer {0}
+db05c79996 Arrêter {0}
+3e0090d4a4 Écouter {0}
+0cf0e7da49 Annuler le chargement de {0}
+9f5bc49361 Écouter une version modèle de {0}
+64c0fe8c83 Écouter {0} par votre orchestre
+d09eb2038a Voir sur scène
+604496abde {0} points
+03e0a8bcc9 Ode à la joie
+3e25533112 {0} (déchiffrage {1})
+99f2e5f97c Étape de l'orchestre · {0}
+54cc614d43 Œuvres originales : Dvořák, Symphonie du Nouveau Monde, deuxième mouvement ; Beethoven, Ode à la joie ; Offenbach, Orphée aux Enfers ; Elgar, Pomp and Circumstance ; Verdi, Marche triomphale ; Haendel, See, the Conqu'ring Hero Comes ; Holst, Jupiter ; Brahms, Danse hongroise n° 5 ; Tchaïkovski, Valse des fleurs et Scène du Lac des cygnes ; Rossini, ouverture de Guillaume Tell ; Bizet, Prélude de Carmen ; Wagner, La Chevauchée des Walkyries ; Vivaldi, Le Printemps ; Pachelbel, Canon ; Bizet, Menuet de L'Arlésienne, suite n° 2 ; et Gluck, Danse des esprits bienheureux. Elles ont été arrangées pour l'orchestre de ce jeu à partir de partitions du domaine public, en consultant en partie PDMX (CC0). Les exécutions sont générées sur l'appareil selon le niveau des membres.
+044b76703b Menuet
+370560ff9f Bizet · Menuet de L'Arlésienne, suite n° 2
+9d424a48fb G. Bizet, arr. E. Guiraud · 1879
+1918ffc161 Une mélodie aimée, chantée par la flûte sur des claviers imitant la harpe. Ensuite, le saxophone alto rejoint la flûte en un tendre duo.
+2bdbaf99ec Chant de la flûte
+d3846ad466 Montée jusqu'au tutti
+850baad8cd Duo avec le saxophone et fin
+e6b0c02acd Duo
+d39b4e7fb7 Les doigts n'ont pas suivi et les notes rapides de la flûte se sont bousculées.
+8e2620cd8a Le tempo lent a été difficile à tenir et le menuet a perdu sa légèreté.
+8f4208a55a Un phrasé mécanique a empêché la mélodie de la flûte de respirer.
+025e1689b0 Danse des esprits bienheureux
+4077eb7ed2 Gluck · Danse des esprits bienheureux, d'Orphée et Eurydice
+2b7ed60b4e C. W. Gluck · 1774
+9754f198c8 Fa majeur et ré mineur
+277535570f La musique des esprits qui dansent dans les paisibles champs des Enfers. Après un menuet serein, la flûte chante un solo plein de tristesse.
+9b02c3a8d3 Timbre · expression · justesse
+622bde9660 Menuet
+cb3cb7ac58 Solo de flûte
+3ab5241d2a De nouveau le menuet
+717905d54a Retour
+60a1232846 Trop rapide pour cette danse : son air paisible a disparu.
+ed4ec29e3c Le tempo lent a été difficile à tenir et la flûte a manqué de souffle.
+da9aaf8912 Un phrasé mécanique a empêché la tristesse du solo de passer.
+3f9040ae67 Au concert annuel, l'orchestre jouera le morceau imposé de l'année, {0}, et le morceau libre, {1}.
+49c6bc77cb Au concert annuel, l'orchestre jouera le morceau libre de l'année, {0}.
+f8c2ac9670 Progression en {0}
+eab25c8aea Comment diriger
+4e282b18a6 Votre rythme de touche fixe le tempo
+b67d314ae3 Touchez en haut pour fort, en bas pour doux
+3e148fb42d Si vous touchez pile sur le temps, les attaques sont ensemble. Si vous arrêtez, l'orchestre continue.
+2ad3eddc09 Commencer
+beab09f076 La musique a commencé. Continuez à toucher.
+aa3092c3ce Touchez avec la lumière et l'orchestre suit votre vitesse. En haut pour fort, en bas pour doux. Si vous touchez pile sur le temps, les attaques sont ensemble et le phrasé s'améliore un peu. Si vous arrêtez, l'orchestre continue.
+91497155f5 La musique a paru plate. Décidez ensemble où chaque phrase doit culminer.
+53ee472992 Certains ont dit vouloir essayer {0}.
+3c4f162ab6 Concert détendu

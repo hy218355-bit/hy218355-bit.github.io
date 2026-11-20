@@ -1,0 +1,112 @@
+ad933d8a54 Der Schritt war schwer. Das Stück braucht mehr galoppierenden Schwung.
+62863d4245 Zu viel Tempobewegung in der Begleitung brachte die ganze Band aus dem Tritt.
+88396ddd27 Der Frühling aus „Die vier Jahreszeiten“
+5fb302e0b0 Vivaldi · Der Frühling aus „Die vier Jahreszeiten“ · 1. Satz
+730a242be3 A. Vivaldi · 1725
+cc0d45c723 Das berühmte Violinkonzert feiert den Frühling mit einem hellen Thema und Vogelgesang. Kräftige Phrasen kehren sofort als leises Echo zurück. In der Mitte werden Flöte, Oboe und Klarinette zu drei Vögeln, die sich mit Trillern und schnellen Figuren antworten. Halte die leichten, kurzen Noten zusammen und lass jeden Vogel frei singen.
+9ae0e4df67 Rhythmus · Klang · Ausdruck
+922e060f32 Thema · kräftig, dann ein leises Echo
+8e87512bf1 Vogelgesang · drei Stimmen antworten sich
+ce2fcd616f Vogelgesang
+42ee05a9c6 Thema · Schluss
+a1c0069773 Die schnellen Noten kamen nicht mit; Hektik überdeckte die Leichtigkeit des Frühlings.
+d7c5ff828b Das langsame Tempo dämpfte die hüpfende Helligkeit der Musik.
+4b9cad3c8c Große Temposchwankungen unterbrachen den Fluss des Pulses.
+5709e383fd Jahr {0} · {1}
+187b33fef6 Die Übung von {0} diese Woche ansehen
+31eecb3ddc Sprache
+cc689a97f2 Einstellungen · Sprache, Ton und Effekte
+554d30a47c Audio wird exportiert … 0 %
+1d787a3a13 Audio wird exportiert … {0} %
+6cf04e6970 Speichern wird vorbereitet …
+c019c70790 Export bereit
+1812714861 Speichern fehlgeschlagen
+d9ae327ef4 Konnte nicht gespeichert werden.
+ddee62b4a0 Aufgenommen in {0}
+a8deb5e846 {0}
+7af0a0e765 {0}
+c5573c0adb {0}. Klasse
+807e364d7a {0} Zeichen
+90e0527bfe {0} Plätze
+0744e5ba69 Ihren Fortschritt hören
+9aeb47e04c April → jetzt
+9c23e544d1 Erste Probe mit den neuen Mitgliedern
+76650eba66 Vor einem Jahr
+b8dde05d9f Übung überprüfen
+daf84f7c7d Erste Hälfte
+fc93ea8e0c Bandwettbewerb
+daab28265e Seit dem Eintritt {1}/{0}
+eda9d74740 Ausdauer der Band
+2980c50384 Zusammenhalt
+106f510e71 Cancan
+4d7f4de475 Spieler {0}
+ea6faabf56 Traum
+9bce8cb3c6 Triumphmarsch
+4e778c2c95 Offizieller Eintritt
+9d0f427a6c Notenkenntnis der Band
+44308d91d1 Motivation der Band
+5ebdddb57d Landeswettbewerb · Silber
+4559eee5a0 Landeswettbewerb · Bronze
+7fa7fafbf4 Landeswettbewerb · Gold
+35cfdff5a1 Abschiedskonzert
+92eafcb8f9 Verabschiedete Drittklässler
+07c7ababe9 Tsukimidai-Oberschule
+17e207b861 Shirasagi-Gakuen-Oberschule
+ef7fe62544 Klarinette und tiefe Stimmen
+46ef0f193d Eine neue Band mit {0} Erst- und Zweitklässlern beginnt.
+7c71989554 Klarinetten und Saxofone
+52a22b266a Eine Lehrkraft einer anderen Schule gab Rückmeldung.
+473ab27256 {0} erlernt
+aabbd110d7 [{0}] {1}
+8ecc3d7d56 {0}: {1}
+d4826be19f {0} · {1} erlernt
+46599124dd {0} wird gespeichert
+c84cf43cba {0} speichern
+db05c79996 {0} stoppen
+3e0090d4a4 {0} anhören
+0cf0e7da49 Laden von {0} abbrechen
+9f5bc49361 Eine Musteraufnahme von {0} anhören
+64c0fe8c83 {0} mit deiner Band anhören
+d09eb2038a Auf der Bühne ansehen
+604496abde {0} Punkte
+03e0a8bcc9 Ode an die Freude
+3e25533112 {0} (Notenkenntnis {1})
+99f2e5f97c Meilenstein der Band · {0}
+54cc614d43 Originalwerke: Dvořák, Sinfonie „Aus der Neuen Welt“, 2. Satz; Beethoven, „Ode an die Freude“; Offenbach, „Orpheus in der Unterwelt“; Elgar, „Pomp and Circumstance“; Verdi, Triumphmarsch; Händel, „Tochter Zion“ (See, the Conqu'ring Hero Comes); Holst, „Jupiter“; Brahms, Ungarischer Tanz Nr. 5; Tschaikowski, Blumenwalzer und Szene aus „Schwanensee“; Rossini, Ouvertüre zu „Wilhelm Tell“; Bizet, Vorspiel zu „Carmen“; Wagner, „Walkürenritt“; Vivaldi, „Der Frühling“; Pachelbel, Kanon; Bizet, Menuett aus der „L'Arlésienne“-Suite Nr. 2; und Gluck, „Reigen seliger Geister“. Sie wurden auf Grundlage gemeinfreier Partituren für die Band dieses Spiels arrangiert, teils unter Heranziehung von PDMX (CC0). Die Auftritte werden auf dem Gerät nach dem Können der Mitglieder erzeugt.
+044b76703b Menuett
+370560ff9f Bizet · Menuett aus der „L'Arlésienne“-Suite Nr. 2
+9d424a48fb G. Bizet, bearb. E. Guiraud · 1879
+1918ffc161 Eine beliebte Melodie, gesungen von der Flöte über harfenartigen Stabspielen. Später gesellt sich das Altsaxofon in einem zarten Duett dazu.
+2bdbaf99ec Gesang der Flöte
+d3846ad466 Steigerung zum Tutti
+850baad8cd Duett mit dem Saxofon und Schluss
+e6b0c02acd Duett
+d39b4e7fb7 Die Finger kamen nicht mit, die schnellen Flötennoten liefen ineinander.
+8e2620cd8a Das langsame Tempo war schwer zu halten, das Menuett verlor seine Leichtigkeit.
+8f4208a55a Mechanische Phrasierung ließ die Flötenmelodie nicht atmen.
+025e1689b0 Reigen seliger Geister
+4077eb7ed2 Gluck · Reigen seliger Geister aus „Orpheus und Eurydike“
+2b7ed60b4e C. W. Gluck · 1774
+9754f198c8 F-Dur und d-Moll
+277535570f Musik für Geister, die auf den friedlichen Feldern der Unterwelt tanzen. Nach einem ruhigen Menuett singt die Flöte ein trauriges Solo.
+9b02c3a8d3 Klang · Ausdruck · Intonation
+622bde9660 Menuett
+cb3cb7ac58 Flötensolo
+3ab5241d2a Noch einmal das Menuett
+717905d54a Rückkehr
+60a1232846 Zu schnell für diesen Tanz; seine friedliche Stimmung ging verloren.
+ed4ec29e3c Das langsame Tempo war schwer zu halten, der Flöte ging die Luft aus.
+da9aaf8912 Mechanische Phrasierung ließ die Traurigkeit des Solos nicht durchdringen.
+3f9040ae67 Beim Jahreskonzert spielt die Band das diesjährige Pflichtstück {0} und das Selbstwahlstück {1}.
+49c6bc77cb Beim Jahreskonzert spielt die Band das diesjährige Selbstwahlstück {0}.
+f8c2ac9670 Wachstum in {0}
+eab25c8aea So dirigierst du
+4e282b18a6 Dein Tipptempo bestimmt das Tempo
+b67d314ae3 Oben tippen für laut, unten für leise
+3e148fb42d Tippst du genau auf den Schlag, setzen alle gemeinsam ein. Hörst du auf, spielt die Band weiter.
+2ad3eddc09 Starten
+beab09f076 Die Musik hat begonnen. Tippe weiter.
+aa3092c3ce Tippe mit dem Licht, und die Band folgt deinem Tempo. Oben für laut, unten für leise. Tippst du genau auf den Schlag, setzen alle gemeinsam ein und die Phrasierung wird etwas besser. Hörst du auf, spielt die Band weiter.
+91497155f5 Die Musik klang flach. Legt gemeinsam fest, wo jede Phrase ihren Höhepunkt hat.
+53ee472992 Manche sagten, sie würden gern {0} ausprobieren.
+3c4f162ab6 Entspannter Auftritt
