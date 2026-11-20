@@ -1,0 +1,120 @@
+889963805b Abilità apprese
+50a4a35699 Ha appreso un'abilità
+6e0fb65bf5 I membri hanno appreso altre {0} abilità. Vedi il diario.
+5a59e0ad2a Effetto dello studio ora +{0}%
+ea54f49aad Traguardo sbloccato
+0800c5870c Contro la rivale ({0})
+091a5dee16 Avete vinto!
+042b31cc21 Non ancora
+a4d8c691c2 La tua banda: {0} / {1}: {2}
+4e264bdb1e Tutto lo studio ha dato i suoi frutti.
+f61a2c8c9f L'anno prossimo. Il distacco si sta riducendo.
+4c0cdeae15 Un sogno realizzato
+e8896b49b1 Prossimo sogno: {0}
+2f3a41b403 Questioni di cuore
+b7fafe2ae8 Ora stanno insieme
+d1a128f100 {0} e {1}
+ecb7c9610e Un traguardo della banda
+5c9d31a552 {0} della banda ha raggiunto {1}
+eaf6fbb769 Risultati di {0} settimane di studio
+deea304989 Lo studio della settimana scorsa
+32c7a85f19 da
+a6892d91a6 Buoni progressi
+3b3210883d  (membro n. {0})
+656480181a Ripercorri {1}
+1e1ab4a6d5 Non partecipato
+55a0e76c27 {0} · {1}
+9aa524d3be Mese {1} del {0}° anno
+24585e066c durante il {0}° anno
+88822dcbfd al 1° anno
+8a0be2e456 Suonava già alle medie.
+a11b4aeada Non aveva mai suonato uno strumento.
+4ebf209459 Entrato {2}, nel mese {1} del {0}. {3}
+9c0a4090bc Abilità: {0}
+ec1bbc392c Sogni realizzati: {0}
+dc531b9107 {1}
+f5f105d5fc Sogno: {0} · la storia continua
+ad9949d2fa {1} anni
+ba2c9b1edb Ricordi della banda
+b04e39ad41 Concorsi: {10}
+bc1177c9ba Diplomati del {0}
+3a3de11c43 Ripercorriamo questi {1} membri.
+7c24ec9d26 Congratulazioni, diplomati
+b030a66b57 Grazie di tutto
+cbaab06743 Il primo e il secondo anno li hanno salutati con la musica. In primavera comincia una nuova banda.
+469b308862 {0} · al diploma
+a0fedf5f3a Aprile · un nuovo anno scolastico
+e572295bb2 Avanti
+f973b9906a Partecipa con questi {0}
+83d1602fda Scegline altri {0}
+d48067dcc1 Caricamento di {0} musicisti. Tocca per annullare
+1db94519fd Ferma l'ascolto dei {0} musicisti
+393c4d2584 Ascolta i {0} scelti
+ee219683a2 Anteprima ensemble · {0} musicisti · Teatro civico
+bd439d9a55 {0} scelti{1}
+9b741f03d0 Si sono congedati {0} musicisti di terzo anno.
+a172ce9619 Novembre · una nuova formazione
+2942820118 {0}Una nuova banda di {1} ragazzi di primo e secondo anno. {2}Come studiamo quest'inverno?
+3294d7a073 Gennaio · Concorso d'ensemble
+5d9a11fab5 Un concorso invernale per gruppi da tre a otto, con il brano a scelta di quest'anno. Con così pochi musicisti, intonazione, ritmo, timbro ed espressione di ogni parte si sentono chiaramente. Chi partecipa sviluppa ascolto e sicurezza.
+1190131a19 {0} {1}° anno · {2} · {3}
+6b84f325e0 Anno {8}
+0a4238d1f2 Un concorso invernale per gruppi da tre a otto, con il brano a scelta di quest'anno. Conta il suono di ognuno. Partecipare sviluppa ascolto e sicurezza. G–S sono i livelli di abilità. Per iniziare sono stati scelti cinque musicisti attorno alle tue sezioni migliori. Usa Ascolta per sentire il gruppo prima di partecipare.
+91916b3b98 Scegli da {0} a {1} musicisti
+1f85e884fb Ascolta i {4} scelti
+8488c653e0 Salta quest'anno
+3b4729a474 Prosegui fino a marzo
+f9f660a061 {2} musicisti di {1} salgono sul palco.
+055125bd34 Ascolta l'esecuzione
+afb565fba7 Scelti per rappresentare la provincia!
+41b995e948 Oro nell'ensemble!
+c70484df12 Argento. Un piccolo gruppo che suona bene insieme.
+f83e7d8605 Bronzo. I piccoli ensemble hanno le loro difficoltà.
+92e1648623 {4} ({5} musicisti) · {6} punti
+540cf0b908 ▶ Ascolta
+cabebb00b0 Giorno del diploma. Lascia che il primo e il secondo anno salutino con la musica questi {0} membri.
+58b399ca1e Marzo. Nella quieta aula di musica, prepariamoci a un altro anno.
+d5210e0ed1 Ripercorri e saluta {0} membri
+e3f20359a0 Saluta senza ripercorrere
+4d96b42242 Suona un saluto
+00d5ead9f6 Ripercorri l'anno
+5189a157e1 Marzo · Diploma
+e7cc66679b {0} ragazzi di primo anno sono entrati nella banda, riportandola in vita.
+f3b1e0c86c I ragazzi di primo anno sono entrati ufficialmente.
+d985a960d1 Sono arrivati nuovi membri.
+7219899347 Entrata nella banda
+90a74c91e1 Assegna gli strumenti
+d59b0381e3 {2}Vedi sul palco
+92094dfba5 Seleziona un membro, poi tocca un posto libero per assegnarlo.
+e6779c0bf7 Metti in riserva · senza posto
+1a85938f7d Conferma queste assegnazioni
+16c90cd95d Risultati alle medie
+c1bfec1585 Con esperienza
+be26042c8f Principiante
+58107142d3 La sua prima scelta
+7490582161 Riserva · senza posto
+1d07c4160a {4}° anno · {5}
+e895e44af9 Preferenza
+bdee5c9eaf Seleziona un membro, poi un posto libero. Lo strumento preferito aumenta la motivazione. Chi resta senza posto diventa riserva.
+c2670e069e Membro precedente
+d9d0081f9b Membro successivo
+b598dd3b10 Scegli uno strumento
+b052c50e88 Assegnare gli strumenti
+0b046e7f28 {8}Preferenza: {9}
+df25bfdbd4 Strumento preferito
+bb4406a636 {4} posti
+c0a3367af4 Nessun posto libero
+f2357abe24 In evidenza: preferenza di {0} ({1})
+33950fde27 ♪: posti che suonano la melodia
+e6e1433c68 Membri attuali
+fc819298f1 Melodia
+c599b21cfb Assolo
+fb9ceb8dd4 Posto di {0} · {1}° anno · {2}
+90e4574071  (sua prima scelta)
+62960e2943  (tutti)
+23cd30767b {0} musicisti{1}
+47b920cba5 Non deciso · per ora suonano tutti e {0}
+17c416c215 Cambia formazione
+eaf1ef15e8 Scegli la formazione
+dae0798776 Formazione per il concorso: {0}
+c32ac303a7 Conferma

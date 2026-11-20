@@ -1,0 +1,120 @@
+889963805b Kỹ năng đã học
+50a4a35699 Đã học một kỹ năng
+6e0fb65bf5 Các thành viên học thêm {0} kỹ năng. Xem nhật ký.
+5a59e0ad2a Hiệu quả luyện tập giờ là +{0}%
+ea54f49aad Mở khóa thành tích
+0800c5870c Đấu với đối thủ ({0})
+091a5dee16 Thắng rồi!
+042b31cc21 Chưa đuổi kịp
+a4d8c691c2 Ban nhạc của bạn: {0} / {1}: {2}
+4e264bdb1e Bao công luyện tập đã được đền đáp.
+f61a2c8c9f Năm sau nhé. Khoảng cách đang thu hẹp.
+4c0cdeae15 Một ước mơ thành hiện thực
+e8896b49b1 Ước mơ tiếp theo: {0}
+2f3a41b403 Chuyện trái tim
+b7fafe2ae8 Hai người đã hẹn hò
+d1a128f100 {0} và {1}
+ecb7c9610e Cột mốc của ban nhạc
+5c9d31a552 {0} của ban nhạc đạt {1}
+eaf6fbb769 Kết quả sau {0} tuần luyện tập
+deea304989 Luyện tập tuần trước
+32c7a85f19 từ
+a6892d91a6 Tiến bộ tốt
+3b3210883d  (thành viên thứ {0})
+656480181a Nhìn lại {1}
+1e1ab4a6d5 Không tham gia
+55a0e76c27 {0} · {1}
+9aa524d3be Tháng {1} năm {0}
+24585e066c giữa năm {0}
+88822dcbfd từ năm nhất
+8a0be2e456 Đã chơi từ cấp hai.
+a11b4aeada Chưa từng chơi nhạc cụ.
+4ebf209459 Vào ban nhạc {2}, tháng {1} năm {0}. {3}
+9c0a4090bc Kỹ năng: {0}
+ec1bbc392c Ước mơ đã thành: {0}
+dc531b9107 {1}
+f5f105d5fc Ước mơ: {0} · câu chuyện còn tiếp
+ad9949d2fa {1} năm
+ba2c9b1edb Kỷ niệm ban nhạc
+b04e39ad41 Cuộc thi: {10}
+bc1177c9ba Khóa tốt nghiệp {0}
+3a3de11c43 Cùng nhìn lại {1} thành viên này.
+7c24ec9d26 Chúc mừng tốt nghiệp
+b030a66b57 Cảm ơn vì tất cả
+cbaab06743 Năm nhất và năm hai đã tiễn họ bằng âm nhạc. Mùa xuân, một ban nhạc mới bắt đầu.
+469b308862 {0} · lúc tốt nghiệp
+a0fedf5f3a Tháng 4 · năm học mới
+e572295bb2 Tiếp
+f973b9906a Tham gia với {0} người này
+83d1602fda Chọn thêm {0}
+d48067dcc1 Đang tải {0} người. Chạm để hủy
+1db94519fd Dừng nghe thử {0} người
+393c4d2584 Nghe {0} người đã chọn
+ee219683a2 Nghe thử nhóm · {0} người · Nhà văn hóa thành phố
+bd439d9a55 Đã chọn {0}{1}
+9b741f03d0 {0} thành viên năm ba đã chia tay.
+a172ce9619 Tháng 11 · đội hình mới
+2942820118 {0}Ban nhạc mới gồm {1} học sinh năm nhất và năm hai. {2}Mùa đông này tập luyện thế nào?
+3294d7a073 Tháng 1 · Cuộc thi hòa tấu nhóm
+5d9a11fab5 Cuộc thi mùa đông cho nhóm từ ba đến tám người, chơi bài tự chọn năm nay. Ít người như vậy thì cao độ, nhịp, âm sắc và biểu cảm của từng phần đều nghe rõ. Người tham gia sẽ tiến bộ về khả năng lắng nghe và tự tin.
+1190131a19 {0} năm {1} · {2} · {3}
+6b84f325e0 Năm {8}
+0a4238d1f2 Cuộc thi mùa đông cho nhóm từ ba đến tám người, chơi bài tự chọn năm nay. Âm thanh của mỗi người đều quan trọng. Tham gia giúp rèn khả năng lắng nghe và tự tin. G–S là hạng kỹ năng. Để bắt đầu, đã chọn sẵn năm người quanh các bè mạnh nhất. Dùng Nghe để nghe nhóm trước khi dự thi.
+91916b3b98 Chọn {0}–{1} người
+1f85e884fb Nghe {4} người đã chọn
+8488c653e0 Bỏ qua năm nay
+3b4729a474 Sang tháng 3
+f9f660a061 {2} người từ {1} bước lên sân khấu.
+055125bd34 Nghe phần trình diễn
+afb565fba7 Được chọn đại diện tỉnh!
+41b995e948 Huy chương vàng nhóm!
+c70484df12 Bạc. Một nhóm nhỏ chơi ăn ý.
+f83e7d8605 Đồng. Nhóm nhỏ có những khó khăn riêng.
+92e1648623 {4} ({5} người) · {6} điểm
+540cf0b908 ▶ Nghe
+cabebb00b0 Ngày tốt nghiệp. Hãy để năm nhất và năm hai tiễn {0} thành viên này bằng âm nhạc.
+58b399ca1e Tháng 3. Trong phòng nhạc yên tĩnh, chuẩn bị cho một năm mới.
+d5210e0ed1 Nhìn lại và tiễn {0} thành viên
+e3f20359a0 Tiễn mà không nhìn lại
+4d96b42242 Chơi bài tiễn biệt
+00d5ead9f6 Nhìn lại cả năm
+5189a157e1 Tháng 3 · Tốt nghiệp
+e7cc66679b {0} học sinh năm nhất đã vào ban, giúp ban nhạc hoạt động trở lại.
+f3b1e0c86c Học sinh năm nhất đã chính thức vào ban.
+d985a960d1 Đã có thành viên mới.
+7219899347 Vào ban nhạc
+90a74c91e1 Phân nhạc cụ
+d59b0381e3 {2}Xem trên sân khấu
+92094dfba5 Chọn một thành viên, rồi chạm vào chỗ trống để xếp.
+e6779c0bf7 Cho làm dự bị · không có chỗ
+1a85938f7d Xác nhận cách phân này
+16c90cd95d Thành tích ở cấp hai
+c1bfec1585 Có kinh nghiệm
+be26042c8f Người mới
+58107142d3 Nguyện vọng đầu tiên
+7490582161 Dự bị · không có chỗ
+1d07c4160a Năm {4} · {5}
+e895e44af9 Nguyện vọng
+bdee5c9eaf Chọn một thành viên rồi đến chỗ trống. Nhạc cụ mong muốn giúp tăng động lực. Ai không có chỗ sẽ thành dự bị.
+c2670e069e Thành viên trước
+d9d0081f9b Thành viên sau
+b598dd3b10 Chọn nhạc cụ
+b052c50e88 Về việc phân nhạc cụ
+0b046e7f28 {8}Nguyện vọng: {9}
+df25bfdbd4 Nhạc cụ mong muốn
+bb4406a636 {4} chỗ
+c0a3367af4 Không còn chỗ trống
+f2357abe24 Đang làm nổi bật: nguyện vọng của {0} ({1})
+33950fde27 ♪: chỗ chơi giai điệu
+e6e1433c68 Thành viên hiện tại
+fc819298f1 Giai điệu
+c599b21cfb Độc tấu
+fb9ceb8dd4 Chỗ của {0} · năm {1} · {2}
+90e4574071  (nguyện vọng đầu tiên)
+62960e2943  (tất cả)
+23cd30767b {0} người{1}
+47b920cba5 Chưa quyết · tạm thời cả {0} người cùng chơi
+17c416c215 Đổi đội hình
+eaf1ef15e8 Chọn đội hình
+dae0798776 Đội hình dự thi: {0}
+c32ac303a7 Chốt

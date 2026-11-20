@@ -1,0 +1,120 @@
+889963805b Keahlian yang dipelajari
+50a4a35699 Mempelajari keahlian
+6e0fb65bf5 Anggota mempelajari {0} keahlian lagi. Lihat jurnal.
+5a59e0ad2a Efek latihan kini +{0}%
+ea54f49aad Pencapaian terbuka
+0800c5870c Melawan rival ({0})
+091a5dee16 Menang!
+042b31cc21 Belum
+a4d8c691c2 Band-mu: {0} / {1}: {2}
+4e264bdb1e Semua latihan itu terbayar.
+f61a2c8c9f Tahun depan. Selisihnya makin tipis.
+4c0cdeae15 Impian terwujud
+e8896b49b1 Impian berikutnya: {0}
+2f3a41b403 Urusan hati
+b7fafe2ae8 Mereka kini berpacaran
+d1a128f100 {0} dan {1}
+ecb7c9610e Tonggak band
+5c9d31a552 {0} band mencapai {1}
+eaf6fbb769 Hasil {0} minggu latihan
+deea304989 Latihan minggu lalu
+32c7a85f19 dari
+a6892d91a6 Kemajuan bagus
+3b3210883d  (anggota ke-{0})
+656480181a Kenang {1}
+1e1ab4a6d5 Tidak ikut
+55a0e76c27 {0} · {1}
+9aa524d3be Bulan {1} kelas {0}
+24585e066c di tengah kelas {0}
+88822dcbfd di kelas 1
+8a0be2e456 Sudah bermain sejak SMP.
+a11b4aeada Belum pernah memainkan instrumen.
+4ebf209459 Bergabung {2}, bulan {1} tahun {0}. {3}
+9c0a4090bc Keahlian: {0}
+ec1bbc392c Impian terwujud: {0}
+dc531b9107 {1}
+f5f105d5fc Impian: {0} · kisahnya berlanjut
+ad9949d2fa {1} tahun
+ba2c9b1edb Kenangan band
+b04e39ad41 Kompetisi: {10}
+bc1177c9ba Lulusan {0}
+3a3de11c43 Mari mengenang {1} anggota ini.
+7c24ec9d26 Selamat, para lulusan
+b030a66b57 Terima kasih untuk semuanya
+cbaab06743 Kelas 1 dan 2 melepas mereka dengan musik. Di musim semi band baru dimulai.
+469b308862 {0} · saat wisuda
+a0fedf5f3a April · tahun ajaran baru
+e572295bb2 Lanjut
+f973b9906a Ikut dengan {0} orang ini
+83d1602fda Pilih {0} lagi
+d48067dcc1 Memuat {0} pemain. Ketuk untuk batal
+1db94519fd Hentikan pratinjau {0} pemain
+393c4d2584 Dengarkan {0} yang dipilih
+ee219683a2 Pratinjau ansambel · {0} pemain · Gedung Kesenian Kota
+bd439d9a55 {0} dipilih{1}
+9b741f03d0 {0} pemain kelas 3 pamit.
+a172ce9619 November · formasi baru
+2942820118 {0}Band baru berisi {1} siswa kelas 1 dan 2. {2}Bagaimana latihan musim dingin ini?
+3294d7a073 Januari · Kompetisi Ansambel
+5d9a11fab5 Kompetisi musim dingin untuk tiga sampai delapan pemain, memainkan lagu pilihan tahun ini. Dengan sedikit pemain, nada, ritme, warna suara, dan ekspresi tiap bagian terdengar jelas. Yang ikut akan berkembang dalam mendengar dan percaya diri.
+1190131a19 {0} kelas {1} · {2} · {3}
+6b84f325e0 Kelas {8}
+0a4238d1f2 Kompetisi musim dingin untuk tiga sampai delapan pemain, memainkan lagu pilihan tahun ini. Suara tiap pemain penting. Ikut serta melatih pendengaran dan percaya diri. G–S adalah peringkat kemampuan. Sebagai awal, lima pemain dipilih di sekitar seksi terkuatmu. Gunakan Dengarkan untuk mendengar grup sebelum ikut.
+91916b3b98 Pilih {0}–{1} pemain
+1f85e884fb Dengarkan {4} yang dipilih
+8488c653e0 Lewati tahun ini
+3b4729a474 Lanjut ke Maret
+f9f660a061 {2} pemain dari {1} naik ke panggung.
+055125bd34 Dengarkan penampilan
+afb565fba7 Terpilih mewakili provinsi!
+41b995e948 Emas untuk ansambel!
+c70484df12 Perak. Kelompok kecil yang kompak.
+f83e7d8605 Perunggu. Ansambel kecil punya tantangannya sendiri.
+92e1648623 {4} ({5} pemain) · {6} poin
+540cf0b908 ▶ Dengarkan
+cabebb00b0 Hari wisuda. Biarkan kelas 1 dan 2 melepas {0} anggota ini dengan musik.
+58b399ca1e Maret. Di ruang musik yang tenang, bersiap untuk tahun berikutnya.
+d5210e0ed1 Kenang dan lepas {0} anggota
+e3f20359a0 Lepas tanpa mengenang
+4d96b42242 Mainkan lagu perpisahan
+00d5ead9f6 Kenang tahun ini
+5189a157e1 Maret · Wisuda
+e7cc66679b {0} siswa kelas 1 bergabung dan menghidupkan kembali band.
+f3b1e0c86c Siswa kelas 1 resmi bergabung.
+d985a960d1 Anggota baru telah bergabung.
+7219899347 Bergabung dengan band
+90a74c91e1 Bagikan instrumen
+d59b0381e3 {2}Lihat di panggung
+92094dfba5 Pilih anggota, lalu ketuk kursi kosong untuk menempatkannya.
+e6779c0bf7 Jadikan cadangan · tanpa kursi
+1a85938f7d Konfirmasi pembagian ini
+16c90cd95d Prestasi di SMP
+c1bfec1585 Berpengalaman
+be26042c8f Pemula
+58107142d3 Pilihan pertamanya
+7490582161 Cadangan · tanpa kursi
+1d07c4160a Kelas {4} · {5}
+e895e44af9 Keinginan
+bdee5c9eaf Pilih anggota, lalu kursi kosong. Instrumen yang diinginkan menambah semangat. Anggota tanpa kursi menjadi cadangan.
+c2670e069e Anggota sebelumnya
+d9d0081f9b Anggota berikutnya
+b598dd3b10 Pilih instrumen
+b052c50e88 Tentang pembagian instrumen
+0b046e7f28 {8}Keinginan: {9}
+df25bfdbd4 Instrumen yang diinginkan
+bb4406a636 {4} kursi
+c0a3367af4 Tidak ada kursi kosong
+f2357abe24 Disorot: keinginan {0} ({1})
+33950fde27 ♪: kursi yang memainkan melodi
+e6e1433c68 Anggota saat ini
+fc819298f1 Melodi
+c599b21cfb Solo
+fb9ceb8dd4 Kursi {0} · kelas {1} · {2}
+90e4574071  (pilihan pertamanya)
+62960e2943  (semua)
+23cd30767b {0} pemain{1}
+47b920cba5 Belum ditentukan · untuk sementara semua {0} bermain
+17c416c215 Ubah formasi
+eaf1ef15e8 Pilih formasi
+dae0798776 Formasi kompetisi: {0}
+c32ac303a7 Tetapkan

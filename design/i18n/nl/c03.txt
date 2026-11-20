@@ -1,0 +1,120 @@
+889963805b Geleerde vaardigheden
+50a4a35699 Leerde een vaardigheid
+6e0fb65bf5 Leden leerden nog {0} vaardigheden. Zie het dagboek.
+5a59e0ad2a Oefeneffect is nu +{0}%
+ea54f49aad Prestatie ontgrendeld
+0800c5870c Tegen je rivaal ({0})
+091a5dee16 Gewonnen!
+042b31cc21 Nog niet
+a4d8c691c2 Jouw band: {0} / {1}: {2}
+4e264bdb1e Al dat oefenen heeft zich uitbetaald.
+f61a2c8c9f Volgend jaar. Het verschil wordt kleiner.
+4c0cdeae15 Een droom kwam uit
+e8896b49b1 Volgende droom: {0}
+2f3a41b403 Zaken van het hart
+b7fafe2ae8 Ze hebben nu verkering
+d1a128f100 {0} en {1}
+ecb7c9610e Een mijlpaal voor de band
+5c9d31a552 {0} van de band bereikte {1}
+eaf6fbb769 Resultaat van {0} weken oefenen
+deea304989 Oefening van vorige week
+32c7a85f19 van
+a6892d91a6 Goede vooruitgang
+3b3210883d  (lid nr. {0})
+656480181a Terugblik op {1}
+1e1ab4a6d5 Niet meegedaan
+55a0e76c27 {0} · {1}
+9aa524d3be Maand {1} van jaar {0}
+24585e066c tijdens jaar {0}
+88822dcbfd in jaar 1
+8a0be2e456 Speelde al op de middelbare school.
+a11b4aeada Had nog nooit een instrument bespeeld.
+4ebf209459 Lid geworden {2}, in maand {1} van {0}. {3}
+9c0a4090bc Vaardigheden: {0}
+ec1bbc392c Uitgekomen dromen: {0}
+dc531b9107 {1}
+f5f105d5fc Droom: {0} · het verhaal gaat verder
+ad9949d2fa {1} jaar
+ba2c9b1edb Herinneringen aan de band
+b04e39ad41 Concoursen: {10}
+bc1177c9ba Eindexamenklas van {0}
+3a3de11c43 Laten we terugkijken op deze {1} leden.
+7c24ec9d26 Gefeliciteerd, geslaagden
+b030a66b57 Bedankt voor alles
+cbaab06743 De eerste- en tweedejaars speelden hen uitgeleide. In het voorjaar begint een nieuwe band.
+469b308862 {0} · bij de diploma-uitreiking
+a0fedf5f3a April · een nieuw schooljaar
+e572295bb2 Volgende
+f973b9906a Meedoen met deze {0}
+83d1602fda Kies er nog {0}
+d48067dcc1 {0} muzikanten laden. Tik om te annuleren
+1db94519fd Voorbeeld met {0} muzikanten stoppen
+393c4d2584 Luister naar de gekozen {0}
+ee219683a2 Ensemble beluisteren · {0} muzikanten · Stadsschouwburg
+bd439d9a55 {0} gekozen{1}
+9b741f03d0 {0} derdejaars namen afscheid.
+a172ce9619 November · een nieuwe bezetting
+2942820118 {0}Een nieuwe band met {1} eerste- en tweedejaars. {2}Hoe oefenen we deze winter?
+3294d7a073 Januari · Ensembleconcours
+5d9a11fab5 Een winterconcours voor drie tot acht spelers, met het eigen keuze-stuk van dit jaar. Met zo weinig spelers hoor je de intonatie, het ritme, de klank en de expressie van elke partij duidelijk. Wie meedoet, groeit in luisteren en zelfvertrouwen.
+1190131a19 {0} jaar {1} · {2} · {3}
+6b84f325e0 Jaar {8}
+0a4238d1f2 Een winterconcours voor drie tot acht spelers, met het eigen keuze-stuk van dit jaar. Ieders klank telt. Meedoen versterkt luisteren en zelfvertrouwen. G–S zijn de niveaus. Als start zijn vijf spelers gekozen rond je sterkste secties. Gebruik Luisteren om je groep te horen voor je meedoet.
+91916b3b98 Kies {0}–{1} muzikanten
+1f85e884fb Luister naar de gekozen {4}
+8488c653e0 Dit jaar overslaan
+3b4729a474 Door naar maart
+f9f660a061 {2} muzikanten van {1} staan op het podium.
+055125bd34 Uitvoering beluisteren
+afb565fba7 Gekozen om de provincie te vertegenwoordigen!
+41b995e948 Goud voor het ensemble!
+c70484df12 Zilver. Een kleine groep die goed samenspeelt.
+f83e7d8605 Brons. Kleine ensembles hebben hun eigen uitdagingen.
+92e1648623 {4} ({5} muzikanten) · {6} punten
+540cf0b908 ▶ Luisteren
+cabebb00b0 Diploma-uitreiking. Laat de eerste- en tweedejaars deze {0} leden uitgeleide spelen.
+58b399ca1e Maart. In het stille muzieklokaal bereiden we een nieuw jaar voor.
+d5210e0ed1 Terugblikken en afscheid nemen van {0} leden
+e3f20359a0 Afscheid zonder terugblik
+4d96b42242 Een afscheid spelen
+00d5ead9f6 Terugblikken op het jaar
+5189a157e1 Maart · Diploma-uitreiking
+e7cc66679b {0} eerstejaars werden lid en brachten de band weer tot leven.
+f3b1e0c86c De eerstejaars zijn officieel lid geworden.
+d985a960d1 Er zijn nieuwe leden bijgekomen.
+7219899347 Lid worden
+90a74c91e1 Instrumenten toewijzen
+d59b0381e3 {2}Op het podium bekijken
+92094dfba5 Kies een lid en tik dan op een lege plaats om het toe te wijzen.
+e6779c0bf7 Naar reserves · geen plaats
+1a85938f7d Deze verdeling bevestigen
+16c90cd95d Prestaties op de vorige school
+c1bfec1585 Ervaren
+be26042c8f Beginner
+58107142d3 Eerste keuze
+7490582161 Reserve · geen plaats
+1d07c4160a Jaar {4} · {5}
+e895e44af9 Voorkeur
+bdee5c9eaf Kies een lid en daarna een lege plaats. Het favoriete instrument geeft extra motivatie. Wie geen plaats krijgt, wordt reserve.
+c2670e069e Vorig lid
+d9d0081f9b Volgend lid
+b598dd3b10 Kies een instrument
+b052c50e88 Over het toewijzen van instrumenten
+0b046e7f28 {8}Voorkeur: {9}
+df25bfdbd4 Favoriete instrument
+bb4406a636 {4} plaatsen
+c0a3367af4 Geen lege plaatsen
+f2357abe24 Gemarkeerd: voorkeur van {0} ({1})
+33950fde27 ♪: plaatsen die de melodie spelen
+e6e1433c68 Huidige leden
+fc819298f1 Melodie
+c599b21cfb Solo
+fb9ceb8dd4 Plaats van {0} · jaar {1} · {2}
+90e4574071  (eerste keuze)
+62960e2943  (iedereen)
+23cd30767b {0} muzikanten{1}
+47b920cba5 Nog niet gekozen · voorlopig spelen alle {0} mee
+17c416c215 Bezetting wijzigen
+eaf1ef15e8 Bezetting kiezen
+dae0798776 Concoursbezetting: {0}
+c32ac303a7 Bevestigen

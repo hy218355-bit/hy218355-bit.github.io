@@ -1,0 +1,120 @@
+889963805b Öğrenilen yetenekler
+50a4a35699 Bir yetenek öğrendi
+6e0fb65bf5 Üyeler {0} yetenek daha öğrendi. Günlüğe bak.
+5a59e0ad2a Çalışma etkisi artık +%{0}
+ea54f49aad Başarım açıldı
+0800c5870c Rakibe karşı ({0})
+091a5dee16 Kazandınız!
+042b31cc21 Henüz değil
+a4d8c691c2 Bandonuz: {0} / {1}: {2}
+4e264bdb1e Bunca çalışmanın karşılığı alındı.
+f61a2c8c9f Gelecek yıl. Aradaki fark kapanıyor.
+4c0cdeae15 Bir hayal gerçekleşti
+e8896b49b1 Sıradaki hayal: {0}
+2f3a41b403 Gönül işleri
+b7fafe2ae8 Artık birlikteler
+d1a128f100 {0} ve {1}
+ecb7c9610e Bandonun bir dönüm noktası
+5c9d31a552 Bandonun {0} değeri {1} oldu
+eaf6fbb769 {0} haftalık çalışmanın sonucu
+deea304989 Geçen haftanın çalışması
+32c7a85f19 itibaren
+a6892d91a6 İyi gelişme
+3b3210883d  ({0}. üye)
+656480181a Geçmişe bak: {1}
+1e1ab4a6d5 Katılmadı
+55a0e76c27 {0} · {1}
+9aa524d3be {0}. sınıfın {1}. ayı
+24585e066c {0}. sınıfın ortasında
+88822dcbfd 1. sınıfta
+8a0be2e456 Ortaokulda zaten çalıyordu.
+a11b4aeada Daha önce hiç enstrüman çalmamıştı.
+4ebf209459 Katıldı: {2}, {0} yılının {1}. ayı. {3}
+9c0a4090bc Yetenekler: {0}
+ec1bbc392c Gerçekleşen hayaller: {0}
+dc531b9107 {1}
+f5f105d5fc Hayal: {0} · hikâye sürüyor
+ad9949d2fa {1} yıl
+ba2c9b1edb Bando anıları
+b04e39ad41 Yarışmalar: {10}
+bc1177c9ba {0} mezunları
+3a3de11c43 Bu {1} üyeye dönüp bakalım.
+7c24ec9d26 Tebrikler mezunlar
+b030a66b57 Her şey için teşekkürler
+cbaab06743 Birinci ve ikinci sınıflar onları müzikle uğurladı. İlkbaharda yeni bir bando başlıyor.
+469b308862 {0} · mezuniyette
+a0fedf5f3a Nisan · yeni öğretim yılı
+e572295bb2 İleri
+f973b9906a Bu {0} kişiyle katıl
+83d1602fda {0} kişi daha seç
+d48067dcc1 {0} müzisyen yükleniyor. İptal için dokun
+1db94519fd {0} müzisyenlik dinlemeyi durdur
+393c4d2584 Seçilen {0} kişiyi dinle
+ee219683a2 Topluluğu dinle · {0} müzisyen · Kültür Merkezi
+bd439d9a55 {0} seçildi{1}
+9b741f03d0 {0} son sınıf müzisyen ayrıldı.
+a172ce9619 Kasım · yeni kadro
+2942820118 {0}{1} birinci ve ikinci sınıftan oluşan yeni bando. {2}Bu kış nasıl çalışalım?
+3294d7a073 Ocak · Topluluk Yarışması
+5d9a11fab5 Bu yılın serbest eseriyle, üç ila sekiz kişilik grupların kış yarışması. Bu kadar az müzisyenle her partinin entonasyonu, ritmi, tonu ve ifadesi net duyulur. Katılanlar dinleme becerisi ve özgüven kazanır.
+1190131a19 {0} {1}. sınıf · {2} · {3}
+6b84f325e0 {8}. sınıf
+0a4238d1f2 Bu yılın serbest eseriyle, üç ila sekiz kişilik grupların kış yarışması. Herkesin sesi önemli. Katılmak dinlemeyi ve özgüveni geliştirir. G–S beceri seviyeleridir. Başlangıç için en güçlü bölümlerin çevresinden beş müzisyen seçildi. Katılmadan önce grubu duymak için Dinle'yi kullan.
+91916b3b98 {0}–{1} müzisyen seç
+1f85e884fb Seçilen {4} kişiyi dinle
+8488c653e0 Bu yıl atla
+3b4729a474 Marta geç
+f9f660a061 {1}: sahnede {2} müzisyen.
+055125bd34 Performansı dinle
+afb565fba7 İli temsil etmek için seçildiniz!
+41b995e948 Toplulukta altın!
+c70484df12 Gümüş. Küçük bir grup, uyum içinde çaldı.
+f83e7d8605 Bronz. Küçük toplulukların kendine özgü zorlukları var.
+92e1648623 {4} ({5} müzisyen) · {6} puan
+540cf0b908 ▶ Dinle
+cabebb00b0 Mezuniyet günü. Birinci ve ikinci sınıflar bu {0} üyeyi müzikle uğurlasın.
+58b399ca1e Mart. Sessiz müzik odasında yeni bir yıla hazırlanalım.
+d5210e0ed1 Dönüp bak ve {0} üyeyi uğurla
+e3f20359a0 Geriye bakmadan uğurla
+4d96b42242 Veda müziği çal
+00d5ead9f6 Yıla dönüp bak
+5189a157e1 Mart · Mezuniyet
+e7cc66679b {0} birinci sınıf bandoya katıldı ve onu yeniden canlandırdı.
+f3b1e0c86c Birinci sınıflar resmen katıldı.
+d985a960d1 Yeni üyeler katıldı.
+7219899347 Bandoya katılım
+90a74c91e1 Enstrümanları dağıt
+d59b0381e3 {2}Sahnede gör
+92094dfba5 Bir üye seç, sonra atamak için boş bir yere dokun.
+e6779c0bf7 Yedeğe al · yer yok
+1a85938f7d Bu dağılımı onayla
+16c90cd95d Ortaokul başarıları
+c1bfec1585 Deneyimli
+be26042c8f Yeni başlayan
+58107142d3 İlk tercihi
+7490582161 Yedek · yer yok
+1d07c4160a {4}. sınıf · {5}
+e895e44af9 Tercih
+bdee5c9eaf Bir üye seç, sonra boş bir yer. Tercih ettiği enstrüman motivasyonu artırır. Yeri olmayanlar yedek olur.
+c2670e069e Önceki üye
+d9d0081f9b Sonraki üye
+b598dd3b10 Enstrüman seç
+b052c50e88 Enstrüman dağıtımı hakkında
+0b046e7f28 {8}Tercih: {9}
+df25bfdbd4 Tercih edilen enstrüman
+bb4406a636 {4} yer
+c0a3367af4 Boş yer yok
+f2357abe24 Vurgulanan: {0} tercihi ({1})
+33950fde27 ♪: melodiyi çalan yerler
+e6e1433c68 Şimdiki üyeler
+fc819298f1 Melodi
+c599b21cfb Solo
+fb9ceb8dd4 {0} yeri · {1}. sınıf · {2}
+90e4574071  (ilk tercihi)
+62960e2943  (herkes)
+23cd30767b {0} müzisyen{1}
+47b920cba5 Seçilmedi · şimdilik {0} kişinin hepsi çalacak
+17c416c215 Kadroyu değiştir
+eaf1ef15e8 Kadroyu seç
+dae0798776 Yarışma kadrosu: {0}
+c32ac303a7 Tamam
