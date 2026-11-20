@@ -1,0 +1,158 @@
+7fa7a130d9 Mit weniger als {0} Mitgliedern tritt die Band in Klasse B an: ein Selbstwahlstück, bis zum Landeswettbewerb. Klasse A braucht mindestens {1} Mitglieder.
+0108b514b6 Aufnahme aus dem April {0}
+728b1d8f1e {0} wurde als Pflichtstück gewählt.
+952f932e7d Neuer Betreuer
+329b921217 Findet sich ein
+bc13fdcfec Die Band vertraut dir
+c0caf5f462 Geschätzter Coach
+4559e6418d Im ganzen Land bekannt
+133a216941 Berater anderer Schulen
+fa0eb9ec48 Bundesweite Erfahrung
+f916fe59d9 Meistercoach
+df1ac7e033 Deine Erfahrung stieg auf Stufe {0} ({1}). Der Trainingseffekt beträgt jetzt +{2} %.
+61f0813ce2 {0} hat {1} gelernt. {2}.
+d4a2087858 Hat {0} gelernt.
+2a305cadc3 Prüfungszeit. Ein paar Tage ohne Instrument haben das Gehör der Band etwas abgestumpft.
+cfefd88f5b Keine Veränderung
+11809f8f7f Wochentraining: {0}. Banddurchschnitt {1}
+12de2868ae Alle waren zu müde, um sich zu konzentrieren.
+491468d977 {0} müde Mitglieder konnten sich nicht konzentrieren.
+7a7e7fa17f Nur ein Spieler kam zur Ensembleprobe, daher fand sie nicht statt.
+91e80f8907 {0} versuchte zu phrasieren, aber Intonation und Rhythmus beanspruchen noch die ganze Aufmerksamkeit. Es braucht mehr Grundlagen.
+0f1418f6fb Die Woche von {0} ist da.
+043b82cb56 {0} der Band
+44d22eb7e7 Bühnensicherheit {0}
+9fb579215c Kondition {0}
+4a18f74e93 Wachstum in {0} +{1} %
+46282c13c8 Hat {0}{1} gelernt
+2703ae5996 Eigenart wurde zu {0}
+ed04d6af2f und {0} weitere
+c5fade94c5 Nach dem Training blieb {0} ({1}) aus dem ersten Jahr im Musikraum. „Ich kann nicht so spielen wie die anderen … Vielleicht ist das nichts für mich.“
+35b25ccba4 Gemeinsam lange Töne spielen
+46a8acd753 An einem Tag voller Zweifel spielte {0} allein mit dem Betreuer lange Töne.
+7ecd3a335a Ihr habt eine Weile gemeinsam lange Töne gespielt. Beim Gehen sagte {0}: „Ich komme morgen wieder.“
+3da89555a9 Ein älteres Registermitglied zuhören lassen
+e09424f86b An einem Tag voller Zweifel hörte das ältere Mitglied {0} zu.
+e19be37bcc Hörte sich die Sorgen von {0} aus einem jüngeren Jahrgang an.
+7c6b99c21f Älteres Mitglied
+3a1b91c96f {0} hat wohl erzählt, im ersten Jahr genauso gewesen zu sein. Am nächsten Tag übten die beiden zusammen.
+76dcbe7aaa Sagen, dass es keine Eile hat
+c553c05d4c Zu hören, dass keine Eile nötig ist, machte es etwas leichter.
+624450f2a9 {0} ging etwas erleichtert nach Hause.
+6510e22fdc Der Hausmeister erzählte dir, dass {0} ({1}) jeden Morgen ab sieben Uhr allein übt.
+d16b140fe6 Vor allen loben
+699f9062ad Wurde vor der Band für das tägliche Morgentraining gelobt.
+769ab96970 Es war {0} etwas peinlich, aber am nächsten Tag kamen mehr Mitglieder zum Morgentraining des Registers.
+7beaa9d2a3 Leise ein Wort sagen
+6e96adf16e Der Betreuer bemerkte das Morgentraining und machte leise Mut.
+521f6b816a „Sie haben das gesehen?“, sagte {0} lächelnd.
+056a173192 Daran erinnern, es nicht zu übertreiben
+80b7a100e8 Jemand machte sich Sorgen, dass das Morgentraining zu viel wird.
+4625092238 Versprach, morgens nur noch dreimal pro Woche zu üben.
+c19ed2eef4 Das Blatt von {0} ist gerissen ({1}). Es war wohl das beste, und die Stimmung ist im Keller.
+8cad1f8f0e Mit Bandgeld eine neue Schachtel kaufen
+bdabb344f5 Als das Lieblingsblatt riss, half der Betreuer, eines aus einer neuen Schachtel auszusuchen.
+9ca5ec4ec7 Du hast mit {0} ein gut ansprechendes Blatt aus der neuen Schachtel ausgesucht.
+443aa9e995 Die übrigen Blätter anpassen und einspielen
+5b8e434f69 Lernte, Blätter durch vorsichtiges Schaben anzupassen.
+fc5553653f Lernte, Blätter Stück für Stück zu schaben und anzupassen. Es dauert, aber der Klang wird stabiler.
+509386bd22 Ein älteres Mitglied um eines bitten
+1dfbceb10e {0} gab ein Blatt ab.
+a6a2766b0a {0} bot ein Blatt an: „Das hier spricht gut an.“
+3c6be4fa4c {0} ({1}) hat sich anscheinend die Lippen verletzt. Hohe Töne tun weh.
+74b7fe4c08 Diese Woche ruhiger angehen lassen
+23dafb5c6a Studierte eine Woche lang die Noten, während die Lippen heilten.
+6091eaa802 {0} verbrachte die Woche mit Notenstudium, sang und bewegte dabei die Finger.
+adea6cb280 Die Spieltechnik von Grund auf prüfen
+3458f121d2 Die wunden Lippen führten dazu, die Technik von Grund auf zu überprüfen.
+c3a5937a0b Übte, ohne zu drücken. Hohe Töne kommen jetzt leichter.
+e4a55d5ce1 {0} und {1} ({2}) haben über die Phrasierung gestritten. Im Register ist die Stimmung angespannt.
+ad928b3c94 Die beiden es ausreden lassen
+f119178f00 Geriet mit {0} wegen der Phrasierung aneinander, und am Ende fanden beide eine gemeinsame Linie.
+68bf0616d2 Eine Weile sprachen sie kaum miteinander, doch bei der nächsten Probe passte ihre Phrasierung perfekt.
+c3564262c2 Beide Versionen in der Probe vergleichen
+dddd35b8c3 Die Band verglich beide Versionen und wählte diese Phrasierung.
+1d30c2266f Nach dem Vergleich in der Probe wurde die Phrasierung von {0} übernommen.
+705c3f8410 Die Band wählte die Phrasierung von {0}. {1} sagte, beim Hören sei es eindeutig gewesen.
+8b3a10fb55 Als Betreuer entscheiden
+45f1e8bcc0 Der Streit ist vorerst beigelegt, aber keiner der beiden wirkt ganz zufrieden.
+2460894ef3 Heute hat {0} ({1}) Geburtstag. Das Register hat heimlich einen Kuchen vorbereitet.
+5bccf153a5 Vor dem Training kurz feiern
+5dce0ff182 Das Register spielte ein Geburtstagsständchen.
+88e70d624e Das Register spielte ein Geburtstagsständchen, und der Musikraum füllte sich mit Lachen.
+01fc51e8c9 Bitten, nach dem Training zu feiern
+23f1ee4209 Teilte den Geburtstagskuchen nach dem Training mit allen.
+f8c81209aa Nach dem Training teilten sich alle den Kuchen.
+a9d03d4343 Stimmführer {0} ({1}) brachte ein Heft mit einem Plan für die Registerprobe mit.
+0d9e44db09 Die Leitung überlassen
+033803dc03 Bekam als Stimmführer die Registerprobe anvertraut.
+df67230b93 Unter der Leitung von {0} wurde die Probe des Registers {1} spürbar konzentrierter.
+321d693ded Gemeinsam durchgehen
+d37ab3f062 Plante die Registerprobe gemeinsam mit dem Betreuer.
+8483b4d7fc Anhand des Hefts habt ihr die Übungsreihenfolge gemeinsam neu geordnet.
+4a9437d27c Ehemalige kamen mit Leckereien für die Band zu Besuch.
+d3d4a4d111 Sie die Band hören lassen
+5beea32639 Spielte vor Ehemaligen, die sagten, die Band klinge geschlossener als letztes Jahr.
+ba2f5999ed „Ihr klingt geschlossener als letztes Jahr.“ Die Drittjährigen strahlten. Es war auch gute Übung, vor Publikum zu spielen.
+b4038c65b8 Sie die Register unterrichten lassen
+66fd7e3a9d Die Ehemaligen zeigten jedem Register, wie sie früher geübt haben.
+49e1c0f036 {0} ({1}), als Anfänger gekommen, spielte zum ersten Mal die ganze Probe durch, ohne rauszufliegen.
+eed29d40d1 Spielte zum ersten Mal die ganze Probe durch und bekam Applaus.
+036866bb90 Der Applaus kam ganz von selbst. {0} lief knallrot an.
+ea91bce272 Später leise ansprechen
+a903aa0351 Am Tag, an dem die Probe erstmals ohne Aussteigen gelang, lobte der Betreuer.
+3a76b8e00e „Wirklich?“, sagte {0} und drückte glücklich das Instrument an sich.
+3f118ebf1e {0} ({1}) aus dem dritten Jahr scheint unsicher, wie sich Prüfungsvorbereitung und Band vereinbaren lassen.
+64fd70d1cd Vorschlagen, gemeinsam bis zum Wettbewerb durchzuhalten
+3ee6092753 Rang damit, Prüfungen und Band zu vereinbaren, und beschloss, bis zum Ende durchzuhalten.
+51a4538d1a „Ich ziehe es bis zum Ende durch“, sagte {0} bestimmt.
+26bdf133cb Früher gehen lassen
+15ae7816d2 Hielt bis zum Ende durch und ging dafür früher, um zu lernen.
+5759e1ddfc {0} kommt nur noch zur ersten Hälfte des Trainings und nutzt die Zeit voll aus.
+c0b1b386f1 {0} vom Schlagwerk sagt, die Paukenfelle seien abgenutzt.
+bd71f967b2 Die Felle austauschen
+6b48ff9b6c War begeistert, wie sich der Klang nach dem Wechsel der Paukenfelle veränderte.
+6ced93b2f3 Mit den neuen Fellen wurde die Tonhöhe der Pauken erstaunlich klar.
+6d4104388e Stimmen nach Gehör üben
+f5aa2fbb86 Begann, die Pauken nach Gehör zu stimmen.
+2a2747ac6e {0} begann, vor der Probe nach Gehör zu stimmen.
+863d2b4f70 {0} ({1}) ist blass: Die Stimme des Selbstwahlstücks ist weg.
+127a1c52f4 Beim Suchen helfen
+5459c0900a Verlor die Stimme des Selbstwahlstücks, große Aufregung. Sie steckte in der Tasche des Instrumentenkoffers.
+b04ba00781 Sie steckte in der Tasche des Koffers. Ihr habt beide laut gelacht.
+bbdcd6ebe5 Eine Kopie geben und die Eintragungen abschreiben lassen
+47b5900584 Schrieb die Eintragungen aus den Noten eines Älteren ab, nachdem die eigenen verloren waren.
+7449fa694f Beim Abschreiben der Eintragungen verstand {0} die Phrasierung besser.
+b6b50e89e2 In der Woche vor {0} fragte Bandsprecher {1}: „Bitte, dürfen wir es noch ein letztes Mal durchspielen?“
+a84ce2fac9 Vor dem Gehen noch durchspielen lassen
+227b7a489b Bat als Bandsprecher in der Woche vor {0} um einen letzten Durchlauf.
+f79dc80174 Nach dem letzten Ton packten alle schweigend ein. Sie sahen bereit aus.
+b7491f1ad6 Früh nach Hause schicken, damit sie ruhen
+8ea151e774 In der Woche vor {0} früh nach Hause gegangen, nachdem es hieß, Ruhe gehöre zum Training.
+3680b248d8 Du hast gesagt, dass Ausruhen für morgen auch Training ist. Alle gingen bereitwillig nach Hause.
+d79f362ee6 In der Woche vor dem Jahreskonzert gaben {0} und die anderen Drittjährigen ihre markierten Noten und Übungshefte an die Jüngeren weiter.
+f91a1630ed Eine letzte Probe mit den Drittjährigen
+a415c079d7 Probte vor dem Jahreskonzert ein letztes Mal mit den Jüngeren.
+650d66496a Der letzte Ton hing im Musikraum wie der Nachhall eines Konzertsaals. Niemand senkte sofort das Instrument.
+22204769a7 Jeden Drittjährigen ein paar Worte sagen lassen
+3cd87f0d69 Sagte vor dem Jahreskonzert ein paar Worte zu den Jüngeren.
+9a1d5d119d {0} sprach zuerst, und mitten im Satz versagte die Stimme. Die Jüngeren hörten aufmerksam zu.
+d7b03cb231 vorauseilt
+25eecbc853 hinterherhinkt
+86253aef38 {0} ({1}) macht sich Sorgen, dass das eigene Tempo in der Probe {2}. „Mit dem Metronom höre ich, wie sehr ich daneben liege. Das macht mir Angst.“
+886a1d5c04 Beim Metronomtraining mitmachen
+d956716b9b Als das Tempo Angst machte, übte der Betreuer gemeinsam mit dem Metronom.
+ae26e6ff5b Ihr habt langsam begonnen und das Tempo nach und nach gesteigert. Am Ende hörte {0} selbst, wann es passte.
+be768496e7 Erst singen und den Rhythmus spüren lassen
+d5f3a8b2f2 Lernte Rhythmen, indem sie zuerst gesungen wurden.
+39ba66eb3b {0} klatschte zur gesungenen Melodie und spielte sie dann. Der Puls kommt jetzt natürlicher.
+6e5ab01406 Bitten, auf den Nachbarn zu hören
+f230dcb630 Bekam den Rat, auf die Nachbarn zu hören, nicht nur aufs Metronom.
+06edddb918 Das Register übte, aufeinander zu hören und die Einsätze anzugleichen.
+5b827bf36b {1} aus dem {0}. Jahr nutzt die eigene Übungszeit, um {2} ({3}) aus dem ersten Jahr die Grundlagen beizubringen.
+5503dd6a59 Weiter unterrichten lassen
+524522822d Brachte {0} aus einem jüngeren Jahrgang die Grundlagen bei.
+47afc0977b Lernte die Grundlagen von {0} aus einem älteren Jahrgang.
+907e21e479 Das Unterrichten hat {0} offenbar dazu gebracht, das eigene Spiel zu überdenken. Ihre Klänge werden sich ähnlicher.
+cc7e17b429 Auch die Übungszeit des Älteren schützen
+f673cca92b Blieb beim eigenen Training dran und half trotzdem einem Jüngeren.

@@ -1,0 +1,158 @@
+7fa7a130d9 Com menos de {0} integrantes, a banda compete na categoria B: uma peça livre, até o estadual. A categoria A exige pelo menos {1} integrantes.
+0108b514b6 Gravação de abril de {0}
+728b1d8f1e {0} foi escolhida como peça obrigatória.
+952f932e7d Professor novato
+329b921217 Pegando o jeito
+bc13fdcfec A banda confia em você
+c0caf5f462 Professor respeitado
+4559e6418d Conhecido em todo o estado
+133a216941 Consultado por outras escolas
+fa0eb9ec48 Experiência nacional
+f916fe59d9 Mestre dos mestres
+df1ac7e033 Sua experiência subiu para o nv. {0} ({1}). O benefício do treino agora é +{2}%.
+61f0813ce2 {0} aprendeu {1}. {2}.
+d4a2087858 Aprendeu {0}.
+2a305cadc3 Época de provas. Dias sem tocar deixaram o ouvido da banda um pouco enferrujado.
+cfefd88f5b Sem mudanças
+11809f8f7f Treino da semana: {0}. Média da banda {1}
+12de2868ae Todos estavam cansados demais para se concentrar.
+491468d977 {0} integrantes cansados não conseguiram se concentrar.
+7a7e7fa17f Só um músico apareceu no ensaio de conjunto, então ele não aconteceu.
+91e80f8907 {0} tentou frasear, mas afinação e ritmo ainda tomam toda a atenção. Precisa de mais fundamentos.
+0f1418f6fb Chegou a semana de {0}.
+043b82cb56 {0} da banda
+44d22eb7e7 Segurança no palco {0}
+9fb579215c Fôlego {0}
+4a18f74e93 Evolução em {0} +{1}%
+46282c13c8 Aprendeu {0}{1}
+2703ae5996 O hábito passou a ser {0}
+ed04d6af2f e mais {0}
+c5fade94c5 Depois do treino, {0} ({1}), do primeiro ano, ficou na sala de música. “Não consigo tocar como os outros… Talvez isso não seja para mim.”
+35b25ccba4 Fazer notas longas juntos
+46a8acd753 Num dia sem confiança, fez notas longas a sós com o professor.
+7ecd3a335a Vocês fizeram notas longas juntos por um tempo. Na saída, {0} disse: “Amanhã eu volto.”
+3da89555a9 Pedir a um veterano do naipe que o ouça
+e09424f86b Num dia sem confiança, o veterano {0} o ouviu.
+e19be37bcc Ouviu as preocupações de {0}, mais novo.
+7c6b99c21f Veterano
+3a1b91c96f Parece que {0} contou que no primeiro ano também foi assim. No dia seguinte, os dois treinavam juntos.
+76dcbe7aaa Dizer que não precisa ter pressa
+c553c05d4c Ouvir que não precisava ter pressa deixou tudo um pouco mais leve.
+624450f2a9 {0} foi para casa com uma cara de alívio.
+6510e22fdc O zelador contou que {0} ({1}) treina sozinho desde as sete da manhã todos os dias.
+d16b140fe6 Elogiar na frente de todos
+699f9062ad Foi elogiado na frente da banda por manter o treino matinal.
+769ab96970 Ficou sem graça, mas no dia seguinte mais integrantes entraram no treino matinal do naipe.
+7beaa9d2a3 Dizer algo em particular
+6e96adf16e O professor notou o treino matinal e o encorajou discretamente.
+521f6b816a “Você viu?”, disse {0} sorrindo.
+056a173192 Lembrar de não exagerar
+80b7a100e8 Alguém ficou preocupado com o exagero no treino matinal.
+4625092238 Prometeu treinar de manhã só três vezes por semana.
+c19ed2eef4 A palheta de {0} rachou ({1}). Parece que era a melhor, e o desânimo é visível.
+8cad1f8f0e Comprar uma caixa nova com a verba da banda
+bdabb344f5 Quando a palheta favorita rachou, o professor ajudou a escolher outra numa caixa nova.
+9ca5ec4ec7 Você escolheu com {0} uma palheta que responde bem na caixa nova.
+443aa9e995 Ajustar e amaciar as palhetas restantes
+5b8e434f69 Aprendeu a ajustar palhetas raspando com cuidado.
+fc5553653f Aprendeu a raspar e ajustar as palhetas aos poucos. Dá trabalho, mas o som ficou mais estável.
+509386bd22 Pedir uma a um veterano
+1dfbceb10e {0} deu uma palheta.
+a6a2766b0a {0} ofereceu uma palheta: “Esta aqui soa bem.”
+3c6be4fa4c Parece que {0} ({1}) machucou os lábios. As notas agudas doem.
+74b7fe4c08 Deixar pegar leve nesta semana
+23dafb5c6a Passou uma semana estudando a partitura enquanto os lábios se recuperavam.
+6091eaa802 {0} passou a semana estudando a parte, cantando e mexendo os dedos.
+adea6cb280 Rever a técnica desde o básico
+3458f121d2 Os lábios machucados levaram a rever a técnica desde o básico.
+c3a5937a0b Treinou tocando sem forçar. As notas agudas agora saem com mais facilidade.
+e4a55d5ce1 {0} e {1} ({2}) discutiram sobre o fraseado. O clima no naipe está pesado.
+ad928b3c94 Deixar os dois conversarem
+f119178f00 Bateu de frente com {0} sobre o fraseado e, no fim, os dois se acertaram.
+68bf0616d2 Mal se falaram por um tempo, mas no ensaio seguinte o fraseado dos dois estava perfeitamente igual.
+c3564262c2 Comparar as duas versões no ensaio
+dddd35b8c3 A banda comparou as duas versões e escolheu o fraseado dele.
+1d30c2266f Depois de comparar no ensaio, decidiu seguir o fraseado de {0}.
+705c3f8410 A banda escolheu o fraseado de {0}. {1} disse que, ouvindo, ficou claro.
+8b3a10fb55 Decidir como professor
+45f1e8bcc0 A discussão acalmou por enquanto, mas nenhum dos dois parece satisfeito.
+2460894ef3 Hoje é aniversário de {0} ({1}). O naipe preparou um bolo escondido.
+5bccf153a5 Comemorar rapidinho antes do treino
+5dce0ff182 O naipe tocou Parabéns pra você.
+88e70d624e O naipe tocou Parabéns pra você, e a sala de música se encheu de risadas.
+01fc51e8c9 Pedir para comemorarem depois do treino
+23f1ee4209 Dividiu o bolo de aniversário com todos depois do treino.
+f8c81209aa Todos dividiram o bolo depois do treino.
+a9d03d4343 {0} ({1}), chefe de naipe, trouxe um caderno com um plano para o ensaio de naipe.
+0d9e44db09 Deixar que conduza
+033803dc03 Recebeu a responsabilidade pelo ensaio de naipe como chefe de naipe.
+df67230b93 Com {0} no comando, o treino do naipe de {1} ficou visivelmente mais focado.
+321d693ded Revisar juntos
+d37ab3f062 Planejou o ensaio de naipe junto com o professor.
+8483b4d7fc Com base no caderno, vocês reorganizaram juntos a ordem do treino.
+4a9437d27c Ex-alunos vieram visitar com lanches para a banda.
+d3d4a4d111 Deixar que ouçam a banda
+5beea32639 Tocou para ex-alunos, que acharam a banda mais unida que no ano passado.
+ba2f5999ed “Vocês estão mais unidos que no ano passado.” O terceiro ano ficou radiante. Também foi um bom treino de tocar para uma plateia.
+b4038c65b8 Pedir que ensinem cada naipe
+66fd7e3a9d Os ex-alunos mostraram a cada naipe como treinavam na época deles.
+49e1c0f036 {0} ({1}), que entrou como iniciante, tocou o ensaio inteiro sem se perder pela primeira vez.
+eed29d40d1 Tocou o ensaio inteiro sem se perder pela primeira vez e foi aplaudido.
+036866bb90 Os aplausos vieram naturalmente. {0} ficou vermelhíssimo.
+ea91bce272 Falar em particular depois
+a903aa0351 No dia em que terminou o ensaio sem se perder, o professor o elogiou.
+3a76b8e00e “Sério?”, disse {0}, abraçando feliz o instrumento.
+3f118ebf1e {0} ({1}), do terceiro ano, parece preocupado em conciliar o vestibular com a banda.
+64fd70d1cd Propor seguirem juntos até o concurso
+3ee6092753 Teve dificuldade em conciliar vestibular e banda, mas decidiu ir até o fim.
+51a4538d1a “Vou até o fim”, disse {0} com firmeza.
+26bdf133cb Deixar sair mais cedo do treino
+15ae7816d2 Seguiu até o fim, saindo mais cedo do treino para estudar.
+5759e1ddfc {0} vai participar só da primeira metade do treino. Aproveita esse tempo ao máximo.
+c0b1b386f1 {0}, da percussão, diz que as peles dos tímpanos estão gastas.
+bd71f967b2 Trocar as peles
+6b48ff9b6c Ficou encantado com a mudança no som depois da troca das peles dos tímpanos.
+6ced93b2f3 Com as peles novas, a afinação dos tímpanos ficou surpreendentemente nítida.
+6d4104388e Treinar afinação de ouvido
+f5aa2fbb86 Começou a afinar os tímpanos de ouvido.
+2a2747ac6e {0} começou a afinar de ouvido antes do ensaio.
+863d2b4f70 {0} ({1}) está pálido: perdeu a parte da peça livre.
+127a1c52f4 Ajudar a procurar
+5459c0900a Perdeu a parte da peça livre e foi um desespero. Estava no bolso do estojo.
+b04ba00781 Estava no bolso do estojo. Os dois caíram na risada.
+bbdcd6ebe5 Dar uma cópia e pedir que copie as anotações
+47b5900584 Copiou as anotações da partitura de um veterano depois de perder a sua.
+7449fa694f Copiar as anotações de um veterano ajudou a entender o fraseado.
+b6b50e89e2 Na semana antes de {0}, o capitão {1} pediu: “Por favor, podemos tocar inteira mais uma vez?”
+a84ce2fac9 Deixar tocarem inteira antes de ir
+227b7a489b Como capitão, pediu mais uma passada inteira na semana antes de {0}.
+f79dc80174 Depois da última nota, todos guardaram os instrumentos em silêncio. Pareciam prontos.
+b7491f1ad6 Mandar para casa cedo para descansar
+8ea151e774 Na semana antes de {0}, foi para casa cedo depois de ouvir que descansar também é treino.
+3680b248d8 Você disse que descansar para amanhã também conta como treino. Todos foram para casa sem reclamar.
+d79f362ee6 Na semana antes do concerto anual, {0} e os outros do terceiro ano passavam partituras anotadas e cadernos de treino aos mais novos.
+f91a1630ed Fazer um último ensaio com o terceiro ano
+a415c079d7 Ensaiou uma última vez com os mais novos antes do concerto anual.
+650d66496a A última nota ficou no ar da sala de música como a reverberação de um teatro. Ninguém baixou o instrumento logo.
+22204769a7 Deixar cada um do terceiro ano dizer algumas palavras
+3cd87f0d69 Disse algumas palavras aos mais novos antes do concerto anual.
+9a1d5d119d {0} falou primeiro e a voz embargou no meio. Os mais novos ouviam com atenção.
+d7b03cb231 dispara
+25eecbc853 atrasa
+86253aef38 {0} ({1}) se preocupa porque o andamento {2} nos ensaios. “Com o metrônomo eu ouço o quanto estou fora. Dá medo.”
+886a1d5c04 Acompanhar o treino com metrônomo
+d956716b9b Quando o andamento dava medo, o professor acompanhou o treino com metrônomo.
+ae26e6ff5b Vocês começaram devagar e aumentaram o andamento aos poucos. No fim, ele mesmo já ouvia quando encaixava.
+be768496e7 Fazer cantar e sentir o ritmo primeiro
+d5f3a8b2f2 Começou a aprender os ritmos cantando primeiro.
+39ba66eb3b {0} cantou a melodia batendo palmas e depois tocou. O pulso está mais natural agora.
+6e5ab01406 Pedir que ouça o colega ao lado
+f230dcb630 Ouviu que devia escutar os colegas, não só o metrônomo.
+06edddb918 O naipe treinou ouvindo uns aos outros para acertar as entradas.
+5b827bf36b {1}, do {0}º ano, usa o próprio tempo de treino para ensinar fundamentos a {2} ({3}), do primeiro ano.
+5503dd6a59 Deixar continuar ensinando
+524522822d Ensinou fundamentos a {0}, mais novo.
+47afc0977b Aprendeu fundamentos com o veterano {0}.
+907e21e479 Parece que ensinar fez {0} repensar o próprio jeito de tocar. Os sons dos dois estão ficando parecidos.
+cc7e17b429 Proteger também o tempo de treino do veterano
+f673cca92b Manteve o próprio treino enquanto ajudava um mais novo.

@@ -1,0 +1,158 @@
+7fa7a130d9 Con menos de {0} miembros, la banda compite en la categoría B: una obra libre, hasta el provincial. La categoría A necesita al menos {1} miembros.
+0108b514b6 Grabación de abril de {0}
+728b1d8f1e Se eligió {0} como obra obligatoria.
+952f932e7d Responsable novato
+329b921217 Cogiéndole el ritmo
+bc13fdcfec La banda confía en ti
+c0caf5f462 Profesor respetado
+4559e6418d Conocido en toda la provincia
+133a216941 Consultado por otros institutos
+fa0eb9ec48 Experiencia nacional
+f916fe59d9 Maestro de maestros
+df1ac7e033 Tu experiencia docente subió a Nv{0} ({1}). El beneficio de práctica es ahora +{2}%.
+61f0813ce2 {0} aprendió {1}. {2}.
+d4a2087858 Aprendió {0}.
+2a305cadc3 Época de exámenes. Días sin tocar el instrumento han embotado un poco el oído de la banda.
+cfefd88f5b Sin cambios
+11809f8f7f Práctica de esta semana: {0}. Media de la banda {1}
+12de2868ae Todos estaban demasiado cansados para concentrarse.
+491468d977 {0} miembros cansados no lograron concentrarse.
+7a7e7fa17f Solo un músico acudió al ensayo de conjunto, así que no pudo hacerse.
+91e80f8907 {0} intentó frasear, pero la afinación y el ritmo aún le ocupan toda la atención. Hacen falta más fundamentos.
+0f1418f6fb Ha llegado la semana de {0}.
+043b82cb56 {0} de la banda
+44d22eb7e7 Seguridad en escena {0}
+9fb579215c Resistencia {0}
+4a18f74e93 Crecimiento de {0} +{1}%
+46282c13c8 Aprendió {0}{1}
+2703ae5996 Su hábito pasó a {0}
+ed04d6af2f y {0} más
+c5fade94c5 Tras la práctica, {0} ({1}), de primero, se quedó en el aula de música. “No consigo tocar como los demás… Quizá esto no es para mí.”
+35b25ccba4 Hacer notas largas juntos
+46a8acd753 Un día en que perdió la confianza, hizo notas largas a solas con el responsable.
+7ecd3a335a Hicisteis notas largas juntos un buen rato. Al irse, {0} dijo: “Mañana vuelvo.”
+3da89555a9 Pedir a un mayor de la sección que le escuche
+e09424f86b Un día en que perdió la confianza, {0}, de un curso superior, le escuchó.
+e19be37bcc Escuchó las preocupaciones de {0}, de un curso inferior.
+7c6b99c21f Mayor
+3a1b91c96f Al parecer, {0} le contó que en primero le pasaba lo mismo. Al día siguiente practicaban juntos.
+76dcbe7aaa Decirle que no hay prisa
+c553c05d4c Oír que no había prisa le quitó un peso de encima.
+624450f2a9 {0} se fue a casa con cara de alivio.
+6510e22fdc El conserje te contó que {0} ({1}) practica por su cuenta desde las siete cada mañana.
+d16b140fe6 Elogiarle delante de todos
+699f9062ad Le elogiaron delante de la banda por mantener la práctica matinal.
+769ab96970 Se avergonzó un poco, pero al día siguiente más miembros se unieron a la práctica matinal de su sección.
+7beaa9d2a3 Decirle algo en privado
+6e96adf16e El responsable vio su práctica matinal y le animó en voz baja.
+521f6b816a “¿Me estabas viendo?”, dijo {0} con una sonrisa.
+056a173192 Recordarle que no se exceda
+80b7a100e8 Alguien se preocupó de que se excediera con la práctica matinal.
+4625092238 Prometió practicar por la mañana solo tres días a la semana.
+c19ed2eef4 A {0} se le rajó la caña ({1}). Al parecer era la que mejor sonaba, y está desanimado.
+8cad1f8f0e Comprar una caja nueva con fondos de la banda
+bdabb344f5 Cuando se rajó su caña favorita, el responsable le ayudó a elegir otra de una caja nueva.
+9ca5ec4ec7 Elegiste con {0} una caña que responde bien de la caja nueva.
+443aa9e995 Ajustar y trabajar las cañas que quedan
+5b8e434f69 Aprendió a ajustar cañas raspándolas con cuidado.
+fc5553653f Aprendió a raspar y ajustar las cañas poco a poco. Lleva tiempo, pero su sonido es más estable.
+509386bd22 Pedirle una a un mayor
+1dfbceb10e {0} le dio una caña.
+a6a2766b0a {0} le ofreció una caña: “Esta suena muy bien.”
+3c6be4fa4c Parece que {0} ({1}) se ha lastimado los labios. Le duelen las notas agudas.
+74b7fe4c08 Dejar que vaya suave esta semana
+23dafb5c6a Pasó una semana estudiando la partitura mientras se le curaban los labios.
+6091eaa802 {0} pasó la semana estudiando su parte, cantando mientras movía los dedos.
+adea6cb280 Repasar la técnica desde la base
+3458f121d2 Los labios lastimados le llevaron a repasar su técnica desde la base.
+c3a5937a0b Practicó tocando sin forzar. Ahora las notas agudas le salen con más facilidad.
+e4a55d5ce1 {0} y {1} ({2}) discutieron sobre el fraseo. El ambiente de la sección está tenso.
+ad928b3c94 Dejar que lo hablen entre ellos
+f119178f00 Chocó con {0} por el fraseo y al final lo resolvieron juntos.
+68bf0616d2 Casi no se hablaron durante un tiempo, pero en el siguiente ensayo su fraseo coincidía a la perfección.
+c3564262c2 Comparar ambas versiones en el ensayo
+dddd35b8c3 La banda comparó ambas versiones y eligió su fraseo.
+1d30c2266f Tras compararlas en el ensayo, decidió seguir el fraseo de {0}.
+705c3f8410 La banda eligió el fraseo de {0}. {1} dijo que al oírlo lo tuvo claro.
+8b3a10fb55 Decidirlo como responsable
+45f1e8bcc0 La discusión se calmó por ahora, aunque ninguno parece del todo contento.
+2460894ef3 Hoy es el cumpleaños de {0} ({1}). La sección ha preparado una tarta en secreto.
+5bccf153a5 Celebrarlo un momento antes de practicar
+5dce0ff182 La sección le tocó el Cumpleaños feliz.
+88e70d624e La sección tocó el Cumpleaños feliz y el aula se llenó de risas.
+01fc51e8c9 Pedirles que lo celebren después de practicar
+23f1ee4209 Compartió la tarta de cumpleaños con todos tras la práctica.
+f8c81209aa Todos compartieron la tarta tras la práctica.
+a9d03d4343 {0} ({1}), jefe de sección, trajo un cuaderno con un plan para la práctica de sección.
+0d9e44db09 Dejar que lo dirija
+033803dc03 Le confiaron la práctica de sección como jefe de sección.
+df67230b93 Con {0} al mando, la práctica de la sección de {1} ganó muchísimo en concentración.
+321d693ded Revisarlo juntos
+d37ab3f062 Planeó la práctica de sección junto al responsable.
+8483b4d7fc Con el cuaderno como base, reorganizasteis juntos el orden de la práctica.
+4a9437d27c Antiguos alumnos vinieron de visita con algo de picar para la banda.
+d3d4a4d111 Que escuchen el ensayo
+5beea32639 Tocó ante antiguos alumnos, que dijeron que la banda sonaba más unida que el año anterior.
+ba2f5999ed “Sonáis más unidos que el año pasado.” Los de tercero estaban encantados. También fue buena práctica tocar ante público.
+b4038c65b8 Pedirles que enseñen a cada sección
+66fd7e3a9d Los antiguos alumnos enseñaron a cada sección cómo practicaban ellos.
+49e1c0f036 {0} ({1}), que llegó sin experiencia, tocó por primera vez todo el ensayo sin perderse.
+eed29d40d1 Tocó por primera vez todo el ensayo sin perderse y recibió aplausos.
+036866bb90 Los aplausos salieron solos. {0} se puso rojo como un tomate.
+ea91bce272 Hablarle en privado después
+a903aa0351 El día que terminó el ensayo sin perderse por primera vez, el responsable le felicitó.
+3a76b8e00e “¿De verdad?”, dijo {0}, abrazando feliz su instrumento.
+3f118ebf1e {0} ({1}), de tercero, parece preocupado por compaginar los exámenes de acceso con la banda.
+64fd70d1cd Pedirle que llegue juntos hasta el concurso
+3ee6092753 Le costaba compaginar exámenes y banda, pero decidió llegar hasta el final.
+51a4538d1a “Seguiré hasta el final”, dijo {0} con firmeza.
+26bdf133cb Dejar que salga antes de la práctica
+15ae7816d2 Siguió hasta el final, saliendo antes de la práctica para estudiar.
+5759e1ddfc {0} vendrá solo a la primera mitad de la práctica. Aprovecha ese tiempo al máximo.
+c0b1b386f1 {0}, de percusión, dice que los parches de los timbales están gastados.
+bd71f967b2 Cambiar los parches
+6b48ff9b6c Le asombró el cambio de sonido tras cambiar los parches de los timbales.
+6ced93b2f3 Con los parches nuevos, la afinación de los timbales se volvió sorprendentemente clara.
+6d4104388e Practicar la afinación de oído
+f5aa2fbb86 Empezó a practicar la afinación de los timbales de oído.
+2a2747ac6e {0} empezó a afinar de oído antes del ensayo.
+863d2b4f70 {0} ({1}) está pálido: ha perdido la partitura de la obra libre.
+127a1c52f4 Ayudarle a buscar
+5459c0900a Perdió la partitura de la obra libre y cundió el pánico. Estaba en el bolsillo del estuche.
+b04ba00781 Estaba en el bolsillo del estuche. Os reísteis los dos.
+bbdcd6ebe5 Darle una copia y que copie las anotaciones
+47b5900584 Copió las anotaciones de la partitura de un mayor tras perder la suya.
+7449fa694f Copiar las anotaciones de un mayor le ayudó a entender el fraseo.
+b6b50e89e2 La semana antes de {0}, el capitán {1} pidió: “Por favor, ¿podemos tocarla entera una vez más?”
+a84ce2fac9 Dejar que la toquen entera antes de irse
+227b7a489b Como capitán, pidió tocarla entera una vez más la semana antes de {0}.
+f79dc80174 Tras la última nota, todos guardaron en silencio. Tenían buena cara.
+b7491f1ad6 Mandarlos a casa pronto a descansar
+8ea151e774 La semana antes de {0}, se fue pronto tras oír que descansar también es practicar.
+3680b248d8 Les dijiste que descansar para mañana también cuenta como práctica. Todos se fueron sin protestar.
+d79f362ee6 La semana antes del concierto anual, {0} y los demás de tercero pasaban sus partituras anotadas y cuadernos de práctica a los más jóvenes.
+f91a1630ed Hacer un último ensayo con los de tercero
+a415c079d7 Ensayó por última vez con los más jóvenes antes del concierto anual.
+650d66496a La última nota quedó flotando en el aula como la reverberación de un auditorio. Nadie bajó el instrumento enseguida.
+22204769a7 Que cada uno de tercero diga unas palabras
+3cd87f0d69 Dijo unas palabras a los más jóvenes antes del concierto anual.
+9a1d5d119d {0} habló primero y se le quebró la voz a mitad. Los más jóvenes escuchaban con atención.
+d7b03cb231 se adelanta
+25eecbc853 se retrasa
+86253aef38 A {0} ({1}) le preocupa que su tempo {2} en los ensayos. “Con el metrónomo oigo lo desfasado que voy. Me da miedo.”
+886a1d5c04 Acompañarle con el metrónomo
+d956716b9b Cuando el tempo le daba miedo, el responsable le acompañó en la práctica con metrónomo.
+ae26e6ff5b Empezasteis despacio y fuisteis subiendo el tempo poco a poco. Al final ya oía por sí mismo cuándo encajaba.
+be768496e7 Que cante y sienta el ritmo primero
+d5f3a8b2f2 Empezó a aprender los ritmos cantándolos primero.
+39ba66eb3b {0} cantó la melodía dando palmas y luego la tocó. Ahora el pulso le sale más natural.
+6e5ab01406 Pedirle que escuche a su compañero
+f230dcb630 Le dijeron que escuchara a sus compañeros, no solo al metrónomo.
+06edddb918 La sección practicó escuchándose unos a otros para juntar las entradas.
+5b827bf36b {1}, de {0}.º, dedica su propio tiempo de práctica a enseñar fundamentos a {2} ({3}), de primero.
+5503dd6a59 Dejar que siga enseñando
+524522822d Enseñó fundamentos a {0}, de un curso inferior.
+47afc0977b Aprendió fundamentos de {0}, de un curso superior.
+907e21e479 Al parecer, enseñar hizo que {0} replanteara su propia forma de tocar. Sus sonidos empiezan a parecerse.
+cc7e17b429 Proteger también el tiempo de práctica del mayor
+f673cca92b Mantuvo su propia práctica mientras ayudaba a alguien más joven.

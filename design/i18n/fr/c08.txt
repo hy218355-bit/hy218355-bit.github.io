@@ -1,0 +1,158 @@
+7fa7a130d9 Avec moins de {0} membres, l'orchestre concourt en division B : un morceau libre, jusqu'au départemental. La division A demande au moins {1} membres.
+0108b514b6 Enregistrement d'avril {0}
+728b1d8f1e {0} a été choisi comme morceau imposé.
+952f932e7d Professeur débutant
+329b921217 Trouve ses marques
+bc13fdcfec Apprécié par l'orchestre
+c0caf5f462 Pédagogue reconnu
+4559e6418d Connu dans tout le département
+133a216941 Consulté par d'autres lycées
+fa0eb9ec48 Expérience nationale
+f916fe59d9 Maître pédagogue
+df1ac7e033 Votre savoir-faire passe au niv. {0} ({1}). Le bénéfice d'entraînement est maintenant de +{2} %.
+61f0813ce2 {0} a acquis {1}. {2}.
+d4a2087858 A acquis {0}.
+2a305cadc3 Période d'examens. Quelques jours sans instrument ont un peu émoussé l'oreille de l'orchestre.
+cfefd88f5b Aucun changement
+11809f8f7f Entraînement de la semaine : {0}. Moyenne de l'orchestre {1}
+12de2868ae Tout le monde était trop fatigué pour se concentrer.
+491468d977 {0} membres fatigués n'ont pas réussi à se concentrer.
+7a7e7fa17f Un seul musicien est venu à la répétition d'ensemble, elle n'a donc pas pu avoir lieu.
+91e80f8907 {0} a essayé de phraser, mais la justesse et le rythme lui demandent encore toute son attention. Il faut plus de bases.
+0f1418f6fb La semaine de {0} est arrivée.
+043b82cb56 {0} de l'orchestre
+44d22eb7e7 Aisance sur scène {0}
+9fb579215c Endurance {0}
+4a18f74e93 Progression en {0} +{1} %
+46282c13c8 A acquis {0}{1}
+2703ae5996 Son habitude devient {0}
+ed04d6af2f et {0} autres
+c5fade94c5 Après l'entraînement, {0} ({1}), en 1re année, est resté dans la salle de musique. « Je n'arrive pas à jouer comme les autres… Ce n'est peut-être pas pour moi. »
+35b25ccba4 Faire des sons filés ensemble
+46a8acd753 Un jour de doute, a fait des sons filés seul avec le professeur.
+7ecd3a335a Vous avez fait des sons filés ensemble un moment. En partant, {0} a dit : « Je reviens demain. »
+3da89555a9 Demander à un aîné du pupitre de l'écouter
+e09424f86b Un jour de doute, son aîné {0} l'a écouté.
+e19be37bcc A écouté les soucis de {0}, plus jeune.
+7c6b99c21f Aîné
+3a1b91c96f {0} lui aurait raconté avoir vécu la même chose en 1re année. Le lendemain, ils travaillaient ensemble.
+76dcbe7aaa Lui dire qu'il n'y a pas d'urgence
+c553c05d4c S'entendre dire qu'il n'y avait pas d'urgence l'a un peu soulagé.
+624450f2a9 {0} est rentré l'air un peu soulagé.
+6510e22fdc Le gardien vous a appris que {0} ({1}) s'entraîne seul dès sept heures chaque matin.
+d16b140fe6 Le féliciter devant tout le monde
+699f9062ad A été félicité devant l'orchestre pour son entraînement matinal.
+769ab96970 Il était gêné, mais dès le lendemain, plus de membres ont rejoint l'entraînement matinal de son pupitre.
+7beaa9d2a3 Lui glisser un mot discrètement
+6e96adf16e Le professeur a remarqué son entraînement matinal et l'a encouragé discrètement.
+521f6b816a « Vous m'avez vu ? » a dit {0} en souriant.
+056a173192 Lui rappeler de ne pas en faire trop
+80b7a100e8 Quelqu'un s'inquiétait qu'il en fasse trop le matin.
+4625092238 A promis de limiter l'entraînement matinal à trois jours par semaine.
+c19ed2eef4 L'anche de {0} s'est fendue ({1}). C'était apparemment sa meilleure, et il a le moral en berne.
+8cad1f8f0e Acheter une boîte neuve avec le budget de l'orchestre
+bdabb344f5 Quand son anche préférée s'est fendue, le professeur l'a aidé à en choisir une dans une boîte neuve.
+9ca5ec4ec7 Vous avez choisi avec {0} une anche réactive dans la boîte neuve.
+443aa9e995 Retoucher et faire travailler les anches restantes
+5b8e434f69 A appris à retoucher les anches en les grattant avec soin.
+fc5553653f A appris à gratter et retoucher ses anches petit à petit. C'est long, mais son son est plus stable.
+509386bd22 Demander à un aîné de partager
+1dfbceb10e {0} lui a donné une anche.
+a6a2766b0a {0} lui a tendu une anche : « Celle-ci sonne bien. »
+3c6be4fa4c {0} ({1}) semble s'être blessé aux lèvres. Les aigus lui font mal.
+74b7fe4c08 Le laisser y aller doucement cette semaine
+23dafb5c6a A passé une semaine à étudier la partition le temps que ses lèvres guérissent.
+6091eaa802 {0} a passé la semaine à étudier sa partie, en chantant et en bougeant les doigts.
+adea6cb280 Revoir la technique depuis la base
+3458f121d2 Ses lèvres blessées l'ont amené à revoir sa technique depuis la base.
+c3a5937a0b A travaillé sans forcer. Les aigus sortent désormais plus facilement.
+e4a55d5ce1 {0} et {1} ({2}) se sont disputés sur le phrasé. L'ambiance du pupitre est tendue.
+ad928b3c94 Les laisser en discuter
+f119178f00 S'est opposé à {0} sur le phrasé, puis ils ont trouvé un accord.
+68bf0616d2 Ils se sont à peine parlé un moment, mais à la répétition suivante leur phrasé était parfaitement accordé.
+c3564262c2 Comparer les deux versions en répétition
+dddd35b8c3 L'orchestre a comparé les deux versions et choisi son phrasé.
+1d30c2266f Après comparaison en répétition, a décidé de suivre le phrasé de {0}.
+705c3f8410 L'orchestre a choisi le phrasé de {0}. {1} a reconnu qu'en l'écoutant, c'était évident.
+8b3a10fb55 Trancher en tant que professeur
+45f1e8bcc0 La dispute s'est calmée pour l'instant, mais aucun des deux ne semble vraiment satisfait.
+2460894ef3 C'est l'anniversaire de {0} ({1}). Le pupitre a préparé un gâteau en secret.
+5bccf153a5 Fêter ça un instant avant l'entraînement
+5dce0ff182 Le pupitre lui a joué Joyeux anniversaire.
+88e70d624e Le pupitre a joué Joyeux anniversaire, et la salle s'est remplie de rires.
+01fc51e8c9 Leur demander de fêter ça après l'entraînement
+23f1ee4209 A partagé son gâteau d'anniversaire avec tout le monde après l'entraînement.
+f8c81209aa Tout le monde a partagé le gâteau après l'entraînement.
+a9d03d4343 {0} ({1}), chef de pupitre, a apporté un cahier avec un plan pour le travail de pupitre.
+0d9e44db09 Le laisser mener
+033803dc03 S'est vu confier le travail de pupitre comme chef de pupitre.
+df67230b93 Sous la conduite de {0}, le travail du pupitre {1} est devenu nettement plus concentré.
+321d693ded Le revoir ensemble
+d37ab3f062 A préparé le travail de pupitre avec le professeur.
+8483b4d7fc À partir du cahier, vous avez réorganisé ensemble l'ordre du travail.
+4a9437d27c D'anciens élèves sont passés avec des friandises pour l'orchestre.
+d3d4a4d111 Leur faire écouter l'orchestre
+5beea32639 A joué devant d'anciens élèves, qui ont trouvé l'orchestre plus uni que l'an dernier.
+ba2f5999ed « Vous êtes plus unis que l'an dernier. » Les terminales étaient ravis. C'était aussi un bon entraînement devant un public.
+b4038c65b8 Leur demander d'aider chaque pupitre
+66fd7e3a9d Les anciens ont montré à chaque pupitre comment ils travaillaient à leur époque.
+49e1c0f036 {0} ({1}), arrivé débutant, a joué toute la répétition sans se perdre pour la première fois.
+eed29d40d1 A joué toute la répétition sans se perdre pour la première fois et a été applaudi.
+036866bb90 Les applaudissements sont venus tout seuls. {0} est devenu tout rouge.
+ea91bce272 Lui parler discrètement ensuite
+a903aa0351 Le jour où il a terminé la répétition sans se perdre, le professeur l'a félicité.
+3a76b8e00e « C'est vrai ? » a dit {0}, serrant son instrument tout content.
+3f118ebf1e {0} ({1}), en terminale, semble inquiet de concilier la préparation des examens et l'orchestre.
+64fd70d1cd Lui proposer d'aller ensemble jusqu'au concours
+3ee6092753 Avait du mal à concilier examens et orchestre, puis a décidé d'aller jusqu'au bout.
+51a4538d1a « J'irai jusqu'au bout », a dit {0} avec fermeté.
+26bdf133cb Lui permettre de partir plus tôt
+15ae7816d2 A continué jusqu'au bout en partant plus tôt pour réviser.
+5759e1ddfc {0} ne viendra qu'à la première moitié de l'entraînement. Il en profite à fond.
+c0b1b386f1 {0}, aux percussions, dit que les peaux des timbales sont usées.
+bd71f967b2 Changer les peaux
+6b48ff9b6c A été ébloui par le changement de son après le remplacement des peaux des timbales.
+6ced93b2f3 Avec les nouvelles peaux, la justesse des timbales est devenue étonnamment nette.
+6d4104388e S'entraîner à accorder à l'oreille
+f5aa2fbb86 A commencé à accorder les timbales à l'oreille.
+2a2747ac6e {0} a commencé à accorder à l'oreille avant la répétition.
+863d2b4f70 {0} ({1}) est livide : il a perdu sa partie du morceau libre.
+127a1c52f4 L'aider à chercher
+5459c0900a A perdu sa partie du morceau libre, panique générale. Elle était dans la poche de l'étui.
+b04ba00781 Elle était dans la poche de l'étui. Vous avez bien ri tous les deux.
+bbdcd6ebe5 Lui donner une copie et lui faire recopier les annotations
+47b5900584 A recopié les annotations d'un aîné après avoir perdu sa partie.
+7449fa694f Recopier les annotations d'un aîné l'a aidé à comprendre le phrasé.
+b6b50e89e2 La semaine avant {0}, le capitaine {1} a demandé : « S'il vous plaît, on peut le jouer en entier une dernière fois ? »
+a84ce2fac9 Les laisser le jouer en entier avant de partir
+227b7a489b En tant que capitaine, a demandé un dernier filage la semaine avant {0}.
+f79dc80174 Après la dernière note, tout le monde a rangé en silence. Ils avaient l'air prêts.
+b7491f1ad6 Les renvoyer tôt se reposer
+8ea151e774 La semaine avant {0}, est rentré tôt après avoir entendu que le repos fait partie de l'entraînement.
+3680b248d8 Vous leur avez dit que se reposer pour demain compte aussi comme entraînement. Tout le monde est rentré sans discuter.
+d79f362ee6 La semaine avant le concert annuel, {0} et les autres terminales transmettaient leurs partitions annotées et carnets de travail aux plus jeunes.
+f91a1630ed Faire une dernière répétition avec les terminales
+a415c079d7 A répété une dernière fois avec les plus jeunes avant le concert annuel.
+650d66496a La dernière note a flotté dans la salle de musique comme la réverbération d'une salle de concert. Personne n'a baissé son instrument tout de suite.
+22204769a7 Laisser chaque terminale dire quelques mots
+3cd87f0d69 A dit quelques mots aux plus jeunes avant le concert annuel.
+9a1d5d119d {0} a parlé en premier, la voix brisée à mi-chemin. Les plus jeunes écoutaient attentivement.
+d7b03cb231 précipite
+25eecbc853 traîne
+86253aef38 {0} ({1}) s'inquiète : son tempo {2} en répétition. « Avec le métronome, j'entends à quel point je suis décalé. Ça me fait peur. »
+886a1d5c04 L'accompagner au métronome
+d956716b9b Quand le tempo l'effrayait, le professeur l'a accompagné au métronome.
+ae26e6ff5b Vous avez commencé lentement et accéléré petit à petit. À la fin, il entendait lui-même quand c'était en place.
+be768496e7 Lui faire chanter et sentir le rythme d'abord
+d5f3a8b2f2 A commencé à apprendre les rythmes en les chantant d'abord.
+39ba66eb3b {0} a chanté la mélodie en frappant dans ses mains, puis l'a jouée. La pulsation est plus naturelle maintenant.
+6e5ab01406 Lui demander d'écouter son voisin
+f230dcb630 On lui a dit d'écouter ses voisins, pas seulement le métronome.
+06edddb918 Le pupitre s'est entraîné à s'écouter pour accorder les attaques.
+5b827bf36b {1}, en {0}e année, prend sur son temps de travail pour enseigner les bases à {2} ({3}), en 1re année.
+5503dd6a59 Le laisser continuer à enseigner
+524522822d A enseigné les bases à {0}, plus jeune.
+47afc0977b A appris les bases avec {0}, son aîné.
+907e21e479 Enseigner semble avoir poussé {0} à repenser sa propre façon de jouer. Leurs deux sons commencent à se ressembler.
+cc7e17b429 Protéger aussi le temps de travail de l'aîné
+f673cca92b A gardé son propre entraînement tout en aidant un plus jeune.
