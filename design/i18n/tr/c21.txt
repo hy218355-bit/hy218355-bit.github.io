@@ -1,0 +1,74 @@
+3609c10060 “Baştan başla” mevcut kaydı siler ve ilk yılın nisan ayından yeniden başlar. “Tayin” deneyimini ve başarılarını korur; bir sonraki öğretim yılından itibaren başka bir okulda faaliyetsiz bir bandoyu sıfırdan kurmanı sağlar.
+244972559b Başka bir okula tayin ol
+1169378e25 School Band Story · Sürüm 1.1 · © Yu Studio
+dffa7b27d4 Nisan kaydı
+23d72c974d flüt ve çift kamışlılar
+cfd318131a flüt ve klarnet
+f973724f7a flüt ve saksofon
+3dbd16463a flüt ve trompet
+c89bbef1cf flüt ve korno
+c3bf5f78cd flüt ve trombon
+2555d05411 flüt ve kalın sesler
+0e70e5679d flüt ve vurmalılar
+a35823a8fc çift kamışlılar ve flüt
+31e13a9ac2 çift kamışlılar ve klarnet
+5fbcb278c0 çift kamışlılar ve saksofon
+0d299e8b45 çift kamışlılar ve trompet
+cceb84aa93 çift kamışlılar ve korno
+99a8aa402e çift kamışlılar ve trombon
+097f50452f çift kamışlılar ve kalın sesler
+8737db452c çift kamışlılar ve vurmalılar
+b89848b5ad klarnet ve flüt
+8bb5490c72 klarnet ve çift kamışlılar
+b20a7f1e3b klarnet ve trompet
+ca90024739 klarnet ve korno
+6117f3cfcc klarnet ve trombon
+82344b465b klarnet ve vurmalılar
+1bdcdc5b7d saksofon ve flüt
+e067c0cb70 saksofon ve çift kamışlılar
+3072e98019 saksofon ve klarnet
+e321d04aca saksofon ve trompet
+2fb27ba99a saksofon ve korno
+a091b0bdf5 saksofon ve trombon
+4566543a7b saksofon ve kalın sesler
+6217e38e76 saksofon ve vurmalılar
+48c82391cb trompet ve flüt
+71342a3103 trompet ve çift kamışlılar
+78a11007c2 trompet ve klarnet
+b03047cdbd trompet ve saksofon
+a870c2ca86 trompet ve korno
+f8f81eefcb trompet ve trombon
+6f92ef793c trompet ve kalın sesler
+27c766a0a1 trompet ve vurmalılar
+5df9623d13 korno ve flüt
+6384ecb5a6 korno ve çift kamışlılar
+83c24061a9 korno ve klarnet
+1e720f9e40 korno ve saksofon
+640efea6be korno ve trompet
+8ca94738f1 korno ve trombon
+1881829670 korno ve kalın sesler
+2694943c99 korno ve vurmalılar
+e1bacd5966 trombon ve flüt
+8649f90988 trombon ve çift kamışlılar
+64a61cde9c trombon ve klarnet
+2ad958e28a trombon ve saksofon
+33a4b9712e trombon ve trompet
+7a0dd44151 trombon ve korno
+99272181f5 trombon ve kalın sesler
+eef33f53f0 trombon ve vurmalılar
+ee236083f7 kalın sesler ve flüt
+9e4dbc46c2 kalın sesler ve çift kamışlılar
+90192187e9 kalın sesler ve klarnet
+0b641c47f6 kalın sesler ve saksofon
+26e856e800 kalın sesler ve trompet
+e2bfa65efb kalın sesler ve korno
+a9f66c67f6 kalın sesler ve trombon
+57fd3cabf1 kalın sesler ve vurmalılar
+019c7b68b4 vurmalılar ve flüt
+07443a53f2 vurmalılar ve çift kamışlılar
+1692bdcd66 vurmalılar ve klarnet
+1fd09c8042 vurmalılar ve saksofon
+61d652d74d vurmalılar ve trompet
+2f82327529 vurmalılar ve korno
+9c1fbf3bfa vurmalılar ve trombon
+e03096c1f9 vurmalılar ve kalın sesler

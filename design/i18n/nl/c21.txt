@@ -1,0 +1,74 @@
+3609c10060 'Opnieuw beginnen' wist de huidige opslag en begint weer in april van het eerste jaar. 'Overplaatsing' behoudt je ervaring en prestaties en laat je vanaf het volgende schooljaar op een andere school een stilgevallen band opnieuw opbouwen.
+244972559b Overplaatsing naar een andere school
+1169378e25 School Band Story · Versie 1.1 · © Yu Studio
+dffa7b27d4 Opname van april
+23d72c974d fluit en dubbelriet
+cfd318131a fluit en klarinet
+f973724f7a fluit en saxofoon
+3dbd16463a fluit en trompet
+c89bbef1cf fluit en hoorn
+c3bf5f78cd fluit en trombone
+2555d05411 fluit en lage stemmen
+0e70e5679d fluit en slagwerk
+a35823a8fc dubbelriet en fluit
+31e13a9ac2 dubbelriet en klarinet
+5fbcb278c0 dubbelriet en saxofoon
+0d299e8b45 dubbelriet en trompet
+cceb84aa93 dubbelriet en hoorn
+99a8aa402e dubbelriet en trombone
+097f50452f dubbelriet en lage stemmen
+8737db452c dubbelriet en slagwerk
+b89848b5ad klarinet en fluit
+8bb5490c72 klarinet en dubbelriet
+b20a7f1e3b klarinet en trompet
+ca90024739 klarinet en hoorn
+6117f3cfcc klarinet en trombone
+82344b465b klarinet en slagwerk
+1bdcdc5b7d saxofoon en fluit
+e067c0cb70 saxofoon en dubbelriet
+3072e98019 saxofoon en klarinet
+e321d04aca saxofoon en trompet
+2fb27ba99a saxofoon en hoorn
+a091b0bdf5 saxofoon en trombone
+4566543a7b saxofoon en lage stemmen
+6217e38e76 saxofoon en slagwerk
+48c82391cb trompet en fluit
+71342a3103 trompet en dubbelriet
+78a11007c2 trompet en klarinet
+b03047cdbd trompet en saxofoon
+a870c2ca86 trompet en hoorn
+f8f81eefcb trompet en trombone
+6f92ef793c trompet en lage stemmen
+27c766a0a1 trompet en slagwerk
+5df9623d13 hoorn en fluit
+6384ecb5a6 hoorn en dubbelriet
+83c24061a9 hoorn en klarinet
+1e720f9e40 hoorn en saxofoon
+640efea6be hoorn en trompet
+8ca94738f1 hoorn en trombone
+1881829670 hoorn en lage stemmen
+2694943c99 hoorn en slagwerk
+e1bacd5966 trombone en fluit
+8649f90988 trombone en dubbelriet
+64a61cde9c trombone en klarinet
+2ad958e28a trombone en saxofoon
+33a4b9712e trombone en trompet
+7a0dd44151 trombone en hoorn
+99272181f5 trombone en lage stemmen
+eef33f53f0 trombone en slagwerk
+ee236083f7 lage stemmen en fluit
+9e4dbc46c2 lage stemmen en dubbelriet
+90192187e9 lage stemmen en klarinet
+0b641c47f6 lage stemmen en saxofoon
+26e856e800 lage stemmen en trompet
+e2bfa65efb lage stemmen en hoorn
+a9f66c67f6 lage stemmen en trombone
+57fd3cabf1 lage stemmen en slagwerk
+019c7b68b4 slagwerk en fluit
+07443a53f2 slagwerk en dubbelriet
+1692bdcd66 slagwerk en klarinet
+1fd09c8042 slagwerk en saxofoon
+61d652d74d slagwerk en trompet
+2f82327529 slagwerk en hoorn
+9c1fbf3bfa slagwerk en trombone
+e03096c1f9 slagwerk en lage stemmen

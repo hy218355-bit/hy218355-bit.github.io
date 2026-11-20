@@ -1,0 +1,74 @@
+3609c10060 “Mulai ulang” menghapus simpanan saat ini dan mulai lagi dari April tahun pertama. “Pindah sekolah” mempertahankan pengalaman dan pencapaianmu, lalu mulai tahun ajaran berikutnya kamu membina dari nol band yang vakum di sekolah lain.
+244972559b Pindah ke sekolah lain
+1169378e25 School Band Story · Versi 1.1 · © Yu Studio
+dffa7b27d4 Rekaman April
+23d72c974d flute dan reed ganda
+cfd318131a flute dan klarinet
+f973724f7a flute dan saksofon
+3dbd16463a flute dan trompet
+c89bbef1cf flute dan horn
+c3bf5f78cd flute dan trombon
+2555d05411 flute dan suara rendah
+0e70e5679d flute dan perkusi
+a35823a8fc reed ganda dan flute
+31e13a9ac2 reed ganda dan klarinet
+5fbcb278c0 reed ganda dan saksofon
+0d299e8b45 reed ganda dan trompet
+cceb84aa93 reed ganda dan horn
+99a8aa402e reed ganda dan trombon
+097f50452f reed ganda dan suara rendah
+8737db452c reed ganda dan perkusi
+b89848b5ad klarinet dan flute
+8bb5490c72 klarinet dan reed ganda
+b20a7f1e3b klarinet dan trompet
+ca90024739 klarinet dan horn
+6117f3cfcc klarinet dan trombon
+82344b465b klarinet dan perkusi
+1bdcdc5b7d saksofon dan flute
+e067c0cb70 saksofon dan reed ganda
+3072e98019 saksofon dan klarinet
+e321d04aca saksofon dan trompet
+2fb27ba99a saksofon dan horn
+a091b0bdf5 saksofon dan trombon
+4566543a7b saksofon dan suara rendah
+6217e38e76 saksofon dan perkusi
+48c82391cb trompet dan flute
+71342a3103 trompet dan reed ganda
+78a11007c2 trompet dan klarinet
+b03047cdbd trompet dan saksofon
+a870c2ca86 trompet dan horn
+f8f81eefcb trompet dan trombon
+6f92ef793c trompet dan suara rendah
+27c766a0a1 trompet dan perkusi
+5df9623d13 horn dan flute
+6384ecb5a6 horn dan reed ganda
+83c24061a9 horn dan klarinet
+1e720f9e40 horn dan saksofon
+640efea6be horn dan trompet
+8ca94738f1 horn dan trombon
+1881829670 horn dan suara rendah
+2694943c99 horn dan perkusi
+e1bacd5966 trombon dan flute
+8649f90988 trombon dan reed ganda
+64a61cde9c trombon dan klarinet
+2ad958e28a trombon dan saksofon
+33a4b9712e trombon dan trompet
+7a0dd44151 trombon dan horn
+99272181f5 trombon dan suara rendah
+eef33f53f0 trombon dan perkusi
+ee236083f7 suara rendah dan flute
+9e4dbc46c2 suara rendah dan reed ganda
+90192187e9 suara rendah dan klarinet
+0b641c47f6 suara rendah dan saksofon
+26e856e800 suara rendah dan trompet
+e2bfa65efb suara rendah dan horn
+a9f66c67f6 suara rendah dan trombon
+57fd3cabf1 suara rendah dan perkusi
+019c7b68b4 perkusi dan flute
+07443a53f2 perkusi dan reed ganda
+1692bdcd66 perkusi dan klarinet
+1fd09c8042 perkusi dan saksofon
+61d652d74d perkusi dan trompet
+2f82327529 perkusi dan horn
+9c1fbf3bfa perkusi dan trombon
+e03096c1f9 perkusi dan suara rendah

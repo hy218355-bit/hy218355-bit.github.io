@@ -1,0 +1,74 @@
+3609c10060 “Bắt đầu lại” xóa dữ liệu lưu hiện tại và bắt đầu lại từ tháng 4 năm đầu tiên. “Chuyển trường” giữ nguyên kinh nghiệm và thành tích, từ năm học sau bạn sẽ xây dựng lại từ đầu một ban nhạc từng ngừng hoạt động ở trường khác.
+244972559b Chuyển sang trường khác
+1169378e25 School Band Story · Phiên bản 1.1 · © Yu Studio
+dffa7b27d4 Bản thu tháng 4
+23d72c974d sáo và kèn dăm kép
+cfd318131a sáo và clarinet
+f973724f7a sáo và saxophone
+3dbd16463a sáo và trumpet
+c89bbef1cf sáo và kèn horn
+c3bf5f78cd sáo và trombone
+2555d05411 sáo và bè trầm
+0e70e5679d sáo và bộ gõ
+a35823a8fc kèn dăm kép và sáo
+31e13a9ac2 kèn dăm kép và clarinet
+5fbcb278c0 kèn dăm kép và saxophone
+0d299e8b45 kèn dăm kép và trumpet
+cceb84aa93 kèn dăm kép và kèn horn
+99a8aa402e kèn dăm kép và trombone
+097f50452f kèn dăm kép và bè trầm
+8737db452c kèn dăm kép và bộ gõ
+b89848b5ad clarinet và sáo
+8bb5490c72 clarinet và kèn dăm kép
+b20a7f1e3b clarinet và trumpet
+ca90024739 clarinet và kèn horn
+6117f3cfcc clarinet và trombone
+82344b465b clarinet và bộ gõ
+1bdcdc5b7d saxophone và sáo
+e067c0cb70 saxophone và kèn dăm kép
+3072e98019 saxophone và clarinet
+e321d04aca saxophone và trumpet
+2fb27ba99a saxophone và kèn horn
+a091b0bdf5 saxophone và trombone
+4566543a7b saxophone và bè trầm
+6217e38e76 saxophone và bộ gõ
+48c82391cb trumpet và sáo
+71342a3103 trumpet và kèn dăm kép
+78a11007c2 trumpet và clarinet
+b03047cdbd trumpet và saxophone
+a870c2ca86 trumpet và kèn horn
+f8f81eefcb trumpet và trombone
+6f92ef793c trumpet và bè trầm
+27c766a0a1 trumpet và bộ gõ
+5df9623d13 kèn horn và sáo
+6384ecb5a6 kèn horn và kèn dăm kép
+83c24061a9 kèn horn và clarinet
+1e720f9e40 kèn horn và saxophone
+640efea6be kèn horn và trumpet
+8ca94738f1 kèn horn và trombone
+1881829670 kèn horn và bè trầm
+2694943c99 kèn horn và bộ gõ
+e1bacd5966 trombone và sáo
+8649f90988 trombone và kèn dăm kép
+64a61cde9c trombone và clarinet
+2ad958e28a trombone và saxophone
+33a4b9712e trombone và trumpet
+7a0dd44151 trombone và kèn horn
+99272181f5 trombone và bè trầm
+eef33f53f0 trombone và bộ gõ
+ee236083f7 bè trầm và sáo
+9e4dbc46c2 bè trầm và kèn dăm kép
+90192187e9 bè trầm và clarinet
+0b641c47f6 bè trầm và saxophone
+26e856e800 bè trầm và trumpet
+e2bfa65efb bè trầm và kèn horn
+a9f66c67f6 bè trầm và trombone
+57fd3cabf1 bè trầm và bộ gõ
+019c7b68b4 bộ gõ và sáo
+07443a53f2 bộ gõ và kèn dăm kép
+1692bdcd66 bộ gõ và clarinet
+1fd09c8042 bộ gõ và saxophone
+61d652d74d bộ gõ và trumpet
+2f82327529 bộ gõ và kèn horn
+9c1fbf3bfa bộ gõ và trombone
+e03096c1f9 bộ gõ và bè trầm

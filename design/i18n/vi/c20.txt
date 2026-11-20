@@ -117,4 +117,4 @@ ec94e2869f Chỉ chuyển trường được sau khi hết năm đầu tiên.
 ac84c81b97 Nghe bản thu tháng 4 với cùng nhịp độ, cách diễn tả, hội trường và đoạn ngắn như bây giờ. Thành viên và nhạc cụ giữ như lúc đó. Thay đổi về thể lực và số người cũng hiện ra trong âm thanh.
 be33ec266b “Âm thanh năm ngoái” là đội hình cuộc thi cuối năm ngoái chơi bài hiện tại với mức đọc bản nhạc như bây giờ.
 7643939afc Bản thu và hồ sơ thành viên không thay đổi.
-8eb647ab36 Làm lại · chuyển trường
+8eb647ab36 Bắt đầu lại · chuyển trường

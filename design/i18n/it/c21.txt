@@ -1,0 +1,74 @@
+3609c10060 «Ricomincia» cancella il salvataggio attuale e riparte da aprile del primo anno. «Trasferimento» conserva esperienza e traguardi e ti fa ricostruire da zero una banda ferma in un'altra scuola dal prossimo anno scolastico.
+244972559b Trasferisciti in un'altra scuola
+1169378e25 School Band Story · Versione 1.1 · © Yu Studio
+dffa7b27d4 Registrazione di aprile
+23d72c974d flauto e ance doppie
+cfd318131a flauto e clarinetto
+f973724f7a flauto e sassofono
+3dbd16463a flauto e tromba
+c89bbef1cf flauto e corno
+c3bf5f78cd flauto e trombone
+2555d05411 flauto e bassi
+0e70e5679d flauto e percussioni
+a35823a8fc ance doppie e flauto
+31e13a9ac2 ance doppie e clarinetto
+5fbcb278c0 ance doppie e sassofono
+0d299e8b45 ance doppie e tromba
+cceb84aa93 ance doppie e corno
+99a8aa402e ance doppie e trombone
+097f50452f ance doppie e bassi
+8737db452c ance doppie e percussioni
+b89848b5ad clarinetto e flauto
+8bb5490c72 clarinetto e ance doppie
+b20a7f1e3b clarinetto e tromba
+ca90024739 clarinetto e corno
+6117f3cfcc clarinetto e trombone
+82344b465b clarinetto e percussioni
+1bdcdc5b7d sassofono e flauto
+e067c0cb70 sassofono e ance doppie
+3072e98019 sassofono e clarinetto
+e321d04aca sassofono e tromba
+2fb27ba99a sassofono e corno
+a091b0bdf5 sassofono e trombone
+4566543a7b sassofono e bassi
+6217e38e76 sassofono e percussioni
+48c82391cb tromba e flauto
+71342a3103 tromba e ance doppie
+78a11007c2 tromba e clarinetto
+b03047cdbd tromba e sassofono
+a870c2ca86 tromba e corno
+f8f81eefcb tromba e trombone
+6f92ef793c tromba e bassi
+27c766a0a1 tromba e percussioni
+5df9623d13 corno e flauto
+6384ecb5a6 corno e ance doppie
+83c24061a9 corno e clarinetto
+1e720f9e40 corno e sassofono
+640efea6be corno e tromba
+8ca94738f1 corno e trombone
+1881829670 corno e bassi
+2694943c99 corno e percussioni
+e1bacd5966 trombone e flauto
+8649f90988 trombone e ance doppie
+64a61cde9c trombone e clarinetto
+2ad958e28a trombone e sassofono
+33a4b9712e trombone e tromba
+7a0dd44151 trombone e corno
+99272181f5 trombone e bassi
+eef33f53f0 trombone e percussioni
+ee236083f7 bassi e flauto
+9e4dbc46c2 bassi e ance doppie
+90192187e9 bassi e clarinetto
+0b641c47f6 bassi e sassofono
+26e856e800 bassi e tromba
+e2bfa65efb bassi e corno
+a9f66c67f6 bassi e trombone
+57fd3cabf1 bassi e percussioni
+019c7b68b4 percussioni e flauto
+07443a53f2 percussioni e ance doppie
+1692bdcd66 percussioni e clarinetto
+1fd09c8042 percussioni e sassofono
+61d652d74d percussioni e tromba
+2f82327529 percussioni e corno
+9c1fbf3bfa percussioni e trombone
+e03096c1f9 percussioni e bassi
