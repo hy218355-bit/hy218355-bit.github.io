@@ -1,0 +1,142 @@
+a319657e71 Voltar sem mudar
+89231782bf Formação para {0}
+f3c009df58 Sobre escolher a formação
+bedcd33fae {2}Selecionar todos
+be29c4b04e {3}Recomendada
+2af39a0b99 {4}Ouvir a seleção
+d2d6364587 {5}Ouvir todos
+4891c83763 Marque quem vai tocar
+2b7c898cc9 Nível no dia G–S
+9f253d4eb5 Confirmar formação
+76af0bab92 Todos tocam
+da71801617 {0} tocam · {1} na reserva
+121d191885 Confirmar {0} músicos
+ac43b5e5aa Escolha quem vai tocar
+ec5633b82c Procurando uma formação recomendada…
+b200511e28 Parar a prévia de {0}
+f7fc79a8a8 Ouvir com {0}
+c16d37b57f Parar ({0})
+49b566d70f {1} a audição de {0}
+17edf8e752 Audição: {0} ({1})
+868631ca7e : todos
+c82e0653c4  escolhidos
+f0c450861a Audição{0}: {1} músicos ({2})
+bb3e98c9f9 Estabilidade
+f3a1ba5f7c Instável
+78ba8833a3 Um pouco irregular
+55acdd3a59 Entrosados
+47c6395934 Quando afinação e ritmo pouco confiáveis se sobrepõem, a nota de todo o conjunto pode cair.
+081e755a9b Corpo
+5fe39121a1 Ralo
+c62e2294a3 Em camadas
+7ca1151244 Em formação
+511ce23d76 Grupos pequenos soam mais ralos. Mais músicos confiáveis acrescentam camadas e dão corpo ao som.
+2e8c96ac84 Faltando
+ba54c8140d Não há gente suficiente para {0}.
+774d16987e Todos os instrumentos com papel nesta peça estão cobertos.
+b31a7b60c6 Melhor que com todos
+2da4987cb3 Pior que com todos
+6eb078445d Igual a com todos
+d75cb96a7b Com todos: {0} pontos. Os sinais mostram a diferença em relação à banda completa.
+dfb5fe3df3 em relação a todos
+1d59ea7cbb pontos
+89797a60e8 Média estimada do júri depois de mais {0} semanas de treino com a política atual.
+8e91555201 Média estimada do júri.
+32e7d7cbf6 Peso de 40% para a obrigatória e 60% para a livre.
+11b1fe19d5 Para se classificar, os três jurados precisam dar A ({0} pontos).
+46482f4fe0 Previsão para {0}
+38f6acf1e4 {1} músicos se apresentam
+516a1aa2f1 Cerca de {4}{5}
+02f9f3e1f2 Sobre o som e a previsão. {8}
+1cad8e1676 {11}{12}O ouro costuma ficar em torno de {13} pontos. {14}A forma no dia e a regência também mudam o resultado.
+b1aac80112 Com {0} músicos…
+eb2489b7c7 Calculando
+15e03f1040 Fôlego {0}
+6b478c9add Por músico
+9c1c2fe90a Trechos ainda não aprendidos
+c68c20698e {5}º ano
+4d3fa80107 Treino da semana de {10}
+4cb8e89872 Escolher para todo o naipe de {2}
+ee5adbed5e  · definido
+28b43aa0c1 {0} cansados
+a7c16b67cd {0}: {1} músicos
+388708329e Integrantes no Automático escolhem o próprio treino pela política da banda. Defina o treino só de quem você quiser. Quanto mais gente no ensaio, mais rápido cresce o entrosamento.
+b0d4d8c171 Ensaiando: 
+cc940b0b51  (Automático: livre {0}/10 · obrigatória {1}/10)
+c7c1c2e516 Tempo de treino · livre {0} / obrigatória {1}
+fe939f1d3f Leitura: livre {3} · obrigatória {4}. O treino de peças e o ensaio são divididos entre as duas{5}
+75db2c6590 Estes músicos estão abaixo de 30 de fôlego. Sem descanso, o treino rende metade. Toque num rosto para escolher o treino dele.
+d83fd36c8f  (descanso previsto)
+065d84ac25 Ver o treino da semana de {1}{2}
+6c9b490a2f {0}{1} cansados
+6d1aff3e46 Sobre músicos cansados
+c9b5f1c4d4 Músicos cansados
+fc41633d11  (o ensaio de conjunto precisa de pelo menos dois músicos)
+cddcde2755 Política da banda
+ce617f893f Plano da semana: {11}{12}
+839cceb6d7 Treinar uma semana
+08943f10e5 Avançar até o próximo evento
+36170fa325 {0} · {1} · {2}
+e2bfd40300 ▶ A banda quando eles entraram
+88bd7bb45d ▶ Último concerto anual
+607c80b6f9 Três anos juntos
+364359cb56 Sua primeira turma está se formando
+614596cd77 Na primavera de {0}, estes {1} alunos foram os primeiros a entrar com você. Alguns nunca tinham segurado um instrumento.
+420132d023 “Fico muito feliz de ter tocado nesta banda.”
+d88ee1f8f5 “Cuidem da banda por nós, tá?”
+4b336c46f4 “Aquela última apresentação foi a minha favorita.”
+8e5b559225 “Obrigado por estes três anos.”
+1ce2a3dac1 “Da próxima vez, venho ouvir vocês da plateia.”
+04204178f4 “Queria tocar só mais um pouquinho.”
+afd5ac2cea “Obrigado por me acompanharem, pessoal.”
+15da852f87 “Nunca vou esquecer o rosto de vocês visto do pódio.”
+ee2d8d1238 Perdeu a confiança
+3ab6abb68e “Que bom que não desisti naquela época.”
+642c4da98f {0}: {1} → {2}
+7b2f0b31a5 O som no começo
+ffc6e023d1 Gravação mais antiga
+2d206502cd ▶ Última apresentação
+5283e0e2ac  ({0}{1} pontos em relação ao Automático)
+14eb1876b3 Sua regência: {0}={1} · estabilidade {2}%{3}
+7ae296a536 Tocando no palco…
+f349edbb2e O primeiro som de uma banda recém-formada. O treino começa aqui. No fim do ano, compare esta gravação de abril com a última apresentação.
+7960617c24 Despedida do terceiro ano
+247cd12667 Próxima semana
+0e37b29a09 Qualidade da apresentação
+fc776eb728 pontos (nervosismo −{4}){5}
+b98928df0b ▶ Ouvir de novo
+be6c614fbc Classificados para o {0}!
+2c59092c8d Ouro na categoria B!
+0872ee543d Prata na categoria B.
+e5537dd670 Bronze na categoria B. No ano que vem.
+50e1ce006b Ouro, mas sem classificação.
+48c7f92c5a Ouro no nacional.
+c01dec9c0c Prata. A apresentação mostrou potencial.
+290070ea0e Bronze. Vamos tentar de novo no ano que vem.
+0edbaff220  · Obrigatória {0} pontos · Livre {1} pontos
+ce0b5e96ab {1} · {2} pontos
+64feb0b69a ▶ Peça obrigatória
+c344f7c7a8 Gravação da apresentação
+d5e3cac413 Continuar treinando para a próxima fase
+0cd35c4d85 Encerrar a temporada
+17c6de3850 {3}{4}{5} · Média do júri {6} · nervosismo −{7}{8}
+b839a00fae Este código não começa com SUIBU1: nem com SUIBU0:.
+806db1100e O código parece estar incompleto.
+114a00f89d Este aparelho não consegue ler jogos salvos compactados.
+94dc19507d O código pode estar incompleto ou danificado.
+dfdaa6bf81 Isto não parece um jogo salvo de School Band Story.
+14d4d3bd17 School_Band_Story_jogo_salvo_{0}.txt
+05c0686726 Jogo salvo
+d7c33217ff Não foi possível exportar. Tente de novo.
+bff6d7988d Jogo salvo de {0} ({1}) exportado.
+60d29f7dd9 Código copiado ({0} KB). Cole numa nota para guardar.
+8344ef6820 Não foi possível copiar. Selecione o código abaixo e copie.
+78cc32b0d8 Primeiro escolha um arquivo ou cole um código.
+56eecc46e1 Não foi possível importar.
+d56f5960a0 Toque de novo para substituir o jogo salvo atual
+dcebbbd08d Jogo salvo do ano {0}, com {1} integrantes.
+647b72dd91 Ligado
+17b500293e Desligado
+3331664a44 Normal
+85fd9f6e98 Curto
+9c3d866e50 Já conquistado

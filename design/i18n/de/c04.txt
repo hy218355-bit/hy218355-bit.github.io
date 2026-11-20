@@ -1,0 +1,142 @@
+a319657e71 Ohne Änderung zurück
+89231782bf Besetzung für {0}
+f3c009df58 Über die Besetzungswahl
+bedcd33fae {2}Alle auswählen
+be29c4b04e {3}Empfohlen
+2af39a0b99 {4}Auswahl anhören
+d2d6364587 {5}Alle anhören
+4891c83763 Mitspielende abhaken
+2b7c898cc9 Tagesform G–S
+9f253d4eb5 Besetzung bestätigen
+76af0bab92 Alle spielen
+da71801617 {0} spielen · {1} Ersatz
+121d191885 {0} Spieler bestätigen
+ac43b5e5aa Wähle, wer spielt
+ec5633b82c Suche nach einer empfohlenen Besetzung…
+b200511e28 Vorhören von {0} stoppen
+f7fc79a8a8 Mit {0} anhören
+c16d37b57f Stopp ({0})
+49b566d70f Vorspiel von {0} {1}
+17edf8e752 Vorspiel: {0} ({1})
+868631ca7e : alle
+c82e0653c4  ausgewählt
+f0c450861a Vorspiel{0}: {1} Spieler ({2})
+bb3e98c9f9 Stabilität
+f3a1ba5f7c Unruhig
+78ba8833a3 Etwas wackelig
+55acdd3a59 Zusammen
+47c6395934 Wenn sich unsichere Intonation und unsicherer Rhythmus überlagern, kann die Wertung des ganzen Ensembles sinken.
+081e755a9b Fülle
+5fe39121a1 Dünn
+c62e2294a3 Vielschichtig
+7ca1151244 Im Wachsen
+511ce23d76 Kleine Gruppen klingen dünner. Mehr verlässliche Spieler bringen Schichten und Fülle.
+2e8c96ac84 Fehlt
+ba54c8140d Zu wenig Besetzung für {0}.
+774d16987e Alle Instrumente mit einer Aufgabe in diesem Stück sind besetzt.
+b31a7b60c6 Besser als mit allen
+2da4987cb3 Schwächer als mit allen
+6eb078445d Wie mit allen
+d75cb96a7b Mit allen: {0} Punkte. Die Zeichen zeigen den Unterschied zur vollen Band.
+dfb5fe3df3 im Vergleich zu allen
+1d59ea7cbb Punkte
+89797a60e8 Geschätzte Durchschnittswertung der Jury nach {0} weiteren Wochen Training mit der aktuellen Richtlinie.
+8e91555201 Geschätzte Durchschnittswertung der Jury.
+32e7d7cbf6 Gewichtung: 40 % Pflichtstück, 60 % Selbstwahlstück.
+11b1fe19d5 Zum Weiterkommen müssen alle drei Juroren A geben ({0} Punkte).
+46482f4fe0 Prognose für {0}
+38f6acf1e4 {1} Spieler treten auf
+516a1aa2f1 Etwa {4}{5}
+02f9f3e1f2 Über Klang und Prognose. {8}
+1cad8e1676 {11}{12}Gold liegt meist bei etwa {13} Punkten. {14}Tagesform und Dirigat können das Ergebnis verändern.
+b1aac80112 Mit {0} Spielern…
+eb2489b7c7 Wird berechnet
+15e03f1040 Kondition {0}
+6b478c9add Pro Spieler
+9c1c2fe90a Noch nicht gelernte Stellen
+c68c20698e {5}. Jahr
+4d3fa80107 Wochentraining für {10}
+4cb8e89872 Für das ganze Register {2} wählen
+ee5adbed5e  · zugeteilt
+28b43aa0c1 {0} müde
+a7c16b67cd {0}: {1} Spieler
+388708329e Mitglieder auf Automatisch wählen ihr Training nach der Bandrichtlinie. Teile nur zu, wo du willst. Je mehr bei der Ensembleprobe mitmachen, desto schneller wächst der Zusammenhalt.
+b0d4d8c171 Im Training: 
+cc940b0b51  (Automatisch: Wahl {0}/10 · Pflicht {1}/10)
+c7c1c2e516 Übungszeit · Wahl {0} / Pflicht {1}
+fe939f1d3f Notenlesen: Wahl {3} · Pflicht {4}. Stückübung und Ensembleprobe werden auf beide aufgeteilt{5}
+75db2c6590 Diese Spieler haben unter 30 Kondition. Ohne Pause bringt ihr Training nur die Hälfte. Tippe auf ein Gesicht, um ihre Übung zu wählen.
+d83fd36c8f  (Pause geplant)
+065d84ac25 Wochentraining von {1} ansehen{2}
+6c9b490a2f {0}{1} müde
+6d1aff3e46 Über müde Spieler
+c9b5f1c4d4 Müde Spieler
+fc41633d11  (für die Ensembleprobe braucht es mindestens zwei Spieler)
+cddcde2755 Bandrichtlinie
+ce617f893f Wochenplan: {11}{12}
+839cceb6d7 Eine Woche trainieren
+08943f10e5 Bis zum nächsten Termin
+36170fa325 {0} · {1} · {2}
+e2bfd40300 ▶ Die Band bei ihrem Eintritt
+88bd7bb45d ▶ Letztes Jahreskonzert
+607c80b6f9 Drei gemeinsame Jahre
+364359cb56 Dein erster Jahrgang macht seinen Abschluss
+614596cd77 Im Frühling {0} kamen diese {1} Schüler als Erste zu dir. Manche hatten noch nie ein Instrument in der Hand.
+420132d023 „Ich bin so froh, dass ich in dieser Band spielen durfte.“
+d88ee1f8f5 „Passt gut auf die Band auf, ja?“
+4b336c46f4 „Der letzte Auftritt war mein liebster.“
+8e5b559225 „Danke für diese drei Jahre.“
+1ce2a3dac1 „Nächstes Mal höre ich euch aus dem Publikum zu.“
+04204178f4 „Ich hätte gern noch ein bisschen weitergespielt.“
+afd5ac2cea „Danke, dass ihr mir gefolgt seid, alle.“
+15da852f87 „Eure Gesichter vom Dirigentenpult aus vergesse ich nie.“
+ee2d8d1238 Das Selbstvertrauen verloren
+3ab6abb68e „Gut, dass ich damals nicht aufgegeben habe.“
+642c4da98f {0}: {1} → {2}
+7b2f0b31a5 Klang am Anfang
+ffc6e023d1 Älteste Aufnahme
+2d206502cd ▶ Letzter Auftritt
+5283e0e2ac  ({0}{1} Punkte gegenüber Automatisch)
+14eb1876b3 Dein Dirigat: {0}={1} · Stabilität {2} %{3}
+7ae296a536 Auf der Bühne…
+f349edbb2e Der erste Klang einer ganz neuen Band. Hier beginnt das Training. Am Ende des Schuljahres kannst du diese Aufnahme aus dem April mit dem letzten Auftritt vergleichen.
+7960617c24 Abschied der Drittjährigen
+247cd12667 Nächste Woche
+0e37b29a09 Qualität des Auftritts
+fc776eb728 Punkte (Nervosität −{4}){5}
+b98928df0b ▶ Noch einmal anhören
+be6c614fbc Weiter zum {0}!
+2c59092c8d Gold in Klasse B!
+0872ee543d Silber in Klasse B.
+e5537dd670 Bronze in Klasse B. Nächstes Jahr.
+50e1ce006b Gold, aber nicht weitergekommen.
+48c7f92c5a Gold beim Bundeswettbewerb.
+c01dec9c0c Silber. Der Auftritt war vielversprechend.
+290070ea0e Bronze. Nächstes Jahr versuchen wir es wieder.
+0edbaff220  · Pflicht {0} Punkte · Wahl {1} Punkte
+ce0b5e96ab {1} · {2} Punkte
+64feb0b69a ▶ Pflichtstück
+c344f7c7a8 Aufnahme des Auftritts
+d5e3cac413 Für die nächste Runde weitertrainieren
+0cd35c4d85 Saison beenden
+17c6de3850 {3}{4}{5} · Jurydurchschnitt {6} · Nervosität −{7}{8}
+b839a00fae Dieser Code beginnt nicht mit SUIBU1: oder SUIBU0:.
+806db1100e Der Code scheint unvollständig zu sein.
+114a00f89d Dieses Gerät kann komprimierte Spielstände nicht lesen.
+94dc19507d Der Code ist möglicherweise unvollständig oder beschädigt.
+dfdaa6bf81 Das scheint kein Spielstand von School Band Story zu sein.
+14d4d3bd17 School_Band_Story_Spielstand_{0}.txt
+05c0686726 Spielstand
+d7c33217ff Export fehlgeschlagen. Bitte versuche es erneut.
+bff6d7988d Spielstand für {0} ({1}) exportiert.
+60d29f7dd9 Code kopiert ({0} KB). Füge ihn in eine Notiz ein, um ihn aufzubewahren.
+8344ef6820 Kopieren fehlgeschlagen. Markiere den Code unten und kopiere ihn selbst.
+78cc32b0d8 Wähle zuerst eine Datei oder füge einen Code ein.
+56eecc46e1 Import fehlgeschlagen.
+d56f5960a0 Noch einmal tippen, um den aktuellen Spielstand zu ersetzen
+dcebbbd08d Spielstand für Schuljahr {0} mit {1} Mitgliedern.
+647b72dd91 An
+17b500293e Aus
+3331664a44 Normal
+85fd9f6e98 Kurz
+9c3d866e50 Bereits erreicht

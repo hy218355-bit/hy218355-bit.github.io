@@ -1,0 +1,142 @@
+a319657e71 Revenir sans changer
+89231782bf Effectif pour {0}
+f3c009df58 À propos du choix de l'effectif
+bedcd33fae {2}Tout sélectionner
+be29c4b04e {3}Recommandé
+2af39a0b99 {4}Écouter la sélection
+d2d6364587 {5}Écouter tout le monde
+4891c83763 Cochez ceux qui jouent
+2b7c898cc9 Rang du jour G–S
+9f253d4eb5 Valider l'effectif
+76af0bab92 Tout le monde joue
+da71801617 {0} jouent · {1} remplaçants
+121d191885 Valider {0} musiciens
+ac43b5e5aa Choisissez qui jouera
+ec5633b82c Recherche d'un effectif recommandé…
+b200511e28 Arrêter l'écoute de {0}
+f7fc79a8a8 Écouter avec {0}
+c16d37b57f Arrêter ({0})
+49b566d70f {1} l'audition de {0}
+17edf8e752 Audition : {0} ({1})
+868631ca7e  : tout le monde
+c82e0653c4  choisis
+f0c450861a Audition{0} : {1} musiciens ({2})
+bb3e98c9f9 Stabilité
+f3a1ba5f7c Instable
+78ba8833a3 Un peu irrégulier
+55acdd3a59 Ensemble
+47c6395934 Quand des justesses et des rythmes peu sûrs se superposent, la note de tout l'ensemble peut baisser.
+081e755a9b Ampleur
+5fe39121a1 Mince
+c62e2294a3 Riche
+7ca1151244 En progrès
+511ce23d76 Un petit groupe sonne plus mince. Plus de musiciens fiables ajoutent des couches et de l'ampleur.
+2e8c96ac84 Manquant
+ba54c8140d Pas assez de musiciens pour {0}.
+774d16987e Tous les instruments ayant un rôle dans ce morceau sont couverts.
+b31a7b60c6 Mieux qu'avec tout le monde
+2da4987cb3 Moins bien qu'avec tout le monde
+6eb078445d Comme avec tout le monde
+d75cb96a7b Avec tout le monde : {0} points. Les signes montrent l'écart avec l'orchestre complet.
+dfb5fe3df3 par rapport à tous
+1d59ea7cbb points
+89797a60e8 Note moyenne estimée du jury après {0} semaines d'entraînement de plus avec la politique actuelle.
+8e91555201 Note moyenne estimée du jury.
+32e7d7cbf6 Pondération : 40 % imposé, 60 % libre.
+11b1fe19d5 Pour être qualifiés, les trois membres du jury doivent donner A ({0} points).
+46482f4fe0 Prévision pour {0}
+38f6acf1e4 {1} musiciens jouent
+516a1aa2f1 Environ {4}{5}
+02f9f3e1f2 À propos du son et de la prévision. {8}
+1cad8e1676 {11}{12}L'or se situe en général vers {13} points. {14}La forme du jour et la direction peuvent changer le résultat.
+b1aac80112 Avec {0} musiciens…
+eb2489b7c7 Calcul en cours
+15e03f1040 Endurance {0}
+6b478c9add Par musicien
+9c1c2fe90a Passages pas encore appris
+c68c20698e {5}e année
+4d3fa80107 Entraînement de la semaine de {10}
+4cb8e89872 Choisir pour tout le pupitre {2}
+ee5adbed5e  · assigné
+28b43aa0c1 {0} fatigués
+a7c16b67cd {0} : {1} musiciens
+388708329e Les membres en Auto choisissent leur entraînement selon la politique de l'orchestre. N'assignez que ceux que vous voulez. Plus il y a de monde en répétition, plus la cohésion grandit vite.
+b0d4d8c171 En travail : 
+cc940b0b51  (Auto : libre {0}/10 · imposé {1}/10)
+c7c1c2e516 Temps de travail · libre {0} / imposé {1}
+fe939f1d3f Lecture : libre {3} · imposé {4}. Le travail des morceaux et la répétition sont répartis entre les deux{5}
+75db2c6590 Ces musiciens sont sous 30 d'endurance. Sans repos, leur entraînement ne profite qu'à moitié. Touchez un visage pour choisir son exercice.
+d83fd36c8f  (repos prévu)
+065d84ac25 Voir l'entraînement de la semaine de {1}{2}
+6c9b490a2f {0}{1} fatigués
+6d1aff3e46 À propos des musiciens fatigués
+c9b5f1c4d4 Musiciens fatigués
+fc41633d11  (la répétition d'ensemble demande au moins deux musiciens)
+cddcde2755 Politique de l'orchestre
+ce617f893f Programme de la semaine : {11}{12}
+839cceb6d7 S'entraîner une semaine
+08943f10e5 Aller au prochain événement
+36170fa325 {0} · {1} · {2}
+e2bfd40300 ▶ L'orchestre à leur arrivée
+88bd7bb45d ▶ Dernier concert annuel
+607c80b6f9 Trois années ensemble
+364359cb56 Votre première promotion s'en va
+614596cd77 Au printemps {0}, ces {1} élèves ont été les premiers à vous rejoindre. Certains n'avaient jamais tenu un instrument.
+420132d023 « Je suis tellement content d'avoir joué dans cet orchestre. »
+d88ee1f8f5 « Prenez soin de l'orchestre pour nous, d'accord ? »
+4b336c46f4 « Ce dernier concert, c'était mon préféré. »
+8e5b559225 « Merci pour ces trois années. »
+1ce2a3dac1 « La prochaine fois, je viendrai vous écouter dans la salle. »
+04204178f4 « J'aurais aimé jouer encore un peu. »
+afd5ac2cea « Merci de m'avoir suivi, tout le monde. »
+15da852f87 « Je n'oublierai jamais vos visages vus du pupitre. »
+ee2d8d1238 A perdu confiance
+3ab6abb68e « Je suis content de ne pas avoir abandonné à l'époque. »
+642c4da98f {0} : {1} → {2}
+7b2f0b31a5 Son son au début
+ffc6e023d1 Plus ancien enregistrement
+2d206502cd ▶ Son dernier concert
+5283e0e2ac  ({0}{1} points par rapport à Auto)
+14eb1876b3 Votre direction : {0}={1} · stabilité {2} %{3}
+7ae296a536 Concert en cours…
+f349edbb2e Le premier son d'un orchestre tout neuf. L'entraînement commence ici. En fin d'année, comparez cet enregistrement d'avril avec le dernier concert.
+7960617c24 Départ des terminales
+247cd12667 Semaine suivante
+0e37b29a09 Qualité de l'interprétation
+fc776eb728 points (trac −{4}){5}
+b98928df0b ▶ Réécouter
+be6c614fbc Qualifiés pour {0} !
+2c59092c8d Or en division B !
+0872ee543d Argent en division B.
+e5537dd670 Bronze en division B. L'an prochain.
+50e1ce006b Or, mais sans qualification.
+48c7f92c5a Or au national.
+c01dec9c0c Argent. L'interprétation était prometteuse.
+290070ea0e Bronze. On réessaiera l'an prochain.
+0edbaff220  · Imposé {0} points · Libre {1} points
+ce0b5e96ab {1} · {2} points
+64feb0b69a ▶ Morceau imposé
+c344f7c7a8 Enregistrement du concert
+d5e3cac413 Continuer à s'entraîner pour le tour suivant
+0cd35c4d85 Terminer la saison
+17c6de3850 {3}{4}{5} · Moyenne du jury {6} · trac −{7}{8}
+b839a00fae Ce code ne commence ni par SUIBU1: ni par SUIBU0:.
+806db1100e Le code semble incomplet.
+114a00f89d Cet appareil ne peut pas lire les sauvegardes compressées.
+94dc19507d Le code est peut-être incomplet ou endommagé.
+dfdaa6bf81 Cela ne ressemble pas à une sauvegarde de School Band Story.
+14d4d3bd17 School_Band_Story_sauvegarde_{0}.txt
+05c0686726 Sauvegarde
+d7c33217ff Exportation impossible. Veuillez réessayer.
+bff6d7988d Sauvegarde de {0} ({1}) exportée.
+60d29f7dd9 Code copié ({0} Ko). Collez-le dans une note pour le garder.
+8344ef6820 Copie impossible. Sélectionnez le code ci-dessous et copiez-le.
+78cc32b0d8 Choisissez d'abord un fichier ou collez un code.
+56eecc46e1 Importation impossible.
+d56f5960a0 Touchez encore pour remplacer la sauvegarde actuelle
+dcebbbd08d Sauvegarde de l'année {0}, avec {1} membres.
+647b72dd91 Activé
+17b500293e Désactivé
+3331664a44 Normal
+85fd9f6e98 Court
+9c3d866e50 Déjà obtenu

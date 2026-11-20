@@ -1,0 +1,142 @@
+a319657e71 Volver sin cambios
+89231782bf Formación para {0}
+f3c009df58 Sobre elegir la formación
+bedcd33fae {2}Seleccionar a todos
+be29c4b04e {3}Recomendada
+2af39a0b99 {4}Escuchar la selección
+d2d6364587 {5}Escuchar a todos
+4891c83763 Marca a quienes tocarán
+2b7c898cc9 Nivel en el día G–S
+9f253d4eb5 Confirmar formación
+76af0bab92 Tocan todos
+da71801617 {0} tocan · {1} en reserva
+121d191885 Confirmar {0} músicos
+ac43b5e5aa Elige quién tocará
+ec5633b82c Buscando una formación recomendada…
+b200511e28 Detener la escucha de {0}
+f7fc79a8a8 Escuchar con {0}
+c16d37b57f Detener ({0})
+49b566d70f {1} la audición de {0}
+17edf8e752 Audición: {0} ({1})
+868631ca7e : todos
+c82e0653c4  elegidos
+f0c450861a Audición{0}: {1} músicos ({2})
+bb3e98c9f9 Estabilidad
+f3a1ba5f7c Inestable
+78ba8833a3 Algo irregular
+55acdd3a59 Compenetrados
+47c6395934 Cuando se superponen afinaciones y ritmos poco fiables, pueden bajar la nota de todo el conjunto.
+081e755a9b Cuerpo
+5fe39121a1 Delgado
+c62e2294a3 Con capas
+7ca1151244 En desarrollo
+511ce23d76 Los grupos pequeños suenan más delgados. Más músicos fiables añaden capas y mejoran el cuerpo del sonido.
+2e8c96ac84 Faltan
+ba54c8140d No hay suficiente cobertura para {0}.
+774d16987e Están cubiertos todos los instrumentos con un papel en esta obra.
+b31a7b60c6 Mejor que con todos
+2da4987cb3 Peor que con todos
+6eb078445d Igual que con todos
+d75cb96a7b Con todos: {0} puntos. Las marcas muestran la diferencia respecto a la banda completa.
+dfb5fe3df3 frente a todos
+1d59ea7cbb puntos
+89797a60e8 Puntuación media estimada del jurado tras {0} semanas más de práctica con la política actual.
+8e91555201 Puntuación media estimada del jurado.
+32e7d7cbf6 Con un peso del 40 % para la obligatoria y del 60 % para la libre.
+11b1fe19d5 Para clasificarse, los tres jurados deben dar A ({0} puntos).
+46482f4fe0 Previsión para {0}
+38f6acf1e4 {1} músicos actúan
+516a1aa2f1 Alrededor de {4}{5}
+02f9f3e1f2 Sobre el sonido y la previsión. {8}
+1cad8e1676 {11}{12}El oro suele rondar los {13} puntos. {14}La forma del día y la dirección también influyen.
+b1aac80112 Con {0} músicos…
+eb2489b7c7 Calculando
+15e03f1040 Resistencia {0}
+6b478c9add Por músico
+9c1c2fe90a Partes aún sin aprender
+c68c20698e {5}.º curso
+4d3fa80107 Práctica de esta semana de {10}
+4cb8e89872 Elegir para toda la sección de {2}
+ee5adbed5e  · asignado
+28b43aa0c1 {0} cansados
+a7c16b67cd {0}: {1} músicos
+388708329e Los miembros en Automático eligen su práctica según la política de la banda. Asigna práctica solo a quien quieras. Cuantos más participen en el ensayo, más rápido crece la cohesión.
+b0d4d8c171 Practicando: 
+cc940b0b51  (Automático: libre {0}/10 · obligatoria {1}/10)
+c7c1c2e516 Tiempo de práctica · libre {0} / obligatoria {1}
+fe939f1d3f Lectura: libre {3} · obligatoria {4}. La práctica de obra y el ensayo se reparten entre las dos{5}
+75db2c6590 Estos músicos tienen menos de 30 de resistencia. Sin descanso, su práctica rinde la mitad. Toca una cara para elegir su práctica.
+d83fd36c8f  (descanso previsto)
+065d84ac25 Ver la práctica de esta semana de {1}{2}
+6c9b490a2f {0}{1} cansados
+6d1aff3e46 Sobre los músicos cansados
+c9b5f1c4d4 Músicos cansados
+fc41633d11  (el ensayo de conjunto necesita al menos dos músicos)
+cddcde2755 Política de la banda
+ce617f893f Plan de la semana: {11}{12}
+839cceb6d7 Practicar una semana
+08943f10e5 Avanzar al próximo evento
+36170fa325 {0} · {1} · {2}
+e2bfd40300 ▶ La banda cuando ingresaron
+88bd7bb45d ▶ Último concierto anual
+607c80b6f9 Tres años juntos
+364359cb56 Tu primera promoción se gradúa
+614596cd77 En la primavera de {0}, estos {1} alumnos fueron los primeros en unirse contigo. Algunos nunca habían tocado un instrumento.
+420132d023 “Me alegro mucho de haber tocado en esta banda.”
+d88ee1f8f5 “Cuidad la banda por nosotros, ¿vale?”
+4b336c46f4 “Esa última actuación fue mi favorita.”
+8e5b559225 “Gracias por estos tres años.”
+1ce2a3dac1 “La próxima vez vendré a escucharos desde el público.”
+04204178f4 “Ojalá pudiéramos tocar un poco más.”
+afd5ac2cea “Gracias por seguirme, chicos.”
+15da852f87 “Nunca olvidaré vuestras caras desde el podio.”
+ee2d8d1238 Perdió la confianza
+3ab6abb68e “Me alegro de no haberlo dejado entonces.”
+642c4da98f {0}: {1} → {2}
+7b2f0b31a5 Su sonido al principio
+ffc6e023d1 Grabación más antigua
+2d206502cd ▶ Su última actuación
+5283e0e2ac  ({0}{1} puntos frente a Automático)
+14eb1876b3 Tu dirección: {0}={1} · estabilidad {2}%{3}
+7ae296a536 Actuando en el escenario…
+f349edbb2e El primer sonido de una banda recién formada. Aquí empieza la práctica. Al final del curso podrás comparar esta grabación de abril con la última actuación.
+7960617c24 Despedida de los de tercero
+247cd12667 Semana siguiente
+0e37b29a09 Calidad de la actuación
+fc776eb728 puntos (nervios −{4}){5}
+b98928df0b ▶ Escuchar otra vez
+be6c614fbc ¡Clasificados para {0}!
+2c59092c8d ¡Oro en la categoría B!
+0872ee543d Plata en la categoría B.
+e5537dd670 Bronce en la categoría B. El año que viene.
+50e1ce006b Oro, pero sin clasificarse.
+48c7f92c5a Oro en el nacional.
+c01dec9c0c Plata. La actuación prometía.
+290070ea0e Bronce. Lo intentaremos el año que viene.
+0edbaff220  · Obligatoria {0} puntos · Libre {1} puntos
+ce0b5e96ab {1} · {2} puntos
+64feb0b69a ▶ Obra obligatoria
+c344f7c7a8 Grabación de la actuación
+d5e3cac413 Seguir practicando para la siguiente ronda
+0cd35c4d85 Terminar la temporada
+17c6de3850 {3}{4}{5} · Media del jurado {6} · nervios −{7}{8}
+b839a00fae Este código no empieza por SUIBU1: ni SUIBU0:.
+806db1100e Parece que el código está incompleto.
+114a00f89d Este dispositivo no puede leer partidas comprimidas.
+94dc19507d El código puede estar incompleto o dañado.
+dfdaa6bf81 No parece una partida de School Band Story.
+14d4d3bd17 School_Band_Story_partida_{0}.txt
+05c0686726 Partida guardada
+d7c33217ff No se pudo exportar. Inténtalo de nuevo.
+bff6d7988d Se exportó la partida de {0} ({1}).
+60d29f7dd9 Código copiado ({0} KB). Pégalo en una nota para guardarlo.
+8344ef6820 No se pudo copiar. Selecciona el código de abajo y cópialo.
+78cc32b0d8 Primero elige un archivo o pega un código.
+56eecc46e1 No se pudo importar.
+d56f5960a0 Toca otra vez para sustituir la partida actual
+dcebbbd08d Partida del curso {0}, con {1} miembros.
+647b72dd91 Sí
+17b500293e No
+3331664a44 Normal
+85fd9f6e98 Corto
+9c3d866e50 Ya conseguido
