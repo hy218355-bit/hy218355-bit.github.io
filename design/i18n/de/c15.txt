@@ -1,0 +1,98 @@
+7135bf8a81 C
+4db4401e57 Cis
+878c2af6da D
+dcfb92de33 Es
+de2897d989 E
+6422d20930 F
+efb65adaa7 Fis
+e59061ed40 G
+dcc93cb3c2 As
+d8eff51b21 A
+f153ee41f5 B
+74cb071a52 H
+a9a84e4c18 Do
+d1a36df23e Do♯
+00859a61c0 Re
+16e3d9a31c Mi♭
+651d85849d Mi
+8984ffe405 Fa
+1d481a5c9d Fa♯
+7394858d1c So
+3e6725deb5 La♭
+d5f1ca173f La
+e32ef287e5 Ti♭
+1afad77037 Ti
+93f0d0e7e3 . In der Stimme für {0}: 
+cf415c7efb Stimmton: klingend 
+eedcdf02ac Zusammen mit dem Bezugston des Stimmgeräts spielen. Je langsamer die Schwebungen, desto näher bist du dran. Wenn die beiden Wellen unten zu einer verschmelzen, stimmt es.
+7b7144669c Nach dem Stimmen: zwei Wellen werden zu einer
+20ae9d6d6c Die beiden Wellen verschmelzen. Kaum noch Schwebungen
+d8122d9fee Grau: Stimmgerät · Gold: {0}. Schwebungen: etwa {1} pro Sekunde
+30c21dc064 ■ Stopp
+a35dbd19af ▶ Abspielen
+ee901deecb Stimmt genau!
+542c4af728 Gut.
+b045b650ab Noch verstimmt.
+f50a23f183 zu hoch
+8112c37068 zu tief
+e273b56573 stimmt
+e9d57f21b0 zu hoch
+c022ef791f zu tief
+6c7ccbba23 {0} Cent {1}
+8ad0c9c036 {0}Anfangs {1} Cent {2}. Nach dem Stimmen: {3}.
+7ceafe1bec Nächstes Mitglied
+b9a0bbca64 Beenden
+ee06b4f78a School Band Story
+ea6fe75857 Du betreust eine Schulband, die mit nur fünf Erstklässlern beginnt. Das wöchentliche Üben verändert den Klang jedes Spielers. Je besser dein Ruf, desto mehr Schüler wollen mitmachen. Derselbe Auftritt klingt im Musikraum, in der Turnhalle oder im Konzertsaal ganz anders.
+cd091afcd0 School Band
+b1ff94ddff  Story
+672ad69126 Wochen dieser Saison
+a190776ed1 Auftritt
+3fb7c21073 Bühnenplan. Die Farbe zeigt das Können; Spieler leuchten, während sie spielen. Tippe auf einen Platz für Details.
+68c795f19b Acht Stufen: G, F, E, D, C, B, A und S. Je weiter rechts, desto besser
+aeb414466f Farbe: Können
+83efb21782 Die Bühne lesen
+b77de1ec58 Das Symbol unter jedem Gesicht ist das Instrument. Die Farbe zeigt die Stufe. Wer spielt, leuchtet; rot heißt falscher Ton. Gestrichelte Umrisse sind freie Plätze. Tippe auf ein Mitglied, um seine Karte zu öffnen.
+6ccb8aa6a9 ▶ Mit dem heutigen Klang proben
+6a430f2127 Die aktuellen Spieler hören
+ea0399ab25 Aufnahmen anhören
+fe1d70c1bb Aufnahme wählen
+5e173c2141 Audio mit dem Hall des Saals exportieren
+f86f63abe5 Hör-Einstellungen
+b007e428ec Saal
+c8d55b4cf9 Ausschnitt
+c42838eb4f Anhören
+56588e7178 Musik in Bewegung
+a469243621 Anzeigen
+e5849a144b Angezeigte Register
+fdf48e4b81 Der Auftritt sichtbar: Zeit von links nach rechts, Tonhöhe senkrecht, Phrasierung unten.
+f008066d00 Sauber
+00c02f1928 Leicht daneben
+0aebcb2b57 Daneben / falscher Ton
+828a359fcd Ziel-Phrasierung
+6a4d15efeb Diese Woche
+04fd0ead79 Können der Band
+d29c874316 Analyse der aktuellen Probe
+58823c841d Über diese App
+d51f576e19 School Band Story · Version 1.0 · © Yu Studio
+6bc76e56df Datenschutzerklärung
+586ee3f2d8 Aktualisiert am 1. November 2026 · Betreiber: Yu Studio
+5a5fb2f90d Dein Spielstand bleibt auf deinem Gerät. Keine Werbung, kein Tracking, kein Konto.
+7b56dec815 Geltungsbereich und Betreiber
+a0c57d712e Yu Studio erläutert, wie Informationen in der iPhone-, iPad- und Webversion von School Band Story behandelt werden.
+a101942809 Informationen im Spiel
+acd343cba6 Mitgliedernamen (auch geänderte), Übungen, Ergebnisse, Auftrittsaufzeichnungen, Einstellungen und der Fortschritt der Einführung werden auf deinem Gerät gespeichert, damit du weiterspielen kannst. Sie werden nicht automatisch an einen Server des Entwicklers gesendet. Das Spiel erfasst weder deinen echten Namen noch deine Adresse, deinen Standort oder Werbe-IDs und enthält keine Werbe-, Analyse- oder Tracking-SDKs.
+8dc8cd862b Auftritte und Gerätefunktionen
+7f5766a5c3 Eine „Aufnahme“ ist eine vom Spiel erzeugte Aufzeichnung eines Auftritts. Sie nimmt weder Stimmen noch Umgebungsgeräusche über das Mikrofon auf. Die App fragt nicht nach Zugriff auf Kamera, Mikrofon, Kontakte oder Standort.
+67e8ea9f56 Speicherung, Backups und Löschen
+0114dc55e0 Die App speichert den Fortschritt im Webspeicher und in einer Kopie innerhalb der App. Je nach Geräteeinstellungen kann er in ein Systembackup aufgenommen werden. Eine eigene Cloud-Synchronisierung gibt es nicht. Die Webversion speichert in deinem Browser.
+5a4439b132 Um die App-Daten zu löschen, wähle in den iOS-Einstellungen „App löschen“. „App auslagern“ behält die Daten. Bei der Webversion lösche die Websitedaten im Browser. Systembackups, exportierte Dateien und weitergegebene Kopien müssen separat gelöscht werden. Beim Wiederherstellen eines Backups können die Daten zurückkehren.
+36e654b22e Wenn du exportierst oder teilst
+e4ff88e5b2 „Spielstand exportieren“ oder „Speichern“ eines Auftritts erstellt eine Datei auf deinem Gerät; du wählst selbst, wo sie gespeichert oder geteilt wird. Spielstände enthalten Mitgliedernamen und Spielverlauf. Audiodateien können Schulnamen und Schuljahr enthalten. Es gelten die Bedingungen des gewählten Dienstes. In die Zwischenablage wird nur kopiert, wenn du es auslöst.
+f1a2e2f9dc Wenn eine Verbindung genutzt wird
+76c7e0065d Spiel und diese Informationen sind in der App enthalten und funktionieren offline. Öffnest du eine externe Website oder einen E-Mail-Link, können Browser oder Mail-App eine Verbindung herstellen.
+0fd5e8e831 Die Webversion und die öffentlichen Supportseiten benötigen eine Verbindung. GitHub Pages, der Hoster, verarbeitet Verbindungsdaten wie IP-Adressen. Siehe 
+6f54262d7a GitHubs Datenschutzerklärung
+d5fffc5e27  für Einzelheiten. Wir setzen keine eigene Analyse und keine Werbe-Cookies ein.
+2c9d21fac0 Informationen zum Support
+28c43d47b2 E-Mail-Adresse, Nachrichtentext und Anhänge, die du sendest, nutzen wir zur Beantwortung und zur Fehlersuche. Für Senden, Empfangen und Speichern von E-Mails wird Gmail verwendet. Die Informationen werden so lange wie für den Support nötig aufbewahrt und danach gelöscht. Außer bei gesetzlicher Pflicht werden sie ohne Einwilligung weder für Werbung genutzt noch an Dritte weitergegeben. Anfragen zur Löschung o. Ä. nehmen wir über den Kontakt unten entgegen. Echter Name oder Spielstand müssen nicht mitgeschickt werden.

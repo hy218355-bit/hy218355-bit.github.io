@@ -1,0 +1,98 @@
+7135bf8a81 C
+4db4401e57 Cis
+878c2af6da D
+dcfb92de33 Es
+de2897d989 E
+6422d20930 F
+efb65adaa7 Fis
+e59061ed40 G
+dcc93cb3c2 As
+d8eff51b21 A
+f153ee41f5 B
+74cb071a52 H
+a9a84e4c18 Do
+d1a36df23e Do♯
+00859a61c0 Ré
+16e3d9a31c Mi♭
+651d85849d Mi
+8984ffe405 Fa
+1d481a5c9d Fa♯
+7394858d1c Sol
+3e6725deb5 La♭
+d5f1ca173f La
+e32ef287e5 Si♭
+1afad77037 Si
+93f0d0e7e3 . Sur la partie de {0} : 
+cf415c7efb Note à accorder : son réel 
+eedcdf02ac Jouez avec la note de référence de l'accordeur. Plus les battements ralentissent, plus vous êtes proche. Quand les deux ondes ci-dessous se superposent en une seule, c'est juste.
+7b7144669c Après l'accord : les deux ondes n'en font plus qu'une
+20ae9d6d6c Les deux ondes se superposent. Presque plus de battements
+d8122d9fee Gris : accordeur · Or : {0}. Battements : environ {1} par seconde
+30c21dc064 ■ Arrêter
+a35dbd19af ▶ Jouer
+ee901deecb Juste !
+542c4af728 Bien.
+b045b650ab Encore faux.
+f50a23f183 trop haut
+8112c37068 trop bas
+e273b56573 juste
+e9d57f21b0 trop haut
+c022ef791f trop bas
+6c7ccbba23 {0} cents {1}
+8ad0c9c036 {0}Au départ, {1} cents {2}. Après l'accord : {3}.
+7ceafe1bec Membre suivant
+b9a0bbca64 Terminer
+ee06b4f78a School Band Story
+ea6fe75857 Vous êtes le professeur responsable d'un orchestre scolaire qui démarre avec seulement cinq élèves de première année. Le travail de chaque semaine change le son de chaque musicien. Plus votre réputation grandit, plus d'élèves veulent rejoindre l'orchestre. Un même concert sonne très différemment en salle de musique, au gymnase ou en salle de concert.
+cd091afcd0 School Band
+b1ff94ddff  Story
+672ad69126 Semaines de la saison
+a190776ed1 Concert
+3fb7c21073 Plan de scène. La couleur indique le niveau ; les musiciens s'allument quand ils jouent. Touchez une place pour les détails.
+68c795f19b Huit rangs de compétence : G, F, E, D, C, B, A et S. Plus c'est à droite, meilleur c'est
+aeb414466f Couleur : niveau du musicien
+83efb21782 Lire la scène
+b77de1ec58 Le symbole sous chaque visage est l'instrument. La couleur indique le rang. Les musiciens s'allument quand ils jouent ; en rouge, une fausse note. Les contours en pointillé sont des places vides. Touchez un membre pour ouvrir sa fiche.
+6ccb8aa6a9 ▶ Répéter avec le son d'aujourd'hui
+6a430f2127 Écouter les musiciens actuels
+ea0399ab25 Écouter les enregistrements
+fe1d70c1bb Choisir un enregistrement
+5e173c2141 Exporter l'audio avec la réverbération de la salle
+f86f63abe5 Options d'écoute
+b007e428ec Salle
+c8d55b4cf9 Passage
+c42838eb4f Écouter
+56588e7178 La musique en mouvement
+a469243621 Afficher
+e5849a144b Pupitres affichés
+fdf48e4b81 Le concert en image : le temps de gauche à droite, la hauteur à la verticale, le phrasé en bas.
+f008066d00 Juste
+00c02f1928 Un peu décalé
+0aebcb2b57 Décalé / fausse note
+828a359fcd Phrasé visé
+6a4d15efeb Cette semaine
+04fd0ead79 Niveau de l'orchestre
+d29c874316 Diagnostic de la répétition actuelle
+58823c841d À propos de l'app
+d51f576e19 School Band Story · Version 1.0 · © Yu Studio
+6bc76e56df Politique de confidentialité
+586ee3f2d8 Mise à jour le 1er novembre 2026 · Éditeur : Yu Studio
+5a5fb2f90d Votre progression reste sur votre appareil. Ni publicité, ni pistage, ni compte.
+7b56dec815 Champ d'application et éditeur
+a0c57d712e Yu Studio explique comment les informations sont traitées dans les versions iPhone, iPad et web de School Band Story.
+a101942809 Informations du jeu
+acd343cba6 Les noms des membres (y compris modifiés), le travail, les résultats, les enregistrements de concerts, les réglages et l'avancement du guide de départ sont stockés sur votre appareil pour que vous puissiez continuer à jouer. Ils ne sont pas envoyés automatiquement à un serveur du développeur. Le jeu ne recueille ni votre vrai nom, ni votre adresse, ni votre position, ni d'identifiant publicitaire, et n'intègre aucun SDK de publicité, d'analyse ou de pistage.
+8dc8cd862b Concerts et fonctions de l'appareil
+7f5766a5c3 Un « enregistrement » est la trace d'un concert générée par le jeu. Il n'enregistre ni voix ni son ambiant via le micro. L'app ne demande pas l'accès à l'appareil photo, au micro, aux contacts ni à la position.
+67e8ea9f56 Stockage, sauvegardes et suppression
+0114dc55e0 L'app enregistre la progression dans le stockage web et une copie interne. Selon les réglages, elle peut être incluse dans la sauvegarde du système. Il n'y a pas de synchronisation cloud propre. La version web enregistre dans votre navigateur.
+5a4439b132 Pour effacer les données de l'app, choisissez « Supprimer l'app » dans les Réglages iOS. « Décharger l'app » conserve les données. Pour la version web, supprimez les données du site dans le navigateur. Les sauvegardes du système, les fichiers exportés et les copies envoyées doivent être supprimés séparément. Restaurer une sauvegarde peut faire revenir les données.
+36e654b22e Si vous exportez ou partagez
+e4ff88e5b2 « Exporter la sauvegarde » ou « Enregistrer » un concert crée un fichier sur votre appareil ; vous choisissez où l'enregistrer ou le partager. Les sauvegardes contiennent les noms des membres et l'historique de jeu. Les fichiers audio peuvent contenir le nom du lycée ou l'année scolaire. Les conditions du service choisi s'appliquent. La copie dans le presse-papiers n'a lieu qu'à votre demande.
+f1a2e2f9dc En cas de connexion
+76c7e0065d Le jeu et ces informations sont intégrés à l'app et fonctionnent hors ligne. Si vous ouvrez un site externe ou un lien e-mail, votre navigateur ou votre app de messagerie peut se connecter.
+0fd5e8e831 La version web et les pages d'assistance publiques nécessitent une connexion. GitHub Pages, l'hébergeur, traite des données de connexion comme l'adresse IP. Voir 
+6f54262d7a la déclaration de confidentialité de GitHub
+d5fffc5e27  pour en savoir plus. Nous n'ajoutons ni analyse propre ni cookies publicitaires.
+2c9d21fac0 Informations d'assistance
+28c43d47b2 L'adresse e-mail, le message et les pièces jointes que vous envoyez servent à répondre et à examiner les problèmes. Gmail est utilisé pour envoyer, recevoir et conserver les e-mails. Les informations sont conservées le temps nécessaire au suivi puis supprimées. Sauf obligation légale, elles ne servent pas à la publicité et ne sont pas transmises à des tiers sans consentement. Contactez-nous ci-dessous pour une suppression ou toute autre demande. Il n'est pas nécessaire d'envoyer votre vrai nom ni votre sauvegarde.

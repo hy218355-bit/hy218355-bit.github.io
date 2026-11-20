@@ -1,0 +1,98 @@
+7135bf8a81 C
+4db4401e57 Cis
+878c2af6da D
+dcfb92de33 Es
+de2897d989 E
+6422d20930 F
+efb65adaa7 Fis
+e59061ed40 G
+dcc93cb3c2 As
+d8eff51b21 A
+f153ee41f5 B
+74cb071a52 H
+a9a84e4c18 Do
+d1a36df23e Do♯
+00859a61c0 Re
+16e3d9a31c Mi♭
+651d85849d Mi
+8984ffe405 Fa
+1d481a5c9d Fa♯
+7394858d1c Sol
+3e6725deb5 La♭
+d5f1ca173f La
+e32ef287e5 Si♭
+1afad77037 Si
+93f0d0e7e3 . En la partitura de {0}: 
+cf415c7efb Nota para afinar: sonido real 
+eedcdf02ac Suena junto con la nota de referencia del afinador. Cuanto más lentos los batimentos, más cerca estás. Cuando las dos ondas de abajo se juntan en una, está afinado.
+7b7144669c Tras afinar: las dos ondas se vuelven una
+20ae9d6d6c Las dos ondas se juntan en una. Casi no quedan batimentos
+d8122d9fee Gris: afinador · Dorado: {0}. Batimentos: unos {1} por segundo
+30c21dc064 ■ Detener
+a35dbd19af ▶ Sonar
+ee901deecb ¡Afinado!
+542c4af728 Bien.
+b045b650ab Aún desafinado.
+f50a23f183 alto
+8112c37068 bajo
+e273b56573 afinado
+e9d57f21b0 alto
+c022ef791f bajo
+6c7ccbba23 {0} cents {1}
+8ad0c9c036 {0}Al principio, {1} cents {2}. Tras afinar: {3}.
+7ceafe1bec Siguiente miembro
+b9a0bbca64 Terminar
+ee06b4f78a School Band Story
+ea6fe75857 Eres el profesor responsable de una banda escolar que empieza con solo cinco alumnos de primero. La práctica semanal cambia el sonido de cada músico. Cuanto más crezca tu reputación, más alumnos querrán unirse. La misma interpretación suena muy distinta en el aula de música, el gimnasio o una sala de conciertos.
+cd091afcd0 School Band
+b1ff94ddff  Story
+672ad69126 Semanas de esta temporada
+a190776ed1 Actuación
+3fb7c21073 Disposición del escenario. El color indica el nivel; los músicos se iluminan al sonar. Toca un puesto para ver detalles.
+68c795f19b Las habilidades tienen ocho rangos: G, F, E, D, C, B, A y S. Cuanto más a la derecha, mejor
+aeb414466f Color: nivel del músico
+83efb21782 Cómo leer el escenario
+b77de1ec58 El símbolo bajo cada cara es el instrumento. El color indica el rango. Los músicos se iluminan al sonar; en rojo, una nota fallada. Los contornos punteados son puestos vacíos. Toca a un miembro para abrir su ficha.
+6ccb8aa6a9 ▶ Ensayar con el sonido de hoy
+6a430f2127 Escuchar a los músicos actuales
+ea0399ab25 Escuchar grabaciones
+fe1d70c1bb Elegir una grabación
+5e173c2141 Exportar audio con la reverberación de la sala
+f86f63abe5 Opciones de escucha
+b007e428ec Sala
+c8d55b4cf9 Fragmento
+c42838eb4f Escuchar
+56588e7178 La música en movimiento
+a469243621 Mostrar
+e5849a144b Secciones visibles
+fdf48e4b81 La interpretación a la vista: el tiempo avanza a la derecha, la altura va en vertical y el fraseo abajo.
+f008066d00 Afinado
+00c02f1928 Algo desviado
+0aebcb2b57 Desviado / nota falsa
+828a359fcd Fraseo objetivo
+6a4d15efeb Esta semana
+04fd0ead79 Nivel de la banda
+d29c874316 Diagnóstico del ensayo actual
+58823c841d Acerca de esta app
+d51f576e19 School Band Story · Versión 1.0 · © Yu Studio
+6bc76e56df Política de privacidad
+586ee3f2d8 Actualizada el 1 de noviembre de 2026 · Responsable: Yu Studio
+5a5fb2f90d Tu progreso se guarda en tu dispositivo. Sin anuncios, rastreo ni cuentas.
+7b56dec815 Alcance y responsable
+a0c57d712e Yu Studio explica cómo se trata la información en las versiones para iPhone, iPad y web de School Band Story.
+a101942809 Información del juego
+acd343cba6 Los nombres de los miembros (también los cambiados), la práctica, los resultados, los registros de interpretaciones, los ajustes y el avance de la guía inicial se guardan en tu dispositivo para que puedas seguir jugando. No se envían automáticamente a ningún servidor del desarrollador. El juego no obtiene tu nombre real, dirección, ubicación ni identificadores publicitarios, y no incluye SDK de publicidad, analítica ni rastreo.
+8dc8cd862b Interpretaciones y funciones del dispositivo
+7f5766a5c3 Una «grabación» es el registro de una interpretación generado por el juego. No graba voces ni sonido ambiente con el micrófono. La app no pide acceso a la cámara, el micrófono, los contactos ni la ubicación.
+67e8ea9f56 Almacenamiento, copias y eliminación
+0114dc55e0 La app guarda el progreso en el almacenamiento web y en una copia dentro de la app. Según los ajustes del dispositivo, puede incluirse en la copia de seguridad del sistema. No hay sincronización propia en la nube. La versión web guarda en tu navegador.
+5a4439b132 Para borrar los datos de la app, elige «Eliminar app» en los Ajustes de iOS. «Desinstalar app» conserva los datos. En la versión web, borra los datos del sitio en el navegador. Las copias de seguridad del sistema, los archivos exportados y las copias enviadas deben borrarse por separado. Restaurar una copia de seguridad puede recuperar los datos.
+36e654b22e Si exportas o compartes
+e4ff88e5b2 Al usar «Exportar partida» o «Guardar» una interpretación, se crea un archivo en tu dispositivo y tú eliges dónde guardarlo o compartirlo. Las partidas contienen los nombres de los miembros y el historial de juego. Los archivos de audio pueden incluir el nombre de la escuela o el curso. Se aplican las condiciones del servicio que elijas. Solo se copia al portapapeles cuando lo pides.
+f1a2e2f9dc Cuando hay conexión
+76c7e0065d El juego de la app y esta información vienen incluidos y funcionan sin conexión. Si abres un sitio externo o un enlace de correo, el navegador o la app de correo pueden conectarse.
+0fd5e8e831 La versión web y las páginas públicas de soporte necesitan conexión. GitHub Pages, el alojamiento, gestiona datos de conexión como la dirección IP. Consulta 
+6f54262d7a la declaración de privacidad de GitHub
+d5fffc5e27  para más detalles. No añadimos analítica propia ni cookies publicitarias.
+2c9d21fac0 Información de soporte
+28c43d47b2 La dirección de correo, el texto y los adjuntos que envíes se usan para responder y revisar problemas. Para enviar, recibir y guardar el correo se usa Gmail. La información se conserva el tiempo necesario para atenderte y se borra cuando ya no hace falta. Salvo obligación legal, no se usa para publicidad ni se cede a terceros sin consentimiento. Puedes pedir la eliminación u otras gestiones en el contacto de abajo. No es necesario enviar tu nombre real ni tu partida.

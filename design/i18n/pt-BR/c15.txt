@@ -1,0 +1,98 @@
+7135bf8a81 C
+4db4401e57 Cis
+878c2af6da D
+dcfb92de33 Es
+de2897d989 E
+6422d20930 F
+efb65adaa7 Fis
+e59061ed40 G
+dcc93cb3c2 As
+d8eff51b21 A
+f153ee41f5 B
+74cb071a52 H
+a9a84e4c18 Dó
+d1a36df23e Dó♯
+00859a61c0 Ré
+16e3d9a31c Mi♭
+651d85849d Mi
+8984ffe405 Fá
+1d481a5c9d Fá♯
+7394858d1c Sol
+3e6725deb5 Lá♭
+d5f1ca173f Lá
+e32ef287e5 Si♭
+1afad77037 Si
+93f0d0e7e3 . Na partitura de {0}: 
+cf415c7efb Nota para afinar: som real 
+eedcdf02ac Toque junto com a nota de referência do afinador. Quanto mais lentos os batimentos, mais perto você está. Quando as duas ondas abaixo se juntam em uma, está afinado.
+7b7144669c Depois de afinar: as duas ondas viram uma
+20ae9d6d6c As duas ondas se juntam. Quase não há batimentos
+d8122d9fee Cinza: afinador · Dourado: {0}. Batimentos: cerca de {1} por segundo
+30c21dc064 ■ Parar
+a35dbd19af ▶ Tocar
+ee901deecb Afinado!
+542c4af728 Bom.
+b045b650ab Ainda desafinado.
+f50a23f183 alto
+8112c37068 baixo
+e273b56573 afinado
+e9d57f21b0 alto
+c022ef791f baixo
+6c7ccbba23 {0} cents {1}
+8ad0c9c036 {0}No começo, {1} cents {2}. Depois de afinar: {3}.
+7ceafe1bec Próximo integrante
+b9a0bbca64 Encerrar
+ee06b4f78a School Band Story
+ea6fe75857 Você é o professor responsável por uma banda escolar que começa com só cinco alunos do 1º ano. O treino semanal muda o som de cada músico. Quanto maior a reputação, mais alunos querem entrar. A mesma apresentação soa bem diferente na sala de música, no ginásio ou numa sala de concertos.
+cd091afcd0 School Band
+b1ff94ddff  Story
+672ad69126 Semanas desta temporada
+a190776ed1 Apresentação
+3fb7c21073 Mapa do palco. A cor mostra o nível; os músicos acendem ao tocar. Toque num lugar para ver detalhes.
+68c795f19b Oito níveis: G, F, E, D, C, B, A e S. Quanto mais à direita, melhor
+aeb414466f Cor: nível do músico
+83efb21782 Como ler o palco
+b77de1ec58 O símbolo sob cada rosto é o instrumento. A cor mostra o nível. Quem está tocando acende; vermelho indica nota errada. Contornos pontilhados são lugares vazios. Toque num integrante para abrir o cartão.
+6ccb8aa6a9 ▶ Ensaiar com o som de hoje
+6a430f2127 Ouvir os músicos atuais
+ea0399ab25 Ouvir gravações
+fe1d70c1bb Escolher uma gravação
+5e173c2141 Exportar áudio com a reverberação do local
+f86f63abe5 Opções de escuta
+b007e428ec Local
+c8d55b4cf9 Trecho
+c42838eb4f Ouvir
+56588e7178 A música em movimento
+a469243621 Mostrar
+e5849a144b Naipes visíveis
+fdf48e4b81 A apresentação à vista: o tempo corre da esquerda para a direita, a altura na vertical e o fraseado embaixo.
+f008066d00 Afinado
+00c02f1928 Um pouco fora
+0aebcb2b57 Fora / nota errada
+828a359fcd Fraseado-alvo
+6a4d15efeb Esta semana
+04fd0ead79 Nível da banda
+d29c874316 Diagnóstico do ensaio atual
+58823c841d Sobre este app
+d51f576e19 School Band Story · Versão 1.0 · © Yu Studio
+6bc76e56df Política de privacidade
+586ee3f2d8 Atualizada em 1º de novembro de 2026 · Responsável: Yu Studio
+5a5fb2f90d Seu progresso fica no seu aparelho. Sem anúncios, rastreamento ou contas.
+7b56dec815 Escopo e responsável
+a0c57d712e A Yu Studio explica como as informações são tratadas nas versões para iPhone, iPad e web de School Band Story.
+a101942809 Informações do jogo
+acd343cba6 Os nomes dos integrantes (inclusive os alterados), o treino, os resultados, os registros de apresentações, as configurações e o andamento do guia inicial ficam salvos no seu aparelho para você continuar jogando. Nada é enviado automaticamente a um servidor do desenvolvedor. O jogo não coleta seu nome real, endereço, localização nem identificadores de publicidade, e não inclui SDKs de publicidade, análise ou rastreamento.
+8dc8cd862b Apresentações e recursos do aparelho
+7f5766a5c3 Uma “gravação” é o registro de uma apresentação gerado pelo jogo. Não grava vozes nem som ambiente pelo microfone. O app não pede acesso à câmera, ao microfone, aos contatos nem à localização.
+67e8ea9f56 Armazenamento, backup e exclusão
+0114dc55e0 O app salva o progresso no armazenamento web e numa cópia interna. Dependendo das configurações, isso pode entrar no backup do sistema. Não há sincronização própria na nuvem. A versão web salva no seu navegador.
+5a4439b132 Para apagar os dados do app, escolha “Apagar App” nos Ajustes do iOS. “Desinstalar App” mantém os dados. Na versão web, apague os dados do site no navegador. Backups do sistema, arquivos exportados e cópias enviadas precisam ser apagados à parte. Restaurar um backup pode trazer os dados de volta.
+36e654b22e Ao exportar ou compartilhar
+e4ff88e5b2 Ao usar “Exportar jogo salvo” ou “Salvar” uma apresentação, um arquivo é criado no aparelho e você escolhe onde salvar ou compartilhar. Os jogos salvos contêm os nomes dos integrantes e o histórico. Arquivos de áudio podem incluir o nome da escola ou o ano letivo. Valem os termos do serviço escolhido. A cópia para a área de transferência só acontece quando você pede.
+f1a2e2f9dc Quando há conexão
+76c7e0065d O jogo e estas informações vêm no app e funcionam sem internet. Se você abrir um site externo ou um link de e-mail, o navegador ou o app de e-mail pode se conectar.
+0fd5e8e831 A versão web e as páginas públicas de suporte precisam de conexão. O GitHub Pages, que hospeda o site, trata dados de conexão como o endereço IP. Veja 
+6f54262d7a a declaração de privacidade do GitHub
+d5fffc5e27  para mais detalhes. Não usamos análise própria nem cookies de publicidade.
+2c9d21fac0 Informações de suporte
+28c43d47b2 O endereço de e-mail, o texto e os anexos que você enviar são usados para responder e investigar problemas. O Gmail é usado para enviar, receber e guardar os e-mails. As informações ficam guardadas pelo tempo necessário ao atendimento e são apagadas depois. Salvo exigência legal, não são usadas para publicidade nem repassadas a terceiros sem consentimento. Pedidos de exclusão e outros podem ser feitos pelo contato abaixo. Não é preciso enviar seu nome real nem o jogo salvo.
