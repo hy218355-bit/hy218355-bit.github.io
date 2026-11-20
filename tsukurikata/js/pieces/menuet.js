@@ -132,7 +132,7 @@
     asks: '音色・表現・バランス',
     focus: {pitch: 1, tone: 1.2, expr: 1.15, rhythm: .9, balance: 1.05},
     outGain: 1.9,
-    balRef: 10.9, ceiling: .93,
+    balRef: 10.9, ceiling: .96,
     spans: [{name: 'フルートの歌', short: 'フルート', from: A, to: C}, {name: '高まりと全員', short: '全員', from: C, to: E}, {name: 'サックスとの二重奏・終わり', short: '二重奏', from: E, to: END}],
     slur: 'bar',
     scale: [[0, [3, 5, 7, 8, 10, 0, 2]]],

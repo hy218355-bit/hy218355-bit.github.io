@@ -59,7 +59,7 @@
     asks: '音色・表現・音程',
     focus: {pitch: 1.1, tone: 1.2, expr: 1.2, rhythm: .8, balance: 1},
     outGain: 4,
-    balRef: 5.7, ceiling: .95,
+    balRef: 5.7, ceiling: .98,
     spans: [{name: 'メヌエット', short: 'メヌエット', from: A, to: S}, {name: 'フルートのソロ', short: 'ソロ', from: S, to: R}, {name: 'もう一度メヌエット', short: '再現', from: R, to: END, same: 0}],
     slur: 'bar',
     scale: [[0, [5, 7, 9, 10, 0, 2, 4]], [S, [2, 4, 5, 7, 9, 10, 1]], [R, [5, 7, 9, 10, 0, 2, 4]]],
