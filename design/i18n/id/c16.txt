@@ -1,0 +1,120 @@
+396fddaec6 Yu
+92ae747cc7 Hoshi
+423297ef3d Shio
+761d601520 Shio
+0b70303973 Kaze
+a8c9c860fb Matsu
+0dc062bfee Yanagi
+093a6f6e57 Ume
+3fe9eed870 Fuji
+beaea61052 Kaede
+a6f570e8d5 Tsubaki
+7ba87f3b8b Aoi
+50b54a5b0a Suzu
+455ff40498 Kasumi
+6fd777e1bf Hagi
+a6d00f6e1a gaoka
+dda4f85fa0 dai
+ea52312558 hama
+eb184a32b2 no
+c4a3fa9696 gahara
+6291ee32cc zaka
+0f6a7e280c kawa
+262de5c3ca saki
+7ac94c1ab9 mi
+c5a8f40bc0 sato
+d92836b0d9 mori
+39268871fe sawa
+feacf71d93 Negeri
+1c0248dd4c Kota
+fd27ce102a Swasta
+4d2e8f09ab SMA
+5e23aebacd {0}{1} · Pengumuman hasil
+98b9eb5270 Rival
+9d144c6b39 Berikut sekolah yang lolos ke {0}.
+f975e10f09 Lolos
+8bb9d5694a Nomor program {0}
+0de064cbec Emas, tetapi tidak lolos.
+d811075c94 Tidak lolos.
+7c61762d26 Nomor program {1}
+0690606921 Lolos ke {0}
+380de8ced2 Nama not tidak dikenali:
+1f823351e8 Not tidak dikenali:
+8f3cb55aa0 Akor tidak dikenali:
+0230feb649 Daftar alat musik: HTTP
+4cf48e919b Rekaman alat musik tidak ditemukan.
+7135bf8a81 C
+4db4401e57 Cis
+878c2af6da D
+dcfb92de33 Es
+de2897d989 E
+6422d20930 F
+efb65adaa7 Fis
+e59061ed40 G
+dcc93cb3c2 As
+d8eff51b21 A
+f153ee41f5 B
+74cb071a52 H
+a9a84e4c18 Do
+d1a36df23e Do♯
+00859a61c0 Re
+16e3d9a31c Mi♭
+651d85849d Mi
+8984ffe405 Fa
+1d481a5c9d Fa♯
+7394858d1c Sol
+3e6725deb5 La♭
+d5f1ca173f La
+e32ef287e5 Si♭
+1afad77037 Si
+93f0d0e7e3 . Di partitur {0}: 
+cf415c7efb Nada yang disetel: nada sebenarnya 
+eedcdf02ac Mainkan bersama tuner. Makin lambat dengungannya, makin dekat. Saat dua gelombang di bawah menyatu jadi satu, nadamu sudah pas.
+7b7144669c Setelah disetel: dua gelombang jadi satu
+20ae9d6d6c Dua gelombang menyatu. Dengungan hampir tak terdengar.
+d8122d9fee Abu-abu: tuner · Emas: {0}. Dengungan: sekitar {1} kali per detik
+30c21dc064 ■ Berhenti
+a35dbd19af ▶ Bunyikan
+ee901deecb Pas!
+542c4af728 Bagus.
+b045b650ab Masih meleset.
+f50a23f183 terlalu tinggi
+8112c37068 terlalu rendah
+e273b56573 pas
+e9d57f21b0 terlalu tinggi
+c022ef791f terlalu rendah
+6c7ccbba23 {1} {0} sen
+8ad0c9c036 {0}Awalnya {2} {1} sen. Setelah disetel: {3}.
+7ceafe1bec Anggota berikutnya
+b9a0bbca64 Selesai
+ee06b4f78a School Band Story
+ea6fe75857 Kamu adalah pembina band sekolah yang baru punya lima siswa kelas satu. Latihan mingguan mengubah suara setiap pemain. Makin naik reputasimu, makin banyak siswa yang ingin bergabung. Penampilan yang sama terdengar sangat berbeda di ruang musik, aula olahraga, atau gedung konser.
+cd091afcd0 School Band
+b1ff94ddff  Story
+672ad69126 Minggu musim ini
+a190776ed1 Penampilan
+3fb7c21073 Kursi di panggung. Warna menunjukkan kemampuan; pemain menyala saat berbunyi. Ketuk kursi untuk detail.
+68c795f19b Kemampuan punya delapan tingkat: G, F, E, D, C, B, A, dan S. Makin ke kanan makin bagus.
+aeb414466f Warna: kemampuan pemain
+83efb21782 Cara membaca panggung
+b77de1ec58 Simbol di bawah wajah adalah alat musiknya. Warna menunjukkan tingkat. Pemain menyala saat berbunyi; merah berarti salah. Garis putus-putus adalah kursi kosong. Ketuk anggota untuk membuka kartunya.
+6ccb8aa6a9 ▶ Latihan dengan suara sekarang
+6a430f2127 Dengarkan pemain sekarang
+ea0399ab25 Dengarkan rekaman
+fe1d70c1bb Pilih rekaman
+5e173c2141 Ekspor audio dengan gema gedung
+f86f63abe5 Pengaturan dengar
+b007e428ec Gedung
+c8d55b4cf9 Bagian
+c42838eb4f Dengarkan
+56588e7178 Musik yang bergerak
+a469243621 Tampilkan
+e5849a144b Seksi yang ditampilkan
+fdf48e4b81 Gambaran penampilan: waktu dari kiri ke kanan, tinggi nada ke atas, frasa di bawah.
+f008066d00 Pas
+00c02f1928 Sedikit meleset
+0aebcb2b57 Meleset / salah not
+828a359fcd Frasa yang dituju
+6a4d15efeb Minggu ini
+04fd0ead79 Kemampuan band
+d29c874316 Ulasan latihan saat ini

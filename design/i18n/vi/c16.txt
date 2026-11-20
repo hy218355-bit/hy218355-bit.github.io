@@ -1,0 +1,120 @@
+396fddaec6 Yu
+92ae747cc7 Hoshi
+423297ef3d Shio
+761d601520 Shio
+0b70303973 Kaze
+a8c9c860fb Matsu
+0dc062bfee Yanagi
+093a6f6e57 Ume
+3fe9eed870 Fuji
+beaea61052 Kaede
+a6f570e8d5 Tsubaki
+7ba87f3b8b Aoi
+50b54a5b0a Suzu
+455ff40498 Kasumi
+6fd777e1bf Hagi
+a6d00f6e1a gaoka
+dda4f85fa0 dai
+ea52312558 hama
+eb184a32b2 no
+c4a3fa9696 gahara
+6291ee32cc zaka
+0f6a7e280c kawa
+262de5c3ca saki
+7ac94c1ab9 mi
+c5a8f40bc0 sato
+d92836b0d9 mori
+39268871fe sawa
+feacf71d93 Tỉnh lập
+1c0248dd4c Thành phố
+fd27ce102a Tư thục
+4d2e8f09ab Trường
+5e23aebacd {0}{1} · Công bố kết quả
+98b9eb5270 Đối thủ
+9d144c6b39 Tiếp theo, xin công bố các trường đi tiếp vào {0}.
+f975e10f09 Đi tiếp
+8bb9d5694a Tiết mục số {0}
+0de064cbec Giải vàng, nhưng không được đi tiếp.
+d811075c94 Không được đi tiếp.
+7c61762d26 Tiết mục số {1}
+0690606921 Đi tiếp vào {0}
+380de8ced2 Không đọc được tên nốt:
+1f823351e8 Không đọc được nốt:
+8f3cb55aa0 Không đọc được hợp âm:
+0230feb649 Danh mục nhạc cụ: HTTP
+4cf48e919b Không tìm thấy bản thu nhạc cụ.
+7135bf8a81 C
+4db4401e57 Cis
+878c2af6da D
+dcfb92de33 Es
+de2897d989 E
+6422d20930 F
+efb65adaa7 Fis
+e59061ed40 G
+dcc93cb3c2 As
+d8eff51b21 A
+f153ee41f5 B
+74cb071a52 H
+a9a84e4c18 Đô
+d1a36df23e Đô♯
+00859a61c0 Rê
+16e3d9a31c Mi♭
+651d85849d Mi
+8984ffe405 Fa
+1d481a5c9d Fa♯
+7394858d1c Son
+3e6725deb5 La♭
+d5f1ca173f La
+e32ef287e5 Si♭
+1afad77037 Si
+93f0d0e7e3 . Trên bản nhạc {0}: 
+cf415c7efb Nốt cần chỉnh: âm thực 
+eedcdf02ac Thổi cùng máy lên dây. Tiếng phách càng chậm là càng gần. Khi hai sóng bên dưới chồng lên thành một là đúng.
+7b7144669c Sau khi chỉnh: hai sóng thành một
+20ae9d6d6c Hai sóng chồng lên nhau. Hầu như không còn tiếng phách.
+d8122d9fee Xám: máy lên dây · Vàng: {0}. Tiếng phách: khoảng {1} lần mỗi giây
+30c21dc064 ■ Dừng
+a35dbd19af ▶ Phát
+ee901deecb Chuẩn!
+542c4af728 Tốt.
+b045b650ab Vẫn còn lệch.
+f50a23f183 cao
+8112c37068 thấp
+e273b56573 không lệch
+e9d57f21b0 cao
+c022ef791f thấp
+6c7ccbba23 {1} {0} cent
+8ad0c9c036 {0}Lúc đầu {2} {1} cent. Sau khi chỉnh: {3}.
+7ceafe1bec Thành viên tiếp theo
+b9a0bbca64 Kết thúc
+ee06b4f78a School Band Story
+ea6fe75857 Bạn là giáo viên phụ trách ban nhạc kèn của trường, khởi đầu chỉ với năm học sinh năm nhất. Luyện tập mỗi tuần làm tiếng đàn của từng người thay đổi. Danh tiếng càng lên, càng nhiều học sinh muốn tham gia. Cùng một màn biểu diễn nhưng nghe rất khác ở phòng nhạc, nhà thể chất hay hội trường.
+cd091afcd0 School Band
+b1ff94ddff  Story
+672ad69126 Các tuần trong mùa
+a190776ed1 Buổi diễn
+3fb7c21073 Chỗ ngồi trên sân khấu. Màu là thực lực; thành viên sáng lên theo âm thanh. Chạm vào chỗ ngồi để xem chi tiết.
+68c795f19b Năng lực có tám bậc: G, F, E, D, C, B, A, S. Càng về phải càng giỏi.
+aeb414466f Màu: năng lực thành viên
+83efb21782 Cách xem sân khấu
+b77de1ec58 Hình dưới gương mặt là nhạc cụ. Màu là bậc năng lực. Thành viên đang phát ra tiếng sẽ sáng lên (sáng đỏ là chơi sai). Viền chấm là chỗ trống. Chạm vào thành viên để mở thẻ.
+6ccb8aa6a9 ▶ Hợp tấu với âm thanh hiện tại
+6a430f2127 Nghe các thành viên hiện tại
+ea0399ab25 Nghe bản thu
+fe1d70c1bb Chọn bản thu
+5e173c2141 Xuất âm thanh kèm tiếng vang của hội trường
+f86f63abe5 Cách nghe
+b007e428ec Hội trường
+c8d55b4cf9 Đoạn
+c42838eb4f Nghe bè
+56588e7178 Chuyển động của âm thanh
+a469243621 Hiển thị
+e5849a144b Bè hiển thị
+fdf48e4b81 Biểu diễn trực quan: ngang là thời gian, dọc là cao độ, hàng dưới là sắc thái.
+f008066d00 Khớp
+00c02f1928 Lệch một chút
+0aebcb2b57 Lệch / sai nốt
+828a359fcd Sắc thái hướng tới
+6a4d15efeb Tuần này
+04fd0ead79 Năng lực ban nhạc
+d29c874316 Đánh giá buổi hợp tấu hiện tại

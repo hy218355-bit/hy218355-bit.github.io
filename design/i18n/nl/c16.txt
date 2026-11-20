@@ -1,0 +1,120 @@
+396fddaec6 Yu
+92ae747cc7 Hoshi
+423297ef3d Shio
+761d601520 Shio
+0b70303973 Kaze
+a8c9c860fb Matsu
+0dc062bfee Yanagi
+093a6f6e57 Ume
+3fe9eed870 Fuji
+beaea61052 Kaede
+a6f570e8d5 Tsubaki
+7ba87f3b8b Aoi
+50b54a5b0a Suzu
+455ff40498 Kasumi
+6fd777e1bf Hagi
+a6d00f6e1a gaoka
+dda4f85fa0 dai
+ea52312558 hama
+eb184a32b2 no
+c4a3fa9696 gahara
+6291ee32cc zaka
+0f6a7e280c kawa
+262de5c3ca saki
+7ac94c1ab9 mi
+c5a8f40bc0 sato
+d92836b0d9 mori
+39268871fe sawa
+feacf71d93 Provinciale
+1c0248dd4c Gemeentelijke
+fd27ce102a Particuliere
+4d2e8f09ab school
+5e23aebacd {0}{1} · Bekendmaking van de uitslag
+98b9eb5270 Rivaal
+9d144c6b39 We maken nu de scholen bekend die doorgaan naar {0}.
+f975e10f09 Door
+8bb9d5694a Programmanummer {0}
+0de064cbec Goud, maar niet door.
+d811075c94 Niet door.
+7c61762d26 Programmanummer {1}
+0690606921 Door naar {0}
+380de8ced2 Onbekende nootnaam:
+1f823351e8 Onbekende noot:
+8f3cb55aa0 Onbekend akkoord:
+0230feb649 Instrumentenlijst: HTTP
+4cf48e919b Instrumentopname niet gevonden.
+7135bf8a81 C
+4db4401e57 Cis
+878c2af6da D
+dcfb92de33 Es
+de2897d989 E
+6422d20930 F
+efb65adaa7 Fis
+e59061ed40 G
+dcc93cb3c2 As
+d8eff51b21 A
+f153ee41f5 Bes
+74cb071a52 B
+a9a84e4c18 Do
+d1a36df23e Do♯
+00859a61c0 Re
+16e3d9a31c Mi♭
+651d85849d Mi
+8984ffe405 Fa
+1d481a5c9d Fa♯
+7394858d1c Sol
+3e6725deb5 La♭
+d5f1ca173f La
+e32ef287e5 Si♭
+1afad77037 Si
+93f0d0e7e3 . In de partij van {0}: 
+cf415c7efb Stemtoon: klinkend 
+eedcdf02ac Speel samen met het stemapparaat. Hoe trager de zweving, hoe dichterbij. Als de twee golven hieronder samenvallen tot één, ben je zuiver.
+7b7144669c Na het stemmen: twee golven worden één
+20ae9d6d6c De twee golven vallen samen. Er is bijna geen zweving meer.
+d8122d9fee Grijs: stemapparaat · Goud: {0}. Zweving: ongeveer {1} per seconde
+30c21dc064 ■ Stop
+a35dbd19af ▶ Afspelen
+ee901deecb Zuiver!
+542c4af728 Goed.
+b045b650ab Nog niet zuiver.
+f50a23f183 te hoog
+8112c37068 te laag
+e273b56573 zuiver
+e9d57f21b0 te hoog
+c022ef791f te laag
+6c7ccbba23 {0} cent {1}
+8ad0c9c036 {0}Eerst {1} cent {2}. Na het stemmen: {3}.
+7ceafe1bec Volgend lid
+b9a0bbca64 Klaar
+ee06b4f78a School Band Story
+ea6fe75857 Je bent begeleider van een schoolband en begint met maar vijf eerstejaars. Wekelijks oefenen verandert ieders klank. Groeit je reputatie, dan willen meer leerlingen meedoen. Hetzelfde optreden klinkt heel anders in een muzieklokaal, een gymzaal of een concertzaal.
+cd091afcd0 School Band
+b1ff94ddff  Story
+672ad69126 Weken dit seizoen
+a190776ed1 Optreden
+3fb7c21073 Plaatsen op het podium. De kleur toont het niveau; spelers lichten op bij hun klank. Tik op een plaats voor details.
+68c795f19b Vaardigheden hebben acht niveaus: G, F, E, D, C, B, A en S. Hoger is beter.
+aeb414466f Kleur: niveau van de speler
+83efb21782 Over het podium
+b77de1ec58 Het symbool onder elk gezicht is het instrument. De kleur toont het niveau. Spelers lichten op als ze klinken; rood betekent een fout. Stippellijnen zijn lege plaatsen. Tik op een lid om de kaart te openen.
+6ccb8aa6a9 ▶ Repeteren met de klank van nu
+6a430f2127 Luister naar de spelers van nu
+ea0399ab25 Luister naar opnamen
+fe1d70c1bb Kies een opname
+5e173c2141 Exporteer audio met de galm van de zaal
+f86f63abe5 Luisterinstellingen
+b007e428ec Zaal
+c8d55b4cf9 Passage
+c42838eb4f Luisteren naar
+56588e7178 De muziek in beweging
+a469243621 Tonen
+e5849a144b Secties om te tonen
+fdf48e4b81 Een beeld van de uitvoering: de tijd loopt van links naar rechts, de toonhoogte verticaal, met de frasering eronder.
+f008066d00 Zuiver
+00c02f1928 Iets ernaast
+0aebcb2b57 Ernaast / foute noot
+828a359fcd Gewenste frasering
+6a4d15efeb Deze week
+04fd0ead79 Bandniveau
+d29c874316 Beoordeling van de huidige repetitie
