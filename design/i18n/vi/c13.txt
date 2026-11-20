@@ -1,0 +1,120 @@
+fe24210489 Cuốn sổ của {0} kín đặc cách chơi từng nhạc cụ và ghi chú chỗ nào phải đổi nhạc cụ.
+6918c1d76c Trước hết hãy cảm nhận nhịp độ bằng cơ thể
+fb66ce5ee8 {0} tập gõ lên bàn theo máy đếm nhịp.
+df4785388c {0} ({1}) đến cùng {2} ({3}). “Bọn em muốn thử song tấu ạ.”
+4b5390de88 Hay đấy. Hãy lắng nghe nhau thật kỹ
+51c87ce6fe Song tấu cùng {0}.
+d0aebadb70 Tiếng song tấu của hai bạn thường vang lên trong phòng nhạc giờ nghỉ trưa.
+50ebe8abd3 Thử biểu diễn trước mọi người ở lễ hội trường nhé
+e166ff8fc2 Hai bạn bắt đầu tập cho lễ hội trường.
+79c240e074 {0} ({1}) đến xin lời khuyên. “Thầy dạy em hồi cấp hai rủ em học riêng…”
+c679b4b1c2 Cơ hội tốt đấy. Em cứ mạnh dạn theo học
+583fb059ac {0} bắt đầu học mỗi tháng một buổi và chia sẻ điều đã học với cả bè.
+d9bc001849 Trước hết hãy coi trọng buổi tập của ban nhạc
+9207e70b0a “Ở đây cũng có nhiều điều để học,” {0} mỉm cười.
+b33e0b4c85 {0} ({1}) hớn hở chạy đến. “Buổi diễn vừa rồi em thổi ra tiếng hay nhất từ trước đến giờ!”
+ef27c1f0fb Tuyệt lắm. Hãy nhớ lấy cảm giác đó
+dc1b5a271d {0} ghi lại cảm giác của ngày hôm đó vào sổ.
+8d62834510 Lần sau hãy nhắm cao hơn một chút
+38e01be2c4 “Lần sau em sẽ khắc phục cả những chỗ còn vấp,” {0} nói.
+0cdc8a6643 {0} ({1}) ngập ngừng nói. “Bạn cùng lớp rủ em vào câu lạc bộ khác…”
+b3e37f6093 Em có muốn chơi ở đây thêm một thời gian nữa không?
+5cd3e71568 Được rủ sang câu lạc bộ khác nhưng quyết định ở lại ban nhạc.
+a960d58263 {0} nghĩ một lúc. “Em vẫn muốn chơi ở đây ạ.”
+4ee4cbe76f Em cứ đi xem cả hai rồi hãy quyết định
+72997c2b5e {0} đi xem câu lạc bộ kia, rồi tuần sau quay lại. “Em thật sự thích chơi nhạc cụ.”
+d37b553ae6 {0} ({1}) nói: “Lần đầu gia đình em đến nghe em diễn. Em hơi hồi hộp.”
+7975131363 Cho gia đình nghe tiếng đàn hay nhất của em
+3eb5894263 {0} tập âm dài mỗi ngày kỹ lưỡng hơn thường lệ.
+dae6596c37 Cứ như mọi khi thôi. Hãy tận hưởng
+d5a028608c “Em sẽ tận hưởng,” {0} cười.
+3f7b784c6a {0} ({1}) nói: “Có lúc máy lên dây báo đúng rồi mà hợp âm vẫn không vang đẹp.”
+2cc8cfe939 Trong hợp âm, hãy chỉnh nhẹ bằng tai
+82730cad9c Biết rằng chỉnh cao độ một chút bằng tai sẽ làm hợp âm vang lên.
+f2d70b11cf {0} và cả bè giữ một hợp âm, chỉnh dần từng chút. Khoảnh khắc hợp âm “vang lên”, mọi người nhìn nhau.
+9616217ebd Hãy lắng nghe kỹ cả các bè khác
+160e5a9a4b Trong buổi hợp tấu, {0} bắt đầu chú ý lắng nghe các bè khác.
+0bae63ecea Tâm sự: {0}
+432a649862 Buổi hòa nhạc giao hưởng
+8ec8115e2b Bạn trúng ba vé xem dàn nhạc chuyên nghiệp trong đợt bốc thăm ở khu phố mua sắm. Có thể dẫn tối đa ba thành viên.
+9c902f6c2e Người chơi flute, oboe, bassoon, clarinet và kèn horn có thể nghe kỹ nhạc cụ của mình
+783265aa66 Được đi xem dàn nhạc giao hưởng và nghe nhạc cụ của mình hát giữa tiếng đàn dây.
+67dfe03f25 {0} kể về buổi hòa nhạc suốt đường về. Từ buổi hợp tấu hôm sau, cách hát câu nhạc đã khác đi một chút.
+3a8574a57f Buổi hòa nhạc ngũ tấu kèn đồng
+59ed9c6a12 Có hai vé mời xem ngũ tấu kèn đồng chuyên nghiệp. Có thể dẫn tối đa hai thành viên.
+d580f0ca46 Người chơi trumpet, kèn horn, trombone và âm trầm có thể nghe âm sắc mẫu ở thật gần
+ff9970675d Nghe ngũ tấu kèn đồng chuyên nghiệp và muốn thổi ra tiếng như vậy.
+39a2d0bf70 Từ hôm sau, {0} dành nhiều thời gian hơn cho âm dài.
+43f109e29f Buổi học ngắn với nghệ sĩ
+280988e363 Cửa hàng nhạc cụ có buổi học ngắn với nghệ sĩ chuyên nghiệp. Chỉ một thành viên được đăng ký.
+6e177f5edf Ai còn nhiều chỗ để tiến bộ sẽ được nhiều nhất
+61b12a1d27 Được nghệ sĩ chuyên nghiệp dạy và hướng dẫn kỹ những chỗ còn yếu.
+40296f010a {0} ghi kín bản nhạc những điều được dạy.
+73237ef9dd Ngày bảo dưỡng nhạc cụ
+0c58609ebf Cửa hàng nhạc cụ tổ chức ngày bảo dưỡng. Tối đa ba thành viên được kiểm tra nhạc cụ.
+0178d45482 Ai còn khó thổi ra tiếng có thể thấy nhạc cụ dễ chơi hơn hẳn
+ed141996bf Được chỉnh lại nhạc cụ, hơi thở giờ đi vào thật nhẹ.
+17323c63b5 “Không ngờ nó dễ thổi đến vậy,” {0} ngạc nhiên.
+ad4f685a17 Buổi trải nghiệm nhạc cụ ở trường tiểu học
+9b5f0a6308 Một trường tiểu học gần đó nhờ giúp buổi trải nghiệm nhạc cụ. Hai thành viên có thể đi.
+f00715c687 Học sinh năm hai, năm ba có thể nhìn lại cách chơi của mình qua việc dạy
+dd20e36193 Dạy các em nhỏ chơi nhạc cụ ở buổi trải nghiệm tại trường tiểu học.
+18547aeac8 Em nhỏ được {0} dạy nhảy cẫng lên khi thổi ra tiếng đầu tiên. Trên đường về, {0} nói: “Dạy khó nhưng vui.”
+d78d7ba235 Nhạc jazz trực tiếp
+2344ac3653 Một quán nhạc gần ga có đêm jazz cho mọi lứa tuổi. Có thể dẫn tối đa ba thành viên.
+f85dd5003c Người chơi saxophone, trumpet, trombone, âm trầm và bộ gõ có thể cảm nhận groove thật bằng cả cơ thể
+99f1f4a0d7 Nghe jazz trực tiếp và cảm nhận nhịp điệu khắp cơ thể.
+e2fa6443e7 {0} gõ nhịp bằng tay suốt đường về.
+e1badfc4df Tập chung với đội hợp xướng
+a7d73eb639 Đội hợp xướng rủ cùng tập hát. Tối đa bốn người có thể đi.
+5e2251285a Ai còn yếu cao độ có thể cảm nhận nốt nhạc bằng chính giọng mình
+e8c0991362 Hát cùng đội hợp xướng và tìm ra cao độ bằng chính giọng mình.
+2ab85b8244 {0} đã bắt đầu nghe ra nốt của mình trong hợp âm.
+48a49254a0 Phỏng vấn trên đài phát thanh
+0531c86da6 Đài phát thanh địa phương muốn phỏng vấn hai thành viên cho chương trình giới thiệu ban nhạc.
+4d89668ade Trải nghiệm tốt cho ai ngại đứng trước người khác
+3d8e9f5aa4 Giới thiệu ban nhạc trên đài. Hồi hộp nhưng đã nói được rõ ràng.
+480df1235f Ngày phát sóng, cả ban nhạc quây quanh chiếc radio trong phòng nhạc. Khi giọng {0} vang lên, mọi người vỗ tay.
+433307039c Ngày hội tham quan trường đại học âm nhạc
+2957d4fae2 Một trường đại học âm nhạc mở cửa cho tham quan. Có thể dẫn hai thành viên.
+20d8b0f364 Một ngày đặc biệt quan trọng với học sinh năm ba đang nghĩ về tương lai
+5b0e183d11 Tham quan trường đại học âm nhạc và thấy những người tập nhiều giờ mỗi ngày.
+e29ff72e02 Vừa về đến nơi, {0} đã vào ngay phòng nhạc. “Họ tập nhiều tiếng mỗi ngày đấy ạ.”
+3a81c5695a Buổi hòa nhạc của anh chị đã tốt nghiệp
+68ab31a75f Một anh chị đã tốt nghiệp mời ban nhạc đến buổi hòa nhạc của ban nhạc đại học. Tối đa ba thành viên có thể đi.
+656a53207c Tiếng đàn của anh chị khóa trên là tấm gương tốt cho học sinh năm nhất
+9ddbf07a36 Nghe anh chị đã tốt nghiệp biểu diễn ở trường đại học.
+6739aa5927 {0} vui lắm khi được anh chị khóa trên khen: “Em cố gắng lắm đấy.”
+57c9bc5403 Lớp học bộ gõ
+5b5ebaab35 Nhà văn hóa thành phố mở lớp học bộ gõ. Tối đa hai thành viên tham gia.
+10227452cd Không chỉ người chơi bộ gõ mà cả người chơi nhạc cụ khác cũng cảm nhận nhịp khác đi
+ce6f209d83 Đi học lớp bộ gõ, tập cảm nhận dòng chảy giữa các phách chứ không chỉ từng điểm.
+bcbdce14a2 {0} vỗ tay theo máy đếm nhịp, cố cảm nhận chuyển động bên trong mỗi phách.
+8a4233fa46 Tham quan hội trường cuộc thi
+a6d0fdcc3b Hội trường tổ chức cuộc thi có tour tham quan hậu trường. Tối đa ba thành viên tham gia.
+724e606cda Ai dễ hồi hộp khi diễn sẽ bình tĩnh hơn nếu xem sân khấu trước
+a15dcdb87a Tham quan hội trường cuộc thi, đứng trên sân khấu và nhìn khắp hàng ghế khán giả.
+f580d3d026 “Đến lúc diễn, mình sẽ đứng trên sân khấu đó,” {0} nói, nét mặt có chút thay đổi.
+6d7422d081 Lớp học mở ở trường đại học âm nhạc
+f4c6b6f151 Trường đại học âm nhạc gần đó có lớp học mở cho học sinh cấp ba. Tối đa hai thành viên tham gia.
+bb344ebcef Ai đã giỏi sẽ được dạy đến từng chi tiết nhỏ
+71c6a6419e Tham gia lớp học mở ở trường đại học âm nhạc và học cách tạo hình câu nhạc.
+9dcd68965b {0} thử ngay điều đã học trong buổi hợp tấu tiếp theo.
+550be75ace Buổi hòa nhạc thường niên của trường khác
+c1ee1bcb3f Một trường cấp ba gần đó mời ban nhạc đến buổi hòa nhạc thường niên. Có thể dẫn tối đa bốn thành viên.
+644daf96d9 Nghe trường khác là động lực tốt cho học sinh năm nhất
+fa697de5ab Đi nghe buổi hòa nhạc thường niên của trường khác.
+805d05a11d “Âm trầm của trường đó tuyệt lắm,” {0} nói, mắt sáng rỡ.
+51ad6fbf41 Tập bè chung với trường khác
+7527005f85 Một trường cấp ba gần đó rủ tập bè chung. Tối đa ba người có thể đi.
+2dfff1907f Bè ít người có thể tập kỹ cùng nhiều bạn chơi cùng nhạc cụ
+fef3b46798 Đi tập bè chung với trường khác và có thêm nhiều bạn cùng nhạc cụ.
+bcc08cb8f9 {0} về sau khi trao đổi liên lạc với học sinh trường bạn.
+72a99e998f Thử nhạc cụ ở hội chợ nhạc cụ
+c1e1974e4f Hội chợ nhạc cụ gần ga cho học sinh cấp ba thử nhạc cụ. Hai thành viên có thể đi.
+bd00b261b0 Ai đã chơi từ cấp hai sẽ nhận ra rõ sự khác nhau giữa các nhạc cụ
+d5409aa19e Thử nhiều loại nhạc cụ ở hội chợ.
+a3bbf61592 “Mỗi cây nhạc cụ tiếng khác nhau thật đấy,” {0} nói.
+2bdb97d3d6 Biểu diễn ở viện dưỡng lão
+d00c2ee33c Viện dưỡng lão gần đó mời đến biểu diễn. Năm thành viên có thể đi.
+18c637f76a Khán giả ấm áp là trải nghiệm tốt cho ai dễ hồi hộp

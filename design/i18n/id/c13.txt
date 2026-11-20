@@ -1,0 +1,120 @@
+fe24210489 Buku catatan {0} penuh dengan teknik setiap alat dan catatan tentang kapan harus berganti alat.
+6918c1d76c Mulailah dengan merasakan tempo di tubuhmu
+fb66ce5ee8 {0} berlatih mengetuk meja mengikuti metronom.
+df4785388c {0} ({1}) datang bersama {2} ({3}). “Kami ingin mencoba duet.”
+4b5390de88 Bagus. Saling dengarkan baik-baik
+51c87ce6fe Bermain duet dengan {0}.
+d0aebadb70 Duet mereka sering terdengar di ruang musik saat istirahat siang.
+50ebe8abd3 Coba mainkan di depan semua orang di festival sekolah
+e166ff8fc2 Keduanya mulai berlatih untuk festival sekolah.
+79c240e074 {0} ({1}) datang meminta saran. “Guru SMP-ku menawariku les privat…”
+c679b4b1c2 Kesempatan bagus. Aku mendukungmu
+583fb059ac {0} mulai les sebulan sekali dan membagikan apa yang dipelajarinya kepada seksinya.
+d9bc001849 Utamakan latihan band dulu
+9207e70b0a “Di sini juga banyak yang bisa dipelajari,” kata {0} sambil tersenyum.
+b33e0b4c85 {0} ({1}) datang dengan gembira. “Di penampilan terakhir, aku mengeluarkan suara terbaikku selama ini!”
+ef27c1f0fb Itu luar biasa. Ingat rasanya
+dc1b5a271d {0} menuliskan perasaannya hari itu.
+8d62834510 Lain kali, bidik sedikit lebih tinggi
+38e01be2c4 “Lain kali, bagian yang masih sulit juga akan kubereskan,” kata {0}.
+0cdc8a6643 {0} ({1}) berkata ragu-ragu. “Teman sekelas mengajakku masuk klub lain…”
+b3e37f6093 Mau bermain di sini sedikit lebih lama?
+5cd3e71568 Diajak masuk klub lain, tetapi memutuskan tetap di band.
+a960d58263 {0} berpikir sejenak. “Ternyata aku tetap ingin bermain di sini.”
+4ee4cbe76f Kamu boleh melihat keduanya dulu sebelum memutuskan
+72997c2b5e {0} melihat klub lain, lalu kembali minggu berikutnya. “Aku benar-benar suka bermain alat musik.”
+d37b553ae6 {0} ({1}) berkata: “Keluargaku akan datang menonton untuk pertama kalinya. Aku agak gugup.”
+7975131363 Perdengarkan suara terbaikmu kepada mereka
+3eb5894263 {0} berlatih nada panjang harian dengan lebih teliti dari biasanya.
+dae6596c37 Jadilah dirimu sendiri dan nikmati
+d5a028608c “Aku akan menikmatinya,” kata {0} sambil tersenyum.
+3f7b784c6a {0} ({1}) berkata: “Kadang akornya tetap tidak enak didengar, padahal tuner bilang nadaku sudah pas.”
+2cc8cfe939 Di dalam akor, sesuaikan sedikit dengan telinga
+82730cad9c Belajar bahwa penyesuaian kecil dengan telinga membuat akor bergema.
+f2d70b11cf {0} dan seksinya menahan sebuah akor sambil menyesuaikannya sedikit demi sedikit. Saat akor itu bergema, semua saling berpandangan.
+9616217ebd Dengarkan seksi lain baik-baik juga
+160e5a9a4b Saat latihan bersama, {0} mulai mendengarkan seksi lain dengan lebih saksama.
+0bae63ecea Obrolan: {0}
+432a649862 Konser orkestra
+8ec8115e2b Kamu memenangkan tiga tiket konser orkestra profesional dari undian pertokoan. Ajak sampai tiga anggota.
+9c902f6c2e Pemain flute, obo, bassoon, klarinet, dan horn bisa mendengarkan alat musik mereka sendiri dari dekat
+783265aa66 Pergi ke konser orkestra dan mendengar bagaimana alat musiknya bernyanyi di antara gesek.
+67dfe03f25 {0} terus bercerita tentang konser sepanjang jalan pulang. Di latihan berikutnya, cara memfrasekannya sedikit berubah.
+3a8574a57f Konser kuintet brass
+59ed9c6a12 Datang dua undangan konser kuintet brass profesional. Ajak sampai dua anggota.
+d580f0ca46 Pemain trumpet, horn, trombon, dan suara rendah bisa mendengar suara contoh dari dekat
+ff9970675d Mendengarkan kuintet brass profesional dan ingin mengeluarkan suara seperti itu.
+39a2d0bf70 Sejak keesokan harinya, {0} berlatih nada panjang lebih lama.
+43f109e29f Les singkat dari profesional
+280988e363 Toko alat musik mengadakan les singkat dengan pemain profesional. Hanya satu anggota yang bisa ikut.
+6e177f5edf Yang ruang berkembangnya masih besar akan mendapat lebih banyak
+61b12a1d27 Mendapat les dari profesional dan dibimbing dengan teliti di bagian yang lemah.
+40296f010a {0} memenuhi partiturnya dengan catatan tentang apa yang dipelajari.
+73237ef9dd Hari servis alat musik
+0c58609ebf Toko alat musik mengadakan hari servis. Sampai tiga anggota bisa memeriksakan alat musiknya.
+0178d45482 Pemain yang masih sulit mengeluarkan suara mungkin akan merasa alatnya jauh lebih mudah dimainkan
+ed141996bf Alat musiknya diservis, dan napas kini masuk dengan lancar.
+17323c63b5 “Aku tidak tahu alat ini bisa semudah ini dibunyikan,” kata {0} terkejut.
+ad4f685a17 Lokakarya alat musik di SD
+9b5f0a6308 SD terdekat meminta bantuan untuk lokakarya alat musik. Dua anggota bisa pergi.
+f00715c687 Kelas dua dan tiga bisa belajar tentang permainannya sendiri dengan mengajar
+dd20e36193 Mengajari anak-anak bermain alat musik di lokakarya SD.
+18547aeac8 Anak yang diajari {0} melompat kegirangan setelah berhasil membunyikan nada pertamanya. “Mengajar itu sulit, tapi menyenangkan,” katanya kemudian.
+d78d7ba235 Jazz langsung
+2344ac3653 Tempat pertunjukan dekat stasiun mengadakan konser jazz untuk semua umur. Ajak sampai tiga anggota.
+f85dd5003c Pemain saksofon, trumpet, trombon, suara rendah, dan perkusi bisa merasakan groove langsung
+99f1f4a0d7 Mendengarkan jazz langsung dan merasakan ritme di seluruh tubuh.
+e2fa6443e7 {0} terus mengetuk ritme dengan tangan sepanjang jalan pulang.
+e1badfc4df Latihan bersama paduan suara
+a7d73eb639 Paduan suara mengajak anggota berlatih menyanyi bersama. Sampai empat orang bisa ikut.
+5e2251285a Yang nadanya masih lemah bisa merasakan nada lewat suaranya sendiri
+e8c0991362 Bernyanyi bersama paduan suara dan menemukan tinggi nada dengan suara sendiri.
+2ab85b8244 {0} mulai bisa mendengar nadanya sendiri di dalam akor.
+48a49254a0 Wawancara radio
+0531c86da6 Radio lokal ingin mewawancarai dua anggota untuk acara tentang band.
+4d89668ade Pengalaman berguna bagi yang canggung di depan orang lain
+3d8e9f5aa4 Memperkenalkan band di radio. Gugup, tetapi bisa berbicara dengan jelas.
+480df1235f Pada hari siaran, semua berkumpul di sekitar radio di ruang musik. Saat suara {0} terdengar, tepuk tangan pecah.
+433307039c Hari terbuka kampus musik
+2957d4fae2 Sebuah kampus musik mengadakan hari terbuka. Ajak dua anggota berkunjung.
+20d8b0f364 Hari yang sangat penting bagi siswa kelas tiga yang memikirkan masa depan
+5b0e183d11 Mengunjungi kampus musik dan melihat orang-orang yang berlatih berjam-jam setiap hari.
+e29ff72e02 Begitu pulang, {0} langsung mengurung diri di ruang musik. “Mereka berlatih berjam-jam setiap hari.”
+3a81c5695a Konser alumni
+68ab31a75f Seorang alumni mengundang band ke konser band kampusnya. Sampai tiga anggota bisa pergi.
+656a53207c Suara para kakak kelas jadi contoh bagus untuk kelas satu
+9ddbf07a36 Mendengarkan seorang alumni bermain di konser kampusnya.
+6739aa5927 {0} tampak senang saat alumni itu berkata, “Kamu sudah berusaha keras, ya.”
+57c9bc5403 Lokakarya perkusi
+5b5ebaab35 Gedung Kesenian Kota mengadakan lokakarya perkusi. Dua anggota bisa ikut.
+10227452cd Bisa mengubah rasa ritme, baik pemain perkusi maupun pemain lain
+ce6f209d83 Mengikuti lokakarya perkusi dan berlatih merasakan aliran di antara ketukan, bukan hanya titiknya.
+bcbdce14a2 {0} bertepuk tangan mengikuti metronom, mencoba merasakan gerakan di dalam setiap ketukan.
+8a4233fa46 Tur aula kompetisi
+a6d0fdcc3b Aula kompetisi mengadakan tur belakang panggung. Sampai tiga anggota bisa ikut.
+724e606cda Melihat panggung lebih dulu bisa menenangkan pemain yang mudah gugup
+a15dcdb87a Mengikuti tur aula kompetisi, berdiri di panggung, dan memandang kursi penonton.
+f580d3d026 “Kita akan berdiri di panggung itu,” kata {0}, raut wajahnya sedikit berubah.
+6d7422d081 Kelas master di kampus musik
+f4c6b6f151 Kampus musik terdekat mengadakan kelas terbuka untuk siswa SMA. Dua anggota bisa ikut.
+bb344ebcef Yang sudah mahir bisa belajar detail yang lebih halus
+71c6a6419e Mengikuti kelas master di kampus musik dan belajar cara membentuk frasa.
+9dcd68965b {0} langsung mencoba yang dipelajarinya di latihan berikutnya.
+550be75ace Konser tahunan sekolah lain
+c1ee1bcb3f SMA terdekat mengundang band ke konser tahunannya. Ajak sampai empat anggota.
+644daf96d9 Mendengar sekolah lain bisa menginspirasi kelas satu
+fa697de5ab Menonton konser tahunan sekolah lain.
+805d05a11d “Suara rendah mereka luar biasa,” kata {0} dengan mata berbinar.
+51ad6fbf41 Latihan seksi gabungan
+7527005f85 SMA terdekat mengajak anggota latihan seksi gabungan. Sampai tiga orang bisa pergi.
+2dfff1907f Seksi kecil bisa berlatih dengan lebih banyak pemain alat yang sama
+fef3b46798 Ikut latihan seksi gabungan dan berteman dengan pemain alat yang sama.
+bcc08cb8f9 {0} pulang setelah bertukar kontak dengan siswa sekolah lain.
+72a99e998f Coba alat di pameran alat musik
+c1e1974e4f Pameran alat musik dekat stasiun membolehkan siswa SMA mencoba alat musik. Dua anggota bisa pergi.
+bd00b261b0 Yang sudah bermain sejak SMP bisa merasakan perbedaan antaralat
+d5409aa19e Mencoba berbagai alat musik di pameran.
+a3bbf61592 “Ternyata suara alat musik bisa beda sekali,” kata {0}.
+2bdb97d3d6 Konser di panti wreda
+d00c2ee33c Panti wreda terdekat meminta pertunjukan kunjungan. Lima anggota bisa pergi.
+18c637f76a Penonton yang hangat jadi pengalaman bagus bagi pemain yang mudah gugup

@@ -1,0 +1,120 @@
+fe24210489 {0}, defterini her enstrümanın çalma tekniği ve nerede enstrüman değiştireceğine dair notlarla doldurdu.
+6918c1d76c Önce tempoyu bedeninde hisset
+fb66ce5ee8 {0} metronomla birlikte sıraya vurarak çalıştı.
+df4785388c {0} ({1}), {2} ({3}) ile birlikte geldi. “Bir düet denemek istiyoruz.”
+4b5390de88 Harika. Birbirinizi dikkatle dinleyin
+51c87ce6fe {0} ile düet çaldı.
+d0aebadb70 İkisinin düeti öğle aralarında müzik odasından sık sık duyuluyordu.
+50ebe8abd3 Okul şenliğinde herkesin önünde çalmayı deneyin
+e166ff8fc2 İkisi okul şenliği için çalışmaya başladı.
+79c240e074 {0} ({1}) danışmaya geldi. “Ortaokuldaki öğretmenim bana özel ders önerdi…”
+c679b4b1c2 Güzel bir fırsat. Seni destekliyorum
+583fb059ac {0} ayda bir derse gitmeye başladı ve öğrendiklerini bölümle paylaştı.
+d9bc001849 Önce bandonun çalışmasına odaklan
+9207e70b0a “Burada da öğrenecek çok şey var,” dedi {0} gülümseyerek.
+b33e0b4c85 {0} ({1}) mutlu bir şekilde geldi. “Son performansta şimdiye kadarki en güzel sesimi çıkardım!”
+ef27c1f0fb Harikaydı. O hissi hatırla
+dc1b5a271d {0} o günkü hissini deftere yazdı.
+8d62834510 Bir dahaki sefere biraz daha yükseği hedefle
+38e01be2c4 “Bir dahaki sefere hâlâ zorlandığım yerleri de halledeceğim,” dedi {0}.
+0cdc8a6643 {0} ({1}) çekinerek konuştu. “Bir sınıf arkadaşım beni başka bir kulübe çağırıyor…”
+b3e37f6093 Burada biraz daha çalmaya ne dersin?
+5cd3e71568 Başka bir kulübe davet edildi ama bandoda kalmaya karar verdi.
+a960d58263 {0} biraz düşündü. “Yine de burada çalmak istiyorum.”
+4ee4cbe76f Karar vermeden önce ikisini de gezebilirsin
+72997c2b5e {0} diğer kulübü gezdi ve ertesi hafta geri döndü. “Enstrüman çalmayı gerçekten seviyorum.”
+d37b553ae6 {0} ({1}) dedi ki: “Ailem beni ilk kez dinlemeye geliyor. Biraz gerginim.”
+7975131363 En güzel sesini duymalarını sağla
+3eb5894263 {0} her günkü uzun seslere her zamankinden daha özen gösterdi.
+dae6596c37 Kendin ol ve tadını çıkar
+d5a028608c “Tadını çıkaracağım,” dedi {0} gülümseyerek.
+3f7b784c6a {0} ({1}) dedi ki: “Akort cihazı doğru dese bile bazen akor güzel tınlamıyor.”
+2cc8cfe939 Akorun içinde kulakla biraz ayarla
+82730cad9c Kulakla yapılan küçük ayarların akorları tınlattığını öğrendi.
+f2d70b11cf {0} ve bölüm bir akoru tutup azar azar ayarladı. Akor tınladığında herkes birbirine baktı.
+9616217ebd Diğer bölümleri de dikkatle dinle
+160e5a9a4b Provada {0} diğer bölümleri daha dikkatli dinlemeye başladı.
+0bae63ecea Sohbet: {0}
+432a649862 Bir orkestra konseri
+8ec8115e2b Çarşının çekilişinde profesyonel bir orkestra konserine üç bilet kazandın. En fazla üç üye götürebilirsin.
+9c902f6c2e Flüt, obua, fagot, klarnet ve korno çalanlar kendi enstrümanlarını yakından dinleyebilir
+783265aa66 Bir orkestra konserine gitti ve enstrümanının yaylıların arasında nasıl şarkı söylediğini duydu.
+67dfe03f25 {0} eve dönüş yolu boyunca konseri anlattı. Bir sonraki provada cümlelemesi biraz değişmişti.
+3a8574a57f Bir bakır beşlisi konseri
+59ed9c6a12 Profesyonel bir bakır beşlisi konseri için iki davetiye geldi. En fazla iki üye götürebilirsin.
+d580f0ca46 Trompet, korno, trombon ve kalın ses çalanlar örnek bir sesi yakından duyabilir
+ff9970675d Profesyonel bir bakır beşlisini dinledi ve öyle bir ses çıkarmak istedi.
+39a2d0bf70 Ertesi günden itibaren {0} uzun seslere daha fazla zaman ayırdı.
+43f109e29f Bir profesyonelden kısa ders
+280988e363 Bir müzik mağazası profesyonel bir müzisyenle kısa ders veriyor. Yalnızca bir üye katılabilir.
+6e177f5edf Gelişecek çok yeri olan daha çok kazanır
+61b12a1d27 Bir profesyonelden ders aldı; zayıf yanlarıyla özenle ilgilenildi.
+40296f010a {0} öğrendiklerini partisine sık sık not etti.
+73237ef9dd Enstrüman ayar günü
+0c58609ebf Bir müzik mağazası ayar günü düzenliyor. En fazla üç üye enstrümanını kontrol ettirebilir.
+0178d45482 Ses çıkarmakta zorlananlar enstrümanlarını çok daha kolay çalabilir
+ed141996bf Enstrümanını ayarlattı; nefes artık rahatça giriyor.
+17323c63b5 “Bu kadar kolay çalabildiğini bilmiyordum,” dedi {0} şaşırarak.
+ad4f685a17 İlkokulda enstrüman atölyesi
+9b5f0a6308 Yakındaki bir ilkokul enstrüman atölyesi için yardım istedi. İki üye gidebilir.
+f00715c687 İkinci ve üçüncü sınıflar öğreterek kendi çalmalarını da gözden geçirebilir
+dd20e36193 İlkokuldaki atölyede çocuklara enstrüman öğretti.
+18547aeac8 {0} adlı üyenin öğrettiği bir çocuk ilk sesini çıkarınca sevinçle zıpladı. Dönüşte “Öğretmek zor ama eğlenceli,” dedi.
+d78d7ba235 Canlı caz
+2344ac3653 İstasyonun yanındaki bir mekânda her yaşa açık bir caz konseri var. En fazla üç üye götürebilirsin.
+f85dd5003c Saksafon, trompet, trombon, kalın ses ve vurmalı çalanlar canlı ritmi bedenleriyle hissedebilir
+99f1f4a0d7 Canlı caz dinledi ve ritmi tüm bedeninde hissetti.
+e2fa6443e7 {0} eve kadar elleriyle ritim tuttu.
+e1badfc4df Koroyla ortak çalışma
+a7d73eb639 Koro, üyeleri birlikte şarkı söylemeye davet etti. En fazla dört kişi gidebilir.
+5e2251285a Entonasyonu zayıf olanlar notaları kendi sesleriyle hissedebilir
+e8c0991362 Koroyla şarkı söyledi ve ses yüksekliğini kendi sesiyle buldu.
+2ab85b8244 {0} akorun içindeki kendi notasını duymaya başlıyor.
+48a49254a0 Bir radyo röportajı
+0531c86da6 Yerel radyo, bando hakkındaki bir program için iki üyeyle röportaj yapmak istiyor.
+4d89668ade Başkalarının önünde çekinenler için faydalı bir deneyim
+3d8e9f5aa4 Radyoda bandoyu tanıttı. Gergindi ama açıkça konuşabildi.
+480df1235f Yayın günü herkes müzik odasındaki radyonun başına toplandı. {0} konuşmaya başlayınca alkış koptu.
+433307039c Müzik üniversitesinde açık gün
+2957d4fae2 Bir müzik üniversitesi açık gün düzenliyor. İki üye götürebilirsin.
+20d8b0f364 Geleceğini düşünen son sınıflar için özellikle önemli bir gün
+5b0e183d11 Bir müzik üniversitesini gezdi ve her gün saatlerce çalışan insanları gördü.
+e29ff72e02 {0} döner dönmez müzik odasına kapandı. “Onlar her gün saatlerce çalışıyor.”
+3a81c5695a Bir mezunun konseri
+68ab31a75f Bir mezun, bandoyu üniversitesinin bando konserine davet etti. En fazla üç üye gidebilir.
+656a53207c Büyüklerin sesi birinci sınıflar için iyi bir örnek
+9ddbf07a36 Bir mezunu üniversite konserinde dinledi.
+6739aa5927 Mezun “Çok çalışıyorsun,” deyince {0} mutlu oldu.
+57c9bc5403 Vurmalı çalgılar atölyesi
+5b5ebaab35 Kültür Merkezi'nde vurmalı çalgılar atölyesi var. İki üye katılabilir.
+10227452cd Hem vurmalıcıların hem diğerlerinin ritim duygusunu değiştirebilir
+ce6f209d83 Vurmalı çalgılar atölyesine katıldı; vuruşları nokta olarak değil, aradaki akış olarak hissetmeyi çalıştı.
+bcbdce14a2 {0} metronomla el çırparak her vuruşun içindeki akışı bedeniyle öğrenmeye çalıştı.
+8a4233fa46 Yarışma salonunu gezme
+a6d0fdcc3b Yarışma salonunda kulis turu var. En fazla üç üye katılabilir.
+724e606cda Sahneyi önceden görmek gergin olanları sakinleştirebilir
+a15dcdb87a Yarışma salonunu gezdi, sahneye çıkıp seyirci koltuklarına baktı.
+f580d3d026 “O sahnede duracağız,” dedi {0}; yüz ifadesi biraz değişmişti.
+6d7422d081 Müzik üniversitesinde ustalık sınıfı
+f4c6b6f151 Yakındaki bir müzik üniversitesi liseliler için açık ders veriyor. İki üye katılabilir.
+bb344ebcef Zaten iyi olanlar daha ince ayrıntıları öğrenebilir
+71c6a6419e Müzik üniversitesinde bir ustalık sınıfına katıldı ve cümle kurmayı öğrendi.
+9dcd68965b {0} öğrendiklerini hemen bir sonraki provada denedi.
+550be75ace Başka bir okulun yıllık konseri
+c1ee1bcb3f Yakındaki bir lise, bandoyu yıllık konserine davet etti. En fazla dört üye götürebilirsin.
+644daf96d9 Başka bir okulu dinlemek birinci sınıflara ilham verebilir
+fa697de5ab Başka bir okulun yıllık konserine gitti.
+805d05a11d “Kalın sesleri müthişti,” dedi {0} gözleri parlayarak.
+51ad6fbf41 Ortak bölüm çalışması
+7527005f85 Yakındaki bir lise, üyeleri ortak bölüm çalışmasına davet etti. En fazla üç kişi gidebilir.
+2dfff1907f Küçük bölümler aynı enstrümanı çalan daha çok kişiyle çalışabilir
+fef3b46798 Ortak bölüm çalışmasına katıldı ve aynı enstrümanı çalan arkadaşlar edindi.
+bcc08cb8f9 {0} diğer okulun öğrencileriyle iletişim bilgilerini değiştirip döndü.
+72a99e998f Enstrüman fuarında deneme
+c1e1974e4f İstasyonun yanındaki enstrüman fuarında liseliler enstrüman deneyebilir. İki üye gidebilir.
+bd00b261b0 Ortaokuldan beri çalanlar enstrümanlar arasındaki farkı iyi anlar
+d5409aa19e Fuarda farklı enstrümanları denedi.
+a3bbf61592 “Enstrümanlar birbirinden ne kadar farklı tınlıyor,” dedi {0}.
+2bdb97d3d6 Huzurevinde konser
+d00c2ee33c Yakındaki bir huzurevi ziyaret konseri istedi. Beş üye gidebilir.
+18c637f76a Sıcak bir seyirci, gergin olanlar için iyi bir deneyim
