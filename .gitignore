@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 .DS_Store
 xcuserdata/
+design/store-video/review/
+design/store-features/l10n/review/

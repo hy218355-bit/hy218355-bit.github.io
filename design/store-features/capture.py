@@ -50,6 +50,8 @@ for spec in args.shots:
  else:raise RuntimeError('撮影の準備が時間切れ: '+logs)
  meta=json.loads(lines[-1].split('CAPTURE_READY ',1)[1])
  if meta['scrollWidth']>meta['width'] or meta['brokenImages']:raise RuntimeError(str(meta))
+ # 長い準備のあとは表示の固定が外れることがあるので、撮る直前にもう一度かける
+ run('xcrun','simctl','status_bar',args.device,'override','--time',os.environ.get('CAPTURE_TIME','9:41'),'--batteryState','charged','--batteryLevel','100','--cellularBars','4','--wifiBars','3');time.sleep(1)
  run('xcrun','simctl','io',args.device,'screenshot',str(out/(name+'.png')))
  # App Storeはアルファチャンネルを受け付けないため、見た目を保ってRGBで保存する。
  Image.open(out/(name+'.png')).convert('RGB').save(out/(name+'.png'))
