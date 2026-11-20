@@ -1,0 +1,92 @@
+07db193928 Ritmo · expresión · equilibrio
+35cb29ca7c Tema de marcha · el desfile
+1e0d569901 Marcha
+c32e962ff8 Canción del torero
+94b05c3564 Vuelve el tema de marcha
+56d7bfdfe1 Regreso
+3dffa86a71 Los dedos no alcanzaron el tempo rápido y las notas pequeñas de la marcha sonaron borrosas.
+6d81cfb662 El paso resultó pesado. A esta obra le sienta mejor un aire más festivo.
+e6002aef83 Mover tanto el tempo desestabilizó el paso de la marcha.
+9f6aa13ef6 Cancán
+c42afac05b Offenbach · Galop infernal de Orfeo en los infiernos
+8871f1886a J. Offenbach · 1858
+5c32259c9b Sol mayor · Re mayor en la segunda mitad
+ecf808220d El famoso cancán rápido. Detrás de la melodía, la banda mantiene en marcha los graves en el tiempo fuerte y los contratiempos nítidos. Basta un pequeño desajuste para que el baile suene torpe.
+08f9addc16 Ritmo · equilibrio · timbre
+64fc6d42b0 Inicio · tema en Sol mayor
+7f7ffc93b0 Sección central
+217c17cec4 Final · tema en Re mayor
+740955cc5f Los dedos no alcanzaron la velocidad y las notas rápidas sonaron borrosas.
+0c98b9f8e4 El paso resultó pesado. La música necesita más chispa.
+d638330a82 Canon
+d88bb6fedb Pachelbel · Canon en Re para tres violines y bajo continuo
+dcb84c494c J. Pachelbel · hacia 1680
+a633490f4c Re mayor
+99610153c5 El clásico de las bodas. Sobre un bajo de ocho notas repetido, tres grupos siguen la misma melodía con dos compases de distancia. Las notas largas se van volviendo más movidas. Cada línea debe oírse y el bajo debe mantener su paso firme.
+1029e61b4a Equilibrio · ritmo · afinación
+a3dc04e034 Inicio · melodía amplia
+0cfac540d5 Inicio
+9636cb0a25 Centro · semicorcheas fluidas
+56ff654433 Centro
+49ebc934b0 Segunda mitad · la melodía rápida conocida
+50a0ae0175 Segunda mitad
+0dcf60c3b6 A esta velocidad, las notas rápidas se desajustaron y las tres líneas que se persiguen se deshicieron.
+2060489318 No se sostuvo el tempo lento y la música parece a punto de detenerse.
+a60a082ef5 Mover tanto el tempo rompió una obra construida sobre un bajo constante.
+88132b4b75 La cabalgata de las valquirias
+b8c42960f8 Wagner · La cabalgata de las valquirias, de La valquiria
+90d8fbbd26 R. Wagner · 1856
+438c8770e2 Si menor
+c6023ca124 Una obra audaz que parece volar, muy usada en cine y televisión. Las maderas se pasan trinos mientras clarinetes y saxofones mantienen figuras ascendentes rápidas sin parar. Encima, el tema con puntillo pasa entre trompas, trombones y trompetas. Las figuras rápidas deben sonar claras o se convertirán en ruido.
+5a427a9d7f Preludio · trinos y figuras ascendentes
+9c1f7ed831 Preludio
+fd35b95164 Tema · de las trompas a las trompetas
+0ea3052878 Tema
+d4f1909686 Tema de trombones y final
+2d7e56996f Final
+bcfb175691 El tempo superó a los dedos y las figuras ascendentes sonaron borrosas.
+c087d351d6 El paso resultó pesado. La música necesita más impulso, como en pleno vuelo.
+adade3332f Mover tanto el tempo desestabilizó el pulso de la cabalgata.
+7b8b7832c4 Danza húngara n.º 5
+d50d504cb4 Brahms · Danza húngara n.º 5
+3c2e275803 J. Brahms · 1869
+a18e065369 Sol menor · Sol mayor en el centro
+648236bec9 Una apasionada danza húngara. Tras la oscura melodía principal, pasajes lentos y otros de pronto rápidos se alternan cada dos compases. La banda debe respirar a la vez en cada cambio y seguir al director como un solo cuerpo.
+ce889f30a2 Expresión · ritmo · equilibrio
+059cc10ebd Sección principal · melodía en Sol menor
+79f3b175ae Sección principal
+ccb45957a5 Centro · enérgico y luego relajado
+9128233ae0 Centro
+bdce9ac79d Vivace hasta el final · cambios de velocidad
+3ea45afc8b La melodía principal sonó pesada y le faltó el empuje de una danza.
+8c3d4824c8 Las notas rápidas del Vivace se enredaron a este tempo.
+f9fdbcb7f1 Faltó flexibilidad: el contraste entre lo lento y lo que se acelera de golpe sonó demasiado pequeño.
+de2343a6c1 Marcha triunfal
+b3fb76fbc6 Verdi · Marcha triunfal de Aida
+969d6577cf G. Verdi · 1871
+e8c156869e La♭ mayor · segunda vez en Si mayor
+860a0c6131 La famosa marcha ceremonial de la trompeta, conocida en los estadios de fútbol. Empieza sobre contratiempos suaves; la segunda vez sube a una tonalidad más brillante. Luego toda la banda crece de suave a fuerte. Que la trompeta se oiga clara y el acompañamiento a contratiempo vaya ligero y junto.
+17981c7f37 Equilibrio · timbre · ritmo
+9feaaa29ca Primera vez · trompeta y contratiempos
+6bfc9fce0e Primera vez
+7249c7c155 Segunda vez · una tonalidad más alta
+5c4e7a8808 Segunda vez
+3e94bc9034 Final · crece toda la banda
+7dedb581c1 Final
+5913c0d1a6 Los contratiempos se adelantaron con el tempo rápido y la marcha perdió su dignidad.
+34c37cdfd8 No se sostuvo el tempo lento y la melodía quedó estirada y sin vida.
+1ed3e2daea Mover tanto el tempo desestabilizó la marcha.
+fd19b157b1 Pompa y circunstancia
+bf9e4c5006 Elgar · Marcha n.º 1 de Pompa y circunstancia · trío
+c80abbad99 E. Elgar · 1901
+6018832255 Sol mayor
+6dd2a8a91b La solemne melodía que suena en tantas graduaciones. La primera vez es suave, sobre un acompañamiento tranquilo de negras. La segunda sube una octava y se abre a toda la banda con percusión. Las notas largas piden un sonido bien sostenido y acordes que resuenen.
+3380d4efa3 Timbre · afinación · equilibrio
+9d3154dab5 Primera vez · con suavidad
+c8a7b542b4 Segunda vez · toda la banda
+bdd9390fda La melodía se apresuró y perdió su solemnidad.
+e9922f39ad Al final de las frases hace falta un poco más de aire.
+1725cb82de Himno a la alegría
+76d2d6b0f8 Beethoven · Himno a la alegría de la Sinfonía n.º 9, cuarto movimiento
+ad80e94a79 L. van Beethoven · 1824
+68ae64e4b2 Una melodía tranquila empieza en los graves. Se van sumando el contracanto y los instrumentos agudos hasta que toda la banda canta junta. Pasa la melodía con fluidez y que se oiga clara incluso con todos.

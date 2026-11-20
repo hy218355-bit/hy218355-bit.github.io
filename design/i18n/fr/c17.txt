@@ -1,0 +1,92 @@
+07db193928 Rythme · expression · équilibre
+35cb29ca7c Thème de marche · le cortège
+1e0d569901 Marche
+c32e962ff8 Chanson du toréador
+94b05c3564 Retour du thème de marche
+56d7bfdfe1 Retour
+3dffa86a71 Les doigts n'ont pas suivi le tempo rapide et les petites notes de la marche sont devenues floues.
+6d81cfb662 La démarche était lourde. Ce morceau gagnerait à un élan plus festif.
+e6002aef83 Trop de variations de tempo ont déstabilisé le pas de la marche.
+9f6aa13ef6 French cancan
+c42afac05b Offenbach · Galop infernal d'Orphée aux Enfers
+8871f1886a J. Offenbach · 1858
+5c32259c9b Sol majeur · ré majeur dans la seconde moitié
+ecf808220d Le célèbre cancan endiablé. Derrière la mélodie, l'orchestre fait avancer les basses sur les temps et les contretemps bien nets. Le moindre décalage rend la danse pataude.
+08f9addc16 Rythme · équilibre · timbre
+64fc6d42b0 Début · thème en sol majeur
+7f7ffc93b0 Partie centrale
+217c17cec4 Final · thème en ré majeur
+740955cc5f Les doigts n'ont pas suivi la vitesse et les notes rapides sont devenues floues.
+0c98b9f8e4 La démarche était lourde. La musique demande plus de pétillant.
+d638330a82 Canon
+d88bb6fedb Pachelbel · Canon en ré pour trois violons et basse continue
+dcb84c494c J. Pachelbel · vers 1680
+a633490f4c Ré majeur
+99610153c5 Le grand classique des mariages. Sur une basse de huit notes répétée, trois groupes suivent la même mélodie à deux mesures d'écart. Les notes longues s'animent peu à peu. Chaque ligne doit rester audible et la basse garder son pas régulier.
+1029e61b4a Équilibre · rythme · justesse
+a3dc04e034 Début · mélodie ample
+0cfac540d5 Début
+9636cb0a25 Milieu · doubles croches fluides
+56ff654433 Milieu
+49ebc934b0 Seconde moitié · la mélodie rapide bien connue
+50a0ae0175 Seconde moitié
+0dcf60c3b6 À cette vitesse, les notes rapides se sont décalées et les trois lignes en canon se sont défaites.
+2060489318 Le tempo lent n'a pas été soutenu ; la musique semble sur le point de s'arrêter.
+a60a082ef5 Trop de variations de tempo ont perturbé un morceau bâti sur une basse régulière.
+88132b4b75 La Chevauchée des Walkyries
+b8c42960f8 Wagner · La Chevauchée des Walkyries, de La Walkyrie
+90d8fbbd26 R. Wagner · 1856
+438c8770e2 Si mineur
+c6023ca124 Une pièce audacieuse qui s'envole, familière du cinéma et de la télévision. Les bois se passent des trilles tandis que clarinettes et saxophones enchaînent sans relâche des traits ascendants rapides. Au-dessus, le thème pointé passe entre cors, trombones et trompettes. Les traits rapides doivent rester nets, sinon ils deviennent un brouhaha.
+5a427a9d7f Prélude · trilles et traits ascendants
+9c1f7ed831 Prélude
+fd35b95164 Thème · des cors aux trompettes
+0ea3052878 Thème
+d4f1909686 Thème des trombones et fin
+2d7e56996f Fin
+bcfb175691 Le tempo a dépassé les doigts et les traits ascendants sont devenus flous.
+c087d351d6 L'allure était lourde. La musique demande plus d'envol.
+adade3332f Trop de variations de tempo ont déstabilisé l'élan de la chevauchée.
+7b8b7832c4 Danse hongroise n° 5
+d50d504cb4 Brahms · Danse hongroise n° 5
+3c2e275803 J. Brahms · 1869
+a18e065369 Sol mineur · sol majeur au milieu
+648236bec9 Une danse hongroise passionnée. Après la sombre mélodie principale, des passages lents et d'autres soudain rapides alternent toutes les deux mesures. L'orchestre doit respirer ensemble à chaque changement et suivre le chef comme un seul homme.
+ce889f30a2 Expression · rythme · équilibre
+059cc10ebd Partie principale · mélodie en sol mineur
+79f3b175ae Partie principale
+ccb45957a5 Milieu · énergique puis détendu
+9128233ae0 Milieu
+bdce9ac79d Du Vivace à la fin · changements de vitesse
+3ea45afc8b La mélodie principale était lourde et manquait de l'élan d'une danse.
+8c3d4824c8 Les notes rapides du Vivace se sont emmêlées à ce tempo.
+f9fdbcb7f1 Trop peu de souplesse : le contraste entre les passages lents et les accélérations soudaines semblait trop faible.
+de2343a6c1 Marche triomphale
+b3fb76fbc6 Verdi · Marche triomphale d'Aïda
+969d6577cf G. Verdi · 1871
+e8c156869e La♭ majeur · deuxième fois en si majeur
+860a0c6131 La célèbre marche cérémonielle à la trompette, connue des tribunes de football. Elle commence sur des contretemps discrets ; la deuxième fois, elle monte dans une tonalité plus brillante. Puis tout l'orchestre grandit du piano au forte. Gardez la trompette bien audible et l'accompagnement à contretemps léger et ensemble.
+17981c7f37 Équilibre · timbre · rythme
+9feaaa29ca Première fois · trompette et contretemps
+6bfc9fce0e Première fois
+7249c7c155 Deuxième fois · une tonalité plus haute
+5c4e7a8808 Deuxième fois
+3e94bc9034 Final · tout l'orchestre grandit
+7dedb581c1 Final
+5913c0d1a6 Les contretemps se sont précipités au tempo rapide et la marche a perdu sa noblesse.
+34c37cdfd8 Le tempo lent n'a pas été soutenu ; la mélodie s'est étirée et figée.
+1ed3e2daea Trop de variations de tempo ont déstabilisé la marche.
+fd19b157b1 Pomp and Circumstance
+bf9e4c5006 Elgar · Marche n° 1 de Pomp and Circumstance · trio
+c80abbad99 E. Elgar · 1901
+6018832255 Sol majeur
+6dd2a8a91b La noble mélodie souvent jouée lors des remises de diplômes. La première fois, elle est douce sur un accompagnement calme en noires. La deuxième monte d'une octave et s'ouvre à tout l'orchestre avec percussions. Les notes longues demandent un son bien soutenu et des accords qui résonnent.
+3380d4efa3 Timbre · justesse · équilibre
+9d3154dab5 Première fois · doucement
+c8a7b542b4 Deuxième fois · tout l'orchestre
+bdd9390fda La mélodie s'est précipitée et a perdu sa noblesse.
+e9922f39ad Les fins de phrase demandent un souffle un peu plus généreux.
+1725cb82de Ode à la joie
+76d2d6b0f8 Beethoven · Ode à la joie, Symphonie n° 9, quatrième mouvement
+ad80e94a79 L. van Beethoven · 1824
+68ae64e4b2 Une mélodie calme commence dans les graves. Le contrechant et les instruments aigus s'ajoutent peu à peu, jusqu'à ce que tout l'orchestre chante ensemble. Transmettez la mélodie avec fluidité et gardez-la claire même au tutti.

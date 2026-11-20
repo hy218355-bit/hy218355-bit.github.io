@@ -1,0 +1,92 @@
+07db193928 Rhythmus · Ausdruck · Balance
+35cb29ca7c Marschthema · der Einzug
+1e0d569901 Marsch
+c32e962ff8 Torero-Lied
+94b05c3564 Rückkehr des Marschthemas
+56d7bfdfe1 Rückkehr
+3dffa86a71 Die Finger kamen beim schnellen Tempo nicht mit, die kleinen Noten des Marsches verschwammen.
+6d81cfb662 Der Schritt war schwer. Zu diesem Stück passt mehr festlicher Schwung.
+e6002aef83 Zu viel Tempogestaltung brachte den Marschschritt durcheinander.
+9f6aa13ef6 Cancan
+c42afac05b Offenbach · Höllen-Galopp aus „Orpheus in der Unterwelt“
+8871f1886a J. Offenbach · 1858
+5c32259c9b G-Dur · zweite Hälfte in D-Dur
+ecf808220d Der berühmte schnelle Cancan. Hinter der Melodie hält die Band die tiefen Schläge und knackigen Nachschläge in Bewegung. Schon kleine Abweichungen lassen den Tanz plump klingen.
+08f9addc16 Rhythmus · Balance · Klang
+64fc6d42b0 Anfang · Thema in G-Dur
+7f7ffc93b0 Mittelteil
+217c17cec4 Schluss · Thema in D-Dur
+740955cc5f Die Finger kamen beim Tempo nicht mit, die schnellen Noten verschwammen.
+0c98b9f8e4 Der Schritt war schwer. Die Musik braucht mehr Spritzigkeit.
+d638330a82 Kanon
+d88bb6fedb Pachelbel · Kanon in D für drei Violinen und Basso continuo
+dcb84c494c J. Pachelbel · um 1680
+a633490f4c D-Dur
+99610153c5 Der Hochzeitsklassiker. Über einem wiederholten Bass aus acht Tönen folgen drei Gruppen derselben Melodie im Abstand von zwei Takten. Aus langen Noten werden nach und nach bewegtere. Jede Linie soll hörbar bleiben, und der Bass muss gleichmäßig weitergehen.
+1029e61b4a Balance · Rhythmus · Intonation
+a3dc04e034 Anfang · breite Melodie
+0cfac540d5 Anfang
+9636cb0a25 Mitte · fließende Sechzehntel
+56ff654433 Mitte
+49ebc934b0 Zweite Hälfte · die bekannte schnelle Melodie
+50a0ae0175 Zweite Hälfte
+0dcf60c3b6 Bei diesem Tempo liefen die schnellen Noten auseinander, und die drei verfolgenden Linien zerfielen.
+2060489318 Das langsame Tempo wurde nicht getragen; die Musik klingt, als würde sie gleich stehen bleiben.
+a60a082ef5 Zu viel Tempogestaltung störte ein Stück, das auf einem gleichmäßigen Bass beruht.
+88132b4b75 Walkürenritt
+b8c42960f8 Wagner · Walkürenritt aus „Die Walküre“
+90d8fbbd26 R. Wagner · 1856
+438c8770e2 h-Moll
+c6023ca124 Ein kühnes, wie im Flug dahinstürmendes Stück, bekannt aus Film und Fernsehen. Die Holzbläser reichen sich Triller weiter, während Klarinetten und Saxofone unablässig schnelle Aufwärtsläufe spielen. Darüber wandert das punktierte Thema zwischen Hörnern, Posaunen und Trompeten. Die schnellen Figuren müssen klar bleiben, sonst werden sie zu einem Rauschen.
+5a427a9d7f Vorspiel · Triller und Aufwärtsläufe
+9c1f7ed831 Vorspiel
+fd35b95164 Thema · von den Hörnern zu den Trompeten
+0ea3052878 Thema
+d4f1909686 Posaunenthema und Schluss
+2d7e56996f Schluss
+bcfb175691 Das Tempo war zu schnell für die Finger, die Aufwärtsläufe verschwammen.
+c087d351d6 Der Schritt war schwer. Die Musik braucht mehr Höhenflug.
+adade3332f Zu viel Tempobewegung brachte den Puls des Ritts durcheinander.
+7b8b7832c4 Ungarischer Tanz Nr. 5
+d50d504cb4 Brahms · Ungarischer Tanz Nr. 5
+3c2e275803 J. Brahms · 1869
+a18e065369 g-Moll · Mitte in G-Dur
+648236bec9 Ein leidenschaftlicher ungarischer Tanz. Nach der dunklen Hauptmelodie wechseln langsame und plötzlich schnelle Passagen alle zwei Takte. Die Band muss bei jedem Wechsel gemeinsam atmen und dem Dirigat wie aus einem Guss folgen.
+ce889f30a2 Ausdruck · Rhythmus · Balance
+059cc10ebd Hauptteil · Melodie in g-Moll
+79f3b175ae Hauptteil
+ccb45957a5 Mitte · kraftvoll, dann gelöst
+9128233ae0 Mitte
+bdce9ac79d Vivace bis zum Schluss · wechselnde Tempi
+3ea45afc8b Die Hauptmelodie war schwer und hatte nicht den Schwung eines Tanzes.
+8c3d4824c8 Die schnellen Vivace-Noten verhedderten sich bei diesem Tempo.
+f9fdbcb7f1 Zu wenig Gestaltung: Der Kontrast zwischen langsamen Stellen und plötzlichem Anziehen klang zu klein.
+de2343a6c1 Triumphmarsch
+b3fb76fbc6 Verdi · Triumphmarsch aus „Aida“
+969d6577cf G. Verdi · 1871
+e8c156869e As-Dur · beim zweiten Mal H-Dur
+860a0c6131 Der berühmte Festmarsch der Trompete, bekannt aus Fußballstadien. Er beginnt über leisen Nachschlägen; beim zweiten Mal steigt er in eine hellere Tonart. Dann wächst die ganze Band von leise zu laut. Die Trompete soll klar hörbar bleiben, die Nachschlagbegleitung leicht und zusammen.
+17981c7f37 Balance · Klang · Rhythmus
+9feaaa29ca Erstes Mal · Trompete und Nachschläge
+6bfc9fce0e Erstes Mal
+7249c7c155 Zweites Mal · eine höhere Tonart
+5c4e7a8808 Zweites Mal
+3e94bc9034 Schluss · die ganze Band steigert sich
+7dedb581c1 Schluss
+5913c0d1a6 Die Nachschläge eilten beim schnellen Tempo, der Marsch verlor seine Würde.
+34c37cdfd8 Das langsame Tempo wurde nicht getragen; die Melodie zog sich und stand still.
+1ed3e2daea Zu viel Tempogestaltung brachte den Marsch durcheinander.
+fd19b157b1 Pomp and Circumstance
+bf9e4c5006 Elgar · Marsch Nr. 1 aus „Pomp and Circumstance“ · Trio
+c80abbad99 E. Elgar · 1901
+6018832255 G-Dur
+6dd2a8a91b Die würdevolle Melodie, die oft bei Abschlussfeiern erklingt. Beim ersten Mal sanft über einer ruhigen Viertelbegleitung. Beim zweiten Mal eine Oktave höher und mit Schlagwerk für die ganze Band. Lange Töne brauchen gestützten Klang und klingende Akkorde.
+3380d4efa3 Klang · Intonation · Balance
+9d3154dab5 Erstes Mal · sanft
+c8a7b542b4 Zweites Mal · ganze Band
+bdd9390fda Die Melodie eilte und verlor ihre Würde.
+e9922f39ad An den Phrasenenden braucht es etwas großzügigeren Atem.
+1725cb82de Ode an die Freude
+76d2d6b0f8 Beethoven · Ode an die Freude aus der 9. Sinfonie, 4. Satz
+ad80e94a79 L. van Beethoven · 1824
+68ae64e4b2 Eine ruhige Melodie beginnt in den tiefen Stimmen. Gegenstimme und hohe Instrumente kommen nach und nach dazu, bis die ganze Band gemeinsam singt. Gib die Melodie fließend weiter und halte sie auch im Tutti klar.

@@ -22,6 +22,10 @@ for (a, b) in words { out = out.replacingOccurrences(of: a, with: b) }
 if let re = try? NSRegularExpression(pattern: "([0-9０-９一二三四五六七八九十幾每第這那上下本])周") {
   out = re.stringByReplacingMatches(in: out, range: NSRange(out.startIndex..., in: out), withTemplate: "$1週")
 }
+// 「中」の意味の里は裡に（公里・千里・里程と、地名の一字の行はそのまま）
+if let re = try? NSRegularExpression(pattern: "(?<=[\\u4E00-\\u9FFF])(?<![公千萬])里(?!程)") {
+  out = re.stringByReplacingMatches(in: out, range: NSRange(out.startIndex..., in: out), withTemplate: "裡")
+}
 try out.write(toFile: CommandLine.arguments[2], atomically: true, encoding: .utf8)
 // サックスは台湾では「薩克斯風」
 if let re = try? NSRegularExpression(pattern: "薩克斯(?!風)") {
