@@ -1,0 +1,166 @@
+5a1cd14290 Pas encore
+dcae29ce21 Meilleur résultat : {0} · {1}{2}{3} · moyenne du jury {4}
+c089ff3ea3  · Imposé {0}
+a95d9530ba  (division {0}{1})
+ce8627a851 Concert annuel : {0} (qualité {1})
+2c8bd1924e Victoire
+0e371a7b8c Défaite
+578c60ca7a Rival ({0}) : {1}, {2} contre {3}. {4}
+13c498dcf9 Concours d'ensembles : {0} ({1})
+600923fa70  (votre première promotion)
+829f3ac9be Terminales sur le départ{0} : {1}
+d8c87081f4 Concours{4} : {5}
+4f5ae365d1 {1}/{0}
+20787188d9  (arrivée)
+b6356a581e  (premier jour du journal)
+b45265089a Depuis {0}{1}
+fb4ebf5f91 Souvenirs
+d274c8dbb1  (déjà diplômé)
+9232569f5a En couple avec : {0}{1}
+e481d459c5 Rêve : {0}
+b898038210 Tous les rêves réalisés !
+6dafd02826 Réalisé
+45cc179d80 Pas encore de compétence. Elles peuvent s'acquérir à l'entraînement ou en discutant.
+1ab6c6637f Progresse facilement en : {0} · grâce à vos conseils
+0863650adf Revenir à tout le monde
+db42098dcd Écouter ce musicien
+ae28fcba02 « J'écoute bien tout le monde. »
+436d35239d  · joue au-dessus de son niveau aujourd'hui
+b6f920c80d  · paralysé par le trac aujourd'hui
+16d9c3c904  · ne joue pas dans ce morceau
+5987880598 {2}e année · {3}{4}
+9bae817724 Aisance sur scène {8}{9}{10}{11}
+9dd4e4d49c « Je crois que la fatigue s'accumule un peu… »
+595cc5e9b2 « Je me sens lourd. Mon souffle ne vient pas. »
+b85c1d4605 « Mon son s'améliore ces derniers temps ! »
+61a58042da « L'entraînement de la semaine dernière m'a vraiment aidé. »
+37e2810b9a « J'ai vraiment du mal avec {0}… »
+acb0b65ee9 « J'aimerais progresser un peu en {0}. »
+d344caa1ee « Rien que d'y penser, j'ai déjà le trac. »
+09c289e09d « Vivement le concert. »
+1017235e9a « Sans m'en rendre compte, je joue plus fort que tout le monde. »
+d2954b21f9 « J'aimerais jouer avec plus d'assurance. »
+3117532863 « C'est ma dernière année. Je veux jouer sans regrets. »
+da3fba4127 « Je veux jouer comme les plus grands. »
+f6448de814 « Je ferai tout pour qu'on avance tous dans la même direction. »
+38cc528476 « Je relis la partition avant la répétition. »
+7e47f00c25 « Notre pupitre commence à sonner plus uni. »
+6f36faecf2 Ce morceau
+6def61679a « Avec {0}, j'ai encore du mal rien qu'à suivre la partition. »
+00b2100b22 « Avec {0}, je commence à vraiment faire de la musique. »
+98efeb9927 « Bonne répétition à tous ! »
+82a0a3eb3a « Jouer ensemble, c'est trop bien. »
+2b23a86217 Places précédentes rétablies.
+0d270b940f Place libre
+399b964d07 Sans place
+c800b0fdb9 Destination
+e9417018a1 Déplacer
+daf644cece Mettre en remplaçant
+207265c0ae Échanger
+3364e3d51c Déplacer à cette place
+ccb3e03088 {1} : {2} → {3}
+153bc28308 {3} : {4} → {5}
+64ad0e4b44 Ne joue pas dans ce passage
+160607b772 Ne joue pas dans ce morceau
+f877f7bafe Écouter ce musicien
+1aa76d9de6 Écouter ce pupitre
+0ce32fe62c Pupitre
+61c05304ce  en chargement
+b73f08b5fc  en lecture
+f844e26502 Son de {0}{1}. Touchez pour écouter tout le monde
+afe32b8494 Écouter seulement {0}
+d9cce82cd8 Aisance sur scène
+dc4997a7bb {0}Écouter ce musicien
+379d77c418 {0}e année · 
+6d9ea3aae7 Au moment de l'enregistrement
+03c4ae546c Places modifiées
+c7f325f13f Annuler
+81e830aeda {2}Écouter ce pupitre
+11eb9132fb Progrès depuis son arrivée
+de466d1fb9 Lecture · {0}
+8cc4b47e34 Habitude : {0}. {1}
+26f177f16a Aucune habitude particulière.
+a67106acbc {4}{5}e année · {6}
+a05214e763 Modifier le nom
+d54d12f95c Nom
+0ae0692288 {8} caractères maximum
+64f71689e8 Enregistrer
+3a872d3e71 Changer de place
+67605ec7d0 En changeant d'instrument, la justesse et le timbre repartent de la base sur le nouvel instrument.
+a40033b637 Compétences et habitudes
+20a7375836 Toutes les années
+a2d92a8803 1re année
+7a5db5a1f2 2e année
+d069055740 3e année
+952d5129ac Tous les instruments
+c15ccc4dc7 Tous
+89130777cc Filtrer par instrument : {0}
+729e65c749 Manquant · −{0} pour ce morceau
+d56865b62a Manquant
+c266f53040 {1} : {2}/{3} musiciens
+339345c840 {7}/{8} musiciens
+ab469cc47a Aucun membre ne correspond
+a38dc9b1c9 Pas encore de membres
+919d65eb8a  (remplaçant du concours)
+fd2125cd62 {0}e année · {1}{2}
+16e026e7e8 Orchestre actuel
+2a082e5cf7 Orchestre modèle
+668af16d7e Chargement. Touchez pour annuler
+e72a9bb297 Lecture. Touchez pour arrêter
+f4735db860 {1} {0}{2}
+1ca1c622b2 Orchestre modèle : {0} · tous très bons
+fce0bdccee  (pas encore appris)
+12cdae1ae0 Orchestre actuel : {0}{1}
+915453a340 Difficulté du morceau
+bdf6fbe424 Plus il y a d'étoiles, plus il faut d'entraînement pour apprendre le morceau. La lecture progresse plus lentement, en travail individuel comme en répétition. Les musiciens doués et ceux qui ont Lecture rapide apprennent plus vite. Ce qui est déjà appris est conservé.
+64c93413e4 Difficulté de {1} : {2}/5
+5727e5b5f3 Difficulté
+531fc1b754 Compétences : 
+2a71b52581 À propos de ce morceau
+62289758d7 {10}Orchestre modèle
+e48f5bb88b {12}Orchestre actuel
+66d8da8572 ▶ Écouter l'orchestre modèle
+fd8a317a7e ▶ Écouter votre orchestre
+3eea862086  (imposé)
+020af8ad7a Le morceau imposé est terminé. Place au morceau libre.
+45290ec359 Imposé {0} · Libre {1}
+ab63ca1e59 {0} : {1} · imposé
+50fafbb8d7 Le morceau imposé est terminé. Continuez en dirigeant le morceau libre.
+5210f68ec3 Concours d'ensembles : {0} ({1} musiciens)
+f6dfd8b4b0 {0} musiciens · {1}
+d2624038e2 {0} · enregistré à {1}
+5363a89e79 Faire jouer l'orchestre
+81316d2bac Son actuel
+900a8d33c4 Diriger
+d1beddc1a9 Fichier chargé. Touchez Continuer avec cette sauvegarde.
+edbd5381aa Continuer avec cette sauvegarde
+3b32fdf5c2 Places modifiées.
+f7504fb98d Nom modifié.
+98b42e0c98 Un membre a quelque chose à partager
+4763ea2f10 Une invitation est arrivée ({0})
+3011ef9458 De nouveaux membres sont arrivés
+9b5512b7e6 Choisir le morceau du concert annuel
+e0a049ba0c {0} semaines écoulées{1}
+ec4769f586 Personne ne jouerait. Choisissez au moins un membre.
+68c63cbcb0 Seulement {0} : {1}
+2a3fa68a87 Touchez encore pour recommencer à partir d'avril de la première année
+7b19e48b1d Recommencer
+384ab4aaa3 Salle de musique
+eb0a0dc089 Environ 80 m²
+c0c5a1f44d Un son proche et sec. Les cuivres peuvent paraître forts, et le moindre défaut s'entend.
+64100eb57b Gymnase
+5721504d4c Plafond de 10 m
+da531d3bfb Un plafond haut, au son long et flou. Les échos des murs empêchent les musiciens de bien s'entendre.
+421d1badbb Scène en plein air
+1cf88623c8 Cour du lycée
+1e78b3e7cb Presque aucune réverbération : le son se disperse, avec un écho tardif du bâtiment.
+1e49d567bc Salle municipale
+c54199e1ba 800 places
+fda04074c9 Une salle polyvalente à la réverbération un peu courte, qui révèle les détails.
+ff6ead3347 Salle du stage
+439e273cb1 Petite salle en bois
+df1a9c221f Une petite salle à l'intérieur boisé. Son son chaleureux convient aux répétitions d'ensemble.
+3d672ff828 Centre culturel départemental
+bb7f8bfdfa 1 500 places
+feb00a5f8c Le lieu du concours départemental, avec environ deux secondes de réverbération riche et chaleureuse.
+4dc4f6222e Grande salle · régional / national

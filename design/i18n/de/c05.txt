@@ -1,0 +1,166 @@
+5a1cd14290 Noch nicht
+dcae29ce21 Bestes Ergebnis: {0} · {1}{2}{3} · Jurydurchschnitt {4}
+c089ff3ea3  · Pflichtstück {0}
+a95d9530ba  (Klasse {0}{1})
+ce8627a851 Jahreskonzert: {0} (Qualität {1})
+2c8bd1924e Sieg
+0e371a7b8c Niederlage
+578c60ca7a Rivale ({0}): {1}, {2} gegen {3}. {4}
+13c498dcf9 Ensemblewettbewerb: {0} ({1})
+600923fa70  (dein erster Jahrgang)
+829f3ac9be Drittjährige, die gehen{0}: {1}
+d8c87081f4 Wettbewerb{4}: {5}
+4f5ae365d1 {1}/{0}
+20787188d9  (Eintritt)
+b6356a581e  (erster Journaleintrag)
+b45265089a Seit {0}{1}
+fb4ebf5f91 Erinnerungen
+d274c8dbb1  (bereits abgeschlossen)
+9232569f5a Zusammen mit: {0}{1}
+e481d459c5 Traum: {0}
+b898038210 Alle Träume erfüllt!
+6dafd02826 Erfüllt
+45cc179d80 Noch keine Fähigkeiten. Sie lassen sich durch Training und Gespräche lernen.
+1ab6c6637f Wächst gut in: {0} · dank deiner Ratschläge
+0863650adf Zurück zu allen
+db42098dcd Diesen Spieler anhören
+ae28fcba02 „Ich höre allen ganz genau zu.“
+436d35239d  · spielt heute über sich hinaus
+b6f920c80d  · hat heute vor Nervosität einen Blackout
+16d9c3c904  · pausiert in diesem Stück
+5987880598 {2}. Jahr · {3}{4}
+9bae817724 Bühnensicherheit {8}{9}{10}{11}
+9dd4e4d49c „Ich glaube, ich werde langsam müde …“
+595cc5e9b2 „Ich fühle mich schwer. Ich bekomme keine Luft.“
+b85c1d4605 „Mein Klang wird in letzter Zeit richtig gut!“
+61a58042da „Das Training letzte Woche hat echt was gebracht.“
+37e2810b9a „Mit {0} tue ich mich wirklich schwer …“
+acb0b65ee9 „Bei {0} möchte ich noch etwas besser werden.“
+d344caa1ee „Schon beim Gedanken an den Auftritt werde ich nervös.“
+09c289e09d „Ich kann den Auftritt kaum erwarten.“
+1017235e9a „Ehe ich mich versehe, spiele ich lauter als alle anderen.“
+d2954b21f9 „Ich wünschte, ich könnte selbstbewusster spielen.“
+3117532863 „Es ist mein letztes Jahr. Ich will ohne Reue spielen.“
+da3fba4127 „Ich will so spielen können wie die Älteren.“
+f6448de814 „Ich gebe mein Bestes, damit alle an einem Strang ziehen.“
+38cc528476 „Ich schaue mir die Partitur vor der Probe noch mal an.“
+7e47f00c25 „Unser Register klingt langsam einheitlicher.“
+6f36faecf2 Dieses Stück
+6def61679a „Bei {0} komme ich gerade so mit den Noten mit.“
+00b2100b22 „Bei {0} fange ich langsam an, richtig zu musizieren.“
+98efeb9927 „Auf eine gute Probe!“
+82a0a3eb3a „Zusammen spielen macht so viel Spaß.“
+2b23a86217 Vorherige Plätze wiederhergestellt.
+0d270b940f Freier Platz
+399b964d07 Kein Platz
+c800b0fdb9 Ziel
+e9417018a1 Verschieben
+daf644cece Auf die Ersatzbank
+207265c0ae Tauschen
+3364e3d51c Auf diesen Platz
+ccb3e03088 {1}: {2} → {3}
+153bc28308 {3}: {4} → {5}
+64ad0e4b44 Pausiert in diesem Abschnitt
+160607b772 Pausiert in diesem Stück
+f877f7bafe Diesen Spieler anhören
+1aa76d9de6 Dieses Register anhören
+0ce32fe62c Register
+61c05304ce  wird geladen
+b73f08b5fc  wird abgespielt
+f844e26502 Klang von {0}{1}. Tippen, um alle zu hören
+afe32b8494 Nur {0} anhören
+d9cce82cd8 Bühnensicherheit
+dc4997a7bb {0}Diesen Spieler anhören
+379d77c418 {0}. Jahr · 
+6d9ea3aae7 Zum Zeitpunkt der Aufnahme
+03c4ae546c Plätze geändert
+c7f325f13f Rückgängig
+81e830aeda {2}Dieses Register anhören
+11eb9132fb Entwicklung seit dem Eintritt
+de466d1fb9 Notenlesen · {0}
+8cc4b47e34 Eigenart: {0}. {1}
+26f177f16a Keine auffälligen Eigenarten.
+a67106acbc {4}{5}. Jahr · {6}
+a05214e763 Namen ändern
+d54d12f95c Name
+0ae0692288 Bis zu {8} Zeichen
+64f71689e8 Speichern
+3a872d3e71 Platz wechseln
+67605ec7d0 Bei einem Instrumentenwechsel beginnen Intonation und Klang auf dem neuen Instrument wieder bei den Grundlagen.
+a40033b637 Fähigkeiten und Eigenarten
+20a7375836 Alle Jahrgänge
+a2d92a8803 1. Jahr
+7a5db5a1f2 2. Jahr
+d069055740 3. Jahr
+952d5129ac Alle Instrumente
+c15ccc4dc7 Alle
+89130777cc Nach Instrument filtern: {0}
+729e65c749 Fehlt · −{0} in diesem Stück
+d56865b62a Fehlt
+c266f53040 {1}: {2}/{3} Spieler
+339345c840 {7}/{8} Spieler
+ab469cc47a Keine passenden Mitglieder
+a38dc9b1c9 Noch keine Mitglieder
+919d65eb8a  (Wettbewerbsersatz)
+fd2125cd62 {0}. Jahr · {1}{2}
+16e026e7e8 Aktuelle Band
+2a082e5cf7 Vorbild-Band
+668af16d7e Wird geladen. Tippen zum Abbrechen
+e72a9bb297 Wird abgespielt. Tippen zum Stoppen
+f4735db860 {0} {1}{2}
+1ca1c622b2 Vorbild-Band: {0} · alle sehr gut
+fce0bdccee  (noch nicht gelernt)
+12cdae1ae0 Aktuelle Band: {0}{1}
+915453a340 Schwierigkeit des Stücks
+bdf6fbe424 Je mehr Sterne, desto mehr Übungszeit braucht das Stück. Das Notenlesen kommt in Stückübung und Probe langsamer voran. Gute Spieler und solche mit Schnell lesen lernen schneller. Was schon gelernt ist, bleibt erhalten.
+64c93413e4 Schwierigkeit von {1}: {2}/5
+5727e5b5f3 Schwierigkeit
+531fc1b754 Gefragt: 
+2a71b52581 Über dieses Stück
+62289758d7 {10}Vorbild-Band
+e48f5bb88b {12}Aktuelle Band
+66d8da8572 ▶ Vorbild-Band anhören
+fd8a317a7e ▶ Deine aktuelle Band anhören
+3eea862086  (Pflichtstück)
+020af8ad7a Das Pflichtstück ist vorbei. Jetzt folgt das Selbstwahlstück.
+45290ec359 Pflichtstück {0} · Selbstwahlstück {1}
+ab63ca1e59 {0}: {1} · Pflichtstück
+50fafbb8d7 Das Pflichtstück ist vorbei. Dirigiere nun das Selbstwahlstück.
+5210f68ec3 Ensemblewettbewerb: {0} ({1} Spieler)
+f6dfd8b4b0 {0} Spieler · {1}
+d2624038e2 {0} · aufgenommen in {1}
+5363a89e79 Band spielen lassen
+81316d2bac Aktueller Klang
+900a8d33c4 Dirigieren
+d1beddc1a9 Datei geladen. Tippe auf Mit diesem Spielstand fortfahren.
+edbd5381aa Mit diesem Spielstand fortfahren
+3b32fdf5c2 Plätze geändert.
+f7504fb98d Name geändert.
+98b42e0c98 Ein Mitglied möchte etwas erzählen
+4763ea2f10 Eine Einladung ist da ({0})
+3011ef9458 Neue Mitglieder sind da
+9b5512b7e6 Stück für das Jahreskonzert wählen
+e0a049ba0c {0} Wochen vorgerückt{1}
+ec4769f586 Dann würde niemand spielen. Wähle mindestens ein Mitglied.
+68c63cbcb0 Nur {0}: {1}
+2a3fa68a87 Noch einmal tippen, um ab April des ersten Jahres neu zu beginnen
+7b19e48b1d Neu beginnen
+384ab4aaa3 Musikraum
+eb0a0dc089 Etwa 80 m²
+c0c5a1f44d Ein naher, trockener Klang. Blech wirkt schnell laut, und Ungenauigkeiten hört man sofort.
+64100eb57b Turnhalle
+5721504d4c 10 m Deckenhöhe
+da531d3bfb Hohe Decke mit langem, verschwommenem Klang. Echos von den Wänden erschweren es, einander zu hören.
+421d1badbb Freilichtbühne
+1cf88623c8 Schulhof
+1e78b3e7cb Fast kein Nachhall: Der Klang verfliegt, mit einem späten Echo vom Schulgebäude.
+1e49d567bc Stadthalle
+c54199e1ba 800 Plätze
+fda04074c9 Eine Mehrzweckhalle mit eher kurzem Nachhall, die Details hörbar macht.
+ff6ead3347 Saal im Probenlager
+439e273cb1 Kleiner Holzsaal
+df1a9c221f Ein kleiner Saal mit Holzinterieur. Sein warmer Klang eignet sich für Ensembleproben.
+3d672ff828 Landeskulturhalle
+bb7f8bfdfa 1.500 Plätze
+feb00a5f8c Austragungsort des Landeswettbewerbs, mit rund zwei Sekunden vollem, warmem Nachhall.
+4dc4f6222e Großer Saal · Regional / Bund

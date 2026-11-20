@@ -1,0 +1,166 @@
+5a1cd14290 Aún no
+dcae29ce21 Mejor resultado: {0} · {1}{2}{3} · media del jurado {4}
+c089ff3ea3  · Obligatoria {0}
+a95d9530ba  (Categoría {0}{1})
+ce8627a851 Concierto anual: {0} (calidad {1})
+2c8bd1924e Victoria
+0e371a7b8c Derrota
+578c60ca7a Rival ({0}): {1}, {2} contra {3}. {4}
+13c498dcf9 Concurso de conjuntos: {0} ({1})
+600923fa70  (tu primera promoción)
+829f3ac9be Los de tercero que se despiden{0}: {1}
+d8c87081f4 Concurso{4}: {5}
+4f5ae365d1 {1}/{0}
+20787188d9  (ingreso)
+b6356a581e  (primera anotación en el diario)
+b45265089a Desde {0}{1}
+fb4ebf5f91 Recuerdos
+d274c8dbb1  (ya graduado)
+9232569f5a Sale con: {0}{1}
+e481d459c5 Sueño: {0}
+b898038210 ¡Todos los sueños cumplidos!
+6dafd02826 Cumplido
+45cc179d80 Aún no tiene habilidades. Puede aprenderlas practicando y en las charlas.
+1ab6c6637f Crece con facilidad en: {0} · gracias a tus consejos
+0863650adf Volver a todos
+db42098dcd Escuchar a este músico
+ae28fcba02 “Estoy escuchando con atención a todos.”
+436d35239d  · hoy toca por encima de su nivel
+b6f920c80d  · hoy se ha bloqueado por los nervios
+16d9c3c904  · descansa en esta obra
+5987880598 {2}.º curso · {3}{4}
+9bae817724 Seguridad en escena {8}{9}{10}{11}
+9dd4e4d49c “Creo que estoy un poco cansado…”
+595cc5e9b2 “Me noto pesado. No me entra bien el aire.”
+b85c1d4605 “¡Últimamente me sale mejor el sonido!”
+61a58042da “La práctica de la semana pasada me sirvió mucho.”
+37e2810b9a “De verdad me cuesta mucho {0}…”
+acb0b65ee9 “Quiero mejorar un poco mi {0}.”
+d344caa1ee “Solo de pensar en la actuación ya me pongo nervioso.”
+09c289e09d “Qué ganas de que llegue la actuación.”
+1017235e9a “Sin darme cuenta, acabo tocando más fuerte que nadie.”
+d2954b21f9 “Ojalá pudiera tocar con más seguridad.”
+3117532863 “Es mi último año. Quiero tocar sin arrepentirme de nada.”
+da3fba4127 “Quiero tocar como los mayores.”
+f6448de814 “Haré lo posible para que todos rememos en la misma dirección.”
+38cc528476 “Repasaré la partitura otra vez antes del ensayo.”
+7e47f00c25 “Nuestra sección empieza a sonar más unida.”
+6f36faecf2 Esta obra
+6def61679a “Con {0} todavía me cuesta solo seguir la partitura.”
+00b2100b22 “Con {0} ya empiezo a hacer música.”
+98efeb9927 “¡A por un buen ensayo!”
+82a0a3eb3a “Tocar todos juntos es muy divertido.”
+2b23a86217 Se restauraron los puestos anteriores.
+0d270b940f Puesto libre
+399b964d07 Sin puesto
+c800b0fdb9 Destino
+e9417018a1 Mover
+daf644cece Pasar a reserva
+207265c0ae Intercambiar
+3364e3d51c Mover a este puesto
+ccb3e03088 {1}: {2} → {3}
+153bc28308 {3}: {4} → {5}
+64ad0e4b44 Descansa en este fragmento
+160607b772 Descansa en esta obra
+f877f7bafe Escuchar a este músico
+1aa76d9de6 Escuchar esta sección
+0ce32fe62c Sección
+61c05304ce  cargando
+b73f08b5fc  sonando
+f844e26502 Sonido de {0}{1}. Toca para escuchar a todos
+afe32b8494 Escuchar solo {0}
+d9cce82cd8 Seguridad en escena
+dc4997a7bb {0}Escuchar a este músico
+379d77c418 {0}.º curso · 
+6d9ea3aae7 En el momento de la grabación
+03c4ae546c Puestos cambiados
+c7f325f13f Deshacer
+81e830aeda {2}Escuchar esta sección
+11eb9132fb Progreso desde su ingreso
+de466d1fb9 Lectura · {0}
+8cc4b47e34 Hábito: {0}. {1}
+26f177f16a Sin hábitos destacables.
+a67106acbc {4}{5}.º curso · {6}
+a05214e763 Cambiar nombre
+d54d12f95c Nombre
+0ae0692288 Hasta {8} caracteres
+64f71689e8 Guardar
+3a872d3e71 Cambiar de puesto
+67605ec7d0 Al cambiar de instrumento, la afinación y el timbre del nuevo instrumento empiezan desde lo básico.
+a40033b637 Habilidades y hábitos
+20a7375836 Todos los cursos
+a2d92a8803 1.º curso
+7a5db5a1f2 2.º curso
+d069055740 3.º curso
+952d5129ac Todos los instrumentos
+c15ccc4dc7 Todos
+89130777cc Filtrar por instrumento: {0}
+729e65c749 Falta · −{0} en esta obra
+d56865b62a Falta
+c266f53040 {1}: {2}/{3} músicos
+339345c840 {7}/{8} músicos
+ab469cc47a Ningún miembro coincide
+a38dc9b1c9 Aún no hay miembros
+919d65eb8a  (reserva del concurso)
+fd2125cd62 {0}.º curso · {1}{2}
+16e026e7e8 Banda actual
+2a082e5cf7 Banda modelo
+668af16d7e Cargando. Toca para cancelar
+e72a9bb297 Sonando. Toca para detener
+f4735db860 {1} {0}{2}
+1ca1c622b2 Banda modelo: {0} · todos con gran nivel
+fce0bdccee  (sin aprender)
+12cdae1ae0 Banda actual: {0}{1}
+915453a340 Dificultad de la obra
+bdf6fbe424 Cuantas más estrellas, más práctica hace falta para aprender la obra. La lectura avanza más despacio tanto en la práctica de obra como en el ensayo. Los músicos con más nivel y los que tienen Lectura rápida aprenden antes. Lo que ya se ha aprendido no se pierde.
+64c93413e4 Dificultad de {1}: {2}/5
+5727e5b5f3 Dificultad
+531fc1b754 Habilidades: 
+2a71b52581 Sobre esta obra
+62289758d7 {10}Banda modelo
+e48f5bb88b {12}Banda actual
+66d8da8572 ▶ Escuchar la banda modelo
+fd8a317a7e ▶ Escuchar tu banda actual
+3eea862086  (obligatoria)
+020af8ad7a Terminó la obligatoria. Sigue la obra libre.
+45290ec359 Obligatoria {0} · Libre {1}
+ab63ca1e59 {0}: {1} · obligatoria
+50fafbb8d7 Terminó la obligatoria. Sigue dirigiendo la obra libre.
+5210f68ec3 Concurso de conjuntos: {0} ({1} músicos)
+f6dfd8b4b0 {0} músicos · {1}
+d2624038e2 {0} · grabado en {1}
+5363a89e79 Tocar con la banda
+81316d2bac Sonido actual
+900a8d33c4 Dirigir
+d1beddc1a9 Archivo cargado. Toca Continuar con esta partida.
+edbd5381aa Continuar con esta partida
+3b32fdf5c2 Puestos cambiados.
+f7504fb98d Nombre cambiado.
+98b42e0c98 Un miembro tiene algo que contar
+4763ea2f10 Ha llegado una invitación ({0})
+3011ef9458 Han llegado nuevos miembros
+9b5512b7e6 Elegir la obra del concierto anual
+e0a049ba0c Avanzaste {0} semanas{1}
+ec4769f586 No tocaría nadie. Elige al menos a un miembro.
+68c63cbcb0 Solo {0}: {1}
+2a3fa68a87 Toca otra vez para empezar de nuevo desde abril del primer año
+7b19e48b1d Empezar de nuevo
+384ab4aaa3 Aula de música
+eb0a0dc089 Unos 80 m²
+c0c5a1f44d Un sonido cercano y seco. Los metales pueden sonar fuertes y cualquier fallo se oye.
+64100eb57b Gimnasio
+5721504d4c Techo de 10 m
+da531d3bfb Techo alto, con un sonido largo y difuso. Los ecos de las paredes hacen que cueste oírse entre músicos.
+421d1badbb Escenario al aire libre
+1cf88623c8 Patio del instituto
+1e78b3e7cb Casi sin reverberación: el sonido se dispersa, con un rebote tardío desde el edificio.
+1e49d567bc Auditorio municipal
+c54199e1ba 800 butacas
+fda04074c9 Una sala polivalente con reverberación algo corta que deja oír los detalles.
+ff6ead3347 Sala del campamento
+439e273cb1 Pequeña sala de madera
+df1a9c221f Una pequeña sala con interior de madera. Su sonido cálido va bien para ensayar en conjunto.
+3d672ff828 Auditorio provincial
+bb7f8bfdfa 1.500 butacas
+feb00a5f8c La sede del concurso provincial, con unos dos segundos de reverberación rica y cálida.
+4dc4f6222e Gran auditorio · regional / nacional

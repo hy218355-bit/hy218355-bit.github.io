@@ -1,0 +1,166 @@
+5a1cd14290 Ainda não
+dcae29ce21 Melhor resultado: {0} · {1}{2}{3} · média do júri {4}
+c089ff3ea3  · Obrigatória {0}
+a95d9530ba  (Categoria {0}{1})
+ce8627a851 Concerto anual: {0} (qualidade {1})
+2c8bd1924e Vitória
+0e371a7b8c Derrota
+578c60ca7a Rival ({0}): {1}, {2} contra {3}. {4}
+13c498dcf9 Concurso de conjuntos: {0} ({1})
+600923fa70  (sua primeira turma)
+829f3ac9be Do terceiro ano que se despedem{0}: {1}
+d8c87081f4 Concurso{4}: {5}
+4f5ae365d1 {1}/{0}
+20787188d9  (entrada)
+b6356a581e  (primeiro registro no diário)
+b45265089a Desde {0}{1}
+fb4ebf5f91 Memórias
+d274c8dbb1  (já formado)
+9232569f5a Namorando: {0}{1}
+e481d459c5 Sonho: {0}
+b898038210 Todos os sonhos realizados!
+6dafd02826 Realizado
+45cc179d80 Ainda sem habilidades. Elas podem vir com o treino e as conversas.
+1ab6c6637f Evolui fácil em: {0} · graças aos seus conselhos
+0863650adf Voltar para todos
+db42098dcd Ouvir este músico
+ae28fcba02 “Estou ouvindo todo mundo com atenção.”
+436d35239d  · hoje está acima do próprio nível
+b6f920c80d  · hoje travou de nervoso
+16d9c3c904  · descansa nesta peça
+5987880598 {2}º ano · {3}{4}
+9bae817724 Segurança no palco {8}{9}{10}{11}
+9dd4e4d49c “Acho que estou ficando um pouco cansado…”
+595cc5e9b2 “Estou me sentindo pesado. O ar não entra direito.”
+b85c1d4605 “Meu som anda saindo bem melhor!”
+61a58042da “O treino da semana passada ajudou muito.”
+37e2810b9a “Eu tenho muita dificuldade com {0}…”
+acb0b65ee9 “Quero melhorar um pouco mais em {0}.”
+d344caa1ee “Só de pensar na apresentação já fico nervoso.”
+09c289e09d “Mal posso esperar pela apresentação.”
+1017235e9a “Quando vejo, estou tocando mais alto que todo mundo.”
+d2954b21f9 “Queria tocar com mais confiança.”
+3117532863 “É meu último ano. Quero tocar sem arrependimentos.”
+da3fba4127 “Quero tocar como os veteranos.”
+f6448de814 “Vou me esforçar para todo mundo remar na mesma direção.”
+38cc528476 “Vou olhar a partitura mais uma vez antes do ensaio.”
+7e47f00c25 “Nosso naipe está começando a soar mais junto.”
+6f36faecf2 Esta peça
+6def61679a “Em {0}, ainda mal consigo acompanhar a partitura.”
+00b2100b22 “Em {0}, já estou começando a fazer música de verdade.”
+98efeb9927 “Bora fazer um bom ensaio!”
+82a0a3eb3a “Tocar todo mundo junto é muito divertido.”
+2b23a86217 Lugares anteriores restaurados.
+0d270b940f Lugar vazio
+399b964d07 Sem lugar
+c800b0fdb9 Destino
+e9417018a1 Mover
+daf644cece Mandar para a reserva
+207265c0ae Trocar
+3364e3d51c Mover para este lugar
+ccb3e03088 {1}: {2} → {3}
+153bc28308 {3}: {4} → {5}
+64ad0e4b44 Descansa neste trecho
+160607b772 Descansa nesta peça
+f877f7bafe Ouvir este músico
+1aa76d9de6 Ouvir este naipe
+0ce32fe62c Naipe
+61c05304ce  carregando
+b73f08b5fc  tocando
+f844e26502 Som de {0}{1}. Toque para ouvir todos
+afe32b8494 Ouvir só {0}
+d9cce82cd8 Segurança no palco
+dc4997a7bb {0}Ouvir este músico
+379d77c418 {0}º ano · 
+6d9ea3aae7 Na época da gravação
+03c4ae546c Lugares trocados
+c7f325f13f Desfazer
+81e830aeda {2}Ouvir este naipe
+11eb9132fb Evolução desde a entrada
+de466d1fb9 Leitura · {0}
+8cc4b47e34 Hábito: {0}. {1}
+26f177f16a Nenhum hábito marcante.
+a67106acbc {4}{5}º ano · {6}
+a05214e763 Mudar nome
+d54d12f95c Nome
+0ae0692288 Até {8} caracteres
+64f71689e8 Salvar
+3a872d3e71 Trocar de lugar
+67605ec7d0 Ao trocar de instrumento, a afinação e o timbre no novo instrumento recomeçam do básico.
+a40033b637 Habilidades e hábitos
+20a7375836 Todos os anos
+a2d92a8803 1º ano
+7a5db5a1f2 2º ano
+d069055740 3º ano
+952d5129ac Todos os instrumentos
+c15ccc4dc7 Todos
+89130777cc Filtrar por instrumento: {0}
+729e65c749 Faltando · −{0} nesta peça
+d56865b62a Faltando
+c266f53040 {1}: {2}/{3} músicos
+339345c840 {7}/{8} músicos
+ab469cc47a Nenhum integrante corresponde
+a38dc9b1c9 Ainda não há integrantes
+919d65eb8a  (reserva do concurso)
+fd2125cd62 {0}º ano · {1}{2}
+16e026e7e8 Banda atual
+2a082e5cf7 Banda modelo
+668af16d7e Carregando. Toque para cancelar
+e72a9bb297 Tocando. Toque para parar
+f4735db860 {1} {0}{2}
+1ca1c622b2 Banda modelo: {0} · todos com nível alto
+fce0bdccee  (ainda não aprendida)
+12cdae1ae0 Banda atual: {0}{1}
+915453a340 Dificuldade da peça
+bdf6fbe424 Quanto mais estrelas, mais treino a peça exige. A leitura avança mais devagar tanto no treino de peças quanto no ensaio. Músicos mais fortes e quem tem Leitura rápida aprendem antes. O que já foi aprendido continua valendo.
+64c93413e4 Dificuldade de {1}: {2}/5
+5727e5b5f3 Dificuldade
+531fc1b754 Habilidades: 
+2a71b52581 Sobre esta peça
+62289758d7 {10}Banda modelo
+e48f5bb88b {12}Banda atual
+66d8da8572 ▶ Ouvir a banda modelo
+fd8a317a7e ▶ Ouvir sua banda atual
+3eea862086  (obrigatória)
+020af8ad7a A obrigatória terminou. Agora vem a peça livre.
+45290ec359 Obrigatória {0} · Livre {1}
+ab63ca1e59 {0}: {1} · obrigatória
+50fafbb8d7 A obrigatória terminou. Continue regendo a peça livre.
+5210f68ec3 Concurso de conjuntos: {0} ({1} músicos)
+f6dfd8b4b0 {0} músicos · {1}
+d2624038e2 {0} · gravado em {1}
+5363a89e79 Tocar com a banda
+81316d2bac Som atual
+900a8d33c4 Reger
+d1beddc1a9 Arquivo carregado. Toque em Continuar com este jogo salvo.
+edbd5381aa Continuar com este jogo salvo
+3b32fdf5c2 Lugares trocados.
+f7504fb98d Nome alterado.
+98b42e0c98 Um integrante tem algo para contar
+4763ea2f10 Chegou um convite ({0})
+3011ef9458 Chegaram novos integrantes
+9b5512b7e6 Escolher a peça do concerto anual
+e0a049ba0c Avançou {0} semanas{1}
+ec4769f586 Ninguém tocaria. Escolha pelo menos um integrante.
+68c63cbcb0 Só {0}: {1}
+2a3fa68a87 Toque de novo para recomeçar de abril do primeiro ano
+7b19e48b1d Recomeçar
+384ab4aaa3 Sala de música
+eb0a0dc089 Cerca de 80 m²
+c0c5a1f44d Um som próximo e seco. Os metais podem soar altos, e qualquer deslize aparece.
+64100eb57b Ginásio
+5721504d4c Teto de 10 m
+da531d3bfb Teto alto, com som longo e embolado. Os ecos das paredes dificultam que os músicos se ouçam.
+421d1badbb Palco ao ar livre
+1cf88623c8 Pátio da escola
+1e78b3e7cb Quase sem reverberação: o som se espalha, com um eco atrasado vindo do prédio.
+1e49d567bc Centro cultural
+c54199e1ba 800 lugares
+fda04074c9 Um salão multiuso com reverberação um pouco curta, que revela os detalhes.
+ff6ead3347 Salão do acampamento
+439e273cb1 Pequeno salão de madeira
+df1a9c221f Um pequeno salão com interior de madeira. O som acolhedor é ótimo para ensaios de conjunto.
+3d672ff828 Teatro estadual
+bb7f8bfdfa 1.500 lugares
+feb00a5f8c O local do concurso estadual, com cerca de dois segundos de reverberação rica e calorosa.
+4dc4f6222e Grande teatro · regional / nacional
