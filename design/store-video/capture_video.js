@@ -79,7 +79,10 @@
   show(now);await sleep(900);
   mark('B');$('#btnNow').click();await sleep(8500);stopPlay();
   // C：タップで指揮（曲の指定どおりの速さで、強弱をつけて叩く）
-  openConduct();await sleep(900);
+  // 合奏を止めた直後は開けないことがあるので、指揮の画面が出るまで開き直す
+  for(let i=0;i<50&&$('#conduct').hidden;i++){openConduct();await sleep(200);}
+  if($('#conduct').hidden)throw Error('指揮の画面が開かない');
+  await sleep(900);
   const pc=PIECES[CD.perf.pieceId],P=60/bpmAt(pc,CD.perf.interp.tempo??1,CD.perf.from)*1000;
   const pad=$('#cdPad');
   const tap=level=>{const r=pad.getBoundingClientRect();const y=r.top+r.height*(1-level);

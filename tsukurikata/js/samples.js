@@ -179,9 +179,12 @@ function playSegments(ac, dest, bank, smp, t0, t1, rate, firstOffset, srcs, onSr
     const more = segEnd < t1;
     if(first) g.gain.value = 1;
     else if(coherent){ g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(1, t + xf); }
+    // 予約が遅れて時刻が過ぎていると、WebKitは曲線の始まりを今へずらし、後の予約と重なってエラーになる。遅れたときは直線で
+    else if(t < ac.currentTime + 0.005){ g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(1, t + xf); }
     else g.gain.setValueCurveAtTime(EQ_POW.up, t, xf);
     if(more){
       if(coherent){ g.gain.setValueAtTime(1, segEnd - xf); g.gain.linearRampToValueAtTime(0, segEnd); }
+      else if(segEnd - xf < ac.currentTime + 0.005){ g.gain.setValueAtTime(1, segEnd - xf); g.gain.linearRampToValueAtTime(0, segEnd); }
       else g.gain.setValueCurveAtTime(EQ_POW.down, segEnd - xf, xf);
     }
     src.start(t, off);
@@ -330,7 +333,8 @@ class SampleVoice {
     // スラーでつなぐ音は、前の音と同じ長さ（LEG_XF）で、合わせた大きさが変わらない形（等パワー）で入れかえる
     // iPhone（WebKit）は、曲線（setValueCurveAtTime）の時間の中にほかの変化を予約するとエラーにし、そこから先の音が鳴らなくなる。
     // 曲線は、その音が曲線より長いときだけ使い、曲線が終わったところに一度値を置いてから次の変化を予約する。短い音は直線で
-    const curve = smooth && Math.min(endT, nextS) > s + LEG_XF + 0.01;
+    // 予約が遅れて s が過ぎているときも曲線を使わない（WebKitが始まりを今へずらし、次の予約と重なってエラーになる）
+    const curve = smooth && s > ac.currentTime + 0.005 && Math.min(endT, nextS) > s + LEG_XF + 0.01;
     const att = smooth ? (curve ? LEG_XF : 0.02) : joined ? Math.max(0.02, cfg.att || 0) : cfg.att || 0.008;
     if(curve){
       G.setValueCurveAtTime(EQ_POW.up.map(x => x * lv(v0)), s, LEG_XF);
@@ -355,7 +359,7 @@ class SampleVoice {
     G.linearRampToValueAtTime(lv(vEnd), tEnd);
     if(vary) this.rampTilt(td(vEnd), tEnd);
     const nextSmooth = legNext && (next.slur || next.art === 'tie');
-    if(nextSmooth && tEnd < nextS - 0.001) G.setValueCurveAtTime(EQ_POW.down.map(x => x * lv(vEnd)), nextS, LEG_XF);
+    if(nextSmooth && tEnd < nextS - 0.001 && nextS > ac.currentTime + 0.005) G.setValueCurveAtTime(EQ_POW.down.map(x => x * lv(vEnd)), nextS, LEG_XF);
     else if(legNext){ G.setValueAtTime(lv(vEnd), nextS); G.linearRampToValueAtTime(0, nextS + (next.slur ? LEG_XF : 0.03)); }
     else G.linearRampToValueAtTime(0, endT + tb.rel);
 
