@@ -1,0 +1,91 @@
+ef9bcfb33a Ser escolhidos no estadual para o regional
+cd2c7d57d1 Rumo à Categoria A
+c583074050 Entrar na Categoria A com pelo menos quinze integrantes
+01ad6a31cd O palco regional
+5c69c6d580 Chegar ao regional
+509225fd9b O palco nacional
+6c4917504d Chegar ao nacional
+86915518a3 Ouro no nacional
+c478b4c41e Ganhar ouro no nacional
+3fa22e16fc Um verão de ouro
+b494bd186c Participar de pelo menos dois concursos no ano e ganhar ouro em todos
+0ffb53ad28 Os 39 lugares ocupados
+6de41a1b34 Ter alguém em cada lugar
+4836fd3884 Ouro em conjunto
+45a5f52658 Ganhar ouro no Concurso de conjuntos
+053176bb05 Representante em conjunto
+ee8769f765 Ser escolhidos como representantes estaduais em conjunto
+e884a717a6 Um concerto anual lotado
+8ed30cc924 Atingir qualidade 80 ou mais no concerto anual
+4dda113f7e Mestre da habilidade
+5129140bea Ter um integrante com habilidade avançada (◎)
+8811f0dd77 Um professor respeitado
+14737f6aed Chegar à experiência Lv5
+b18868fec9 A primeira turma se despede
+52db440539 Ver se despedir a primeira turma que entrou com você
+d23d2828f9 Vencer o rival
+03e5d91596 Fazer mais pontos que a escola rival num concurso
+cf2875122b Dez anos à frente
+49666c152e Comandar a banda por dez anos
+d3f8456f21 A primeira turma que entrou com você se formou. A história da banda continua.
+f2185ad249 Começou o ano letivo de {0}, com {1} integrantes. Escolha a peça livre.
+cd290d4a9f {0} novos integrantes
+0e3d54bda0 Instrumentos definidos para {0}. {1} ficaram com a primeira opção.
+a19ff9b28a {0} · primeiro ensaio com os novatos
+7d7f0d7d6b Gravaram o primeiro ensaio com os novos integrantes.
+f2ea7e4d96 Digite um nome.
+5030e11bfd No máximo {0} caracteres.
+bb0e9d6931 Use letras, números ou espaços (・ー.- também valem).
+cf46962947 Já existe um integrante com esse nome.
+755e066153 {0} foi para {1}.
+edc76f3584 Toque quando a linha acender
+79972174ed Toque quando a luz chegar à linha
+2ee74850d8 Primeiro, {0} toques · {1}
+07e4fed2a5 Mínima
+eb857ae1c7 Semínima pontuada
+ff2ee6b170 Colcheia
+9e43d54a37 Semínima
+fb5a16586a Carregando a gravação…
+ccd8b0f8f4 Pular
+89ed42587d Tocando em {0}. Quem está soando acende.
+e1ea39099f Faltam {0}
+dcc8dc9f41 {0} · sua regência
+c806ef6448 Sua regência: {0} ({1})
+6f838db84f Perfeito
+004cf6a711 Bom
+aeb2625309 Adiantado
+4b97e5b867 Atrasado
+782073bf43 {0} seguidos
+e389584bbd rápido
+6233213a50 lento
+49e56c6eda aumente
+25cd2f54bd diminua
+bd750835a9 A partir daqui o andamento fica cada vez mais {0}. Ouça a banda e {1} a velocidade da regência.
+5b6dfb0dfa Se você parar de tocar na tela, a banda segue no último andamento.
+e86f1b2206 Desceu do pódio
+2ec1b599b3 A banda tocou o resto sozinha. O resultado é igual ao do Automático.
+505290fa27 Parou no meio
+f6592c5655 Reja até o fim para guardar a gravação dessa execução.
+8778ab12cc Reger de novo
+8019c1b61d Bem mais rápido que o indicado
+6e26daa127 Um pouco mais rápido que o indicado
+de8937f509 Bem mais lento que o indicado
+71d10d0e88 Um pouco mais lento que o indicado
+40ec6b3673 Quase no andamento indicado
+a3f54560a4 A regência parou no meio. A banda terminou no andamento inicial.
+4843ffbbf6 Uma regência firme deixou os músicos seguros.
+f1b313aebd O andamento oscilou em alguns pontos, mas a banda acompanhou bem.
+74a7708d8f Grandes oscilações de andamento dificultaram para quem tem ritmo fraco.
+71262c8b11 Adiantado / atrasado
+9935c6ddbf Melhor sequência
+efa3f1852a Sua regência, comparada ao Automático
+8cd020f6ce +{0} pontos
+63b707ce2f Comparado ao Automático
+2ca16d8fbf −{0} pontos
+5957c59454 . Tocar bem no tempo ajuda os músicos a entrar juntos
+20ed6f7a57 Quase igual ao Automático
+0f37a8919c Fim da execução
+b2615298c6 Andamento médio {0}
+56e7a2b46b Estabilidade
+c5c9ad4255 Esta execução ficou em “Gravação”. Salve com a reverberação do local e ouça quantas vezes quiser.
+fb142318e4 {5}Ouvir de novo

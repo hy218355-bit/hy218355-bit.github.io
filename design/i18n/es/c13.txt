@@ -1,0 +1,91 @@
+ef9bcfb33a Ser seleccionados en el provincial para el regional
+cd2c7d57d1 A la Categoría A
+c583074050 Participar en la Categoría A con al menos quince miembros
+01ad6a31cd El escenario regional
+5c69c6d580 Llegar al regional
+509225fd9b El escenario nacional
+6c4917504d Llegar al nacional
+86915518a3 Oro en el nacional
+c478b4c41e Ganar oro en el nacional
+3fa22e16fc Un verano de oro
+b494bd186c Participar en al menos dos concursos en un año y ganar oro en todos
+0ffb53ad28 Los 39 puestos ocupados
+6de41a1b34 Tener a alguien en cada puesto
+4836fd3884 Oro en conjuntos
+45a5f52658 Ganar oro en el Concurso de conjuntos
+053176bb05 Representantes en conjuntos
+ee8769f765 Ser seleccionados como representantes provinciales en conjuntos
+e884a717a6 Un concierto anual lleno
+8ed30cc924 Lograr una calidad de 80 o más en el concierto anual
+4dda113f7e Un maestro de su habilidad
+5129140bea Tener a alguien con una habilidad avanzada (◎)
+8811f0dd77 Un responsable de prestigio
+14737f6aed Alcanzar experiencia docente Lv5
+b18868fec9 Se retira la primera generación
+52db440539 Ver retirarse a la primera generación que entró contigo
+d23d2828f9 Vencer al rival
+03e5d91596 Superar en puntos a la escuela rival en un concurso
+cf2875122b Diez años al frente
+49666c152e Dirigir la banda durante diez años
+d3f8456f21 Se graduó la primera generación que entró contigo. La historia de la banda continúa.
+f2185ad249 Empieza el curso {0}, con {1} miembros. Elige la obra libre.
+cd290d4a9f {0} miembros nuevos
+0e3d54bda0 Instrumentos asignados a {0}. {1} consiguieron su primera opción.
+a19ff9b28a {0} · primer ensayo con los nuevos
+7d7f0d7d6b Grabaron el primer ensayo con los nuevos miembros.
+f2ea7e4d96 Escribe un nombre.
+5030e11bfd Usa como máximo {0} caracteres.
+bb0e9d6931 Usa letras, números o espacios (también ・ー.-).
+cf46962947 Ya hay un miembro con ese nombre.
+755e066153 {0} pasó a {1}.
+edc76f3584 Toca cuando se ilumine la línea
+79972174ed Toca cuando la luz llegue a la línea
+2ee74850d8 Primero, {0} toques · {1}
+07e4fed2a5 Blanca
+eb857ae1c7 Negra con puntillo
+ff2ee6b170 Corchea
+9e43d54a37 Negra
+fb5a16586a Cargando la grabación…
+ccd8b0f8f4 Saltar
+89ed42587d Tocando en {0}. Se iluminan los músicos que suenan.
+e1ea39099f Faltan {0}
+dcc8dc9f41 {0} · tu dirección
+c806ef6448 Tu dirección: {0} ({1})
+6f838db84f Perfecto
+004cf6a711 Bien
+aeb2625309 Pronto
+4b97e5b867 Tarde
+782073bf43 {0} seguidos
+e389584bbd rápido
+6233213a50 lento
+49e56c6eda sube
+25cd2f54bd baja
+bd750835a9 Desde aquí el tempo se vuelve cada vez más {0}. Escucha a la banda y {1} la velocidad de tu dirección.
+5b6dfb0dfa Si dejas de tocar, la banda sigue con tu último tempo.
+e86f1b2206 Bajaste del podio
+2ec1b599b3 La banda tocó el resto por su cuenta. El resultado es igual que en Automático.
+505290fa27 Detenido a mitad
+f6592c5655 Dirige hasta el final para guardar la grabación de esa interpretación.
+8778ab12cc Dirigir de nuevo
+8019c1b61d Mucho más rápido de lo indicado
+6e26daa127 Algo más rápido de lo indicado
+de8937f509 Mucho más lento de lo indicado
+71d10d0e88 Algo más lento de lo indicado
+40ec6b3673 Casi el tempo indicado
+a3f54560a4 La dirección se detuvo a mitad. La banda terminó con el tempo inicial.
+4843ffbbf6 Una dirección firme dio seguridad a los músicos.
+f1b313aebd El tempo osciló en algunos puntos, pero la banda siguió bien.
+74a7708d8f Las grandes oscilaciones de tempo costaron más a quienes tienen el ritmo flojo.
+71262c8b11 Pronto / tarde
+9935c6ddbf Mejor racha
+efa3f1852a Tu dirección, frente a Automático
+8cd020f6ce +{0} puntos
+63b707ce2f Frente a Automático
+2ca16d8fbf −{0} puntos
+5957c59454 . Tocar justo en el pulso ayuda a que los músicos entren juntos
+20ed6f7a57 Casi igual que en Automático
+0f37a8919c Fin de la interpretación
+b2615298c6 Tempo medio {0}
+56e7a2b46b Estabilidad
+c5c9ad4255 Esta interpretación quedó en «Grabación». Puedes guardarla con la reverberación de la sala y escucharla cuando quieras.
+fb142318e4 {5}Escuchar de nuevo

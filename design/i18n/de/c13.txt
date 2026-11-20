@@ -1,0 +1,91 @@
+ef9bcfb33a Beim Landeswettbewerb für den Regionalwettbewerb ausgewählt werden
+cd2c7d57d1 In Klasse A
+c583074050 Mit mindestens fünfzehn Mitgliedern in Klasse A antreten
+01ad6a31cd Die Regionalbühne
+5c69c6d580 Zum Regionalwettbewerb kommen
+509225fd9b Die Bundesbühne
+6c4917504d Zum Bundeswettbewerb kommen
+86915518a3 Gold beim Bundeswettbewerb
+c478b4c41e Beim Bundeswettbewerb Gold gewinnen
+3fa22e16fc Ein goldener Sommer
+b494bd186c In einem Jahr bei mindestens zwei Wettbewerben antreten und überall Gold holen
+0ffb53ad28 Alle 39 Plätze besetzt
+6de41a1b34 Jeden Platz mit einem Mitglied besetzen
+4836fd3884 Ensemble-Gold
+45a5f52658 Beim Ensemblewettbewerb Gold gewinnen
+053176bb05 Ensemble-Landesvertreter
+ee8769f765 Beim Ensemblewettbewerb als Landesvertreter ausgewählt werden
+e884a717a6 Ein volles Jahreskonzert
+8ed30cc924 Beim Jahreskonzert eine Qualität von mindestens 80 erreichen
+4dda113f7e Meister einer Fähigkeit
+5129140bea Ein Mitglied mit fortgeschrittener Fähigkeit (◎) haben
+8811f0dd77 Angesehene Betreuung
+14737f6aed Erfahrung Lv5 erreichen
+b18868fec9 Der erste Jahrgang geht
+52db440539 Den ersten Jahrgang, der mit dir begann, verabschieden
+d23d2828f9 Den Rivalen schlagen
+03e5d91596 Bei einem Wettbewerb mehr Punkte als die Rivalenschule holen
+cf2875122b Zehn Jahre Betreuung
+49666c152e Die Band zehn Jahre lang betreuen
+d3f8456f21 Der erste Jahrgang, der mit dir begann, hat die Schule abgeschlossen. Die Geschichte der Band geht weiter.
+f2185ad249 Das Schuljahr {0} hat begonnen, mit {1} Mitgliedern. Wähl ein Selbstwahlstück.
+cd290d4a9f {0} neue Mitglieder
+0e3d54bda0 Instrumente für {0} verteilt. {1} bekamen ihren Wunsch.
+a19ff9b28a {0} · erste Probe mit den Neuen
+7d7f0d7d6b Die erste Probe mit den neuen Mitgliedern aufgenommen.
+f2ea7e4d96 Bitte einen Namen eingeben.
+5030e11bfd Höchstens {0} Zeichen.
+bb0e9d6931 Buchstaben, Ziffern oder Leerzeichen (auch ・ー.-).
+cf46962947 Diesen Namen hat schon jemand.
+755e066153 {0} auf {1} versetzt.
+edc76f3584 Tippen, wenn die Linie leuchtet
+79972174ed Tippen, wenn das Licht die Linie erreicht
+2ee74850d8 Zuerst {0}-mal tippen · {1}
+07e4fed2a5 Halbe Note
+eb857ae1c7 Punktierte Viertel
+ff2ee6b170 Achtelnote
+9e43d54a37 Viertelnote
+fb5a16586a Aufnahme wird geladen …
+ccd8b0f8f4 Überspringen
+89ed42587d Auftritt in {0}. Wer spielt, leuchtet auf.
+e1ea39099f Noch {0}
+dcc8dc9f41 {0} · dein Dirigat
+c806ef6448 Dein Dirigat: {0} ({1})
+6f838db84f Perfekt
+004cf6a711 Gut
+aeb2625309 Zu früh
+4b97e5b867 Zu spät
+782073bf43 {0} in Folge
+e389584bbd schneller
+6233213a50 langsamer
+49e56c6eda erhöhe
+25cd2f54bd verringere
+bd750835a9 Ab hier wird das Tempo allmählich {0}. Hör auf die Band und {1} dein Dirigiertempo.
+5b6dfb0dfa Wenn du aufhörst zu tippen, spielt die Band im letzten Tempo weiter.
+e86f1b2206 Vom Pult gestiegen
+2ec1b599b3 Die Band spielte den Rest allein. Das Ergebnis ist wie bei Automatisch.
+505290fa27 Vorzeitig beendet
+f6592c5655 Dirigiere bis zum Ende, um eine Aufnahme davon zu behalten.
+8778ab12cc Noch einmal dirigieren
+8019c1b61d Deutlich schneller als angegeben
+6e26daa127 Etwas schneller als angegeben
+de8937f509 Deutlich langsamer als angegeben
+71d10d0e88 Etwas langsamer als angegeben
+40ec6b3673 Fast im angegebenen Tempo
+a3f54560a4 Das Dirigat brach ab. Die Band spielte im Anfangstempo zu Ende.
+4843ffbbf6 Ein stabiles Dirigat gab den Spielern Sicherheit.
+f1b313aebd Das Tempo schwankte stellenweise, aber die Band folgte gut.
+74a7708d8f Starke Temposchwankungen machten es rhythmisch Schwächeren schwer.
+71262c8b11 Früh / spät
+9935c6ddbf Beste Serie
+efa3f1852a Dein Dirigat im Vergleich zu Automatisch
+8cd020f6ce +{0} Punkte
+63b707ce2f Im Vergleich zu Automatisch
+2ca16d8fbf −{0} Punkte
+5957c59454 . Genau auf den Schlag tippen hilft, gemeinsam einzusetzen
+20ed6f7a57 Etwa wie bei Automatisch
+0f37a8919c Auftritt beendet
+b2615298c6 Durchschnittstempo {0}
+56e7a2b46b Stabilität
+c5c9ad4255 Dieser Auftritt ist unter „Aufnahme“ gespeichert. Exportiere ihn mit dem Hall des Saals oder hör ihn jederzeit wieder an.
+fb142318e4 {5}Noch einmal hören

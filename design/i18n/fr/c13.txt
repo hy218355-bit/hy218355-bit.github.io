@@ -1,0 +1,91 @@
+ef9bcfb33a Être qualifié au départemental pour le régional
+cd2c7d57d1 Vers la Division A
+c583074050 Concourir en Division A avec au moins quinze membres
+01ad6a31cd La scène régionale
+5c69c6d580 Aller au régional
+509225fd9b La scène nationale
+6c4917504d Aller au national
+86915518a3 Or au national
+c478b4c41e Gagner l'or au national
+3fa22e16fc Un été en or
+b494bd186c Participer à au moins deux concours dans l'année et décrocher l'or à chacun
+0ffb53ad28 Les 39 places occupées
+6de41a1b34 Avoir quelqu'un à chaque place
+4836fd3884 Or en ensemble
+45a5f52658 Gagner l'or au Concours d'ensembles
+053176bb05 Représentant en ensemble
+ee8769f765 Être sélectionné comme représentant départemental en ensemble
+e884a717a6 Un concert annuel complet
+8ed30cc924 Atteindre une qualité d'au moins 80 au concert annuel
+4dda113f7e Un maître de sa compétence
+5129140bea Avoir un membre avec une compétence avancée (◎)
+8811f0dd77 Un professeur reconnu
+14737f6aed Atteindre le savoir-faire Lv5
+b18868fec9 La première promo part
+52db440539 Voir partir la première promo arrivée avec vous
+d23d2828f9 Battre le rival
+03e5d91596 Dépasser le lycée rival au concours
+cf2875122b Dix ans de direction
+49666c152e Diriger l'orchestre pendant dix ans
+d3f8456f21 La première promo arrivée avec vous a obtenu son diplôme. L'histoire de l'orchestre continue.
+f2185ad249 L'année {0} commence, avec {1} membres. Choisissez le morceau libre.
+cd290d4a9f {0} nouveaux membres
+0e3d54bda0 Instruments attribués à {0}. {1} ont obtenu leur premier choix.
+a19ff9b28a {0} · première répétition avec les nouveaux
+7d7f0d7d6b Première répétition avec les nouveaux membres enregistrée.
+f2ea7e4d96 Saisissez un nom.
+5030e11bfd {0} caractères maximum.
+bb0e9d6931 Lettres, chiffres ou espaces (・ー.- aussi).
+cf46962947 Un membre porte déjà ce nom.
+755e066153 {0} déplacé vers {1}.
+edc76f3584 Touchez quand la ligne s'allume
+79972174ed Touchez quand la lumière atteint la ligne
+2ee74850d8 D'abord {0} touches · {1}
+07e4fed2a5 Blanche
+eb857ae1c7 Noire pointée
+ff2ee6b170 Croche
+9e43d54a37 Noire
+fb5a16586a Chargement de l'enregistrement…
+ccd8b0f8f4 Passer
+89ed42587d Concert à {0}. Les musiciens qui jouent s'allument.
+e1ea39099f Encore {0}
+dcc8dc9f41 {0} · votre direction
+c806ef6448 Votre direction : {0} ({1})
+6f838db84f Parfait
+004cf6a711 Bien
+aeb2625309 En avance
+4b97e5b867 En retard
+782073bf43 {0} d'affilée
+e389584bbd rapide
+6233213a50 lent
+49e56c6eda augmentez
+25cd2f54bd réduisez
+bd750835a9 À partir d'ici, le tempo devient de plus en plus {0}. Écoutez l'orchestre et {1} la vitesse de votre battue.
+5b6dfb0dfa Si vous arrêtez de toucher, l'orchestre continue à votre dernier tempo.
+e86f1b2206 A quitté le pupitre de chef
+2ec1b599b3 L'orchestre a joué la suite seul. Le résultat est le même qu'en Auto.
+505290fa27 Arrêté en cours
+f6592c5655 Dirigez jusqu'au bout pour garder l'enregistrement de cette exécution.
+8778ab12cc Diriger à nouveau
+8019c1b61d Bien plus rapide qu'indiqué
+6e26daa127 Un peu plus rapide qu'indiqué
+de8937f509 Bien plus lent qu'indiqué
+71d10d0e88 Un peu plus lent qu'indiqué
+40ec6b3673 Presque au tempo indiqué
+a3f54560a4 La direction s'est arrêtée en cours. L'orchestre a fini au tempo de départ.
+4843ffbbf6 Une direction stable a mis les musiciens en confiance.
+f1b313aebd Le tempo a fluctué par endroits, mais l'orchestre a bien suivi.
+74a7708d8f De grands écarts de tempo ont gêné surtout ceux qui ont un rythme fragile.
+71262c8b11 Avance / retard
+9935c6ddbf Meilleure série
+efa3f1852a Votre direction, par rapport à Auto
+8cd020f6ce +{0} points
+63b707ce2f Par rapport à Auto
+2ca16d8fbf −{0} points
+5957c59454 . Toucher pile sur le temps aide les musiciens à attaquer ensemble
+20ed6f7a57 À peu près comme en Auto
+0f37a8919c Exécution terminée
+b2615298c6 Tempo moyen {0}
+56e7a2b46b Stabilité
+c5c9ad4255 Cette exécution est dans « Enregistrement ». Exportez-la avec la réverbération de la salle ou réécoutez-la quand vous voulez.
+fb142318e4 {5}Réécouter
