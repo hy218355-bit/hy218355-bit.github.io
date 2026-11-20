@@ -12,11 +12,16 @@ INK, PAPER, BRASS = '#203d47', '#f3f0e7', '#b8914c'
 W, H = (886, 1920) if DEV == 'iphone' else (1200, 1600)
 # 区間：目印からの秒（台本の区切り A・B・C・stamp からの位置）と長さ。合計15〜30秒
 CUTS = [('A', 0.4, 5.4), ('B', 0.4, 6.6), ('C', -0.3, 7.0), ('stamp', -2.6, 4.8)]
+# 字幕：最初は下手 → 少しずつ上手くなる、が伝わる順に。小さな見出し（真鍮色）は最初と最後に、遊びの種類を出す
 COPY = {
- 'ja': [('1年目の4月。部員は5人', 'はじめての合奏'), ('3年目。39人の合奏', '育てたぶんだけ、音が変わる'),
-        ('タップで指揮する', 'テンポも強弱も、あなたの手で'), ('めざせ、金賞', 'コンクールの結果発表')],
- 'en': [('Year 1, April: five players', 'Their very first rehearsal'), ('Year 3: a band of 39', 'Grow your band. Hear the change.'),
-        ('Tap to conduct', 'Set the tempo and dynamics yourself'), ('Go for gold', 'Competition results')],
+ 'ja': [('吹奏楽育成シミュレーション', '最初は下手でも', '1年目の4月。部員は5人'),
+        (None, '少しずつ上手くなっていく', '3年目。39人で同じ曲を'),
+        (None, 'タップで指揮する', 'テンポも強弱も、あなたの手で'),
+        ('吹奏楽育成シミュレーション', 'めざせ、金賞', 'コンクールの結果発表')],
+ 'en': [('A school band training sim', 'They start out shaky', 'Year 1, April: five players'),
+        (None, 'Then they get better', 'Year 3: the same piece with 39 players'),
+        (None, 'Tap to conduct', 'Set the tempo and dynamics yourself'),
+        ('A school band training sim', 'Go for gold', 'Competition results')],
 }[LANG]
 work = SRC / f'build-{LANG}-{DEV}'; work.mkdir(exist_ok=True)
 info = json.loads((SRC / 'marks.json').read_text())
@@ -26,26 +31,36 @@ t_flash = marks['flash']
 CROP = {'ipad': [[20, 430, 1250, 1667], [20, 430, 1250, 1667], [252, 70, 1560, 2080], [352, 70, 1360, 1813]], 'iphone': [None] * 4}[DEV]
 segs = [dict(src=(marks[k] - t_flash) / 1000 + off, dur=dur, captionAt='bottom', **({'crop': c} if c else {})) for (k, off, dur), c in zip(CUTS, CROP)]
 
-# 字幕：上の帯（紺）に、大きな一行と小さな一行
-band = 270 if DEV == 'iphone' else 250
-big, small = (60, 34) if DEV == 'iphone' else (64, 34)
-items = []
-for i, (a, b) in enumerate(COPY):
-  font = 'system' if LANG == 'ja' else 'avenir'
-  items.append(dict(text=a, bold=True, size=big, color=PAPER, maxWidth=W - 120, font=font, lang=LANG, out=str(work / f'cap{i}a.png')))
-  items.append(dict(text=b, bold=False, size=small, color='#d6ded8', maxWidth=W - 120, font=font, lang=LANG, out=str(work / f'cap{i}b.png')))
-(work / 'items.json').write_text(json.dumps(items, ensure_ascii=False))
-subprocess.run([TEXT, str(work / 'items.json'), str(work / 'results.json')], check=True)
-res = {r['out']: r for r in json.loads((work / 'results.json').read_text())}
+# 字幕：下の帯（紺）に、小さな見出し・大きな一行・小さな一行。大きな一行は全区間で同じ大きさにそろえる
+band = 300 if DEV == 'iphone' else 290
+margin = 56
+SIZE = {'kicker': 30, 'big': 66 if LANG == 'ja' else 64, 'small': 36}
+PITCH = {'kicker': 1.55, 'big': 1.3, 'small': 1.3}
+COLOR = {'kicker': BRASS, 'big': PAPER, 'small': '#d6ded8'}
+font = 'system' if LANG == 'ja' else 'avenir'
+def lines(i):
+  return [(r, t) for r, t in zip(('kicker', 'big', 'small'), COPY[i]) if t]
+def render(big):
+  items = [dict(text=t, bold=r != 'small', size=big if r == 'big' else SIZE[r], color=COLOR[r], maxWidth=W - margin * 2, font=font, lang=LANG,
+                out=str(work / f'cap{i}{r}.png')) for i in range(len(COPY)) for r, t in lines(i)]
+  (work / 'items.json').write_text(json.dumps(items, ensure_ascii=False))
+  subprocess.run([TEXT, str(work / 'items.json'), str(work / 'results.json')], check=True)
+  return {r['out']: r for r in json.loads((work / 'results.json').read_text())}
+res = render(SIZE['big'])
+big = min(r['size'] for o, r in res.items() if o.endswith('big.png'))
+if big < SIZE['big']: res = render(big)
 for i in range(len(COPY)):
   im = Image.new('RGBA', (W, band), INK)
   d = ImageDraw.Draw(im)
-  d.line((60, 3, W - 60, 3), fill=BRASS, width=3)
-  a, b = Image.open(work / f'cap{i}a.png').convert('RGBA'), Image.open(work / f'cap{i}b.png').convert('RGBA')
-  ra, rb = res[str(work / f'cap{i}a.png')], res[str(work / f'cap{i}b.png')]
-  y = round(band * 0.30 - ra['top']) if 'top' in ra else 70
-  im.alpha_composite(a, (60, max(0, y)))
-  im.alpha_composite(b, (60, max(0, round(band * 0.30 + big * 1.25 - rb.get('top', 0)))))
+  d.line((margin, 3, W - margin, 3), fill=BRASS, width=3)
+  ls = lines(i)
+  sizes = [big if r == 'big' else SIZE[r] for r, _ in ls]
+  block = sum(z * PITCH[r] for (r, _), z in zip(ls, sizes)) - sizes[-1] * (PITCH[ls[-1][0]] - 1)
+  y = (band + 3 - block) / 2
+  for (r, _), z in zip(ls, sizes):
+    path = work / f'cap{i}{r}.png'
+    im.alpha_composite(Image.open(path).convert('RGBA'), (margin, max(0, round(y - res[str(path)]['top']))))
+    y += z * PITCH[r]
   im.save(work / f'caption{i}.png')
 for s, i in zip(segs, range(len(COPY))): s['caption'] = str(work / f'caption{i}.png')
 
