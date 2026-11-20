@@ -1,0 +1,120 @@
+7c77f977c1 Bir hafta kadar tuhaflık oldu, sonra her şey sessizce eski haline döndü.
+a0422bc285 {0} ({1}) enstrümanını parlatmaya bayılıyor gibi. “Zamanın nasıl geçtiğini anlamıyorum.”
+2c24161f67 Bu özen sesine de yansır
+87ea7ac540 Memnun görünen {0}, pırıl pırıl enstrümanla uzun seslere başladı.
+88a533a371 Bölüm enstrümanlarının bakımına yardım etmesini iste
+7ea476b968 {0} bölüme enstrüman bakımını gösterdi. Herkesin enstrümanı daha rahat çalmaya başladı.
+b7b4b7cd69 {0} ({1}) dedi ki: “Ortaokuldan bir arkadaşım {2} bandosunda. Yarışmada ona kesinlikle yenilmek istemiyorum.”
+e2a4a858eb Güzel bir hedef. Çalışmayı birlikte planlayalım
+b5117c63c3 {0}, zayıf yanlarından başlayarak her gün biraz çalışmayı planladı.
+5a8cf54221 Arkadaşının bandosundan da öğrenebilirsin
+c080b1e868 {0} arkadaşının okul konserine gitti ve anlattı: “Kalın sesleri müthişti.”
+5ca800682b Provadan sonra {0} ({1}) utangaçça söyledi: “O prova beni o kadar etkiledi ki az kalsın ağlıyordum.”
+04f02a7253 O duygu da müziğin parçası
+5443a3d00d Provada neredeyse gözyaşlarına boğuldu ve o duygunun da müziğin parçası olduğunu duydu.
+3ff44706d1 {0} utangaçça gülümsedi.
+a2d7b41178 Seni etkileyen anı partisyonda işaretle
+191f9dc875 {0}, melodinin tiz notaya tırmandığı yeri yuvarlak içine aldı.
+c9b5a7780b {0} ({1}) içini döktü: “Bir gün şeflik yapmak istiyorum.”
+31dd13a047 Önce partisyonun tamamını okumak ister misin?
+7d1355355a {0} partisyonu ödünç aldı. “Diğer partilerin bunca şey yaptığını bilmiyordum.”
+0c3ad92748 Temel provayı yönetmeyi dene
+5fdbedd8db Temel provayı {0} yönetti. Üyeler ciddi yüzlerle izledi.
+6d3e4f9546 {0} ({1}) bir defter uzattı. “Bir eser yazmayı denedim. Tuhaf mı duyuluyor?”
+c03cd3b10a Bölüm bir çalsın
+b0419e9804 Bölüm kendi yazdığı eseri çaldı.
+5adb9e3d86 Bölüm kısa eseri çalarken {0} neredeyse ağlayarak dinledi.
+7bce9bc9be Akorların nasıl çalıştığını da öğren
+46bd85977e Ona bir armoni kitabı verdin. “Burada bu yüzden tınlıyormuş,” dedi {0} başını sallayarak.
+547a62e6ac {0} ({1}) özür diledi. “Tren rötarları yüzünden sabah çalışmasına hep geç kalıyorum.”
+e05cb8be1c Sabah çalışmasını zorlama
+4f65c6a97d {0} rahatlamış göründü. Onun yerine okuldan sonra erken geliyor.
+439df3f80e Bir önceki trene binmeyi dener misin?
+be1b1f8c3c {0} bir önceki trene binip sessiz müzik odasında tek başına uzun ses çalmaya başladı.
+c9c3fb1ca5 {0} ({1}) dedi ki: “Hem sınıf etkinliği hem bando için elimden geleni yapmak istiyorum.”
+7d48dce532 İkisini de düzgünce yapalım
+dd21036855 {0} teneffüslerde sınıf işlerine, okuldan sonra bandoya koşturdu.
+31553fd684 Müziğini sınıf etkinliğinde de kullan
+57605247ff {0} sınıf etkinliğinde çalacak. Bando için de iyi bir tanıtım gibi.
+3f67083de0 {0} ({1}) danışmaya geldi. “Son zamanlarda bandoda biraz gerginlik var.”
+074b6eb9d3 Ortamı daha samimi yapmaya yardım eder misin?
+73745981cf Danışman, bandonun havasını yükseltmeye yardım etmesini istedi.
+e62c2555a4 {0} aralarda herkesle sohbet etti. Müzik odasına kahkahalar geri döndü.
+45dacb6de0 Herkesin konuşacağı bir zaman ayır
+6f299366be Çalışmadan önce herkes halka olup oturdu. Söylemesi zor bazı şeyler sonunda dile geldi.
+824ed44638 {0} ({1}) dedi ki: “Yandaki bölümle akordu tutturamıyorum. Kendi notamı kaybetmeye başlıyorum.”
+288c519c6d Akort cihazına bakmadan kendi sesini dinle
+5d16bc1b11 {0} gözlerini kapatıp kendi notasıyla akort cihazının sesi arasındaki vuruları dinlemeye başladı.
+cb017ab75b Bölümler arasında akorları akort et
+ff3e03918d İki bölüm bir akor tuttu. Akort oturunca müzisyenler birbirine bakıp gülümsedi.
+7e1864f176 {0} ({1}) çekinerek sordu: “En sevdiğim sanatçının konseri var. Hafta sonu çalışmasını kaçırabilir miyim?”
+3d750b2497 Git ve keyfini çıkar
+b5ed453907 Pazartesi {0} sürekli bisten bahsetti. Sesi bile daha parlaktı.
+bc9f435c63 Profesyonellerin sahne duruşundan öğren
+b8299dabd4 “Sahnedekiler seyirciye gerçekten bakıyor,” diye anlattı {0}.
+70b19b0b7a {0} ({1}) dedi ki: “Bir gün kendi enstrümanım olsun istiyorum. Ama çok pahalılar…”
+5a709b86bf O güne kadar bandonun enstrümanına iyi bak
+a0579dd069 {0} okulun enstrümanını özenle kutusuna koydu. “Bunun sesi çok güzel.”
+8a29ddeea6 Mağazada birkaçını denemek ister misin?
+b50984cd08 İzin gününde bir mağazada enstrüman denedi. “İyi enstrümanlar nefesi ne kadar kolay alıyor!” dedi heyecanla.
+3749f5b66a {0} ({1}) sordu: “Bir sonraki performansta ellerimin yine titreyeceğinden şimdiden korkuyorum.”
+561da707c8 Çalmadan önceki ritüeli seç
+c5981422f4 Çalmadan önce derin nefes alıp ilk notayı hayal etmeye karar verdi.
+97eec98d72 {0} partisinin kenarına “Derin nefes. İlk nota.” yazdı.
+0051c44997 Başkalarının önünde çalmaya devam et
+8707e590ac Her gün bir kez bölümün önünde çaldı. Üçüncü gün elleri artık titremiyordu.
+b5c434ac3a Bando başkanı {0} ({1}) çalışmadan sonra kaldı. “Başkanım ama herkesi bir araya getiremiyorum…”
+56c308ca83 İşi başkan yardımcısı ve bölüm şefleriyle paylaş
+9998fff223 Başkanlık işini tek başına taşımak yerine paylaşmaya karar verdi.
+7bb44194da Ertesi gün {0}, başkan yardımcısı ve bölüm şeflerini toplayıp görevleri paylaştırdı. Ortam hafifledi.
+0357c32d41 Önce kendi çalışınla öncülük et
+11a4b8b371 {0} herkesten önce gelip uzun seslere başladı.
+877516dda8 Bölüm şefi {0} ({1}) dedi ki: “Bölümümüzün sesi birleşmiyor. Kötü mü öğretiyorum?”
+bf182a483f Bölüm olarak yavaşça akort etmeye zaman ayır
+da1f1d6a3d {0} bölümü, müzik odasının bir köşesinde akort cihazına bakmadan kulakla akort etmeye başladı.
+3d338ea451 İyi gidenleri de öv
+2fd10221c5 {0} bir küçüğün sesini övünce onun yüzü aydınlandı.
+b2234f38c8 Yeni üye {0} ({1}) sessizce söyledi: “Lise bandosu sandığımdan zor… Yetişebilecek miyim?”
+da1abd5bfc Herkes oradan başlar. Acele etme
+e99112c9f4 Yeni üyeyken acele etmemesi söylenince rahatladı.
+811c16fb2d {0} biraz gevşemiş göründü.
+9f9d9dc096 Bölümdeki büyüklere sor
+832a01ead5 Bir büyük, enstrümanın nasıl kurulacağından başladı. Çalışmadan sonra bölüm istasyona birlikte yürüdü.
+21ef042271 {0} ({1}) serbest eserin partisine baktı. “Burası solo… Gerçekten çalabilir miyim?”
+38cf9053ff Birlikte azar azar çalışalım
+b6d8b1a908 Serbest eserdeki soloyu danışmanla azar azar çalıştı.
+0325a2c4b6 Okuldan sonra {0} solo pasajı yavaşça, tekrar tekrar çaldı.
+8400e750f0 Çalarken sahneyi hayal et
+60ca852ed1 {0} gözlerini kapatıp salondaki seyirciyi hayal etti. Ses biraz güçlendi.
+f03f502826 Seçmelerden sonra yedekteki son sınıf {0} ({1}) sessizce söyledi: “Son yarışmamda çalmak istiyordum…”
+ead32bcb19 Yıllık konserde en güzel sesini ver
+95d1589cf7 Son yarışmada çalamadı ama yıllık konserde en güzel sesini vermeye karar verdi.
+46fde01544 O günden itibaren {0} yıllık konser eserini çalışmaya başladı.
+bd0ee8b6ca Sahne arkasından herkese destek ol
+932cf95310 Yarışmada bandoya sahne arkasından destek oldu.
+661ae8158d “Enstrüman taşımayı ve tezahüratı bana bırakın,” dedi {0} gülümseyerek.
+795017f960 Yarışmadan sonra son sınıf {0} ({1}) dedi ki: “Çok üzgünüm… ve gelecek yıl burada olmayacağım.”
+54681305aa O duyguyu küçüklere aktar
+2ec932cecc Yarışma umutlarını küçüklere emanet etti.
+5dd60def83 {0} küçükleri topladı ve yarışmanın öğrettiklerini paylaştı. Herkes dikkatle dinledi.
+e97a1ac431 Cevabını yıllık konserde ver
+fdce0ced91 “Harika bir yıllık konser vereceğiz,” dedi {0} ileriye bakarak.
+e6be8c6e5a {0} ({1}) gözlerinin içine baktı. “Sizce bu bando gerçekten ulusalı hedefleyebilir mi?”
+f31bd2f337 Hedefleyelim ve bunun için çalışalım
+7d286c4648 Danışmana ulusalı ciddi şekilde hedefleyeceğine söz verdi.
+b55f587892 Haber bandoya yayıldı. Ertesi günkü prova her zamankinden odaklıydı.
+624c53826e Her performansı tek tek ele alalım
+9f350c875f “Önce bir sonraki performans,” dedi {0} başını sallayarak.
+be95a97175 {0} ({1}) dedi ki: “Geçenlerde bir mezun geldi ve bu bandonun çok değiştiğini söyledi.”
+be208404d2 Bu bandoyu birlikte kurdunuz
+9e16727194 Mutlu görünen {0}, eski bir bando fotoğrafını kulüp odasının duvarına astı.
+74b7f2fe16 Şimdi onu kendi döneminizin bandosu yapın
+41eb613e8e “Dönemimizin sesini bırakmak istiyorum,” dedi {0}.
+f706a028d4 {0} ({1}) sessizce söyledi: “Kalın partiler pek fark edilmiyor…”
+714bdc9ba6 Kalın sesler bandonun temelidir
+96fdfc327f Kalın seslerin temel olduğunu duymak, kendi partisini sevmesini sağladı.
+c1013a3454 {0} partisi olmadan bando birden ağırlıksız ve kararsız duyuldu. {1} biraz dikleşti.
+9f38f3a629 Kalın partilerin melodi çaldığı bir eser ara
+3f8ffdb382 {0}, kalın seslerin melodiyi taşıdığı eserler bulup aralarda çaldı.
+fc9d94251f Vurmalıcı {0} iç çekti. “Çok sık enstrüman değiştiriyoruz. Hatırlanacak o kadar şey var ki…”
+49d11a7ae7 Her enstrüman için bir defter tut

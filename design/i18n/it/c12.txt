@@ -1,0 +1,120 @@
+7c77f977c1 Per una settimana c'è stato imbarazzo, poi tutto è tornato tranquillamente come prima.
+a0422bc285 {0} ({1}) adora lucidare il suo strumento. «Perdo la cognizione del tempo.»
+2c24161f67 Quella cura si sentirà anche nel suono
+87ea7ac540 Contento, {0} ha cominciato le note lunghe sullo strumento lucente.
+88a533a371 Affidagli la cura degli strumenti della sezione
+7ea476b968 {0} ha mostrato alla sezione come curare gli strumenti. Ora suonano tutti più liberi.
+b7b4b7cd69 {0} ({1}) ha detto: «Un amico delle medie è nella banda di {2}. Al concorso non voglio proprio perdere.»
+e2a4a858eb Bell'obiettivo. Pianifichiamo lo studio insieme
+b5117c63c3 {0} ha programmato un po' di studio ogni giorno, partendo dai punti deboli.
+5a8cf54221 Puoi imparare anche dalla banda del tuo amico
+c080b1e868 {0} è andato al concerto della scuola dell'amico e ha raccontato: «I loro bassi erano incredibili.»
+5ca800682b Dopo la prova, {0} ({1}) ha detto timido: «Quella prova mi ha emozionato al punto che quasi piangevo.»
+04f02a7253 Anche quel sentimento è musica
+5443a3d00d Quasi commosso fino alle lacrime in prova, si è sentito dire che anche quel sentimento è musica.
+3ff44706d1 {0} ha sorriso timidamente.
+a2d7b41178 Segna sulla partitura il momento che ti ha emozionato
+191f9dc875 {0} ha cerchiato il punto in cui la melodia sale alla nota acuta.
+c9b5a7780b {0} ({1}) ha confidato: «Un giorno vorrei dirigere.»
+31dd13a047 Vuoi leggere prima la partitura completa?
+7d1355355a {0} ha preso in prestito la partitura. «Non sapevo che le altre parti facessero tutto questo.»
+0c3ad92748 Prova a dirigere le prove di base
+5fdbedd8db {0} ha diretto le prove di base. Gli altri lo seguivano con volti seri.
+6d3e4f9546 {0} ({1}) ti ha porto un quaderno. «Ho provato a scrivere un brano. Suona strano?»
+c03cd3b10a Fallo suonare alla sezione
+b0419e9804 La sezione ha suonato un brano scritto da lui.
+5adb9e3d86 La sezione ha suonato il breve brano mentre {0} ascoltava, quasi in lacrime.
+7bce9bc9be Impara anche come funzionano gli accordi
+46bd85977e Gli hai prestato un libro di armonia. «Ecco perché qui risuona», ha detto {0} annuendo.
+547a62e6ac {0} ({1}) si è scusato. «Per i ritardi del treno arrivo tardi allo studio del mattino.»
+e05cb8be1c Non forzare lo studio del mattino
+4f65c6a97d {0} è sembrato sollevato. In cambio ora arriva presto il pomeriggio.
+439df3f80e Puoi provare un treno prima?
+be1b1f8c3c {0} ha cominciato a prendere un treno prima e a suonare note lunghe da solo nella quieta aula di musica.
+c9c3fb1ca5 {0} ({1}) ha detto: «Voglio impegnarmi sia per l'evento di classe sia per la banda.»
+7d48dce532 Facciamo bene entrambe le cose
+dd21036855 {0} correva tra le attività di classe nelle pause e la banda dopo le lezioni.
+31553fd684 Usa la musica anche nell'evento di classe
+57605247ff {0} suonerà all'evento di classe. Sembra anche una buona pubblicità per la banda.
+3f67083de0 {0} ({1}) è venuto a chiedere consiglio. «Ultimamente in banda c'è un po' di tensione.»
+074b6eb9d3 Puoi aiutare a rendere l'atmosfera più amichevole?
+73745981cf Il responsabile gli ha chiesto di aiutare a sollevare l'atmosfera della banda.
+e62c2555a4 {0} ha chiacchierato con tutti nelle pause. Le risate sono tornate in aula di musica.
+45dacb6de0 Trova un momento per parlare tutti insieme
+6f299366be Prima dello studio si sono seduti in cerchio. Sono uscite alcune cose difficili da dire.
+824ed44638 {0} ({1}) ha detto: «Non riesco a intonarmi con la sezione accanto. Comincio a perdere la mia nota.»
+288c519c6d Ascolta il tuo suono senza guardare l'accordatore
+5d16bc1b11 {0} ha cominciato a chiudere gli occhi e ad ascoltare i battimenti tra la sua nota e quella dell'accordatore.
+cb017ab75b Accordate accordi tra le sezioni
+ff3e03918d Le due sezioni hanno tenuto un accordo. Quando si è intonato, i musicisti si sono guardati e hanno sorriso.
+7e1864f176 {0} ({1}) ha chiesto esitante: «Il mio artista preferito fa un concerto. Posso saltare lo studio del weekend?»
+3d750b2497 Vai e divertiti
+b5ed453907 Lunedì {0} non faceva che parlare del bis. Perfino il suo suono era più luminoso.
+bc9f435c63 Impara dalla presenza scenica dei professionisti
+b8299dabd4 «Chi è sul palco guarda davvero il pubblico», ha raccontato {0}.
+70b19b0b7a {0} ({1}) ha detto: «Un giorno vorrei uno strumento mio. Ma costano tantissimo…»
+5a709b86bf Fino ad allora abbi cura dello strumento della banda
+a0579dd069 {0} ha riposto con cura lo strumento della scuola. «Questo ha un suono bellissimo.»
+8a29ddeea6 Vuoi provarne qualcuno al negozio?
+b50984cd08 Nel giorno libero ha provato strumenti in un negozio. «Gli strumenti buoni prendono il fiato così facilmente!» ha detto entusiasta.
+3749f5b66a {0} ({1}) ha chiesto: «Ho già paura che alla prossima esibizione mi tremino le mani.»
+561da707c8 Scegli una routine prima di suonare
+c5981422f4 Ha deciso di fare un respiro profondo e immaginare la prima nota prima di suonare.
+97eec98d72 {0} ha scritto «Respiro. Prima nota.» sul margine della parte.
+0051c44997 Continua a suonare davanti agli altri
+8707e590ac Ha suonato una volta al giorno davanti alla sezione. Al terzo giorno le mani non tremavano più.
+b5c434ac3a Il capobanda {0} ({1}) si è fermato dopo lo studio. «Sono il capobanda, ma non riesco a unire tutti…»
+56c308ca83 Dividi il lavoro con il vice e i capi sezione
+9998fff223 Ha deciso di condividere il lavoro di capobanda invece di portarlo da solo.
+7bb44194da Il giorno dopo {0} ha riunito vice e capi sezione per dividere i compiti. L'atmosfera si è alleggerita.
+0357c32d41 Comincia guidando con il tuo suono
+11a4b8b371 {0} è arrivato prima di tutti e ha cominciato le note lunghe.
+877516dda8 Il capo sezione {0} ({1}) ha detto: «Il suono della sezione non si fonde. Insegno male?»
+bf182a483f Trova tempo per accordarvi con calma in sezione
+da1f1d6a3d La sezione di {0} ha cominciato ad accordarsi a orecchio in un angolo dell'aula, senza guardare gli accordatori.
+3d338ea451 Loda anche ciò che va bene
+2fd10221c5 Quando {0} ha lodato il suono di un più giovane, gli si è illuminato il volto.
+b2234f38c8 Il nuovo arrivato {0} ({1}) ha detto piano: «La banda del liceo è più dura di quanto pensassi… Ce la farò?»
+da1abd5bfc Tutti partono da lì. Prenditi il tuo tempo
+e99112c9f4 Da nuovo arrivato si è tranquillizzato sentendosi dire di prendersela con calma.
+811c16fb2d {0} è sembrato rilassarsi un po'.
+9f9d9dc096 Chiedi ai più grandi della sezione
+832a01ead5 Un più grande ha cominciato da come montare lo strumento. Dopo lo studio la sezione è andata insieme alla stazione.
+21ef042271 {0} ({1}) fissava la parte del brano a scelta. «Qui c'è un assolo… Riuscirò davvero a suonarlo?»
+38cf9053ff Studiamolo insieme, poco a poco
+b6d8b1a908 Ha studiato poco a poco l'assolo del brano a scelta con il responsabile.
+0325a2c4b6 Dopo le lezioni {0} ha suonato l'assolo lentamente, più e più volte.
+8400e750f0 Immagina il palco mentre suoni
+60ca852ed1 {0} ha chiuso gli occhi e immaginato il pubblico della sala. Il suono si è fatto un po' più deciso.
+f03f502826 Dopo le audizioni, {0} ({1}), di terzo anno e in riserva, ha detto piano: «Volevo suonare al mio ultimo concorso…»
+ead32bcb19 Dai il tuo suono migliore al concerto annuale
+95d1589cf7 Non ha potuto suonare all'ultimo concorso, ma ha deciso di dare il suono migliore al concerto annuale.
+46fde01544 Da quel giorno {0} ha cominciato a studiare il brano del concerto annuale.
+bd0ee8b6ca Sostieni tutti da dietro le quinte
+932cf95310 Al concorso ha sostenuto la banda da dietro le quinte.
+661ae8158d «Trasporto degli strumenti e tifo: lasciate fare a me», ha detto {0} sorridendo.
+795017f960 Dopo il concorso {0} ({1}), di terzo anno, ha detto: «Che rabbia… e l'anno prossimo non ci sarò più.»
+54681305aa Trasmetti quel sentimento ai più giovani
+2ec932cecc Ha affidato ai più giovani le speranze del concorso.
+5dd60def83 {0} ha riunito i più giovani e ha condiviso ciò che il concorso gli ha insegnato. Tutti ascoltavano con attenzione.
+e97a1ac431 Rispondi con il concerto annuale
+fdce0ced91 «Faremo un gran concerto annuale», ha detto {0}, guardando avanti.
+e6be8c6e5a {0} ({1}) ti ha guardato dritto negli occhi. «Pensa davvero che questa banda possa puntare al nazionale?»
+f31bd2f337 Puntiamoci, e studiamo per arrivarci
+7d286c4648 Ha promesso al responsabile di puntare seriamente al nazionale.
+b55f587892 La voce si è sparsa in tutta la banda. La prova del giorno dopo è stata più concentrata del solito.
+624c53826e Un'esibizione alla volta
+9f350c875f «Prima la prossima esibizione», ha detto {0} annuendo.
+be95a97175 {0} ({1}) ha detto: «Di recente è passato un diplomato e ha detto che questa banda è cambiata tantissimo.»
+be208404d2 È una banda che avete costruito insieme
+9e16727194 Contento, {0} ha appeso una vecchia foto della banda alla parete della saletta.
+74b7f2fe16 Ora fatene la banda della vostra annata
+41eb613e8e «Voglio lasciare il suono della nostra annata», ha detto {0}.
+f706a028d4 {0} ({1}) ha detto piano: «Le parti gravi non si notano molto…»
+714bdc9ba6 Il basso è la base del suono della banda
+96fdfc327f Sentirsi dire che il basso è la base gli ha fatto amare la sua parte.
+c1013a3454 Senza la parte di {0}, la banda ha suonato all'improvviso leggera e incerta. {1} si è raddrizzato un po'.
+9f38f3a629 Cerca un brano in cui i bassi hanno la melodia
+3f8ffdb382 {0} ha trovato brani in cui le voci gravi portano la melodia e li suonava nelle pause.
+fc9d94251f Il percussionista {0} ha sospirato. «Cambiamo strumento di continuo. C'è tantissimo da ricordare…»
+49d11a7ae7 Tieni un quaderno per ogni strumento

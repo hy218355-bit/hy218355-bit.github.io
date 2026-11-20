@@ -1,0 +1,120 @@
+7c77f977c1 Không khí gượng gạo chừng một tuần, rồi lặng lẽ trở lại như cũ.
+a0422bc285 {0} ({1}) có vẻ rất thích lau chùi nhạc cụ. “Em quên cả thời gian.”
+2c24161f67 Sự chăm chút đó cũng sẽ hiện ra trong tiếng đàn của em
+87ea7ac540 Vẻ mặt vui vẻ, {0} bắt đầu tập âm dài với cây nhạc cụ sáng bóng.
+88a533a371 Nhờ em giúp cả bè chăm sóc nhạc cụ
+7ea476b968 {0} chỉ cho cả bè cách chăm sóc nhạc cụ. Mọi người đều thổi nhẹ nhàng hơn.
+b7b4b7cd69 {0} ({1}) nói: “Một bạn cấp hai của em ở ban nhạc {2}. Em nhất định không muốn thua bạn ấy ở cuộc thi.”
+e2a4a858eb Mục tiêu hay đấy. Cùng lên kế hoạch luyện tập nhé
+b5117c63c3 {0} lập kế hoạch luyện tập mỗi ngày một chút, bắt đầu từ điểm yếu.
+5a8cf54221 Em cũng có thể học hỏi từ ban nhạc của bạn ấy
+c080b1e868 {0} đến xem buổi hòa nhạc ở trường bạn và kể lại: “Âm trầm của họ tuyệt lắm.”
+5ca800682b Sau buổi hợp tấu, {0} ({1}) ngượng ngùng nói: “Buổi hợp tấu vừa rồi xúc động đến mức em suýt khóc.”
+04f02a7253 Cảm xúc đó cũng là một phần của âm nhạc
+5443a3d00d Em suýt khóc trong buổi hợp tấu, và được nghe rằng cảm xúc ấy cũng là một phần của âm nhạc.
+3ff44706d1 {0} mỉm cười ngượng ngùng.
+a2d7b41178 Đánh dấu đoạn làm em xúc động vào bản nhạc
+191f9dc875 {0} khoanh tròn chỗ giai điệu vươn lên nốt cao.
+c9b5a7780b {0} ({1}) thổ lộ: “Một ngày nào đó em muốn được chỉ huy.”
+31dd13a047 Em có muốn đọc tổng phổ trước không?
+7d1355355a {0} mượn tổng phổ. “Em không biết các bè khác làm nhiều việc đến vậy.”
+0c3ad92748 Thử dẫn buổi tập cơ bản xem
+5fdbedd8db {0} dẫn buổi tập cơ bản. Các thành viên chăm chú theo dõi.
+6d3e4f9546 {0} ({1}) chìa ra một cuốn sổ. “Em thử viết một bản nhạc. Nghe có kỳ không ạ?”
+c03cd3b10a Để cả bè chơi thử
+b0419e9804 Cả bè chơi bản nhạc em tự viết.
+5adb9e3d86 Khi cả bè chơi bản nhạc ngắn, {0} lắng nghe mà suýt rơi nước mắt.
+7bce9bc9be Học thêm về cách hợp âm vận hành
+46bd85977e Bạn đưa em một cuốn sách hòa âm. “Hóa ra vì vậy mà chỗ này vang đẹp,” {0} gật gù.
+547a62e6ac {0} ({1}) xin lỗi. “Tàu hay bị trễ nên em luôn đến muộn buổi tập sáng.”
+e05cb8be1c Đừng ép mình tập buổi sáng
+4f65c6a97d {0} trông nhẹ nhõm. Thay vào đó, em đến sớm sau giờ học.
+439df3f80e Em thử đi chuyến tàu sớm hơn một chuyến nhé?
+be1b1f8c3c {0} bắt đầu đi chuyến tàu sớm hơn và tập âm dài một mình trong phòng nhạc yên tĩnh.
+c9c3fb1ca5 {0} ({1}) nói: “Em muốn cố gắng hết sức cho cả hoạt động của lớp lẫn ban nhạc.”
+7d48dce532 Làm tốt cả hai nhé
+dd21036855 {0} tất bật lo việc lớp giờ ra chơi và ban nhạc sau giờ học.
+31553fd684 Mang âm nhạc của em vào hoạt động của lớp nữa
+57605247ff {0} sẽ biểu diễn ở hoạt động của lớp. Có vẻ cũng là dịp quảng bá tốt cho ban nhạc.
+3f67083de0 {0} ({1}) đến tâm sự. “Dạo này không khí trong ban nhạc hơi căng thẳng.”
+074b6eb9d3 Em giúp không khí thân thiện hơn được không?
+73745981cf Giáo viên phụ trách nhờ em giúp không khí ban nhạc vui lên.
+e62c2555a4 {0} trò chuyện với mọi người lúc nghỉ. Tiếng cười trở lại phòng nhạc.
+45dacb6de0 Dành thời gian để mọi người cùng nói chuyện
+6f299366be Trước giờ tập, mọi người ngồi thành vòng tròn. Những điều khó nói cuối cùng cũng được nói ra.
+824ed44638 {0} ({1}) nói: “Em không khớp cao độ được với bè bên cạnh. Em bắt đầu không nghe ra nốt của chính mình.”
+288c519c6d Nghe tiếng của chính em mà không nhìn máy lên dây
+5d16bc1b11 {0} nhắm mắt và bắt đầu lắng nghe tiếng phách giữa nốt của mình và tiếng máy lên dây.
+cb017ab75b Chỉnh hợp âm giữa các bè
+ff3e03918d Hai bè cùng giữ một hợp âm. Khi cao độ khớp, các bạn nhìn nhau mỉm cười.
+7e1864f176 {0} ({1}) ngập ngừng hỏi: “Nghệ sĩ em thích có buổi diễn. Em nghỉ buổi tập cuối tuần được không ạ?”
+3d750b2497 Cứ đi và tận hưởng nhé
+b5ed453907 Thứ Hai, {0} kể mãi về phần encore. Tiếng đàn của em cũng sáng hơn.
+bc9f435c63 Học cách dân chuyên nghiệp đứng trên sân khấu
+b8299dabd4 “Những người trên sân khấu thật sự nhìn vào khán giả,” {0} kể lại.
+70b19b0b7a {0} ({1}) nói: “Một ngày nào đó em muốn có nhạc cụ riêng. Nhưng chúng đắt quá…”
+5a709b86bf Từ giờ đến lúc đó, hãy giữ gìn nhạc cụ của ban nhạc
+a0579dd069 {0} cẩn thận cất nhạc cụ của trường vào hộp. “Cây này tiếng hay lắm.”
+8a29ddeea6 Em có muốn đến cửa hàng thử vài cây không?
+b50984cd08 Ngày nghỉ, em đến cửa hàng thử nhạc cụ. “Nhạc cụ tốt thổi nhẹ hơi thật!” em hào hứng nói.
+3749f5b66a {0} ({1}) hỏi: “Em đã sợ tay lại run ở buổi diễn tới rồi.”
+561da707c8 Chọn một thói quen trước khi chơi
+c5981422f4 Em quyết định hít thở sâu và hình dung nốt đầu tiên trước khi chơi.
+97eec98d72 {0} viết “Hít sâu. Nốt đầu tiên.” bên lề bản nhạc.
+0051c44997 Tiếp tục chơi trước mặt người khác
+8707e590ac Mỗi ngày em chơi một lần trước cả bè. Đến ngày thứ ba, tay em không run nữa.
+b5c434ac3a Trưởng ban {0} ({1}) ở lại sau giờ tập. “Em là trưởng ban nhưng không gắn kết được mọi người…”
+56c308ca83 Chia việc với phó ban và các trưởng bè
+9998fff223 Em quyết định chia sẻ công việc trưởng ban thay vì gánh một mình.
+7bb44194da Hôm sau, {0} tập hợp phó ban và các trưởng bè để chia việc. Không khí nhẹ nhõm hơn.
+0357c32d41 Dẫn dắt bằng chính việc tập luyện của em trước
+11a4b8b371 {0} đến sớm hơn mọi người và bắt đầu tập âm dài.
+877516dda8 Trưởng bè {0} ({1}) nói: “Âm thanh của bè em không hòa vào nhau. Có phải em dạy sai không?”
+bf182a483f Dành thời gian cả bè chỉnh âm thật chậm
+da1f1d6a3d Bè {0} bắt đầu chỉnh âm bằng tai, không nhìn máy lên dây, ở một góc phòng nhạc.
+3d338ea451 Khen cả những điều đang làm tốt
+2fd10221c5 Khi {0} khen tiếng đàn của một em khóa dưới, gương mặt em ấy rạng rỡ hẳn.
+b2234f38c8 Thành viên mới {0} ({1}) khẽ nói: “Ban nhạc cấp ba khó hơn em tưởng… Em có theo kịp không ạ?”
+da1abd5bfc Ai cũng bắt đầu từ đó. Không cần vội
+e99112c9f4 Em nhẹ lòng khi được nghe rằng thành viên mới không cần vội.
+811c16fb2d {0} trông thư thái hơn một chút.
+9f9d9dc096 Hỏi các anh chị trong bè
+832a01ead5 Một anh chị khóa trên chỉ từ cách lắp nhạc cụ. Sau giờ tập, cả bè cùng đi bộ ra ga.
+21ef042271 {0} ({1}) nhìn bản nhạc bài tự chọn. “Chỗ này là solo… Em thật sự chơi được sao?”
+38cf9053ff Cùng nhau tập từng chút một
+b6d8b1a908 Em cùng giáo viên phụ trách tập phần solo trong bài tự chọn từng chút một.
+0325a2c4b6 Sau giờ học, {0} chơi đi chơi lại đoạn solo thật chậm.
+8400e750f0 Hình dung sân khấu khi chơi
+60ca852ed1 {0} nhắm mắt hình dung khán giả trong hội trường. Tiếng đàn mạnh hơn một chút.
+f03f502826 Sau buổi thử giọng, học sinh năm ba dự bị {0} ({1}) khẽ nói: “Em đã muốn được chơi ở cuộc thi cuối cùng…”
+ead32bcb19 Hãy cho tiếng đàn hay nhất ở buổi hòa nhạc thường niên
+95d1589cf7 Em không được chơi ở cuộc thi cuối cùng, nhưng quyết định cho tiếng đàn hay nhất ở buổi hòa nhạc thường niên.
+46fde01544 Từ hôm đó, {0} bắt đầu tập bài cho buổi hòa nhạc thường niên.
+bd0ee8b6ca Hỗ trợ mọi người từ hậu trường
+932cf95310 Em hỗ trợ ban nhạc từ hậu trường trong cuộc thi.
+661ae8158d “Khiêng nhạc cụ và cổ vũ cứ để em lo,” {0} mỉm cười nói.
+795017f960 Sau cuộc thi, học sinh năm ba {0} ({1}) nói: “Em tiếc lắm… mà năm sau em không còn ở đây nữa.”
+54681305aa Trao lại cảm xúc ấy cho các em khóa dưới
+2ec932cecc Em gửi gắm hy vọng về cuộc thi cho các em khóa dưới.
+5dd60def83 {0} tập hợp các em khóa dưới và chia sẻ bài học từ cuộc thi. Mọi người chăm chú lắng nghe.
+e97a1ac431 Hãy trả lời bằng buổi hòa nhạc thường niên
+fdce0ced91 “Chúng ta sẽ làm một buổi hòa nhạc thường niên thật tuyệt,” {0} nói, nhìn về phía trước.
+e6be8c6e5a {0} ({1}) nhìn thẳng vào mắt bạn. “Thầy/cô nghĩ ban nhạc này thật sự có thể nhắm đến toàn quốc không ạ?”
+f31bd2f337 Cùng nhắm đến và nỗ lực vì điều đó
+7d286c4648 Em hứa với giáo viên phụ trách sẽ nghiêm túc nhắm đến toàn quốc.
+b55f587892 Tin lan khắp ban nhạc. Buổi hợp tấu hôm sau tập trung hơn mọi khi.
+624c53826e Đi từng buổi diễn một nhé
+9f350c875f “Trước hết là buổi diễn tới,” {0} gật đầu.
+be95a97175 {0} ({1}) nói: “Hôm trước có một cựu thành viên ghé qua, bảo ban nhạc này thay đổi nhiều lắm.”
+be208404d2 Các em đã cùng nhau xây dựng ban nhạc này
+9e16727194 Vui vẻ, {0} dán một tấm ảnh cũ của ban nhạc lên tường phòng câu lạc bộ.
+74b7f2fe16 Giờ hãy biến nó thành ban nhạc của khóa các em
+41eb613e8e “Em muốn để lại âm thanh của khóa mình,” {0} nói.
+f706a028d4 {0} ({1}) khẽ nói: “Các bè trầm chẳng mấy ai để ý…”
+714bdc9ba6 Âm trầm là nền móng của ban nhạc
+96fdfc327f Nghe rằng âm trầm là nền móng khiến em yêu bè của mình hơn.
+c1013a3454 Thiếu bè {0}, ban nhạc bỗng nghe nhẹ tênh và chông chênh. {1} hơi ưỡn thẳng người.
+9f38f3a629 Tìm bài có giai điệu cho bè trầm
+3f8ffdb382 {0} tìm những bài mà âm trầm mang giai điệu và chơi chúng lúc nghỉ.
+fc9d94251f Bạn chơi bộ gõ {0} thở dài. “Bọn em đổi nhạc cụ suốt. Có quá nhiều thứ phải nhớ…”
+49d11a7ae7 Ghi một cuốn sổ cho mỗi nhạc cụ

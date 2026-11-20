@@ -1,0 +1,120 @@
+7c77f977c1 Selama sekitar seminggu suasananya canggung, lalu diam-diam kembali seperti biasa.
+a0422bc285 {0} ({1}) tampaknya suka sekali memoles alat musiknya. “Aku sampai lupa waktu.”
+2c24161f67 Kepedulian itu juga akan terdengar di suaramu
+87ea7ac540 Dengan wajah senang, {0} mulai berlatih nada panjang dengan alat musik yang berkilau.
+88a533a371 Minta bantuannya merawat alat musik seksi
+7ea476b968 {0} mengajari seksinya cara merawat alat musik. Semua jadi lebih mudah memainkan alat musiknya.
+b7b4b7cd69 {0} ({1}) berkata: “Teman SMP-ku ada di band {2}. Aku tidak mau kalah darinya di lomba.”
+e2a4a858eb Tujuan yang bagus. Ayo susun rencana latihan bersama
+b5117c63c3 {0} membuat rencana untuk berlatih sedikit setiap hari, dimulai dari kelemahannya.
+5a8cf54221 Kamu juga bisa belajar dari band temanmu
+c080b1e868 {0} pergi ke konser sekolah temannya dan bercerita: “Suara rendahnya luar biasa.”
+5ca800682b Setelah latihan, {0} ({1}) berkata malu-malu: “Latihan tadi begitu menyentuh sampai aku hampir menangis.”
+04f02a7253 Perasaan itu juga bagian dari musik
+5443a3d00d Ia hampir menangis saat latihan, dan mendengar bahwa perasaan itu juga bagian dari musik.
+3ff44706d1 {0} tersenyum malu.
+a2d7b41178 Tandai bagian yang menyentuhmu di partitur
+191f9dc875 {0} melingkari bagian ketika melodi naik ke nada tinggi.
+c9b5a7780b {0} ({1}) mengaku: “Suatu hari aku ingin menjadi dirigen.”
+31dd13a047 Mau coba membaca seluruh partitur dulu?
+7d1355355a {0} meminjam partitur lengkap. “Aku tidak tahu bagian lain melakukan sebanyak ini.”
+0c3ad92748 Coba pimpin latihan dasar
+5fdbedd8db {0} memimpin latihan dasar. Para anggota memperhatikan dengan serius.
+6d3e4f9546 {0} ({1}) menyodorkan sebuah buku catatan. “Aku mencoba menulis lagu. Apakah terdengar aneh?”
+c03cd3b10a Minta seksinya memainkannya
+b0419e9804 Seksinya memainkan lagu yang ia tulis sendiri.
+5adb9e3d86 Saat seksinya memainkan lagu pendek itu, {0} mendengarkan sambil hampir menangis.
+7bce9bc9be Pelajari juga cara kerja akor
+46bd85977e Kamu memberinya buku harmoni. “Jadi itu sebabnya bagian ini terdengar indah,” kata {0} sambil mengangguk.
+547a62e6ac {0} ({1}) meminta maaf. “Kereta sering terlambat, jadi aku selalu telat latihan pagi.”
+e05cb8be1c Jangan paksakan latihan pagi
+4f65c6a97d {0} tampak lega. Sebagai gantinya, ia datang lebih awal sepulang sekolah.
+439df3f80e Mau coba naik kereta yang lebih awal?
+be1b1f8c3c {0} mulai naik kereta yang lebih awal dan berlatih nada panjang sendirian di ruang musik yang sepi.
+c9c3fb1ca5 {0} ({1}) berkata: “Aku ingin berusaha keras untuk acara kelas dan juga untuk band.”
+7d48dce532 Ayo lakukan keduanya dengan baik
+dd21036855 {0} sibuk mengurus acara kelas saat istirahat dan band sepulang sekolah.
+31553fd684 Gunakan musikmu di acara kelas juga
+57605247ff {0} akan bermain di acara kelas. Sepertinya itu juga promosi yang bagus untuk band.
+3f67083de0 {0} ({1}) datang untuk berkonsultasi. “Akhir-akhir ini suasana band agak tegang.”
+074b6eb9d3 Maukah kamu membantu mencairkan suasana?
+73745981cf Pembina memintanya membantu menghidupkan suasana band.
+e62c2555a4 {0} mengobrol dengan semua orang saat jeda. Tawa kembali ke ruang musik.
+45dacb6de0 Sediakan waktu agar semua bisa bicara
+6f299366be Sebelum latihan, semua duduk melingkar. Hal-hal yang sulit diucapkan akhirnya tersampaikan.
+824ed44638 {0} ({1}) berkata: “Aku tidak bisa menyamakan nada dengan seksi sebelah. Aku mulai kehilangan nadaku sendiri.”
+288c519c6d Dengarkan suaramu sendiri tanpa melihat tuner
+5d16bc1b11 {0} memejamkan mata dan mulai mendengarkan dengungan antara nadanya sendiri dan nada tuner.
+cb017ab75b Selaraskan akor antarseksi
+ff3e03918d Dua seksi menahan satu akor. Saat nadanya pas, para pemain saling bertatapan dan tersenyum.
+7e1864f176 {0} ({1}) bertanya ragu-ragu: “Ada konser artis favoritku. Bolehkah aku absen latihan akhir pekan?”
+3d750b2497 Pergilah dan nikmati
+b5ed453907 Hari Senin, {0} terus bercerita tentang encore-nya. Suaranya pun terdengar lebih cerah.
+bc9f435c63 Belajarlah dari cara para profesional tampil di panggung
+b8299dabd4 “Orang-orang di panggung benar-benar menatap penonton,” lapor {0}.
+70b19b0b7a {0} ({1}) berkata: “Suatu hari aku ingin punya alat musik sendiri. Tapi harganya mahal sekali…”
+5a709b86bf Sampai saat itu, rawatlah alat musik band dengan baik
+a0579dd069 {0} memasukkan alat musik sekolah ke kotaknya dengan hati-hati. “Suara yang ini indah sekali.”
+8a29ddeea6 Mau coba beberapa di toko?
+b50984cd08 Pada hari libur, ia mencoba alat musik di toko. “Alat musik yang bagus ringan sekali ditiup!” katanya dengan semangat.
+3749f5b66a {0} ({1}) bertanya: “Aku sudah takut tanganku akan gemetar lagi di penampilan berikutnya.”
+561da707c8 Pilih rutinitas sebelum bermain
+c5981422f4 Ia memutuskan untuk menarik napas dalam-dalam dan membayangkan nada pertama sebelum bermain.
+97eec98d72 {0} menulis “Napas dalam. Nada pertama.” di pinggir partiturnya.
+0051c44997 Terus bermain di depan orang lain
+8707e590ac Ia bermain sekali sehari di depan seksinya. Pada hari ketiga, tangannya tidak gemetar lagi.
+b5c434ac3a Ketua band {0} ({1}) tetap tinggal setelah latihan. “Aku ketua, tapi tidak bisa menyatukan semua orang…”
+56c308ca83 Bagi tugas dengan wakil ketua dan ketua seksi
+9998fff223 Ia memutuskan untuk membagi tugas ketua, bukan memikulnya sendirian.
+7bb44194da Keesokan harinya, {0} mengumpulkan wakil ketua dan ketua seksi lalu membagi tugas. Suasananya jadi lebih ringan.
+0357c32d41 Pimpin dulu lewat latihanmu sendiri
+11a4b8b371 {0} datang paling awal dan mulai berlatih nada panjang.
+877516dda8 Ketua seksi {0} ({1}) berkata: “Suara seksi kami tidak menyatu. Apakah aku salah mengajar?”
+bf182a483f Luangkan waktu menyetel nada perlahan bersama seksi
+da1f1d6a3d Seksi {0} mulai menyetel nada dengan telinga, tanpa melihat tuner, di sudut ruang musik.
+3d338ea451 Puji juga hal-hal yang sudah berjalan baik
+2fd10221c5 Saat {0} memuji suara seorang adik kelas, wajahnya langsung cerah.
+b2234f38c8 Anggota baru {0} ({1}) berkata pelan: “Band SMA lebih sulit dari yang kubayangkan… Apakah aku bisa mengejar?”
+da1abd5bfc Semua orang mulai dari sana. Tidak perlu terburu-buru
+e99112c9f4 Ia lega diberi tahu bahwa anggota baru tidak perlu terburu-buru.
+811c16fb2d {0} tampak sedikit lebih tenang.
+9f9d9dc096 Tanyakan kepada kakak kelas di seksimu
+832a01ead5 Seorang kakak kelas mulai dari cara merakit alat musik. Setelah latihan, seksinya berjalan bersama ke stasiun.
+21ef042271 {0} ({1}) menatap partitur lagu bebas. “Bagian ini solo… Apakah aku benar-benar bisa memainkannya?”
+38cf9053ff Ayo berlatih sedikit demi sedikit bersama
+b6d8b1a908 Ia berlatih solo di lagu bebas sedikit demi sedikit bersama pembina.
+0325a2c4b6 Sepulang sekolah, {0} memainkan bagian solo perlahan, berulang-ulang.
+8400e750f0 Bayangkan panggung saat bermain
+60ca852ed1 {0} memejamkan mata dan membayangkan penonton di aula. Suaranya jadi sedikit lebih kuat.
+f03f502826 Setelah audisi, siswa kelas tiga cadangan {0} ({1}) berkata pelan: “Aku ingin bermain di lomba terakhirku…”
+ead32bcb19 Berikan suara terbaikmu di konser tahunan
+95d1589cf7 Ia tidak bisa bermain di lomba terakhir, tetapi memutuskan untuk memberikan suara terbaiknya di konser tahunan.
+46fde01544 Sejak hari itu, {0} mulai berlatih lagu konser tahunan.
+bd0ee8b6ca Dukung semua orang dari belakang panggung
+932cf95310 Ia mendukung band dari belakang panggung saat lomba.
+661ae8158d “Serahkan angkut alat musik dan sorakan padaku,” kata {0} sambil tersenyum.
+795017f960 Setelah lomba, siswa kelas tiga {0} ({1}) berkata: “Aku kecewa sekali… dan tahun depan aku sudah tidak di sini.”
+54681305aa Teruskan perasaan itu kepada adik kelas
+2ec932cecc Ia menitipkan harapan lombanya kepada adik kelas.
+5dd60def83 {0} mengumpulkan adik kelas dan berbagi pelajaran dari lomba. Semua mendengarkan dengan saksama.
+e97a1ac431 Berikan jawabanmu di konser tahunan
+fdce0ced91 “Kita akan membuat konser tahunan yang hebat,” kata {0} sambil menatap ke depan.
+e6be8c6e5a {0} ({1}) menatap matamu. “Menurut Bapak/Ibu, apakah band ini benar-benar bisa menargetkan tingkat nasional?”
+f31bd2f337 Ayo kita targetkan dan bekerja keras untuk itu
+7d286c4648 Ia berjanji kepada pembina untuk serius menargetkan tingkat nasional.
+b55f587892 Kabar itu menyebar ke seluruh band. Latihan keesokan harinya lebih fokus dari biasanya.
+624c53826e Mari hadapi setiap penampilan satu per satu
+9f350c875f “Penampilan berikutnya dulu,” kata {0} sambil mengangguk.
+be95a97175 {0} ({1}) berkata: “Kemarin seorang alumni datang dan bilang band ini sudah banyak berubah.”
+be208404d2 Kalian membangun band ini bersama-sama
+9e16727194 Dengan wajah senang, {0} menempelkan foto lama band di dinding ruang klub.
+74b7f2fe16 Sekarang jadikan ini band angkatan kalian
+41eb613e8e “Aku ingin meninggalkan suara angkatan kami,” kata {0}.
+f706a028d4 {0} ({1}) berkata pelan: “Bagian suara rendah jarang diperhatikan…”
+714bdc9ba6 Suara rendah adalah fondasi band
+96fdfc327f Mendengar bahwa suara rendah adalah fondasi membuatnya menyukai bagiannya sendiri.
+c1013a3454 Tanpa bagian {0}, band tiba-tiba terdengar ringan dan goyah. {1} sedikit menegakkan badan.
+9f38f3a629 Cari lagu yang memberi melodi pada suara rendah
+3f8ffdb382 {0} menemukan lagu-lagu yang melodinya dibawakan suara rendah dan memainkannya saat jeda.
+fc9d94251f Pemain perkusi {0} menghela napas. “Kami sering sekali berganti alat. Banyak sekali yang harus diingat…”
+49d11a7ae7 Buat buku catatan untuk setiap alat musik

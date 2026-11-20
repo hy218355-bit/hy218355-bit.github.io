@@ -1,0 +1,120 @@
+7c77f977c1 Een week lang was het ongemakkelijk, daarna werd alles stilletjes weer gewoon.
+a0422bc285 {0} ({1}) poetst blijkbaar dolgraag het instrument. “Ik vergeet de tijd.”
+2c24161f67 Die zorg hoor je ook in je klank
+87ea7ac540 Tevreden begon {0} lange tonen op het glimmende instrument.
+88a533a371 Vraag hulp bij het onderhoud van de sectie-instrumenten
+7ea476b968 {0} liet de sectie zien hoe je instrumenten onderhoudt. Alle instrumenten spelen nu vrijer.
+b7b4b7cd69 {0} ({1}) zei: “Een vriend van de vorige school zit in de band van {2}. Op het concours wil ik echt niet verliezen.”
+e2a4a858eb Mooi doel. Laten we samen de oefening plannen
+b5117c63c3 {0} plande elke dag een beetje oefenen, te beginnen bij de zwakke punten.
+5a8cf54221 Je kunt ook van de band van je vriend leren
+c080b1e868 {0} ging naar het concert van de school van de vriend en vertelde: “Hun lage stemmen waren geweldig.”
+5ca800682b Na de repetitie zei {0} ({1}) verlegen: “Die repetitie raakte me zo dat ik bijna huilde.”
+04f02a7253 Ook dat gevoel is muziek
+5443a3d00d Was in de repetitie bijna tot tranen geroerd en hoorde dat ook dat gevoel muziek is.
+3ff44706d1 {0} glimlachte verlegen.
+a2d7b41178 Markeer in de partij het moment dat je raakte
+191f9dc875 {0} omcirkelde de plek waar de melodie naar de hoge noot stijgt.
+c9b5a7780b {0} ({1}) vertrouwde toe: “Ooit wil ik dirigeren.”
+31dd13a047 Wil je eerst de partituur lezen?
+7d1355355a {0} leende de partituur. “Ik wist niet dat de andere partijen dit allemaal deden.”
+0c3ad92748 Probeer de basisrepetitie te dirigeren
+5fdbedd8db {0} dirigeerde de basisrepetitie. De leden volgden met serieuze gezichten.
+6d3e4f9546 {0} ({1}) gaf je een schrift. “Ik heb geprobeerd een stuk te schrijven. Klinkt het raar?”
+c03cd3b10a Laat de sectie het proberen
+b0419e9804 De sectie speelde een zelfgeschreven stuk.
+5adb9e3d86 De sectie speelde het korte stuk terwijl {0} luisterde, bijna in tranen.
+7bce9bc9be Leer ook hoe akkoorden werken
+46bd85977e Je leende een harmonieboek uit. “Daarom klinkt het hier,” zei {0} knikkend.
+547a62e6ac {0} ({1}) bood excuses aan. “Door vertraagde treinen kom ik steeds te laat voor het ochtendoefenen.”
+e05cb8be1c Forceer het ochtendoefenen niet
+4f65c6a97d {0} leek opgelucht en komt nu na schooltijd juist vroeg.
+439df3f80e Kun je een trein eerder proberen?
+be1b1f8c3c {0} neemt nu een trein eerder en speelt alleen lange tonen in het stille muzieklokaal.
+c9c3fb1ca5 {0} ({1}) zei: “Ik wil me inzetten voor zowel het klasevenement als de band.”
+7d48dce532 Laten we beide goed doen
+dd21036855 {0} rende in de pauzes rond voor de klas en na schooltijd voor de band.
+31553fd684 Gebruik je muziek ook bij het klasevenement
+57605247ff {0} speelt bij het klasevenement. Dat lijkt ook goede reclame voor de band.
+3f67083de0 {0} ({1}) kwam om advies. “De sfeer in de band is de laatste tijd wat gespannen.”
+074b6eb9d3 Wil je helpen de sfeer vriendelijker te maken?
+73745981cf Werd door de begeleider gevraagd de sfeer in de band op te krikken.
+e62c2555a4 {0} kletste in de pauzes met iedereen. Er werd weer gelachen in het muzieklokaal.
+45dacb6de0 Maak tijd zodat iedereen kan praten
+6f299366be Voor het oefenen zat iedereen in een kring. Een paar moeilijke dingen kwamen eindelijk op tafel.
+824ed44638 {0} ({1}) zei: “Ik kom niet zuiver met de sectie ernaast. Ik raak mijn eigen toon kwijt.”
+288c519c6d Luister naar je eigen klank zonder naar het stemapparaat te kijken
+5d16bc1b11 {0} begon met gesloten ogen naar de zwevingen tussen de eigen toon en die van het stemapparaat te luisteren.
+cb017ab75b Akkoorden over de secties heen stemmen
+ff3e03918d De twee secties hielden een akkoord aan. Toen het zuiver werd, keken de spelers elkaar glimlachend aan.
+7e1864f176 {0} ({1}) vroeg aarzelend: “Mijn favoriete artiest geeft een concert. Mag ik het weekendoefenen missen?”
+3d750b2497 Ga en geniet ervan
+b5ed453907 Maandag praatte {0} alleen maar over de toegift. Zelfs de klank was helderder.
+bc9f435c63 Leer van de podiumpresentatie van profs
+b8299dabd4 “De mensen op het podium kijken echt naar het publiek,” vertelde {0}.
+70b19b0b7a {0} ({1}) zei: “Ik wil ooit een eigen instrument. Maar ze zijn zo duur…”
+5a709b86bf Zorg tot die dag goed voor het bandinstrument
+a0579dd069 {0} borg het schoolinstrument zorgvuldig op. “Deze heeft een prachtige klank.”
+8a29ddeea6 Wil je er een paar proberen in de winkel?
+b50984cd08 Op een vrije dag in een winkel instrumenten geprobeerd. “Goede instrumenten nemen je adem zo makkelijk op!” klonk het enthousiast.
+3749f5b66a {0} ({1}) vroeg: “Ik ben nu al bang dat mijn handen bij het volgende optreden weer trillen.”
+561da707c8 Kies een ritueel voor het spelen
+c5981422f4 Besloot voor het spelen diep adem te halen en de eerste noot voor zich te zien.
+97eec98d72 {0} schreef “Diep ademen. Eerste noot.” in de kantlijn van de partij.
+0051c44997 Blijf voor anderen spelen
+8707e590ac Speelde elke dag één keer voor de sectie. Op de derde dag trilden de handen niet meer.
+b5c434ac3a Bandleider {0} ({1}) bleef na het oefenen. “Ik ben bandleider, maar ik krijg niet iedereen op één lijn…”
+56c308ca83 Verdeel het werk met de vice en de sectieleiders
+9998fff223 Besloot het werk van bandleider te delen in plaats van alles alleen te dragen.
+7bb44194da De volgende dag riep {0} de vice en de sectieleiders bij elkaar om taken te verdelen. De sfeer werd lichter.
+0357c32d41 Begin met leiden door je eigen spel
+11a4b8b371 {0} kwam als eerste en begon met lange tonen.
+877516dda8 Sectieleider {0} ({1}) zei: “De klank van onze sectie komt niet samen. Geef ik slecht les?”
+bf182a483f Maak tijd om als sectie rustig te stemmen
+da1f1d6a3d De sectie van {0} begon in een hoek van het muzieklokaal op gehoor te stemmen, zonder naar stemapparaten te kijken.
+3d338ea451 Prijs ook wat goed gaat
+2fd10221c5 Toen {0} de klank van een jongerejaars prees, begon die te stralen.
+b2234f38c8 Nieuw lid {0} ({1}) zei zachtjes: “De schoolband is zwaarder dan ik dacht… Kan ik het bijbenen?”
+da1abd5bfc Iedereen begint daar. Neem je tijd
+e99112c9f4 Was als nieuw lid gerustgesteld door te horen dat er geen haast is.
+811c16fb2d {0} leek wat te ontspannen.
+9f9d9dc096 Vraag dingen aan een ouderejaars uit de sectie
+832a01ead5 Een ouderejaars begon met het in elkaar zetten van het instrument. Na het oefenen liep de sectie samen naar het station.
+21ef042271 {0} ({1}) staarde naar de partij van het eigen keuze-stuk. “Dit is een solo… Kan ik dat echt?”
+38cf9053ff Laten we het samen stukje bij beetje oefenen
+b6d8b1a908 Oefende de solo uit het eigen keuze-stuk stukje bij beetje met de begeleider.
+0325a2c4b6 Na schooltijd speelde {0} de solopassage langzaam, steeds opnieuw.
+8400e750f0 Stel je het podium voor terwijl je speelt
+60ca852ed1 {0} sloot de ogen en stelde zich het publiek in de zaal voor. De klank werd iets krachtiger.
+f03f502826 Na de audities zei derdejaars reserve {0} ({1}) zachtjes: “Ik wilde op mijn laatste concours spelen…”
+ead32bcb19 Geef je mooiste klank op het jaarconcert
+95d1589cf7 Kon niet meedoen aan het laatste concours, maar besloot op het jaarconcert de mooiste klank te geven.
+46fde01544 Vanaf die dag oefende {0} het stuk voor het jaarconcert.
+bd0ee8b6ca Steun iedereen achter de schermen
+932cf95310 Steunde de band achter de schermen tijdens het concours.
+661ae8158d “Instrumenten sjouwen en aanmoedigen laat je maar aan mij over,” zei {0} glimlachend.
+795017f960 Na het concours zei derdejaars {0} ({1}): “Zo balen… en volgend jaar ben ik er niet meer.”
+54681305aa Geef dat gevoel door aan de jongeren
+2ec932cecc Gaf de hoop op het concours door aan de jongeren.
+5dd60def83 {0} riep de jongeren bij elkaar en deelde wat het concours had geleerd. Iedereen luisterde aandachtig.
+e97a1ac431 Maak het jaarconcert je antwoord
+fdce0ced91 “We geven een geweldig jaarconcert,” zei {0}, vooruitkijkend.
+e6be8c6e5a {0} ({1}) keek je recht aan. “Denkt u echt dat deze band de landelijke ronde kan halen?”
+f31bd2f337 Laten we het proberen, en ervoor oefenen
+7d286c4648 Beloofde de begeleider serieus voor de landelijke ronde te gaan.
+b55f587892 Het nieuws ging door de hele band. De repetitie van de volgende dag was geconcentreerder dan anders.
+624c53826e Eén optreden tegelijk
+9f350c875f “Eerst het volgende optreden,” zei {0} knikkend.
+be95a97175 {0} ({1}) zei: “Laatst kwam een oud-lid langs en zei dat deze band zo veranderd is.”
+be208404d2 Jullie hebben deze band samen opgebouwd
+9e16727194 Blij hing {0} een oude bandfoto aan de muur van het bandlokaal.
+74b7f2fe16 Maak er nu de band van jullie jaar van
+41eb613e8e “Ik wil de klank van ons jaar vastleggen,” zei {0}.
+f706a028d4 {0} ({1}) zei zachtjes: “De lage partijen vallen niet zo op…”
+714bdc9ba6 De lage klank is het fundament van de band
+96fdfc327f Horen dat de lage klank het fundament is, maakte de eigen partij geliefd.
+c1013a3454 Zonder de partij van {0} klonk de band ineens gewichtloos en onzeker. {1} rechtte de rug een beetje.
+9f38f3a629 Zoek een stuk waarin de lage partijen de melodie hebben
+3f8ffdb382 {0} vond stukken waarin de lage stemmen de melodie dragen en speelde die in de pauzes.
+fc9d94251f Slagwerker {0} zuchtte. “We wisselen zo vaak van instrument. Er is zoveel te onthouden…”
+49d11a7ae7 Houd per instrument een schrift bij
