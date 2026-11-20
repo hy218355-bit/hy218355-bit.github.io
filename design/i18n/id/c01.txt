@@ -1,0 +1,120 @@
+5ca2bd4e86 Instrumen
+3da5c18551 Tutup
+e7bc156e41 Asisten pembina · Bu Asano
+18ca8614b7 Batal
+5d6cb4b45e Pimpin
+87be3f5af3 {0} pemain
+5ede695b38 Penampilan
+1f38d70b81 Lihat hasil
+a1d250056a Batalkan pemuatan
+75650573b3 Berhenti
+c4301894a2 Warna suara
+c9de0c1088 Nada
+3829134f74 Ritme
+e4ce76759d Ekspr.
+c9877b07ba Baca partitur
+c0368d15d2 Otomatis
+988e0cca76 Emas
+2e0ae5df4a Perak
+0b1bb0462b Perunggu
+1a2e920ba7 Tidak ada
+45555a5a22 Semangat
+afe71122b1 Kekompakan
+f92b36134b Reputasi
+5f5ffadb73 Stamina
+6e87d5aa46 Pengalaman panggung
+b4cce67026 Baca partitur {0}
+9576d12fba Ketua seksi
+61d1fe17fe Ketua band
+1fc8c86a57 Dirigen siswa
+75c072ecc6  ({0} cadangan)
+0d144fb595  (lagu pilihan)
+ae969e88bb  (lolos)
+ee3010168a Kompetisi Ansambel
+282aa28fdb Wisuda
+eba5f77530 {0} menjadi ketua band yang baru.
+60f196e4bf Tahun ini band tidak ikut kompetisi ansambel.
+c47e4f97ac Cadangan
+dddf792496 Sebelum memilih lagu
+5a8ab2df1a Bulan {0}
+a813f7f50b Suara sekarang ({0} · {1})
+930bb763c2 Rekaman instrumen gagal dimuat. Memakai suara sintetis.
+52eb7c0494 Muat ulang rekaman instrumen
+b0f4a3a7e7 Coba lagi
+55e6c4ac25 Memuat instrumen {0}%
+e82372fa94 Memuat rekaman… Akan diputar begitu siap.
+b6085aa0ce Sedang diputar
+74e85ece37 Ditampilkan: {0}
+12aefc01c6 Hanya {0}
+7267ab5119 Memuat
+00b2f5233c Memuat rekaman instrumen
+ddc47822a5 , memuat rekaman
+8cde846017 {0}{1}{2}. Buka latihan
+94c65cf6c7 Browser ini tidak dapat memutar audio.
+778fc8f994 Seluruh lagu
+e667d15418 Bagian yang direkam
+84ff37517f Frasering
+2190a28799 {0} · Baca partitur {1}
+1a127c395d Band SMA Minato · {0}
+7800f7c4e4 Prov.
+ecf21c2a52 Wilayah
+5625e7e3b3 Nasional
+a17a5d0d53 Bulan {0}: {1}
+d5ca75a91f Musim dingin
+4591f8d3c5 Bagikan instrumen
+8b455aab28 Pilih lagu
+d90720a284 April {0} · {1}
+8f7f4e593d 16 minggu menuju tingkat provinsi
+8789d20082 Semua penampilan tahun {0} selesai
+1baf830972 {0} · Bulan {1}
+72c9a05a29 Musim dingin ({0}/{1})
+2ce6fe2fae Penampilan minggu ini: {0}
+46007c69ab {1} minggu lagi menuju {0}
+4bf292f072 Lagu pilihan
+343b13c648 Lagu wajib
+2c1a68c1c8 Band contoh
+ea29860810 Dengarkan ansambel
+e468ba1b29 Rekaman
+e39f8f7ec3 Band sekarang
+6cb1921fcf Dengarkan lagu
+f4176ea051 Lagu konser tahunan
+caeac8b0e5 Lagu
+0dd1e72b54 {0} | Kemampuan yang diuji: {1}
+1b313190d7  (Baca partitur {0})
+4220cd2fb7 Semua
+526d9cd8e8 Belum ada rekaman
+eb2a486a04 {0} rekaman
+bc5829dfb4 Belum
+58194b07c0 Hanya {1}
+2423b07bb6 Pemain melodi
+0209e2cf47 Seksi {1}
+69e547e90f Tahun ajaran {0}
+4912771a42 pemain
+b0c5e84048 Simpan {11}
+fadf24dbc5 Simpan
+67f8fb91b6 Dengarkan
+036f98b36b {1} {0}
+a032e8fdda Menyimpan
+e6724c7a35 Peringkat
+b8362af760 Kemampuan punya delapan peringkat: G, F, E, D, C, B, A, dan S. Makin ke kanan makin baik. Anggota baru biasanya mulai dari G atau F. Di tahun ketiga kebanyakan mencapai B, yang terbaik mencapai S. Peringkat menyala pada minggu ia naik.
+f890eb02e7 Seberapa tepat nada pemain. Nada yang buruk membuat akor keruh dan menimbulkan dengung di antara nada. Tingkatkan dengan latihan penalaan.
+5460470c12 Seberapa tepat pemain mengikuti ketukan. Membantu masuk bersama dan menjaga tempo. Tingkatkan dengan metronom.
+099673f94b Dukungan napas dan suara yang jernih. Warna suara lemah bisa membuat nada pecah. Tingkatkan dengan nada panjang.
+a9d86f2c2c Dinamika dan frasering musik. Tingkatkan dengan latihan frasa, setelah nada, ritme, dan warna suara terbangun.
+a7ceba76f1 Seberapa kompak band bermain. Menyamakan masuk nada dan membantu mengikuti dirigen. Hanya latihan bersama yang meningkatkannya.
+329d7ecc0a Rata-rata seberapa hafal setiap pemain dengan bagiannya di lagu ini. Jika rendah, muncul nada salah dan tempo ragu. Latihan pribadi sampai 70%; selebihnya perlu latihan bersama.
+fe23ba2818 Baca partitur lagu wajib
+6d16d885df Rata-rata kehafalan lagu wajib. Waktu latihan dibagi antara lagu pilihan dan lagu wajib.
+d71fbb6e51 Latihan memakai stamina; istirahat memulihkannya. Pemain di bawah 30 hanya dapat separuh manfaat latihan.
+b73259e8e3 Semangat tinggi membuat latihan lebih efektif. Istirahat, latihan bersama, dan penampilan yang sukses menaikkannya.
+7b8cade33b Pengalaman bermain di aula. Mengurangi gugup di tempat besar. Naik dengan latihan di aula; berkurang sedikit tiap minggu.
+b1d5e6b79b Konser dan kompetisi menaikkan reputasi. Reputasi tinggi mendatangkan lebih banyak calon anggota.
+eec3ab2701 Pengalamanmu
+f68354427b Pengalamanmu sebagai pembina. Bertambah lewat latihan, penampilan, dan kejadian. Level tinggi memperkuat latihan dan sedikit meredakan gugup.
+fe1cc826c2 Rata-rata kemampuan
+7594608854 Rata-rata nada, ritme, warna suara, dan ekspresi pemain yang punya kursi. Garis putus-putus menunjukkan waktu yang sama tahun lalu. Di musim semi anggota baru bisa menurunkan rata-rata.
+398df42007 Baca partitur lagu pilihan
+f161ba8bd1 Instrumen unggulan
+dd0a628e2c Pilih hingga {0} instrumen untuk ditonjolkan. Anggota baru lebih sering meminta instrumen itu. Garis putus-putus berarti band belum punya pemain untuk instrumen tersebut.
+d5bff00e40 Nilai {0} pada penampilan ini. Sedang didengar: {1}.
+5426931568 Keseimbangan penampilan ini: apakah melodi terdengar di atas iringan dan seksi-seksi seimbang.

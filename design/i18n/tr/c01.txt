@@ -1,0 +1,120 @@
+5ca2bd4e86 Enstrüman
+3da5c18551 Kapat
+e7bc156e41 Yardımcı öğretmen · Asano Hoca
+18ca8614b7 İptal
+5d6cb4b45e Şeflik et
+87be3f5af3 {0} müzisyen
+5ede695b38 Performans
+1f38d70b81 Sonuçları gör
+a1d250056a Yüklemeyi iptal et
+75650573b3 Durdur
+c4301894a2 Ton
+c9de0c1088 Entonasyon
+3829134f74 Ritim
+e4ce76759d İfade
+c9877b07ba Okuma
+c0368d15d2 Otomatik
+988e0cca76 Altın
+2e0ae5df4a Gümüş
+0b1bb0462b Bronz
+1a2e920ba7 Yok
+45555a5a22 Motivasyon
+afe71122b1 Uyum
+f92b36134b İtibar
+5f5ffadb73 Dayanıklılık
+6e87d5aa46 Sahne deneyimi
+b4cce67026 Okuma {0}
+9576d12fba Bölüm şefi
+61d1fe17fe Bando başkanı
+1fc8c86a57 Öğrenci şef
+75c072ecc6  ({0} yedek)
+0d144fb595  (serbest eser)
+ae969e88bb  (üst tura çıktı)
+ee3010168a Topluluk Yarışması
+282aa28fdb Mezuniyet
+eba5f77530 Yeni bando başkanı {0}.
+60f196e4bf Bando bu yıl topluluk yarışmasına katılmadı.
+c47e4f97ac Yedek
+dddf792496 Eser seçilmeden önce
+5a8ab2df1a {0}. ay
+a813f7f50b Şimdiki ses ({0} · {1})
+930bb763c2 Enstrüman kayıtları yüklenemedi. Sentezlenmiş ses kullanılıyor.
+52eb7c0494 Enstrüman kayıtlarını yeniden yükle
+b0f4a3a7e7 Tekrar dene
+55e6c4ac25 Enstrümanlar yükleniyor %{0}
+e82372fa94 Kayıt yükleniyor… Hazır olunca çalmaya başlayacak.
+b6085aa0ce Çalıyor
+74e85ece37 Gösterilen: {0}
+12aefc01c6 Yalnızca {0}
+7267ab5119 Yükleniyor
+00b2f5233c Enstrüman kayıtları yükleniyor
+ddc47822a5 , kayıt yükleniyor
+8cde846017 {0}{1}{2}. Provayı aç
+94c65cf6c7 Bu tarayıcı ses çalamıyor.
+778fc8f994 Eserin tamamı
+e667d15418 Kaydedilen bölüm
+84ff37517f Cümleleme
+2190a28799 {0} · Okuma {1}
+1a127c395d Minato Lisesi Bandosu · {0}
+7800f7c4e4 İl
+ecf21c2a52 Bölge
+5625e7e3b3 Ulusal
+a17a5d0d53 {0}. ay: {1}
+d5ca75a91f Kış
+4591f8d3c5 Enstrümanları dağıt
+8b455aab28 Eser seç
+d90720a284 Nisan {0} · {1}
+8f7f4e593d İl yarışmasına 16 hafta
+8789d20082 {0} yılının tüm performansları tamamlandı
+1baf830972 {0} · {1}. ay
+72c9a05a29 Kış ({0}/{1})
+2ce6fe2fae Bu haftanın performansı: {0}
+46007c69ab {0} için {1} hafta kaldı
+4bf292f072 Serbest eser
+343b13c648 Zorunlu eser
+2c1a68c1c8 Örnek bando
+ea29860810 Topluluğu dinle
+e468ba1b29 Kayıt
+e39f8f7ec3 Şimdiki bando
+6cb1921fcf Eseri dinle
+f4176ea051 Yıllık konser eseri
+caeac8b0e5 Eser
+0dd1e72b54 {0} | İstenen beceriler: {1}
+1b313190d7  (Okuma {0})
+4220cd2fb7 Herkes
+526d9cd8e8 Henüz kayıt yok
+eb2a486a04 {0} kayıt
+bc5829dfb4 Henüz değil
+58194b07c0 Yalnızca {1}
+2423b07bb6 Melodiyi çalanlar
+0209e2cf47 {1} bölümü
+69e547e90f {0} öğretim yılı
+4912771a42 müzisyen
+b0c5e84048 Kaydet: {11}
+fadf24dbc5 Kaydet
+67f8fb91b6 Dinle
+036f98b36b {1} {0}
+a032e8fdda Kaydediliyor
+e6724c7a35 Seviyeler
+b8362af760 Becerilerin sekiz seviyesi var: G, F, E, D, C, B, A ve S. Sağa doğru daha iyi. Yeni üyeler genelde G ya da F'den başlar. Üçüncü yılda çoğu B'ye, en iyiler S'ye ulaşır. Seviye yükseldiği hafta parlar.
+f890eb02e7 Müzisyenin ne kadar akortta kaldığı. Zayıf entonasyon akorları bulanıklaştırır ve notalar arasında vuru yaratır. Akort çalışmasıyla gelişir.
+5460470c12 Müzisyenin vuruşu ne kadar doğru izlediği. Girişlerin ve temponun birlikte kalmasına yardım eder. Metronomla gelişir.
+099673f94b Nefes desteği ve temiz ses. Zayıf ton notaların çatlamasına yol açabilir. Uzun seslerle gelişir.
+a9d86f2c2c Dinamikler ve müzikal cümleleme. Entonasyon, ritim ve ton oturduktan sonra cümle çalışmasıyla gelişir.
+a7ceba76f1 Bandonun ne kadar birlikte çaldığı. Girişleri hizalar ve şefi izlemeye yardım eder. Yalnızca toplu provalar geliştirir.
+329d7ecc0a Herkesin bu eserdeki kendi partisine ortalama aşinalığı. Düşükse yanlış notalar ve kararsız tempo olur. Bireysel çalışma %70'e kadar götürür; ötesi için toplu prova gerekir.
+fe23ba2818 Zorunlu eser okuması
+6d16d885df Zorunlu esere ortalama aşinalık. Çalışma süresi serbest ve zorunlu eser arasında paylaşılır.
+d71fbb6e51 Çalışma dayanıklılığı harcar; dinlenme yeniler. 30'un altındakiler çalışmadan yarı yarıya fayda görür.
+b73259e8e3 Yüksek motivasyon çalışmayı verimli kılar. Dinlenme, toplu prova ve başarılı performanslar artırır.
+7b8cade33b Salonda çalma deneyimi. Büyük mekânlarda heyecanı azaltır. Salon provasıyla artar; her hafta biraz azalır.
+b1d5e6b79b Konserler ve yarışmalar itibarını artırır. Yüksek itibar daha çok aday üye getirir.
+eec3ab2701 Deneyimin
+f68354427b Danışman olarak deneyimin. Çalışma, performans ve olaylarla artar. Yüksek seviyeler çalışmayı güçlendirir ve heyecanı biraz azaltır.
+fe1cc826c2 Ortalama beceri
+7594608854 Yeri olanların ortalama entonasyon, ritim, ton ve ifadesi. Kesikli çizgi geçen yılın aynı dönemini gösterir. İlkbaharda yeni üyeler ortalamayı düşürebilir.
+398df42007 Serbest eser okuması
+f161ba8bd1 Öne çıkan enstrümanlar
+dd0a628e2c Öne çıkarmak için en fazla {0} enstrüman seç. Yeni üyeler bu enstrümanları daha sık ister. Kesikli çerçeve, bandoda o enstrümanı çalan kimse olmadığı anlamına gelir.
+d5bff00e40 Bu performansta {0} puanı. Dinlenen: {1}.
+5426931568 Bu performansın dengesi: melodi eşliğin üstünde duyuluyor mu, bölümler dengeli mi.

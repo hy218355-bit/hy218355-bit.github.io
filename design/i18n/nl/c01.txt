@@ -1,0 +1,120 @@
+5ca2bd4e86 Instrument
+3da5c18551 Sluiten
+e7bc156e41 Assistent-begeleider · mevrouw Asano
+18ca8614b7 Annuleren
+5d6cb4b45e Dirigeren
+87be3f5af3 {0} muzikanten
+5ede695b38 Optreden
+1f38d70b81 Uitslag bekijken
+a1d250056a Laden stoppen
+75650573b3 Stoppen
+c4301894a2 Klank
+c9de0c1088 Intonatie
+3829134f74 Ritme
+e4ce76759d Expr.
+c9877b07ba Lezen
+c0368d15d2 Automatisch
+988e0cca76 Goud
+2e0ae5df4a Zilver
+0b1bb0462b Brons
+1a2e920ba7 Geen
+45555a5a22 Motivatie
+afe71122b1 Samenhang
+f92b36134b Reputatie
+5f5ffadb73 Uithoudingsvermogen
+6e87d5aa46 Podiumervaring
+b4cce67026 Lezen {0}
+9576d12fba Sectieleider
+61d1fe17fe Bandleider
+1fc8c86a57 Leerling-dirigent
+75c072ecc6  ({0} reserves)
+0d144fb595  (eigen keuze)
+ae969e88bb  (door)
+ee3010168a Ensembleconcours
+282aa28fdb Diploma-uitreiking
+eba5f77530 {0} is de nieuwe bandleider.
+60f196e4bf De band deed dit jaar niet mee aan het ensembleconcours.
+c47e4f97ac Reserve
+dddf792496 Voor de stukkeuze
+5a8ab2df1a Maand {0}
+a813f7f50b Huidige klank ({0} · {1})
+930bb763c2 De instrumentopnamen konden niet laden. Er wordt gesynthetiseerd geluid gebruikt.
+52eb7c0494 Instrumentopnamen opnieuw laden
+b0f4a3a7e7 Opnieuw
+55e6c4ac25 Instrumenten laden {0}%
+e82372fa94 Opname laden… Het afspelen start zodra die klaar is.
+b6085aa0ce Speelt af
+74e85ece37 Weergave: {0}
+12aefc01c6 Alleen {0}
+7267ab5119 Laden
+00b2f5233c Instrumentopnamen laden
+ddc47822a5 , opname laden
+8cde846017 {0}{1}{2}. Repetitie openen
+94c65cf6c7 Deze browser kan geen geluid afspelen.
+778fc8f994 Heel stuk
+e667d15418 Opgenomen deel
+84ff37517f Frasering
+2190a28799 {0} · Lezen {1}
+1a127c395d Band van de Minato-school · {0}
+7800f7c4e4 Prov.
+ecf21c2a52 Regionaal
+5625e7e3b3 Landelijk
+a17a5d0d53 Maand {0}: {1}
+d5ca75a91f Winter
+4591f8d3c5 Instrumenten toewijzen
+8b455aab28 Stuk kiezen
+d90720a284 April {0} · {1}
+8f7f4e593d Nog 16 weken tot de provinciale ronde
+8789d20082 Alle optredens van {0} zijn voorbij
+1baf830972 {0} · maand {1}
+72c9a05a29 Winter ({0}/{1})
+2ce6fe2fae Optreden deze week: {0}
+46007c69ab Nog {1} weken tot {0}
+4bf292f072 Eigen keuze
+343b13c648 Verplicht werk
+2c1a68c1c8 Voorbeeldorkest
+ea29860810 Ensemble beluisteren
+e468ba1b29 Opname
+e39f8f7ec3 Huidige band
+6cb1921fcf Stuk beluisteren
+f4176ea051 Stuk voor het jaarconcert
+caeac8b0e5 Stuk
+0dd1e72b54 {0} | Gevraagd: {1}
+1b313190d7  (Lezen {0})
+4220cd2fb7 Iedereen
+526d9cd8e8 Nog geen opnamen
+eb2a486a04 {0} opnamen
+bc5829dfb4 Nog niet
+58194b07c0 Alleen {1}
+2423b07bb6 Spelers op de melodie
+0209e2cf47 Sectie {1}
+69e547e90f Schooljaar {0}
+4912771a42 muzikanten
+b0c5e84048 {11} opslaan
+fadf24dbc5 Opslaan
+67f8fb91b6 Luisteren
+036f98b36b {1} {0}
+a032e8fdda Opslaan…
+e6724c7a35 Niveaus
+b8362af760 Vaardigheden hebben acht niveaus: G, F, E, D, C, B, A en S. Hoe verder naar rechts, hoe beter. Nieuwe leden beginnen meestal bij G of F. In hun derde jaar halen de meesten B en de sterksten S. Een niveau licht op in de week dat het stijgt.
+f890eb02e7 Hoe zuiver een speler blijft. Slechte intonatie maakt akkoorden troebel en geeft zweving tussen tonen. Verbeter het met stemoefeningen.
+5460470c12 Hoe nauwkeurig een speler de tel volgt. Helpt inzetten en tempo samen te houden. Verbeter het met de metronoom.
+099673f94b Ademsteun en een heldere klank. Een zwakke klank kan tonen laten overslaan. Verbeter het met lange tonen.
+a9d86f2c2c Dynamiek en muzikale frasering. Verbeter het met frasewerk, nadat intonatie, ritme en klank zijn opgebouwd.
+a7ceba76f1 Hoe goed de band samen speelt. Brengt inzetten gelijk en helpt de dirigent te volgen. Alleen samenrepetities verbeteren het.
+329d7ecc0a De gemiddelde vertrouwdheid van iedereen met de eigen partij in dit stuk. Weinig vertrouwdheid geeft foute noten en een onzeker tempo. Individueel oefenen komt tot 70%; daarna zijn samenrepetities nodig.
+fe23ba2818 Lezen verplicht werk
+6d16d885df Gemiddelde vertrouwdheid met het verplichte werk. De oefentijd wordt verdeeld tussen eigen keuze en verplicht werk.
+d71fbb6e51 Oefenen kost uithoudingsvermogen; rust herstelt het. Spelers onder 30 halen maar de helft uit het oefenen.
+b73259e8e3 Meer motivatie maakt oefenen effectiever. Rust, samenrepetities en geslaagde optredens verhogen haar.
+7b8cade33b Ervaring met spelen in een zaal. Vermindert zenuwen op grote locaties. Zaalrepetities verhogen het; het neemt elke week iets af.
+b1d5e6b79b Concerten en wedstrijden verhogen je reputatie. Een hogere reputatie trekt meer mogelijke nieuwe leden.
+eec3ab2701 Jouw ervaring
+f68354427b Je ervaring als begeleider. Groeit door oefenen, optredens en gebeurtenissen. Hogere niveaus verbeteren het oefenen en verminderen de zenuwen een beetje.
+fe1cc826c2 Gemiddeld niveau
+7594608854 Gemiddelde intonatie, ritme, klank en expressie van wie een plaats heeft. De stippellijn toont dezelfde tijd vorig jaar. In het voorjaar kunnen nieuwe leden het gemiddelde drukken.
+398df42007 Lezen eigen keuze
+f161ba8bd1 Instrumenten in de schijnwerpers
+dd0a628e2c Kies tot {0} instrumenten om te laten zien. Nieuwe leden vragen vaker om die instrumenten. Een stippelrand betekent dat de band daar nog niemand voor heeft.
+d5bff00e40 Score voor {0} in deze uitvoering. Je luistert naar {1}.
+5426931568 Balans in deze uitvoering: of de melodie boven de begeleiding uitkomt en de secties in evenwicht zijn.

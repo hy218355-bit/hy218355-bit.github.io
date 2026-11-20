@@ -51,7 +51,7 @@
 
 | 日本語 | イタリア語 | オランダ語 | ロシア語 | トルコ語 | インドネシア語 | ベトナム語 | タイ語 |
 |---|---|---|---|---|---|---|---|
-| 吹奏楽部 | banda | harmonie (orkest) | оркестр | bando | band | ban nhạc | วงดุริยางค์ |
+| 吹奏楽部 | banda | band | оркестр | bando | band | ban nhạc | วงดุริยางค์ |
 | 顧問 | insegnante responsabile | begeleider | руководитель | danışman öğretmen | guru pembina | giáo viên phụ trách | ครูที่ปรึกษา |
 | 副顧問・朝野先生 | vice responsabile · prof.ssa Asano | assistent-begeleider · mevrouw Asano | помощник руководителя · Асано-сэнсэй | yardımcı öğretmen · Asano Hoca | asisten pembina · Bu Asano | cô phó phụ trách · cô Asano | ครูผู้ช่วย · ครูอาซาโนะ |
 | 部員 | membro/musicista | lid/muzikant | участник/музыкант | üye/müzisyen | anggota/pemain | thành viên | สมาชิก |

@@ -1,0 +1,120 @@
+5ca2bd4e86 Nhạc cụ
+3da5c18551 Đóng
+e7bc156e41 Cô phó phụ trách · cô Asano
+18ca8614b7 Hủy
+5d6cb4b45e Chỉ huy
+87be3f5af3 {0} người
+5ede695b38 Buổi diễn
+1f38d70b81 Xem kết quả
+a1d250056a Hủy tải
+75650573b3 Dừng
+c4301894a2 Âm sắc
+c9de0c1088 Cao độ
+3829134f74 Nhịp
+e4ce76759d Biểu cảm
+c9877b07ba Đọc bản nhạc
+c0368d15d2 Tự động
+988e0cca76 Vàng
+2e0ae5df4a Bạc
+0b1bb0462b Đồng
+1a2e920ba7 Không
+45555a5a22 Động lực
+afe71122b1 Gắn kết
+f92b36134b Danh tiếng
+5f5ffadb73 Thể lực
+6e87d5aa46 Kinh nghiệm sân khấu
+b4cce67026 Đọc bản nhạc {0}
+9576d12fba Trưởng bè
+61d1fe17fe Trưởng ban
+1fc8c86a57 Học sinh chỉ huy
+75c072ecc6  ({0} dự bị)
+0d144fb595  (bài tự chọn)
+ae969e88bb  (đi tiếp)
+ee3010168a Cuộc thi hòa tấu nhóm
+282aa28fdb Lễ tốt nghiệp
+eba5f77530 {0} là trưởng ban mới.
+60f196e4bf Năm nay ban nhạc không tham gia cuộc thi hòa tấu nhóm.
+c47e4f97ac Dự bị
+dddf792496 Trước khi chọn bài
+5a8ab2df1a Tháng {0}
+a813f7f50b Âm thanh hiện tại ({0} · {1})
+930bb763c2 Không tải được bản thu nhạc cụ. Đang dùng âm thanh tổng hợp.
+52eb7c0494 Tải lại bản thu nhạc cụ
+b0f4a3a7e7 Thử lại
+55e6c4ac25 Đang tải nhạc cụ {0}%
+e82372fa94 Đang tải bản thu… Sẽ phát khi sẵn sàng.
+b6085aa0ce Đang phát
+74e85ece37 Đang hiển thị: {0}
+12aefc01c6 Chỉ {0}
+7267ab5119 Đang tải
+00b2f5233c Đang tải bản thu nhạc cụ
+ddc47822a5 , đang tải bản thu
+8cde846017 {0}{1}{2}. Mở hợp tấu
+94c65cf6c7 Trình duyệt này không phát được âm thanh.
+778fc8f994 Cả bài
+e667d15418 Đoạn đã thu
+84ff37517f Sắc thái
+2190a28799 {0} · Đọc bản nhạc {1}
+1a127c395d Ban nhạc trường Minato · {0}
+7800f7c4e4 Tỉnh
+ecf21c2a52 Khu vực
+5625e7e3b3 Toàn quốc
+a17a5d0d53 Tháng {0}: {1}
+d5ca75a91f Mùa đông
+4591f8d3c5 Phân nhạc cụ
+8b455aab28 Chọn bài
+d90720a284 Tháng 4 năm {0} · {1}
+8f7f4e593d Còn 16 tuần đến vòng tỉnh
+8789d20082 Đã xong mọi buổi diễn năm {0}
+1baf830972 {0} · Tháng {1}
+72c9a05a29 Mùa đông ({0}/{1})
+2ce6fe2fae Buổi diễn tuần này: {0}
+46007c69ab Còn {1} tuần đến {0}
+4bf292f072 Bài tự chọn
+343b13c648 Bài bắt buộc
+2c1a68c1c8 Ban nhạc mẫu
+ea29860810 Nghe thử nhóm
+e468ba1b29 Bản thu
+e39f8f7ec3 Ban nhạc hiện tại
+6cb1921fcf Nghe thử bài
+f4176ea051 Bài cho buổi hòa nhạc thường niên
+caeac8b0e5 Bài
+0dd1e72b54 {0} | Năng lực cần có: {1}
+1b313190d7  (Đọc bản nhạc {0})
+4220cd2fb7 Tất cả
+526d9cd8e8 Chưa có bản thu
+eb2a486a04 {0} bản thu
+bc5829dfb4 Chưa
+58194b07c0 Chỉ {1}
+2423b07bb6 Người chơi giai điệu
+0209e2cf47 Bè {1}
+69e547e90f Năm học {0}
+4912771a42 người
+b0c5e84048 Lưu {11}
+fadf24dbc5 Lưu
+67f8fb91b6 Nghe
+036f98b36b {1} {0}
+a032e8fdda Đang lưu
+e6724c7a35 Hạng
+b8362af760 Kỹ năng có tám hạng: G, F, E, D, C, B, A và S. Càng về phải càng giỏi. Người mới thường bắt đầu ở G hoặc F. Đến năm ba, phần lớn đạt B và người giỏi nhất đạt S. Hạng sẽ sáng lên vào tuần nó tăng.
+f890eb02e7 Mức độ chuẩn cao độ của người chơi. Cao độ kém làm hợp âm đục và tạo phách giữa các nốt. Cải thiện bằng luyện lên dây.
+5460470c12 Mức độ bám phách chính xác. Giúp vào nhịp và giữ tempo cùng nhau. Cải thiện bằng máy đếm nhịp.
+099673f94b Hơi thở vững và âm thanh trong. Âm sắc yếu có thể làm nốt bị vỡ. Cải thiện bằng luyện âm dài.
+a9d86f2c2c Cường độ và sắc thái câu nhạc. Cải thiện bằng luyện câu, sau khi đã vững cao độ, nhịp và âm sắc.
+a7ceba76f1 Mức độ cả ban chơi ăn ý. Giúp vào nhịp đều và theo kịp chỉ huy. Chỉ hợp tấu mới cải thiện được.
+329d7ecc0a Mức thuộc phần của từng người trong bài này, tính trung bình. Thấp thì sai nốt và tempo chông chênh. Luyện riêng đạt tới 70%; cao hơn cần hợp tấu.
+fe23ba2818 Đọc bài bắt buộc
+6d16d885df Mức thuộc bài bắt buộc trung bình. Thời gian luyện được chia giữa bài tự chọn và bài bắt buộc.
+d71fbb6e51 Luyện tập tốn thể lực; nghỉ ngơi giúp hồi phục. Dưới 30 thì chỉ nhận một nửa hiệu quả luyện tập.
+b73259e8e3 Động lực cao giúp luyện tập hiệu quả hơn. Nghỉ ngơi, hợp tấu và buổi diễn thành công sẽ tăng động lực.
+7b8cade33b Kinh nghiệm chơi trong hội trường. Giảm hồi hộp ở nơi lớn. Tăng nhờ tập ở hội trường; giảm dần mỗi tuần.
+b1d5e6b79b Hòa nhạc và cuộc thi tăng danh tiếng. Danh tiếng càng cao, càng nhiều học sinh muốn vào.
+eec3ab2701 Kinh nghiệm của bạn
+f68354427b Kinh nghiệm phụ trách của bạn. Tăng nhờ luyện tập, buổi diễn và sự kiện. Cấp cao giúp luyện tập hiệu quả hơn và bớt hồi hộp đôi chút.
+fe1cc826c2 Năng lực trung bình
+7594608854 Cao độ, nhịp, âm sắc và biểu cảm trung bình của những người có chỗ ngồi. Đường chấm là cùng thời điểm năm ngoái. Mùa xuân, người mới có thể kéo trung bình xuống.
+398df42007 Đọc bài tự chọn
+f161ba8bd1 Nhạc cụ nổi bật
+dd0a628e2c Chọn tối đa {0} nhạc cụ để giới thiệu. Học sinh mới sẽ hay xin chơi những nhạc cụ đó. Viền chấm nghĩa là ban nhạc chưa có ai chơi nhạc cụ ấy.
+d5bff00e40 Điểm {0} của lần chơi này. Đang nghe: {1}.
+5426931568 Cân bằng của lần chơi này: giai điệu có nổi trên phần đệm và các bè có cân bằng không.
