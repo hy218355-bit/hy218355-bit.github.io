@@ -1,0 +1,161 @@
+2d704a27ca 2.000 butacas
+77cef7e3ad La sede del regional y del nacional. La larga reverberación hace que el escenario parezca lejano.
+4375f1b9e5 Podio del director
+c34c35c572 Centro del público
+09ce393eeb Fondo del público
+9cf2ae0f7e Batimientos en unísono y resonancia de acordes
+df3a935487 Entradas, tempo estable y duración de las notas
+33fd8ba2b5 Ataques, apoyo del aire y notas quebradas
+c68c5ee7f3 Matices, flexibilidad del tempo y vibrato
+589ae368e1 Tiende a subir
+73c670c3d3 Suele tocar un poco alto.
+87e95a2e04 Tiende a bajar
+0cfea42618 Suele tocar un poco bajo.
+fc9bf96002 Se adelanta
+8a3a74ed54 Tiende a tocar por delante del pulso.
+2772b35192 Se retrasa
+2553781246 Tiende a entrar tarde.
+bb83d9bc68 Toca fuerte
+b52a3d716a Puede destacar incluso en el acompañamiento. Con más expresión aprende a controlarlo.
+c97f2357c2 Toca flojo
+4dcb884200 Puede quedar tapado incluso en la melodía.
+e2aba13a7f Nervios en escena
+aef5f0e30a Los nervios suelen restarle rendimiento.
+aeb4954414 Seguro en escena
+e3183b1f96 Mantiene su nivel bajo presión.
+61a23846a5 Imperturbable
+47003c9d59 Toca igual en cualquier lugar.
+8e5e7fe8b7 Talento natural
+7cee4ee98f Mejora un poco más rápido con cualquier práctica
+534cfd4426 Buen oído
+172a1feb9f La afinación mejora con facilidad y se mantiene en escena
+0bfc15020b Sentido del ritmo
+b76e33252b El ritmo mejora con facilidad y no se adelanta en escena
+9b0fa85436 Buen fiato
+d5daaa075f El timbre mejora con facilidad y las notas largas no se adelgazan
+12bef25a10 Instinto musical
+05e05d15f2 La expresión mejora con facilidad y frasea con naturalidad
+8d24030812 Lectura rápida
+1d15e9405a Aprende antes las partes de las obras nuevas
+33d4fde5a9 Aplomo
+93b9af2ed7 Lleva bien los nervios de actuar
+1c9d369db7 Resistente
+0a84709fe8 Gasta menos resistencia al practicar
+d6ebf497d3 Pilar de la sección
+e2b5ab3aae Mejora el timbre de su sección
+2b32ae61b0 Referencia de afinación
+d145b6db11 Ayuda a que su sección afine junta
+23adc3a4c3 Buen mentor
+8feb0e5ac9 Su sección aprovecha más la práctica
+7c0e26d912 Alegra el ambiente
+9935175f1d Sostiene la motivación y la cohesión de la banda
+85da8e3657 Recién llegado
+6d3e260a6b Subcapitán
+9f96bf136c Contramelodía
+871d5ba3d9 Bajo
+7b9705b5d4 Percusión
+47f586ae8d Armonía
+873f534624 Jurado A · director
+04cdd3cb22 Jurado B · compositor
+7bd17302e7 Jurado C · intérprete
+7e0375cf45 Regional
+a33b404279 Nacional
+b53db1eab7 Equilibrio
+fdf21f3741 Las secciones
+45130f6abf {0} lideró una afinación cuidada y los acordes resonaron con riqueza.
+6b814a01cc Las entradas estuvieron juntas y el tempo fue estable.
+85c0ff3869 Toda la banda
+84913de767 Destacó el timbre cálido y centrado de {0}.
+1307882117 La música fluyó con naturalidad y un fraseo expresivo hasta el ritardando final.
+9f371c7a0b La música tuvo energía y fue un placer escucharla.
+805b3115e1 La melodía se oyó con claridad y el equilibrio con el acompañamiento fue excelente.
+a09b4547e9 La afinación desigual de {0} produjo batimientos evidentes en los unísonos. Escuchad a los compañeros además del afinador.
+3dc39dbec7 El tempo se precipitó y las notas largas se cortaron.
+2d0a00b771 Las entradas irregulares de {0} desordenaron el conjunto.
+d232e55650 varias veces
+5b722ab415 veces
+59a0862a62 Hubo notas quebradas {0}. {1} debería trabajar el apoyo del aire.
+5769b90f68 Los ataques inseguros de {0} hicieron que el sonido pareciera delgado.
+aa0141b5ab Fue preciso, pero la música sonó plana. Decidid juntos dónde culmina cada frase.
+4daf15da05 El acompañamiento
+d3718d7a65 {0} sonó demasiado fuerte y a veces tapó la melodía.
+2b58df58a3 Se entiende la intención de los matices, pero sonaron exagerados.
+16d61c7c0f La gama dinámica fue contenida. Un poco más de decisión ayudaría.
+d9f500906f El conjunto no pudo seguir los cambios de tempo.
+fcdfb70652 Algunos pasajes aún no están asentados.
+8f62400eed La melodía se oía poco en las secciones con menos músicos.
+a986a7bc9e  y 
+ea684c3e8d  y otros
+86409b9f07 Sin {0}{1}, otros instrumentos cubrieron esos papeles. Aún no se alcanza la sonoridad propia de la obra.
+409cf0be1c La afinación y el ritmo inseguros se superpusieron y desestabilizaron a toda la banda. Replanteaos la formación.
+80a347abc1 El grupo pequeño se esforzó, pero al sonido le falta cuerpo.
+7c54104c4f Unos pocos músicos más podrían dar más profundidad al sonido.
+6fd285df0c Una interpretación fiable creó un sonido lleno y con capas.
+379a927aff Los pulsos inestables de la dirección desestabilizaron al conjunto.
+dc7cda6166 Una interpretación redonda. Esperamos un poco más de pulido.
+5a07a4250d Obra obligatoria: {0} Obra libre: {1}
+a8993e2ae6 Flauta
+0f675e7c9d Dobles cañas
+6dd93130a9 Clarinete
+a480164ff1 Saxofón
+cdc46cb159 Trompeta
+5e2e837284 Trompa
+d909340a4b Trombón
+06f926f003 Graves
+b5c517e01d Percusión
+09745df196 Flautín
+1d8de1fc1a Oboe
+97aed3ead5 Fagot
+279f30bca7 Clarinete en mi♭
+f63bdd986f Clarinete bajo
+a5039d41ea Saxo alto
+58a7f15672 Saxo tenor
+b0d494a15a Saxo barítono
+c22911556d Trombón bajo
+d1b3714cf1 Bombardino
+2d3aac19b2 Tuba
+51a3e8efbf Contrabajo
+21add43272 Contrabajo · pizzicato
+c70d838d44 Timbales
+27bf226760 Caja
+ad56300005 Bombo
+cade314efe Platillos de choque
+fc52b90a3f Plato suspendido
+5679d5de08 Triángulo
+d08d35c646 Pandereta
+633fe008f1 Tam-tam
+9507d50ff8 Glockenspiel
+86c6a03aaf Xilófono
+39552d97b3 Marimba
+370dbff01d Vibráfono
+879973b629 Campanas tubulares
+8d09f0b8ce Flauta 1.ª
+7adfd72f42 Flauta 2.ª
+82e2937219 Clarinete 1.º
+1156c70b5c Clarinete 2.º
+6ff8ecb13d Clarinete 3.º
+9df00b18aa Saxo alto 1.º
+5d9c9c9f3d Saxo alto 2.º
+bf272dc38a Trompeta 1.ª
+d130c86169 Trompeta 2.ª
+02fe1c2d68 Trompeta 3.ª
+607b8dc716 Trompa 1.ª
+fdfbfd520f Trompa 2.ª
+8ffe9e9e4b Trompa 3.ª
+0a5da6a9b8 Trompa 4.ª
+dd3fa07ac7 Trombón 1.º
+344ce5ffd5 Trombón 2.º
+0c0f5884ce Contrabajo
+4efe5bbcc2 Percusión 1 · timbales
+0ae8882893 Percusión 2 · caja y pequeña percusión
+ea5eb13e24 Percusión 3 · bombo y láminas
+2121f51bed Percusión 4 · platillos y láminas
+e8ccf41271 Elegir música
+2ff4a6f70b Práctica
+33f602d86c Ensayo
+a2d5e6e594 Cinco músicos.\nTu primer sonido.
+213d3ac24e Soy la profesora Asano, tu asesora adjunta. Toca una cara para ver su instrumento preferido. Puedes cambiar los puestos más tarde.
+e6ec3ea67c Conocer a los cinco
+9ee00cd793 Una obra\npara crecer juntos.
+2628d55107 Escucha con Banda modelo y decide con Elegir. Las obras con menos estrellas se aprenden antes.
+d0fb714dea Escuchar y elegir

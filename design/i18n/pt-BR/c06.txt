@@ -1,0 +1,161 @@
+2d704a27ca 2.000 lugares
+77cef7e3ad O local do regional e do nacional. A longa reverberação faz o palco parecer distante.
+4375f1b9e5 Pódio do regente
+c34c35c572 Centro da plateia
+09ce393eeb Fundo da plateia
+9cf2ae0f7e Batimentos no uníssono e ressonância dos acordes
+df3a935487 Entradas, andamento estável e duração das notas
+33fd8ba2b5 Ataques, apoio do sopro e notas falhadas
+c68c5ee7f3 Dinâmica, flexibilidade do andamento e vibrato
+589ae368e1 Tende a subir
+73c670c3d3 Costuma tocar um pouco alto.
+87e95a2e04 Tende a baixar
+0cfea42618 Costuma tocar um pouco baixo.
+fc9bf96002 Apressa
+8a3a74ed54 Tende a tocar à frente do tempo.
+2772b35192 Atrasa
+2553781246 Tende a entrar atrasado.
+bb83d9bc68 Toca alto
+b52a3d716a Pode se destacar até no acompanhamento. Mais expressão ajuda a controlar.
+c97f2357c2 Toca baixo
+4dcb884200 Pode sumir até na melodia.
+e2aba13a7f Nervosismo no palco
+aef5f0e30a O nervosismo costuma derrubar o rendimento.
+aeb4954414 Seguro no palco
+e3183b1f96 Mantém o nível sob pressão.
+61a23846a5 Tranquilão
+47003c9d59 Toca igual em qualquer lugar.
+8e5e7fe8b7 Talento natural
+7cee4ee98f Evolui um pouco mais rápido em qualquer treino
+534cfd4426 Bom ouvido
+172a1feb9f A afinação evolui fácil e se mantém no palco
+0bfc15020b Senso de ritmo
+b76e33252b O ritmo evolui fácil, sem apressar no palco
+9b0fa85436 Fôlego longo
+d5daaa075f O timbre evolui fácil; notas longas continuam cheias
+12bef25a10 Instinto musical
+05e05d15f2 A expressão evolui fácil, com fraseado natural
+8d24030812 Leitura rápida
+1d15e9405a Aprende mais rápido as partes das peças novas
+33d4fde5a9 Sangue-frio
+93b9af2ed7 Lida bem com o nervosismo
+1c9d369db7 Resistente
+0a84709fe8 Gasta menos fôlego nos treinos
+d6ebf497d3 Pilar do naipe
+e2b5ab3aae Melhora o timbre do próprio naipe
+2b32ae61b0 Referência de afinação
+d145b6db11 Ajuda o naipe a afinar junto
+23adc3a4c3 Bom mentor
+8feb0e5ac9 O naipe aproveita mais o treino
+7c0e26d912 Alegria do grupo
+9935175f1d Sustenta a motivação e o entrosamento da banda
+85da8e3657 Novato
+6d3e260a6b Vice-capitão
+9f96bf136c Contracanto
+871d5ba3d9 Baixo
+7b9705b5d4 Percussão
+47f586ae8d Harmonia
+873f534624 Jurado A · regente
+04cdd3cb22 Jurado B · compositor
+7bd17302e7 Jurado C · instrumentista
+7e0375cf45 Regional
+a33b404279 Nacional
+b53db1eab7 Equilíbrio
+fdf21f3741 Os naipes
+45130f6abf {0} conduziu uma afinação cuidadosa, e os acordes ressoaram com riqueza.
+6b814a01cc As entradas estavam juntas e o andamento, estável.
+85c0ff3869 A banda toda
+84913de767 O timbre caloroso e focado de {0} impressionou.
+1307882117 A música fluiu com naturalidade, com fraseado expressivo até o ritardando final.
+9f371c7a0b A música teve energia e foi gostosa de ouvir.
+805b3115e1 A melodia ficou clara, com ótimo equilíbrio em relação ao acompanhamento.
+a09b4547e9 A afinação irregular de {0} gerou batimentos evidentes nos uníssonos. Ouçam os colegas, não só o afinador.
+3dc39dbec7 O andamento disparou e as notas longas ficaram curtas.
+2d0a00b771 As entradas irregulares de {0} desorganizaram o conjunto.
+d232e55650 várias vezes
+5b722ab415 vezes
+59a0862a62 Houve notas falhadas {0}. {1} deve trabalhar o apoio do sopro.
+5769b90f68 Os ataques inseguros de {0} deixaram o som ralo.
+aa0141b5ab Foi preciso, mas a música soou sem relevo. Combinem juntos onde cada frase chega ao auge.
+4daf15da05 O acompanhamento
+d3718d7a65 {0} estava alto demais e às vezes encobriu a melodia.
+2b58df58a3 Dá para entender a intenção da dinâmica, mas soou exagerada.
+16d61c7c0f A dinâmica ficou contida. Um pouco mais de ousadia ajudaria.
+d9f500906f O conjunto não conseguiu acompanhar as mudanças de andamento.
+fcdfb70652 Alguns trechos ainda não estão seguros.
+8f62400eed A melodia ficou difícil de ouvir nos naipes menores.
+a986a7bc9e  e 
+ea684c3e8d  e outros
+86409b9f07 Sem {0}{1}, outros instrumentos cobriram esses papéis. A sonoridade própria da peça ainda não aparece.
+409cf0be1c Afinação e ritmo inseguros se sobrepuseram e desestabilizaram a banda toda. Revejam a formação.
+80a347abc1 O grupo pequeno se esforçou, mas o som ainda precisa de corpo.
+7c54104c4f Mais alguns músicos dariam mais profundidade ao som.
+6fd285df0c Uma execução confiável criou um som cheio e em camadas.
+379a927aff Os tempos instáveis da regência deixaram o conjunto inseguro.
+dc7cda6166 Uma apresentação redonda. Esperamos um pouco mais de lapidação.
+5a07a4250d Peça obrigatória: {0} Peça livre: {1}
+a8993e2ae6 Flauta
+0f675e7c9d Palhetas duplas
+6dd93130a9 Clarinete
+a480164ff1 Saxofone
+cdc46cb159 Trompete
+5e2e837284 Trompa
+d909340a4b Trombone
+06f926f003 Graves
+b5c517e01d Percussão
+09745df196 Flautim
+1d8de1fc1a Oboé
+97aed3ead5 Fagote
+279f30bca7 Clarinete em mi♭
+f63bdd986f Clarone
+a5039d41ea Sax alto
+58a7f15672 Sax tenor
+b0d494a15a Sax barítono
+c22911556d Trombone baixo
+d1b3714cf1 Bombardino
+2d3aac19b2 Tuba
+51a3e8efbf Contrabaixo
+21add43272 Contrabaixo · pizzicato
+c70d838d44 Tímpanos
+27bf226760 Caixa clara
+ad56300005 Bumbo
+cade314efe Pratos a dois
+fc52b90a3f Prato suspenso
+5679d5de08 Triângulo
+d08d35c646 Pandeiro
+633fe008f1 Tam-tam
+9507d50ff8 Glockenspiel
+86c6a03aaf Xilofone
+39552d97b3 Marimba
+370dbff01d Vibrafone
+879973b629 Sinos tubulares
+8d09f0b8ce Flauta 1ª
+7adfd72f42 Flauta 2ª
+82e2937219 Clarinete 1º
+1156c70b5c Clarinete 2º
+6ff8ecb13d Clarinete 3º
+9df00b18aa Sax alto 1º
+5d9c9c9f3d Sax alto 2º
+bf272dc38a Trompete 1º
+d130c86169 Trompete 2º
+02fe1c2d68 Trompete 3º
+607b8dc716 Trompa 1ª
+fdfbfd520f Trompa 2ª
+8ffe9e9e4b Trompa 3ª
+0a5da6a9b8 Trompa 4ª
+dd3fa07ac7 Trombone 1º
+344ce5ffd5 Trombone 2º
+0c0f5884ce Contrabaixo
+4efe5bbcc2 Percussão 1 · tímpanos
+0ae8882893 Percussão 2 · caixa e acessórios
+ea5eb13e24 Percussão 3 · bumbo e teclados
+2121f51bed Percussão 4 · pratos e teclados
+e8ccf41271 Escolher música
+2ff4a6f70b Treino
+33f602d86c Ensaio
+a2d5e6e594 Cinco músicos.\nSeu primeiro som.
+213d3ac24e Sou a professora Asano, sua orientadora assistente. Toque num rosto para ver o instrumento preferido. Dá para mudar os lugares depois.
+e6ec3ea67c Conhecer os cinco
+9ee00cd793 Uma peça\npara crescer juntos.
+2628d55107 Ouça com Banda modelo e decida com Escolher. Peças com menos estrelas se aprendem mais rápido.
+d0fb714dea Ouvir e escolher

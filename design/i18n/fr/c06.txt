@@ -1,0 +1,161 @@
+2d704a27ca 2 000 places
+77cef7e3ad Le lieu du régional et du national. La longue réverbération donne l'impression d'une scène lointaine.
+4375f1b9e5 Pupitre du chef
+c34c35c572 Centre de la salle
+09ce393eeb Fond de la salle
+9cf2ae0f7e Battements à l'unisson et résonance des accords
+df3a935487 Attaques, tempo stable et longueur des notes
+33fd8ba2b5 Attaques, soutien du souffle et notes cassées
+c68c5ee7f3 Nuances, souplesse du tempo et vibrato
+589ae368e1 Tendance à monter
+73c670c3d3 Joue souvent un peu trop haut.
+87e95a2e04 Tendance à baisser
+0cfea42618 Joue souvent un peu trop bas.
+fc9bf96002 Précipite
+8a3a74ed54 A tendance à jouer en avance sur le temps.
+2772b35192 Traîne
+2553781246 A tendance à entrer en retard.
+bb83d9bc68 Joue fort
+b52a3d716a Peut ressortir même dans l'accompagnement. Une meilleure expression aide à se contrôler.
+c97f2357c2 Joue doucement
+4dcb884200 Peut être couvert même à la mélodie.
+e2aba13a7f Trac
+aef5f0e30a Le trac fait souvent baisser son niveau.
+aeb4954414 Aisance en concert
+e3183b1f96 Garde son niveau sous pression.
+61a23846a5 Imperturbable
+47003c9d59 Joue de la même façon partout.
+8e5e7fe8b7 Don naturel
+7cee4ee98f Progresse un peu plus vite à tout exercice
+534cfd4426 Bonne oreille
+172a1feb9f La justesse progresse facilement et reste stable en concert
+0bfc15020b Sens du rythme
+b76e33252b Le rythme progresse facilement, sans précipiter en concert
+9b0fa85436 Long souffle
+d5daaa075f Le timbre progresse facilement ; les notes tenues restent pleines
+12bef25a10 Sens musical
+05e05d15f2 L'expression progresse facilement, avec un phrasé naturel
+8d24030812 Lecture rapide
+1d15e9405a Apprend plus vite les parties des nouveaux morceaux
+33d4fde5a9 Aplomb
+93b9af2ed7 Gère bien le trac
+1c9d369db7 Endurant
+0a84709fe8 Se fatigue moins à l'entraînement
+d6ebf497d3 Pilier du pupitre
+e2b5ab3aae Améliore le timbre de son pupitre
+2b32ae61b0 Repère de justesse
+d145b6db11 Aide son pupitre à jouer juste ensemble
+23adc3a4c3 Bon tuteur
+8feb0e5ac9 Son pupitre profite davantage de l'entraînement
+7c0e26d912 Boute-en-train
+9935175f1d Soutient la motivation et la cohésion de l'orchestre
+85da8e3657 Nouveau venu
+6d3e260a6b Vice-capitaine
+9f96bf136c Contrechant
+871d5ba3d9 Basse
+7b9705b5d4 Percussions
+47f586ae8d Harmonie
+873f534624 Juré A · chef d'orchestre
+04cdd3cb22 Juré B · compositeur
+7bd17302e7 Juré C · instrumentiste
+7e0375cf45 Régional
+a33b404279 National
+b53db1eab7 Équilibre
+fdf21f3741 Les pupitres
+45130f6abf {0} a mené un jeu bien juste, et les accords ont résonné richement.
+6b814a01cc Les attaques étaient ensemble et le tempo stable.
+85c0ff3869 Tout l'orchestre
+84913de767 Le timbre chaleureux et centré de {0} a marqué les esprits.
+1307882117 La musique a coulé naturellement, avec un phrasé expressif jusqu'au ritardando final.
+9f371c7a0b La musique avait de l'élan et était agréable à écouter.
+805b3115e1 La mélodie était claire, avec un excellent équilibre face à l'accompagnement.
+a09b4547e9 La justesse inégale de {0} a créé des battements audibles à l'unisson. Écoutez vos voisins, pas seulement l'accordeur.
+3dc39dbec7 Le tempo s'est précipité et les notes tenues ont été écourtées.
+2d0a00b771 Les attaques inégales de {0} ont désorganisé l'ensemble.
+d232e55650 plusieurs fois
+5b722ab415 fois
+59a0862a62 Des notes se sont cassées {0}. {1} devrait travailler le soutien du souffle.
+5769b90f68 Les attaques incertaines de {0} ont rendu le son un peu mince.
+aa0141b5ab C'était précis, mais la musique sonnait plat. Décidez ensemble où chaque phrase culmine.
+4daf15da05 L'accompagnement
+d3718d7a65 {0} était trop fort et a parfois couvert la mélodie.
+2b58df58a3 L'intention des nuances était claire, mais elles semblaient exagérées.
+16d61c7c0f La palette dynamique était retenue. Un peu plus d'engagement aiderait.
+d9f500906f L'ensemble n'a pas su suivre les changements de tempo.
+fcdfb70652 Certains passages ne sont pas encore bien en place.
+8f62400eed La mélodie s'entendait mal dans les pupitres moins fournis.
+a986a7bc9e  et 
+ea684c3e8d  et d'autres
+86409b9f07 Sans {0}{1}, d'autres instruments ont tenu ces rôles. La sonorité voulue du morceau n'est pas encore là.
+409cf0be1c Justesse et rythme peu sûrs se sont superposés et ont troublé tout l'orchestre. Revoyez l'effectif.
+80a347abc1 Le petit groupe s'est bien débrouillé, mais le son manque encore d'ampleur.
+7c54104c4f Quelques musiciens de plus donneraient plus de profondeur au son.
+6fd285df0c Un jeu fiable a créé un son plein et riche.
+379a927aff Les temps instables de la direction ont déstabilisé l'ensemble.
+dc7cda6166 Une interprétation équilibrée. Nous attendons un peu plus de finition.
+5a07a4250d Morceau imposé : {0} Morceau libre : {1}
+a8993e2ae6 Flûte
+0f675e7c9d Anches doubles
+6dd93130a9 Clarinette
+a480164ff1 Saxophone
+cdc46cb159 Trompette
+5e2e837284 Cor
+d909340a4b Trombone
+06f926f003 Graves
+b5c517e01d Percussions
+09745df196 Piccolo
+1d8de1fc1a Hautbois
+97aed3ead5 Basson
+279f30bca7 Clarinette en mi♭
+f63bdd986f Clarinette basse
+a5039d41ea Saxophone alto
+58a7f15672 Saxophone ténor
+b0d494a15a Saxophone baryton
+c22911556d Trombone basse
+d1b3714cf1 Euphonium
+2d3aac19b2 Tuba
+51a3e8efbf Contrebasse
+21add43272 Contrebasse · pizzicato
+c70d838d44 Timbales
+27bf226760 Caisse claire
+ad56300005 Grosse caisse
+cade314efe Cymbales frappées
+fc52b90a3f Cymbale suspendue
+5679d5de08 Triangle
+d08d35c646 Tambourin
+633fe008f1 Tam-tam
+9507d50ff8 Glockenspiel
+86c6a03aaf Xylophone
+39552d97b3 Marimba
+370dbff01d Vibraphone
+879973b629 Cloches tubulaires
+8d09f0b8ce Flûte 1re
+7adfd72f42 Flûte 2e
+82e2937219 Clarinette 1re
+1156c70b5c Clarinette 2e
+6ff8ecb13d Clarinette 3e
+9df00b18aa Saxophone alto 1er
+5d9c9c9f3d Saxophone alto 2e
+bf272dc38a Trompette 1re
+d130c86169 Trompette 2e
+02fe1c2d68 Trompette 3e
+607b8dc716 Cor 1er
+fdfbfd520f Cor 2e
+8ffe9e9e4b Cor 3e
+0a5da6a9b8 Cor 4e
+dd3fa07ac7 Trombone 1er
+344ce5ffd5 Trombone 2e
+0c0f5884ce Contrebasse
+4efe5bbcc2 Percussions 1 · timbales
+0ae8882893 Percussions 2 · caisse claire et accessoires
+ea5eb13e24 Percussions 3 · grosse caisse et claviers
+2121f51bed Percussions 4 · cymbales et claviers
+e8ccf41271 Choisir la musique
+2ff4a6f70b Entraînement
+33f602d86c Répétition
+a2d5e6e594 Cinq musiciens.\nVotre premier son.
+213d3ac24e Je suis Mme Asano, votre professeure adjointe. Touchez un visage pour voir son instrument souhaité. Vous pourrez changer les places plus tard.
+e6ec3ea67c Rencontrer les cinq
+9ee00cd793 Un morceau\npour grandir ensemble.
+2628d55107 Écoutez avec Orchestre modèle, puis décidez avec Choisir. Moins il y a d'étoiles, plus le morceau s'apprend vite.
+d0fb714dea Écouter et choisir

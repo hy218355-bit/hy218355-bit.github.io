@@ -1,0 +1,161 @@
+2d704a27ca 2.000 Plätze
+77cef7e3ad Austragungsort von Regional- und Bundeswettbewerb. Der lange Nachhall lässt die Bühne fern wirken.
+4375f1b9e5 Dirigentenpult
+c34c35c572 Mitte des Saals
+09ce393eeb Hinten im Saal
+9cf2ae0f7e Schwebungen im Unisono und Klang der Akkorde
+df3a935487 Einsätze, stabiles Tempo und Notenlängen
+33fd8ba2b5 Ansatz, Atemstütze und gekiekste Töne
+c68c5ee7f3 Dynamik, Tempogestaltung und Vibrato
+589ae368e1 Neigt zu hoch
+73c670c3d3 Spielt oft etwas zu hoch.
+87e95a2e04 Neigt zu tief
+0cfea42618 Spielt oft etwas zu tief.
+fc9bf96002 Eilt
+8a3a74ed54 Spielt gern vor dem Schlag.
+2772b35192 Schleppt
+2553781246 Setzt oft zu spät ein.
+bb83d9bc68 Spielt laut
+b52a3d716a Fällt selbst in der Begleitung auf. Mehr Ausdruck hilft beim Zügeln.
+c97f2357c2 Spielt leise
+4dcb884200 Geht selbst mit der Melodie unter.
+e2aba13a7f Lampenfieber
+aef5f0e30a Die Nervosität kostet oft Leistung.
+aeb4954414 Bühnensicher
+e3183b1f96 Hält sein Niveau auch unter Druck.
+61a23846a5 Gelassen
+47003c9d59 Spielt überall gleich.
+8e5e7fe8b7 Naturtalent
+7cee4ee98f Lernt bei jeder Übung etwas schneller
+534cfd4426 Gutes Gehör
+172a1feb9f Intonation wächst leicht und bleibt auf der Bühne stabil
+0bfc15020b Rhythmusgefühl
+b76e33252b Rhythmus wächst leicht, ohne auf der Bühne zu eilen
+9b0fa85436 Langer Atem
+d5daaa075f Klang wächst leicht; lange Töne bleiben voll
+12bef25a10 Musikalisches Gespür
+05e05d15f2 Ausdruck wächst leicht, mit natürlicher Phrasierung
+8d24030812 Schnell lesen
+1d15e9405a Lernt die Stimmen neuer Stücke schneller
+33d4fde5a9 Nervenstärke
+93b9af2ed7 Kommt gut mit Lampenfieber zurecht
+1c9d369db7 Ausdauernd
+0a84709fe8 Verbraucht beim Training weniger Kondition
+d6ebf497d3 Stütze des Registers
+e2b5ab3aae Verbessert den Klang des eigenen Registers
+2b32ae61b0 Intonationsanker
+d145b6db11 Hilft dem Register, sauber zusammen zu intonieren
+23adc3a4c3 Guter Mentor
+8feb0e5ac9 Das Register profitiert mehr vom Training
+7c0e26d912 Stimmungsmacher
+9935175f1d Stärkt Motivation und Zusammenhalt der Band
+85da8e3657 Neuzugang
+6d3e260a6b Vize-Sprecher
+9f96bf136c Gegenmelodie
+871d5ba3d9 Bass
+7b9705b5d4 Schlagwerk
+47f586ae8d Harmonie
+873f534624 Juror A · Dirigent
+04cdd3cb22 Juror B · Komponist
+7bd17302e7 Juror C · Instrumentalist
+7e0375cf45 Regionalwettbewerb
+a33b404279 Bundeswettbewerb
+b53db1eab7 Balance
+fdf21f3741 Die Register
+45130f6abf {0} sorgte für saubere Intonation, sodass die Akkorde voll klangen.
+6b814a01cc Die Einsätze waren zusammen und das Tempo stabil.
+85c0ff3869 Die ganze Band
+84913de767 Der warme, fokussierte Klang von {0} war beeindruckend.
+1307882117 Die Musik floss natürlich, mit ausdrucksvoller Phrasierung bis ins letzte Ritardando.
+9f371c7a0b Die Musik hatte Schwung und war schön anzuhören.
+805b3115e1 Die Melodie war klar zu hören, die Balance zur Begleitung hervorragend.
+a09b4547e9 Die ungleichmäßige Intonation von {0} erzeugte hörbare Schwebungen im Unisono. Hört auch auf eure Nachbarn, nicht nur aufs Stimmgerät.
+3dc39dbec7 Das Tempo eilte, und lange Töne wurden verkürzt.
+2d0a00b771 Ungleiche Einsätze von {0} brachten das Ensemble durcheinander.
+d232e55650 mehrmals
+5b722ab415 Mal
+59a0862a62 Töne kiekten {0}. {1} sollte an der Atemstütze arbeiten.
+5769b90f68 Unsichere Ansätze von {0} ließen den Klang dünn wirken.
+aa0141b5ab Das war genau, aber die Musik klang flach. Legt gemeinsam fest, wo jede Phrase ihren Höhepunkt hat.
+4daf15da05 Die Begleitung
+d3718d7a65 {0} war zu laut und überdeckte manchmal die Melodie.
+2b58df58a3 Die Absicht hinter der Dynamik war klar, aber sie wirkte übertrieben.
+16d61c7c0f Die Dynamik war zurückhaltend. Etwas mehr Mut würde helfen.
+d9f500906f Das Ensemble konnte den Tempowechseln nicht folgen.
+fcdfb70652 Manche Stellen sitzen noch nicht sicher.
+8f62400eed In den kleineren Registern war die Melodie schwer zu hören.
+a986a7bc9e  und 
+ea684c3e8d  und weitere
+86409b9f07 Ohne {0}{1} übernahmen andere Instrumente diese Aufgaben. Der eigentliche Klang des Stücks ist noch nicht ganz erreicht.
+409cf0be1c Unsichere Intonation und unsicherer Rhythmus überlagerten sich und brachten die ganze Band aus dem Tritt. Überdenkt die Besetzung.
+80a347abc1 Die kleine Gruppe hat sich gut geschlagen, aber dem Klang fehlt noch Fülle.
+7c54104c4f Ein paar Spieler mehr würden dem Klang mehr Tiefe geben.
+6fd285df0c Verlässliches Spiel ergab einen vollen, vielschichtigen Klang.
+379a927aff Die unsicheren Schläge des Dirigats brachten das Ensemble aus der Ruhe.
+dc7cda6166 Eine runde Leistung. Wir freuen uns auf noch etwas mehr Feinschliff.
+5a07a4250d Pflichtstück: {0} Selbstwahlstück: {1}
+a8993e2ae6 Flöte
+0f675e7c9d Doppelrohrblätter
+6dd93130a9 Klarinette
+a480164ff1 Saxophon
+cdc46cb159 Trompete
+5e2e837284 Horn
+d909340a4b Posaune
+06f926f003 Tiefe Stimmen
+b5c517e01d Schlagwerk
+09745df196 Piccolo
+1d8de1fc1a Oboe
+97aed3ead5 Fagott
+279f30bca7 Es-Klarinette
+f63bdd986f Bassklarinette
+a5039d41ea Altsaxophon
+58a7f15672 Tenorsaxophon
+b0d494a15a Baritonsaxophon
+c22911556d Bassposaune
+d1b3714cf1 Euphonium
+2d3aac19b2 Tuba
+51a3e8efbf Kontrabass
+21add43272 Kontrabass · pizzicato
+c70d838d44 Pauken
+27bf226760 Kleine Trommel
+ad56300005 Große Trommel
+cade314efe Becken
+fc52b90a3f Hängendes Becken
+5679d5de08 Triangel
+d08d35c646 Tamburin
+633fe008f1 Tamtam
+9507d50ff8 Glockenspiel
+86c6a03aaf Xylophon
+39552d97b3 Marimba
+370dbff01d Vibraphon
+879973b629 Röhrenglocken
+8d09f0b8ce Flöte 1
+7adfd72f42 Flöte 2
+82e2937219 Klarinette 1
+1156c70b5c Klarinette 2
+6ff8ecb13d Klarinette 3
+9df00b18aa Altsaxophon 1
+5d9c9c9f3d Altsaxophon 2
+bf272dc38a Trompete 1
+d130c86169 Trompete 2
+02fe1c2d68 Trompete 3
+607b8dc716 Horn 1
+fdfbfd520f Horn 2
+8ffe9e9e4b Horn 3
+0a5da6a9b8 Horn 4
+dd3fa07ac7 Posaune 1
+344ce5ffd5 Posaune 2
+0c0f5884ce Kontrabass
+4efe5bbcc2 Schlagwerk 1 · Pauken
+0ae8882893 Schlagwerk 2 · kleine Trommel und Kleinkram
+ea5eb13e24 Schlagwerk 3 · große Trommel und Stabspiele
+2121f51bed Schlagwerk 4 · Becken und Stabspiele
+e8ccf41271 Musik wählen
+2ff4a6f70b Training
+33f602d86c Probe
+a2d5e6e594 Fünf Spieler.\nDein erster Klang.
+213d3ac24e Ich bin Frau Asano, deine Co-Betreuerin. Tippe auf ein Gesicht, um das Wunschinstrument zu sehen. Die Plätze kannst du später ändern.
+e6ec3ea67c Die fünf kennenlernen
+9ee00cd793 Ein Stück,\num gemeinsam zu wachsen.
+2628d55107 Hör mit Vorbild-Band hinein und entscheide mit Wählen. Stücke mit weniger Sternen lernt man schneller.
+d0fb714dea Anhören und wählen
