@@ -6,7 +6,9 @@ from PIL import Image
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 BUILT=Path('/private/tmp/tsukurikata-store-sim/Build/Products/Debug-iphonesimulator/Tsukurikata.app')
-COPY=Path('/private/tmp/tsukurikata-features-capture/Tsukurikata.app')
+import os
+# iPhoneとiPadを同時に撮るときは、CAPTURE_COPYでコピーの置き場所を分ける
+COPY=Path(os.environ.get('CAPTURE_COPY','/private/tmp/tsukurikata-features-capture/Tsukurikata.app'))
 BUNDLE='io.github.hy218355-bit.tsukurikata'
 def run(*args,check=True,timeout=60):
  return subprocess.run(args,check=check,timeout=timeout,capture_output=True,text=True)
@@ -24,11 +26,12 @@ def prepare():
     raise RuntimeError('同梱ゲームが一致しません: '+str(src))
    checked+=1
  return checked
-p=argparse.ArgumentParser();p.add_argument('--device',required=True);p.add_argument('--name',required=True);p.add_argument('--language',choices=['ja','en'],required=True);p.add_argument('--shots',nargs='+',default=['week:light','play:light','members:light','member:light','play:dark']);args=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--device',required=True);p.add_argument('--name',required=True);p.add_argument('--language',choices=['ja','en','ko','zh-Hans','zh-Hant','es','fr','de','pt-BR','it','nl','ru','tr','id','vi','th'],required=True);p.add_argument('--shots',nargs='+',default=['week:light','play:light','members:light','member:light','play:dark']);args=p.parse_args()
 checked=prepare()
 run('xcrun','simctl','install',args.device,str(COPY),timeout=120)
-run('xcrun','simctl','status_bar',args.device,'override','--time','9:41','--batteryState','charged','--batteryLevel','100','--cellularBars','4','--wifiBars','3')
-out=HERE/'screenshots';out.mkdir(exist_ok=True)
+run('xcrun','simctl','status_bar',args.device,'override','--time',os.environ.get('CAPTURE_TIME','9:41'),'--batteryState','charged','--batteryLevel','100','--cellularBars','4','--wifiBars','3')
+# 各国語の実画面は大きいので、CAPTURE_OUTでリポジトリの外へ出せる
+out=Path(os.environ.get('CAPTURE_OUT',HERE/'screenshots'));out.mkdir(parents=True,exist_ok=True)
 manifest=[]
 for spec in args.shots:
  scene,theme=spec.split(':');name=f'{args.name}-{scene}-{theme}'
@@ -37,7 +40,7 @@ for spec in args.shots:
  data=Path(run('xcrun','simctl','get_app_container',args.device,BUNDLE,'data').stdout.strip())
  report=data/'Documents/selftest.txt';report.unlink(missing_ok=True)
  result=run('xcrun','simctl','launch',args.device,BUNDLE,'-selftest','-tab',scene)
- deadline=time.monotonic()+100;logs=''
+ deadline=time.monotonic()+240;logs=''
  while time.monotonic()<deadline:
   logs=report.read_text() if report.exists() else ''
   if 'CAPTURE_FAILED' in logs or '[web] error:' in logs or '[web] rejection:' in logs:raise RuntimeError(logs)
@@ -54,4 +57,4 @@ for spec in args.shots:
  meta.update(file=name+'.png',matchingGameResources=checked)
  manifest.append(meta);print(json.dumps(meta,ensure_ascii=False),flush=True)
  run('xcrun','simctl','terminate',args.device,BUNDLE,check=False)
-(HERE/(args.name+'-checks.json')).write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
+(out/(args.name+'-checks.json') if 'CAPTURE_OUT' in os.environ else HERE/(args.name+'-checks.json')).write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')

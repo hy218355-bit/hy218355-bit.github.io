@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""英語版の実画面に、各言語の見出しと説明を添えた掲載画像を作る（ゲームの中の表示は英語のまま）。
-   python3 -I design/store-features/l10n/build_l10n.py <出力先> <text_pngの実行ファイル>
+"""各言語の実画面に、その言語の見出しと説明を添えた掲載画像を作る（2026年11月20日、ゲーム内も16言語になったので画面も各言語で撮る）。
+   python3 -I design/store-features/l10n/build_l10n.py <出力先> <text_pngの実行ファイル> [<各言語の実画面のフォルダ>]
+   実画面は capture.py --language <言語> で撮る（CAPTURE_OUTでリポジトリの外へ）。フォルダを省くと英語の画面を使う
    配置・色・寸法は build.py と同じ。文字は CoreText で組む（タイ語や中国語の字形のため）。出力は大きいのでリポジトリに入れない。"""
 import json, subprocess, sys
 from pathlib import Path
@@ -8,7 +9,9 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
-OUT = Path(sys.argv[1]); TEXT = sys.argv[2]
+OUT = Path(sys.argv[1]); TEXT = sys.argv[2]; SHOTS = Path(sys.argv[3]) if len(sys.argv) > 3 else None
+# 掲載画像の言語 → ゲームの言語（スペイン語はメキシコも同じ画面）
+GAME = {'pt': 'pt-BR', 'es-MX': 'es'}
 INK, PAPER, BRASS = '#203d47', '#f3f0e7', '#b8914c'
 SCENES = ['play', 'member', 'week', 'members', 'graduation']
 # 言語ごとの [上の小見出し, 見出し2行, 説明1行]。日本語・英語の原稿（build.py）と同じ意味で、その言語として自然に
@@ -111,7 +114,7 @@ def spec(lang, device, n):
 
 def compose(lang, device, n, items, res):
   scene = SCENES[n - 1]
-  src = BASE / 'screenshots' / f'en-{device}-{scene}-light.png'
+  src = SHOTS / f'{GAME.get(lang, lang)}-{device}-{scene}-light.png' if SHOTS else BASE / 'screenshots' / f'en-{device}-{scene}-light.png'
   shot = Image.open(src).convert('RGB')
   w, h = (1206, 2622) if device == 'iphone' else (2064, 2752)
   assert shot.size == (w, h)

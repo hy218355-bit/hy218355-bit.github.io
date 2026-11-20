@@ -35,7 +35,11 @@
   }
   if(scene==='onboarding')state=freshState(2026);
   commit(state);
-  SuibuLanguage.set(__LANGUAGE__);
+  // はじめての起動で出る言語を選ぶ画面は、撮る言語のボタンを押して閉じる（製品と同じ処理で閉じる）
+  await new Promise(r=>setTimeout(r,300));
+  const pick=document.querySelector('#langPicker [data-pick-language="'+__LANGUAGE__+'"]');
+  if(pick){pick.click();for(let i=0;i<40&&document.getElementById('langPicker');i++)await new Promise(r=>setTimeout(r,50));}
+  await SuibuLanguage.set(__LANGUAGE__);
   U.onboarding={club:onboardingClub(S),active:false,heard:true};
   renderAll();refreshNow();
   setTab(scene==='member'?'members':['week','play','members','log'].includes(scene)?scene:'week');
