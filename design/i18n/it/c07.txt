@@ -1,0 +1,120 @@
+4dcb884200 Può restare coperto anche quando suona la melodia.
+e2aba13a7f Agitazione da palco
+aef5f0e30a L'agitazione tende a ridurre la sua resa.
+aeb4954414 Sicurezza sul palco
+e3183b1f96 Sotto pressione mantiene di più il proprio livello.
+61a23846a5 Temperamento stabile
+47003c9d59 Suona più o meno allo stesso modo in ogni situazione.
+8e5e7fe8b7 Talento naturale
+7cee4ee98f Cresce un po' più in fretta in ogni esercizio
+534cfd4426 Buon orecchio
+172a1feb9f L'intonazione cresce facilmente e resta più stabile in esibizione
+0bfc15020b Senso del ritmo
+b76e33252b Il ritmo cresce facilmente e sul palco corre meno
+9b0fa85436 Fiato lungo
+d5daaa075f Il timbro cresce facilmente e le note lunghe restano piene
+12bef25a10 Istinto musicale
+05e05d15f2 L'espressione cresce facilmente, con un fraseggio naturale
+8d24030812 Lettura veloce
+1d15e9405a Impara più in fretta le parti dei nuovi brani
+33d4fde5a9 Sicurezza sul palco
+93b9af2ed7 Gestisce bene l'agitazione
+1c9d369db7 Resistenza
+0a84709fe8 Consuma meno resistenza nello studio
+d6ebf497d3 Pilastro della sezione
+e2b5ab3aae Migliora il timbro di chi è nella stessa sezione
+2b32ae61b0 Riferimento d'intonazione
+d145b6db11 Aiuta la sezione a restare intonata
+23adc3a4c3 Tutor premuroso
+8feb0e5ac9 Aiuta la sezione a trarre di più dallo studio
+7c0e26d912 Anima del gruppo
+9935175f1d Sostiene motivazione e coesione della banda
+85da8e3657 Nuovo arrivato
+6d3e260a6b Vice capobanda
+9f96bf136c Controcanto
+871d5ba3d9 Basso
+7b9705b5d4 Percussioni
+47f586ae8d Armonia
+873f534624 Giurato A · direttore
+04cdd3cb22 Giurato B · compositore
+7bd17302e7 Giurato C · strumentista
+7e0375cf45 Regionale
+a33b404279 Nazionale
+b53db1eab7 Equilibrio
+fdf21f3741 Le sezioni
+45130f6abf Grazie a {0} l'esecuzione è stata intonata e gli accordi hanno risuonato pienamente.
+6b814a01cc Gli attacchi erano allineati e il tempo stabile.
+85c0ff3869 Tutta la banda
+84913de767 Il timbro caldo e concentrato di {0} ha colpito.
+1307882117 La musica scorreva in modo naturale, con un fraseggio espressivo fino al ritardando finale.
+9f371c7a0b La musica aveva energia ed è stato un piacere ascoltarla.
+805b3115e1 La melodia era chiara, con un ottimo equilibrio rispetto all'accompagnamento.
+a09b4547e9 L'intonazione disomogenea in {0} ha causato battimenti evidenti all'unisono. Ascoltate i vicini, oltre all'accordatore.
+3dc39dbec7 Il tempo è corso avanti e le note lunghe sono state accorciate.
+2d0a00b771 Attacchi disomogenei in {0} hanno disturbato l'insieme.
+d232e55650 più volte
+5b722ab415 volte
+59a0862a62 Alcune note si sono rotte {0}. {1} dovrebbe lavorare sul sostegno del fiato.
+5769b90f68 Attacchi incerti in {0} hanno reso il suono sottile.
+aa0141b5ab L'esecuzione era precisa, ma la musica sembrava piatta. Decidete insieme dove deve culminare ogni frase.
+4daf15da05 L'accompagnamento
+d3718d7a65 {0} era troppo forte e a volte copriva la melodia.
+2b58df58a3 L'intenzione delle dinamiche era chiara, ma sembravano esagerate.
+16d61c7c0f La gamma dinamica era contenuta. Un po' più di coraggio aiuterebbe.
+d9f500906f L'insieme non è riuscito a seguire i cambi di tempo.
+fcdfb70652 Alcuni passaggi non sono ancora sicuri sotto le dita.
+8f62400eed Nelle sezioni più piccole la melodia si sentiva poco.
+a986a7bc9e  e 
+ea684c3e8d  e altri
+86409b9f07 Senza {0}{1}, altri strumenti hanno coperto quei ruoli. Il suono pensato per questo brano non c'è ancora del tutto.
+409cf0be1c Intonazione e ritmo incerti si sono sommati e hanno destabilizzato tutta la banda. Ripensate la formazione.
+80a347abc1 Il piccolo gruppo si è impegnato, ma il suono ha bisogno di più pienezza.
+7c54104c4f Qualche musicista in più darebbe più profondità al suono.
+6fd285df0c Un'esecuzione affidabile ha creato un suono pieno e stratificato.
+379a927aff Una direzione dal gesto incerto ha destabilizzato l'insieme.
+dc7cda6166 Un'esecuzione equilibrata. Aspettiamo ancora un po' di rifinitura.
+5a07a4250d Brano d'obbligo: {0} Brano a scelta: {1}
+a8993e2ae6 Flauto
+0f675e7c9d Ance doppie
+6dd93130a9 Clarinetto
+a480164ff1 Sassofono
+cdc46cb159 Tromba
+5e2e837284 Corno
+d909340a4b Trombone
+06f926f003 Bassi
+b5c517e01d Percussioni
+09745df196 Ottavino
+1d8de1fc1a Oboe
+97aed3ead5 Fagotto
+279f30bca7 Clarinetto in Mi♭
+f63bdd986f Clarinetto basso
+a5039d41ea Sax contralto
+58a7f15672 Sax tenore
+b0d494a15a Sax baritono
+c22911556d Trombone basso
+d1b3714cf1 Euphonium
+2d3aac19b2 Tuba
+51a3e8efbf Contrabbasso
+21add43272 Contrabbasso · pizzicato
+c70d838d44 Timpani
+27bf226760 Rullante
+ad56300005 Grancassa
+cade314efe Piatti a due
+fc52b90a3f Piatto sospeso
+5679d5de08 Triangolo
+d08d35c646 Tamburello
+633fe008f1 Tam-tam
+9507d50ff8 Glockenspiel
+86c6a03aaf Xilofono
+39552d97b3 Marimba
+370dbff01d Vibrafono
+879973b629 Campane tubolari
+8d09f0b8ce Flauto 1st
+7adfd72f42 Flauto 2nd
+82e2937219 Clarinetto 1st
+1156c70b5c Clarinetto 2nd
+6ff8ecb13d Clarinetto 3rd
+9df00b18aa Sax contralto 1st
+5d9c9c9f3d Sax contralto 2nd
+bf272dc38a Tromba 1st
+d130c86169 Tromba 2nd

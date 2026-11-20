@@ -1,0 +1,120 @@
+4dcb884200 Có thể bị lấp ngay cả khi chơi giai điệu.
+e2aba13a7f Run sân khấu
+aef5f0e30a Hồi hộp thường làm giảm phong độ.
+aeb4954414 Vững vàng trên sân khấu
+e3183b1f96 Giữ được phong độ nhiều hơn khi bị áp lực.
+61a23846a5 Tính cách điềm tĩnh
+47003c9d59 Chơi gần như giống nhau ở mọi hoàn cảnh.
+8e5e7fe8b7 Năng khiếu bẩm sinh
+7cee4ee98f Tiến bộ nhanh hơn một chút ở mọi bài tập
+534cfd4426 Tai tốt
+172a1feb9f Cao độ dễ tiến bộ và ổn định hơn khi biểu diễn
+0bfc15020b Cảm nhịp
+b76e33252b Nhịp dễ tiến bộ, ít bị vội trên sân khấu
+9b0fa85436 Hơi dài
+d5daaa075f Âm sắc dễ tiến bộ; nốt dài vẫn đầy đặn
+12bef25a10 Bản năng âm nhạc
+05e05d15f2 Biểu cảm dễ tiến bộ, sắc thái tự nhiên
+8d24030812 Đọc nhanh
+1d15e9405a Thuộc phần của bài mới nhanh hơn
+33d4fde5a9 Vững vàng trên sân khấu
+93b9af2ed7 Kiểm soát tốt sự hồi hộp
+1c9d369db7 Bền sức
+0a84709fe8 Tốn ít thể lực hơn khi luyện tập
+d6ebf497d3 Trụ cột của bè
+e2b5ab3aae Cải thiện âm sắc của người cùng bè
+2b32ae61b0 Chuẩn cao độ
+d145b6db11 Giúp cả bè giữ đúng cao độ
+23adc3a4c3 Người hướng dẫn tận tình
+8feb0e5ac9 Giúp người cùng bè luyện tập hiệu quả hơn
+7c0e26d912 Người tạo không khí
+9935175f1d Giữ động lực và sự gắn kết của ban nhạc
+85da8e3657 Thành viên mới
+6d3e260a6b Phó ban
+9f96bf136c Giai điệu phụ
+871d5ba3d9 Bè trầm
+7b9705b5d4 Bộ gõ
+47f586ae8d Hòa âm
+873f534624 Giám khảo A · nhạc trưởng
+04cdd3cb22 Giám khảo B · nhà soạn nhạc
+7bd17302e7 Giám khảo C · nghệ sĩ biểu diễn
+7e0375cf45 Khu vực
+a33b404279 Toàn quốc
+b53db1eab7 Cân bằng
+fdf21f3741 Các bè
+45130f6abf Nhờ {0}, phần chơi đúng cao độ và hợp âm vang đầy.
+6b814a01cc Vào nhịp đều và tempo ổn định.
+85c0ff3869 Cả ban nhạc
+84913de767 Âm sắc ấm và tập trung của {0} rất ấn tượng.
+1307882117 Âm nhạc trôi tự nhiên, sắc thái giàu cảm xúc đến tận đoạn ritardando cuối.
+9f371c7a0b Âm nhạc tràn đầy năng lượng, nghe rất thích.
+805b3115e1 Giai điệu rõ ràng, cân bằng rất tốt với phần đệm.
+a09b4547e9 Cao độ không đều ở {0} gây phách đồng âm rõ rệt. Hãy nghe cả người bên cạnh chứ không chỉ máy lên dây.
+3dc39dbec7 Tempo bị vội lên và nốt dài bị cắt ngắn.
+2d0a00b771 Vào nhịp không đều ở {0} làm rối phần hòa tấu.
+d232e55650 nhiều lần
+5b722ab415 lần
+59a0862a62 Nốt bị vỡ {0}. {1} nên luyện lại hơi thở.
+5769b90f68 Tấn công nốt không chắc ở {0} làm âm thanh mỏng.
+aa0141b5ab Chơi chính xác nhưng nghe phẳng. Hãy cùng thống nhất đỉnh của từng câu.
+4daf15da05 Phần đệm
+d3718d7a65 {0} quá to, đôi lúc lấn át giai điệu.
+2b58df58a3 Ý đồ cường độ rõ ràng nhưng hơi cường điệu.
+16d61c7c0f Dải cường độ còn dè dặt. Mạnh dạn hơn chút sẽ tốt.
+d9f500906f Cả ban không theo kịp những thay đổi tempo.
+fcdfb70652 Vài đoạn ngón tay vẫn chưa chắc.
+8f62400eed Ở các bè ít người, giai điệu khó nghe.
+a986a7bc9e  và 
+ea684c3e8d  và các bè khác
+86409b9f07 Vì không có {0}{1}, nhạc cụ khác đã gánh phần đó. Âm thanh vốn có của bài chưa thật sự đạt được.
+409cf0be1c Cao độ và nhịp không chắc chồng lên nhau, làm cả ban chao đảo. Hãy xem lại đội hình.
+80a347abc1 Nhóm nhỏ đã cố gắng, nhưng âm thanh cần đầy hơn.
+7c54104c4f Thêm vài người chơi sẽ giúp âm thanh có chiều sâu.
+6fd285df0c Lối chơi chắc chắn tạo ra âm thanh đầy và nhiều lớp.
+379a927aff Phách chỉ huy không vững khiến cả ban chông chênh.
+dc7cda6166 Một phần trình diễn cân đối. Mong chờ thêm chút trau chuốt.
+5a07a4250d Bài bắt buộc: {0} Bài tự chọn: {1}
+a8993e2ae6 Sáo
+0f675e7c9d Kèn dăm kép
+6dd93130a9 Clarinet
+a480164ff1 Saxophone
+cdc46cb159 Trumpet
+5e2e837284 Kèn horn
+d909340a4b Trombone
+06f926f003 Bè trầm
+b5c517e01d Bộ gõ
+09745df196 Piccolo
+1d8de1fc1a Oboe
+97aed3ead5 Bassoon
+279f30bca7 Clarinet E♭
+f63bdd986f Clarinet trầm
+a5039d41ea Alto sax
+58a7f15672 Tenor sax
+b0d494a15a Baritone sax
+c22911556d Trombone trầm
+d1b3714cf1 Euphonium
+2d3aac19b2 Tuba
+51a3e8efbf Double bass
+21add43272 Double bass · pizzicato
+c70d838d44 Timpani
+27bf226760 Trống lẫy
+ad56300005 Trống cái
+cade314efe Chũm chọe
+fc52b90a3f Chũm chọe treo
+5679d5de08 Kẻng tam giác
+d08d35c646 Trống lục lạc
+633fe008f1 Chiêng tam-tam
+9507d50ff8 Glockenspiel
+86c6a03aaf Xylophone
+39552d97b3 Marimba
+370dbff01d Vibraphone
+879973b629 Chuông ống
+8d09f0b8ce Sáo 1st
+7adfd72f42 Sáo 2nd
+82e2937219 Clarinet 1st
+1156c70b5c Clarinet 2nd
+6ff8ecb13d Clarinet 3rd
+9df00b18aa Alto sax 1st
+5d9c9c9f3d Alto sax 2nd
+bf272dc38a Trumpet 1st
+d130c86169 Trumpet 2nd

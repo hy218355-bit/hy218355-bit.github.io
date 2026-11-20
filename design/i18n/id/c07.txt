@@ -1,0 +1,120 @@
+4dcb884200 Bisa tenggelam bahkan saat memainkan melodi.
+e2aba13a7f Demam panggung
+aef5f0e30a Rasa gugup cenderung menurunkan permainannya.
+aeb4954414 Percaya diri di panggung
+e3183b1f96 Tetap mempertahankan kemampuannya di bawah tekanan.
+61a23846a5 Watak tenang
+47003c9d59 Bermain kurang lebih sama di situasi apa pun.
+8e5e7fe8b7 Bakat alami
+7cee4ee98f Berkembang sedikit lebih cepat di setiap latihan
+534cfd4426 Telinga tajam
+172a1feb9f Nada mudah berkembang dan lebih stabil saat tampil
+0bfc15020b Rasa ritme
+b76e33252b Ritme mudah berkembang, tidak terburu-buru di panggung
+9b0fa85436 Napas panjang
+d5daaa075f Warna suara mudah berkembang; nada panjang tetap penuh
+12bef25a10 Naluri musik
+05e05d15f2 Ekspresi mudah berkembang, dengan frasering alami
+8d24030812 Cepat membaca
+1d15e9405a Lebih cepat menguasai bagian lagu baru
+33d4fde5a9 Percaya diri di panggung
+93b9af2ed7 Pandai mengatasi rasa gugup
+1c9d369db7 Daya tahan
+0a84709fe8 Memakai lebih sedikit stamina saat latihan
+d6ebf497d3 Tumpuan seksi
+e2b5ab3aae Memperbaiki warna suara pemain di seksi yang sama
+2b32ae61b0 Patokan nada
+d145b6db11 Membantu seksi tetap pada nada
+23adc3a4c3 Mentor yang peduli
+8feb0e5ac9 Membantu anggota seksi mendapat lebih banyak dari latihan
+7c0e26d912 Pencair suasana
+9935175f1d Menjaga semangat dan kekompakan band
+85da8e3657 Anggota baru
+6d3e260a6b Wakil ketua
+9f96bf136c Melodi kedua
+871d5ba3d9 Bas
+7b9705b5d4 Perkusi
+47f586ae8d Harmoni
+873f534624 Juri A · dirigen
+04cdd3cb22 Juri B · komposer
+7bd17302e7 Juri C · pemain
+7e0375cf45 Wilayah
+a33b404279 Nasional
+b53db1eab7 Keseimbangan
+fdf21f3741 Seksi-seksi
+45130f6abf Berkat {0}, permainan tepat nada dan akor bergema kaya.
+6b814a01cc Masuk nada serempak dan tempo stabil.
+85c0ff3869 Seluruh band
+84913de767 Warna suara {0} yang hangat dan fokus sangat mengesankan.
+1307882117 Musik mengalir alami, dengan frasering ekspresif hingga ritardando akhir.
+9f371c7a0b Musiknya bertenaga dan enak didengar.
+805b3115e1 Melodi jelas, dengan keseimbangan yang sangat baik terhadap iringan.
+a09b4547e9 Nada yang tidak rata di {0} menimbulkan dengung unisono yang terasa. Dengarkan pemain di sebelah, bukan hanya tuner.
+3dc39dbec7 Tempo terburu-buru dan nada panjang terpotong.
+2d0a00b771 Masuk nada yang tidak rata di {0} mengganggu kekompakan.
+d232e55650 beberapa kali
+5b722ab415 kali
+59a0862a62 Nada pecah {0}. {1} perlu melatih dukungan napas.
+5769b90f68 Serangan nada yang ragu di {0} membuat suara tipis.
+aa0141b5ab Permainannya akurat, tetapi musik terdengar datar. Sepakati bersama di mana puncak setiap frasa.
+4daf15da05 Iringan
+d3718d7a65 {0} terlalu keras dan kadang menutupi melodi.
+2b58df58a3 Niat dinamikanya jelas, tetapi terasa berlebihan.
+16d61c7c0f Rentang dinamika terlalu hati-hati. Sedikit lebih berani akan membantu.
+d9f500906f Ansambel tidak bisa mengikuti perubahan tempo.
+fcdfb70652 Beberapa bagian belum mantap di jari.
+8f62400eed Di seksi yang kecil, melodi sulit terdengar.
+a986a7bc9e  dan 
+ea684c3e8d  dan lainnya
+86409b9f07 Karena tidak ada {0}{1}, instrumen lain mengisi perannya. Suara yang dimaksud lagu ini belum sepenuhnya tercapai.
+409cf0be1c Nada dan ritme yang tidak andal bertumpuk dan mengguncang seluruh band. Pertimbangkan ulang formasi.
+80a347abc1 Grup kecil ini sudah berusaha, tetapi suaranya perlu lebih penuh.
+7c54104c4f Beberapa pemain lagi bisa memberi suara lebih dalam.
+6fd285df0c Permainan yang andal menghasilkan suara penuh dan berlapis.
+379a927aff Ketukan dirigen yang goyah membuat ansambel tidak tenang.
+dc7cda6166 Penampilan yang seimbang. Kami menantikan sedikit lebih banyak polesan.
+5a07a4250d Lagu wajib: {0} Lagu pilihan: {1}
+a8993e2ae6 Flute
+0f675e7c9d Reed ganda
+6dd93130a9 Klarinet
+a480164ff1 Saksofon
+cdc46cb159 Trompet
+5e2e837284 Horn
+d909340a4b Trombon
+06f926f003 Suara rendah
+b5c517e01d Perkusi
+09745df196 Piccolo
+1d8de1fc1a Obo
+97aed3ead5 Bassoon
+279f30bca7 Klarinet E♭
+f63bdd986f Klarinet bas
+a5039d41ea Saksofon alto
+58a7f15672 Saksofon tenor
+b0d494a15a Saksofon bariton
+c22911556d Trombon bas
+d1b3714cf1 Euphonium
+2d3aac19b2 Tuba
+51a3e8efbf Kontrabas
+21add43272 Kontrabas · pizzicato
+c70d838d44 Timpani
+27bf226760 Snare drum
+ad56300005 Bass drum
+cade314efe Simbal
+fc52b90a3f Simbal gantung
+5679d5de08 Triangle
+d08d35c646 Tamborin
+633fe008f1 Tam-tam
+9507d50ff8 Glockenspiel
+86c6a03aaf Xilofon
+39552d97b3 Marimba
+370dbff01d Vibrafon
+879973b629 Lonceng tabung
+8d09f0b8ce Flute 1st
+7adfd72f42 Flute 2nd
+82e2937219 Klarinet 1st
+1156c70b5c Klarinet 2nd
+6ff8ecb13d Klarinet 3rd
+9df00b18aa Saksofon alto 1st
+5d9c9c9f3d Saksofon alto 2nd
+bf272dc38a Trompet 1st
+d130c86169 Trompet 2nd

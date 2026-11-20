@@ -1,0 +1,120 @@
+4dcb884200 Melodiyi çalarken bile duyulmayabilir.
+e2aba13a7f Sahne heyecanı
+aef5f0e30a Heyecan performansını düşürme eğiliminde.
+aeb4954414 Sahne özgüveni
+e3183b1f96 Baskı altında seviyesini daha çok korur.
+61a23846a5 Dengeli mizaç
+47003c9d59 Her ortamda aşağı yukarı aynı çalar.
+8e5e7fe8b7 Doğal yetenek
+7cee4ee98f Her alıştırmada biraz daha hızlı gelişir
+534cfd4426 İyi kulak
+172a1feb9f Entonasyonu kolay gelişir, sahnede daha sabit kalır
+0bfc15020b Ritim duygusu
+b76e33252b Ritmi kolay gelişir, sahnede daha az acele eder
+9b0fa85436 Uzun nefes
+d5daaa075f Tonu kolay gelişir, uzun notalar dolgun kalır
+12bef25a10 Müzikal sezgi
+05e05d15f2 İfadesi kolay gelişir, cümlelemesi doğaldır
+8d24030812 Hızlı okuma
+1d15e9405a Yeni eserlerin partilerini daha hızlı öğrenir
+33d4fde5a9 Sahne özgüveni
+93b9af2ed7 Heyecanla iyi başa çıkar
+1c9d369db7 Dayanıklılık
+0a84709fe8 Çalışmada daha az dayanıklılık harcar
+d6ebf497d3 Bölümün dayanağı
+e2b5ab3aae Aynı bölümdekilerin tonunu iyileştirir
+2b32ae61b0 Entonasyon dayanağı
+d145b6db11 Bölümün akortta kalmasına yardım eder
+23adc3a4c3 Yardımsever akıl hocası
+8feb0e5ac9 Bölüm üyelerinin çalışmadan daha çok verim almasına yardım eder
+7c0e26d912 Neşe kaynağı
+9935175f1d Bandonun motivasyonunu ve uyumunu destekler
+85da8e3657 Yeni üye
+6d3e260a6b Başkan yardımcısı
+9f96bf136c Karşı melodi
+871d5ba3d9 Bas
+7b9705b5d4 Vurmalılar
+47f586ae8d Armoni
+873f534624 Jüri A · şef
+04cdd3cb22 Jüri B · besteci
+7bd17302e7 Jüri C · icracı
+7e0375cf45 Bölge
+a33b404279 Ulusal
+b53db1eab7 Denge
+fdf21f3741 Bölümler
+45130f6abf {0} sayesinde çalış akortlu oldu ve akorlar zengin bir şekilde tınladı.
+6b814a01cc Girişler hizalıydı ve tempo sabitti.
+85c0ff3869 Tüm bando
+84913de767 {0} bölümünün sıcak ve odaklı tonu etkileyiciydi.
+1307882117 Müzik doğal aktı; son ritardandoya kadar anlamlı bir cümleleme vardı.
+9f371c7a0b Müzikte enerji vardı ve dinlemesi keyifliydi.
+805b3115e1 Melodi netti ve eşlikle mükemmel bir dengedeydi.
+a09b4547e9 {0} bölümündeki düzensiz entonasyon belirgin unison vuruları yarattı. Akort cihazı kadar yanındakileri de dinleyin.
+3dc39dbec7 Tempo öne kaçtı ve uzun notalar kısa kesildi.
+2d0a00b771 {0} bölümündeki düzensiz girişler topluluğu bozdu.
+d232e55650 birkaç kez
+5b722ab415 kez
+59a0862a62 Notalar {0} çatladı. {1} nefes desteği üzerinde çalışmalı.
+5769b90f68 {0} bölümündeki kararsız ataklar sesi inceltti.
+aa0141b5ab Çalış doğruydu ama müzik düz duyuldu. Her cümlenin zirvesini birlikte kararlaştırın.
+4daf15da05 Eşlik
+d3718d7a65 {0} fazla yüksekti ve zaman zaman melodiyi bastırdı.
+2b58df58a3 Dinamiklerin niyeti açıktı ama abartılı duyuldu.
+16d61c7c0f Dinamik aralık temkinliydi. Biraz daha cesaret iyi gelir.
+d9f500906f Topluluk tempo değişimlerini izleyemedi.
+fcdfb70652 Bazı pasajlar henüz parmaklara oturmamış.
+8f62400eed Küçük bölümlerde melodi zor duyuldu.
+a986a7bc9e  ve 
+ea684c3e8d  ve diğerleri
+86409b9f07 {0}{1} olmadığı için bu görevleri başka enstrümanlar üstlendi. Eserin amaçlanan tınısı henüz tam yakalanmadı.
+409cf0be1c Güvenilmez entonasyon ve ritim üst üste binerek tüm bandoyu sarstı. Kadroyu yeniden düşünün.
+80a347abc1 Küçük grup iyi çabaladı ama sesin daha dolgun olması gerekiyor.
+7c54104c4f Birkaç müzisyen daha sese derinlik katabilir.
+6fd285df0c Güvenilir çalış dolgun ve katmanlı bir ses yarattı.
+379a927aff Kararsız şef vuruşları topluluğu sarstı.
+dc7cda6166 Dengeli bir performans. Biraz daha incelik bekliyoruz.
+5a07a4250d Zorunlu eser: {0} Serbest eser: {1}
+a8993e2ae6 Flüt
+0f675e7c9d Çift kamışlılar
+6dd93130a9 Klarnet
+a480164ff1 Saksofon
+cdc46cb159 Trompet
+5e2e837284 Korno
+d909340a4b Trombon
+06f926f003 Kalın sesler
+b5c517e01d Vurmalılar
+09745df196 Pikolo
+1d8de1fc1a Obua
+97aed3ead5 Fagot
+279f30bca7 Mi♭ klarnet
+f63bdd986f Bas klarnet
+a5039d41ea Alto saksofon
+58a7f15672 Tenor saksofon
+b0d494a15a Bariton saksofon
+c22911556d Bas trombon
+d1b3714cf1 Öfonyum
+2d3aac19b2 Tuba
+51a3e8efbf Kontrbas
+21add43272 Kontrbas · pizzicato
+c70d838d44 Timpani
+27bf226760 Trampet
+ad56300005 Bas davul
+cade314efe Zil
+fc52b90a3f Asma zil
+5679d5de08 Üçgen
+d08d35c646 Tef
+633fe008f1 Tam-tam
+9507d50ff8 Glockenspiel
+86c6a03aaf Ksilofon
+39552d97b3 Marimba
+370dbff01d Vibrafon
+879973b629 Tüp çanlar
+8d09f0b8ce Flüt 1st
+7adfd72f42 Flüt 2nd
+82e2937219 Klarnet 1st
+1156c70b5c Klarnet 2nd
+6ff8ecb13d Klarnet 3rd
+9df00b18aa Alto saksofon 1st
+5d9c9c9f3d Alto saksofon 2nd
+bf272dc38a Trompet 1st
+d130c86169 Trompet 2nd

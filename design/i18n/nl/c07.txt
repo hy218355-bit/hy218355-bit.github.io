@@ -1,0 +1,120 @@
+4dcb884200 Kan ondersneeuwen, zelfs bij de melodie.
+e2aba13a7f Podiumzenuwen
+aef5f0e30a Zenuwen drukken vaak de prestatie.
+aeb4954414 Podiumvertrouwen
+e3183b1f96 Houdt onder druk meer van het eigen niveau vast.
+61a23846a5 Stabiel karakter
+47003c9d59 Speelt overal ongeveer hetzelfde.
+8e5e7fe8b7 Natuurtalent
+7cee4ee98f Groeit bij elke oefening iets sneller
+534cfd4426 Goed gehoor
+172a1feb9f Intonatie groeit makkelijk en blijft stabieler bij optredens
+0bfc15020b Ritmegevoel
+b76e33252b Ritme groeit makkelijk, met minder jagen op het podium
+9b0fa85436 Lange adem
+d5daaa075f Klank groeit makkelijk; lange tonen blijven vol
+12bef25a10 Muzikaal instinct
+05e05d15f2 Expressie groeit makkelijk, met natuurlijke frasering
+8d24030812 Snel lezen
+1d15e9405a Leert partijen van nieuwe stukken sneller
+33d4fde5a9 Podiumvertrouwen
+93b9af2ed7 Gaat goed om met zenuwen
+1c9d369db7 Uithouding
+0a84709fe8 Gebruikt minder uithoudingsvermogen bij het oefenen
+d6ebf497d3 Steunpilaar van de sectie
+e2b5ab3aae Verbetert de klank van spelers in dezelfde sectie
+2b32ae61b0 Intonatie-anker
+d145b6db11 Helpt de sectie zuiver te blijven
+23adc3a4c3 Behulpzame mentor
+8feb0e5ac9 Helpt sectieleden meer uit het oefenen te halen
+7c0e26d912 Sfeermaker
+9935175f1d Steunt motivatie en samenhang van de band
+85da8e3657 Nieuw lid
+6d3e260a6b Vicebandleider
+9f96bf136c Tegenmelodie
+871d5ba3d9 Bas
+7b9705b5d4 Slagwerk
+47f586ae8d Harmonie
+873f534624 Jurylid A · dirigent
+04cdd3cb22 Jurylid B · componist
+7bd17302e7 Jurylid C · musicus
+7e0375cf45 Regionaal
+a33b404279 Landelijk
+b53db1eab7 Balans
+fdf21f3741 De secties
+45130f6abf Dankzij {0} klonk het zuiver en resoneerden de akkoorden rijk.
+6b814a01cc De inzetten waren gelijk en het tempo stabiel.
+85c0ff3869 De hele band
+84913de767 De warme, gerichte klank van {0} maakte indruk.
+1307882117 De muziek stroomde natuurlijk, met expressieve frasering tot in het slotritardando.
+9f371c7a0b De muziek had energie en was fijn om naar te luisteren.
+805b3115e1 De melodie was helder, in uitstekende balans met de begeleiding.
+a09b4547e9 Ongelijke intonatie bij {0} gaf duidelijke zwevingen in unisono. Luister naar je buren, niet alleen naar het stemapparaat.
+3dc39dbec7 Het tempo jaagde en lange tonen werden te kort.
+2d0a00b771 Ongelijke inzetten bij {0} verstoorden het samenspel.
+d232e55650 meerdere keren
+5b722ab415 keer
+59a0862a62 Tonen sloegen {0} over. {1} moet aan ademsteun werken.
+5769b90f68 Onzekere aanzetten bij {0} maakten de klank dun.
+aa0141b5ab Het spel was nauwkeurig, maar de muziek klonk vlak. Spreek samen af waar elke frase moet pieken.
+4daf15da05 De begeleiding
+d3718d7a65 {0} was te luid en bedekte soms de melodie.
+2b58df58a3 De bedoeling van de dynamiek was duidelijk, maar die voelde overdreven.
+16d61c7c0f Het dynamisch bereik was terughoudend. Iets meer durf zou helpen.
+d9f500906f Het ensemble kon de tempowisselingen niet volgen.
+fcdfb70652 Sommige passages zitten nog niet goed in de vingers.
+8f62400eed In de kleinere secties was de melodie moeilijk te horen.
+a986a7bc9e  en 
+ea684c3e8d  en meer
+86409b9f07 Zonder {0}{1} namen andere instrumenten die rollen over. De bedoelde klank van het stuk is er nog niet helemaal.
+409cf0be1c Onzekere intonatie en onzeker ritme kwamen samen en brachten de hele band uit balans. Heroverweeg de bezetting.
+80a347abc1 De kleine groep deed goed zijn best, maar de klank mag voller.
+7c54104c4f Een paar spelers meer zouden de klank meer diepte geven.
+6fd285df0c Betrouwbaar spel zorgde voor een volle, gelaagde klank.
+379a927aff Een onvaste slag van de dirigent bracht het ensemble van slag.
+dc7cda6166 Een evenwichtige uitvoering. We kijken uit naar nog wat meer afwerking.
+5a07a4250d Verplicht werk: {0} Eigen keuze: {1}
+a8993e2ae6 Fluit
+0f675e7c9d Dubbelriet
+6dd93130a9 Klarinet
+a480164ff1 Saxofoon
+cdc46cb159 Trompet
+5e2e837284 Hoorn
+d909340a4b Trombone
+06f926f003 Lage stemmen
+b5c517e01d Slagwerk
+09745df196 Piccolo
+1d8de1fc1a Hobo
+97aed3ead5 Fagot
+279f30bca7 Es-klarinet
+f63bdd986f Basklarinet
+a5039d41ea Altsax
+58a7f15672 Tenorsax
+b0d494a15a Baritonsax
+c22911556d Bastrombone
+d1b3714cf1 Euphonium
+2d3aac19b2 Tuba
+51a3e8efbf Contrabas
+21add43272 Contrabas · pizzicato
+c70d838d44 Pauken
+27bf226760 Kleine trom
+ad56300005 Grote trom
+cade314efe Bekkens
+fc52b90a3f Hangend bekken
+5679d5de08 Triangel
+d08d35c646 Tamboerijn
+633fe008f1 Tamtam
+9507d50ff8 Klokkenspel
+86c6a03aaf Xylofoon
+39552d97b3 Marimba
+370dbff01d Vibrafoon
+879973b629 Buisklokken
+8d09f0b8ce Fluit 1st
+7adfd72f42 Fluit 2nd
+82e2937219 Klarinet 1st
+1156c70b5c Klarinet 2nd
+6ff8ecb13d Klarinet 3rd
+9df00b18aa Altsax 1st
+5d9c9c9f3d Altsax 2nd
+bf272dc38a Trompet 1st
+d130c86169 Trompet 2nd
