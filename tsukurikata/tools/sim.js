@@ -94,3 +94,5 @@ while(guard++ < 2000 && done < YEARS){
   s = practiceWeek(s, POL === 'manual' ? manualPlan(s) : undefined);
 }
 `, ctx);
+// 確かめ用：SIM_DUMP にファイル名を渡すと、早送りした部の状態（日誌を含む）を書き出す（訳の取り残しの検査に使う）
+if(process.env.SIM_DUMP) fs.writeFileSync(process.env.SIM_DUMP, vm.runInContext('JSON.stringify(s)', ctx));

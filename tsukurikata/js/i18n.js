@@ -36,7 +36,7 @@
  let memberNames=new Set(),customNames=new Set();
  // 名前：英語とヨーロッパなどの言語は英語圏の名前、韓国語は読みのハングル、中国語は元の漢字のまま
  const castOf=l=>l==='ja'||l.startsWith('zh')?null:l==='ko'?window.SUIBU_KO_NAMES:window.SUIBU_EN_NAMES;
- let cast=null,fullNamePattern=null;
+ let cast=null,fullNamePattern=null,honorPattern;
  function useCast(){
   cast=castOf(language)||null;
   fullNamePattern=cast?new RegExp('('+Object.keys(cast.family).sort((a,b)=>b.length-a.length).join('|')+')[ 　]+('+Object.keys(cast.given).sort((a,b)=>b.length-a.length).join('|')+')','gu'):null;
@@ -123,11 +123,16 @@
    if(prior>=0)body+='\\'+(prior+1);else{ids.push(id);body+=numeric||numberSlot||(grade&&ids.length===1)?'([0-9.,+−-]+)':source.slice(match.index+match[0].length).startsWith(' スキル')?'([^／]+?)':'([\\s\\S]+?)';}
    from=match.index+match[0].length;
   }
-  body+=escape(source.slice(from));patterns.push({re:new RegExp('^'+body+'$'),ids,nameSlots,target,weight:source.replace(/\{\d+\}/g,'').length});
+  // 名前のあとの「さん」は先に外すことがあるので、型の側では「さん」をなくてもよいものにする
+  body+=escape(source.slice(from));body=body.replace(/\)さん/g,')(?:さん)?');patterns.push({re:new RegExp('^'+body+'$'),ids,nameSlots,target,weight:source.replace(/\{\d+\}/g,'').length});
  }
  function translate(value,depth=0){
   const text=String(value??'');if(language==='ja'||!japanese.test(text))return text;
   if(memberNames.has(text.trim()))return englishName(text);
+  // 部員の名前のあとの「さん」は、日本語以外では付けない（名前の候補表にある姓名のときだけ）
+  if(honorPattern===undefined){const n=window.SUIBU_EN_NAMES;honorPattern=n?new RegExp('((?:'+Object.keys(n.family).sort((a,b)=>b.length-a.length).join('|')+')[ 　]+(?:'+Object.keys(n.given).sort((a,b)=>b.length-a.length).join('|')+'))さん','gu'):null;}
+  const plain=honorPattern?text.replace(honorPattern,'$1'):text;
+  if(plain!==text)return translate(plain,depth);
   // 文中の名前を先に置き換え、姓と名の空白を文章の区切りとして分解しない。
   const named=fullNamePattern?text.replace(fullNamePattern,(whole,family,given)=>customNames.has(whole)?whole:castFull(family,given)):text;
   if(named!==text)return translate(named,depth);
