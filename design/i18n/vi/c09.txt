@@ -1,0 +1,120 @@
+4d65f36e6c Thử giọng dự thi
+3026ae7720 Chọn đội hình dự thi. Mỗi thành viên chơi một đoạn trong bài tự chọn. Càng nhiều người chơi chắc tay càng đầy đặn, nhưng người chưa sẵn sàng có thể làm âm thanh chao đảo.
+146f0b51fd Trại hè
+9d5a892dbe Hợp tấu cả ngày ở hội trường trại. Hiệu quả luyện tập ×1,6 và tốn thể lực ×1,3.
+26b2260945 Trại hè · nửa sau
+159784dc8b Nửa sau của trại. Mệt mỏi tích lại, nhưng cả ban đang hòa vào nhau.
+4242f34789 Lễ hội trường
+6f3001beaa Lên sân khấu nhà thể chất ở lễ hội trường. Bạn cùng lớp và gia đình đến nghe.
+b250e297b2 Cuộc thi ban nhạc · Vòng tỉnh
+9089d796a8 Cuộc thi ban nhạc · Vòng khu vực
+dda3325b2c Cuộc thi ban nhạc toàn Nhật Bản
+1599d79262 Hòa nhạc thường niên · năm ba chia tay
+b6b63f6e55 Buổi diễn cuối của năm ba. Gia đình, cựu thành viên và hàng xóm tụ họp ở Nhà văn hóa thành phố.
+880f4d1a90 Hòa nhạc thường niên
+1e6e38bc1c Buổi diễn cuối năm học để chia sẻ thành quả luyện tập. Gia đình và hàng xóm tụ họp ở Nhà văn hóa thành phố.
+53960c4e9a Tấn công nốt đã vững hơn. Ít nốt bị vỡ hơn.
+4e50c2d62a Phách đồng âm đang chậm lại.
+667eda3c9e Mọi người bắt đầu giữ được nốt dài đến cuối.
+c8cc9f0bab Giờ các thành viên bàn nhau đỉnh của từng câu nằm ở đâu.
+bef5db2d6c Trong buổi hợp tấu, một hợp âm bỗng vang lên. Hạ bè ba xuống một chút có vẻ đã giúp ích.
+964a8ed7e2 Tempo không còn bị vội. Vào nhịp đã đều.
+788000833f Âm thanh đang trở nên ấm và tập trung.
+c927ce1436 Giờ mọi người có thể cùng nhau co giãn tempo tự nhiên, kể cả khi không nhìn chỉ huy.
+a33c30fc9c Tháng {0} · Tuần {1}
+41e92fbd38 {0} · Tuần {1}
+4b3b9ec193 Năm {0}, bạn trở thành giáo viên phụ trách ban nhạc trường Minato. Ban từng ngừng hoạt động, nhưng năm học sinh năm nhất đã vào ban. Hãy bắt đầu bằng việc phân nhạc cụ.
+addc85bff6 Ưu tiên bài tự chọn
+bb3bb1e4a0 Chia đôi
+ba3dfe2937 Ưu tiên bài bắt buộc
+e6a027b772 Đã chọn {0} làm bài tự chọn và thu buổi hợp tấu đầu tiên.
+de39a5d9bd Có từ {0} thành viên, ban nhạc thi bảng A. Bài bắt buộc và bài tự chọn mở đường tới vòng khu vực và toàn quốc.
+7fa7a130d9 Dưới {0} thành viên, ban nhạc thi bảng B: một bài tự chọn, tới vòng tỉnh. Bảng A cần ít nhất {1} thành viên.
+0108b514b6 Bản thu tháng 4 năm {0}
+728b1d8f1e Đã chọn {0} làm bài bắt buộc.
+952f932e7d Giáo viên mới
+329b921217 Đang quen việc
+bc13fdcfec Được ban nhạc tin tưởng
+c0caf5f462 Người dẫn dắt đáng kính
+4559e6418d Nổi tiếng khắp tỉnh
+133a216941 Tấm gương cho trường khác
+fa0eb9ec48 Kinh nghiệm toàn quốc
+f916fe59d9 Bậc thầy dẫn dắt
+df1ac7e033 Kinh nghiệm lên Lv{0} ({1}). Hiệu quả luyện tập giờ là +{2}%.
+61f0813ce2 {0} đã học {1}. {2}.
+d4a2087858 Đã học {0}.
+2a305cadc3 Mùa thi. Những ngày xa nhạc cụ làm cảm giác cao độ của ban nhạc hơi cùn đi.
+cfefd88f5b Không đổi
+11809f8f7f Luyện tập tuần này: {0}. Trung bình ban nhạc {1}
+12de2868ae Mọi người quá mệt để tập trung hoàn toàn.
+491468d977 {0} thành viên mệt khó tập trung.
+7a7e7fa17f Chỉ một người đến hợp tấu nên không thể tổ chức.
+91e80f8907 {0} cố tạo sắc thái câu nhạc, nhưng cao độ và nhịp vẫn chiếm hết sự chú ý. Cần thêm nền tảng.
+0f1418f6fb Đã đến tuần {0}.
+043b82cb56 Ban nhạc {0}
+44d22eb7e7 Bản lĩnh sân khấu {0}
+9fb579215c Thể lực {0}
+4a18f74e93 Tăng trưởng {0} +{1}%
+46282c13c8 Đã học {0}{1}
+2703ae5996 Thói quen đổi thành {0}
+ed04d6af2f và {0} người khác
+c5fade94c5 Sau buổi tập, {0} ({1}) năm nhất ở lại phòng nhạc. “Mình không chơi được như mọi người… Có lẽ mình không hợp.”
+35b25ccba4 Cùng chơi âm dài
+46a8acd753 Vào ngày mất tự tin, đã cùng giáo viên phụ trách chơi âm dài.
+7ecd3a335a Hai người cùng chơi âm dài một lúc. Trước khi về, {0} nói: “Mai em lại đến.”
+3da89555a9 Nhờ đàn anh đàn chị cùng bè lắng nghe
+e09424f86b Khi đang thiếu tự tin, đàn anh chị {0} đã lắng nghe.
+e19be37bcc Đã lắng nghe nỗi lo của đàn em {0}.
+7c6b99c21f Đàn anh đàn chị
+3a1b91c96f Nghe nói {0} kể rằng năm nhất của mình cũng y như vậy. Hôm sau hai người cùng luyện tập.
+76dcbe7aaa Bảo rằng không cần vội
+c553c05d4c Được bảo không cần vội khiến lòng nhẹ đi một chút.
+624450f2a9 {0} ra về với vẻ nhẹ nhõm hơn.
+6510e22fdc Bác bảo vệ kể rằng {0} ({1}) sáng nào cũng tập một mình từ bảy giờ.
+d16b140fe6 Khen trước mọi người
+699f9062ad Được khen trước cả ban vì chăm chỉ tập buổi sáng.
+769ab96970 Trông có vẻ ngượng, nhưng hôm sau nhiều người hơn đã tham gia buổi tập sáng của bè.
+7beaa9d2a3 Nói nhỏ một lời
+6e96adf16e Giáo viên phụ trách để ý buổi tập sáng và lặng lẽ động viên.
+521f6b816a “Thầy/cô để ý ạ?” {0} mỉm cười.
+056a173192 Nhắc đừng quá sức
+80b7a100e8 Có người lo rằng việc tập buổi sáng đã quá sức.
+4625092238 Hứa chỉ tập buổi sáng ba ngày mỗi tuần.
+c19ed2eef4 Dăm kèn của {0} bị nứt ({1}). Nghe nói đó là chiếc tốt nhất, trông bạn ấy buồn hẳn.
+8cad1f8f0e Mua hộp mới bằng quỹ ban nhạc
+bdabb344f5 Sau khi dăm yêu thích bị nứt, giáo viên phụ trách giúp chọn chiếc mới.
+9ca5ec4ec7 Bạn cùng {0} chọn một chiếc dăm nhạy từ hộp mới.
+443aa9e995 Chỉnh và dùng tốt những dăm còn lại
+5b8e434f69 Học cách chỉnh dăm bằng cách cạo thật cẩn thận.
+fc5553653f Học cạo và chỉnh dăm từng chút. Mất thời gian, nhưng âm thanh vững hơn.
+509386bd22 Nhờ đàn anh chị chia sẻ
+1dfbceb10e {0} đã chia sẻ một chiếc dăm.
+a6a2766b0a {0} đưa một chiếc dăm: “Cái này thổi êm lắm.”
+3c6be4fa4c Có vẻ {0} ({1}) bị đau môi. Nốt cao rất đau.
+74b7fe4c08 Cho tập nhẹ tuần này
+23dafb5c6a Dành một tuần đọc bản nhạc trong khi môi hồi phục.
+6091eaa802 {0} dành cả tuần học phần của mình, vừa hát vừa di ngón.
+adea6cb280 Xem lại cơ bản cách thổi
+3458f121d2 Môi đau đã khiến bạn ấy xem lại cơ bản cách chơi.
+c3a5937a0b Luyện mà không ép tiếng. Giờ nốt cao ra dễ hơn.
+e4a55d5ce1 {0} và {1} ({2}) tranh cãi về sắc thái câu nhạc. Buổi tập bè căng thẳng.
+ad928b3c94 Để hai người tự nói chuyện
+f119178f00 Bất đồng với {0} về sắc thái câu nhạc, rồi cùng nhau giải quyết.
+68bf0616d2 Một thời gian hai người ít nói với nhau, nhưng buổi hợp tấu sau, sắc thái đã khớp hoàn hảo.
+c3564262c2 So sánh cả hai cách trong hợp tấu
+dddd35b8c3 Cả ban so sánh hai cách và chọn sắc thái.
+1d30c2266f Sau khi so sánh trong hợp tấu, quyết định theo cách của {0}.
+705c3f8410 Cả ban chọn cách của {0}. {1} nói nghe xong thì đã thấy rõ.
+8b3a10fb55 Quyết định với tư cách giáo viên phụ trách
+45f1e8bcc0 Cuộc tranh cãi tạm lắng, dù có vẻ cả hai chưa thật sự hài lòng.
+2460894ef3 Hôm nay là sinh nhật {0} ({1}). Cả bè đã bí mật chuẩn bị bánh kem.
+5bccf153a5 Mừng nhanh trước buổi tập
+5dce0ff182 Cả bè đã chơi bài Chúc mừng sinh nhật.
+88e70d624e Cả bè chơi bài Chúc mừng sinh nhật, phòng nhạc ngập tiếng cười.
+01fc51e8c9 Nhờ mừng sau buổi tập
+23f1ee4209 Chia bánh sinh nhật với mọi người sau buổi tập.
+f8c81209aa Sau buổi tập mọi người cùng chia bánh.
+a9d03d4343 Trưởng bè {0} ({1}) mang tới cuốn sổ có kế hoạch tập bè.
+0d9e44db09 Để bạn ấy dẫn dắt
+033803dc03 Được giao dẫn dắt buổi tập bè.
+df67230b93 Có {0} dẫn dắt, buổi tập của bè {1} tập trung hơn hẳn.

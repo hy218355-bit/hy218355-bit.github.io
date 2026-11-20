@@ -1,0 +1,120 @@
+4d65f36e6c Audities voor het concours
+3026ae7720 Kies de concoursbezetting. Elk lid speelt een passage uit het eigen keuze-stuk. Meer betrouwbare spelers geven volheid, maar wie nog niet klaar is, kan de klank onrustig maken.
+146f0b51fd Zomerkamp
+9d5a892dbe De hele dag repeteren in de kampzaal. Oefeneffect ×1,6 en uithoudingsvermogen ×1,3.
+26b2260945 Zomerkamp · tweede helft
+159784dc8b De tweede helft van het kamp. De vermoeidheid groeit, maar het ensemble komt samen.
+4242f34789 Schoolfeest
+6f3001beaa Op het podium van de gymzaal tijdens het schoolfeest. Klasgenoten en families komen luisteren.
+b250e297b2 Orkestconcours · Provinciaal
+9089d796a8 Orkestconcours · Regionaal
+dda3325b2c Landelijk orkestconcours van Japan
+1599d79262 Jaarconcert · afscheid van de derdejaars
+b6b63f6e55 Het laatste optreden van de derdejaars. Families, oud-leden en buren komen naar de Stadsschouwburg.
+880f4d1a90 Jaarconcert
+1e6e38bc1c Het laatste optreden van het schooljaar, om de resultaten van het oefenen te delen. Families en buren komen naar de Stadsschouwburg.
+53960c4e9a De aanzet wordt vaster. Er slaan minder tonen over.
+4e50c2d62a De zwevingen in unisono worden trager.
+667eda3c9e De spelers houden lange tonen nu tot het eind vol.
+c8cc9f0bab De leden bespreken nu waar elke frase moet pieken.
+bef5db2d6c In de repetitie klonk ineens een akkoord. De terts iets lager nemen leek te helpen.
+964a8ed7e2 Het tempo jaagt niet meer. De inzetten vallen samen.
+788000833f De klank wordt warm en gericht.
+c927ce1436 De spelers kunnen het tempo nu samen natuurlijk vormgeven, zelfs zonder naar de dirigent te kijken.
+a33c30fc9c Maand {0} · Week {1}
+41e92fbd38 {0} · Week {1}
+4b3b9ec193 In {0} werd je begeleider van de band van de Minato-school. De club lag stil, maar er zijn vijf eerstejaars lid geworden. Begin met het toewijzen van instrumenten.
+addc85bff6 Meer eigen keuze
+bb3bb1e4a0 Half om half
+ba3dfe2937 Meer verplicht werk
+e6a027b772 {0} gekozen als eigen keuze en de eerste repetitie opgenomen.
+de39a5d9bd Met minstens {0} leden doet de band mee in divisie A. Verplicht werk en eigen keuze openen de weg naar de regionale en landelijke ronde.
+7fa7a130d9 Met minder dan {0} leden doet de band mee in divisie B: één eigen keuze, tot de provinciale ronde. Divisie A vraagt minstens {1} leden.
+0108b514b6 Opname april {0}
+728b1d8f1e {0} gekozen als verplicht werk.
+952f932e7d Nieuwe begeleider
+329b921217 Wegwijs aan het worden
+bc13fdcfec Vertrouwd door de band
+c0caf5f462 Gerespecteerde coach
+4559e6418d Bekend in de hele provincie
+133a216941 Mentor voor andere scholen
+fa0eb9ec48 Landelijke ervaring
+f916fe59d9 Meestercoach
+df1ac7e033 Ervaring gestegen naar Lv{0} ({1}). Oefeneffect nu +{2}%.
+61f0813ce2 {0} leerde {1}. {2}.
+d4a2087858 Leerde {0}.
+2a305cadc3 Toetsperiode. Dagen zonder instrument maakten het gehoor van de band wat afgestompt.
+cfefd88f5b Geen verandering
+11809f8f7f Oefening van deze week: {0}. Bandgemiddelde {1}
+12de2868ae Iedereen was te moe om zich volledig te concentreren.
+491468d977 {0} vermoeide leden konden zich moeilijk concentreren.
+7a7e7fa17f Er kwam maar één speler naar de samenrepetitie, dus die ging niet door.
+91e80f8907 {0} probeerde te fraseren, maar intonatie en ritme vroegen nog alle aandacht. Er is meer basis nodig.
+0f1418f6fb De week van {0} is aangebroken.
+043b82cb56 Band {0}
+44d22eb7e7 Podiumvertrouwen {0}
+9fb579215c Uithoudingsvermogen {0}
+4a18f74e93 Groei {0} +{1}%
+46282c13c8 {0}{1} geleerd
+2703ae5996 Gewoonte veranderd in {0}
+ed04d6af2f en {0} anderen
+c5fade94c5 Na het oefenen bleef eerstejaars {0} ({1}) in het muzieklokaal. “Ik kan niet spelen zoals de anderen… Misschien ligt het me niet.”
+35b25ccba4 Samen lange tonen spelen
+46a8acd753 Op een dag zonder zelfvertrouwen samen met de begeleider lange tonen gespeeld.
+7ecd3a335a Jullie speelden een tijdje samen lange tonen. Voor vertrek zei {0}: “Morgen ben ik er weer.”
+3da89555a9 Vraag een ouderejaars uit de sectie om te luisteren
+e09424f86b Toen het zelfvertrouwen laag was, luisterde ouderejaars {0}.
+e19be37bcc Luisterde naar de zorgen van jongerejaars {0}.
+7c6b99c21f Ouderejaars
+3a1b91c96f {0} vertelde blijkbaar dat het eerste jaar precies zo was. De volgende dag oefenden ze samen.
+76dcbe7aaa Zeg dat er geen haast is
+c553c05d4c Horen dat er geen haast is, maakte het iets lichter.
+624450f2a9 {0} ging wat opgelucht naar huis.
+6510e22fdc De conciërge vertelde dat {0} ({1}) elke ochtend vanaf zeven uur alleen oefent.
+d16b140fe6 Prijs dit lid waar iedereen bij is
+699f9062ad Werd voor de band geprezen om het volgehouden ochtendoefenen.
+769ab96970 Het leek gênant, maar de volgende dag deden meer leden mee aan het ochtendoefenen van die sectie.
+7beaa9d2a3 Een stil woordje
+6e96adf16e De begeleider zag het ochtendoefenen en moedigde stilletjes aan.
+521f6b816a “Heb je het gezien?” zei {0} glimlachend.
+056a173192 Zeg dat het niet te veel moet worden
+80b7a100e8 Iemand maakte zich zorgen dat het ochtendoefenen te veel werd.
+4625092238 Beloofde het ochtendoefenen tot drie dagen per week te beperken.
+c19ed2eef4 Het riet van {0} is gebarsten ({1}). Het was blijkbaar het beste, en de stemming is bedrukt.
+8cad1f8f0e Een nieuwe doos kopen van de bandkas
+bdabb344f5 Na een gebarsten lievelingsriet hielp de begeleider een nieuw te kiezen.
+9ca5ec4ec7 Samen met {0} koos je een goed reagerend riet uit de nieuwe doos.
+443aa9e995 De overige rieten bijwerken
+5b8e434f69 Leerde rieten bij te werken door ze voorzichtig te schrapen.
+fc5553653f Leerde rieten beetje bij beetje te schrapen en af te stellen. Het kost tijd, maar de klank is stabieler.
+509386bd22 Vraag een ouderejaars er een te delen
+1dfbceb10e {0} deelde een riet.
+a6a2766b0a {0} bood een riet aan: “Deze speelt fijn.”
+3c6be4fa4c {0} ({1}) heeft blijkbaar de lippen bezeerd. Hoge tonen doen pijn.
+74b7fe4c08 Deze week rustig aan
+23dafb5c6a Een week de partituur bestudeerd terwijl de lippen herstelden.
+6091eaa802 {0} bestudeerde de hele week de partij, zingend en met de vingers meebewegend.
+adea6cb280 De basis van het spelen herzien
+3458f121d2 Een pijnlijke lip leidde tot het herzien van de speelbasis.
+c3a5937a0b Oefende zonder de klank te forceren. Hoge tonen gaan nu makkelijker.
+e4a55d5ce1 {0} en {1} ({2}) kregen ruzie over de frasering. De sectieoefening is gespannen.
+ad928b3c94 Laat ze het uitpraten
+f119178f00 Was het oneens met {0} over de frasering en kwam er samen uit.
+68bf0616d2 Een tijdje zeiden ze weinig, maar bij de volgende repetitie was hun frasering perfect gelijk.
+c3564262c2 Beide versies vergelijken in de repetitie
+dddd35b8c3 De band vergeleek beide versies en koos de frasering.
+1d30c2266f Na de vergelijking in de repetitie werd gekozen voor de frasering van {0}.
+705c3f8410 De band koos de frasering van {0}. {1} zei dat het horen de keuze duidelijk maakte.
+8b3a10fb55 Als begeleider beslissen
+45f1e8bcc0 De ruzie is voorlopig bijgelegd, al lijkt geen van beiden helemaal tevreden.
+2460894ef3 {0} is jarig ({1}). De sectie heeft stiekem een taart klaargezet.
+5bccf153a5 Kort vieren voor het oefenen
+5dce0ff182 De sectie speelde Er is er één jarig.
+88e70d624e De sectie speelde Er is er één jarig en het muzieklokaal vulde zich met gelach.
+01fc51e8c9 Vraag om na het oefenen te vieren
+23f1ee4209 Deelde na het oefenen de taart met iedereen.
+f8c81209aa Na het oefenen deelde iedereen de taart.
+a9d03d4343 Sectieleider {0} ({1}) bracht een schrift met een plan voor de sectieoefening.
+0d9e44db09 Laat de leiding over
+033803dc03 Kreeg het vertrouwen om de sectieoefening te leiden.
+df67230b93 Met {0} aan het roer werd de oefening van de sectie {1} merkbaar gerichter.

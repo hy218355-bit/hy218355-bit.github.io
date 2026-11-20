@@ -1,0 +1,120 @@
+4d65f36e6c Audisi kompetisi
+3026ae7720 Pilih formasi kompetisi. Setiap anggota memainkan satu bagian dari lagu pilihan. Makin banyak pemain andal makin penuh suaranya, tapi yang belum siap bisa mengguncang suara.
+146f0b51fd Perkemahan musim panas
+9d5a892dbe Latihan seharian di aula perkemahan. Efek latihan ×1,6 dan pemakaian stamina ×1,3.
+26b2260945 Perkemahan musim panas · paruh kedua
+159784dc8b Paruh kedua perkemahan. Kelelahan menumpuk, tapi ansambel mulai menyatu.
+4242f34789 Festival sekolah
+6f3001beaa Tampil di panggung aula olahraga saat festival sekolah. Teman sekelas dan keluarga datang menonton.
+b250e297b2 Kompetisi Band · Provinsi
+9089d796a8 Kompetisi Band · Wilayah
+dda3325b2c Kompetisi Band Seluruh Jepang
+1599d79262 Konser tahunan · perpisahan kelas 3
+b6b63f6e55 Penampilan terakhir kelas 3. Keluarga, alumni, dan tetangga berkumpul di Gedung Kesenian Kota.
+880f4d1a90 Konser tahunan
+1e6e38bc1c Penampilan terakhir tahun ajaran untuk berbagi hasil latihan. Keluarga dan tetangga berkumpul di Gedung Kesenian Kota.
+53960c4e9a Serangan nada makin mantap. Nada pecah makin jarang.
+4e50c2d62a Dengung unisono makin lambat.
+667eda3c9e Para pemain mulai bisa menahan nada panjang sampai akhir.
+c8cc9f0bab Para anggota kini berdiskusi di mana puncak setiap frasa.
+bef5db2d6c Saat latihan bersama, sebuah akor tiba-tiba bergema. Menurunkan nada ketiga sedikit tampaknya membantu.
+964a8ed7e2 Tempo tidak lagi terburu-buru. Masuk nada mulai serempak.
+788000833f Suara menjadi hangat dan fokus.
+c927ce1436 Para pemain kini bisa mengatur tempo bersama dengan alami, bahkan tanpa melihat dirigen.
+a33c30fc9c Bulan {0} · Minggu {1}
+41e92fbd38 {0} · Minggu {1}
+4b3b9ec193 Pada {0}, kamu menjadi pembina band SMA Minato. Band sempat vakum, tapi lima siswa kelas 1 bergabung. Mulailah dengan membagikan instrumen.
+addc85bff6 Utamakan lagu pilihan
+bb3bb1e4a0 Separuh-separuh
+ba3dfe2937 Utamakan lagu wajib
+e6a027b772 Memilih {0} sebagai lagu pilihan dan merekam latihan pertama.
+de39a5d9bd Dengan minimal {0} anggota, band ikut Divisi A. Lagu wajib dan lagu pilihan membuka jalan ke tingkat wilayah dan nasional.
+7fa7a130d9 Dengan kurang dari {0} anggota, band ikut Divisi B: satu lagu pilihan, sampai tingkat provinsi. Divisi A butuh minimal {1} anggota.
+0108b514b6 Rekaman April {0}
+728b1d8f1e Memilih {0} sebagai lagu wajib.
+952f932e7d Pembina baru
+329b921217 Mulai terbiasa
+bc13fdcfec Dipercaya band
+c0caf5f462 Pelatih yang disegani
+4559e6418d Dikenal se-provinsi
+133a216941 Panutan sekolah lain
+fa0eb9ec48 Pengalaman nasional
+f916fe59d9 Pelatih ulung
+df1ac7e033 Pengalaman naik ke Lv{0} ({1}). Efek latihan kini +{2}%.
+61f0813ce2 {0} mempelajari {1}. {2}.
+d4a2087858 Mempelajari {0}.
+2a305cadc3 Masa ujian. Hari-hari tanpa instrumen sedikit menumpulkan rasa nada band.
+cfefd88f5b Tidak berubah
+11809f8f7f Latihan minggu ini: {0}. Rata-rata band {1}
+12de2868ae Semua terlalu lelah untuk fokus sepenuhnya.
+491468d977 {0} anggota yang lelah sulit fokus.
+7a7e7fa17f Hanya satu pemain yang ikut latihan bersama, jadi tidak bisa dilaksanakan.
+91e80f8907 {0} mencoba membentuk frasa, tapi nada dan ritme masih menyita seluruh perhatian. Perlu dasar yang lebih kuat.
+0f1418f6fb Minggu {0} telah tiba.
+043b82cb56 Band {0}
+44d22eb7e7 Ketangguhan di panggung {0}
+9fb579215c Stamina {0}
+4a18f74e93 Pertumbuhan {0} +{1}%
+46282c13c8 Mempelajari {0}{1}
+2703ae5996 Kebiasaan berubah menjadi {0}
+ed04d6af2f dan {0} lainnya
+c5fade94c5 Usai latihan, {0} ({1}) dari kelas 1 tetap di ruang musik. “Aku tidak bisa bermain seperti yang lain… Mungkin aku tidak cocok.”
+35b25ccba4 Mainkan nada panjang bersama
+46a8acd753 Di hari kehilangan percaya diri, berlatih nada panjang berdua dengan pembina.
+7ecd3a335a Kalian memainkan nada panjang bersama sebentar. Sebelum pulang, {0} berkata, “Besok aku datang lagi.”
+3da89555a9 Minta kakak kelas di seksi untuk mendengarkan
+e09424f86b Saat percaya diri sedang rendah, kakak kelas {0} mendengarkannya.
+e19be37bcc Mendengarkan keluh kesah adik kelas {0}.
+7c6b99c21f Kakak kelas
+3a1b91c96f Kabarnya {0} bercerita bahwa tahun pertamanya juga sama persis. Keesokan harinya mereka berlatih bersama.
+76dcbe7aaa Katakan tidak perlu terburu-buru
+c553c05d4c Diberi tahu tidak perlu terburu-buru membuat semuanya terasa lebih ringan.
+624450f2a9 {0} pulang dengan wajah sedikit lega.
+6510e22fdc Penjaga sekolah bercerita bahwa {0} ({1}) berlatih sendirian setiap pagi sejak pukul tujuh.
+d16b140fe6 Puji di depan semua
+699f9062ad Dipuji di depan band karena rajin latihan pagi.
+769ab96970 Ia tampak malu, tapi keesokan harinya makin banyak anggota yang ikut latihan pagi seksinya.
+7beaa9d2a3 Beri kata-kata pelan
+6e96adf16e Pembina memperhatikan latihan paginya dan diam-diam menyemangati.
+521f6b816a “Bapak/Ibu memperhatikan?” kata {0} sambil tersenyum.
+056a173192 Ingatkan agar tidak berlebihan
+80b7a100e8 Ada yang khawatir latihan paginya berlebihan.
+4625092238 Berjanji membatasi latihan pagi tiga hari seminggu.
+c19ed2eef4 Reed milik {0} retak ({1}). Katanya itu reed terbaiknya, dan ia tampak lesu.
+8cad1f8f0e Beli sekotak baru dengan kas band
+bdabb344f5 Setelah reed favorit retak, pembina membantu memilih yang baru.
+9ca5ec4ec7 Bersama {0} kamu memilih reed yang responsif dari kotak baru.
+443aa9e995 Setel dan kembangkan reed yang tersisa
+5b8e434f69 Belajar menyetel reed dengan mengikisnya hati-hati.
+fc5553653f Belajar mengikis dan menyetel reed sedikit demi sedikit. Butuh waktu, tapi suaranya lebih stabil.
+509386bd22 Minta kakak kelas berbagi
+1dfbceb10e {0} berbagi reed.
+a6a2766b0a {0} menyodorkan reed. “Yang ini enak dimainkan.”
+3c6be4fa4c Sepertinya bibir {0} ({1}) terluka. Nada tinggi terasa sakit.
+74b7fe4c08 Biarkan santai minggu ini
+23dafb5c6a Seminggu mempelajari partitur sambil bibirnya pulih.
+6091eaa802 {0} menghabiskan minggu ini mempelajari bagiannya, sambil bernyanyi dan menggerakkan jari.
+adea6cb280 Tinjau ulang dasar cara meniup
+3458f121d2 Bibir yang sakit membuatnya meninjau ulang dasar permainannya.
+c3a5937a0b Berlatih tanpa memaksakan suara. Nada tinggi kini lebih mudah keluar.
+e4a55d5ce1 {0} dan {1} ({2}) berdebat soal frasering. Latihan seksi jadi tegang.
+ad928b3c94 Biarkan keduanya bicara
+f119178f00 Berbeda pendapat dengan {0} soal frasering, lalu menemukan titik temu.
+68bf0616d2 Sempat jarang bicara, tapi di latihan bersama berikutnya frasering mereka cocok sempurna.
+c3564262c2 Bandingkan kedua versi di latihan bersama
+dddd35b8c3 Band membandingkan kedua versi dan memilih fraseringnya.
+1d30c2266f Setelah membandingkan di latihan bersama, diputuskan mengikuti frasering {0}.
+705c3f8410 Band memilih frasering {0}. {1} bilang setelah mendengarnya pilihannya jadi jelas.
+8b3a10fb55 Putuskan sebagai pembina
+45f1e8bcc0 Perdebatan mereda untuk sementara, meski keduanya tampak belum sepenuhnya puas.
+2460894ef3 Hari ini ulang tahun {0} ({1}). Seksinya diam-diam menyiapkan kue.
+5bccf153a5 Rayakan sebentar sebelum latihan
+5dce0ff182 Seksinya memainkan lagu Selamat Ulang Tahun.
+88e70d624e Seksinya memainkan lagu Selamat Ulang Tahun, dan ruang musik penuh tawa.
+01fc51e8c9 Minta merayakan setelah latihan
+23f1ee4209 Berbagi kue ulang tahun dengan semua setelah latihan.
+f8c81209aa Setelah latihan semua berbagi kue.
+a9d03d4343 Ketua seksi {0} ({1}) membawa buku catatan berisi rencana latihan seksi.
+0d9e44db09 Biarkan memimpin
+033803dc03 Dipercaya memimpin latihan seksi.
+df67230b93 Dipimpin {0}, latihan seksi {1} jadi jauh lebih fokus.
