@@ -1,0 +1,120 @@
+52a22b266a Guru dari sekolah lain memberi komentar.
+473ab27256 Menguasai {0}
+aabbd110d7 [{0}] {1}
+8ecc3d7d56 {0}: {1}
+d4826be19f {0} · Menguasai {1}
+46599124dd Menyimpan {0}
+c84cf43cba Simpan {0}
+db05c79996 Hentikan {0}
+3e0090d4a4 Dengarkan {0}
+0cf0e7da49 Batalkan memuat {0}
+9f5bc49361 Dengarkan {0} oleh band contoh
+64c0fe8c83 Dengarkan {0} oleh band kamu
+d09eb2038a Lihat di panggung
+604496abde {0} poin
+03e0a8bcc9 Ode to Joy
+3e25533112 {0} (pembacaan partitur {1})
+99f2e5f97c Tonggak band · {0}
+54cc614d43 Karya asli: Dvořák, Simfoni “Dari Dunia Baru”, gerakan kedua; Beethoven, Ode to Joy; Offenbach, Orpheus in the Underworld; Elgar, Pomp and Circumstance; Verdi, Mars Kemenangan; Händel, See, the Conqu'ring Hero Comes; Holst, Jupiter; Brahms, Tarian Hongaria No. 5; Tchaikovsky, Waltz of the Flowers dan Adegan dari Swan Lake; Rossini, Overture William Tell; Bizet, Prelude Carmen; Wagner, Ride of the Valkyries; Vivaldi, Musim Semi; Pachelbel, Canon; Bizet, Menuet dari L'Arlésienne Suite No. 2; Gluck, Dance of the Blessed Spirits. Karya-karya ini diaransemen untuk band dalam game ini dari partitur domain publik, sebagian dengan merujuk PDMX (CC0). Penampilan dibuat di perangkat sesuai kemampuan anggota.
+044b76703b Menuet
+370560ff9f Bizet · Menuet dari L'Arlésienne Suite No. 2
+9d424a48fb G. Bizet, aransemen E. Guiraud · 1879
+1918ffc161 Melodi kesayangan yang dinyanyikan flute di atas perkusi bernada yang mirip harpa. Kemudian saksofon alto ikut dalam duet yang lembut.
+2bdbaf99ec Nyanyian flute
+d3846ad466 Membesar sampai seluruh band
+850baad8cd Duet dengan saksofon dan akhir
+e6b0c02acd Duet
+d39b4e7fb7 Jari tidak bisa mengikuti, sehingga nada cepat flute menyatu tidak jelas.
+8e2620cd8a Tempo lambat sulit dijaga, dan menuet kehilangan keringanannya.
+8f4208a55a Frasa yang mekanis membuat melodi flute tidak bisa bernapas.
+025e1689b0 Dance of the Blessed Spirits
+4077eb7ed2 Gluck · Dance of the Blessed Spirits dari opera Orphée et Eurydice
+2b7ed60b4e C. W. Gluck · 1774
+9754f198c8 F mayor dan D minor
+277535570f Musik roh-roh yang menari di padang damai alam baka. Setelah menuet yang tenang, flute menyanyikan solo yang sedih.
+9b02c3a8d3 Warna suara · ekspresi · nada
+622bde9660 Menuet
+cb3cb7ac58 Solo flute
+3ab5241d2a Menuet sekali lagi
+717905d54a Kembali
+60a1232846 Terlalu cepat untuk tarian ini, sehingga suasana damainya hilang.
+ed4ec29e3c Tempo lambat sulit dijaga, dan napas flute tidak cukup.
+da9aaf8912 Frasa yang mekanis membuat kesedihan solo tidak tersampaikan.
+3f9040ae67 Di konser tahunan, band akan memainkan lagu wajib tahun ini, {0}, dan lagu pilihan, {1}.
+49c6bc77cb Di konser tahunan, band akan memainkan lagu pilihan tahun ini, {0}.
+f8c2ac9670 Perkembangan: {0}
+eab25c8aea Cara memimpin
+4e282b18a6 Kecepatan ketukanmu menentukan tempo
+b67d314ae3 Ketuk atas untuk keras, bawah untuk lembut
+3e148fb42d Jika ketukanmu tepat, pemain masuk bersamaan. Jika kamu berhenti, band tetap bermain.
+2ad3eddc09 Mulai
+beab09f076 Musik sudah dimulai. Terus mengetuk.
+aa3092c3ce Ketuk mengikuti cahaya dan band mengikuti kecepatanmu. Ketuk atas untuk keras, bawah untuk lembut. Jika ketukanmu tepat, pemain masuk bersamaan dan frasanya sedikit membaik. Jika kamu berhenti, band tetap bermain.
+91497155f5 Musiknya terdengar datar. Sepakati bersama di mana puncak setiap frasa.
+53ee472992 Ada juga yang ingin mencoba {0}.
+3c4f162ab6 Penampilan santai
+877e64e2b6 Penampilan penting
+f6d49f07ef Penampilan besar
+c1006e54f0 poin ({0}){1}
+0a56e53ea2 {0} · Rata-rata juri {1} · {2}
+bc32ae528a Pilih lagu ini
+4b5b57f565 Suara tahun lalu
+4ec70842ce Tahun lalu → sekarang
+1fdb4e164e “Suara tahun lalu” adalah formasi kompetisi terakhir tahun lalu yang memainkan lagu sekarang dengan tingkat pembacaan partitur hari ini. Rekaman dan data anggota tidak berubah.
+b5ecf97aca Dengarkan rekaman April dengan tempo, frasa, gedung, dan potongan pendek yang sama seperti sekarang. Pemain dan alatnya tetap seperti saat itu. Perubahan stamina dan jumlah pemain juga terdengar. “Suara tahun lalu” adalah formasi kompetisi terakhir tahun lalu yang memainkan lagu sekarang dengan tingkat pembacaan partitur hari ini. Rekaman dan data anggota tidak berubah.
+995674111e Fokus minggu ini
+470f113acb Pilih fokus minggu ini
+00f59610d3 Seperti biasa
+55df845804 Bagian yang paling kamu perhatikan minggu ini. Berkembang lebih cepat, tetapi memakai lebih banyak stamina.
+1f8a25e4cc Fokus minggu ini: {0}
+273c81e6fd Rencana latihan
+499125897d SMA Minato
+dadcaa7836 SMA Kawanishi
+63b6f46c86 SMA Shiosai
+6e39a332de SMA Hoshino Gakuen
+524f4a7d37 SMA Asahidai
+aef6ceea88 Pada {0}, kamu dipindahkan ke {1} dan menjadi pembina band. Band sempat vakum, tapi lima siswa kelas 1 bergabung. Mulailah dengan membagikan alat musik.
+3060ff8692 Efek latihan tetap +{0}%.
+6f525a124b Efek latihan sekarang +{0}%.
+9e98791a2c Pengalaman naik ke Lv{0} ({1}). {2}
+80c4770bb9 Pelajaran dari alumni
+e6ed81a22f Dengan fokus pada {0}, 
+3f279d678c {0}, seorang alumni, mampir ke ruang musik: “Izinkan aku mengajari adik-adik kelas.” {1}sampai empat anggota bisa ikut.
+c23e959794 Pemain di seksi yang sama dengan alumni belajar langsung kiat alat musiknya
+b63a7375d9 Belajar dari alumni yang kembali untuk mengajar.
+7e11a08168 {0} mendengar suara alumni dari dekat. Ada yang berkata, “Suatu hari aku juga ingin kembali untuk mengajar.”
+300ef73fd2 {0} {1} · lagu pertama
+4ff78d5f9e  (lagu kedua)
+bbea1532fa Lagu pertama
+77146659b8 Lagu kedua
+df2121cdc2 Langganan tingkat nasional
+f7ea3810e6 Meraih emas di tingkat nasional tiga tahun berturut-turut
+fe09adf2e2 Semua lagu wajib
+d38d4af875 Meraih emas dengan keenam lagu wajib
+5f148d2f9e Rival yang sepadan
+f487a748c6 Mengalahkan sekolah rival di lima tahun yang berbeda
+ca89fa3510 Lima angkatan dilepas
+41c8a76367 Melepas lima angkatan lulusan
+2533801f03 Alumni kembali
+7b51f5f62e Alumni datang untuk mengajari adik kelas
+ae30809dc1 Semua B ke atas
+09a1313eea Dengan 30 anggota atau lebih, setiap pemain yang punya kursi bernilai B ke atas di keempat kemampuan
+4f138b9c27 Dua puluh tahun menjadi pembina
+6efd7fe133 Membina band selama dua puluh tahun · tahun di sekolah lain ikut dihitung
+a5c49bb41f Band {0} · {1}
+ad0b72b6a4 Lewati tanda ini dan siswa baru akan ingin bergabung
+712d39e814 Impian yang terwujud: {0}
+7afbc290b4 Semua{0}
+4a6071017f Seksi{0}
+bac72fd0c6 Latihan {0} minggu ini
+1701458cf4 {0} ({1}–{2})
+049f20c039 Riwayat: {0} → {1} (sejak {2})
+23bb6b6076 {0} selesai. Berikutnya: {1}.
+f31b2d8116 {0} selesai. Berikutnya kamu memimpin {1}.
+ec94e2869f Kamu bisa pindah setelah tahun pertama selesai.
+2191c9078b Tekan sekali lagi untuk menghapus simpanan saat ini dan mulai lagi dari April tahun pertama.
+43abf45e7d Tekan sekali lagi untuk mulai di sekolah lain pada {0}. Sekolahmu sekarang tetap tercatat di riwayat.
+ac84c81b97 Dengarkan rekaman April dengan tempo, frasa, gedung, dan potongan pendek yang sama seperti sekarang. Pemain dan alatnya tetap seperti saat itu. Perubahan stamina dan jumlah pemain juga terdengar.
+be33ec266b “Suara tahun lalu” adalah formasi kompetisi terakhir tahun lalu yang memainkan lagu sekarang dengan tingkat pembacaan partitur hari ini.
+7643939afc Rekaman dan data anggota tidak berubah.
+8eb647ab36 Mulai ulang · pindah sekolah

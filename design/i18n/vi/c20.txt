@@ -1,0 +1,120 @@
+52a22b266a Giáo viên trường khác đã nhận xét.
+473ab27256 Đã có kỹ năng {0}
+aabbd110d7 [{0}] {1}
+8ecc3d7d56 {0}: {1}
+d4826be19f {0} · Đã có kỹ năng {1}
+46599124dd Đang lưu {0}
+c84cf43cba Lưu {0}
+db05c79996 Dừng {0}
+3e0090d4a4 Nghe {0}
+0cf0e7da49 Hủy tải {0}
+9f5bc49361 Nghe {0} do ban nhạc mẫu chơi
+64c0fe8c83 Nghe {0} do ban nhạc của bạn chơi
+d09eb2038a Xem trên sân khấu
+604496abde {0} điểm
+03e0a8bcc9 Khúc hoan ca
+3e25533112 {0} (đọc bản nhạc {1})
+99f2e5f97c Cột mốc của ban nhạc · {0}
+54cc614d43 Tác phẩm gốc: Dvořák, Giao hưởng “Từ Thế giới mới”, chương 2; Beethoven, Khúc hoan ca; Offenbach, Orpheus ở địa ngục; Elgar, Pomp and Circumstance; Verdi, Khúc khải hoàn; Händel, See, the Conqu'ring Hero Comes; Holst, Sao Mộc; Brahms, Vũ khúc Hungary số 5; Tchaikovsky, Điệu valse của những bông hoa và Cảnh trong Hồ thiên nga; Rossini, Khúc dạo đầu William Tell; Bizet, Khúc dạo đầu Carmen; Wagner, Cuộc phi ngựa của các nữ thần Valkyrie; Vivaldi, Mùa xuân; Pachelbel, Canon; Bizet, Minuet trong tổ khúc L'Arlésienne số 2; Gluck, Vũ điệu của các linh hồn hạnh phúc. Các tác phẩm được phối cho ban nhạc của trò chơi từ tổng phổ thuộc phạm vi công cộng, một phần có tham khảo PDMX (CC0). Màn biểu diễn được tạo trên thiết bị theo năng lực của thành viên.
+044b76703b Minuet
+370560ff9f Bizet · Minuet trong tổ khúc L'Arlésienne số 2
+9d424a48fb G. Bizet, E. Guiraud phối khí · 1879
+1918ffc161 Giai điệu được yêu thích, do sáo hát trên nền bộ gõ phím như đàn hạc. Nửa sau, saxophone alto cùng sáo song tấu nhẹ nhàng.
+2bdbaf99ec Tiếng hát của sáo
+d3846ad466 Dâng lên đến cả ban
+850baad8cd Song tấu với saxophone · kết
+e6b0c02acd Song tấu
+d39b4e7fb7 Ngón tay không theo kịp tốc độ, các nốt nhanh của sáo bị trôi tuột.
+8e2620cd8a Không giữ nổi nhịp độ chậm, sự nhẹ nhàng của điệu minuet biến mất.
+8f4208a55a Cách hát máy móc, hơi thở của giai điệu sáo không truyền tới.
+025e1689b0 Vũ điệu của các linh hồn hạnh phúc
+4077eb7ed2 Gluck · Vũ điệu của các linh hồn hạnh phúc trong nhạc kịch Orphée et Eurydice
+2b7ed60b4e C. W. Gluck · 1774
+9754f198c8 Fa trưởng và Rê thứ
+277535570f Âm nhạc của cảnh các linh hồn nhảy múa trên cánh đồng yên bình ở cõi âm. Sau điệu minuet êm đềm, sáo một mình hát khúc ca buồn.
+9b02c3a8d3 Âm sắc · biểu cảm · cao độ
+622bde9660 Minuet
+cb3cb7ac58 Solo sáo
+3ab5241d2a Minuet lần nữa
+717905d54a Tái hiện
+60a1232846 Quá nhanh cho vũ điệu này, bầu không khí yên bình biến mất.
+ed4ec29e3c Không giữ nổi nhịp độ chậm, sáo bị hụt hơi.
+da9aaf8912 Cách hát máy móc, nỗi buồn của đoạn solo không truyền tới.
+3f9040ae67 Ở buổi hòa nhạc thường niên, ban nhạc sẽ chơi bài bắt buộc năm nay {0} và bài tự chọn {1}.
+49c6bc77cb Ở buổi hòa nhạc thường niên, ban nhạc sẽ chơi bài tự chọn năm nay {0}.
+f8c2ac9670 Khả năng tiến bộ: {0}
+eab25c8aea Cách chỉ huy
+4e282b18a6 Tốc độ chạm là tốc độ bài nhạc
+b67d314ae3 Chạm cao thì to, chạm thấp thì nhỏ
+3e148fb42d Chạm đúng phách thì các bè vào cùng lúc. Dù dừng giữa chừng, ban nhạc vẫn chơi tiếp.
+2ad3eddc09 Bắt đầu
+beab09f076 Bài nhạc đã bắt đầu. Hãy tiếp tục chạm.
+aa3092c3ce Chạm theo ánh sáng, thành viên sẽ theo tốc độ đó. Chạm cao thì to, chạm thấp thì nhỏ. Chạm đúng phách thì các bè vào cùng lúc và cách hát tốt lên một chút. Dù dừng giữa chừng, ban nhạc vẫn chơi tiếp.
+91497155f5 Âm nhạc nghe đều đều. Cả ban hãy thống nhất đỉnh của mỗi câu nhạc nằm ở đâu.
+53ee472992 Cũng có bạn nói muốn thử chơi {0}.
+3c4f162ab6 Buổi diễn nhẹ nhàng
+877e64e2b6 Buổi diễn quan trọng
+f6d49f07ef Buổi diễn lớn
+c1006e54f0 điểm ({0}){1}
+0a56e53ea2 {0} · Điểm trung bình giám khảo {1} · {2}
+bc32ae528a Chọn bài này
+4b5b57f565 Âm thanh năm ngoái
+4ec70842ce Năm ngoái → bây giờ
+1fdb4e164e “Âm thanh năm ngoái” là đội hình cuộc thi cuối năm ngoái chơi bài hiện tại với mức đọc bản nhạc như bây giờ. Bản thu và hồ sơ thành viên không thay đổi.
+b5ecf97aca Nghe bản thu tháng 4 với cùng nhịp độ, cách diễn tả, hội trường và đoạn ngắn như bây giờ. Thành viên và nhạc cụ giữ như lúc đó. Thay đổi về thể lực và số người cũng hiện ra trong âm thanh. “Âm thanh năm ngoái” là đội hình cuộc thi cuối năm ngoái chơi bài hiện tại với mức đọc bản nhạc như bây giờ. Bản thu và hồ sơ thành viên không thay đổi.
+995674111e Trọng tâm tuần này
+470f113acb Chọn trọng tâm tuần này
+00f59610d3 Như thường lệ
+55df845804 Điều bạn đặc biệt chú ý tuần này. Tiến bộ nhanh hơn nhưng tốn nhiều thể lực hơn.
+1f8a25e4cc Trọng tâm tuần này: {0}
+273c81e6fd Chỉ thị luyện tập
+499125897d Trường Minato
+dadcaa7836 Trường Kawanishi
+63b6f46c86 Trường Shiosai
+6e39a332de Trường Hoshino Gakuen
+524f4a7d37 Trường Asahidai
+aef6ceea88 Năm {0}, bạn chuyển công tác đến {1} và trở thành giáo viên phụ trách ban nhạc. Ban từng ngừng hoạt động, nhưng năm học sinh năm nhất đã vào ban. Hãy bắt đầu bằng việc phân nhạc cụ.
+3060ff8692 Hiệu quả luyện tập vẫn là +{0}%.
+6f525a124b Hiệu quả luyện tập nay là +{0}%.
+9e98791a2c Kinh nghiệm tăng lên Lv{0} ({1}). {2}
+80c4770bb9 Buổi dạy của cựu thành viên
+e6ed81a22f Tập trung vào {0}, 
+3f279d678c Cựu thành viên {0} ghé phòng nhạc: “Cho anh chị dạy các em nhé.” {1}tối đa bốn thành viên có thể tham gia.
+c23e959794 Bạn cùng bè với cựu thành viên được học trực tiếp bí quyết của nhạc cụ
+b63a7375d9 Được cựu thành viên quay lại dạy nhạc cụ.
+7e11a08168 {0} được nghe tiếng đàn của anh chị ở thật gần. Có bạn nói: “Một ngày nào đó em cũng muốn quay lại dạy.”
+300ef73fd2 {0} {1} · bài thứ nhất
+4ff78d5f9e  (bài thứ hai)
+bbea1532fa Bài thứ nhất
+77146659b8 Bài thứ hai
+df2121cdc2 Gương mặt quen ở toàn quốc
+f7ea3810e6 Giành giải vàng toàn quốc ba năm liên tiếp
+fe09adf2e2 Mọi bài bắt buộc
+d38d4af875 Giành giải vàng với cả sáu bài bắt buộc
+5f148d2f9e Đối thủ xứng tầm
+f487a748c6 Thắng trường đối thủ trong năm năm khác nhau
+ca89fa3510 Tiễn năm khóa
+41c8a76367 Tiễn năm khóa tốt nghiệp
+2533801f03 Cựu thành viên trở về
+7b51f5f62e Cựu thành viên quay lại dạy các em khóa dưới
+ae30809dc1 Mọi người từ hạng B trở lên
+09a1313eea Ban nhạc từ 30 người trở lên, mọi thành viên có chỗ ngồi đều đạt hạng B trở lên ở cả bốn năng lực
+4f138b9c27 Hai mươi năm phụ trách
+6efd7fe133 Phụ trách ban nhạc hai mươi năm · tính cả những năm ở trường khác
+a5c49bb41f Ban nhạc {0} · {1}
+ad0b72b6a4 Vượt qua vạch này, học sinh muốn vào ban sẽ đến
+712d39e814 Ước mơ thành hiện thực: {0}
+7afbc290b4 Cả ban{0}
+4a6071017f Bè{0}
+bac72fd0c6 Bài tập tuần này của {0}
+1701458cf4 {0} ({1}–{2})
+049f20c039 Quá trình: {0} → {1} (từ {2})
+23bb6b6076 {0} đã kết thúc. Tiếp theo: {1}.
+f31b2d8116 {0} đã kết thúc. Tiếp theo bạn chỉ huy {1}.
+ec94e2869f Chỉ chuyển trường được sau khi hết năm đầu tiên.
+2191c9078b Nhấn lần nữa để xóa dữ liệu lưu hiện tại và bắt đầu lại từ tháng 4 năm đầu tiên.
+43abf45e7d Nhấn lần nữa để bắt đầu ở trường khác vào năm {0}. Trường hiện tại vẫn được ghi trong quá trình.
+ac84c81b97 Nghe bản thu tháng 4 với cùng nhịp độ, cách diễn tả, hội trường và đoạn ngắn như bây giờ. Thành viên và nhạc cụ giữ như lúc đó. Thay đổi về thể lực và số người cũng hiện ra trong âm thanh.
+be33ec266b “Âm thanh năm ngoái” là đội hình cuộc thi cuối năm ngoái chơi bài hiện tại với mức đọc bản nhạc như bây giờ.
+7643939afc Bản thu và hồ sơ thành viên không thay đổi.
+8eb647ab36 Làm lại · chuyển trường

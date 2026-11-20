@@ -1,0 +1,120 @@
+52a22b266a L'insegnante di un'altra scuola ha lasciato un commento.
+473ab27256 Ha acquisito {0}
+aabbd110d7 [{0}] {1}
+8ecc3d7d56 {0}: {1}
+d4826be19f {0} · Ha acquisito {1}
+46599124dd Salvataggio di {0}
+c84cf43cba Salva {0}
+db05c79996 Ferma {0}
+3e0090d4a4 Ascolta {0}
+0cf0e7da49 Annulla il caricamento di {0}
+9f5bc49361 Ascolta {0} eseguito dalla banda modello
+64c0fe8c83 Ascolta {0} suonato dalla tua banda
+d09eb2038a Guarda sul palco
+604496abde {0} punti
+03e0a8bcc9 Inno alla gioia
+3e25533112 {0} (lettura {1})
+99f2e5f97c Traguardo della banda · {0}
+54cc614d43 Opere originali: Dvořák, Sinfonia «Dal Nuovo Mondo», secondo movimento; Beethoven, Inno alla gioia; Offenbach, Orfeo all'inferno; Elgar, Pomp and Circumstance; Verdi, Marcia trionfale; Händel, See, the Conqu'ring Hero Comes; Holst, Giove; Brahms, Danza ungherese n. 5; Čajkovskij, Valzer dei fiori e Scena dal Lago dei cigni; Rossini, Ouverture del Guglielmo Tell; Bizet, Preludio della Carmen; Wagner, Cavalcata delle Valchirie; Vivaldi, La primavera; Pachelbel, Canone; Bizet, Minuetto dalla Suite n. 2 dell'Arlesiana; Gluck, Danza degli spiriti beati. Sono state arrangiate per la banda del gioco a partire da partiture di pubblico dominio, in parte con riferimento a PDMX (CC0). Le esecuzioni sono generate sul dispositivo in base alle abilità dei membri.
+044b76703b Minuetto
+370560ff9f Bizet · Minuetto dalla Suite n. 2 dell'Arlesiana
+9d424a48fb G. Bizet, arr. E. Guiraud · 1879
+1918ffc161 Un'amata melodia cantata dal flauto sopra le tastiere a percussione, come un'arpa. Più avanti il sassofono contralto si unisce al flauto in un dolce duetto.
+2bdbaf99ec Canto del flauto
+d3846ad466 Crescendo fino a tutta la banda
+850baad8cd Duetto col sassofono e finale
+e6b0c02acd Duetto
+d39b4e7fb7 Le dita non tenevano il passo e le note veloci del flauto si sono confuse.
+8e2620cd8a Il tempo lento era difficile da sostenere e il minuetto ha perso la sua leggerezza.
+8f4208a55a Un fraseggio meccanico ha impedito alla melodia del flauto di respirare.
+025e1689b0 Danza degli spiriti beati
+4077eb7ed2 Gluck · Danza degli spiriti beati da Orfeo ed Euridice
+2b7ed60b4e C. W. Gluck · 1774
+9754f198c8 Fa maggiore e Re minore
+277535570f Musica per gli spiriti che danzano nei campi sereni dell'oltretomba. Dopo un minuetto calmo, il flauto canta un triste assolo.
+9b02c3a8d3 Timbro · espressione · intonazione
+622bde9660 Minuetto
+cb3cb7ac58 Assolo di flauto
+3ab5241d2a Di nuovo il minuetto
+717905d54a Ripresa
+60a1232846 Troppo veloce per questa danza: la sua atmosfera serena è andata persa.
+ed4ec29e3c Il tempo lento era difficile da sostenere e al flauto è mancato il fiato.
+da9aaf8912 Un fraseggio meccanico ha impedito alla tristezza dell'assolo di arrivare.
+3f9040ae67 Al concerto annuale la banda suonerà il brano d'obbligo di quest'anno, {0}, e il brano a scelta, {1}.
+49c6bc77cb Al concerto annuale la banda suonerà il brano a scelta di quest'anno, {0}.
+f8c2ac9670 Crescita: {0}
+eab25c8aea Come dirigere
+4e282b18a6 La velocità dei tocchi decide il tempo
+b67d314ae3 Tocca in alto per il forte, in basso per il piano
+3e148fb42d Se tocchi proprio sul battito, gli attacchi sono insieme. Se ti fermi, la banda continua a suonare.
+2ad3eddc09 Inizia
+beab09f076 La musica è iniziata. Continua a toccare.
+aa3092c3ce Tocca con la luce e la banda segue la tua velocità. Tocca in alto per il forte, in basso per il piano. Se tocchi proprio sul battito, gli attacchi sono insieme e il fraseggio migliora un po'. Se ti fermi, la banda continua a suonare.
+91497155f5 La musica sembrava piatta. Decidete insieme dove ogni frase deve raggiungere il culmine.
+53ee472992 Qualcuno ha detto che vorrebbe provare {0}.
+3c4f162ab6 Esibizione tranquilla
+877e64e2b6 Esibizione importante
+f6d49f07ef Grande esibizione
+c1006e54f0 punti ({0}){1}
+0a56e53ea2 {0} · Media della giuria {1} · {2}
+bc32ae528a Conferma questo brano
+4b5b57f565 Suono dell'anno scorso
+4ec70842ce Anno scorso → ora
+1fdb4e164e «Suono dell'anno scorso» è la formazione dell'ultimo concorso dell'anno scorso che suona il brano attuale con il livello di lettura di oggi. Registrazioni e dati dei membri non cambiano.
+b5ecf97aca Ascolta la registrazione di aprile con lo stesso tempo, fraseggio, sala e breve passaggio di oggi. Musicisti e strumenti restano quelli di allora. Anche i cambiamenti di resistenza e di numero fanno parte del suono. «Suono dell'anno scorso» è la formazione dell'ultimo concorso dell'anno scorso che suona il brano attuale con il livello di lettura di oggi. Registrazioni e dati dei membri non cambiano.
+995674111e Focus della settimana
+470f113acb Scegli il focus della settimana
+00f59610d3 Come al solito
+55df845804 Dove guardi con più attenzione questa settimana. Cresce più in fretta, ma consuma più resistenza.
+1f8a25e4cc Focus della settimana: {0}
+273c81e6fd Piano degli esercizi
+499125897d Liceo Minato
+dadcaa7836 Liceo Kawanishi
+63b6f46c86 Liceo Shiosai
+6e39a332de Liceo Hoshino Gakuen
+524f4a7d37 Liceo Asahidai
+aef6ceea88 Nel {0} sei stato trasferito al {1} e sei diventato l'insegnante responsabile della banda. Il club era fermo, ma sono entrati cinque studenti del primo anno. Inizia assegnando gli strumenti.
+3060ff8692 L'effetto degli esercizi resta +{0}%.
+6f525a124b L'effetto degli esercizi ora è +{0}%.
+9e98791a2c L'esperienza è salita al Lv{0} ({1}). {2}
+80c4770bb9 La lezione di un ex membro
+e6ed81a22f Con attenzione a {0}, 
+3f279d678c {0}, un ex membro, è passato dall'aula di musica: «Lasciatemi insegnare ai più giovani». {1}possono partecipare fino a quattro membri.
+c23e959794 Chi è nella stessa sezione dell'ex membro impara direttamente i segreti dello strumento
+b63a7375d9 Ha imparato da un ex membro tornato a insegnare.
+7e11a08168 {0} ha sentito da vicino il suono dell'ex membro. Qualcuno ha detto: «Un giorno voglio tornare anch'io a insegnare».
+300ef73fd2 {0} {1} · primo brano
+4ff78d5f9e  (secondo brano)
+bbea1532fa Primo brano
+77146659b8 Secondo brano
+df2121cdc2 Habitué del nazionale
+f7ea3810e6 Vincere l'oro al nazionale per tre anni di fila
+fe09adf2e2 Tutti i brani d'obbligo
+d38d4af875 Vincere l'oro con tutti e sei i brani d'obbligo
+5f148d2f9e Un degno rivale
+f487a748c6 Battere la scuola rivale in cinque anni diversi
+ca89fa3510 Cinque classi congedate
+41c8a76367 Veder diplomarsi cinque classi
+2533801f03 Torna un ex membro
+7b51f5f62e Far tornare un ex membro a insegnare ai più giovani
+ae30809dc1 Tutti B o più
+09a1313eea Con 30 membri o più, ogni musicista con un posto ha B o più in tutte e quattro le abilità
+4f138b9c27 Vent'anni da responsabile
+6efd7fe133 Guidare bande per vent'anni · contano anche gli anni in altre scuole
+a5c49bb41f Banda del {0} · {1}
+ad0b72b6a4 Superato il segno, arrivano nuovi studenti che vogliono entrare
+712d39e814 Sogni avverati: {0}
+7afbc290b4 Tutti{0}
+4a6071017f Sezione{0}
+bac72fd0c6 Esercizi di {0} di questa settimana
+1701458cf4 {0} ({1}–{2})
+049f20c039 Carriera: {0} → {1} (dal {2})
+23bb6b6076 {0} è finito. Ora: {1}.
+f31b2d8116 {0} è finito. Ora dirigi {1}.
+ec94e2869f Puoi trasferirti dopo aver finito il primo anno.
+2191c9078b Premi di nuovo per cancellare il salvataggio attuale e ricominciare da aprile del primo anno.
+43abf45e7d Premi di nuovo per iniziare in un'altra scuola nel {0}. La scuola attuale resta nella tua carriera.
+ac84c81b97 Ascolta la registrazione di aprile con lo stesso tempo, fraseggio, sala e breve passaggio di oggi. Musicisti e strumenti restano quelli di allora. Anche i cambiamenti di resistenza e di numero fanno parte del suono.
+be33ec266b «Suono dell'anno scorso» è la formazione dell'ultimo concorso dell'anno scorso che suona il brano attuale con il livello di lettura di oggi.
+7643939afc Registrazioni e dati dei membri non cambiano.
+8eb647ab36 Ricomincia · trasferisciti

@@ -1,0 +1,120 @@
+52a22b266a Başka bir okulun öğretmeni yorum yaptı.
+473ab27256 Kazanılan yetenek: {0}
+aabbd110d7 [{0}] {1}
+8ecc3d7d56 {0}: {1}
+d4826be19f {0} · Kazanılan yetenek: {1}
+46599124dd Kaydediliyor: {0}
+c84cf43cba Kaydet: {0}
+db05c79996 Durdur: {0}
+3e0090d4a4 Dinle: {0}
+0cf0e7da49 Yüklemeyi iptal et: {0}
+9f5bc49361 Örnek bandodan dinle: {0}
+64c0fe8c83 Kendi bandondan dinle: {0}
+d09eb2038a Sahnede gör
+604496abde {0} puan
+03e0a8bcc9 Neşeye Övgü
+3e25533112 {0} (nota okuma {1})
+99f2e5f97c Bandonun dönüm noktası · {0}
+54cc614d43 Özgün eserler: Dvořák, “Yeni Dünya” Senfonisi, ikinci bölüm; Beethoven, Neşeye Övgü; Offenbach, Cehennemdeki Orfeus; Elgar, Pomp and Circumstance; Verdi, Zafer Marşı; Händel, See, the Conqu'ring Hero Comes; Holst, Jüpiter; Brahms, Macar Dansı No. 5; Çaykovski, Çiçekler Valsi ve Kuğu Gölü'nden Sahne; Rossini, Wilhelm Tell Uvertürü; Bizet, Carmen Prelüdü; Wagner, Valkürlerin Uçuşu; Vivaldi, İlkbahar; Pachelbel, Kanon; Bizet, L'Arlésienne 2 No.lu Süit'ten Menuet; Gluck, Kutsal Ruhların Dansı. Bu oyunun bandosu için kamu malı partisyonlardan düzenlenmiş, kısmen PDMX'e (CC0) başvurulmuştur. İcralar, üyelerin becerilerine göre cihazda oluşturulur.
+044b76703b Menuet
+370560ff9f Bizet · L'Arlésienne 2 No.lu Süit'ten Menuet
+9d424a48fb G. Bizet, düz. E. Guiraud · 1879
+1918ffc161 Arp gibi tokmaklı vurmalıların üstünde flütün söylediği sevilen bir melodi. Sonra alto saksafon yumuşak bir düetle flüte katılır.
+2bdbaf99ec Flüt şarkısı
+d3846ad466 Tüm bandoya doğru büyüme
+850baad8cd Saksafonla düet ve bitiş
+e6b0c02acd Düet
+d39b4e7fb7 Parmaklar yetişemedi; flütün hızlı notaları birbirine karıştı.
+8e2620cd8a Yavaş tempoyu taşımak zordu ve menuet hafifliğini yitirdi.
+8f4208a55a Mekanik cümleleme flüt melodisinin nefes almasına izin vermedi.
+025e1689b0 Kutsal Ruhların Dansı
+4077eb7ed2 Gluck · Orfeus ve Euridike operasından Kutsal Ruhların Dansı
+2b7ed60b4e C. W. Gluck · 1774
+9754f198c8 Fa majör ve Re minör
+277535570f Öteki dünyanın huzurlu kırlarında dans eden ruhların müziği. Sakin bir menuetten sonra flüt hüzünlü bir solo söyler.
+9b02c3a8d3 Ton · ifade · entonasyon
+622bde9660 Menuet
+cb3cb7ac58 Flüt solosu
+3ab5241d2a Yeniden menuet
+717905d54a Dönüş
+60a1232846 Bu dans için fazla hızlı; huzurlu havası kayboldu.
+ed4ec29e3c Yavaş tempoyu taşımak zordu ve flütün nefesi yetmedi.
+da9aaf8912 Mekanik cümleleme solonun hüznünü iletmedi.
+3f9040ae67 Yıllık konserde bando bu yılın zorunlu eserini ({0}) ve serbest eserini ({1}) çalacak.
+49c6bc77cb Yıllık konserde bando bu yılın serbest eserini ({0}) çalacak.
+f8c2ac9670 Gelişim: {0}
+eab25c8aea Nasıl şeflik edilir
+4e282b18a6 Dokunma hızın tempoyu belirler
+b67d314ae3 Yukarı dokun güçlü, aşağı dokun hafif
+3e148fb42d Vuruşa tam denk dokunursan girişler birlikte olur. Durursan bando çalmaya devam eder.
+2ad3eddc09 Başla
+beab09f076 Müzik başladı. Dokunmaya devam et.
+aa3092c3ce Işıkla birlikte dokun, bando senin hızını izler. Yukarı dokun güçlü, aşağı dokun hafif. Vuruşa tam denk dokunursan girişler birlikte olur ve cümleleme biraz iyileşir. Durursan bando çalmaya devam eder.
+91497155f5 Müzik düz duyuldu. Her cümlenin doruğunun nerede olacağına birlikte karar verin.
+53ee472992 Bazıları şunları denemek istediğini söyledi: {0}.
+3c4f162ab6 Rahat bir performans
+877e64e2b6 Önemli bir performans
+f6d49f07ef Büyük bir performans
+c1006e54f0 puan ({0}){1}
+0a56e53ea2 {0} · Jüri ortalaması {1} · {2}
+bc32ae528a Bu eserle karar ver
+4b5b57f565 Geçen yılın sesi
+4ec70842ce Geçen yıl → şimdi
+1fdb4e164e “Geçen yılın sesi”, geçen yılki son yarışmanın kadrosunun bugünkü eseri bugünkü nota okuma düzeyiyle çalmasıdır. Kayıtlar ve üye bilgileri değişmez.
+b5ecf97aca Nisan kaydını bugünküyle aynı tempo, cümleleme, salon ve kısa bölümle dinle. Müzisyenler ve enstrümanlar o zamanki gibi kalır. Dayanıklılık ve kişi sayısındaki değişim de sese yansır. “Geçen yılın sesi”, geçen yılki son yarışmanın kadrosunun bugünkü eseri bugünkü nota okuma düzeyiyle çalmasıdır. Kayıtlar ve üye bilgileri değişmez.
+995674111e Haftanın odağı
+470f113acb Haftanın odağını seç
+00f59610d3 Her zamanki gibi
+55df845804 Bu hafta özellikle dikkat ettiğin yer. Daha hızlı gelişir ama daha çok dayanıklılık harcar.
+1f8a25e4cc Haftanın odağı: {0}
+273c81e6fd Çalışma planı
+499125897d Minato Lisesi
+dadcaa7836 Kawanishi Lisesi
+63b6f46c86 Shiosai Lisesi
+6e39a332de Hoshino Gakuen Lisesi
+524f4a7d37 Asahidai Lisesi
+aef6ceea88 {0} yılında şu okula tayin oldun ve bandonun danışman öğretmeni oldun: {1}. Kulüp faaliyetsizdi ama beş birinci sınıf öğrencisi katıldı. Önce enstrümanları dağıt.
+3060ff8692 Çalışma etkisi +%{0} olarak kalıyor.
+6f525a124b Çalışma etkisi artık +%{0}.
+9e98791a2c Deneyim Lv{0} ({1}) seviyesine çıktı. {2}
+80c4770bb9 Bir mezunun dersi
+e6ed81a22f Odak: {0}. 
+3f279d678c Mezun {0} müzik odasına uğradı: “Küçüklere ders vermeme izin verin.” {1}En fazla dört üye katılabilir.
+c23e959794 Mezunla aynı bölümdekiler enstrümanın püf noktalarını birinci elden öğrenir
+b63a7375d9 Ders vermek için dönen bir mezundan öğrendi.
+7e11a08168 {0}, mezunun sesini yakından duydu. Biri şöyle dedi: “Bir gün ben de ders vermeye gelmek istiyorum.”
+300ef73fd2 {0} {1} · birinci eser
+4ff78d5f9e  (ikinci eser)
+bbea1532fa Birinci eser
+77146659b8 İkinci eser
+df2121cdc2 Ulusalın müdavimi
+f7ea3810e6 Ulusal yarışmada üç yıl üst üste altın almak
+fe09adf2e2 Bütün zorunlu eserler
+d38d4af875 Altı zorunlu eserin hepsiyle altın almak
+5f148d2f9e Layık bir rakip
+f487a748c6 Rakip okulu beş ayrı yılda yenmek
+ca89fa3510 Beş dönem uğurlandı
+41c8a76367 Beş dönemin mezun oluşunu görmek
+2533801f03 Bir mezun geri döndü
+7b51f5f62e Bir mezunun küçüklere ders vermeye gelmesi
+ae30809dc1 Herkes B ve üstü
+09a1313eea 30 veya daha fazla üyeli bandoda yeri olan herkesin dört becerisi de B ve üstü
+4f138b9c27 Yirmi yıllık danışman
+6efd7fe133 Yirmi yıl bando yönetmek · diğer okullardaki yıllar da sayılır
+a5c49bb41f {0} Bandosu · {1}
+ad0b72b6a4 İşareti geçince katılmak isteyen öğrenciler gelir
+712d39e814 Gerçekleşen hayaller: {0}
+7afbc290b4 Herkes{0}
+4a6071017f Bölüm{0}
+bac72fd0c6 {0} için bu haftanın çalışmaları
+1701458cf4 {0} ({1}–{2})
+049f20c039 Kariyer: {0} → {1} (başlangıç: {2})
+23bb6b6076 Bitti: {0}. Sırada: {1}.
+f31b2d8116 Bitti: {0}. Sırada şeflik edeceğin: {1}.
+ec94e2869f Tayin ancak ilk yıl bittikten sonra mümkün.
+2191c9078b Mevcut kaydı silip ilk yılın nisan ayından yeniden başlamak için tekrar bas.
+43abf45e7d {0} yılında başka bir okulda başlamak için tekrar bas. Şimdiki okulun kariyerinde kalır.
+ac84c81b97 Nisan kaydını bugünküyle aynı tempo, cümleleme, salon ve kısa bölümle dinle. Müzisyenler ve enstrümanlar o zamanki gibi kalır. Dayanıklılık ve kişi sayısındaki değişim de sese yansır.
+be33ec266b “Geçen yılın sesi”, geçen yılki son yarışmanın kadrosunun bugünkü eseri bugünkü nota okuma düzeyiyle çalmasıdır.
+7643939afc Kayıtlar ve üye bilgileri değişmez.
+8eb647ab36 Baştan başla · tayin

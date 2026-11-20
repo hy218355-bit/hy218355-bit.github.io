@@ -1,0 +1,120 @@
+52a22b266a Een docent van een andere school gaf commentaar.
+473ab27256 Leerde {0}
+aabbd110d7 [{0}] {1}
+8ecc3d7d56 {0}: {1}
+d4826be19f {0} · Leerde {1}
+46599124dd {0} opslaan…
+c84cf43cba {0} opslaan
+db05c79996 {0} stoppen
+3e0090d4a4 Luister naar {0}
+0cf0e7da49 Laden van {0} annuleren
+9f5bc49361 Luister naar {0} door het voorbeeldorkest
+64c0fe8c83 Luister naar {0} door je eigen band
+d09eb2038a Bekijk op het podium
+604496abde {0} punten
+03e0a8bcc9 Ode an die Freude
+3e25533112 {0} (notenlezen {1})
+99f2e5f97c Mijlpaal van de band · {0}
+54cc614d43 Oorspronkelijke werken: Dvořák, Symfonie 'Uit de Nieuwe Wereld', tweede deel; Beethoven, Ode an die Freude; Offenbach, Orpheus in de onderwereld; Elgar, Pomp and Circumstance; Verdi, Triomfmars; Händel, See, the Conqu'ring Hero Comes; Holst, Jupiter; Brahms, Hongaarse dans nr. 5; Tsjaikovski, Bloemenwals en Scène uit Het zwanenmeer; Rossini, Ouverture Wilhelm Tell; Bizet, Prélude uit Carmen; Wagner, Walkürenritt; Vivaldi, De lente; Pachelbel, Canon; Bizet, Menuet uit L'Arlésienne-suite nr. 2; Gluck, Dans van de gelukzalige geesten. Ze zijn voor de band van dit spel gearrangeerd op basis van partituren uit het publieke domein, deels met PDMX (CC0) als naslag. Uitvoeringen worden op het apparaat gemaakt volgens de vaardigheden van de leden.
+044b76703b Menuet
+370560ff9f Bizet · Menuet uit L'Arlésienne-suite nr. 2
+9d424a48fb G. Bizet, arr. E. Guiraud · 1879
+1918ffc161 Een geliefde melodie, gezongen door de fluit boven harpachtig melodisch slagwerk. Later voegt de altsaxofoon zich in een zacht duet bij de fluit.
+2bdbaf99ec Fluitlied
+d3846ad466 Opbouw naar de hele band
+850baad8cd Duet met sax en slot
+e6b0c02acd Duet
+d39b4e7fb7 De vingers konden het niet bijhouden; de snelle fluitnoten liepen in elkaar over.
+8e2620cd8a Het langzame tempo was moeilijk vol te houden en het menuet verloor zijn lichtheid.
+8f4208a55a Mechanische frasering liet de fluitmelodie niet ademen.
+025e1689b0 Dans van de gelukzalige geesten
+4077eb7ed2 Gluck · Dans van de gelukzalige geesten uit Orphée et Eurydice
+2b7ed60b4e C. W. Gluck · 1774
+9754f198c8 F majeur en d mineur
+277535570f Muziek voor geesten die dansen in de vredige velden van de onderwereld. Na een rustig menuet zingt de fluit een droevige solo.
+9b02c3a8d3 Klank · expressie · intonatie
+622bde9660 Menuet
+cb3cb7ac58 Fluitsolo
+3ab5241d2a Opnieuw het menuet
+717905d54a Terugkeer
+60a1232846 Te snel voor deze dans; de vredige sfeer ging verloren.
+ed4ec29e3c Het langzame tempo was moeilijk vol te houden en de fluit kwam adem tekort.
+da9aaf8912 Mechanische frasering liet het verdriet van de solo niet doorkomen.
+3f9040ae67 Op het jaarconcert speelt de band het verplichte werk van dit jaar, {0}, en het eigen keuzewerk, {1}.
+49c6bc77cb Op het jaarconcert speelt de band het eigen keuzewerk van dit jaar, {0}.
+f8c2ac9670 Groei: {0}
+eab25c8aea Zo dirigeer je
+4e282b18a6 Jouw tiksnelheid bepaalt het tempo
+b67d314ae3 Tik hoog voor luid, laag voor zacht
+3e148fb42d Tik je precies op de tel, dan vallen de inzetten samen. Stop je, dan speelt de band door.
+2ad3eddc09 Beginnen
+beab09f076 De muziek is begonnen. Blijf tikken.
+aa3092c3ce Tik mee met het licht en de band volgt jouw snelheid. Tik hoog voor luid, laag voor zacht. Tik je precies op de tel, dan vallen de inzetten samen en wordt de frasering iets beter. Stop je, dan speelt de band door.
+91497155f5 De muziek klonk vlak. Spreek samen af waar elke frase haar hoogtepunt heeft.
+53ee472992 Sommigen wilden graag {0} proberen.
+3c4f162ab6 Ontspannen optreden
+877e64e2b6 Belangrijk optreden
+f6d49f07ef Groot optreden
+c1006e54f0 punten ({0}){1}
+0a56e53ea2 {0} · Gemiddelde jury {1} · {2}
+bc32ae528a Dit stuk kiezen
+4b5b57f565 Klank van vorig jaar
+4ec70842ce Vorig jaar → nu
+1fdb4e164e 'Klank van vorig jaar' is de bezetting van het laatste concours van vorig jaar, die het huidige stuk speelt met het notenlezen van nu. Opnamen en ledengegevens veranderen niet.
+b5ecf97aca Luister naar de opname van april met hetzelfde tempo, dezelfde frasering, zaal en korte passage als nu. Spelers en instrumenten blijven zoals toen. Ook veranderingen in uithoudingsvermogen en aantal zijn te horen. 'Klank van vorig jaar' is de bezetting van het laatste concours van vorig jaar, die het huidige stuk speelt met het notenlezen van nu. Opnamen en ledengegevens veranderen niet.
+995674111e Weekfocus
+470f113acb Kies de weekfocus
+00f59610d3 Zoals gewoonlijk
+55df845804 Waar je deze week extra op let. Het groeit sneller, maar kost meer uithoudingsvermogen.
+1f8a25e4cc Weekfocus: {0}
+273c81e6fd Oefenplan
+499125897d Minato-school
+dadcaa7836 Kawanishi-school
+63b6f46c86 Shiosai-school
+6e39a332de Hoshino Gakuen-school
+524f4a7d37 Asahidai-school
+aef6ceea88 In {0} werd je overgeplaatst naar de {1} en werd je begeleider van de band. De club lag stil, maar er zijn vijf eerstejaars lid geworden. Begin met het toewijzen van instrumenten.
+3060ff8692 Het oefeneffect blijft +{0}%.
+6f525a124b Het oefeneffect is nu +{0}%.
+9e98791a2c Ervaring gestegen naar Lv{0} ({1}). {2}
+80c4770bb9 Les van een oud-lid
+e6ed81a22f Met de nadruk op {0}: 
+3f279d678c {0}, een oud-lid, kwam langs in het muzieklokaal: “Laat mij de jongere spelers lesgeven.” {1}maximaal vier leden kunnen meedoen.
+c23e959794 Spelers in dezelfde sectie als het oud-lid leren de kneepjes van het instrument uit eerste hand
+b63a7375d9 Leerde van een oud-lid dat terugkwam om les te geven.
+7e11a08168 {0} hoorde de klank van het oud-lid van dichtbij. Iemand zei: “Later wil ik ook terugkomen om les te geven.”
+300ef73fd2 {0} {1} · eerste stuk
+4ff78d5f9e  (tweede stuk)
+bbea1532fa Eerste stuk
+77146659b8 Tweede stuk
+df2121cdc2 Vaste gast in de landelijke ronde
+f7ea3810e6 Drie jaar op rij goud winnen in de landelijke ronde
+fe09adf2e2 Alle verplichte werken
+d38d4af875 Met alle zes verplichte werken goud winnen
+5f148d2f9e Een waardige rivaal
+f487a748c6 In vijf verschillende jaren van de rivaliserende school winnen
+ca89fa3510 Vijf lichtingen uitgezwaaid
+41c8a76367 Vijf lichtingen zien afstuderen
+2533801f03 Een oud-lid komt terug
+7b51f5f62e Een oud-lid laten terugkomen om jongere spelers les te geven
+ae30809dc1 Iedereen B of hoger
+09a1313eea Met 30 of meer leden heeft elke speler met een plaats B of hoger in alle vier de vaardigheden
+4f138b9c27 Twintig jaar begeleider
+6efd7fe133 Twintig jaar bands leiden · jaren op andere scholen tellen mee
+a5c49bb41f Band van de {0} · {1}
+ad0b72b6a4 Voorbij de markering komen nieuwe leerlingen die lid willen worden
+712d39e814 Uitgekomen dromen: {0}
+7afbc290b4 Iedereen{0}
+4a6071017f Sectie{0}
+bac72fd0c6 Oefeningen van {0} deze week
+1701458cf4 {0} ({1}–{2})
+049f20c039 Loopbaan: {0} → {1} (vanaf {2})
+23bb6b6076 {0} is voorbij. Nu: {1}.
+f31b2d8116 {0} is voorbij. Nu dirigeer je {1}.
+ec94e2869f Je kunt pas overgeplaatst worden na je eerste jaar.
+2191c9078b Druk nog eens om de huidige opslag te wissen en opnieuw te beginnen in april van het eerste jaar.
+43abf45e7d Druk nog eens om in {0} op een andere school te beginnen. Je huidige school blijft in je loopbaan staan.
+ac84c81b97 Luister naar de opname van april met hetzelfde tempo, dezelfde frasering, zaal en korte passage als nu. Spelers en instrumenten blijven zoals toen. Ook veranderingen in uithoudingsvermogen en aantal zijn te horen.
+be33ec266b 'Klank van vorig jaar' is de bezetting van het laatste concours van vorig jaar, die het huidige stuk speelt met het notenlezen van nu.
+7643939afc Opnamen en ledengegevens veranderen niet.
+8eb647ab36 Opnieuw beginnen · overplaatsing
