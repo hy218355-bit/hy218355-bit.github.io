@@ -46,7 +46,7 @@ f52f3d9a80 Instrumentenaufnahmen
 7bda8eb608 VSCO 2 Community Edition und VCSL von Versilian Studios sowie Bear Sax von Karoryfer Samples stehen unter CC0 1.0. Die Musical Instrument Samples der Electronic Music Studios der University of Iowa werden gemäß der dortigen Erklärung zur uneingeschränkten Nutzung verwendet.
 d1e3e2f5c0 University of Iowa
 d8a465d120 Ausgewählte Töne wurden geschnitten, in Mono umgewandelt, ausgerichtet, im Pegel angepasst und geloopt. Einige Tonhöhen sind interpoliert. Das Euphonium nutzt bearbeitete Posaunenaufnahmen.
-a79192f198 Weresax · Altsaxofon
+a79192f198 Weresax · Altsaxophon
 84ae2f569d Die Samples werden gemäß der Namensnennung des Repositorys verwendet unter 
 aca7621964 . Sie wurden geschnitten, in Mono umgewandelt, ausgerichtet, im Pegel angepasst und geloopt. Das bedeutet nicht, dass der Urheber dieses Spiel empfiehlt.
 ab0a66d0cd Beispiel für die Namensnennung: Weresax — Karoryfer Samples / via tonejs-instruments / CC BY 3.0 / Samples bearbeitet.

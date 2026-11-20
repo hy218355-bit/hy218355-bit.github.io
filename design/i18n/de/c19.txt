@@ -54,7 +54,7 @@ ea6faabf56 Traum
 17e207b861 Shirasagi-Gakuen-Oberschule
 ef7fe62544 Klarinette und tiefe Stimmen
 46ef0f193d Eine neue Band mit {0} Erst- und Zweitklässlern beginnt.
-7c71989554 Klarinetten und Saxofone
+7c71989554 Klarinette und Saxophon
 52a22b266a Eine Lehrkraft einer anderen Schule gab Rückmeldung.
 473ab27256 {0} erlernt
 aabbd110d7 [{0}] {1}
@@ -76,10 +76,10 @@ d09eb2038a Auf der Bühne ansehen
 044b76703b Menuett
 370560ff9f Bizet · Menuett aus der „L'Arlésienne“-Suite Nr. 2
 9d424a48fb G. Bizet, bearb. E. Guiraud · 1879
-1918ffc161 Eine beliebte Melodie, gesungen von der Flöte über harfenartigen Stabspielen. Später gesellt sich das Altsaxofon in einem zarten Duett dazu.
+1918ffc161 Eine beliebte Melodie, gesungen von der Flöte über harfenartigen Stabspielen. Später gesellt sich das Altsaxophon in einem zarten Duett dazu.
 2bdbaf99ec Gesang der Flöte
 d3846ad466 Steigerung zum Tutti
-850baad8cd Duett mit dem Saxofon und Schluss
+850baad8cd Duett mit dem Saxophon und Schluss
 e6b0c02acd Duett
 d39b4e7fb7 Die Finger kamen nicht mit, die schnellen Flötennoten liefen ineinander.
 8e2620cd8a Das langsame Tempo war schwer zu halten, das Menuett verlor seine Leichtigkeit.

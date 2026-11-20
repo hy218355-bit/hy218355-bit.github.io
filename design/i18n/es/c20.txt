@@ -1,0 +1,85 @@
+877e64e2b6 Actuación importante
+f6d49f07ef Gran actuación
+c1006e54f0 puntos ({0}){1}
+0a56e53ea2 {0} · Media del jurado {1} · {2}
+bc32ae528a Confirmar esta obra
+4b5b57f565 Sonido del año pasado
+4ec70842ce Año pasado → ahora
+1fdb4e164e «Sonido del año pasado» es la formación del último concurso del año pasado tocando la obra actual con el nivel de lectura de hoy. Las grabaciones y los datos de los miembros no cambian.
+b5ecf97aca Escucha la grabación de abril con el mismo tempo, fraseo, sala y fragmento corto que hoy. Los músicos y sus instrumentos son los de entonces. Los cambios de energía y de número también se notan en el sonido. «Sonido del año pasado» es la formación del último concurso del año pasado tocando la obra actual con el nivel de lectura de hoy. Las grabaciones y los datos de los miembros no cambian.
+995674111e Foco de la semana
+470f113acb Elegir el foco de la semana
+00f59610d3 Como siempre
+55df845804 Lo que vigilas especialmente esta semana. Crece más rápido, pero gasta más energía.
+1f8a25e4cc Foco de la semana: {0}
+273c81e6fd Plan de práctica
+23d72c974d la flauta y las dobles cañas
+cfd318131a la flauta y el clarinete
+f973724f7a la flauta y el saxofón
+3dbd16463a la flauta y la trompeta
+c89bbef1cf la flauta y la trompa
+c3bf5f78cd la flauta y el trombón
+2555d05411 la flauta y los graves
+0e70e5679d la flauta y la percusión
+a35823a8fc las dobles cañas y la flauta
+31e13a9ac2 las dobles cañas y el clarinete
+5fbcb278c0 las dobles cañas y el saxofón
+0d299e8b45 las dobles cañas y la trompeta
+cceb84aa93 las dobles cañas y la trompa
+99a8aa402e las dobles cañas y el trombón
+097f50452f las dobles cañas y los graves
+8737db452c las dobles cañas y la percusión
+b89848b5ad el clarinete y la flauta
+8bb5490c72 el clarinete y las dobles cañas
+b20a7f1e3b el clarinete y la trompeta
+ca90024739 el clarinete y la trompa
+6117f3cfcc el clarinete y el trombón
+82344b465b el clarinete y la percusión
+1bdcdc5b7d el saxofón y la flauta
+e067c0cb70 el saxofón y las dobles cañas
+3072e98019 el saxofón y el clarinete
+e321d04aca el saxofón y la trompeta
+2fb27ba99a el saxofón y la trompa
+a091b0bdf5 el saxofón y el trombón
+4566543a7b el saxofón y los graves
+6217e38e76 el saxofón y la percusión
+48c82391cb la trompeta y la flauta
+71342a3103 la trompeta y las dobles cañas
+78a11007c2 la trompeta y el clarinete
+b03047cdbd la trompeta y el saxofón
+a870c2ca86 la trompeta y la trompa
+f8f81eefcb la trompeta y el trombón
+6f92ef793c la trompeta y los graves
+27c766a0a1 la trompeta y la percusión
+5df9623d13 la trompa y la flauta
+6384ecb5a6 la trompa y las dobles cañas
+83c24061a9 la trompa y el clarinete
+1e720f9e40 la trompa y el saxofón
+640efea6be la trompa y la trompeta
+8ca94738f1 la trompa y el trombón
+1881829670 la trompa y los graves
+2694943c99 la trompa y la percusión
+e1bacd5966 el trombón y la flauta
+8649f90988 el trombón y las dobles cañas
+64a61cde9c el trombón y el clarinete
+2ad958e28a el trombón y el saxofón
+33a4b9712e el trombón y la trompeta
+7a0dd44151 el trombón y la trompa
+99272181f5 el trombón y los graves
+eef33f53f0 el trombón y la percusión
+ee236083f7 los graves y la flauta
+9e4dbc46c2 los graves y las dobles cañas
+90192187e9 los graves y el clarinete
+0b641c47f6 los graves y el saxofón
+26e856e800 los graves y la trompeta
+e2bfa65efb los graves y la trompa
+a9f66c67f6 los graves y el trombón
+57fd3cabf1 los graves y la percusión
+019c7b68b4 la percusión y la flauta
+07443a53f2 la percusión y las dobles cañas
+1692bdcd66 la percusión y el clarinete
+1fd09c8042 la percusión y el saxofón
+61d652d74d la percusión y la trompeta
+2f82327529 la percusión y la trompa
+9c1fbf3bfa la percusión y el trombón
+e03096c1f9 la percusión y los graves

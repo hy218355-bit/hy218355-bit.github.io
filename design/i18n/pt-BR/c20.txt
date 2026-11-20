@@ -1,0 +1,85 @@
+877e64e2b6 Apresentação importante
+f6d49f07ef Grande apresentação
+c1006e54f0 pontos ({0}){1}
+0a56e53ea2 {0} · Média do júri {1} · {2}
+bc32ae528a Confirmar esta peça
+4b5b57f565 Som do ano passado
+4ec70842ce Ano passado → agora
+1fdb4e164e “Som do ano passado” é a formação do último concurso do ano passado tocando a peça atual com o nível de leitura de hoje. As gravações e os registros dos integrantes não mudam.
+b5ecf97aca Ouça a gravação de abril com o mesmo andamento, fraseado, local e trecho curto de hoje. Músicos e instrumentos ficam como eram. Mudanças de energia e de número de integrantes também aparecem no som. “Som do ano passado” é a formação do último concurso do ano passado tocando a peça atual com o nível de leitura de hoje. As gravações e os registros dos integrantes não mudam.
+995674111e Foco da semana
+470f113acb Escolher o foco da semana
+00f59610d3 Como sempre
+55df845804 Onde você presta mais atenção nesta semana. Cresce mais rápido, mas gasta mais energia.
+1f8a25e4cc Foco da semana: {0}
+273c81e6fd Plano de treino
+23d72c974d a flauta e as palhetas duplas
+cfd318131a a flauta e o clarinete
+f973724f7a a flauta e o saxofone
+3dbd16463a a flauta e o trompete
+c89bbef1cf a flauta e a trompa
+c3bf5f78cd a flauta e o trombone
+2555d05411 a flauta e os graves
+0e70e5679d a flauta e a percussão
+a35823a8fc as palhetas duplas e a flauta
+31e13a9ac2 as palhetas duplas e o clarinete
+5fbcb278c0 as palhetas duplas e o saxofone
+0d299e8b45 as palhetas duplas e o trompete
+cceb84aa93 as palhetas duplas e a trompa
+99a8aa402e as palhetas duplas e o trombone
+097f50452f as palhetas duplas e os graves
+8737db452c as palhetas duplas e a percussão
+b89848b5ad o clarinete e a flauta
+8bb5490c72 o clarinete e as palhetas duplas
+b20a7f1e3b o clarinete e o trompete
+ca90024739 o clarinete e a trompa
+6117f3cfcc o clarinete e o trombone
+82344b465b o clarinete e a percussão
+1bdcdc5b7d o saxofone e a flauta
+e067c0cb70 o saxofone e as palhetas duplas
+3072e98019 o saxofone e o clarinete
+e321d04aca o saxofone e o trompete
+2fb27ba99a o saxofone e a trompa
+a091b0bdf5 o saxofone e o trombone
+4566543a7b o saxofone e os graves
+6217e38e76 o saxofone e a percussão
+48c82391cb o trompete e a flauta
+71342a3103 o trompete e as palhetas duplas
+78a11007c2 o trompete e o clarinete
+b03047cdbd o trompete e o saxofone
+a870c2ca86 o trompete e a trompa
+f8f81eefcb o trompete e o trombone
+6f92ef793c o trompete e os graves
+27c766a0a1 o trompete e a percussão
+5df9623d13 a trompa e a flauta
+6384ecb5a6 a trompa e as palhetas duplas
+83c24061a9 a trompa e o clarinete
+1e720f9e40 a trompa e o saxofone
+640efea6be a trompa e o trompete
+8ca94738f1 a trompa e o trombone
+1881829670 a trompa e os graves
+2694943c99 a trompa e a percussão
+e1bacd5966 o trombone e a flauta
+8649f90988 o trombone e as palhetas duplas
+64a61cde9c o trombone e o clarinete
+2ad958e28a o trombone e o saxofone
+33a4b9712e o trombone e o trompete
+7a0dd44151 o trombone e a trompa
+99272181f5 o trombone e os graves
+eef33f53f0 o trombone e a percussão
+ee236083f7 os graves e a flauta
+9e4dbc46c2 os graves e as palhetas duplas
+90192187e9 os graves e o clarinete
+0b641c47f6 os graves e o saxofone
+26e856e800 os graves e o trompete
+e2bfa65efb os graves e a trompa
+a9f66c67f6 os graves e o trombone
+57fd3cabf1 os graves e a percussão
+019c7b68b4 a percussão e a flauta
+07443a53f2 a percussão e as palhetas duplas
+1692bdcd66 a percussão e o clarinete
+1fd09c8042 a percussão e o saxofone
+61d652d74d a percussão e o trompete
+2f82327529 a percussão e a trompa
+9c1fbf3bfa a percussão e o trombone
+e03096c1f9 a percussão e os graves

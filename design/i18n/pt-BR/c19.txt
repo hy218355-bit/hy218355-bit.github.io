@@ -52,9 +52,9 @@ ea6faabf56 Sonho
 92eafcb8f9 Os do 3º ano que se despediram
 07c7ababe9 Colégio Tsukimidai
 17e207b861 Colégio Shirasagi Gakuen
-ef7fe62544 Clarinete e graves
+ef7fe62544 o clarinete e os graves
 46ef0f193d Começa uma nova banda com {0} alunos do 1º e 2º ano.
-7c71989554 Clarinetes e saxofones
+7c71989554 o clarinete e o saxofone
 52a22b266a Um professor de outra escola deu sua opinião.
 473ab27256 Aprendeu {0}
 aabbd110d7 [{0}] {1}

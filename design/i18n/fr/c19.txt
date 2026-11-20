@@ -52,9 +52,9 @@ ea6faabf56 Rêve
 92eafcb8f9 Terminales partis
 07c7ababe9 Lycée Tsukimidai
 17e207b861 Lycée Shirasagi Gakuen
-ef7fe62544 Clarinette et graves
+ef7fe62544 la clarinette et les graves
 46ef0f193d Un nouvel orchestre de {0} élèves de 1re et 2e année commence.
-7c71989554 Clarinettes et saxophones
+7c71989554 la clarinette et le saxophone
 52a22b266a Un professeur d'un autre lycée a donné son avis.
 473ab27256 A acquis {0}
 aabbd110d7 [{0}] {1}

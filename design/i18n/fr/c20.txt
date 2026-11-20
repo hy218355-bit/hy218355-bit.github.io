@@ -1,0 +1,85 @@
+877e64e2b6 Concert important
+f6d49f07ef Grand concert
+c1006e54f0 points ({0}){1}
+0a56e53ea2 {0} · Moyenne du jury {1} · {2}
+bc32ae528a Confirmer ce morceau
+4b5b57f565 Le son de l'an dernier
+4ec70842ce L'an dernier → maintenant
+1fdb4e164e « Le son de l'an dernier » est la formation du dernier concours de l'an dernier jouant le morceau actuel avec le déchiffrage d'aujourd'hui. Les enregistrements et les fiches des membres ne changent pas.
+b5ecf97aca Écoutez l'enregistrement d'avril au même tempo, avec le même phrasé, la même salle et le même court passage qu'aujourd'hui. Musiciens et instruments restent ceux de l'époque. Les changements d'énergie et d'effectif s'entendent aussi. « Le son de l'an dernier » est la formation du dernier concours de l'an dernier jouant le morceau actuel avec le déchiffrage d'aujourd'hui. Les enregistrements et les fiches des membres ne changent pas.
+995674111e Priorité de la semaine
+470f113acb Choisir la priorité de la semaine
+00f59610d3 Comme d'habitude
+55df845804 Ce que vous surveillez de près cette semaine. Progresse plus vite, mais demande plus d'énergie.
+1f8a25e4cc Priorité de la semaine : {0}
+273c81e6fd Programme de travail
+23d72c974d la flûte et les anches doubles
+cfd318131a la flûte et la clarinette
+f973724f7a la flûte et le saxophone
+3dbd16463a la flûte et la trompette
+c89bbef1cf la flûte et le cor
+c3bf5f78cd la flûte et le trombone
+2555d05411 la flûte et les graves
+0e70e5679d la flûte et les percussions
+a35823a8fc les anches doubles et la flûte
+31e13a9ac2 les anches doubles et la clarinette
+5fbcb278c0 les anches doubles et le saxophone
+0d299e8b45 les anches doubles et la trompette
+cceb84aa93 les anches doubles et le cor
+99a8aa402e les anches doubles et le trombone
+097f50452f les anches doubles et les graves
+8737db452c les anches doubles et les percussions
+b89848b5ad la clarinette et la flûte
+8bb5490c72 la clarinette et les anches doubles
+b20a7f1e3b la clarinette et la trompette
+ca90024739 la clarinette et le cor
+6117f3cfcc la clarinette et le trombone
+82344b465b la clarinette et les percussions
+1bdcdc5b7d le saxophone et la flûte
+e067c0cb70 le saxophone et les anches doubles
+3072e98019 le saxophone et la clarinette
+e321d04aca le saxophone et la trompette
+2fb27ba99a le saxophone et le cor
+a091b0bdf5 le saxophone et le trombone
+4566543a7b le saxophone et les graves
+6217e38e76 le saxophone et les percussions
+48c82391cb la trompette et la flûte
+71342a3103 la trompette et les anches doubles
+78a11007c2 la trompette et la clarinette
+b03047cdbd la trompette et le saxophone
+a870c2ca86 la trompette et le cor
+f8f81eefcb la trompette et le trombone
+6f92ef793c la trompette et les graves
+27c766a0a1 la trompette et les percussions
+5df9623d13 le cor et la flûte
+6384ecb5a6 le cor et les anches doubles
+83c24061a9 le cor et la clarinette
+1e720f9e40 le cor et le saxophone
+640efea6be le cor et la trompette
+8ca94738f1 le cor et le trombone
+1881829670 le cor et les graves
+2694943c99 le cor et les percussions
+e1bacd5966 le trombone et la flûte
+8649f90988 le trombone et les anches doubles
+64a61cde9c le trombone et la clarinette
+2ad958e28a le trombone et le saxophone
+33a4b9712e le trombone et la trompette
+7a0dd44151 le trombone et le cor
+99272181f5 le trombone et les graves
+eef33f53f0 le trombone et les percussions
+ee236083f7 les graves et la flûte
+9e4dbc46c2 les graves et les anches doubles
+90192187e9 les graves et la clarinette
+0b641c47f6 les graves et le saxophone
+26e856e800 les graves et la trompette
+e2bfa65efb les graves et le cor
+a9f66c67f6 les graves et le trombone
+57fd3cabf1 les graves et les percussions
+019c7b68b4 les percussions et la flûte
+07443a53f2 les percussions et les anches doubles
+1692bdcd66 les percussions et la clarinette
+1fd09c8042 les percussions et le saxophone
+61d652d74d les percussions et la trompette
+2f82327529 les percussions et le cor
+9c1fbf3bfa les percussions et le trombone
+e03096c1f9 les percussions et les graves

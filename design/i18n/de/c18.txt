@@ -28,7 +28,7 @@ b5abbfea5c Erstes Mal · sanfte Hörner
 398f9467be Blumenwalzer
 ec3cefa353 Tschaikowski · Blumenwalzer aus „Der Nussknacker“
 7d3733a7d2 P. Tschaikowski · 1892
-82d71f2cd0 Der Blumenwalzer aus dem Nussknacker. Nach einer kurzen Einleitung der Stabspiele singen vier Hörner eine sanfte Melodie, auf die die Klarinetten antworten. Holzbläser und Saxofone tragen das spätere breite Thema. Die Dreierbegleitung soll leicht und gleichmäßig bleiben, die Melodie gebunden.
+82d71f2cd0 Der Blumenwalzer aus dem Nussknacker. Nach einer kurzen Einleitung der Stabspiele singen vier Hörner eine sanfte Melodie, auf die die Klarinetten antworten. Holzbläser und Saxophone tragen das spätere breite Thema. Die Dreierbegleitung soll leicht und gleichmäßig bleiben, die Melodie gebunden.
 bea5bd8365 Ausdruck · Balance · Rhythmus
 ed565d21c2 Einleitung und Walzerthema · Hörner und Klarinetten
 21951aebc2 Walzerthema
@@ -43,7 +43,7 @@ ee102d0126 Die Begleitung kam bei den großen Tempowechseln nicht mit und löste
 de6ed93f49 Seht, er kommt mit Preis gekrönt
 8cd6b05343 Händel · See, the Conqu'ring Hero Comes aus „Judas Maccabaeus“
 e1e2c9c068 G. F. Händel · 1747
-71041b049f Händels festlicher Chor. Die Melodie erklingt dreimal: leise in einer kleinen Gruppe aus Klarinetten und Saxofonen, dann mit Flöte und Oboe, schließlich mit der ganzen Band samt Hörnern und Pauken. Die kleine Gruppe braucht schöne Intonation und Klang; im Tutti muss die Melodie klar bleiben.
+71041b049f Händels festlicher Chor. Die Melodie erklingt dreimal: leise in einer kleinen Gruppe aus Klarinetten und Saxophonen, dann mit Flöte und Oboe, schließlich mit der ganzen Band samt Hörnern und Pauken. Die kleine Gruppe braucht schöne Intonation und Klang; im Tutti muss die Melodie klar bleiben.
 b423cbe85f Intonation · Klang · Balance
 ae3ab3ac3f Chor der Jünglinge · kleine Gruppe
 ffce1cbab8 Jünglinge

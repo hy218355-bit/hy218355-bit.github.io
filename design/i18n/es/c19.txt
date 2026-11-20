@@ -52,9 +52,9 @@ ea6faabf56 Sueño
 92eafcb8f9 Los de tercero ya retirados
 07c7ababe9 Instituto Tsukimidai
 17e207b861 Instituto Shirasagi Gakuen
-ef7fe62544 Clarinete y graves
+ef7fe62544 el clarinete y los graves
 46ef0f193d Comienza una nueva banda con {0} alumnos de primero y segundo.
-7c71989554 Clarinetes y saxofones
+7c71989554 el clarinete y el saxofón
 52a22b266a Un profesor de otra escuela dio su opinión.
 473ab27256 Aprendió {0}
 aabbd110d7 [{0}] {1}

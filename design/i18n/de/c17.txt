@@ -37,7 +37,7 @@ a60a082ef5 Zu viel Tempogestaltung störte ein Stück, das auf einem gleichmäß
 b8c42960f8 Wagner · Walkürenritt aus „Die Walküre“
 90d8fbbd26 R. Wagner · 1856
 438c8770e2 h-Moll
-c6023ca124 Ein kühnes, wie im Flug dahinstürmendes Stück, bekannt aus Film und Fernsehen. Die Holzbläser reichen sich Triller weiter, während Klarinetten und Saxofone unablässig schnelle Aufwärtsläufe spielen. Darüber wandert das punktierte Thema zwischen Hörnern, Posaunen und Trompeten. Die schnellen Figuren müssen klar bleiben, sonst werden sie zu einem Rauschen.
+c6023ca124 Ein kühnes, wie im Flug dahinstürmendes Stück, bekannt aus Film und Fernsehen. Die Holzbläser reichen sich Triller weiter, während Klarinetten und Saxophone unablässig schnelle Aufwärtsläufe spielen. Darüber wandert das punktierte Thema zwischen Hörnern, Posaunen und Trompeten. Die schnellen Figuren müssen klar bleiben, sonst werden sie zu einem Rauschen.
 5a427a9d7f Vorspiel · Triller und Aufwärtsläufe
 9c1f7ed831 Vorspiel
 fd35b95164 Thema · von den Hörnern zu den Trompeten

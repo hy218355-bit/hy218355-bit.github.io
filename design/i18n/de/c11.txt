@@ -80,7 +80,7 @@ dd20e36193 Beim Schnuppertag in der Grundschule Kindern Instrumente beigebracht.
 18547aeac8 Ein Kind, dem {0} half, brachte den ersten Ton heraus und hüpfte vor Freude. Auf dem Heimweg: „Unterrichten ist schwer, aber macht Spaß.“
 d78d7ba235 Live-Jazz
 2344ac3653 Ein Club am Bahnhof hat ein Jazzkonzert, in das auch Schüler dürfen. Du kannst bis zu drei Mitglieder mitnehmen.
-f85dd5003c Saxofon, Trompete, Posaune, tiefe Stimmen und Schlagwerk spüren den echten Groove
+f85dd5003c Saxophon, Trompete, Posaune, tiefe Stimmen und Schlagwerk spüren den echten Groove
 99f1f4a0d7 Live-Jazz gehört und den Rhythmus im ganzen Körper gespürt.
 e2fa6443e7 {0} klopfte den ganzen Heimweg über mit den Händen den Rhythmus.
 e1badfc4df Probe mit dem Chor

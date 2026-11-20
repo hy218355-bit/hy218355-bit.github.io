@@ -1,0 +1,85 @@
+877e64e2b6 Wichtiger Auftritt
+f6d49f07ef Großer Auftritt
+c1006e54f0 Punkte ({0}){1}
+0a56e53ea2 {0} · Juryschnitt {1} · {2}
+bc32ae528a Dieses Stück festlegen
+4b5b57f565 Klang vom letzten Jahr
+4ec70842ce Letztes Jahr → jetzt
+1fdb4e164e „Klang vom letzten Jahr“ ist die Besetzung des letzten Wettbewerbs im Vorjahr, die das aktuelle Stück mit der heutigen Notenkenntnis spielt. Aufnahmen und Mitgliederdaten ändern sich nicht.
+b5ecf97aca Hör die Aufnahme vom April im selben Tempo, mit derselben Phrasierung, im selben Saal und mit demselben kurzen Ausschnitt wie heute. Spieler und Instrumente bleiben wie damals. Auch Änderungen bei Ausdauer und Besetzung sind zu hören. „Klang vom letzten Jahr“ ist die Besetzung des letzten Wettbewerbs im Vorjahr, die das aktuelle Stück mit der heutigen Notenkenntnis spielt. Aufnahmen und Mitgliederdaten ändern sich nicht.
+995674111e Schwerpunkt der Woche
+470f113acb Schwerpunkt der Woche wählen
+00f59610d3 Wie immer
+55df845804 Worauf du diese Woche besonders achtest. Wächst schneller, kostet aber mehr Ausdauer.
+1f8a25e4cc Schwerpunkt der Woche: {0}
+273c81e6fd Übungsplan
+23d72c974d Flöte und Doppelrohrblätter
+cfd318131a Flöte und Klarinette
+f973724f7a Flöte und Saxophon
+3dbd16463a Flöte und Trompete
+c89bbef1cf Flöte und Horn
+c3bf5f78cd Flöte und Posaune
+2555d05411 Flöte und tiefe Stimmen
+0e70e5679d Flöte und Schlagwerk
+a35823a8fc Doppelrohrblätter und Flöte
+31e13a9ac2 Doppelrohrblätter und Klarinette
+5fbcb278c0 Doppelrohrblätter und Saxophon
+0d299e8b45 Doppelrohrblätter und Trompete
+cceb84aa93 Doppelrohrblätter und Horn
+99a8aa402e Doppelrohrblätter und Posaune
+097f50452f Doppelrohrblätter und tiefe Stimmen
+8737db452c Doppelrohrblätter und Schlagwerk
+b89848b5ad Klarinette und Flöte
+8bb5490c72 Klarinette und Doppelrohrblätter
+b20a7f1e3b Klarinette und Trompete
+ca90024739 Klarinette und Horn
+6117f3cfcc Klarinette und Posaune
+82344b465b Klarinette und Schlagwerk
+1bdcdc5b7d Saxophon und Flöte
+e067c0cb70 Saxophon und Doppelrohrblätter
+3072e98019 Saxophon und Klarinette
+e321d04aca Saxophon und Trompete
+2fb27ba99a Saxophon und Horn
+a091b0bdf5 Saxophon und Posaune
+4566543a7b Saxophon und tiefe Stimmen
+6217e38e76 Saxophon und Schlagwerk
+48c82391cb Trompete und Flöte
+71342a3103 Trompete und Doppelrohrblätter
+78a11007c2 Trompete und Klarinette
+b03047cdbd Trompete und Saxophon
+a870c2ca86 Trompete und Horn
+f8f81eefcb Trompete und Posaune
+6f92ef793c Trompete und tiefe Stimmen
+27c766a0a1 Trompete und Schlagwerk
+5df9623d13 Horn und Flöte
+6384ecb5a6 Horn und Doppelrohrblätter
+83c24061a9 Horn und Klarinette
+1e720f9e40 Horn und Saxophon
+640efea6be Horn und Trompete
+8ca94738f1 Horn und Posaune
+1881829670 Horn und tiefe Stimmen
+2694943c99 Horn und Schlagwerk
+e1bacd5966 Posaune und Flöte
+8649f90988 Posaune und Doppelrohrblätter
+64a61cde9c Posaune und Klarinette
+2ad958e28a Posaune und Saxophon
+33a4b9712e Posaune und Trompete
+7a0dd44151 Posaune und Horn
+99272181f5 Posaune und tiefe Stimmen
+eef33f53f0 Posaune und Schlagwerk
+ee236083f7 tiefe Stimmen und Flöte
+9e4dbc46c2 tiefe Stimmen und Doppelrohrblätter
+90192187e9 tiefe Stimmen und Klarinette
+0b641c47f6 tiefe Stimmen und Saxophon
+26e856e800 tiefe Stimmen und Trompete
+e2bfa65efb tiefe Stimmen und Horn
+a9f66c67f6 tiefe Stimmen und Posaune
+57fd3cabf1 tiefe Stimmen und Schlagwerk
+019c7b68b4 Schlagwerk und Flöte
+07443a53f2 Schlagwerk und Doppelrohrblätter
+1692bdcd66 Schlagwerk und Klarinette
+1fd09c8042 Schlagwerk und Saxophon
+61d652d74d Schlagwerk und Trompete
+2f82327529 Schlagwerk und Horn
+9c1fbf3bfa Schlagwerk und Posaune
+e03096c1f9 Schlagwerk und tiefe Stimmen
