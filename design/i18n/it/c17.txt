@@ -1,0 +1,120 @@
+58823c841d Informazioni sull'app
+d51f576e19 School Band Story · Versione 1.0 · © Yu Studio
+6bc76e56df Informativa sulla privacy
+586ee3f2d8 Aggiornata il 1° novembre 2026 · Gestore: Yu Studio
+5a5fb2f90d I tuoi progressi restano sul tuo dispositivo. Niente pubblicità, tracciamento o account.
+7b56dec815 Ambito e gestore
+a0c57d712e Yu Studio spiega come vengono trattate le informazioni nelle versioni iPhone, iPad e web di School Band Story.
+a101942809 Informazioni nel gioco
+acd343cba6 Nomi dei membri (compresi quelli modificati), esercizi, risultati, registrazioni delle esecuzioni, impostazioni e avanzamento della guida iniziale sono salvati sul tuo dispositivo per permetterti di continuare a giocare. Non vengono inviati automaticamente a un server dello sviluppatore. Il gioco non ottiene il tuo nome reale, indirizzo, posizione o identificatori pubblicitari e non include SDK di pubblicità, analisi o tracciamento.
+8dc8cd862b Esecuzioni e funzioni del dispositivo
+7f5766a5c3 Una registrazione è la traccia di un'esecuzione generata dal gioco. Non registra voci o suoni ambientali tramite il microfono. L'app non chiede accesso a fotocamera, microfono, contatti o posizione.
+67e8ea9f56 Salvataggio, backup ed eliminazione
+0114dc55e0 L'app salva i progressi nello spazio di archiviazione web e in una copia interna all'app. A seconda delle impostazioni del dispositivo, possono essere inclusi nel backup del sistema operativo. Non esiste una sincronizzazione cloud propria. La versione web salva nel browser.
+5a4439b132 Per eliminare i dati dell'app, usa «Elimina app» nelle Impostazioni di iOS. «Rimuovi app» conserva i dati. Per la versione web, elimina i dati del sito dal browser. I backup del sistema operativo, i file esportati e le copie inviate altrove vanno eliminati separatamente. Ripristinando un backup i dati possono tornare.
+36e654b22e Quando esporti o condividi
+e4ff88e5b2 Esportando un salvataggio o salvando un'esecuzione si crea un file sul dispositivo; scegli tu dove salvarlo o condividerlo. I salvataggi contengono i nomi dei membri e i dati di gioco. I file audio possono contenere il nome della scuola e l'anno scolastico. Al servizio scelto si applicano le sue condizioni. La copia negli appunti avviene solo quando la richiedi.
+f1a2e2f9dc Quando si usa una connessione
+76c7e0065d Il gioco e queste informazioni sono inclusi nell'app e funzionano offline. Se apri un sito esterno o un link email, il browser o l'app di posta possono connettersi a Internet.
+0fd5e8e831 La versione web del gioco e le pagine di supporto pubbliche richiedono una connessione. GitHub Pages, che le ospita, tratta dati di connessione come gli indirizzi IP. Vedi 
+6f54262d7a l'informativa sulla privacy di GitHub
+d5fffc5e27  per i dettagli. Non aggiungiamo nostri strumenti di analisi né cookie pubblicitari.
+2c9d21fac0 Informazioni di assistenza
+28c43d47b2 Indirizzi email, testi e allegati che invii servono per rispondere alle richieste e verificare i problemi. Per inviare, ricevere e conservare le email si usa Gmail. Le informazioni sono conservate per il tempo necessario all'assistenza ed eliminate quando non servono più. Salvo obblighi di legge, non vengono usate per pubblicità né cedute a terzi senza consenso. Per eliminazioni o altre richieste, contattaci all'indirizzo qui sotto. Non è necessario inviare il tuo nome reale o il salvataggio.
+3a7786048e Minori e modifiche
+92a3f2403d Il gioco non rileva l'età né raccoglie informazioni dai minori. Prima di includere dati personali in una richiesta, parlane con un genitore o tutore. Se cambierà il trattamento delle informazioni, aggiorneremo questa pagina e le informazioni nell'app.
+44ff6d3faa Contatti
+cbd27a62fa Gestore: Yu Studio
+7d10618f09 Email: 
+5978cbf78a Condizioni d'uso
+bcab1d3d8c Informazioni sull'uso del gioco e sulla tutela dei tuoi dati.
+c89cacba47 Ambito
+2320727c47 Queste condizioni si applicano a School Band Story fornito da Yu Studio. Per le app ottenute dall'App Store si applica anche il Contratto di licenza standard per l'utente finale di Apple. Queste informazioni non lo sostituiscono con un EULA personalizzato.
+97dd7940bb EULA standard di Apple · sito esterno
+635f9b2131 Gioco e costi
+b8fa313c77 Non ci sono account, acquisti in-app o pubblicità. L'app si può usare offline. I costi di connessione per la versione web, l'email, i siti esterni o la condivisione di file sono a tuo carico.
+d18e5869bc Diritti sul gioco e sui materiali
+90ddcf1b76 I diritti su programma, testi, immagini originali e altri contenuti appartengono al gestore o ai rispettivi titolari. I materiali sono indicati in «Crediti e licenze» e il loro uso è regolato da quelle licenze. Scuole, personaggi ed eventi sono immaginari. Non rappresentano persone o scuole reali e il gioco non garantisce un insegnamento musicale o giudizi reali.
+b12fba18a0 Condividere il gioco e le esecuzioni
+6386eaa1f1 Puoi condividere schermate, video e esecuzioni esportate nel rispetto della legge e delle licenze dei materiali. Rispetta i dati personali e i diritti altrui e non far credere che i tuoi contenuti siano ufficiali. Se pubblichi esecuzioni con campioni Weresax, indica autore, fonte e CC BY 3.0 come nei crediti.
+fce5bc5a18 Cosa evitare
+0876cc0a4f Non violare leggi o diritti altrui, non distribuire programmi dannosi, non spacciarti per altri nelle richieste e non ostacolare il gestore o i servizi di distribuzione.
+53c3b0e903 Proteggere i dati
+96e5ddb788 I progressi sono salvati sul dispositivo. Possono andare persi per eliminazione, guasto del dispositivo o cancellazione dei dati del browser. Ogni tanto conserva una copia separata con «Esporta e importa salvataggi» nel diario. Non possiamo garantire il funzionamento su ogni dispositivo né il recupero dei dati.
+cdd82f2095 Aggiornamenti e responsabilità
+3daf3d3d1b Funzioni, interfaccia e contenuti possono cambiare con correzioni e altri aggiornamenti. Le modifiche importanti saranno comunicate nell'app o nelle pagine di supporto. Queste condizioni non escludono la responsabilità per dolo o colpa grave del gestore, né quella che per legge non può essere esclusa o limitata, anche ai sensi della legge giapponese sui contratti con i consumatori. Non limitano i diritti degli utenti previsti dalla legge.
+4f9fa595ed Legge applicabile e contatti
+8bf6ba3652 Queste condizioni sono interpretate secondo la legge giapponese. Per domande, contatta Yu Studio (
+b4300a4c51 ). Per il trattamento delle informazioni, consulta l'informativa sulla privacy.
+c48a876870 Assistenza e contatti
+fc2faedd2d Soluzione dei problemi e contatti.
+bd815c0600 Indicaci, per quanto possibile, dispositivo, versione del sistema operativo, cosa è successo e cosa hai fatto subito prima. Non servono il tuo nome reale né il salvataggio. Evita dati personali negli screenshot. Le risposte possono richiedere tempo. Per l'email servono un'app di posta configurata e una connessione.
+b53378c221 Nessun suono o suono basso
+74d97d0bec Controlla il volume del dispositivo e delle cuffie e l'uscita audio, Bluetooth compreso. L'app riproduce l'audio anche in modalità silenziosa. Se in Prova compare «Riprova», toccalo. Se serve, interrompi la riproduzione e riapri l'app.
+a176ed39c2 Riproduzione interrotta da una chiamata o da un'altra app
+0509b8ec88 Torna all'app e controlla la riproduzione. Se l'audio non riprende, interrompi e riproduci di nuovo. Durante la riproduzione il blocco automatico è sospeso, ma il blocco manuale o una chiamata possono fermare il suono.
+4d4f059df0 Cambiare dispositivo e proteggere i salvataggi
+f4a61331a3 Esporta un file di salvataggio dal diario e importalo sul nuovo dispositivo. L'importazione sostituisce il salvataggio attuale, quindi fai prima una copia. Un backup del sistema operativo può ripristinare i dati, ma per un trasferimento sicuro consigliamo l'esportazione manuale. Le versioni web e app non si sincronizzano automaticamente.
+d6fd6d4b08 Esportare un'esecuzione
+4a9d7ede3b Usa «Salva» nel risultato di un'esibizione o nell'elenco delle registrazioni della prova. L'app esporta di solito in m4a, oppure in WAV se la conversione non riesce. La versione web esporta in WAV. Scegli la destinazione nel foglio di condivisione. Non registra tramite il microfono.
+8c03a21946 Eliminare i dati
+dd74448dbe Usa «Elimina app» nelle Impostazioni di iOS, oppure cancella i dati del sito per la versione web. Prima esporta i salvataggi che ti servono. Gestisci separatamente i file esportati e i backup del sistema operativo. Iniziare una nuova banda non cancella le impostazioni di visualizzazione e simili.
+7b2b48b9f2 Costi e connessioni
+21e6aae141 Non ci sono acquisti in-app, pubblicità o account. L'app include tutti i brani e i campioni degli strumenti. Email, siti esterni e servizi di condivisione scelti possono usare una connessione.
+30bf188c63 Crediti e licenze
+85893d8d9c Fonti di musica, campioni degli strumenti, illustrazioni e caratteri.
+6376c97463 Musica
+1ce32086f4 Opere originali: Dvořák, Sinfonia «Dal Nuovo Mondo», secondo movimento; Beethoven, Inno alla gioia; Offenbach, Orfeo all'inferno; Elgar, Pomp and Circumstance; Verdi, Marcia trionfale; Händel, See, the Conqu'ring Hero Comes; Holst, Giove; Brahms, Danza ungherese n. 5; Čajkovskij, Valzer dei fiori e Scena dal Lago dei cigni; Rossini, Ouverture del Guglielmo Tell; Bizet, Preludio della Carmen; Wagner, Cavalcata delle Valchirie; Vivaldi, La primavera; Pachelbel, Canone. Sono state arrangiate per la banda del gioco a partire da partiture di pubblico dominio, in parte con riferimento a PDMX (CC0). Le esecuzioni sono generate sul dispositivo in base alle abilità dei membri.
+f52f3d9a80 Campioni degli strumenti
+7bda8eb608 VSCO 2 Community Edition e VCSL di Versilian Studios e Bear Sax di Karoryfer Samples sono CC0 1.0. I Musical Instrument Samples degli Electronic Music Studios dell'Università dell'Iowa sono usati secondo la dichiarazione di uso senza restrizioni presente su quel sito.
+d1e3e2f5c0 Università dell'Iowa
+d8a465d120 Le note scelte sono state tagliate, convertite in mono, allineate, regolate nel volume e messe in loop. Alcune altezze sono interpolate. L'eufonio usa campioni di trombone elaborati.
+a79192f198 Weresax · sassofono contralto
+84ae2f569d I campioni sono usati, secondo l'attribuzione del repository, con licenza 
+aca7621964 . Sono stati tagliati, convertiti in mono, allineati, regolati nel volume e messi in loop. Ciò non implica che l'autore approvi questo gioco.
+ab0a66d0cd Esempio di attribuzione: Weresax — Karoryfer Samples / via tonejs-instruments / CC BY 3.0 / campioni modificati.
+11985b2c04 Acustica delle sale ed effetti sonori
+96d9ec89a8 Il riverbero delle sale è stato calcolato con pyroomacoustics (MIT License) a partire da dimensioni e materiali degli ambienti. La libreria non è inclusa nell'app. Applausi e alcuni effetti sonori sono stati sintetizzati per questo gioco.
+e438a84e64 Illustrazioni e icone
+226715d9b1 I 100 candidati membri, la prof.ssa Asano e l'aula di musica sono immagini immaginarie create per questo gioco con strumenti di generazione di immagini. L'icona dell'app, gli strumenti e le icone dell'interfaccia sono opere originali. Non sono state usate immagini di altre opere come materiale di partenza.
+f4d3dab8e0 Caratteri
+73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One e Share Tech Mono sono inclusi secondo la SIL Open Font License 1.1 e ridotti ai caratteri usati. Le note di copyright e i testi completi delle licenze seguono qui sotto.
+2bc4b0e4ef Diario della banda
+e4878ffe77 Primi passi con la prof.ssa Asano
+4576c04e5c Sezioni e membri
+b4f01a3fc5 Livelli da sinistra a destra: intonazione, ritmo, timbro ed espressione. Tocca un membro per i dettagli e per ascoltarlo da solo.
+74162a326e Trova un membro
+bf608d462a Cerca per nome
+55b2580e7f Cerca nei nomi dei membri
+9276e5407c Cancella la ricerca
+d2244692dc Anno
+f7296b27ad Mostra tutti
+1c9ea985f8 Filtra per strumento
+f0547eac2f Panoramica delle sezioni
+ebacdb1ded Storia della banda
+a61e12b61b Impostazioni · suoni ed effetti
+310719b839 Effetti sonori
+7084a5c4b4 Animazioni
+10b0c69852 «Breve» accorcia gli stacchi e le scene del mese e salta sipario e ingresso sul palco. «Nessuno» sostituisce gli stacchi con piccole notifiche e salta gli effetti di scena. Questa impostazione vale solo per questo dispositivo.
+e26fc52bc6 Esporta e importa salvataggi
+74c53eb880 Prima di eliminare l'app o passare a un altro dispositivo, esporta il salvataggio attuale o copiane il codice. Potrai importarlo in seguito per continuare.
+33d70a1503 Salva in un file
+1bb5a28b31 Copia il codice
+39db4ba56b Importa: scegli un file salvato o incolla il suo codice. Sostituisce il salvataggio attuale.
+21e01382ff Incolla un codice che inizia con SUIBU1:…
+8fb2690dac Chiudi
+09eab5614e Indietro
+1c82bfe6be Membri sul palco. I musicisti si illuminano quando suonano.
+de7e93c092 Il simbolo sotto ogni volto è lo strumento. Il colore indica il livello. I musicisti si illuminano quando suonano; il rosso segna un errore. I contorni tratteggiati sono posti vuoti. Tocca un membro per i dettagli.
+d274c6899d Tocca qui al segnale · più in alto è più forte, più in basso più piano
+36724bec3c Tocca
+73ef189b71 Più forte
+014ea6bcf7 Più piano
+dfc19d5002 Ogni simbolo di nota è un battito; il numero indica i battiti al minuto. L'oro segna il primo battito della battuta. Tocca con la luce, di qualsiasi colore. «Indicazione» è il tempo suggerito. Negli esercizi su un passaggio si conta dal battito d'inizio di quel passaggio.
+838a2c7180 Tempo attuale
+697b6e31bc Indicazione
+ec5f55c64b Prima della prova
+267f6ec3ed Accorda a orecchio
+7364bad8dd Abbassa un po'
+aa6ebe6f92 Altezza · più bassa a sinistra, più alta a destra
+e7ac3e5c9e Alza un po'

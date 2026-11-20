@@ -1,0 +1,120 @@
+58823c841d Tentang aplikasi ini
+d51f576e19 School Band Story · Versi 1.0 · © Yu Studio
+6bc76e56df Kebijakan privasi
+586ee3f2d8 Diperbarui 1 November 2026 · Pengelola: Yu Studio
+5a5fb2f90d Progresmu tersimpan di perangkatmu. Tanpa iklan, pelacakan, atau akun.
+7b56dec815 Cakupan dan pengelola
+a0c57d712e Yu Studio menjelaskan cara informasi ditangani dalam versi iPhone, iPad, dan web School Band Story.
+a101942809 Informasi dalam game
+acd343cba6 Nama anggota (termasuk nama yang diubah), latihan, hasil, catatan penampilan, pengaturan, dan kemajuan panduan awal disimpan di perangkatmu agar kamu bisa terus bermain. Data ini tidak dikirim otomatis ke server pengembang. Game tidak mengambil nama asli, alamat, lokasi, atau pengenal iklan, dan tidak memuat SDK iklan, analitik, atau pelacakan.
+8dc8cd862b Penampilan dan fitur perangkat
+7f5766a5c3 Rekaman adalah catatan penampilan yang dibuat oleh game. Game tidak merekam suara atau bunyi sekitar lewat mikrofon. Aplikasi tidak meminta akses ke kamera, mikrofon, kontak, atau lokasi.
+67e8ea9f56 Penyimpanan, cadangan, dan penghapusan
+0114dc55e0 Aplikasi menyimpan progres di penyimpanan web dan salinan di dalam aplikasi. Tergantung pengaturan perangkat, data dapat ikut dalam cadangan sistem operasi. Tidak ada sinkronisasi cloud tersendiri. Versi web menyimpan di browsermu.
+5a4439b132 Untuk menghapus data aplikasi, pilih “Hapus App” di Pengaturan iOS. “Lepaskan App” tetap menyimpan data. Untuk versi web, hapus data situs di browser. Cadangan sistem operasi, file yang diekspor, dan salinan yang dikirim ke tempat lain harus dihapus terpisah. Memulihkan cadangan dapat mengembalikan data.
+36e654b22e Saat kamu mengekspor atau membagikan
+e4ff88e5b2 Mengekspor simpanan atau menyimpan penampilan akan membuat file di perangkatmu; kamu yang memilih tempat menyimpan atau membagikannya. Simpanan berisi nama anggota dan catatan permainan. File audio dapat memuat nama sekolah dan tahun ajaran. Layanan yang kamu pilih memiliki ketentuannya sendiri. Penyalinan ke papan klip hanya dilakukan saat kamu memintanya.
+f1a2e2f9dc Saat koneksi digunakan
+76c7e0065d Game dan informasi ini sudah ada di dalam aplikasi dan bisa dipakai tanpa internet. Jika kamu membuka situs luar atau tautan email, browser atau aplikasi email dapat terhubung ke internet.
+0fd5e8e831 Game versi web dan halaman dukungan publik memerlukan koneksi. GitHub Pages, sebagai host, menangani informasi koneksi seperti alamat IP. Lihat 
+6f54262d7a pernyataan privasi GitHub
+d5fffc5e27  untuk detailnya. Kami tidak memasang analitik atau cookie iklan sendiri.
+2c9d21fac0 Informasi dukungan
+28c43d47b2 Alamat email, isi pesan, dan lampiran yang kamu kirim digunakan untuk menjawab pertanyaan dan memeriksa masalah. Gmail digunakan untuk mengirim, menerima, dan menyimpan email. Informasi disimpan selama diperlukan untuk dukungan dan dihapus bila tidak diperlukan lagi. Kecuali diwajibkan hukum, informasi tidak dipakai untuk iklan atau diberikan kepada pihak ketiga tanpa persetujuan. Hubungi kami di bawah untuk penghapusan atau permintaan lain. Kamu tidak perlu mengirim nama asli atau file simpanan.
+3a7786048e Anak-anak dan perubahan
+92a3f2403d Game tidak mengambil data usia dan tidak mengumpulkan informasi dari anak-anak. Diskusikan dengan orang tua atau wali sebelum memasukkan informasi pribadi dalam pertanyaan. Jika penanganan informasi berubah, kami akan memperbarui halaman ini dan informasi di aplikasi.
+44ff6d3faa Kontak
+cbd27a62fa Pengelola: Yu Studio
+7d10618f09 Email: 
+5978cbf78a Ketentuan penggunaan
+bcab1d3d8c Informasi tentang penggunaan game dan menjaga datamu tetap aman.
+c89cacba47 Cakupan
+2320727c47 Ketentuan ini berlaku untuk School Band Story yang disediakan Yu Studio. Aplikasi yang diperoleh dari App Store juga tunduk pada Perjanjian Lisensi Pengguna Akhir Standar Apple. Informasi ini tidak menggantikannya dengan EULA khusus.
+97dd7940bb EULA Standar Apple · situs luar
+635f9b2131 Bermain dan biaya
+b8fa313c77 Tidak ada akun, pembelian dalam aplikasi, atau iklan. Aplikasi bisa dimainkan tanpa internet. Biaya koneksi untuk versi web, email, situs luar, atau berbagi file menjadi tanggunganmu.
+d18e5869bc Hak atas game dan materinya
+90ddcf1b76 Hak atas program, teks, gambar orisinal, dan konten lain dimiliki oleh pengelola atau pemegang hak masing-masing. Materi yang digunakan tercantum di “Kredit dan lisensi”, dan penggunaannya diatur oleh lisensi tersebut. Sekolah, tokoh, dan kejadian adalah fiksi. Semua itu tidak menggambarkan orang atau sekolah nyata, dan game tidak menjamin pengajaran musik atau penjurian yang sebenarnya.
+b12fba18a0 Membagikan permainan dan penampilan
+6386eaa1f1 Kamu boleh membagikan tangkapan layar, video, dan penampilan yang diekspor dengan mematuhi hukum dan lisensi materi. Hormati informasi pribadi dan hak orang lain, dan jangan sampai kontenmu dikira rilis resmi. Saat memublikasikan penampilan yang memuat sampel Weresax, cantumkan pembuat, sumber, dan CC BY 3.0 seperti di kredit.
+fce5bc5a18 Mohon hindari
+0876cc0a4f Jangan melanggar hukum atau hak orang lain, menyebarkan program berbahaya, menyamar sebagai orang lain saat bertanya, atau mengganggu pengelola maupun layanan distribusi.
+53c3b0e903 Menjaga datamu
+96e5ddb788 Progres disimpan di perangkatmu. Data bisa hilang karena dihapus, perangkat rusak, atau data browser dibersihkan. Sesekali simpan salinan terpisah lewat “Ekspor dan impor simpanan” di jurnal. Kami tidak dapat menjamin game berjalan di semua perangkat atau data dapat dipulihkan.
+cdd82f2095 Pembaruan dan tanggung jawab
+3daf3d3d1b Fitur, tampilan, dan konten dapat berubah lewat perbaikan dan pembaruan lain. Perubahan penting akan diumumkan di aplikasi atau halaman dukungan. Ketentuan ini tidak menghapus tanggung jawab atas kesengajaan atau kelalaian berat pengelola, maupun tanggung jawab yang menurut hukum tidak dapat dihapus atau dibatasi, termasuk berdasarkan Undang-Undang Kontrak Konsumen Jepang. Ketentuan ini tidak membatasi hak pengguna menurut hukum.
+4f9fa595ed Hukum yang berlaku dan kontak
+8bf6ba3652 Ketentuan ini ditafsirkan menurut hukum Jepang. Untuk pertanyaan, hubungi Yu Studio (
+b4300a4c51 ). Lihat kebijakan privasi untuk penanganan informasi.
+c48a876870 Dukungan dan kontak
+fc2faedd2d Cara mengatasi masalah dan kontak.
+bd815c0600 Sebisa mungkin, beri tahu kami perangkat, versi OS, apa yang terjadi, dan apa yang kamu lakukan tepat sebelumnya. Nama asli dan file simpanan tidak diperlukan. Jangan sertakan informasi pribadi dalam tangkapan layar. Balasan bisa memakan waktu. Email memerlukan aplikasi email yang sudah diatur dan koneksi.
+b53378c221 Tidak ada suara atau suara pelan
+74d97d0bec Periksa volume perangkat dan earphone serta perangkat keluaran, termasuk Bluetooth. Aplikasi tetap berbunyi dalam mode senyap. Jika “Coba lagi” muncul di Latihan bersama, coba ketuk. Bila perlu, hentikan pemutaran lalu buka ulang aplikasi.
+a176ed39c2 Pemutaran berhenti karena telepon atau aplikasi lain
+0509b8ec88 Kembali ke aplikasi dan periksa pemutaran. Jika suara tidak kembali, hentikan lalu putar lagi. Saat pemutaran, kunci otomatis ditahan, tetapi mengunci manual atau panggilan telepon dapat menghentikan suara.
+4d4f059df0 Ganti perangkat dan menjaga simpanan
+f4a61331a3 Ekspor file simpanan dari jurnal lalu impor di perangkat baru. Impor menggantikan simpanan saat ini, jadi buat salinan dulu. Cadangan OS mungkin dapat memulihkan data, tetapi untuk pemindahan yang andal kami sarankan ekspor manual. Versi web dan aplikasi tidak tersinkron otomatis.
+d6fd6d4b08 Mengekspor penampilan
+4a9d7ede3b Gunakan “Simpan” di hasil penampilan atau di daftar rekaman latihan bersama. Aplikasi biasanya mengekspor m4a, atau WAV jika konversi gagal. Versi web mengekspor WAV. Pilih tujuan di lembar berbagi. Tidak merekam lewat mikrofon.
+8c03a21946 Menghapus data
+dd74448dbe Gunakan “Hapus App” di Pengaturan iOS, atau hapus data situs untuk versi web. Ekspor dulu simpanan yang kamu perlukan. Kelola file yang diekspor dan cadangan OS secara terpisah. Memulai band baru tidak menghapus pengaturan tampilan dan sejenisnya.
+7b2b48b9f2 Biaya dan koneksi
+21e6aae141 Tidak ada pembelian dalam aplikasi, iklan, atau akun. Aplikasi memuat semua lagu dan rekaman alat musik. Email, situs luar, dan layanan berbagi yang dipilih dapat memakai koneksi.
+30bf188c63 Kredit dan lisensi
+85893d8d9c Sumber musik, rekaman alat musik, gambar, dan huruf.
+6376c97463 Musik
+1ce32086f4 Karya asli: Dvořák, Simfoni “Dari Dunia Baru”, gerakan kedua; Beethoven, Ode to Joy; Offenbach, Orpheus in the Underworld; Elgar, Pomp and Circumstance; Verdi, Mars Kemenangan; Händel, See, the Conqu'ring Hero Comes; Holst, Jupiter; Brahms, Tarian Hongaria No. 5; Tchaikovsky, Waltz of the Flowers dan Adegan dari Swan Lake; Rossini, Overture William Tell; Bizet, Prelude Carmen; Wagner, Ride of the Valkyries; Vivaldi, Musim Semi; Pachelbel, Canon. Karya-karya ini diaransemen untuk band dalam game ini dari partitur domain publik, sebagian dengan merujuk PDMX (CC0). Penampilan dibuat di perangkat sesuai kemampuan anggota.
+f52f3d9a80 Rekaman alat musik
+7bda8eb608 VSCO 2 Community Edition dan VCSL dari Versilian Studios serta Bear Sax dari Karoryfer Samples berlisensi CC0 1.0. Musical Instrument Samples dari Electronic Music Studios University of Iowa digunakan sesuai pernyataan penggunaan tanpa batasan di situs tersebut.
+d1e3e2f5c0 University of Iowa
+d8a465d120 Nada yang dipilih dipotong, diubah ke mono, diselaraskan, disesuaikan volumenya, dan di-loop. Sebagian tinggi nada diinterpolasi. Eufonium memakai rekaman trombon yang diolah.
+a79192f198 Weresax · saksofon alto
+84ae2f569d Sampel digunakan sesuai atribusi repositori, dengan lisensi 
+aca7621964 . Sampel dipotong, diubah ke mono, diselaraskan, disesuaikan volumenya, dan di-loop. Ini tidak berarti pembuatnya mendukung game ini.
+ab0a66d0cd Contoh atribusi: Weresax — Karoryfer Samples / via tonejs-instruments / CC BY 3.0 / sampel diubah.
+11985b2c04 Akustik gedung dan efek suara
+96d9ec89a8 Gema gedung dihitung dengan pyroomacoustics (MIT License) dari ukuran dan bahan ruangan. Pustakanya sendiri tidak disertakan di aplikasi. Tepuk tangan dan sebagian efek suara disintesis untuk game ini.
+e438a84e64 Gambar dan ikon
+226715d9b1 100 calon anggota, Bu Asano, dan ruang musik adalah gambar fiktif yang dibuat untuk game ini dengan alat pembuat gambar. Ikon aplikasi, alat musik, dan ikon antarmuka adalah karya orisinal. Gambar dari karya lain tidak digunakan sebagai bahan.
+f4d3dab8e0 Huruf
+73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One, dan Share Tech Mono disertakan dengan SIL Open Font License 1.1 dan dipangkas ke karakter yang digunakan. Pemberitahuan hak cipta dan teks lisensi lengkap ada di bawah.
+2bc4b0e4ef Jurnal band
+e4878ffe77 Memulai bersama Bu Asano
+4576c04e5c Seksi dan anggota
+b4f01a3fc5 Tingkat dari kiri ke kanan: nada, ritme, warna suara, dan ekspresi. Ketuk anggota untuk detail dan mendengar suaranya saja.
+74162a326e Cari anggota
+bf608d462a Cari nama
+55b2580e7f Cari nama anggota
+9276e5407c Hapus pencarian
+d2244692dc Kelas
+f7296b27ad Tampilkan semua
+1c9ea985f8 Saring alat musik
+f0547eac2f Ringkasan seksi
+ebacdb1ded Sejarah band
+a61e12b61b Pengaturan · suara dan efek
+310719b839 Efek suara
+7084a5c4b4 Animasi
+10b0c69852 “Singkat” mempersingkat adegan sisipan dan pergantian bulan, serta melewati tirai dan masuknya pemain. “Tidak ada” mengganti adegan sisipan dengan notifikasi kecil dan melewati efek adegan. Pengaturan ini hanya berlaku di perangkat ini.
+e26fc52bc6 Ekspor dan impor simpanan
+74c53eb880 Sebelum menghapus aplikasi atau pindah ke perangkat lain, ekspor simpanan saat ini atau salin kodenya. Nanti kamu bisa mengimpornya untuk melanjutkan.
+33d70a1503 Simpan ke file
+1bb5a28b31 Salin kode
+39db4ba56b Impor: pilih file simpanan atau tempel kodenya. Simpanan saat ini akan diganti.
+21e01382ff Tempel kode yang diawali SUIBU1:…
+8fb2690dac Tutup
+09eab5614e Sebelumnya
+1c82bfe6be Anggota di panggung. Pemain menyala saat berbunyi.
+de7e93c092 Simbol di bawah wajah adalah alat musiknya. Warna menunjukkan tingkat. Pemain menyala saat berbunyi; merah berarti salah. Garis putus-putus adalah kursi kosong. Ketuk anggota untuk detail.
+d274c6899d Ketuk di sini sesuai isyarat · makin atas makin keras, makin bawah makin lembut
+36724bec3c Ketuk
+73ef189b71 Lebih keras
+014ea6bcf7 Lebih lembut
+dfc19d5002 Satu simbol not adalah satu ketukan; angkanya jumlah ketukan per menit. Emas menandai ketukan pertama birama. Ketuk mengikuti cahaya, warna apa pun. “Petunjuk” adalah tempo yang disarankan. Latihan dari sebuah bagian dihitung dari ketukan awal bagian itu.
+838a2c7180 Tempo sekarang
+697b6e31bc Petunjuk
+ec5f55c64b Sebelum latihan bersama
+267f6ec3ed Setel dengan telinga
+7364bad8dd Turunkan sedikit
+aa6ebe6f92 Tinggi nada · kiri lebih rendah, kanan lebih tinggi
+e7ac3e5c9e Naikkan sedikit

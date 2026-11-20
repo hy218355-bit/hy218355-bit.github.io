@@ -1,0 +1,120 @@
+58823c841d Bu uygulama hakkında
+d51f576e19 School Band Story · Sürüm 1.0 · © Yu Studio
+6bc76e56df Gizlilik politikası
+586ee3f2d8 Güncelleme: 1 Kasım 2026 · İşletmeci: Yu Studio
+5a5fb2f90d İlerlemen cihazında kalır. Reklam, izleme ya da hesap yok.
+7b56dec815 Kapsam ve işletmeci
+a0c57d712e Yu Studio, School Band Story'nin iPhone, iPad ve web sürümlerinde bilgilerin nasıl işlendiğini açıklar.
+a101942809 Oyundaki bilgiler
+acd343cba6 Üye adları (değiştirilmiş adlar dâhil), çalışmalar, sonuçlar, icra kayıtları, ayarlar ve başlangıç rehberindeki ilerleme, oynamaya devam edebilmen için cihazında saklanır. Geliştiricinin sunucusuna otomatik olarak gönderilmez. Oyun gerçek adını, adresini, konumunu ya da reklam kimliklerini almaz; reklam, analiz veya izleme SDK'sı içermez.
+8dc8cd862b İcralar ve cihaz özellikleri
+7f5766a5c3 Kayıt, oyunun ürettiği bir icranın kaydıdır. Mikrofonla ses ya da ortam sesi kaydetmez. Uygulama kamera, mikrofon, kişiler veya konum erişimi istemez.
+67e8ea9f56 Saklama, yedekleme ve silme
+0114dc55e0 Uygulama ilerlemeyi web depolama alanında ve uygulama içindeki bir yedekte saklar. Cihaz ayarlarına bağlı olarak işletim sistemi yedeğine dâhil olabilir. Ayrı bir bulut eşitlemesi yoktur. Web sürümü tarayıcına kaydeder.
+5a4439b132 Uygulama verilerini silmek için iOS Ayarlar'da “Uygulamayı Sil”i seç. “Uygulamayı Kaldır” verileri korur. Web sürümü için tarayıcıdaki site verilerini sil. İşletim sistemi yedekleri, dışa aktarılan dosyalar ve başka yere gönderilen kopyalar ayrıca silinmelidir. Bir yedek geri yüklenirse veriler geri gelebilir.
+36e654b22e Dışa aktarırken veya paylaşırken
+e4ff88e5b2 Bir kaydı dışa aktardığında veya bir icrayı kaydettiğinde cihazında bir dosya oluşur; nereye kaydedeceğini veya paylaşacağını sen seçersin. Kayıt dosyaları üye adlarını ve oyun bilgilerini içerir. Ses dosyaları okul adı ve öğretim yılı bilgisi içerebilir. Seçtiğin hizmetin kendi koşulları geçerlidir. Panoya kopyalama yalnızca sen istediğinde yapılır.
+f1a2e2f9dc Bağlantı kullanıldığında
+76c7e0065d Oyun ve bu bilgiler uygulamaya dâhildir ve çevrimdışı çalışır. Harici bir web sitesini veya e-posta bağlantısını açarsan tarayıcın ya da e-posta uygulaman internete bağlanabilir.
+0fd5e8e831 Web oyunu ve herkese açık destek sayfaları bağlantı gerektirir. Barındırıcı GitHub Pages, IP adresleri gibi bağlantı bilgilerini işler. Ayrıntılar için 
+6f54262d7a GitHub'ın gizlilik bildirimine
+d5fffc5e27  bak. Kendi analiz araçlarımızı veya reklam çerezlerimizi eklemiyoruz.
+2c9d21fac0 Destek bilgileri
+28c43d47b2 Gönderdiğin e-posta adresi, mesaj ve ekler soruları yanıtlamak ve sorunları incelemek için kullanılır. E-posta göndermek, almak ve saklamak için Gmail kullanılır. Bilgiler destek için gerektiği sürece saklanır ve gerek kalmayınca silinir. Kanunun gerektirdiği durumlar dışında izin alınmadan reklam için kullanılmaz ve üçüncü taraflara verilmez. Silme veya başka talepler için aşağıdaki adresten bize ulaş. Gerçek adını veya kayıt dosyanı göndermen gerekmez.
+3a7786048e Çocuklar ve değişiklikler
+92a3f2403d Oyun yaş bilgisi almaz ve çocuklardan bilgi toplamaz. Bir soruya kişisel bilgi eklemeden önce ebeveyninle veya vasinle konuş. Bilgilerin işlenme şekli değişirse bu sayfayı ve uygulamadaki bilgileri güncelleriz.
+44ff6d3faa İletişim
+cbd27a62fa İşletmeci: Yu Studio
+7d10618f09 E-posta: 
+5978cbf78a Kullanım koşulları
+bcab1d3d8c Oyunun kullanımı ve verilerinin güvenliği hakkında bilgiler.
+c89cacba47 Kapsam
+2320727c47 Bu koşullar Yu Studio'nun sunduğu School Band Story için geçerlidir. App Store'dan alınan uygulamalara Apple'ın Standart Son Kullanıcı Lisans Sözleşmesi de uygulanır. Bu bilgiler onun yerine geçen özel bir EULA değildir.
+97dd7940bb Apple Standart EULA · harici site
+635f9b2131 Oyun ve ücretler
+b8fa313c77 Hesap, uygulama içi satın alma veya reklam yoktur. Uygulama çevrimdışı oynanabilir. Web sürümü, e-posta, harici siteler veya dosya paylaşımı için bağlantı ücretleri sana aittir.
+d18e5869bc Oyun ve materyaller üzerindeki haklar
+90ddcf1b76 Program, metinler, özgün görseller ve diğer içerik üzerindeki haklar işletmeciye veya ilgili hak sahiplerine aittir. Kullanılan materyaller “Emeği geçenler ve lisanslar” bölümünde belirtilmiştir ve kullanımları o lisanslara tabidir. Okullar, karakterler ve olaylar kurgudur. Gerçek kişi veya okulları göstermez; oyun gerçek bir müzik eğitimi veya jüri değerlendirmesi garanti etmez.
+b12fba18a0 Oyunu ve icraları paylaşmak
+6386eaa1f1 Kendi ekranlarını, videolarını ve dışa aktardığın icraları kanunlara ve materyal lisanslarına uyarak paylaşabilirsin. Başkalarının kişisel bilgilerine ve haklarına saygı göster; içeriğinin resmî yayın sanılmasına yol açma. Weresax örnekleri içeren icraları yayımlarken emeği geçenlerdeki yapımcı, kaynak ve CC BY 3.0 bilgisini ekle.
+fce5bc5a18 Lütfen kaçın
+0876cc0a4f Kanunları veya başkalarının haklarını ihlal etme, zararlı program dağıtma, sorularda başkasının kimliğine bürünme ve işletmeciyi ya da dağıtım hizmetlerini engelleme.
+53c3b0e903 Verilerini korumak
+96e5ddb788 İlerleme cihazında saklanır. Silme, cihaz arızası veya tarayıcı verilerinin temizlenmesiyle kaybolabilir. Günlükteki “Kaydı dışa/içe aktar” ile ara sıra ayrı bir kopya sakla. Her cihazda çalışmayı ve verilerin kurtarılmasını garanti edemeyiz.
+cdd82f2095 Güncellemeler ve sorumluluk
+3daf3d3d1b Özellikler, görünüm ve içerik hata düzeltmeleri ve diğer güncellemelerle değişebilir. Önemli değişiklikler uygulamada veya destek sayfalarında duyurulur. Bu koşullar işletmecinin kastı veya ağır ihmalinden doğan sorumluluğu ya da Japonya Tüketici Sözleşmeleri Kanunu dâhil kanunen hariç tutulamayan veya sınırlanamayan sorumluluğu ortadan kaldırmaz. Kullanıcıların yasal haklarını kısıtlamaz.
+4f9fa595ed Uygulanacak hukuk ve iletişim
+8bf6ba3652 Bu koşullar Japon hukukuna göre yorumlanır. Sorular için Yu Studio ile iletişime geç (
+b4300a4c51 ). Bilgilerin işlenmesi için gizlilik politikasına bak.
+c48a876870 Destek ve iletişim
+fc2faedd2d Sorun giderme ve iletişim bilgileri.
+bd815c0600 Lütfen bildiğin kadarıyla cihazını, işletim sistemi sürümünü, ne olduğunu ve hemen öncesinde ne yaptığını yaz. Gerçek adın ve kayıt dosyan gerekmez. Ekran görüntülerinde kişisel bilgi olmamasına dikkat et. Yanıt zaman alabilir. E-posta için ayarlı bir e-posta uygulaması ve bağlantı gerekir.
+b53378c221 Ses yok veya ses kısık
+74d97d0bec Cihazının ve kulaklığının ses düzeyini, Bluetooth dâhil ses çıkışını kontrol et. Uygulama sessiz modda da ses çalar. Prova'da “Tekrar dene” görünüyorsa dokun. Gerekirse çalmayı durdurup uygulamayı yeniden aç.
+a176ed39c2 Arama veya başka bir uygulama yüzünden çalma durdu
+0509b8ec88 Uygulamaya dön ve çalma durumunu kontrol et. Ses gelmezse durdurup yeniden çal. Çalma sırasında otomatik kilit engellenir ama elle kilitleme veya arama sesi durdurabilir.
+4d4f059df0 Cihaz değiştirme ve kayıtları koruma
+f4a61331a3 Günlükten bir kayıt dosyası dışa aktar ve yeni cihazda içe aktar. İçe aktarma mevcut kaydın yerine geçer, bu yüzden önce bir yedek al. İşletim sistemi yedeği verileri geri getirebilir ama güvenli bir aktarım için elle dışa aktarmayı öneririz. Web ve uygulama sürümleri otomatik eşitlenmez.
+d6fd6d4b08 Bir icrayı dışa aktarmak
+4a9d7ede3b Bir performans sonucundaki veya provanın kayıt listesindeki “Kaydet”i kullan. Uygulama normalde m4a, dönüştürme başarısız olursa WAV olarak dışa aktarır. Web sürümü WAV aktarır. Hedefi paylaşım ekranından seç. Mikrofonla kayıt yapmaz.
+8c03a21946 Verileri silmek
+dd74448dbe iOS Ayarlar'da “Uygulamayı Sil”i kullan ya da web sürümü için site verilerini temizle. Önce ihtiyacın olan kayıtları dışa aktar. Dışa aktarılan dosyaları ve işletim sistemi yedeklerini ayrıca yönet. Yeni bir bando başlatmak görünüm ayarlarını ve benzerlerini silmez.
+7b2b48b9f2 Ücretler ve bağlantı
+21e6aae141 Uygulama içi satın alma, reklam veya hesap yoktur. Uygulama tüm eserleri ve enstrüman kayıtlarını içerir. E-posta, harici siteler ve seçtiğin paylaşım hizmetleri bağlantı kullanabilir.
+30bf188c63 Emeği geçenler ve lisanslar
+85893d8d9c Müzik, enstrüman kayıtları, görseller ve yazı tiplerinin kaynakları.
+6376c97463 Müzik
+1ce32086f4 Özgün eserler: Dvořák, “Yeni Dünya” Senfonisi, ikinci bölüm; Beethoven, Neşeye Övgü; Offenbach, Cehennemdeki Orfeus; Elgar, Pomp and Circumstance; Verdi, Zafer Marşı; Händel, See, the Conqu'ring Hero Comes; Holst, Jüpiter; Brahms, Macar Dansı No. 5; Çaykovski, Çiçekler Valsi ve Kuğu Gölü'nden Sahne; Rossini, Wilhelm Tell Uvertürü; Bizet, Carmen Prelüdü; Wagner, Valkürlerin Uçuşu; Vivaldi, İlkbahar; Pachelbel, Kanon. Bu oyunun bandosu için kamu malı partisyonlardan düzenlenmiş, kısmen PDMX'e (CC0) başvurulmuştur. İcralar, üyelerin becerilerine göre cihazda oluşturulur.
+f52f3d9a80 Enstrüman kayıtları
+7bda8eb608 Versilian Studios'un VSCO 2 Community Edition ve VCSL'i ile Karoryfer Samples'ın Bear Sax'ı CC0 1.0 lisanslıdır. Iowa Üniversitesi Electronic Music Studios'un Musical Instrument Samples kayıtları, o sitedeki kısıtsız kullanım beyanına göre kullanılmıştır.
+d1e3e2f5c0 Iowa Üniversitesi
+d8a465d120 Seçilen notalar kesilmiş, monoya çevrilmiş, hizalanmış, ses düzeyi ayarlanmış ve döngüye alınmıştır. Bazı ses yükseklikleri ara değerlenmiştir. Öfonyum, işlenmiş trombon kayıtlarını kullanır.
+a79192f198 Weresax · alto saksafon
+84ae2f569d Örnekler, deponun atıf bilgisine uygun olarak şu lisansla kullanılır: 
+aca7621964 . Kesilmiş, monoya çevrilmiş, hizalanmış, ses düzeyi ayarlanmış ve döngüye alınmıştır. Bu, yapımcının bu oyunu desteklediği anlamına gelmez.
+ab0a66d0cd Atıf örneği: Weresax — Karoryfer Samples / via tonejs-instruments / CC BY 3.0 / örnekler değiştirildi.
+11985b2c04 Salon akustiği ve ses efektleri
+96d9ec89a8 Salonların yankısı, oda boyutları ve malzemelerinden pyroomacoustics (MIT License) ile hesaplandı. Kütüphanenin kendisi uygulamada yer almaz. Alkış ve bazı ses efektleri bu oyun için sentezlendi.
+e438a84e64 Görseller ve simgeler
+226715d9b1 100 üye adayı, Asano Hoca ve müzik odası, bu oyun için görsel üretme araçlarıyla yapılmış hayali görsellerdir. Uygulama simgesi, enstrümanlar ve arayüz simgeleri özgün çalışmalardır. Başka eserlerin görselleri kaynak olarak kullanılmamıştır.
+f4d3dab8e0 Yazı tipleri
+73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One ve Share Tech Mono, SIL Open Font License 1.1 ile dâhil edilmiş ve kullanılan karakterlere indirgenmiştir. Telif bildirimleri ve lisans metinlerinin tamamı aşağıdadır.
+2bc4b0e4ef Bando günlüğü
+e4878ffe77 Asano Hoca ile ilk adımlar
+4576c04e5c Bölümler ve üyeler
+b4f01a3fc5 Soldan sağa seviyeler: entonasyon, ritim, ton ve ifade. Ayrıntılar ve yalnızca o üyenin sesini dinlemek için bir üyeye dokun.
+74162a326e Üye bul
+bf608d462a İsimle ara
+55b2580e7f Üye adlarında ara
+9276e5407c Aramayı temizle
+d2244692dc Sınıf
+f7296b27ad Hepsini göster
+1c9ea985f8 Enstrümana göre süz
+f0547eac2f Bölümlere genel bakış
+ebacdb1ded Bandonun tarihi
+a61e12b61b Ayarlar · ses ve efektler
+310719b839 Ses efektleri
+7084a5c4b4 Animasyon
+10b0c69852 “Kısa”, ara sahneleri ve ay geçişlerini kısaltır; perdeyi ve sahneye girişi atlar. “Yok”, ara sahnelerin yerine küçük bildirimler gösterir ve sahne efektlerini atlar. Bu ayar yalnızca bu cihazda geçerlidir.
+e26fc52bc6 Kaydı dışa/içe aktar
+74c53eb880 Uygulamayı silmeden veya başka bir cihaza geçmeden önce mevcut kaydı dışa aktar ya da kodunu kopyala. Daha sonra içe aktarıp devam edebilirsin.
+33d70a1503 Dosyaya kaydet
+1bb5a28b31 Kodu kopyala
+39db4ba56b İçe aktar: kayıtlı bir dosya seç ya da kodunu yapıştır. Mevcut kaydın yerine geçer.
+21e01382ff SUIBU1:… ile başlayan bir kod yapıştır
+8fb2690dac Kapat
+09eab5614e Önceki
+1c82bfe6be Sahnedeki üyeler. Çalan müzisyenler parlar.
+de7e93c092 Yüzün altındaki simge enstrümandır. Renk seviyeyi gösterir. Çalan müzisyen parlar; kırmızı hata demektir. Kesik çizgiler boş yerlerdir. Ayrıntılar için bir üyeye dokun.
+d274c6899d İşaretle birlikte buraya dokun · yukarısı daha güçlü, aşağısı daha hafif
+36724bec3c Dokun
+73ef189b71 Daha güçlü
+014ea6bcf7 Daha hafif
+dfc19d5002 Her nota simgesi bir vuruştur; sayı dakikadaki vuruş sayısıdır. Altın renk ölçünün ilk vuruşunu gösterir. Hangi renk olursa olsun ışıkla birlikte dokun. “Belirtilen” önerilen tempodur. Bir bölümden çalışırken o bölümün ilk vuruşundan sayılır.
+838a2c7180 Şimdiki tempo
+697b6e31bc Belirtilen
+ec5f55c64b Provadan önce
+267f6ec3ed Kulakla akort
+7364bad8dd Biraz pesleştir
+aa6ebe6f92 Ses yüksekliği · solda pes, sağda tiz
+e7ac3e5c9e Biraz tizleştir

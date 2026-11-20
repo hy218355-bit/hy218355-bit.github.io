@@ -1,0 +1,120 @@
+58823c841d Over deze app
+d51f576e19 School Band Story · Versie 1.0 · © Yu Studio
+6bc76e56df Privacybeleid
+586ee3f2d8 Bijgewerkt op 1 november 2026 · Beheerder: Yu Studio
+5a5fb2f90d Je voortgang blijft op je apparaat. Geen advertenties, tracking of accounts.
+7b56dec815 Reikwijdte en beheerder
+a0c57d712e Yu Studio legt uit hoe informatie wordt behandeld in de iPhone-, iPad- en webversie van School Band Story.
+a101942809 Informatie in het spel
+acd343cba6 Namen van leden (ook gewijzigde namen), oefeningen, uitslagen, opnamen van uitvoeringen, instellingen en de voortgang van de introductie worden op je apparaat bewaard zodat je verder kunt spelen. Ze worden niet automatisch naar een server van de ontwikkelaar gestuurd. Het spel vraagt niet om je echte naam, adres, locatie of advertentie-ID's en bevat geen SDK's voor advertenties, analyse of tracking.
+8dc8cd862b Uitvoeringen en apparaatfuncties
+7f5766a5c3 Een opname is een vastlegging van een uitvoering die het spel zelf maakt. Er worden geen stemmen of omgevingsgeluid via de microfoon opgenomen. De app vraagt geen toegang tot camera, microfoon, contacten of locatie.
+67e8ea9f56 Opslag, back-ups en verwijderen
+0114dc55e0 De app bewaart de voortgang in de webopslag en in een kopie binnen de app. Afhankelijk van je apparaatinstellingen kan dit in een back-up van het besturingssysteem terechtkomen. Er is geen eigen cloudsynchronisatie. De webversie slaat op in je browser.
+5a4439b132 Gebruik 'Verwijder app' in de iOS-instellingen om de appgegevens te wissen. 'Ontlaad app' bewaart de gegevens. Wis voor de webversie de sitegegevens in je browser. Back-ups van het besturingssysteem, geëxporteerde bestanden en elders verstuurde kopieën moet je apart verwijderen. Als je een back-up terugzet, kunnen de gegevens terugkomen.
+36e654b22e Als je exporteert of deelt
+e4ff88e5b2 Als je een opslag exporteert of een uitvoering bewaart, wordt er een bestand op je apparaat gemaakt; jij kiest waar je het bewaart of deelt. Opslagen bevatten namen van leden en speelgegevens. Audiobestanden kunnen de schoolnaam en het schooljaar bevatten. Voor de gekozen dienst gelden diens eigen voorwaarden. Er wordt alleen naar het klembord gekopieerd als jij daarom vraagt.
+f1a2e2f9dc Als er verbinding wordt gemaakt
+76c7e0065d Het spel en deze informatie zitten in de app en werken offline. Open je een externe website of e-maillink, dan kan je browser of mailapp verbinding maken met internet.
+0fd5e8e831 Het webspel en de openbare supportpagina's hebben een verbinding nodig. GitHub Pages, de host, verwerkt verbindingsgegevens zoals IP-adressen. Zie 
+6f54262d7a de privacyverklaring van GitHub
+d5fffc5e27  voor details. We plaatsen geen eigen analyse- of advertentiecookies.
+2c9d21fac0 Gegevens bij support
+28c43d47b2 E-mailadressen, berichten en bijlagen die je stuurt, gebruiken we om vragen te beantwoorden en problemen te onderzoeken. Voor het versturen, ontvangen en bewaren van e-mail wordt Gmail gebruikt. Gegevens worden bewaard zolang dat voor support nodig is en daarna verwijderd. Behalve waar de wet dat vereist, worden ze zonder toestemming niet voor advertenties gebruikt of aan derden gegeven. Neem hieronder contact op voor verwijdering of andere verzoeken. Je hoeft je echte naam of opslagbestand niet mee te sturen.
+3a7786048e Kinderen en wijzigingen
+92a3f2403d Het spel vraagt geen leeftijd en verzamelt geen gegevens van kinderen. Overleg met een ouder of voogd voordat je persoonlijke gegevens in een vraag zet. Als de omgang met gegevens verandert, werken we deze pagina en de informatie in de app bij.
+44ff6d3faa Contact
+cbd27a62fa Beheerder: Yu Studio
+7d10618f09 E-mail: 
+5978cbf78a Gebruiksvoorwaarden
+bcab1d3d8c Informatie over het gebruik van het spel en het veilig houden van je gegevens.
+c89cacba47 Reikwijdte
+2320727c47 Deze voorwaarden gelden voor School Band Story van Yu Studio. Voor apps uit de App Store geldt ook de standaard licentieovereenkomst voor eindgebruikers van Apple. Deze informatie vervangt die niet door een eigen EULA.
+97dd7940bb Standaard-EULA van Apple · externe website
+635f9b2131 Spelen en kosten
+b8fa313c77 Er zijn geen accounts, in-app-aankopen of advertenties. De app werkt offline. Verbindingskosten voor de webversie, e-mail, externe websites of het delen van bestanden zijn voor jouw rekening.
+d18e5869bc Rechten op het spel en de materialen
+90ddcf1b76 De rechten op het programma, de teksten, eigen afbeeldingen en andere inhoud liggen bij de beheerder of de betreffende rechthebbenden. Gebruikte materialen staan onder 'Credits en licenties' en het gebruik ervan valt onder die licenties. Scholen, personages en gebeurtenissen zijn verzonnen. Ze verwijzen niet naar echte personen of scholen, en het spel garandeert geen echte muziekles of jurering.
+b12fba18a0 Spel en uitvoeringen delen
+6386eaa1f1 Je mag je eigen schermen, video's en geëxporteerde uitvoeringen delen volgens de wet en de licenties van de materialen. Respecteer de persoonlijke gegevens en rechten van anderen en wek niet de indruk dat het om officiële inhoud gaat. Publiceer je uitvoeringen met Weresax-samples, vermeld dan maker, bron en CC BY 3.0 zoals in de credits.
+fce5bc5a18 Liever niet
+0876cc0a4f Overtreed geen wetten of rechten van anderen, verspreid geen schadelijke programma's, doe je bij vragen niet voor als iemand anders en hinder de beheerder of de distributiediensten niet.
+53c3b0e903 Je gegevens beschermen
+96e5ddb788 De voortgang wordt op je apparaat bewaard. Die kan verloren gaan door verwijderen, een defect apparaat of het wissen van browsergegevens. Bewaar af en toe een aparte kopie via 'Opslag exporteren en importeren' in het dagboek. Werking op elk apparaat en herstel van gegevens kunnen we niet garanderen.
+cdd82f2095 Updates en aansprakelijkheid
+3daf3d3d1b Functies, weergave en inhoud kunnen veranderen door reparaties en andere updates. Belangrijke wijzigingen melden we in de app of op de supportpagina's. Deze voorwaarden sluiten geen aansprakelijkheid uit voor opzet of grove nalatigheid van de beheerder, of aansprakelijkheid die wettelijk niet kan worden uitgesloten of beperkt, ook niet onder de Japanse wet op consumentencontracten. Ze beperken de wettelijke rechten van gebruikers niet.
+4f9fa595ed Toepasselijk recht en contact
+8bf6ba3652 Deze voorwaarden worden uitgelegd volgens Japans recht. Neem bij vragen contact op met Yu Studio (
+b4300a4c51 ). Zie het privacybeleid voor de omgang met gegevens.
+c48a876870 Support en contact
+fc2faedd2d Problemen oplossen en contactgegevens.
+bd815c0600 Vertel ons zo goed mogelijk welk apparaat en welke OS-versie je gebruikt, wat er gebeurde en wat je vlak daarvoor deed. Je echte naam en opslagbestand zijn niet nodig. Zet geen persoonlijke gegevens in schermafbeeldingen. Een antwoord kan even duren. Voor e-mail heb je een ingestelde mailapp en een verbinding nodig.
+b53378c221 Geen of zacht geluid
+74d97d0bec Controleer het volume van je apparaat en koptelefoon en de audio-uitvoer, ook Bluetooth. De app speelt geluid af, ook in de stille modus. Verschijnt 'Opnieuw' bij Repetitie, probeer dat dan. Stop zo nodig het afspelen en open de app opnieuw.
+a176ed39c2 Afspelen gestopt door een gesprek of een andere app
+0509b8ec88 Ga terug naar de app en controleer het afspelen. Komt het geluid niet terug, stop dan en speel opnieuw af. Tijdens het afspelen wordt automatisch vergrendelen tegengehouden, maar handmatig vergrendelen of een telefoongesprek kan het geluid stoppen.
+4d4f059df0 Ander apparaat en opslagen bewaren
+f4a61331a3 Exporteer een opslagbestand via het dagboek en importeer het op het nieuwe apparaat. Importeren vervangt de huidige opslag, dus maak eerst een kopie. Een back-up van het besturingssysteem kan gegevens herstellen, maar voor een betrouwbare overdracht raden we handmatig exporteren aan. De web- en appversie synchroniseren niet automatisch.
+d6fd6d4b08 Een uitvoering exporteren
+4a9d7ede3b Gebruik 'Opslaan' bij de uitslag van een optreden of in het opnameoverzicht van de repetitie. De app exporteert normaal m4a, of WAV als omzetten mislukt. De webversie exporteert WAV. Kies een bestemming in het deelvenster. Er wordt niet via de microfoon opgenomen.
+8c03a21946 Gegevens verwijderen
+dd74448dbe Gebruik 'Verwijder app' in de iOS-instellingen, of wis de sitegegevens voor de webversie. Exporteer eerst de opslagen die je nodig hebt. Beheer geëxporteerde bestanden en back-ups van het besturingssysteem apart. Een nieuwe band beginnen wist weergave-instellingen en dergelijke niet.
+7b2b48b9f2 Kosten en verbindingen
+21e6aae141 Er zijn geen in-app-aankopen, advertenties of accounts. De app bevat alle stukken en instrumentopnamen. E-mail, externe websites en gekozen deeldiensten kunnen een verbinding gebruiken.
+30bf188c63 Credits en licenties
+85893d8d9c Bronnen van de muziek, instrumentopnamen, illustraties en lettertypen.
+6376c97463 Muziek
+1ce32086f4 Oorspronkelijke werken: Dvořák, Symfonie 'Uit de Nieuwe Wereld', tweede deel; Beethoven, Ode an die Freude; Offenbach, Orpheus in de onderwereld; Elgar, Pomp and Circumstance; Verdi, Triomfmars; Händel, See, the Conqu'ring Hero Comes; Holst, Jupiter; Brahms, Hongaarse dans nr. 5; Tsjaikovski, Bloemenwals en Scène uit Het zwanenmeer; Rossini, Ouverture Wilhelm Tell; Bizet, Prélude uit Carmen; Wagner, Walkürenritt; Vivaldi, De lente; Pachelbel, Canon. Ze zijn voor de band van dit spel gearrangeerd op basis van partituren uit het publieke domein, deels met PDMX (CC0) als naslag. Uitvoeringen worden op het apparaat gemaakt volgens de vaardigheden van de leden.
+f52f3d9a80 Instrumentopnamen
+7bda8eb608 VSCO 2 Community Edition en VCSL van Versilian Studios en Bear Sax van Karoryfer Samples vallen onder CC0 1.0. De Musical Instrument Samples van de Electronic Music Studios van de University of Iowa worden gebruikt volgens de verklaring op die website dat ze zonder beperking mogen worden gebruikt.
+d1e3e2f5c0 University of Iowa
+d8a465d120 Gekozen noten zijn bijgesneden, naar mono omgezet, uitgelijnd, in volume aangepast en geloopt. Sommige toonhoogten zijn geïnterpoleerd. Het eufonium gebruikt bewerkte trombone-opnamen.
+a79192f198 Weresax · altsaxofoon
+84ae2f569d De samples worden gebruikt, volgens de naamsvermelding van de repository, onder 
+aca7621964 . Ze zijn bijgesneden, naar mono omgezet, uitgelijnd, in volume aangepast en geloopt. Dit betekent niet dat de maker dit spel aanbeveelt.
+ab0a66d0cd Voorbeeld van naamsvermelding: Weresax — Karoryfer Samples / via tonejs-instruments / CC BY 3.0 / samples bewerkt.
+11985b2c04 Zaalakoestiek en geluidseffecten
+96d9ec89a8 De galm van de zalen is met pyroomacoustics (MIT License) berekend uit afmetingen en materialen van de ruimten. De bibliotheek zelf zit niet in de app. Applaus en enkele geluidseffecten zijn voor dit spel gesynthetiseerd.
+e438a84e64 Illustraties en pictogrammen
+226715d9b1 De 100 kandidaat-leden, mevrouw Asano en het muzieklokaal zijn verzonnen afbeeldingen die voor dit spel met beeldgeneratoren zijn gemaakt. Het app-icoon, de instrumenten en de pictogrammen in de interface zijn eigen werk. Afbeeldingen uit andere werken zijn niet als bronmateriaal gebruikt.
+f4d3dab8e0 Lettertypen
+73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One en Share Tech Mono zijn meegeleverd onder de SIL Open Font License 1.1 en beperkt tot de gebruikte tekens. De copyrightvermeldingen en volledige licenties staan hieronder.
+2bc4b0e4ef Banddagboek
+e4878ffe77 Beginnen met mevrouw Asano
+4576c04e5c Secties en leden
+b4f01a3fc5 Niveaus van links naar rechts: intonatie, ritme, klank en expressie. Tik op een lid voor details en om alleen diens klank te horen.
+74162a326e Een lid zoeken
+bf608d462a Zoek op naam
+55b2580e7f Zoek in namen van leden
+9276e5407c Zoekopdracht wissen
+d2244692dc Jaar
+f7296b27ad Alles tonen
+1c9ea985f8 Filter op instrument
+f0547eac2f Overzicht van secties
+ebacdb1ded Geschiedenis van de band
+a61e12b61b Instellingen · geluid en effecten
+310719b839 Geluidseffecten
+7084a5c4b4 Animaties
+10b0c69852 'Kort' maakt tussenscènes en maandovergangen korter en slaat doek en opkomst over. 'Geen' vervangt tussenscènes door kleine meldingen en slaat scène-effecten over. Deze instelling geldt alleen voor dit apparaat.
+e26fc52bc6 Opslag exporteren en importeren
+74c53eb880 Exporteer de huidige opslag of kopieer de code voordat je de app verwijdert of naar een ander apparaat gaat. Later kun je hem importeren om verder te spelen.
+33d70a1503 Opslaan als bestand
+1bb5a28b31 Code kopiëren
+39db4ba56b Importeren: kies een opgeslagen bestand of plak de code. Dit vervangt de huidige opslag.
+21e01382ff Plak een code die begint met SUIBU1:…
+8fb2690dac Sluiten
+09eab5614e Vorige
+1c82bfe6be Leden op het podium. Spelers lichten op als ze klinken.
+de7e93c092 Het symbool onder elk gezicht is het instrument. De kleur toont het niveau. Spelers lichten op als ze klinken; rood betekent een fout. Stippellijnen zijn lege plaatsen. Tik op een lid voor details.
+d274c6899d Tik hier op het signaal · hoger is luider, lager zachter
+36724bec3c Tik
+73ef189b71 Luider
+014ea6bcf7 Zachter
+dfc19d5002 Eén notensymbool is één tel; het getal is het aantal tellen per minuut. Goud markeert de eerste tel van de maat. Tik mee met het licht, in welke kleur ook. 'Aangegeven' is het voorgestelde tempo. Bij oefenen vanaf een passage tel je vanaf de begintel van die passage.
+838a2c7180 Huidig tempo
+697b6e31bc Aangegeven
+ec5f55c64b Voor de repetitie
+267f6ec3ed Stemmen op het gehoor
+7364bad8dd Iets lager
+aa6ebe6f92 Toonhoogte · links lager, rechts hoger
+e7ac3e5c9e Iets hoger

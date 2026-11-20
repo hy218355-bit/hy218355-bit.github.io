@@ -1,0 +1,120 @@
+58823c841d Về ứng dụng này
+d51f576e19 School Band Story · Phiên bản 1.0 · © Yu Studio
+6bc76e56df Chính sách quyền riêng tư
+586ee3f2d8 Cập nhật ngày 1 tháng 11 năm 2026 · Đơn vị vận hành: Yu Studio
+5a5fb2f90d Tiến trình chơi được lưu trên thiết bị của bạn. Không quảng cáo, không theo dõi, không tài khoản.
+7b56dec815 Phạm vi và đơn vị vận hành
+a0c57d712e Yu Studio giải thích cách xử lý thông tin trong các phiên bản iPhone, iPad và web của School Band Story.
+a101942809 Thông tin trong trò chơi
+acd343cba6 Tên thành viên (kể cả tên đã đổi), luyện tập, kết quả, bản ghi biểu diễn, cài đặt và tiến độ hướng dẫn ban đầu được lưu trên thiết bị để bạn chơi tiếp. Chúng không được tự động gửi đến máy chủ của nhà phát triển. Trò chơi không lấy họ tên thật, địa chỉ, vị trí hay mã định danh quảng cáo, và không dùng SDK quảng cáo, phân tích hay theo dõi.
+8dc8cd862b Biểu diễn và chức năng thiết bị
+7f5766a5c3 “Bản thu” là bản ghi màn biểu diễn do trò chơi tạo ra. Đây không phải chức năng ghi âm giọng nói hay âm thanh xung quanh bằng micro. Ứng dụng không yêu cầu quyền truy cập camera, micro, danh bạ hay vị trí.
+67e8ea9f56 Lưu, sao lưu và xóa
+0114dc55e0 Ứng dụng lưu tiến trình trong bộ nhớ web và một bản sao trong ứng dụng. Tùy cài đặt thiết bị, dữ liệu có thể nằm trong bản sao lưu của hệ điều hành. Không có đồng bộ đám mây riêng. Bản web lưu trong trình duyệt bạn dùng.
+5a4439b132 Để xóa dữ liệu ứng dụng, chọn “Xóa ứng dụng” trong Cài đặt iOS. “Gỡ bỏ ứng dụng” vẫn giữ dữ liệu. Với bản web, hãy xóa dữ liệu trang trong trình duyệt. Bản sao lưu của hệ điều hành, tệp đã xuất và bản sao đã gửi đi cần xóa riêng. Khi khôi phục bản sao lưu, dữ liệu có thể quay lại.
+36e654b22e Khi bạn tự xuất hoặc chia sẻ
+e4ff88e5b2 Khi xuất dữ liệu lưu hoặc lưu màn biểu diễn, tệp được tạo trên thiết bị và bạn tự chọn nơi lưu hay chia sẻ. Dữ liệu lưu chứa tên thành viên và ghi chép khi chơi. Tệp âm thanh có thể chứa tên trường và năm học. Dịch vụ bạn chọn có điều khoản riêng. Chỉ sao chép vào bộ nhớ tạm khi bạn yêu cầu.
+f1a2e2f9dc Khi có kết nối mạng
+76c7e0065d Trò chơi và phần thông tin này được tích hợp trong ứng dụng, dùng được không cần mạng. Nếu bạn mở trang web bên ngoài hoặc liên kết email, trình duyệt hay ứng dụng email có thể kết nối internet.
+0fd5e8e831 Bản web và các trang hỗ trợ công khai cần kết nối mạng. GitHub Pages, nơi lưu trữ, xử lý thông tin kết nối như địa chỉ IP. Xem 
+6f54262d7a tuyên bố quyền riêng tư của GitHub
+d5fffc5e27  để biết chi tiết. Chúng tôi không đặt công cụ phân tích hay cookie quảng cáo riêng.
+2c9d21fac0 Thông tin liên hệ hỗ trợ
+28c43d47b2 Địa chỉ email, nội dung và tệp đính kèm bạn gửi được dùng để trả lời và kiểm tra lỗi. Gmail được dùng để gửi, nhận và lưu email. Thông tin được giữ trong thời gian cần cho việc hỗ trợ và xóa khi không còn cần. Trừ khi pháp luật yêu cầu, thông tin không được dùng cho quảng cáo hay cung cấp cho bên thứ ba khi chưa có sự đồng ý. Liên hệ địa chỉ bên dưới để yêu cầu xóa hoặc yêu cầu khác. Không bắt buộc gửi tên thật hay dữ liệu lưu.
+3a7786048e Trẻ em và thay đổi
+92a3f2403d Trò chơi không lấy tuổi và không thu thập thông tin từ trẻ em. Trước khi đưa thông tin cá nhân vào câu hỏi, hãy trao đổi với phụ huynh hoặc người giám hộ. Nếu cách xử lý thông tin thay đổi, chúng tôi sẽ cập nhật trang này và phần thông tin trong ứng dụng.
+44ff6d3faa Liên hệ
+cbd27a62fa Đơn vị vận hành: Yu Studio
+7d10618f09 Email: 
+5978cbf78a Điều khoản sử dụng
+bcab1d3d8c Thông tin về cách dùng trò chơi và giữ an toàn dữ liệu của bạn.
+c89cacba47 Phạm vi
+2320727c47 Điều khoản này áp dụng cho School Band Story do Yu Studio cung cấp. Ứng dụng tải từ App Store còn tuân theo Thỏa thuận cấp phép người dùng cuối tiêu chuẩn của Apple. Phần thông tin này không thay thế thỏa thuận đó bằng EULA riêng.
+97dd7940bb EULA tiêu chuẩn của Apple · trang bên ngoài
+635f9b2131 Cách chơi và chi phí
+b8fa313c77 Không có tài khoản, mua trong ứng dụng hay quảng cáo. Ứng dụng chơi được không cần mạng. Chi phí kết nối khi dùng bản web, email, trang bên ngoài hoặc chia sẻ tệp do bạn chịu.
+d18e5869bc Quyền đối với trò chơi và tư liệu
+90ddcf1b76 Quyền đối với chương trình, văn bản, hình ảnh tự tạo và nội dung khác thuộc về đơn vị vận hành hoặc chủ sở hữu quyền tương ứng. Tư liệu sử dụng được ghi trong “Ghi công và giấy phép”, và việc dùng tư liệu tuân theo giấy phép đó. Trường học, nhân vật và sự kiện đều là hư cấu. Chúng không chỉ người hay trường có thật, và trò chơi không bảo đảm việc dạy nhạc hay chấm thi thực tế.
+b12fba18a0 Giới thiệu trò chơi và chia sẻ màn biểu diễn
+6386eaa1f1 Bạn có thể giới thiệu, chia sẻ ảnh màn hình, video và màn biểu diễn đã xuất, miễn tuân thủ pháp luật và giấy phép tư liệu. Tôn trọng thông tin cá nhân và quyền của người khác, và đừng để bị hiểu nhầm là nội dung chính thức. Khi công bố màn biểu diễn có âm mẫu Weresax, hãy ghi tác giả, nguồn và CC BY 3.0 như trong phần ghi công.
+fce5bc5a18 Điều nên tránh
+0876cc0a4f Không vi phạm pháp luật hay quyền của người khác, không phát tán chương trình độc hại, không mạo danh người khác khi liên hệ, và không cản trở đơn vị vận hành hay dịch vụ phân phối.
+53c3b0e903 Bảo vệ dữ liệu
+96e5ddb788 Tiến trình được lưu trên thiết bị. Dữ liệu có thể mất khi xóa, khi thiết bị hỏng hoặc khi xóa dữ liệu trình duyệt. Thỉnh thoảng hãy lưu một bản sao riêng bằng “Xuất và nhập dữ liệu lưu” trong nhật ký. Chúng tôi không thể bảo đảm hoạt động trên mọi thiết bị hay khôi phục được dữ liệu.
+cdd82f2095 Cập nhật và trách nhiệm
+3daf3d3d1b Chức năng, giao diện và nội dung có thể thay đổi khi sửa lỗi hoặc cập nhật. Thay đổi quan trọng sẽ được thông báo trong ứng dụng hoặc trang hỗ trợ. Điều khoản này không miễn trách nhiệm do cố ý hay sơ suất nghiêm trọng của đơn vị vận hành, cũng như trách nhiệm mà theo luật, kể cả Luật Hợp đồng tiêu dùng của Nhật Bản, không thể miễn hay giới hạn. Điều khoản không hạn chế quyền của người dùng theo luật định.
+4f9fa595ed Luật áp dụng và liên hệ
+8bf6ba3652 Điều khoản này được giải thích theo pháp luật Nhật Bản. Nếu có thắc mắc, hãy liên hệ Yu Studio (
+b4300a4c51 ). Về việc xử lý thông tin, xem chính sách quyền riêng tư.
+c48a876870 Hỗ trợ và liên hệ
+fc2faedd2d Cách kiểm tra khi gặp sự cố và nơi liên hệ.
+bd815c0600 Hãy cho biết, trong phạm vi bạn nắm được, thiết bị, phiên bản hệ điều hành, chuyện gì đã xảy ra và thao tác ngay trước đó. Không bắt buộc gửi tên thật hay dữ liệu lưu. Đừng để thông tin cá nhân lọt vào ảnh chụp màn hình. Có thể cần thời gian để trả lời. Email cần ứng dụng email đã thiết lập và kết nối mạng.
+b53378c221 Không có tiếng hoặc tiếng nhỏ
+74d97d0bec Kiểm tra âm lượng thiết bị, tai nghe và thiết bị phát, kể cả Bluetooth. Ứng dụng vẫn phát tiếng khi ở chế độ im lặng. Nếu “Thử lại” hiện ở Hợp tấu, hãy thử. Nếu cần, dừng phát rồi mở lại ứng dụng.
+a176ed39c2 Bị dừng khi có cuộc gọi hoặc mở ứng dụng khác
+0509b8ec88 Quay lại ứng dụng và kiểm tra trạng thái phát. Nếu tiếng không trở lại, dừng rồi phát lại. Khi đang phát, khóa tự động được tạm ngăn, nhưng khóa thủ công hay cuộc gọi có thể làm dừng tiếng.
+4d4f059df0 Đổi máy và giữ dữ liệu lưu
+f4a61331a3 Xuất tệp dữ liệu lưu từ nhật ký và nhập trên thiết bị mới. Việc nhập sẽ ghi đè dữ liệu lưu hiện tại, nên hãy giữ một bản sao trước. Bản sao lưu hệ điều hành có thể khôi phục dữ liệu, nhưng để chuyển chắc chắn, nên xuất thủ công. Bản web và bản ứng dụng không tự đồng bộ.
+d6fd6d4b08 Muốn xuất màn biểu diễn
+4a9d7ede3b Dùng “Lưu” ở kết quả buổi diễn hoặc danh sách bản thu hợp tấu. Ứng dụng thường xuất m4a, nếu không chuyển đổi được thì xuất WAV. Bản web xuất WAV. Chọn nơi lưu hoặc gửi trong bảng chia sẻ. Đây không phải chức năng ghi âm bằng micro.
+8c03a21946 Muốn xóa dữ liệu
+dd74448dbe Dùng “Xóa ứng dụng” trong Cài đặt iOS, hoặc xóa dữ liệu trang cho bản web. Trước khi xóa, hãy xuất dữ liệu lưu cần thiết. Quản lý riêng tệp đã xuất và bản sao lưu hệ điều hành. Bắt đầu lại bằng “ban nhạc mới” vẫn giữ cài đặt hiển thị và những thứ tương tự.
+7b2b48b9f2 Chi phí và kết nối
+21e6aae141 Không có mua trong ứng dụng, quảng cáo hay tài khoản. Ứng dụng có sẵn mọi bài nhạc và âm mẫu nhạc cụ. Email, trang bên ngoài và dịch vụ chia sẻ bạn chọn có thể dùng kết nối.
+30bf188c63 Ghi công và giấy phép
+85893d8d9c Nguồn của âm nhạc, âm mẫu nhạc cụ, hình vẽ và phông chữ.
+6376c97463 Âm nhạc
+1ce32086f4 Tác phẩm gốc: Dvořák, Giao hưởng “Từ Thế giới mới”, chương 2; Beethoven, Khúc hoan ca; Offenbach, Orpheus ở địa ngục; Elgar, Pomp and Circumstance; Verdi, Khúc khải hoàn; Händel, See, the Conqu'ring Hero Comes; Holst, Sao Mộc; Brahms, Vũ khúc Hungary số 5; Tchaikovsky, Điệu valse của những bông hoa và Cảnh trong Hồ thiên nga; Rossini, Khúc dạo đầu William Tell; Bizet, Khúc dạo đầu Carmen; Wagner, Cuộc phi ngựa của các nữ thần Valkyrie; Vivaldi, Mùa xuân; Pachelbel, Canon. Các tác phẩm được phối cho ban nhạc của trò chơi từ tổng phổ thuộc phạm vi công cộng, một phần có tham khảo PDMX (CC0). Màn biểu diễn được tạo trên thiết bị theo năng lực của thành viên.
+f52f3d9a80 Âm mẫu nhạc cụ
+7bda8eb608 VSCO 2 Community Edition và VCSL của Versilian Studios cùng Bear Sax của Karoryfer Samples theo giấy phép CC0 1.0. Musical Instrument Samples của Electronic Music Studios, Đại học Iowa, được dùng theo tuyên bố cho phép sử dụng không hạn chế trên trang đó.
+d1e3e2f5c0 Đại học Iowa
+d8a465d120 Các nốt được chọn đã được cắt, chuyển sang mono, căn đầu, chỉnh âm lượng và lặp. Một số cao độ được nội suy. Euphonium dùng âm mẫu trombone đã xử lý.
+a79192f198 Weresax · saxophone alto
+84ae2f569d Âm mẫu được dùng theo cách ghi công của kho mã, với giấy phép 
+aca7621964 . Đã được cắt, chuyển sang mono, căn đầu, chỉnh âm lượng và lặp. Điều này không có nghĩa tác giả ủng hộ trò chơi này.
+ab0a66d0cd Ví dụ ghi công: Weresax — Karoryfer Samples / via tonejs-instruments / CC BY 3.0 / âm mẫu đã chỉnh sửa.
+11985b2c04 Âm hưởng hội trường và hiệu ứng âm thanh
+96d9ec89a8 Tiếng vang của hội trường được tính bằng pyroomacoustics (MIT License) từ kích thước và vật liệu phòng. Bản thân thư viện không có trong ứng dụng. Tiếng vỗ tay và một số hiệu ứng âm thanh được tổng hợp riêng cho trò chơi.
+e438a84e64 Hình vẽ và biểu tượng
+226715d9b1 100 ứng viên thành viên, cô Asano và phòng nhạc là hình ảnh hư cấu tạo cho trò chơi bằng công cụ tạo ảnh. Biểu tượng ứng dụng, nhạc cụ và biểu tượng giao diện là tác phẩm tự làm. Không dùng hình ảnh từ tác phẩm khác làm tư liệu.
+f4d3dab8e0 Phông chữ
+73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One và Share Tech Mono được kèm theo SIL Open Font License 1.1 và rút gọn chỉ còn ký tự được dùng. Thông báo bản quyền và toàn văn giấy phép ở bên dưới.
+2bc4b0e4ef Nhật ký ban nhạc
+e4878ffe77 Hướng dẫn đầu tiên của cô Asano
+4576c04e5c Bè và thành viên
+b4f01a3fc5 Từ trái sang: cao độ, nhịp, âm sắc, biểu cảm. Chạm vào thành viên để xem chi tiết và nghe riêng tiếng của người đó.
+74162a326e Tìm thành viên
+bf608d462a Tìm theo tên
+55b2580e7f Tìm theo tên thành viên
+9276e5407c Xóa tên
+d2244692dc Khối lớp
+f7296b27ad Hiện tất cả
+1c9ea985f8 Lọc theo nhạc cụ
+f0547eac2f Tình hình các bè
+ebacdb1ded Lịch sử ban nhạc
+a61e12b61b Cài đặt · âm thanh và hiệu ứng
+310719b839 Hiệu ứng âm thanh
+7084a5c4b4 Hiệu ứng
+10b0c69852 “Ngắn” rút gọn cảnh chen và cảnh chuyển tháng, bỏ qua màn sân khấu và lúc ra sân khấu. “Không” thay cảnh chen bằng thông báo nhỏ và bỏ mọi hiệu ứng cảnh. Cài đặt này chỉ áp dụng cho thiết bị này.
+e26fc52bc6 Xuất và nhập dữ liệu lưu
+74c53eb880 Trước khi xóa ứng dụng hoặc chuyển sang thiết bị khác, hãy xuất dữ liệu lưu hiện tại ra tệp (hoặc sao chép mã). Sau này có thể nhập để chơi tiếp.
+33d70a1503 Lưu ra tệp
+1bb5a28b31 Sao chép mã
+39db4ba56b Nhập: chọn tệp đã lưu hoặc dán mã. Dữ liệu lưu hiện tại sẽ bị ghi đè.
+21e01382ff Dán mã bắt đầu bằng SUIBU1:…
+8fb2690dac Đóng
+09eab5614e Trước
+1c82bfe6be Thành viên trên sân khấu. Thành viên đang phát ra tiếng sẽ sáng lên.
+de7e93c092 Hình dưới gương mặt là nhạc cụ. Màu là bậc năng lực. Thành viên đang phát ra tiếng sẽ sáng lên (sáng đỏ là chơi sai). Viền chấm là chỗ trống. Chạm vào thành viên để xem chi tiết.
+d274c6899d Chạm vào đây theo tín hiệu (càng cao càng to, càng thấp càng nhỏ)
+36724bec3c Chạm
+73ef189b71 To hơn
+014ea6bcf7 Nhỏ hơn
+dfc19d5002 Mỗi biểu tượng nốt là một phách; con số là số phách mỗi phút. Màu vàng là phách đầu ô nhịp. Màu nào cũng chạm theo ánh sáng. “Chỉ định” là tốc độ gợi ý. Khi tập từ giữa bài, đếm từ phách đầu của đoạn đó.
+838a2c7180 Nhịp độ hiện tại
+697b6e31bc Chỉ định
+ec5f55c64b Trước buổi hợp tấu
+267f6ec3ed Lên dây bằng tai
+7364bad8dd Hạ một chút
+aa6ebe6f92 Cao độ (trái thấp, phải cao)
+e7ac3e5c9e Nâng một chút
