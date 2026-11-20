@@ -126,6 +126,16 @@
   // 名前のあとの「さん」は先に外すことがあるので、型の側では「さん」をなくてもよいものにする
   body+=escape(source.slice(from));body=body.replace(/\)さん/g,')(?:さん)?');patterns.push({re:new RegExp('^'+body+'$'),ids,nameSlots,target,weight:source.replace(/\{\d+\}/g,'').length});
  }
+ // 「。」のすぐあと（続く空白ごと）と、空白の並びで区切る。区切りも配列に残す（後読みの正規表現はiOS 16.3以前で読めないので使わない）
+ function splitAfter(s){
+  const out=[];let start=0,i=0;
+  while(i<s.length){
+   if(s[i]==='。'&&i<s.length-1){let j=i+1;while(j<s.length&&/\s/u.test(s[j]))j++;out.push(s.slice(start,i+1),s.slice(i+1,j));start=j;i=j;continue;}
+   if(/[\s　]/u.test(s[i])){let j=i;while(j<s.length&&/[\s　]/u.test(s[j]))j++;out.push(s.slice(start,i),s.slice(i,j));start=j;i=j;continue;}
+   i++;
+  }
+  out.push(s.slice(start));return out;
+ }
  function translate(value,depth=0){
   const text=String(value??'');if(language==='ja'||!japanese.test(text))return text;
   if(memberNames.has(text.trim()))return englishName(text);
@@ -180,7 +190,7 @@
    const at=trim.indexOf('。');
    if(parts.length===1&&at>=0&&at<trim.length-1&&balanced(trim.slice(0,at+1)))parts=[trim.slice(0,at+1),' ',trim.slice(at+1).trim()];
    if(parts.length===1)parts=splitTop(trim,'「」○◎→、\n');
-   if(parts.length===1)parts=trim.split(/((?<=。)\s*|[\s　]+)/u);
+   if(parts.length===1)parts=splitAfter(trim);
    if(parts.length>1)result=parts.map(part=>({ '・':' · ','／':' / ','：':': ','「':'“','」':'”','【':'[','】':']','（':' (','）':')','→':'→ ' }[part]??translate(part,depth+1))).join('');
    else{
     const stat=/^(.+?)([+−-][0-9.]+)$/.exec(trim);
@@ -198,13 +208,15 @@
   const previous=map.get(node);
   return previous&&current===previous.last?previous.source:current;
  }
+ // ゲームが「・」でつないだ名前などの並びは、日本語以外ではその言語の区切りにする（文字と文字のあいだだけ）
+ const joins=text=>language==='ja'||!text.includes('・')?text:text.replace(/([\p{L}\p{N}）)」])・(?=[\p{L}\p{N}（(「])/gu,(m,a)=>a+(language.startsWith('zh')?'、':', '));
  function textNode(node){
   const parent=node.parentElement;if(!parent||parent.closest('script,style,pre,textarea,input,[data-no-i18n]'))return;
   const current=node.nodeValue,source=original(node,current,rawText);
   const short=language!=='ja'&&parent.matches?.('.cal .contest')?(CONTEST_SHORT[language]||CONTEST_SHORT.en)[source.trim()]:undefined;
   const heading=language!=='ja'&&parent.closest('.rkhead')?(HEAD_SHORT[language]||HEAD_SHORT.en)[source.trim()]:undefined;
   const person=cast&&parent.matches?.('.pm .who b')?englishName(source,true):undefined;
-  const next=person??short??heading??translate(source);
+  const next=joins(person??short??heading??translate(source));
   if(current!==next)node.nodeValue=next;
   rawText.set(node,{source,last:next});
  }
@@ -214,7 +226,7 @@
   let saved=rawAttrs.get(el);if(!saved){saved=new Map();rawAttrs.set(el,saved);}
   for(const key of attrs){
    if(!el.hasAttribute(key))continue;
-   const current=el.getAttribute(key),previous=saved.get(key),source=previous&&current===previous.last?previous.source:current,next=translate(source);
+   const current=el.getAttribute(key),previous=saved.get(key),source=previous&&current===previous.last?previous.source:current,next=joins(translate(source));
    if(next!==current)el.setAttribute(key,next);saved.set(key,{source,last:next});
   }
  }

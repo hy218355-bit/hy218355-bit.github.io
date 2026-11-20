@@ -51,3 +51,4 @@ be33ec266b « Le son de l'an dernier » est la formation du dernier concours de 
 3609c10060 « Recommencer » efface la sauvegarde actuelle et repart d'avril de la première année. « Mutation » conserve votre savoir-faire et vos succès, et vous fait reconstruire un orchestre inactif dans un autre lycée dès l'année suivante.
 244972559b Être muté dans un autre lycée
 1169378e25 School Band Story · Version 1.1 · © Yu Studio
+dffa7b27d4 Enregistrement d'avril
