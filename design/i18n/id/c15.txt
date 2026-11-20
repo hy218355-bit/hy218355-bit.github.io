@@ -1,0 +1,120 @@
+ee8769f765 Terpilih sebagai ansambel wakil provinsi
+e884a717a6 Konser tahunan yang penuh
+8ed30cc924 Meraih kualitas minimal 80 di konser tahunan
+4dda113f7e Ahli keahlian
+5129140bea Punya pemain dengan keahlian tingkat lanjut
+8811f0dd77 Pembina yang disegani
+14737f6aed Mencapai pengalaman level 5
+b18868fec9 Angkatan pertamamu pamit
+52db440539 Melepas angkatan pertama yang masuk sejak kamu menjadi pembina
+d23d2828f9 Mengalahkan rival
+03e5d91596 Meraih nilai lebih tinggi dari sekolah rival di kompetisi
+cf2875122b Sepuluh tahun menjadi pembina
+49666c152e Membina band selama sepuluh tahun
+d3f8456f21 Angkatan pertamamu sudah lulus. Kisah band ini terus berlanjut.
+f2185ad249 Tahun ajaran {0} dimulai dengan {1} anggota. Pilih lagu pilihan.
+cd290d4a9f {0} anggota baru
+0e3d54bda0 Alat musik untuk {0} sudah ditentukan. {1} orang mendapat pilihan pertamanya.
+a19ff9b28a {0} · latihan bersama pertama dengan anggota baru
+7d7f0d7d6b Latihan bersama pertama dengan anggota baru sudah direkam.
+f2ea7e4d96 Masukkan nama.
+5030e11bfd Maksimal {0} karakter.
+bb0e9d6931 Gunakan huruf, angka, atau spasi. ・ー.- juga boleh.
+cf46962947 Sudah ada anggota dengan nama itu.
+755e066153 {0} dipindahkan ke {1}.
+edc76f3584 Ketuk saat garis menyala
+79972174ed Ketuk saat cahaya mencapai garis
+2ee74850d8 Pertama {0} ketukan · {1}
+07e4fed2a5 Not setengah
+eb857ae1c7 Not seperempat bertitik
+ff2ee6b170 Not seperdelapan
+9e43d54a37 Not seperempat
+fb5a16586a Memuat rekaman…
+ccd8b0f8f4 Lewati
+89ed42587d Tampil di {0}. Pemain menyala saat berbunyi.
+e1ea39099f {0} ketukan lagi
+dcc8dc9f41 {0} · dipimpin olehmu
+c806ef6448 Pimpinanmu: {0} ({1})
+6f838db84f Pas
+004cf6a711 Bagus
+aeb2625309 Terlalu awal
+4b97e5b867 Terlambat
+782073bf43 {0} beruntun
+e389584bbd cepat
+6233213a50 lambat
+49e56c6eda percepat
+25cd2f54bd perlambat
+bd750835a9 Dari sini tempo berangsur makin {0}. Dengarkan band dan {1} gerakan tanganmu.
+5b6dfb0dfa Jika kamu berhenti mengetuk, band tetap bermain dengan tempo terakhir.
+e86f1b2206 Turun dari podium
+2ec1b599b3 Sisanya dimainkan band sendiri. Hasilnya sama dengan Otomatis.
+505290fa27 Dihentikan di tengah
+f6592c5655 Pimpin sampai akhir untuk menyimpan rekaman penampilan ini.
+8778ab12cc Pimpin lagi
+8019c1b61d Jauh lebih cepat dari petunjuk
+6e26daa127 Sedikit lebih cepat dari petunjuk
+de8937f509 Jauh lebih lambat dari petunjuk
+71d10d0e88 Sedikit lebih lambat dari petunjuk
+40ec6b3673 Hampir sesuai tempo petunjuk
+a3f54560a4 Pimpinan berhenti di tengah jalan. Band menyelesaikan lagu dengan tempo awal.
+4843ffbbf6 Pimpinan yang mantap membuat pemain merasa aman.
+f1b313aebd Tempo goyah di beberapa tempat, tetapi band mengikuti dengan baik.
+74a7708d8f Ayunan tempo yang besar menyulitkan pemain yang ritmenya lemah.
+71262c8b11 Terlalu awal / terlambat
+9935c6ddbf Beruntun terbaik
+efa3f1852a Pimpinanmu dibanding Otomatis
+8cd020f6ce +{0} poin
+63b707ce2f Dibanding Otomatis
+2ca16d8fbf −{0} poin
+5957c59454 . Mengetuk tepat di ketukan membantu pemain masuk bersamaan
+20ed6f7a57 Hampir sama dengan Otomatis
+0f37a8919c Penampilan selesai
+b2615298c6 Tempo rata-rata {0}
+56e7a2b46b Kestabilan
+c5c9ad4255 Penampilan ini tersimpan di Rekaman. Ekspor dengan gema gedung, atau dengarkan lagi kapan saja.
+fb142318e4 {5}Dengarkan lagi
+4e3d9af358 {6}Simpan
+50ae5cf137 {7}Pimpin lagi
+ba891d3b33 Dengarkan lagi
+f978c7ae0b Dengar perkembangannya
+5e7cd88f0c Dengarkan rekaman April dengan tempo, frasa, gedung, dan potongan pendek yang sama seperti sekarang. Pemain dan alatnya tetap seperti saat itu. Perubahan stamina dan jumlah pemain juga terdengar. Rekaman dan data anggota tidak berubah.
+9132989c73 {0}Dengar perkembangannya
+2393f05577 April → sekarang{1}
+779183c174 Cara membandingkan suara
+8241c09ae4 Suara April
+75af64c110 Memuat. Batalkan
+d9ec5d32db {0}: {1} · {2} · perbandingan suara
+51982a73f5 Pencapaian
+77710ad27a Awal di musim semi
+4ad1b07629 Mei yang hijau segar
+0b8ca42368 Hujan di ruang musik
+bc171fd1a1 Musim panas, menuju kompetisi
+beb51cd534 Musim panas kompetisi
+0566301e72 Semester baru dimulai
+a7cd3bb536 Panen musim gugur
+5e33c09bda Musim dingin tiba
+7775d2757f Ruang musik di musim dingin
+d98f86b455 Perpisahan musim semi
+eb562d2fff Bulan ini: {0}
+d9b59879f3 Bulan
+1e2b1eba87 Musim semi. Tahun baru dimulai
+912b133843 Musim semi. Band hidup kembali
+fd2caf083c {0} anggota menanti siswa kelas satu yang baru
+7cbd6e4ee3 Siswa kelas satu memasuki ruang musik yang dulu sepi
+034671e64b Tahun ajaran baru
+74ba6d25c6 Tahun ajaran
+f440414770 Tahun ini hampir berakhir
+3e7814c46e Mari menengok kembali tahun ini.
+f91dd3fd14 Band SMA Minato
+425ebb6bc4 Penonton mulai hening. Tirai sebentar lagi terbuka.
+b9054307c6 Tirai terbuka. Para anggota naik ke panggung.
+695135512e Dirigen membungkuk dan mengangkat tongkatnya.
+55b393a231 Nada terakhir menghilang. Tepuk tangan bergemuruh dari penonton.
+fd1e74ea5e SMA Minato
+55349ae0eb Penghargaan emas
+74a86de535 Sakura
+845d1da87f Ao
+f22758bf8f Midori
+4a1ae3cda4 Shira
+8dc76cebb0 Waka
+695aad811a Asa

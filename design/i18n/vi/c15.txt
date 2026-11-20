@@ -1,0 +1,120 @@
+ee8769f765 Được chọn làm nhóm hòa tấu đại diện tỉnh
+e884a717a6 Buổi hòa nhạc thường niên kín chỗ
+8ed30cc924 Đạt chất lượng từ 80 trở lên ở buổi hòa nhạc thường niên
+4dda113f7e Bậc thầy kỹ năng
+5129140bea Có thành viên sở hữu kỹ năng nâng cao
+8811f0dd77 Giáo viên phụ trách có tiếng
+14737f6aed Đạt kinh nghiệm cấp 5
+b18868fec9 Khóa đầu tiên chia tay
+52db440539 Tiễn khóa đầu tiên vào ban nhạc từ khi bạn làm giáo viên phụ trách
+d23d2828f9 Thắng đối thủ
+03e5d91596 Đạt điểm cao hơn trường đối thủ ở cuộc thi
+cf2875122b Mười năm phụ trách
+49666c152e Dẫn dắt ban nhạc mười năm
+d3f8456f21 Khóa đầu tiên của bạn đã tốt nghiệp. Câu chuyện của ban nhạc vẫn tiếp tục.
+f2185ad249 Năm học {0} đã bắt đầu, ban nhạc có {1} thành viên. Hãy chọn bài tự chọn.
+cd290d4a9f {0} thành viên mới
+0e3d54bda0 Đã phân nhạc cụ cho {0}. {1} người được đúng nhạc cụ mong muốn.
+a19ff9b28a {0} · buổi hợp tấu đầu tiên với thành viên mới
+7d7f0d7d6b Đã thu buổi hợp tấu đầu tiên với các thành viên mới.
+f2ea7e4d96 Hãy nhập tên.
+5030e11bfd Tối đa {0} ký tự.
+bb0e9d6931 Dùng chữ, số hoặc khoảng trắng. Có thể dùng cả ・ー.-
+cf46962947 Đã có thành viên trùng tên.
+755e066153 Đã chuyển {0} đến {1}.
+edc76f3584 Chạm khi vạch sáng lên
+79972174ed Chạm khi ánh sáng chạm vạch
+2ee74850d8 Trước hết chạm {0} lần · {1}
+07e4fed2a5 Nốt trắng
+eb857ae1c7 Nốt đen chấm dôi
+ff2ee6b170 Nốt móc đơn
+9e43d54a37 Nốt đen
+fb5a16586a Đang tải bản thu…
+ccd8b0f8f4 Bỏ qua
+89ed42587d Đang biểu diễn ở {0}. Thành viên đang phát ra tiếng sẽ sáng lên.
+e1ea39099f Còn {0} lần
+dcc8dc9f41 {0} · bạn chỉ huy
+c806ef6448 Bạn chỉ huy: {0} ({1})
+6f838db84f Chuẩn
+004cf6a711 Tốt
+aeb2625309 Sớm
+4b97e5b867 Muộn
+782073bf43 {0} liên tiếp
+e389584bbd nhanh
+6233213a50 chậm
+49e56c6eda tăng
+25cd2f54bd giảm
+bd750835a9 Từ đây nhịp độ dần {0} hơn. Vừa nghe ban nhạc vừa {1} tốc độ đánh nhịp.
+5b6dfb0dfa Dù bạn ngừng chạm, ban nhạc vẫn chơi tiếp theo nhịp độ cuối cùng.
+e86f1b2206 Rời bục chỉ huy
+2ec1b599b3 Phần còn lại ban nhạc tự chơi. Kết quả giống như Tự động.
+505290fa27 Dừng giữa chừng
+f6592c5655 Chỉ huy đến hết để lưu bản thu của lần biểu diễn này.
+8778ab12cc Chỉ huy lại
+8019c1b61d Nhanh hơn chỉ định nhiều
+6e26daa127 Nhanh hơn chỉ định một chút
+de8937f509 Chậm hơn chỉ định nhiều
+71d10d0e88 Chậm hơn chỉ định một chút
+40ec6b3673 Gần đúng nhịp độ chỉ định
+a3f54560a4 Việc chỉ huy dừng giữa chừng. Ban nhạc chơi hết bài với nhịp độ ban đầu.
+4843ffbbf6 Chỉ huy vững vàng giúp các thành viên yên tâm chơi.
+f1b313aebd Nhịp độ có chỗ chao đảo, nhưng ban nhạc vẫn theo kịp.
+74a7708d8f Nhịp độ dao động mạnh khiến người yếu nhịp khó theo kịp.
+71262c8b11 Sớm / muộn
+9935c6ddbf Chuỗi dài nhất
+efa3f1852a Bạn chỉ huy, so với Tự động
+8cd020f6ce +{0} điểm
+63b707ce2f So với Tự động
+2ca16d8fbf −{0} điểm
+5957c59454 . Chạm đúng phách giúp các thành viên vào cùng lúc
+20ed6f7a57 Gần như Tự động
+0f37a8919c Biểu diễn xong
+b2615298c6 Nhịp độ trung bình {0}
+56e7a2b46b Độ ổn định
+c5c9ad4255 Lần biểu diễn này đã có trong Bản thu. Có thể xuất kèm tiếng vang của hội trường, hoặc nghe lại bất cứ lúc nào.
+fb142318e4 {5}Nghe lại
+4e3d9af358 {6}Lưu
+50ae5cf137 {7}Chỉ huy lại
+ba891d3b33 Nghe lại
+f978c7ae0b Nghe sự tiến bộ
+5e7cd88f0c Nghe bản thu tháng 4 với cùng nhịp độ, cách diễn tả, hội trường và đoạn ngắn như bây giờ. Thành viên và nhạc cụ giữ như lúc đó. Thay đổi về thể lực và số người cũng hiện ra trong âm thanh. Bản thu và hồ sơ thành viên không thay đổi.
+9132989c73 {0}Nghe sự tiến bộ
+2393f05577 Tháng 4 → bây giờ{1}
+779183c174 Cách nghe so sánh
+8241c09ae4 Âm thanh tháng 4
+75af64c110 Đang tải. Hủy
+d9ec5d32db {0}: {1} · {2} · nghe so sánh
+51982a73f5 Thành tích
+77710ad27a Khởi đầu mùa xuân
+4ad1b07629 Tháng 5 xanh tươi
+0b8ca42368 Mưa ngoài phòng nhạc
+bc171fd1a1 Mùa hè, hướng tới cuộc thi
+beb51cd534 Mùa hè cuộc thi
+0566301e72 Học kỳ mới bắt đầu
+a7cd3bb536 Mùa thu thu hoạch
+5e33c09bda Mùa đông bắt đầu
+7775d2757f Phòng nhạc mùa đông
+d98f86b455 Mùa xuân chia tay
+eb562d2fff Tháng này: {0}
+d9b59879f3 Tháng
+1e2b1eba87 Mùa xuân. Một năm mới bắt đầu
+912b133843 Mùa xuân. Ban nhạc lại sống dậy
+fd2caf083c {0} thành viên chờ đón học sinh năm nhất mới
+7cbd6e4ee3 Học sinh năm nhất bước vào phòng nhạc từng im lặng
+034671e64b Năm học mới
+74ba6d25c6 Năm học
+f440414770 Một năm sắp kết thúc
+3e7814c46e Cùng nhìn lại năm nay.
+f91dd3fd14 Ban nhạc trường Minato
+425ebb6bc4 Khán phòng dần lặng đi. Màn sắp kéo lên.
+b9054307c6 Màn kéo lên. Các thành viên bước ra sân khấu.
+695135512e Nhạc trưởng cúi chào và giơ đũa chỉ huy.
+55b393a231 Nốt cuối lặng đi. Tiếng vỗ tay vang lên từ khán phòng.
+fd1e74ea5e Trường Minato
+55349ae0eb Giải vàng
+74a86de535 Sakura
+845d1da87f Ao
+f22758bf8f Midori
+4a1ae3cda4 Shira
+8dc76cebb0 Waka
+695aad811a Asa

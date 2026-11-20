@@ -1,0 +1,120 @@
+ee8769f765 Gekozen worden als ensemble dat de provincie vertegenwoordigt
+e884a717a6 Een uitverkocht jaarconcert
+8ed30cc924 Minstens 80 kwaliteit halen op het jaarconcert
+4dda113f7e Een meester in een vaardigheid
+5129140bea Een muzikant hebben met een gevorderde vaardigheid
+8811f0dd77 Een gerespecteerde begeleider
+14737f6aed Ervaringsniveau 5 bereiken
+b18868fec9 Je eerste lichting neemt afscheid
+52db440539 De eerste lichting die onder jou begon, zien afscheid nemen
+d23d2828f9 Je rivaal verslaan
+03e5d91596 Op een concours hoger scoren dan de rivaliserende school
+cf2875122b Tien jaar begeleider
+49666c152e De band tien jaar leiden
+d3f8456f21 Je eerste lichting is afgestudeerd. Het verhaal van de band gaat verder.
+f2185ad249 Schooljaar {0} is begonnen, met {1} leden. Kies een werk naar eigen keuze.
+cd290d4a9f {0} nieuwe leden
+0e3d54bda0 Instrumenten toegewezen aan {0}. {1} kregen hun eerste keus.
+a19ff9b28a {0} · eerste repetitie met nieuwe leden
+7d7f0d7d6b De eerste repetitie met de nieuwe leden is opgenomen.
+f2ea7e4d96 Vul een naam in.
+5030e11bfd Gebruik hoogstens {0} tekens.
+bb0e9d6931 Gebruik letters, cijfers of spaties. Ook ・ー.- mag.
+cf46962947 Een ander lid heeft die naam al.
+755e066153 {0} verplaatst naar {1}.
+edc76f3584 Tik als de lijn oplicht
+79972174ed Tik als het licht de lijn bereikt
+2ee74850d8 Eerst {0} tikken · {1}
+07e4fed2a5 Halve noot
+eb857ae1c7 Gepunteerde kwartnoot
+ff2ee6b170 Achtste noot
+9e43d54a37 Kwartnoot
+fb5a16586a Opname laden…
+ccd8b0f8f4 Overslaan
+89ed42587d Optreden in {0}. Spelers lichten op als ze klinken.
+e1ea39099f Nog {0} tikken
+dcc8dc9f41 {0} · door jou gedirigeerd
+c806ef6448 Jouw directie: {0} ({1})
+6f838db84f Perfect
+004cf6a711 Goed
+aeb2625309 Te vroeg
+4b97e5b867 Te laat
+782073bf43 {0} op rij
+e389584bbd sneller
+6233213a50 langzamer
+49e56c6eda verhoog
+25cd2f54bd verlaag
+bd750835a9 Vanaf hier wordt het tempo geleidelijk {0}. Luister naar de band en {1} je slagtempo.
+5b6dfb0dfa Stop je met tikken, dan speelt de band door in je laatste tempo.
+e86f1b2206 Van de bok gestapt
+2ec1b599b3 De band speelde de rest zelf. De uitslag is hetzelfde als bij Automatisch.
+505290fa27 Voortijdig gestopt
+f6592c5655 Dirigeer tot het einde om een opname van deze uitvoering te bewaren.
+8778ab12cc Opnieuw dirigeren
+8019c1b61d Veel sneller dan aangegeven
+6e26daa127 Iets sneller dan aangegeven
+de8937f509 Veel langzamer dan aangegeven
+71d10d0e88 Iets langzamer dan aangegeven
+40ec6b3673 Dicht bij het aangegeven tempo
+a3f54560a4 Halverwege stopte het dirigeren. De band speelde verder in het begintempo.
+4843ffbbf6 Vast dirigeren gaf de spelers zekerheid.
+f1b313aebd Het tempo schommelde hier en daar, maar de band volgde goed.
+74a7708d8f Grote tempowisselingen maakten het lastig voor spelers met een zwakker ritme.
+71262c8b11 Vroeg / laat
+9935c6ddbf Beste reeks
+efa3f1852a Jouw directie, vergeleken met Automatisch
+8cd020f6ce +{0} punten
+63b707ce2f Vergeleken met Automatisch
+2ca16d8fbf −{0} punten
+5957c59454 . Precies op de tel tikken helpt de spelers samen in te zetten
+20ed6f7a57 Ongeveer hetzelfde als Automatisch
+0f37a8919c Uitvoering klaar
+b2615298c6 Gemiddeld tempo {0}
+56e7a2b46b Stabiliteit
+c5c9ad4255 Deze uitvoering staat bij Opnamen. Exporteer haar met de galm van de zaal, of luister terug wanneer je wilt.
+fb142318e4 {5}Opnieuw luisteren
+4e3d9af358 {6}Opslaan
+50ae5cf137 {7}Opnieuw dirigeren
+ba891d3b33 Opnieuw luisteren
+f978c7ae0b Hoor de groei
+5e7cd88f0c Luister naar de opname van april met hetzelfde tempo, dezelfde frasering, zaal en korte passage als nu. Spelers en instrumenten blijven zoals toen. Ook veranderingen in uithoudingsvermogen en aantal zijn te horen. Opnamen en ledengegevens veranderen niet.
+9132989c73 {0}Hoor de groei
+2393f05577 April → nu{1}
+779183c174 Over het vergelijken
+8241c09ae4 Klank van april
+75af64c110 Laden. Annuleren
+d9ec5d32db {0}: {1} · {2} · klankvergelijking
+51982a73f5 Prestaties
+77710ad27a Een begin in de lente
+4ad1b07629 Fris groen mei
+0b8ca42368 Regen bij het muzieklokaal
+bc171fd1a1 Zomer, op naar het concours
+beb51cd534 Concourszomer
+0566301e72 Een nieuwe periode begint
+a7cd3bb536 De oogst van de herfst
+5e33c09bda De winter begint
+7775d2757f Het muzieklokaal in de winter
+d98f86b455 Afscheid in de lente
+eb562d2fff Deze maand: {0}
+d9b59879f3 Maand
+1e2b1eba87 Lente. Een nieuw jaar begint
+912b133843 Lente. De band komt weer tot leven
+fd2caf083c {0} leden wachten op de nieuwe eerstejaars
+7cbd6e4ee3 Eerstejaars komen het stille muzieklokaal binnen
+034671e64b Een nieuw schooljaar
+74ba6d25c6 Schooljaar
+f440414770 Het jaar is bijna voorbij
+3e7814c46e Laten we terugkijken op dit jaar.
+f91dd3fd14 Band van de Minato-school
+425ebb6bc4 Het publiek wordt stil. Zo gaat het doek op.
+b9054307c6 Het doek gaat op. De leden komen het podium op.
+695135512e De dirigent buigt en heft de baton.
+55b393a231 De laatste noot sterft weg. Er klinkt applaus uit de zaal.
+fd1e74ea5e Minato-school
+55349ae0eb Gouden prijs
+74a86de535 Sakura
+845d1da87f Ao
+f22758bf8f Midori
+4a1ae3cda4 Shira
+8dc76cebb0 Waka
+695aad811a Asa

@@ -1,0 +1,120 @@
+ee8769f765 Essere scelti come ensemble rappresentante della provincia
+e884a717a6 Un concerto annuale pieno
+8ed30cc924 Raggiungere almeno 80 di qualità al concerto annuale
+4dda113f7e Un maestro dell'abilità
+5129140bea Avere un musicista con un'abilità avanzata
+8811f0dd77 Un responsabile stimato
+14737f6aed Raggiungere il livello 5 di esperienza
+b18868fec9 Il congedo della tua prima classe
+52db440539 Vedere lasciare la banda la prima classe entrata con te
+d23d2828f9 Battere la rivale
+03e5d91596 Ottenere più punti della scuola rivale a un concorso
+cf2875122b Dieci anni da responsabile
+49666c152e Guidare la banda per dieci anni
+d3f8456f21 La tua prima classe si è diplomata. La storia della banda continua.
+f2185ad249 È iniziato l'anno scolastico {0}, con {1} membri. Scegli un brano a scelta.
+cd290d4a9f {0} nuovi membri
+0e3d54bda0 Strumenti assegnati a {0}. {1} hanno avuto la prima scelta.
+a19ff9b28a {0} · prima prova con i nuovi membri
+7d7f0d7d6b Registrata la prima prova con i nuovi membri.
+f2ea7e4d96 Inserisci un nome.
+5030e11bfd Usa al massimo {0} caratteri.
+bb0e9d6931 Usa lettere, numeri o spazi. Sono ammessi anche ・ー.-
+cf46962947 Un altro membro ha già questo nome.
+755e066153 {0} spostato a {1}.
+edc76f3584 Tocca quando la linea si illumina
+79972174ed Tocca quando la luce raggiunge la linea
+2ee74850d8 Prima {0} tocchi · {1}
+07e4fed2a5 Minima
+eb857ae1c7 Semiminima puntata
+ff2ee6b170 Croma
+9e43d54a37 Semiminima
+fb5a16586a Caricamento della registrazione…
+ccd8b0f8f4 Salta
+89ed42587d Esibizione a {0}. I musicisti si illuminano quando suonano.
+e1ea39099f Ancora {0} tocchi
+dcc8dc9f41 {0} · diretto da te
+c806ef6448 La tua direzione: {0} ({1})
+6f838db84f Perfetto
+004cf6a711 Bene
+aeb2625309 In anticipo
+4b97e5b867 In ritardo
+782073bf43 {0} di fila
+e389584bbd più veloce
+6233213a50 più lento
+49e56c6eda aumenta
+25cd2f54bd riduci
+bd750835a9 Da qui il tempo diventa gradualmente {0}. Ascolta la banda e {1} la velocità del gesto.
+5b6dfb0dfa Se smetti di toccare, la banda continua all'ultimo tempo.
+e86f1b2206 Sceso dal podio
+2ec1b599b3 La banda ha suonato il resto da sola. Il risultato è lo stesso di Automatico.
+505290fa27 Interrotto
+f6592c5655 Dirigi fino alla fine per conservare la registrazione di questa esecuzione.
+8778ab12cc Dirigi di nuovo
+8019c1b61d Molto più veloce dell'indicazione
+6e26daa127 Un po' più veloce dell'indicazione
+de8937f509 Molto più lento dell'indicazione
+71d10d0e88 Un po' più lento dell'indicazione
+40ec6b3673 Vicino al tempo indicato
+a3f54560a4 La direzione si è fermata a metà. La banda ha finito al tempo iniziale.
+4843ffbbf6 Una direzione stabile ha dato sicurezza ai musicisti.
+f1b313aebd Il tempo ha oscillato in alcuni punti, ma la banda ha seguito bene.
+74a7708d8f Grandi oscillazioni di tempo hanno messo in difficoltà chi ha un ritmo più debole.
+71262c8b11 Anticipo / ritardo
+9935c6ddbf Serie migliore
+efa3f1852a La tua direzione, rispetto ad Automatico
+8cd020f6ce +{0} punti
+63b707ce2f Rispetto ad Automatico
+2ca16d8fbf −{0} punti
+5957c59454 . Toccare esattamente sul battito aiuta i musicisti a entrare insieme
+20ed6f7a57 Più o meno come Automatico
+0f37a8919c Esecuzione completata
+b2615298c6 Tempo medio {0}
+56e7a2b46b Stabilità
+c5c9ad4255 Questa esecuzione è in Registrazioni. Esportala con il riverbero della sala o riascoltala quando vuoi.
+fb142318e4 {5}Ascolta di nuovo
+4e3d9af358 {6}Salva
+50ae5cf137 {7}Dirigi di nuovo
+ba891d3b33 Ascolta di nuovo
+f978c7ae0b Ascolta la crescita
+5e7cd88f0c Ascolta la registrazione di aprile con lo stesso tempo, fraseggio, sala e breve passaggio di oggi. Musicisti e strumenti restano quelli di allora. Anche i cambiamenti di resistenza e di numero fanno parte del suono. Registrazioni e dati dei membri non cambiano.
+9132989c73 {0}Ascolta la crescita
+2393f05577 Aprile → ora{1}
+779183c174 Come confrontare il suono
+8241c09ae4 Suono di aprile
+75af64c110 Caricamento. Annulla
+d9ec5d32db {0}: {1} · {2} · confronto del suono
+51982a73f5 Traguardi
+77710ad27a Un inizio di primavera
+4ad1b07629 Maggio verde
+0b8ca42368 Pioggia sull'aula di musica
+bc171fd1a1 Estate, verso il concorso
+beb51cd534 L'estate del concorso
+0566301e72 Inizia un nuovo periodo
+a7cd3bb536 I frutti dell'autunno
+5e33c09bda Arriva l'inverno
+7775d2757f L'aula di musica d'inverno
+d98f86b455 Addii di primavera
+eb562d2fff Questo mese: {0}
+d9b59879f3 Mese
+1e2b1eba87 Primavera. Inizia un nuovo anno
+912b133843 Primavera. La banda torna a vivere
+fd2caf083c {0} membri aspettano i nuovi del primo anno
+7cbd6e4ee3 I ragazzi del primo anno entrano nell'aula di musica rimasta in silenzio
+034671e64b Un nuovo anno scolastico
+74ba6d25c6 Anno scolastico
+f440414770 L'anno sta per finire
+3e7814c46e Ripercorriamo quest'anno.
+f91dd3fd14 Banda del Liceo Minato
+425ebb6bc4 Il pubblico si fa silenzioso. Presto si alzerà il sipario.
+b9054307c6 Il sipario si alza. I membri entrano sul palco.
+695135512e Il direttore si inchina e alza la bacchetta.
+55b393a231 L'ultima nota si spegne. Dal pubblico arrivano gli applausi.
+fd1e74ea5e Liceo Minato
+55349ae0eb Premio oro
+74a86de535 Sakura
+845d1da87f Ao
+f22758bf8f Midori
+4a1ae3cda4 Shira
+8dc76cebb0 Waka
+695aad811a Asa
