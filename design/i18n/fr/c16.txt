@@ -1,0 +1,109 @@
+3a7786048e Enfants et modifications
+92a3f2403d Le jeu ne recueille pas l'âge et ne collecte pas d'informations auprès des enfants. Avant d'inclure des informations personnelles dans une demande, parlez-en à un parent ou tuteur. Si notre traitement des informations change, nous mettrons à jour cette page et les informations dans l'app.
+44ff6d3faa Contact
+cbd27a62fa Éditeur : Yu Studio
+7d10618f09 E-mail : 
+5978cbf78a Conditions d'utilisation
+bcab1d3d8c Informations sur l'utilisation du jeu et la protection de vos données.
+c89cacba47 Champ d'application
+2320727c47 Ces conditions s'appliquent à School Band Story, proposé par Yu Studio. Les apps obtenues sur l'App Store relèvent aussi du contrat de licence standard d'Apple. Ces informations ne le remplacent pas par un EULA propre.
+97dd7940bb Contrat de licence standard d'Apple · site externe
+635f9b2131 Jeu et coûts
+b8fa313c77 Ni compte, ni achat intégré, ni publicité. L'app se joue hors ligne. Les frais de connexion liés à la version web, aux e-mails, aux sites externes ou au partage de fichiers sont à votre charge.
+d18e5869bc Droits sur le jeu et ses éléments
+90ddcf1b76 Les droits sur le programme, les textes, les images originales et les autres contenus appartiennent à l'éditeur ou aux ayants droit respectifs. Les éléments utilisés sont indiqués dans Crédits et licences, et leur utilisation est régie par ces licences. Les lycées, personnages et événements sont fictifs. Ils ne représentent pas de personnes ni d'établissements réels, et le jeu ne garantit ni un enseignement musical ni des résultats de jury réels.
+b12fba18a0 Partager parties et concerts
+6386eaa1f1 Vous pouvez montrer et partager vos captures, vidéos et concerts exportés dans le respect de la loi et des licences des éléments. Respectez les informations personnelles et les droits d'autrui, et ne laissez pas croire que votre contenu est officiel. Si vous publiez des concerts contenant des échantillons Weresax, indiquez l'auteur, la source et CC BY 3.0 comme dans les crédits.
+fce5bc5a18 À éviter
+0876cc0a4f N'enfreignez pas la loi ni les droits d'autrui, ne diffusez pas de programmes malveillants, n'usurpez pas l'identité de quelqu'un dans une demande et ne perturbez pas l'éditeur ni les services de distribution.
+53c3b0e903 Protéger vos données
+96e5ddb788 La progression est stockée sur votre appareil. Elle peut être perdue en cas de suppression, de panne ou d'effacement des données du navigateur. Gardez de temps en temps une copie ailleurs via « Exporter et importer la sauvegarde » dans le journal. Le fonctionnement sur tous les appareils et la récupération des données ne peuvent être garantis.
+cdd82f2095 Mises à jour et responsabilité
+3daf3d3d1b Les fonctions, l'affichage et le contenu peuvent changer lors de corrections ou d'autres mises à jour. Les changements importants seront annoncés dans l'app ou sur les pages d'assistance. Ces conditions n'excluent pas la responsabilité de l'éditeur en cas de faute intentionnelle ou lourde, ni celle qui ne peut légalement être exclue ou limitée, notamment au titre de la loi japonaise sur les contrats de consommation. Elles ne limitent pas les droits légaux des utilisateurs.
+4f9fa595ed Droit applicable et contact
+8bf6ba3652 Ces conditions sont régies par le droit japonais. Pour toute question, contactez Yu Studio (
+b4300a4c51 ). Consultez la politique de confidentialité pour le traitement des informations.
+c48a876870 Assistance et contact
+fc2faedd2d Dépannage et coordonnées.
+bd815c0600 Indiquez-nous, dans la mesure du possible, votre appareil, la version du système, ce qui s'est passé et ce que vous faisiez juste avant. Votre vrai nom et votre sauvegarde ne sont pas nécessaires. Évitez les informations personnelles dans les captures. La réponse peut prendre du temps. L'e-mail nécessite une app de messagerie configurée et une connexion.
+b53378c221 Pas de son ou son faible
+74d97d0bec Vérifiez le volume de l'appareil et des écouteurs, ainsi que la sortie audio, Bluetooth compris. L'app joue le son même en mode silencieux. Si « Réessayer » apparaît dans Répétition, essayez-le. Sinon, arrêtez la lecture et rouvrez l'app.
+a176ed39c2 Lecture interrompue par un appel ou une autre app
+0509b8ec88 Revenez dans l'app et vérifiez la lecture. Si le son ne revient pas, arrêtez puis relancez. Le verrouillage automatique est suspendu pendant le concert, mais un verrouillage manuel ou un appel peut couper le son.
+4d4f059df0 Changer d'appareil et protéger la sauvegarde
+f4a61331a3 Exportez un fichier de sauvegarde depuis le journal et importez-le sur le nouvel appareil. L'import remplace la sauvegarde actuelle : gardez d'abord une copie. Une sauvegarde du système peut parfois restaurer les données, mais l'export manuel est recommandé pour un transfert fiable. Les versions web et app ne se synchronisent pas automatiquement.
+d6fd6d4b08 Exporter un concert
+4a9d7ede3b Utilisez « Enregistrer » sur un résultat de concert ou dans la liste des enregistrements de répétition. L'app exporte normalement en m4a, ou en WAV si la conversion échoue. La version web exporte en WAV. Choisissez la destination dans la feuille de partage. Rien n'est enregistré par le micro.
+8c03a21946 Effacer les données
+dd74448dbe Dans l'app, utilisez « Supprimer l'app » dans les Réglages iOS ; pour la version web, effacez les données du site dans le navigateur. Exportez d'abord les sauvegardes utiles. Gérez à part les fichiers exportés et les sauvegardes du système. Recommencer avec un nouvel orchestre n'efface pas les réglages d'affichage et similaires.
+7b2b48b9f2 Coûts et connexion
+21e6aae141 Ni achat intégré, ni publicité, ni compte. L'app contient tous les morceaux et échantillons. Les e-mails, les sites externes et les services de partage choisis peuvent utiliser une connexion.
+30bf188c63 Crédits et licences
+85893d8d9c Sources de la musique, des échantillons d'instruments, des illustrations et des polices.
+6376c97463 Musique
+1ce32086f4 Œuvres originales : Dvořák, Symphonie du Nouveau Monde, deuxième mouvement ; Beethoven, Ode à la joie ; Offenbach, Orphée aux Enfers ; Elgar, Pomp and Circumstance ; Verdi, Marche triomphale ; Haendel, See, the Conqu'ring Hero Comes ; Holst, Jupiter ; Brahms, Danse hongroise n° 5 ; Tchaïkovski, Valse des fleurs et Scène du Lac des cygnes ; Rossini, ouverture de Guillaume Tell ; Bizet, Prélude de Carmen ; Wagner, La Chevauchée des Walkyries ; Vivaldi, Le Printemps ; et Pachelbel, Canon. Elles ont été arrangées pour l'orchestre de ce jeu à partir de partitions du domaine public, en consultant en partie PDMX (CC0). Les exécutions sont générées sur l'appareil selon le niveau des membres.
+f52f3d9a80 Échantillons d'instruments
+7bda8eb608 VSCO 2 Community Edition et VCSL de Versilian Studios, ainsi que Bear Sax de Karoryfer Samples, sont sous CC0 1.0. Les Musical Instrument Samples des Electronic Music Studios de l'Université de l'Iowa sont utilisés selon la déclaration d'utilisation sans restriction de ce site.
+d1e3e2f5c0 Université de l'Iowa
+d8a465d120 Les notes retenues ont été découpées, converties en mono, alignées, ajustées en volume et mises en boucle. Certaines hauteurs sont interpolées. L'euphonium utilise des échantillons de trombone retravaillés.
+a79192f198 Weresax · saxophone alto
+84ae2f569d Les échantillons sont utilisés, selon l'attribution du dépôt, sous 
+aca7621964 . Ils ont été découpés, convertis en mono, alignés, ajustés en volume et mis en boucle. Cela n'implique pas que l'auteur recommande ce jeu.
+ab0a66d0cd Exemple d'attribution : Weresax — Karoryfer Samples / via tonejs-instruments / CC BY 3.0 / échantillons modifiés.
+11985b2c04 Acoustique des salles et effets sonores
+96d9ec89a8 La réverbération des salles a été calculée avec pyroomacoustics (MIT License) à partir des dimensions et des matériaux. La bibliothèque elle-même n'est pas incluse dans l'app. Les applaudissements et certains effets ont été synthétisés pour ce jeu.
+e438a84e64 Illustrations et icônes
+226715d9b1 Les 100 candidats, Mme Asano et la salle de musique sont des images fictives créées pour ce jeu avec des outils de génération d'images. L'icône de l'app, les instruments et les icônes de l'interface sont originaux. Aucune image d'une autre œuvre n'a servi de matériau.
+f4d3dab8e0 Polices
+73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One et Share Tech Mono sont incluses sous SIL Open Font License 1.1 et réduites aux caractères utilisés. Les mentions de copyright et les licences complètes figurent ci-dessous.
+2bc4b0e4ef Journal de l'orchestre
+e4878ffe77 Bien démarrer avec Mme Asano
+4576c04e5c Pupitres et membres
+b4f01a3fc5 Rangs de gauche à droite : justesse, rythme, timbre et expression. Touchez un membre pour les détails et pour écouter son son seul.
+74162a326e Trouver un membre
+bf608d462a Chercher un nom
+55b2580e7f Chercher un membre par son nom
+9276e5407c Effacer la recherche
+d2244692dc Année
+f7296b27ad Tout afficher
+1c9ea985f8 Filtrer par instrument
+f0547eac2f Aperçu des pupitres
+ebacdb1ded Histoire de l'orchestre
+a61e12b61b Réglages · son et effets
+310719b839 Effets sonores
+7084a5c4b4 Animations
+10b0c69852 « Court » raccourcit les scènes spéciales et les transitions de mois, et saute le rideau et l'entrée en scène. « Aucun » remplace les scènes spéciales par de petites notifications et saute les effets de scène. Ce réglage ne s'applique qu'à cet appareil.
+e26fc52bc6 Exporter et importer la sauvegarde
+74c53eb880 Avant de supprimer l'app ou de changer d'appareil, exportez la sauvegarde actuelle ou copiez son code. Vous pourrez l'importer plus tard pour continuer.
+33d70a1503 Enregistrer dans un fichier
+1bb5a28b31 Copier le code
+39db4ba56b Importer : choisissez un fichier enregistré ou collez son code. Cela remplace la sauvegarde actuelle.
+21e01382ff Collez un code commençant par SUIBU1:…
+8fb2690dac Fermer
+09eab5614e Précédent
+1c82bfe6be Membres sur scène. Ceux qui jouent s'allument.
+de7e93c092 Le symbole sous chaque visage est l'instrument. La couleur indique le rang. Les musiciens s'allument quand ils jouent ; en rouge, une fausse note. Les contours en pointillé sont des places vides. Touchez un membre pour les détails.
+d274c6899d Touchez ici avec le signal · plus haut = plus fort, plus bas = plus doux
+36724bec3c Toucher
+73ef189b71 Plus fort
+014ea6bcf7 Plus doux
+dfc19d5002 Un symbole de note vaut un temps ; le nombre indique les temps par minute. L'or marque le premier temps de la mesure. Touchez avec la lumière, quelle que soit sa couleur. « Indiqué » est le tempo conseillé. Pour un passage, on compte à partir de son premier temps.
+838a2c7180 Tempo actuel
+697b6e31bc Indiqué
+ec5f55c64b Avant la répétition
+267f6ec3ed Accorder à l'oreille
+7364bad8dd Baisser un peu
+aa6ebe6f92 Hauteur · plus grave à gauche, plus aigu à droite
+e7ac3e5c9e Monter un peu
+91571d17e2 Plus grave
+2c5c5266ae Plus aigu
+30e9229616 Juste !
+68ec68cfd1 Les lumières de la salle baissent
+6f681ec55a Résultats du jury
+fcf35e8132 Changer de vue
+332878be3c Journal
+c7cdc7462c Prélude de Carmen
+2ff6640804 Bizet · Prélude de l'opéra Carmen
+57621a03da G. Bizet · 1875
+735ada1367 La majeur · Chanson du toréador en fa majeur
+0dabd9b07a La musique du cortège vers l'arène, bien connue grâce au sport et à la télévision. Elle s'ouvre sur des notes rapides, brillantes et légères jouées par tout l'orchestre. Vient ensuite la Chanson du toréador, douce mais nettement chantée. Le défi : les changements rapides de nuances et l'égalité des notes rapides.

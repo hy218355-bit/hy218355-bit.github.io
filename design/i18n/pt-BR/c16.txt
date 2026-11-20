@@ -1,0 +1,109 @@
+3a7786048e Crianças e alterações
+92a3f2403d O jogo não coleta a idade nem informações de crianças. Antes de incluir dados pessoais num contato, converse com seu responsável. Se a forma de tratar as informações mudar, atualizaremos esta página e as informações do app.
+44ff6d3faa Contato
+cbd27a62fa Responsável: Yu Studio
+7d10618f09 E-mail: 
+5978cbf78a Termos de uso
+bcab1d3d8c Informações sobre o uso do jogo e a segurança dos seus dados.
+c89cacba47 Escopo
+2320727c47 Estes termos valem para School Band Story, oferecido pela Yu Studio. Apps obtidos na App Store também seguem o Contrato de Licença Padrão da Apple. Estas informações não o substituem por um EULA próprio.
+97dd7940bb Contrato de Licença Padrão da Apple · site externo
+635f9b2131 Jogo e custos
+b8fa313c77 Não há contas, compras no app nem anúncios. O app funciona sem internet. Custos de conexão ao usar a versão web, e-mail, sites externos ou serviços de compartilhamento são por sua conta.
+d18e5869bc Direitos sobre o jogo e seus materiais
+90ddcf1b76 Os direitos sobre o programa, os textos, as imagens próprias e demais conteúdos pertencem ao responsável ou aos respectivos titulares. Os materiais estão listados em Créditos e licenças, e seu uso segue essas licenças. Escolas, personagens e acontecimentos são fictícios. Não representam pessoas ou escolas reais, e o jogo não garante ensino musical nem resultados de júri reais.
+b12fba18a0 Compartilhar jogadas e apresentações
+6386eaa1f1 Você pode mostrar e compartilhar capturas, vídeos e apresentações exportadas do jogo, respeitando a lei e as licenças dos materiais. Respeite os dados pessoais e os direitos dos outros e não dê a entender que o conteúdo é oficial. Ao publicar apresentações com amostras do Weresax, inclua o autor, a fonte e CC BY 3.0 como nos créditos.
+fce5bc5a18 O que evitar
+0876cc0a4f Não viole leis nem direitos de outras pessoas, não distribua programas maliciosos, não se passe por outra pessoa num contato e não atrapalhe o responsável ou os serviços de distribuição.
+53c3b0e903 Para proteger seus dados
+96e5ddb788 O progresso fica salvo no seu aparelho. Ele pode se perder ao apagar o app, por defeito no aparelho ou ao limpar os dados do navegador. De vez em quando, guarde uma cópia em outro lugar com “Exportar e importar jogo salvo” no diário. Não é possível garantir o funcionamento em todos os aparelhos nem a recuperação de dados.
+cdd82f2095 Atualizações e responsabilidade
+3daf3d3d1b Funções, exibição e conteúdo podem mudar com correções e outras atualizações. Mudanças importantes serão avisadas no app ou nas páginas de suporte. Estes termos não excluem a responsabilidade do responsável por dolo ou culpa grave, nem a que a lei não permite excluir ou limitar, inclusive pela Lei de Contratos de Consumo do Japão. Não restringem os direitos legais dos usuários.
+4f9fa595ed Lei aplicável e contato
+8bf6ba3652 Estes termos seguem a lei japonesa. Em caso de dúvida, fale com a Yu Studio (
+b4300a4c51 ). Veja a política de privacidade sobre o tratamento das informações.
+c48a876870 Suporte e contato
+fc2faedd2d Como resolver problemas e como entrar em contato.
+bd815c0600 Conte, na medida do possível, seu aparelho, a versão do sistema, o que aconteceu e o que você fez logo antes. Não é preciso nome real nem jogo salvo. Evite dados pessoais nas capturas de tela. A resposta pode demorar. É preciso ter um app de e-mail configurado e conexão.
+b53378c221 Sem som ou som baixo
+74d97d0bec Confira o volume do aparelho e dos fones e a saída de áudio, inclusive Bluetooth. O app toca mesmo no modo silencioso. Se aparecer “Tentar de novo” no Ensaio, experimente. Se não resolver, pare a reprodução e abra o app de novo.
+a176ed39c2 Parou por causa de uma ligação ou outro app
+0509b8ec88 Volte ao app e confira a reprodução. Se o som não voltar, pare e toque de novo. Durante a apresentação o bloqueio automático é evitado, mas bloquear manualmente ou receber ligações pode parar o som.
+4d4f059df0 Trocar de aparelho e proteger o jogo salvo
+f4a61331a3 Exporte um arquivo de jogo salvo pelo diário e importe no aparelho novo. Importar substitui o jogo salvo atual, então guarde uma cópia antes. Às vezes um backup do sistema recupera os dados, mas para uma transferência segura recomendamos exportar manualmente. A versão web e o app não sincronizam sozinhos.
+d6fd6d4b08 Exportar uma apresentação
+4a9d7ede3b Use “Salvar” no resultado de uma apresentação ou na lista de gravações do ensaio. O app normalmente exporta m4a, ou WAV se a conversão falhar. A versão web exporta WAV. Escolha o destino na tela de compartilhamento. Nada é gravado pelo microfone.
+8c03a21946 Apagar dados
+dd74448dbe No app, use “Apagar App” nos Ajustes do iOS; na versão web, apague os dados do site no navegador. Exporte antes os jogos salvos de que precisar. Cuide à parte dos arquivos exportados e dos backups do sistema. Começar uma banda nova não apaga as configurações de tela e similares.
+7b2b48b9f2 Custos e conexão
+21e6aae141 Não há compras no app, anúncios nem contas. O app traz todas as peças e amostras de instrumentos. E-mail, sites externos e serviços de compartilhamento escolhidos podem usar conexão.
+30bf188c63 Créditos e licenças
+85893d8d9c Fontes da música, das amostras de instrumentos, das imagens e das fontes tipográficas.
+6376c97463 Música
+1ce32086f4 Obras originais: Dvořák, Sinfonia do Novo Mundo, segundo movimento; Beethoven, Hino à alegria; Offenbach, Orfeu no Inferno; Elgar, Pompa e Circunstância; Verdi, Marcha triunfal; Händel, See, the Conqu'ring Hero Comes; Holst, Júpiter; Brahms, Dança húngara nº 5; Tchaikovsky, Valsa das flores e Cena de O lago dos cisnes; Rossini, abertura de Guilherme Tell; Bizet, Prelúdio de Carmen; Wagner, A cavalgada das valquírias; Vivaldi, A primavera; e Pachelbel, Cânone. Foram arranjadas para a banda deste jogo a partir de partituras de domínio público, com consulta parcial ao PDMX (CC0). As execuções são geradas no aparelho conforme o nível dos integrantes.
+f52f3d9a80 Amostras de instrumentos
+7bda8eb608 VSCO 2 Community Edition e VCSL, da Versilian Studios, e Bear Sax, da Karoryfer Samples, estão sob CC0 1.0. As Musical Instrument Samples dos Electronic Music Studios da Universidade de Iowa são usadas conforme a declaração de uso sem restrições daquele site.
+d1e3e2f5c0 Universidade de Iowa
+d8a465d120 As notas escolhidas foram recortadas, convertidas para mono, alinhadas, ajustadas em volume e postas em loop. Algumas alturas são interpoladas. O bombardino usa amostras de trombone processadas.
+a79192f198 Weresax · saxofone alto
+84ae2f569d As amostras são usadas, conforme a atribuição do repositório, sob 
+aca7621964 . Foram recortadas, convertidas para mono, alinhadas, ajustadas em volume e postas em loop. Isso não significa que o autor endossa este jogo.
+ab0a66d0cd Exemplo de atribuição: Weresax — Karoryfer Samples / via tonejs-instruments / CC BY 3.0 / amostras modificadas.
+11985b2c04 Acústica dos locais e efeitos sonoros
+96d9ec89a8 A reverberação dos locais foi calculada com pyroomacoustics (MIT License) a partir das dimensões e materiais. A biblioteca em si não vem no app. Os aplausos e alguns efeitos foram sintetizados para este jogo.
+e438a84e64 Imagens e ícones
+226715d9b1 Os 100 candidatos a integrante, a professora Asano e a sala de música são imagens fictícias criadas para este jogo com ferramentas de geração de imagens. O ícone do app, os instrumentos e os ícones da interface são próprios. Nenhuma imagem de outra obra foi usada como material.
+f4d3dab8e0 Fontes
+73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One e Share Tech Mono estão incluídas sob a SIL Open Font License 1.1 e reduzidas aos caracteres usados. Os avisos de direitos autorais e as licenças completas vêm abaixo.
+2bc4b0e4ef Diário da banda
+e4878ffe77 Primeiros passos com a professora Asano
+4576c04e5c Naipes e integrantes
+b4f01a3fc5 Níveis da esquerda para a direita: afinação, ritmo, timbre e expressão. Toque num integrante para ver detalhes e ouvir só o som dele.
+74162a326e Procurar integrante
+bf608d462a Buscar por nome
+55b2580e7f Buscar nomes de integrantes
+9276e5407c Limpar busca
+d2244692dc Ano
+f7296b27ad Mostrar todos
+1c9ea985f8 Filtrar por instrumento
+f0547eac2f Resumo dos naipes
+ebacdb1ded História da banda
+a61e12b61b Configurações · som e efeitos
+310719b839 Efeitos sonoros
+7084a5c4b4 Animações
+10b0c69852 “Curto” encurta as cenas especiais e as transições de mês, e pula a cortina e a entrada no palco. “Nenhum” troca as cenas especiais por avisos pequenos e pula os efeitos de cena. Vale só para este aparelho.
+e26fc52bc6 Exportar e importar jogo salvo
+74c53eb880 Antes de apagar o app ou trocar de aparelho, exporte o jogo salvo atual ou copie o código. Depois é só importar e continuar.
+33d70a1503 Salvar em arquivo
+1bb5a28b31 Copiar código
+39db4ba56b Importar: escolha um arquivo salvo ou cole o código. Isso substitui o jogo salvo atual.
+21e01382ff Cole um código que comece com SUIBU1:…
+8fb2690dac Fechar
+09eab5614e Anterior
+1c82bfe6be Integrantes no palco. Quem está tocando acende.
+de7e93c092 O símbolo sob cada rosto é o instrumento. A cor mostra o nível. Quem está tocando acende; vermelho indica nota errada. Contornos pontilhados são lugares vazios. Toque num integrante para ver detalhes.
+d274c6899d Toque aqui com o sinal · mais alto = mais forte, mais baixo = mais suave
+36724bec3c Tocar
+73ef189b71 Mais forte
+014ea6bcf7 Mais suave
+dfc19d5002 Um símbolo de nota vale um tempo; o número são tempos por minuto. O dourado marca o primeiro tempo do compasso. Toque com a luz, seja qual for a cor. “Indicado” é o andamento sugerido. Em trechos, a contagem começa no primeiro tempo do trecho.
+838a2c7180 Andamento atual
+697b6e31bc Indicado
+ec5f55c64b Antes do ensaio
+267f6ec3ed Afinar de ouvido
+7364bad8dd Abaixar um pouco
+aa6ebe6f92 Altura · mais grave à esquerda, mais aguda à direita
+e7ac3e5c9e Subir um pouco
+91571d17e2 Mais grave
+2c5c5266ae Mais aguda
+30e9229616 Afinado!
+68ec68cfd1 As luzes do teatro se apagam
+6f681ec55a Resultados do júri
+fcf35e8132 Trocar de tela
+332878be3c Diário
+c7cdc7462c Prelúdio de Carmen
+2ff6640804 Bizet · Prelúdio da ópera Carmen
+57621a03da G. Bizet · 1875
+735ada1367 Lá maior · Canção do toureiro em Fá maior
+0dabd9b07a A música do cortejo rumo à arena de touros, conhecida de eventos esportivos e da TV. Começa com notas rápidas, brilhantes e leves de toda a banda. Depois vem a Canção do toureiro, suave mas bem cantada. O desafio está nas mudanças rápidas de dinâmica e nas notas rápidas bem iguais.

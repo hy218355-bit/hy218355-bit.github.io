@@ -1,0 +1,109 @@
+3a7786048e Kinder und Änderungen
+92a3f2403d Das Spiel erfasst kein Alter und sammelt keine Informationen von Kindern. Sprich mit einem Elternteil oder Erziehungsberechtigten, bevor du persönliche Informationen in eine Anfrage schreibst. Ändert sich der Umgang mit Informationen, aktualisieren wir diese Seite und die Hinweise in der App.
+44ff6d3faa Kontakt
+cbd27a62fa Betreiber: Yu Studio
+7d10618f09 E-Mail: 
+5978cbf78a Nutzungsbedingungen
+bcab1d3d8c Hinweise zur Nutzung des Spiels und zum Schutz deiner Daten.
+c89cacba47 Geltungsbereich
+2320727c47 Diese Bedingungen gelten für School Band Story von Yu Studio. Für Apps aus dem App Store gilt zusätzlich Apples Standard-Endbenutzer-Lizenzvertrag. Diese Hinweise ersetzen ihn nicht durch eine eigene EULA.
+97dd7940bb Apples Standard-EULA · externe Website
+635f9b2131 Spielen und Kosten
+b8fa313c77 Keine Konten, keine In-App-Käufe, keine Werbung. Die App lässt sich offline spielen. Verbindungskosten für die Webversion, E-Mail, externe Websites oder Dateifreigaben trägst du selbst.
+d18e5869bc Rechte am Spiel und seinen Materialien
+90ddcf1b76 Die Rechte an Programm, Texten, eigenen Bildern und anderen Inhalten liegen beim Betreiber oder den jeweiligen Rechteinhabern. Verwendete Materialien sind unter „Credits und Lizenzen“ aufgeführt; für ihre Nutzung gelten die jeweiligen Lizenzen. Schulen, Figuren und Ereignisse sind fiktiv. Sie stellen keine realen Personen oder Schulen dar, und das Spiel garantiert weder echten Musikunterricht noch echte Juryergebnisse.
+b12fba18a0 Spiel und Auftritte teilen
+6386eaa1f1 Du darfst deine Spielbildschirme, Videos und exportierten Auftritte im Rahmen der Gesetze und der Materiallizenzen zeigen und teilen. Achte die persönlichen Informationen und Rechte anderer und erwecke nicht den Eindruck einer offiziellen Veröffentlichung. Wenn du Auftritte mit Weresax-Samples veröffentlichst, nenne Urheber, Quelle und CC BY 3.0 wie in den Credits.
+fce5bc5a18 Bitte vermeiden
+0876cc0a4f Verletze keine Gesetze oder Rechte anderer, verbreite keine Schadprogramme, gib dich in Anfragen nicht als jemand anderes aus und störe weder den Betreiber noch die Vertriebsdienste.
+53c3b0e903 Deine Daten schützen
+96e5ddb788 Der Fortschritt wird auf deinem Gerät gespeichert. Er kann durch Löschen, Gerätedefekte oder das Löschen von Browserdaten verloren gehen. Sichere ab und zu eine Kopie an anderer Stelle über „Spielstand exportieren und importieren“ im Journal. Funktion auf allen Geräten und Datenwiederherstellung können nicht garantiert werden.
+cdd82f2095 Updates und Haftung
+3daf3d3d1b Funktionen, Darstellung und Inhalte können sich durch Fehlerbehebungen und andere Updates ändern. Wichtige Änderungen werden in der App oder auf den Supportseiten angekündigt. Diese Bedingungen schließen die Haftung des Betreibers für Vorsatz oder grobe Fahrlässigkeit nicht aus, ebenso wenig eine Haftung, die gesetzlich nicht ausgeschlossen oder beschränkt werden kann, auch nach dem japanischen Verbrauchervertragsgesetz. Gesetzliche Rechte der Nutzer bleiben unberührt.
+4f9fa595ed Anwendbares Recht und Kontakt
+8bf6ba3652 Diese Bedingungen unterliegen japanischem Recht. Bei Fragen wende dich an Yu Studio (
+b4300a4c51 ). Zum Umgang mit Informationen siehe die Datenschutzerklärung.
+c48a876870 Support und Kontakt
+fc2faedd2d Hilfe bei Problemen und Kontaktdaten.
+bd815c0600 Nenne uns nach Möglichkeit dein Gerät, die Systemversion, was passiert ist und was du direkt davor getan hast. Echter Name und Spielstand sind nicht nötig. Achte darauf, dass auf Screenshots keine persönlichen Informationen zu sehen sind. Antworten können etwas dauern. Für E-Mail brauchst du eine eingerichtete Mail-App und eine Verbindung.
+b53378c221 Kein oder leiser Ton
+74d97d0bec Prüfe die Lautstärke von Gerät und Kopfhörern sowie die Audioausgabe, auch Bluetooth. Die App spielt auch im Stummmodus Ton ab. Erscheint bei der Probe „Erneut versuchen“, probier es aus. Hilft das nicht, stoppe die Wiedergabe und öffne die App neu.
+a176ed39c2 Wiedergabe durch Anruf oder andere App gestoppt
+0509b8ec88 Kehre zur App zurück und prüfe die Wiedergabe. Kommt der Ton nicht zurück, stoppe und starte erneut. Während des Auftritts wird die automatische Sperre verhindert, doch manuelles Sperren oder Anrufe können den Ton stoppen.
+4d4f059df0 Gerät wechseln und Spielstand sichern
+f4a61331a3 Exportiere im Journal eine Spielstanddatei und importiere sie auf dem neuen Gerät. Der Import ersetzt den aktuellen Spielstand, also sichere vorher eine Kopie. Manchmal stellt ein Systembackup die Daten wieder her, für eine zuverlässige Übertragung empfehlen wir aber den manuellen Export. Web- und App-Version synchronisieren sich nicht automatisch.
+d6fd6d4b08 Einen Auftritt exportieren
+4a9d7ede3b Nutze „Speichern“ bei einem Auftrittsergebnis oder in der Aufnahmeliste der Probe. Die App exportiert normalerweise m4a, bei fehlgeschlagener Umwandlung WAV. Die Webversion exportiert WAV. Das Ziel wählst du im Teilen-Menü. Es wird nichts über das Mikrofon aufgenommen.
+8c03a21946 Daten löschen
+dd74448dbe In der App „App löschen“ in den iOS-Einstellungen wählen, in der Webversion die Websitedaten im Browser löschen. Exportiere vorher benötigte Spielstände. Exportierte Dateien und Systembackups verwaltest du separat. Ein Neustart mit einer neuen Band löscht Anzeigeeinstellungen und Ähnliches nicht.
+7b2b48b9f2 Kosten und Verbindung
+21e6aae141 Keine In-App-Käufe, keine Werbung, keine Konten. Die App enthält alle Stücke und Instrumentenaufnahmen. E-Mail, externe Websites und gewählte Teilen-Dienste können eine Verbindung nutzen.
+30bf188c63 Credits und Lizenzen
+85893d8d9c Quellen für Musik, Instrumentenaufnahmen, Bilder und Schriften.
+6376c97463 Musik
+1ce32086f4 Originalwerke: Dvořák, Sinfonie „Aus der Neuen Welt“, 2. Satz; Beethoven, „Ode an die Freude“; Offenbach, „Orpheus in der Unterwelt“; Elgar, „Pomp and Circumstance“; Verdi, Triumphmarsch; Händel, „Tochter Zion“ (See, the Conqu'ring Hero Comes); Holst, „Jupiter“; Brahms, Ungarischer Tanz Nr. 5; Tschaikowski, Blumenwalzer und Szene aus „Schwanensee“; Rossini, Ouvertüre zu „Wilhelm Tell“; Bizet, Vorspiel zu „Carmen“; Wagner, „Walkürenritt“; Vivaldi, „Der Frühling“; und Pachelbel, Kanon. Sie wurden auf Grundlage gemeinfreier Partituren für die Band dieses Spiels arrangiert, teils unter Heranziehung von PDMX (CC0). Die Auftritte werden auf dem Gerät nach dem Können der Mitglieder erzeugt.
+f52f3d9a80 Instrumentenaufnahmen
+7bda8eb608 VSCO 2 Community Edition und VCSL von Versilian Studios sowie Bear Sax von Karoryfer Samples stehen unter CC0 1.0. Die Musical Instrument Samples der Electronic Music Studios der University of Iowa werden gemäß der dortigen Erklärung zur uneingeschränkten Nutzung verwendet.
+d1e3e2f5c0 University of Iowa
+d8a465d120 Ausgewählte Töne wurden geschnitten, in Mono umgewandelt, ausgerichtet, im Pegel angepasst und geloopt. Einige Tonhöhen sind interpoliert. Das Euphonium nutzt bearbeitete Posaunenaufnahmen.
+a79192f198 Weresax · Altsaxofon
+84ae2f569d Die Samples werden gemäß der Namensnennung des Repositorys verwendet unter 
+aca7621964 . Sie wurden geschnitten, in Mono umgewandelt, ausgerichtet, im Pegel angepasst und geloopt. Das bedeutet nicht, dass der Urheber dieses Spiel empfiehlt.
+ab0a66d0cd Beispiel für die Namensnennung: Weresax — Karoryfer Samples / via tonejs-instruments / CC BY 3.0 / Samples bearbeitet.
+11985b2c04 Raumakustik und Soundeffekte
+96d9ec89a8 Der Hall der Säle wurde mit pyroomacoustics (MIT License) aus Raummaßen und Materialien berechnet. Die Bibliothek selbst ist nicht in der App enthalten. Applaus und einige Effekte wurden für dieses Spiel synthetisiert.
+e438a84e64 Bilder und Symbole
+226715d9b1 Die 100 Mitgliederkandidaten, Frau Asano und der Musikraum sind fiktive Bilder, die für dieses Spiel mit Bildgenerierungswerkzeugen erstellt wurden. App-Symbol, Instrumente und Oberflächensymbole sind eigene Werke. Bilder anderer Werke wurden nicht als Material verwendet.
+f4d3dab8e0 Schriften
+73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One und Share Tech Mono sind unter der SIL Open Font License 1.1 enthalten und auf die verwendeten Zeichen reduziert. Urheberrechtshinweise und vollständige Lizenzen folgen unten.
+2bc4b0e4ef Bandjournal
+e4878ffe77 Einstieg mit Frau Asano
+4576c04e5c Register und Mitglieder
+b4f01a3fc5 Stufen von links nach rechts: Intonation, Rhythmus, Klang und Ausdruck. Tippe auf ein Mitglied für Details und um nur seinen Klang zu hören.
+74162a326e Mitglied suchen
+bf608d462a Nach Namen suchen
+55b2580e7f Mitgliedernamen durchsuchen
+9276e5407c Suche löschen
+d2244692dc Klasse
+f7296b27ad Alle anzeigen
+1c9ea985f8 Nach Instrument filtern
+f0547eac2f Registerübersicht
+ebacdb1ded Bandgeschichte
+a61e12b61b Einstellungen · Ton und Effekte
+310719b839 Soundeffekte
+7084a5c4b4 Animationen
+10b0c69852 „Kurz“ verkürzt Sonderszenen und Monatsübergänge und überspringt Vorhang und Bühneneinzug. „Keine“ ersetzt Sonderszenen durch kleine Hinweise und überspringt Szeneneffekte. Diese Einstellung gilt nur für dieses Gerät.
+e26fc52bc6 Spielstand exportieren und importieren
+74c53eb880 Bevor du die App löschst oder das Gerät wechselst, exportiere den aktuellen Spielstand oder kopiere seinen Code. Später kannst du ihn importieren und weiterspielen.
+33d70a1503 In Datei speichern
+1bb5a28b31 Code kopieren
+39db4ba56b Importieren: Wähle eine gespeicherte Datei oder füge den Code ein. Der aktuelle Spielstand wird ersetzt.
+21e01382ff Code einfügen, der mit SUIBU1:… beginnt
+8fb2690dac Schließen
+09eab5614e Zurück
+1c82bfe6be Mitglieder auf der Bühne. Wer spielt, leuchtet.
+de7e93c092 Das Symbol unter jedem Gesicht ist das Instrument. Die Farbe zeigt die Stufe. Wer spielt, leuchtet; rot heißt falscher Ton. Gestrichelte Umrisse sind freie Plätze. Tippe auf ein Mitglied für Details.
+d274c6899d Hier im Takt der Signale tippen · oben lauter, unten leiser
+36724bec3c Tippen
+73ef189b71 Lauter
+014ea6bcf7 Leiser
+dfc19d5002 Ein Notensymbol ist ein Schlag; die Zahl gibt Schläge pro Minute an. Gold markiert den ersten Schlag im Takt. Tippe mit dem Licht, egal in welcher Farbe. „Vorgabe“ ist das empfohlene Tempo. Bei Abschnitten wird ab deren erstem Schlag gezählt.
+838a2c7180 Aktuelles Tempo
+697b6e31bc Vorgabe
+ec5f55c64b Vor der Probe
+267f6ec3ed Nach Gehör stimmen
+7364bad8dd Etwas tiefer
+aa6ebe6f92 Tonhöhe · links tiefer, rechts höher
+e7ac3e5c9e Etwas höher
+91571d17e2 Tiefer
+2c5c5266ae Höher
+30e9229616 Stimmt!
+68ec68cfd1 Das Licht im Saal wird gedimmt
+6f681ec55a Juryergebnisse
+fcf35e8132 Ansicht wechseln
+332878be3c Journal
+c7cdc7462c Carmen-Vorspiel
+2ff6640804 Bizet · Vorspiel aus der Oper „Carmen“
+57621a03da G. Bizet · 1875
+735ada1367 A-Dur · Torero-Lied in F-Dur
+0dabd9b07a Die Musik des Einzugs in die Stierkampfarena, bekannt aus Sport und Fernsehen. Sie beginnt mit hellen, leicht federnden schnellen Noten der ganzen Band. Dann folgt das Torero-Lied, leise, aber klar gesungen. Die Herausforderung: schnelle Wechsel der Dynamik und gleichmäßige schnelle Noten.
