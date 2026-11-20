@@ -1,0 +1,53 @@
+499125897d Lycée Minato
+dadcaa7836 Lycée Kawanishi
+63b6f46c86 Lycée Shiosai
+6e39a332de Lycée Hoshino Gakuen
+524f4a7d37 Lycée Asahidai
+aef6ceea88 En {0}, vous avez été muté à {1} et avez pris en charge l'orchestre. Il n'avait plus de membres, mais cinq élèves de première année viennent d'arriver. Commencez par leur attribuer des instruments.
+3060ff8692 L'effet du travail reste à +{0} %.
+6f525a124b L'effet du travail passe à +{0} %.
+9e98791a2c Le savoir-faire passe au Lv{0} ({1}). {2}
+80c4770bb9 La leçon d'un ancien
+e6ed81a22f Surtout pour {0}, 
+3f279d678c {0}, un ancien, est passé à la salle de musique : « Laissez-moi enseigner aux plus jeunes. » {1}jusqu'à quatre membres peuvent en profiter.
+c23e959794 Les élèves du même pupitre que l'ancien apprennent directement les astuces de l'instrument
+b63a7375d9 A appris auprès d'un ancien revenu enseigner.
+7e11a08168 {0} a entendu de tout près le son de l'ancien. Quelqu'un a dit : « Un jour, moi aussi, je veux revenir enseigner. »
+300ef73fd2 {0} {1} · premier morceau
+4ff78d5f9e  (deuxième morceau)
+bbea1532fa Premier morceau
+77146659b8 Deuxième morceau
+df2121cdc2 Habitués du national
+f7ea3810e6 Gagner l'or au national trois ans de suite
+fe09adf2e2 Tous les morceaux imposés
+d38d4af875 Gagner l'or avec les six morceaux imposés
+5f148d2f9e Un rival à la hauteur
+f487a748c6 Battre le lycée rival lors de cinq années différentes
+ca89fa3510 Cinq promos parties
+41c8a76367 Voir partir cinq promos de diplômés
+2533801f03 Un ancien revient
+7b51f5f62e Qu'un ancien revienne enseigner aux plus jeunes
+ae30809dc1 Tous au rang B ou plus
+09a1313eea Avec 30 membres ou plus, tous ceux qui ont une place atteignent B ou plus dans les quatre compétences
+4f138b9c27 Vingt ans de direction
+6efd7fe133 Diriger des orchestres pendant vingt ans · les années dans d'autres lycées comptent
+a5c49bb41f Orchestre du {0} · {1}
+ad0b72b6a4 Une fois la marque dépassée, des élèves voudront rejoindre l'orchestre
+712d39e814 {0} rêves se sont réalisés
+7afbc290b4 Tous{0}
+4a6071017f Pupitre{0}
+bac72fd0c6 Travail de {0} cette semaine
+1701458cf4 {0} ({1}–{2})
+049f20c039 Parcours : {0} → {1} (depuis {2})
+23bb6b6076 {0} est terminé. Ensuite : {1}.
+f31b2d8116 {0} est terminé. Ensuite, vous dirigez {1}.
+ec94e2869f La mutation est possible une fois la première année terminée.
+2191c9078b Appuyez encore pour effacer la sauvegarde actuelle et recommencer en avril de la première année.
+43abf45e7d Appuyez encore pour recommencer dans un autre lycée en {0}. Votre lycée actuel restera dans votre parcours.
+ac84c81b97 Écoutez l'enregistrement d'avril au même tempo, avec le même phrasé, la même salle et le même court passage qu'aujourd'hui. Musiciens et instruments restent ceux de l'époque. Les changements d'énergie et d'effectif s'entendent aussi.
+be33ec266b « Le son de l'an dernier » est la formation du dernier concours de l'an dernier jouant le morceau actuel avec le déchiffrage d'aujourd'hui.
+7643939afc Les enregistrements et les fiches des membres ne changent pas.
+8eb647ab36 Recommencer · être muté
+3609c10060 « Recommencer » efface la sauvegarde actuelle et repart d'avril de la première année. « Mutation » conserve votre savoir-faire et vos succès, et vous fait reconstruire un orchestre inactif dans un autre lycée dès l'année suivante.
+244972559b Être muté dans un autre lycée
+1169378e25 School Band Story · Version 1.1 · © Yu Studio

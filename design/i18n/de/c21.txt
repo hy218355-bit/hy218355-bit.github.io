@@ -1,0 +1,53 @@
+499125897d Minato-Oberschule
+dadcaa7836 Kawanishi-Oberschule
+63b6f46c86 Shiosai-Oberschule
+6e39a332de Hoshino-Gakuen-Oberschule
+524f4a7d37 Asahidai-Oberschule
+aef6ceea88 {0} bist du an die {1} gewechselt und betreust dort die Band. Sie hatte keine Mitglieder mehr, doch fünf Erstklässler sind eingetreten. Verteile zuerst die Instrumente.
+3060ff8692 Der Übungseffekt bleibt bei +{0} %.
+6f525a124b Der Übungseffekt steigt auf +{0} %.
+9e98791a2c Die Erfahrung ist auf Lv{0} ({1}) gestiegen. {2}
+80c4770bb9 Unterricht durch Ehemalige
+e6ed81a22f Vor allem für {0}: 
+3f279d678c {0}, ein Ehemaliger, schaute im Musikraum vorbei: „Lasst mich die Jüngeren unterrichten.“ {1}bis zu vier Mitglieder können mitmachen.
+c23e959794 Wer im selben Register wie der Ehemalige spielt, lernt die Kniffe des Instruments aus erster Hand
+b63a7375d9 Von einem Ehemaligen unterrichtet worden, der zurückkam.
+7e11a08168 {0} hörte den Klang des Ehemaligen aus nächster Nähe. Jemand sagte: „Irgendwann will ich auch zurückkommen und unterrichten.“
+300ef73fd2 {0} {1} · erstes Stück
+4ff78d5f9e  (zweites Stück)
+bbea1532fa Erstes Stück
+77146659b8 Zweites Stück
+df2121cdc2 Stammgast beim Bundeswettbewerb
+f7ea3810e6 Drei Jahre in Folge Gold beim Bundeswettbewerb
+fe09adf2e2 Alle Pflichtstücke
+d38d4af875 Mit allen sechs Pflichtstücken Gold gewinnen
+5f148d2f9e Ebenbürtiger Rivale
+f487a748c6 Die Rivalenschule in fünf verschiedenen Jahren schlagen
+ca89fa3510 Fünf Jahrgänge verabschiedet
+41c8a76367 Fünf Abschlussjahrgänge verabschieden
+2533801f03 Ein Ehemaliger kehrt zurück
+7b51f5f62e Ein Ehemaliger kommt, um die Jüngeren zu unterrichten
+ae30809dc1 Alle auf B oder höher
+09a1313eea In einer Band mit 30 oder mehr Mitgliedern haben alle mit Platz in allen vier Fähigkeiten B oder höher
+4f138b9c27 Zwanzig Jahre Betreuung
+6efd7fe133 Zwanzig Jahre Bands betreuen · Jahre an anderen Schulen zählen mit
+a5c49bb41f Band der {0} · {1}
+ad0b72b6a4 Ist die Marke überschritten, kommen Schüler, die beitreten wollen
+712d39e814 {0} Träume wurden wahr
+7afbc290b4 Alle{0}
+4a6071017f Register{0}
+bac72fd0c6 Übung von {0} diese Woche
+1701458cf4 {0} ({1}–{2})
+049f20c039 Laufbahn: {0} → {1} (seit {2})
+23bb6b6076 {0} ist vorbei. Weiter: {1}.
+f31b2d8116 {0} ist vorbei. Als Nächstes dirigierst du {1}.
+ec94e2869f Ein Wechsel ist erst nach dem ersten Jahr möglich.
+2191c9078b Noch einmal tippen, um den aktuellen Spielstand zu löschen und im April des ersten Jahres neu zu beginnen.
+43abf45e7d Noch einmal tippen, um {0} an einer anderen Schule zu beginnen. Die jetzige Schule bleibt in deiner Laufbahn.
+ac84c81b97 Hör die Aufnahme vom April im selben Tempo, mit derselben Phrasierung, im selben Saal und mit demselben kurzen Ausschnitt wie heute. Spieler und Instrumente bleiben wie damals. Auch Änderungen bei Ausdauer und Besetzung sind zu hören.
+be33ec266b „Klang vom letzten Jahr“ ist die Besetzung des letzten Wettbewerbs im Vorjahr, die das aktuelle Stück mit der heutigen Notenkenntnis spielt.
+7643939afc Aufnahmen und Mitgliederdaten ändern sich nicht.
+8eb647ab36 Neu beginnen · Schule wechseln
+3609c10060 „Neu beginnen“ löscht den aktuellen Spielstand und startet wieder im April des ersten Jahres. „Wechsel“ behält deine Erfahrung und Erfolge und lässt dich ab dem nächsten Schuljahr an einer anderen Schule eine ruhende Band neu aufbauen.
+244972559b An eine andere Schule wechseln
+1169378e25 School Band Story · Version 1.1 · © Yu Studio

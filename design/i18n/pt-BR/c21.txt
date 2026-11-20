@@ -1,0 +1,53 @@
+499125897d Colégio Minato
+dadcaa7836 Colégio Kawanishi
+63b6f46c86 Colégio Shiosai
+6e39a332de Colégio Hoshino Gakuen
+524f4a7d37 Colégio Asahidai
+aef6ceea88 Em {0}, você foi transferido para o {1} e assumiu a banda. Ela tinha ficado sem integrantes, mas cinco alunos do 1º ano entraram. Comece definindo os instrumentos.
+3060ff8692 O efeito do treino continua em +{0}%.
+6f525a124b O efeito do treino subiu para +{0}%.
+9e98791a2c A experiência subiu para Lv{0} ({1}). {2}
+80c4770bb9 Aula de um ex-aluno
+e6ed81a22f Com foco em {0}, 
+3f279d678c {0}, ex-aluno, apareceu na sala de música: “Deixem eu ensinar os mais novos.” {1}até quatro integrantes podem participar.
+c23e959794 Quem é do mesmo naipe do ex-aluno aprende os macetes do instrumento direto com ele
+b63a7375d9 Aprendeu com um ex-aluno que voltou para ensinar.
+7e11a08168 {0} ouviu de pertinho o som do ex-aluno. Alguém disse: “Um dia eu também quero voltar para ensinar.”
+300ef73fd2 {0} {1} · primeira peça
+4ff78d5f9e  (segunda peça)
+bbea1532fa Primeira peça
+77146659b8 Segunda peça
+df2121cdc2 Figurinha do nacional
+f7ea3810e6 Ganhar ouro no nacional três anos seguidos
+fe09adf2e2 Todas as peças obrigatórias
+d38d4af875 Ganhar ouro com as seis peças obrigatórias
+5f148d2f9e Um rival à altura
+f487a748c6 Vencer a escola rival em cinco anos diferentes
+ca89fa3510 Cinco turmas formadas
+41c8a76367 Despedir-se de cinco turmas de formandos
+2533801f03 Um ex-aluno volta
+7b51f5f62e Ter um ex-aluno voltando para ensinar os mais novos
+ae30809dc1 Todos em B ou mais
+09a1313eea Com 30 integrantes ou mais, todos que têm lugar chegam a B ou mais nas quatro habilidades
+4f138b9c27 Vinte anos à frente
+6efd7fe133 Comandar bandas por vinte anos · anos em outras escolas contam
+a5c49bb41f Banda do {0} · {1}
+ad0b72b6a4 Passando da marca, chegam alunos querendo entrar
+712d39e814 {0} sonhos se realizaram
+7afbc290b4 Todos{0}
+4a6071017f Naipe{0}
+bac72fd0c6 Treino de {0} nesta semana
+1701458cf4 {0} ({1}–{2})
+049f20c039 Trajetória: {0} → {1} (desde {2})
+23bb6b6076 {0} terminou. Agora: {1}.
+f31b2d8116 {0} terminou. Agora você rege {1}.
+ec94e2869f A transferência só é possível depois do primeiro ano.
+2191c9078b Toque de novo para apagar o jogo salvo atual e recomeçar em abril do primeiro ano.
+43abf45e7d Toque de novo para começar em outra escola em {0}. A escola atual fica na sua trajetória.
+ac84c81b97 Ouça a gravação de abril com o mesmo andamento, fraseado, local e trecho curto de hoje. Músicos e instrumentos ficam como eram. Mudanças de energia e de número de integrantes também aparecem no som.
+be33ec266b “Som do ano passado” é a formação do último concurso do ano passado tocando a peça atual com o nível de leitura de hoje.
+7643939afc As gravações e os registros dos integrantes não mudam.
+8eb647ab36 Recomeçar · transferir-se
+3609c10060 “Recomeçar” apaga o jogo salvo atual e volta para abril do primeiro ano. “Transferência” mantém sua experiência e conquistas e permite reconstruir uma banda parada em outra escola a partir do ano seguinte.
+244972559b Transferir-se para outra escola
+1169378e25 School Band Story · Versão 1.1 · © Yu Studio

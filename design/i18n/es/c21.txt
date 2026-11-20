@@ -1,0 +1,53 @@
+499125897d Instituto Minato
+dadcaa7836 Instituto Kawanishi
+63b6f46c86 Instituto Shiosai
+6e39a332de Instituto Hoshino Gakuen
+524f4a7d37 Instituto Asahidai
+aef6ceea88 En {0}, te trasladaste a {1} y te hiciste cargo de la banda. Se había quedado sin miembros, pero han llegado cinco alumnos de primero. Empieza por asignarles instrumentos.
+3060ff8692 El efecto de la práctica sigue en +{0}%.
+6f525a124b El efecto de la práctica sube a +{0}%.
+9e98791a2c La experiencia docente subió a Lv{0} ({1}). {2}
+80c4770bb9 Clase de un exalumno
+e6ed81a22f Centrándose en {0}, 
+3f279d678c {0}, exalumno, se pasó por el aula de música: «Déjenme enseñar a los menores». {1}pueden participar hasta cuatro miembros.
+c23e959794 Quienes son de la sección del exalumno aprenden de primera mano los trucos del instrumento
+b63a7375d9 Aprendió del instrumento con un exalumno que volvió a enseñar.
+7e11a08168 {0} escuchó de cerca el sonido del exalumno. Alguien dijo: «Algún día yo también quiero volver a enseñar».
+300ef73fd2 {0} {1} · primera obra
+4ff78d5f9e  (segunda obra)
+bbea1532fa Primera obra
+77146659b8 Segunda obra
+df2121cdc2 Habituales del nacional
+f7ea3810e6 Ganar oro en el nacional tres años seguidos
+fe09adf2e2 Todas las obras obligatorias
+d38d4af875 Ganar oro con las seis obras obligatorias
+5f148d2f9e Un rival a la altura
+f487a748c6 Vencer a la escuela rival en cinco años distintos
+ca89fa3510 Cinco generaciones despedidas
+41c8a76367 Despedir a cinco generaciones de graduados
+2533801f03 Vuelve un exalumno
+7b51f5f62e Que un exalumno vuelva a enseñar a los menores
+ae30809dc1 Todos en B o más
+09a1313eea Con 30 miembros o más, todos los que tienen puesto alcanzan B o más en las cuatro habilidades
+4f138b9c27 Veinte años al frente
+6efd7fe133 Dirigir bandas durante veinte años · cuentan los años en otras escuelas
+a5c49bb41f Banda del {0} · {1}
+ad0b72b6a4 Al pasar la marca, llegarán alumnos que quieren entrar
+712d39e814 Se cumplieron {0} sueños
+7afbc290b4 Todos{0}
+4a6071017f Sección{0}
+bac72fd0c6 Práctica de {0} esta semana
+1701458cf4 {0} ({1}–{2})
+049f20c039 Trayectoria: {0} → {1} (desde {2})
+23bb6b6076 Terminó {0}. Ahora: {1}.
+f31b2d8116 Terminó {0}. Ahora diriges {1}.
+ec94e2869f Podrás trasladarte cuando termine tu primer año.
+2191c9078b Pulsa de nuevo para borrar la partida actual y empezar desde abril del primer año.
+43abf45e7d Pulsa de nuevo para empezar en otra escuela en {0}. Tu escuela actual quedará en tu trayectoria.
+ac84c81b97 Escucha la grabación de abril con el mismo tempo, fraseo, sala y fragmento corto que hoy. Los músicos y sus instrumentos son los de entonces. Los cambios de energía y de número también se notan en el sonido.
+be33ec266b «Sonido del año pasado» es la formación del último concurso del año pasado tocando la obra actual con el nivel de lectura de hoy.
+7643939afc Las grabaciones y los datos de los miembros no cambian.
+8eb647ab36 Reiniciar · trasladarse
+3609c10060 «Empezar de nuevo» borra la partida actual y vuelve a abril del primer año. «Trasladarse» conserva tu experiencia docente y tus logros, y te permite reconstruir una banda inactiva en otra escuela desde el curso siguiente.
+244972559b Trasladarse a otra escuela
+1169378e25 School Band Story · Versión 1.1 · © Yu Studio

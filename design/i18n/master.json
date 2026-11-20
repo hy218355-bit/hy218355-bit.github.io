@@ -9399,6 +9399,218 @@
 "練習の指示",
 "Practice plan"
 ],
+"499125897d": [
+"県立みなと高校",
+"Minato High School"
+],
+"dadcaa7836": [
+"市立川西高校",
+"Kawanishi High School"
+],
+"63b6f46c86": [
+"県立しおさい高校",
+"Shiosai High School"
+],
+"6e39a332de": [
+"私立星野学園高校",
+"Hoshino Gakuen High School"
+],
+"524f4a7d37": [
+"県立あさひ台高校",
+"Asahidai High School"
+],
+"aef6ceea88": [
+"{0}年度、{1}へ異動して、吹奏楽部の顧問になった。部員がいなくなって休部していた部に、1年生が5人入部してきた。まずは担当する楽器を決めよう。",
+"In {0}, you transferred to {1} and became the band advisor. The club had fallen inactive, but five first years have joined. Start by assigning their instruments."
+],
+"3060ff8692": [
+"部員の練習の効果は +{0}% のまま。",
+"Practice effect stays at +{0}%."
+],
+"6f525a124b": [
+"部員の練習の効果が +{0}% になった。",
+"Practice effect is now +{0}%."
+],
+"9e98791a2c": [
+"顧問の指導力が Lv{0}（{1}）に上がった。{2}",
+"Coaching rose to Lv{0} ({1}). {2}"
+],
+"80c4770bb9": [
+"卒業生の指導",
+"A graduate's lesson"
+],
+"e6ed81a22f": [
+"{0}を中心に、",
+"Focusing on {0}, "
+],
+"3f279d678c": [
+"卒業生の{0}さんが、音楽室に顔を出した。「後輩に、教えさせてください」。{1}部員を4人まで見てもらえる。",
+"{0}, a graduate, stopped by the music room: “Let me teach the younger players.” {1}up to four members can join."
+],
+"c23e959794": [
+"卒業生と同じパートの子は、その楽器のこつを直に教わる",
+"Players in the graduate's section learn the instrument's tricks firsthand"
+],
+"b63a7375d9": [
+"卒業生の先輩に、楽器を教わった。",
+"Learned from a graduate who came back to teach."
+],
+"7e11a08168": [
+"{0}は、先輩の音をすぐ近くで聴いた。「自分もいつか、教えに来たい」と言う子がいた。",
+"{0} heard the graduate's sound up close. One player said, “Someday I want to come back and teach too.”"
+],
+"300ef73fd2": [
+"{0} {1}（1曲目）",
+"{0} {1} · first piece"
+],
+"4ff78d5f9e": [
+"（2曲目）",
+" (second piece)"
+],
+"bbea1532fa": [
+"1曲目",
+"First piece"
+],
+"77146659b8": [
+"2曲目",
+"Second piece"
+],
+"df2121cdc2": [
+"全国の常連",
+"Nationals regular"
+],
+"f7ea3810e6": [
+"全国大会で、3年続けて金賞をとる",
+"Win gold at nationals three years in a row"
+],
+"fe09adf2e2": [
+"課題曲をすべて",
+"Every set piece"
+],
+"d38d4af875": [
+"6つの課題曲すべてで、金賞をとる",
+"Win gold with all six set pieces"
+],
+"5f148d2f9e": [
+"ライバルの好敵手",
+"A worthy rival"
+],
+"f487a748c6": [
+"ライバル校に、5つの年で勝つ",
+"Beat your rival school in five different years"
+],
+"ca89fa3510": [
+"5つの代を送る",
+"Five classes sent off"
+],
+"41c8a76367": [
+"卒業生を、5つの代ぶん送り出す",
+"See five classes graduate"
+],
+"2533801f03": [
+"卒業生が帰ってきた",
+"A graduate returns"
+],
+"7b51f5f62e": [
+"卒業生が、後輩を教えに来てくれる",
+"Have a graduate come back to teach younger players"
+],
+"ae30809dc1": [
+"全員がBランク以上",
+"Everyone at B or above"
+],
+"09a1313eea": [
+"30人以上の部で、席のある部員が全員、4つの力すべてBランク以上",
+"With 30 or more members, every seated player has B or higher in all four skills"
+],
+"4f138b9c27": [
+"20年目の顧問",
+"Twenty years as advisor"
+],
+"6efd7fe133": [
+"顧問を20年続ける（異動した学校の年も数える）",
+"Lead bands for twenty years · years at other schools count"
+],
+"a5c49bb41f": [
+"{0} 吹奏楽部　{1}年度",
+"{0} Band · {1}"
+],
+"ad0b72b6a4": [
+"印をこえると、入部したい生徒が来る",
+"Pass the mark and new students will want to join"
+],
+"712d39e814": [
+"{0}人の夢が、かなった",
+"{0} dreams came true"
+],
+"7afbc290b4": [
+"全員{0}",
+"Everyone{0}"
+],
+"4a6071017f": [
+"パート{0}",
+"Section{0}"
+],
+"bac72fd0c6": [
+"{0}の今週の練習",
+"{0}'s practice this week"
+],
+"1701458cf4": [
+"{0}（{1}〜{2}年度）",
+"{0} ({1}–{2})"
+],
+"049f20c039": [
+"経歴：{0} → {1}（{2}年度〜）",
+"Career: {0} → {1} (from {2})"
+],
+"23bb6b6076": [
+"{0}が終わった。続けて{1}。",
+"{0} is over. Next: {1}."
+],
+"f31b2d8116": [
+"{0}が終わった。続けて、{1}を指揮する。",
+"{0} is over. Next, you conduct {1}."
+],
+"ec94e2869f": [
+"異動できるのは、1年目が終わってから。",
+"You can transfer after finishing your first year."
+],
+"2191c9078b": [
+"もう一度押すと、いまのセーブを消して、最初の年度の4月から始めます。",
+"Press again to erase the current save and start over from April of the first year."
+],
+"43abf45e7d": [
+"もう一度押すと、{0}年度から別の学校で始めます。いまの学校のことは、経歴に残ります。",
+"Press again to start at another school in {0}. Your current school stays in your career history."
+],
+"ac84c81b97": [
+"4月の記録を、今と同じテンポ・抑揚・会場・短い範囲で聴きます。部員と担当は、その時のまま。体力や人数の変化も音に出ます。",
+"Hear April's recording at the same tempo, phrasing, venue and short passage as today. Players and instruments stay as they were then. Changes in stamina and numbers are part of the sound too."
+],
+"be33ec266b": [
+"「去年の音」は、去年の最後のコンクールの部員が、いまの曲を今と同じ譜読みで吹いた音です。",
+"“Last year's sound” is last year's final competition lineup playing the current piece at today's reading level."
+],
+"7643939afc": [
+"録音と部員の記録は変わりません。",
+"Recordings and member records are unchanged."
+],
+"8eb647ab36": [
+"やり直す・異動する",
+"Restart · transfer"
+],
+"3609c10060": [
+"「最初から」は、いまのセーブを消して、最初の年度の4月から。「異動」は、顧問の指導力と実績を持ったまま、次の年度から別の学校で休部明けの部を一から育てる。",
+"“Start over” erases the current save and begins again from April of the first year. “Transfer” keeps your coaching and achievements and lets you rebuild an inactive band at another school from the next school year."
+],
+"244972559b": [
+"別の学校へ異動する",
+"Transfer to another school"
+],
+"1169378e25": [
+"吹奏楽部のつくりかた · バージョン 1.1 · © Yu Studio",
+"School Band Story · Version 1.1 · © Yu Studio"
+],
 "23d72c974d": [
 "フルートやダブルリード",
 "Flute and double reeds"
