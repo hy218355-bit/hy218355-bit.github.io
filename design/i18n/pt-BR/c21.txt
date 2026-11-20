@@ -12,7 +12,7 @@ e6ed81a22f Com foco em {0},
 3f279d678c {0}, ex-aluno, apareceu na sala de música: “Deixem eu ensinar os mais novos.” {1}até quatro integrantes podem participar.
 c23e959794 Quem é do mesmo naipe do ex-aluno aprende os macetes do instrumento direto com ele
 b63a7375d9 Aprendeu com um ex-aluno que voltou para ensinar.
-7e11a08168 {0} ouviu de pertinho o som do ex-aluno. Alguém disse: “Um dia eu também quero voltar para ensinar.”
+7e11a08168 {0}: o som do ex-aluno, ouvido de pertinho. Alguém disse: “Um dia eu também quero voltar para ensinar.”
 300ef73fd2 {0} {1} · primeira peça
 4ff78d5f9e  (segunda peça)
 bbea1532fa Primeira peça

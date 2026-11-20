@@ -12,7 +12,7 @@ e6ed81a22f Vor allem für {0}:
 3f279d678c {0}, ein Ehemaliger, schaute im Musikraum vorbei: „Lasst mich die Jüngeren unterrichten.“ {1}bis zu vier Mitglieder können mitmachen.
 c23e959794 Wer im selben Register wie der Ehemalige spielt, lernt die Kniffe des Instruments aus erster Hand
 b63a7375d9 Von einem Ehemaligen unterrichtet worden, der zurückkam.
-7e11a08168 {0} hörte den Klang des Ehemaligen aus nächster Nähe. Jemand sagte: „Irgendwann will ich auch zurückkommen und unterrichten.“
+7e11a08168 {0}: Den Klang des Ehemaligen aus nächster Nähe gehört. Jemand sagte: „Irgendwann will ich auch zurückkommen und unterrichten.“
 300ef73fd2 {0} {1} · erstes Stück
 4ff78d5f9e  (zweites Stück)
 bbea1532fa Erstes Stück

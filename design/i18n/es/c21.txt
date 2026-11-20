@@ -12,7 +12,7 @@ e6ed81a22f Centrándose en {0},
 3f279d678c {0}, exalumno, se pasó por el aula de música: «Déjenme enseñar a los menores». {1}pueden participar hasta cuatro miembros.
 c23e959794 Quienes son de la sección del exalumno aprenden de primera mano los trucos del instrumento
 b63a7375d9 Aprendió del instrumento con un exalumno que volvió a enseñar.
-7e11a08168 {0} escuchó de cerca el sonido del exalumno. Alguien dijo: «Algún día yo también quiero volver a enseñar».
+7e11a08168 {0}: el sonido del exalumno, escuchado de cerca. Alguien dijo: «Algún día yo también quiero volver a enseñar».
 300ef73fd2 {0} {1} · primera obra
 4ff78d5f9e  (segunda obra)
 bbea1532fa Primera obra

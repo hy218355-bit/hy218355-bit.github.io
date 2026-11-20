@@ -12,7 +12,7 @@ e6ed81a22f Surtout pour {0},
 3f279d678c {0}, un ancien, est passé à la salle de musique : « Laissez-moi enseigner aux plus jeunes. » {1}jusqu'à quatre membres peuvent en profiter.
 c23e959794 Les élèves du même pupitre que l'ancien apprennent directement les astuces de l'instrument
 b63a7375d9 A appris auprès d'un ancien revenu enseigner.
-7e11a08168 {0} a entendu de tout près le son de l'ancien. Quelqu'un a dit : « Un jour, moi aussi, je veux revenir enseigner. »
+7e11a08168 {0} : le son de l'ancien, entendu de tout près. Quelqu'un a dit : « Un jour, moi aussi, je veux revenir enseigner. »
 300ef73fd2 {0} {1} · premier morceau
 4ff78d5f9e  (deuxième morceau)
 bbea1532fa Premier morceau

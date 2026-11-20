@@ -57,86 +57,86 @@ f2d70b11cf {0} e o naipe sustentaram um acorde ajustando a altura aos poucos. Qu
 8ec8115e2b Você ganhou num sorteio do comércio do bairro três ingressos para uma orquestra profissional. Pode levar até três integrantes.
 9c902f6c2e Flauta, oboé, fagote, clarinete e trompa podem ouvir de perto o próprio instrumento
 783265aa66 Foi levado a um concerto de orquestra e ouviu como o próprio instrumento canta entre as cordas.
-67dfe03f25 {0} falou do concerto a viagem inteira de volta. A partir do ensaio seguinte, o fraseado mudou um pouco.
+67dfe03f25 {0}: a viagem inteira de volta foi só sobre o concerto. A partir do ensaio seguinte, o fraseado mudou um pouco.
 3a8574a57f Um quinteto de metais
 59ed9c6a12 Chegaram dois convites para um quinteto de metais profissional. Pode levar até dois integrantes.
 d580f0ca46 Trompete, trompa, trombone e graves ouvem de pertinho um som modelo
 ff9970675d Ouviu um quinteto de metais profissional e quis tirar um som igual.
-39a2d0bf70 A partir do dia seguinte, {0} passou mais tempo nas notas longas.
+39a2d0bf70 {0}: a partir do dia seguinte, mais tempo para as notas longas.
 43f109e29f Aula rápida com um profissional
 280988e363 Uma loja de instrumentos oferece uma aula rápida com um músico profissional. Só um integrante pode se inscrever.
 6e177f5edf Quanto mais espaço para crescer, mais proveito
 61b12a1d27 Teve aula com um profissional, que olhou com cuidado os pontos fracos.
-40296f010a {0} encheu a partitura de anotações sobre o que aprendeu.
+40296f010a {0}: a partitura ficou cheia de anotações sobre o que foi aprendido.
 73237ef9dd Dia de regulagem de instrumentos
 0c58609ebf Uma loja de instrumentos faz um dia de regulagem. Até três integrantes podem levar o instrumento.
 0178d45482 Quem ainda tem dificuldade de tirar som vai tocar com muito mais facilidade
 ed141996bf Regulou o instrumento, e o ar passou a entrar fácil.
-17323c63b5 “Não sabia que dava para soar tão fácil”, disse {0}, surpreso.
+17323c63b5 “Não sabia que dava para soar tão fácil.” Que surpresa para {0}.
 ad4f685a17 Oficina de instrumentos numa escola primária
 9b5f0a6308 Uma escola primária vizinha pediu ajuda numa oficina de instrumentos. Dois podem ir.
 f00715c687 Ensinando, os do 2º e 3º ano também repensam o próprio som
 dd20e36193 Ensinou crianças a tocar numa oficina na escola primária.
-18547aeac8 Uma criança que {0} ensinou tirou o primeiro som e pulou de alegria. Na volta: “Ensinar é difícil, mas é divertido.”
+18547aeac8 {0}: uma criança tirou o primeiro som e pulou de alegria. Na volta: “Ensinar é difícil, mas é divertido.”
 d78d7ba235 Jazz ao vivo
 2344ac3653 Uma casa de shows perto da estação tem um show de jazz para todas as idades. Pode levar até três integrantes.
 f85dd5003c Sax, trompete, trombone, graves e percussão sentem o groove de verdade
 99f1f4a0d7 Ouviu jazz ao vivo e sentiu o ritmo no corpo inteiro.
-e2fa6443e7 {0} foi marcando o ritmo com as mãos o caminho todo de volta.
+e2fa6443e7 {0}: o caminho todo de volta marcando o ritmo com as mãos.
 e1badfc4df Ensaio com o coral
 a7d73eb639 O coral convidou a banda para ensaiar canto junto. Até quatro podem ir.
 5e2251285a Quem tem afinação fraca pode achar as notas com a própria voz
 e8c0991362 Cantou com o coral e achou a afinação com a própria voz.
-2ab85b8244 {0} está começando a ouvir a própria nota dentro do acorde.
+2ab85b8244 {0}: já dá para ouvir a própria nota dentro do acorde.
 48a49254a0 Uma entrevista na rádio
 0531c86da6 A rádio local quer entrevistar dois integrantes num programa sobre a banda.
 4d89668ade Boa experiência para quem fica sem jeito na frente dos outros
 3d8e9f5aa4 Apresentou a banda na rádio. Nervoso, mas falou com clareza.
-480df1235f No dia da transmissão, todos se reuniram em volta do rádio da sala de música. Quando a voz de {0} tocou, vieram os aplausos.
+480df1235f No dia da transmissão, todos se reuniram em volta do rádio da sala de música. Quando as vozes ({0}) tocaram, vieram os aplausos.
 433307039c Portas abertas na faculdade de música
 2957d4fae2 Uma faculdade de música abre as portas para visitas. Pode levar dois integrantes.
 20d8b0f364 Um dia especialmente importante para quem está no 3º ano pensando no futuro
 5b0e183d11 Visitou uma faculdade de música e viu gente que treina horas por dia.
-e29ff72e02 {0} se trancou na sala de música assim que voltou: “Aquele pessoal toca horas todo santo dia.”
+e29ff72e02 {0}: na volta, direto para a sala de música. “Aquele pessoal toca horas todo santo dia.”
 3a81c5695a Concerto de um ex-aluno
 68ab31a75f Um ex-aluno convidou a banda para o concerto da banda da faculdade dele. Até três podem ir.
 656a53207c Para os do 1º ano, o som dos veteranos é um ótimo modelo
 9ddbf07a36 Foi ouvir um ex-aluno no concerto da faculdade.
-6739aa5927 {0} ficou feliz quando o ex-aluno disse: “Você está se esforçando.”
+6739aa5927 {0}: o ex-aluno disse “Você está se esforçando”, e a alegria ficou estampada.
 57c9bc5403 Oficina de percussão
 5b5ebaab35 O Centro cultural tem uma oficina de percussão. Até dois podem participar.
 10227452cd Muda o jeito de sentir o ritmo, para a percussão e para os outros instrumentos
 ce6f209d83 Foi a uma oficina de percussão e treinou sentir o “fluxo” da pulsação, não só os “pontos”.
-bcbdce14a2 {0} batia palmas com o metrônomo, tentando sentir o fluxo de cada tempo.
+bcbdce14a2 {0}: palmas com o metrônomo para sentir no corpo o fluxo de cada tempo.
 8a4233fa46 Visita ao teatro do concurso
 a6d0fdcc3b O teatro do concurso oferece uma visita guiada. Até três podem participar.
 724e606cda Ver o palco antes ajuda quem fica nervoso a se acalmar
 a15dcdb87a Visitou o teatro do concurso, subiu no palco e olhou a plateia.
-f580d3d026 “É nesse palco que a gente vai tocar”, disse {0}, com outra expressão.
+f580d3d026 “É nesse palco que a gente vai tocar.” A expressão de {0} mudou um pouco.
 6d7422d081 Aula aberta na faculdade de música
 f4c6b6f151 Uma faculdade de música vizinha oferece uma aula aberta para alunos do ensino médio. Dois podem participar.
 bb344ebcef Quanto mais nível, mais detalhes se aprendem
 71c6a6419e Participou de uma aula aberta e aprendeu a moldar as frases.
-9dcd68965b {0} testou o que aprendeu logo no ensaio seguinte.
+9dcd68965b {0}: o que foi aprendido já foi testado no ensaio seguinte.
 550be75ace Concerto anual de outra escola
 c1ee1bcb3f Um colégio vizinho convidou a banda para o concerto anual. Pode levar até quatro integrantes.
 644daf96d9 Ouvir outra escola é um bom estímulo para os do 1º ano
 fa697de5ab Foi ao concerto anual de outra escola.
-805d05a11d “Os graves deles eram incríveis”, disse {0}, de olhos brilhando.
+805d05a11d “Os graves deles eram incríveis”, de olhos brilhando ({0}).
 51ad6fbf41 Ensaio de naipe com outra escola
 7527005f85 Um colégio vizinho convidou para um ensaio de naipe conjunto. Até três podem ir.
 2dfff1907f Naipes pequenos podem treinar com mais gente do mesmo instrumento
 fef3b46798 Foi a um ensaio de naipe conjunto e fez amigos que tocam o mesmo instrumento.
-bcc08cb8f9 {0} voltou depois de trocar contatos com alunos da outra escola.
+bcc08cb8f9 {0}: de volta depois de trocar contatos com alunos da outra escola.
 72a99e998f Teste na feira de instrumentos
 c1e1974e4f Perto da estação há uma feira de instrumentos onde estudantes podem testar. Até dois podem ir.
 bd00b261b0 Quem toca desde o fundamental percebe bem a diferença entre instrumentos
 d5409aa19e Testou vários instrumentos na feira.
-a3bbf61592 “Como o som muda de um instrumento para outro”, disse {0}.
+a3bbf61592 “Como o som muda de um instrumento para outro” ({0}).
 2bdb97d3d6 Apresentação num lar de idosos
 d00c2ee33c Um lar de idosos vizinho pediu uma apresentação. Cinco podem ir.
 18c637f76a Uma plateia calorosa é ótima experiência para quem fica nervoso
 2cc6b94390 Tocou num lar de idosos enquanto os moradores batiam palmas.
-5534f727f1 Depois de tocar, {0} ouviu “obrigado” várias vezes. Dava para ver a alegria.
+5534f727f1 Depois de tocar, choveram “obrigados” para {0}. Dava para ver a alegria.
 5249d127bc Evento: {0}
 d23401a224  se encaixaram perfeitamente, sem batimentos.
