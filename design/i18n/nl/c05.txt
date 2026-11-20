@@ -77,7 +77,7 @@ b898038210 Alle dromen uitgekomen!
 45cc179d80 Nog geen vaardigheden. Leden kunnen ze leren door oefenen en gesprekken.
 1ab6c6637f Groeit goed in: {0} · door jouw advies
 0863650adf Terug naar iedereen
-db42098dcd Deze speler beluisteren
+db42098dcd Speler beluisteren
 ae28fcba02 “Ik luister goed naar iedereen.”
 436d35239d  · speelt vandaag boven zijn niveau
 b6f920c80d  · vandaag verlamd door zenuwen
@@ -116,5 +116,5 @@ ccb3e03088 {1}: {2} → {3}
 153bc28308 {3}: {4} → {5}
 64ad0e4b44 Rust in dit deel
 160607b772 Rust in dit stuk
-f877f7bafe Deze speler beluisteren
-1aa76d9de6 Deze sectie beluisteren
+f877f7bafe Speler beluisteren
+1aa76d9de6 Sectie beluisteren

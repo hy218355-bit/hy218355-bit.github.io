@@ -4,12 +4,12 @@ b73f08b5fc  in riproduzione
 f844e26502 Suono di {0}{1}. Tocca per sentire tutti
 afe32b8494 Ascolta solo {0}
 d9cce82cd8 Sicurezza sul palco
-dc4997a7bb {0}Ascolta questo musicista
+dc4997a7bb {0}Ascolta il musicista
 379d77c418 {0}° anno · 
 6d9ea3aae7 Al momento della registrazione
 03c4ae546c Posti cambiati
 c7f325f13f Annulla
-81e830aeda {2}Ascolta questa sezione
+81e830aeda {2}Ascolta la sezione
 11eb9132fb Crescita dall'ingresso
 de466d1fb9 Lettura · {0}
 8cc4b47e34 Abitudine: {0}. {1}

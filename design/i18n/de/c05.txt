@@ -23,7 +23,7 @@ b898038210 Alle Träume erfüllt!
 45cc179d80 Noch keine Fähigkeiten. Sie lassen sich durch Training und Gespräche lernen.
 1ab6c6637f Wächst gut in: {0} · dank deiner Ratschläge
 0863650adf Zurück zu allen
-db42098dcd Diesen Spieler anhören
+db42098dcd Spieler anhören
 ae28fcba02 „Ich höre allen ganz genau zu.“
 436d35239d  · spielt heute über sich hinaus
 b6f920c80d  · hat heute vor Nervosität einen Blackout
@@ -62,20 +62,20 @@ ccb3e03088 {1}: {2} → {3}
 153bc28308 {3}: {4} → {5}
 64ad0e4b44 Pausiert in diesem Abschnitt
 160607b772 Pausiert in diesem Stück
-f877f7bafe Diesen Spieler anhören
-1aa76d9de6 Dieses Register anhören
+f877f7bafe Spieler anhören
+1aa76d9de6 Register anhören
 0ce32fe62c Register
 61c05304ce  wird geladen
 b73f08b5fc  wird abgespielt
 f844e26502 Klang von {0}{1}. Tippen, um alle zu hören
 afe32b8494 Nur {0} anhören
 d9cce82cd8 Bühnensicherheit
-dc4997a7bb {0}Diesen Spieler anhören
+dc4997a7bb {0}Spieler anhören
 379d77c418 {0}. Jahr · 
 6d9ea3aae7 Zum Zeitpunkt der Aufnahme
 03c4ae546c Plätze geändert
 c7f325f13f Rückgängig
-81e830aeda {2}Dieses Register anhören
+81e830aeda {2}Register anhören
 11eb9132fb Entwicklung seit dem Eintritt
 de466d1fb9 Notenlesen · {0}
 8cc4b47e34 Eigenart: {0}. {1}

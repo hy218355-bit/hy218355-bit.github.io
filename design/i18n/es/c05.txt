@@ -23,7 +23,7 @@ b898038210 ¡Todos los sueños cumplidos!
 45cc179d80 Aún no tiene habilidades. Puede aprenderlas practicando y en las charlas.
 1ab6c6637f Crece con facilidad en: {0} · gracias a tus consejos
 0863650adf Volver a todos
-db42098dcd Escuchar a este músico
+db42098dcd Oír al músico
 ae28fcba02 “Estoy escuchando con atención a todos.”
 436d35239d  · hoy toca por encima de su nivel
 b6f920c80d  · hoy se ha bloqueado por los nervios
@@ -62,20 +62,20 @@ ccb3e03088 {1}: {2} → {3}
 153bc28308 {3}: {4} → {5}
 64ad0e4b44 Descansa en este fragmento
 160607b772 Descansa en esta obra
-f877f7bafe Escuchar a este músico
-1aa76d9de6 Escuchar esta sección
+f877f7bafe Oír al músico
+1aa76d9de6 Oír la sección
 0ce32fe62c Sección
 61c05304ce  cargando
 b73f08b5fc  sonando
 f844e26502 Sonido de {0}{1}. Toca para escuchar a todos
 afe32b8494 Escuchar solo {0}
 d9cce82cd8 Seguridad en escena
-dc4997a7bb {0}Escuchar a este músico
+dc4997a7bb {0}Oír al músico
 379d77c418 {0}.º curso · 
 6d9ea3aae7 En el momento de la grabación
 03c4ae546c Puestos cambiados
 c7f325f13f Deshacer
-81e830aeda {2}Escuchar esta sección
+81e830aeda {2}Oír la sección
 11eb9132fb Progreso desde su ingreso
 de466d1fb9 Lectura · {0}
 8cc4b47e34 Hábito: {0}. {1}

@@ -77,7 +77,7 @@ b898038210 Tutti i sogni realizzati!
 45cc179d80 Ancora nessuna abilità. I membri possono apprenderle con lo studio e le chiacchierate.
 1ab6c6637f Cresce bene in: {0} · grazie ai tuoi consigli
 0863650adf Torna a tutti
-db42098dcd Ascolta questo musicista
+db42098dcd Ascolta il musicista
 ae28fcba02 «Sto ascoltando con attenzione tutti.»
 436d35239d  · oggi oltre il suo livello
 b6f920c80d  · oggi bloccato dall'agitazione
@@ -116,5 +116,5 @@ ccb3e03088 {1}: {2} → {3}
 153bc28308 {3}: {4} → {5}
 64ad0e4b44 A riposo in questa parte
 160607b772 A riposo in questo brano
-f877f7bafe Ascolta questo musicista
-1aa76d9de6 Ascolta questa sezione
+f877f7bafe Ascolta il musicista
+1aa76d9de6 Ascolta la sezione

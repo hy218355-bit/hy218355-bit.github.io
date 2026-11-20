@@ -4,12 +4,12 @@ b73f08b5fc  speelt
 f844e26502 Klank van {0}{1}. Tik om iedereen te horen
 afe32b8494 Alleen {0} beluisteren
 d9cce82cd8 Podiumvertrouwen
-dc4997a7bb {0}Deze speler beluisteren
+dc4997a7bb {0}Speler beluisteren
 379d77c418 Jaar {0} · 
 6d9ea3aae7 Bij de opname
 03c4ae546c Plaatsen gewijzigd
 c7f325f13f Ongedaan maken
-81e830aeda {2}Deze sectie beluisteren
+81e830aeda {2}Sectie beluisteren
 11eb9132fb Groei sinds de start
 de466d1fb9 Lezen · {0}
 8cc4b47e34 Gewoonte: {0}. {1}
