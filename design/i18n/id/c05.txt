@@ -1,0 +1,120 @@
+1ce2a3dac1 “Lain kali aku akan menyemangati dari kursi penonton.”
+04204178f4 “Andai kita bisa bermain sedikit lebih lama.”
+afd5ac2cea “Terima kasih sudah menemaniku, semuanya.”
+15da852f87 “Aku tak akan lupa wajah kalian dari podium.”
+ee2d8d1238 Kehilangan percaya diri
+3ab6abb68e “Aku senang dulu tidak menyerah.”
+642c4da98f {0}: {1} → {2}
+7b2f0b31a5 Suara mereka di awal
+ffc6e023d1 Rekaman tertua
+2d206502cd ▶ Penampilan terakhir mereka
+5283e0e2ac  ({0}{1} poin dibanding Otomatis)
+14eb1876b3 Pimpinanmu: {0}={1} · kestabilan {2}%{3}
+7ae296a536 Tampil di panggung…
+f349edbb2e Suara pertama band yang baru lahir. Latihan dimulai dari sini. Di akhir tahun, bandingkan rekaman April ini dengan penampilan terakhir.
+7960617c24 Kelas 3 pamit
+247cd12667 Minggu depan
+0e37b29a09 Kualitas penampilan
+fc776eb728 poin (gugup −{4}){5}
+b98928df0b ▶ Dengarkan lagi
+be6c614fbc Lolos ke {0}!
+2c59092c8d Emas Divisi B!
+0872ee543d Perak Divisi B.
+e5537dd670 Perunggu Divisi B. Tahun depan.
+50e1ce006b Emas, tapi tidak lolos.
+48c7f92c5a Emas di tingkat nasional.
+c01dec9c0c Perak. Penampilan itu sangat menjanjikan.
+290070ea0e Perunggu. Kita coba lagi tahun depan.
+0edbaff220  · Wajib {0} poin · Pilihan {1} poin
+ce0b5e96ab {1} · {2} poin
+64feb0b69a ▶ Lagu wajib
+c344f7c7a8 Rekaman penampilan
+d5e3cac413 Terus latihan untuk babak berikutnya
+0cd35c4d85 Akhiri musim
+17c6de3850 {3}{4}{5} · Rata-rata juri {6} · gugup −{7}{8}
+b839a00fae Kode ini tidak diawali SUIBU1: atau SUIBU0:.
+806db1100e Kode tampaknya tidak lengkap.
+114a00f89d Perangkat ini tidak bisa membaca simpanan terkompresi.
+94dc19507d Kode mungkin tidak lengkap atau rusak.
+dfdaa6bf81 Ini tidak tampak seperti simpanan School Band Story.
+14d4d3bd17 School_Band_Story_Save_{0}.txt
+05c0686726 Data simpanan
+d7c33217ff Gagal mengekspor. Coba lagi.
+bff6d7988d Simpanan tahun {0} diekspor ({1}).
+60d29f7dd9 Kode disalin ({0} KB). Tempel ke catatan agar aman.
+8344ef6820 Gagal menyalin. Pilih kode di bawah dan salin sendiri.
+78cc32b0d8 Pilih file atau tempel kode dulu.
+56eecc46e1 Gagal mengimpor.
+d56f5960a0 Ketuk lagi untuk mengganti simpanan saat ini
+dcebbbd08d Simpanan tahun ajaran {0}, dengan {1} anggota.
+647b72dd91 Aktif
+17b500293e Mati
+3331664a44 Normal
+85fd9f6e98 Singkat
+9c3d866e50 Sudah diraih
+5a1cd14290 Belum
+dcae29ce21 Terbaik sejauh ini: {0} · {1}{2}{3} · rata-rata juri {4}
+c089ff3ea3  · Lagu wajib {0}
+a95d9530ba  (Divisi {0}{1})
+ce8627a851 Konser tahunan: {0} (kualitas {1})
+2c8bd1924e Menang
+0e371a7b8c Kalah
+578c60ca7a Rival ({0}): {1}, {2} lawan {3}. {4}
+13c498dcf9 Kompetisi Ansambel: {0} ({1})
+600923fa70  (angkatan pertamamu)
+829f3ac9be Kelas 3 yang pamit{0}: {1}
+d8c87081f4 Kompetisi {4}: {5}
+4f5ae365d1 {1}/{0}
+20787188d9  (bergabung)
+b6356a581e  (catatan pertama di jurnal)
+b45265089a Sejak {0}{1}
+fb4ebf5f91 Kenangan
+d274c8dbb1  (sudah lulus)
+9232569f5a Berpacaran dengan: {0}{1}
+e481d459c5 Impian: {0}
+b898038210 Semua impian terwujud!
+6dafd02826 Terwujud
+45cc179d80 Belum ada keahlian. Anggota bisa mempelajarinya lewat latihan dan obrolan.
+1ab6c6637f Mudah berkembang di: {0} · berkat saranmu
+0863650adf Kembali ke semua
+db42098dcd Dengarkan pemain ini
+ae28fcba02 “Aku mendengarkan semuanya dengan saksama.”
+436d35239d  · hari ini bermain di atas biasanya
+b6f920c80d  · hari ini terpaku karena gugup
+16d9c3c904  · istirahat di lagu ini
+5987880598 Kelas {2} · {3}{4}
+9bae817724 Ketangguhan di panggung {8}{9}{10}{11}
+9dd4e4d49c “Sepertinya aku agak lelah…”
+595cc5e9b2 “Badanku berat. Napasku tidak jalan.”
+b85c1d4605 “Suaraku makin bagus akhir-akhir ini!”
+61a58042da “Latihan minggu lalu sangat membantu.”
+37e2810b9a “Aku benar-benar kesulitan dengan {0}…”
+acb0b65ee9 “Aku ingin {0}-ku lebih baik lagi.”
+d344caa1ee “Memikirkan penampilan saja sudah bikin gugup.”
+09c289e09d “Aku tak sabar menunggu penampilan.”
+1017235e9a “Tanpa sadar aku bermain lebih keras dari semuanya.”
+d2954b21f9 “Andai aku bisa bermain lebih percaya diri.”
+3117532863 “Ini tahun terakhirku. Aku ingin bermain tanpa penyesalan.”
+da3fba4127 “Aku ingin bermain seperti kakak kelas.”
+f6448de814 “Aku akan berusaha menjaga semua tetap kompak.”
+38cc528476 “Aku akan membaca partitur sekali lagi sebelum latihan.”
+7e47f00c25 “Seksi kami mulai terdengar lebih kompak.”
+6f36faecf2 Lagu ini
+6def61679a “Seluruh fokusku masih habis hanya untuk mengikuti {0}.”
+00b2100b22 “Aku mulai bisa bermusik bersama {0}.”
+98efeb9927 “Ayo latihan dengan baik.”
+82a0a3eb3a “Bermain bersama itu seru sekali.”
+2b23a86217 Kursi sebelumnya dikembalikan.
+0d270b940f Kursi kosong
+399b964d07 Tanpa kursi
+c800b0fdb9 Tujuan
+e9417018a1 Pindahkan
+daf644cece Jadikan cadangan
+207265c0ae Tukar
+3364e3d51c Pindah ke kursi ini
+ccb3e03088 {1}: {2} → {3}
+153bc28308 {3}: {4} → {5}
+64ad0e4b44 Istirahat di bagian ini
+160607b772 Istirahat di lagu ini
+f877f7bafe Dengarkan pemain ini
+1aa76d9de6 Dengarkan seksi ini

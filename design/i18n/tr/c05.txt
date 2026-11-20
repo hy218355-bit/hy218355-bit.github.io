@@ -1,0 +1,120 @@
+1ce2a3dac1 “Bir dahaki sefere sizi seyircilerden destekleyeceğim.”
+04204178f4 “Keşke biraz daha çalmaya devam edebilsek.”
+afd5ac2cea “Benimle kaldığınız için teşekkürler.”
+15da852f87 “Kürsüden gördüğüm yüzlerinizi asla unutmayacağım.”
+ee2d8d1238 Özgüvenini kaybetti
+3ab6abb68e “O zaman pes etmediğim için mutluyum.”
+642c4da98f {0}: {1} → {2}
+7b2f0b31a5 Başlangıçtaki sesleri
+ffc6e023d1 En eski kayıt
+2d206502cd ▶ Son performansları
+5283e0e2ac  (Otomatik'e göre {0}{1} puan)
+14eb1876b3 Şefliğin: {0}={1} · istikrar %{2}{3}
+7ae296a536 Sahnede çalınıyor…
+f349edbb2e Yepyeni bir bandonun ilk sesi. Çalışma buradan başlıyor. Yıl sonunda bu nisan kaydını son performansla karşılaştır.
+7960617c24 Son sınıfların vedası
+247cd12667 Gelecek hafta
+0e37b29a09 Performans kalitesi
+fc776eb728 puan (heyecan −{4}){5}
+b98928df0b ▶ Tekrar dinle
+be6c614fbc Üst tura çıktık: {0}!
+2c59092c8d B kategorisinde altın!
+0872ee543d B kategorisinde gümüş.
+e5537dd670 B kategorisinde bronz. Gelecek yıla.
+50e1ce006b Altın, ama üst tura çıkamadık.
+48c7f92c5a Ulusalda altın.
+c01dec9c0c Gümüş. O performansta gerçek bir potansiyel vardı.
+290070ea0e Bronz. Gelecek yıl yeniden deneyeceğiz.
+0edbaff220  · Zorunlu {0} puan · Serbest {1} puan
+ce0b5e96ab {1} · {2} puan
+64feb0b69a ▶ Zorunlu eser
+c344f7c7a8 Performans kaydı
+d5e3cac413 Sonraki tur için çalışmaya devam et
+0cd35c4d85 Sezonu bitir
+17c6de3850 {3}{4}{5} · Jüri ortalaması {6} · heyecan −{7}{8}
+b839a00fae Bu kod SUIBU1: ya da SUIBU0: ile başlamıyor.
+806db1100e Kod eksik görünüyor.
+114a00f89d Bu cihaz sıkıştırılmış kayıtları okuyamıyor.
+94dc19507d Kod eksik ya da bozuk olabilir.
+dfdaa6bf81 Bu bir School Band Story kaydına benzemiyor.
+14d4d3bd17 School_Band_Story_Save_{0}.txt
+05c0686726 Kayıt verisi
+d7c33217ff Dışa aktarılamadı. Lütfen tekrar dene.
+bff6d7988d {0} kaydı dışa aktarıldı ({1}).
+60d29f7dd9 Kod kopyalandı ({0} KB). Saklamak için bir nota yapıştır.
+8344ef6820 Kopyalanamadı. Aşağıdaki kodu seçip kendin kopyala.
+78cc32b0d8 Önce bir dosya seç ya da kod yapıştır.
+56eecc46e1 İçe aktarılamadı.
+d56f5960a0 Mevcut kaydı değiştirmek için tekrar dokun
+dcebbbd08d {0} öğretim yılı kaydı, {1} üye.
+647b72dd91 Açık
+17b500293e Kapalı
+3331664a44 Normal
+85fd9f6e98 Kısa
+9c3d866e50 Kazanıldı
+5a1cd14290 Henüz değil
+dcae29ce21 Şimdiye kadarki en iyi: {0} · {1}{2}{3} · jüri ortalaması {4}
+c089ff3ea3  · Zorunlu eser {0}
+a95d9530ba  ({0} kategorisi{1})
+ce8627a851 Yıllık konser: {0} (kalite {1})
+2c8bd1924e Galibiyet
+0e371a7b8c Mağlubiyet
+578c60ca7a Rakip ({0}): {1}, {2} – {3}. {4}
+13c498dcf9 Topluluk Yarışması: {0} ({1})
+600923fa70  (ilk dönemin)
+829f3ac9be Ayrılan son sınıflar{0}: {1}
+d8c87081f4 Yarışma {4}: {5}
+4f5ae365d1 {1}.{0}
+20787188d9  (katılış)
+b6356a581e  (günlükteki ilk not)
+b45265089a {0}{1} tarihinden beri
+fb4ebf5f91 Anılar
+d274c8dbb1  (mezun oldu)
+9232569f5a Birlikte olduğu kişi: {0}{1}
+e481d459c5 Hayal: {0}
+b898038210 Tüm hayaller gerçekleşti!
+6dafd02826 Gerçekleşti
+45cc179d80 Henüz yetenek yok. Üyeler çalışma ve sohbetlerle öğrenebilir.
+1ab6c6637f İyi geliştiği alan: {0} · tavsiyelerinle şekillendi
+0863650adf Herkese dön
+db42098dcd Bu müzisyeni dinle
+ae28fcba02 “Herkesi dikkatle dinliyorum.”
+436d35239d  · bugün her zamankinden iyi çalıyor
+b6f920c80d  · bugün heyecandan donakaldı
+16d9c3c904  · bu eserde dinleniyor
+5987880598 {2}. sınıf · {3}{4}
+9bae817724 Sahne özgüveni {8}{9}{10}{11}
+9dd4e4d49c “Sanırım biraz yoruldum…”
+595cc5e9b2 “Kendimi ağır hissediyorum. Nefesim çalışmıyor.”
+b85c1d4605 “Son zamanlarda sesim daha iyi oluyor!”
+61a58042da “Geçen haftanın çalışması çok işe yaradı.”
+37e2810b9a “{0} konusunda gerçekten zorlanıyorum…”
+acb0b65ee9 “{0} konusunda biraz daha gelişmek istiyorum.”
+d344caa1ee “Performansı düşünmek bile beni geriyor.”
+09c289e09d “Performansı iple çekiyorum.”
+1017235e9a “Farkında olmadan herkesten yüksek sesle çalıyorum.”
+d2954b21f9 “Keşke daha özgüvenli çalabilsem.”
+3117532863 “Son yılım. Pişmanlık duymadan çalmak istiyorum.”
+da3fba4127 “Büyükler gibi çalmak istiyorum.”
+f6448de814 “Herkesi bir arada tutmak için elimden geleni yapacağım.”
+38cc528476 “Provadan önce notalara bir kez daha bakacağım.”
+7e47f00c25 “Bölümümüz daha uyumlu duyulmaya başladı.”
+6f36faecf2 Bu eser
+6def61679a “Hâlâ bütün dikkatim {0} ile baş etmeye gidiyor.”
+00b2100b22 “{0} ile birlikte gerçekten müzik yapmaya başlıyorum.”
+98efeb9927 “Güzel bir prova yapalım.”
+82a0a3eb3a “Birlikte çalmak çok eğlenceli.”
+2b23a86217 Önceki yerler geri yüklendi.
+0d270b940f Boş yer
+399b964d07 Yer yok
+c800b0fdb9 Hedef
+e9417018a1 Taşı
+daf644cece Yedeğe al
+207265c0ae Değiştir
+3364e3d51c Bu yere taşı
+ccb3e03088 {1}: {2} → {3}
+153bc28308 {3}: {4} → {5}
+64ad0e4b44 Bu bölümde dinleniyor
+160607b772 Bu eserde dinleniyor
+f877f7bafe Bu müzisyeni dinle
+1aa76d9de6 Bu bölümü dinle

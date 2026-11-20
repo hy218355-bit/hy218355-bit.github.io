@@ -1,0 +1,120 @@
+1ce2a3dac1 “Volgende keer moedig ik jullie aan vanuit de zaal.”
+04204178f4 “Ik wou dat we nog even door konden spelen.”
+afd5ac2cea “Bedankt dat jullie bij me bleven.”
+15da852f87 “Ik vergeet jullie gezichten vanaf de bok nooit.”
+ee2d8d1238 Zelfvertrouwen kwijt
+3ab6abb68e “Ik ben blij dat ik toen niet heb opgegeven.”
+642c4da98f {0}: {1} → {2}
+7b2f0b31a5 Hun klank aan het begin
+ffc6e023d1 Oudste opname
+2d206502cd ▶ Hun laatste optreden
+5283e0e2ac  ({0}{1} punten t.o.v. Automatisch)
+14eb1876b3 Jouw directie: {0}={1} · stabiliteit {2}%{3}
+7ae296a536 Optreden op het podium…
+f349edbb2e De eerste klank van een gloednieuwe band. Hier begint het oefenen. Vergelijk aan het eind van het jaar deze aprilopname met het laatste optreden.
+7960617c24 Afscheid van de derdejaars
+247cd12667 Volgende week
+0e37b29a09 Kwaliteit van het optreden
+fc776eb728 punten (zenuwen −{4}){5}
+b98928df0b ▶ Opnieuw luisteren
+be6c614fbc Door naar {0}!
+2c59092c8d Goud in divisie B!
+0872ee543d Zilver in divisie B.
+e5537dd670 Brons in divisie B. Volgend jaar.
+50e1ce006b Goud, maar niet door.
+48c7f92c5a Goud op de landelijke ronde.
+c01dec9c0c Zilver. Er zat echte belofte in die uitvoering.
+290070ea0e Brons. Volgend jaar opnieuw.
+0edbaff220  · Verplicht {0} punten · Eigen keuze {1} punten
+ce0b5e96ab {1} · {2} punten
+64feb0b69a ▶ Verplicht werk
+c344f7c7a8 Opname van het optreden
+d5e3cac413 Blijf oefenen voor de volgende ronde
+0cd35c4d85 Seizoen afsluiten
+17c6de3850 {3}{4}{5} · Juryscore gemiddeld {6} · zenuwen −{7}{8}
+b839a00fae Deze code begint niet met SUIBU1: of SUIBU0:.
+806db1100e De code lijkt onvolledig.
+114a00f89d Dit apparaat kan gecomprimeerde saves niet lezen.
+94dc19507d De code is mogelijk onvolledig of beschadigd.
+dfdaa6bf81 Dit lijkt geen save van School Band Story.
+14d4d3bd17 School_Band_Story_Save_{0}.txt
+05c0686726 Savegegevens
+d7c33217ff Exporteren mislukt. Probeer het opnieuw.
+bff6d7988d Save van {0} geëxporteerd ({1}).
+60d29f7dd9 Code gekopieerd ({0} kB). Plak hem in een notitie om te bewaren.
+8344ef6820 Kopiëren mislukt. Selecteer de code hieronder en kopieer hem zelf.
+78cc32b0d8 Kies eerst een bestand of plak een code.
+56eecc46e1 Importeren mislukt.
+d56f5960a0 Tik nogmaals om de huidige save te vervangen
+dcebbbd08d Save van schooljaar {0}, met {1} leden.
+647b72dd91 Aan
+17b500293e Uit
+3331664a44 Normaal
+85fd9f6e98 Kort
+9c3d866e50 Al behaald
+5a1cd14290 Nog niet
+dcae29ce21 Beste tot nu toe: {0} · {1}{2}{3} · juryscore gemiddeld {4}
+c089ff3ea3  · Verplicht werk {0}
+a95d9530ba  (divisie {0}{1})
+ce8627a851 Jaarconcert: {0} (kwaliteit {1})
+2c8bd1924e Winst
+0e371a7b8c Verlies
+578c60ca7a Rivaal ({0}): {1}, {2} tegen {3}. {4}
+13c498dcf9 Ensembleconcours: {0} ({1})
+600923fa70  (je eerste lichting)
+829f3ac9be Vertrekkende derdejaars{0}: {1}
+d8c87081f4 Concours {4}: {5}
+4f5ae365d1 {1}/{0}
+20787188d9  (lid geworden)
+b6356a581e  (eerste notitie in het dagboek)
+b45265089a Sinds {0}{1}
+fb4ebf5f91 Herinneringen
+d274c8dbb1  (al afgestudeerd)
+9232569f5a Verkering met: {0}{1}
+e481d459c5 Droom: {0}
+b898038210 Alle dromen uitgekomen!
+6dafd02826 Uitgekomen
+45cc179d80 Nog geen vaardigheden. Leden kunnen ze leren door oefenen en gesprekken.
+1ab6c6637f Groeit goed in: {0} · door jouw advies
+0863650adf Terug naar iedereen
+db42098dcd Deze speler beluisteren
+ae28fcba02 “Ik luister goed naar iedereen.”
+436d35239d  · speelt vandaag boven zijn niveau
+b6f920c80d  · vandaag verlamd door zenuwen
+16d9c3c904  · rust in dit stuk
+5987880598 Jaar {2} · {3}{4}
+9bae817724 Podiumvertrouwen {8}{9}{10}{11}
+9dd4e4d49c “Ik word geloof ik een beetje moe…”
+595cc5e9b2 “Ik voel me zwaar. Mijn adem werkt niet mee.”
+b85c1d4605 “Mijn klank wordt de laatste tijd beter!”
+61a58042da “De oefening van vorige week hielp echt.”
+37e2810b9a “Ik heb het echt moeilijk met {0}…”
+acb0b65ee9 “Ik wil mijn {0} nog wat verbeteren.”
+d344caa1ee “Alleen al aan het optreden denken maakt me zenuwachtig.”
+09c289e09d “Ik kan niet wachten op het optreden.”
+1017235e9a “Voor ik het weet speel ik harder dan iedereen.”
+d2954b21f9 “Ik wou dat ik met meer zelfvertrouwen speelde.”
+3117532863 “Het is mijn laatste jaar. Ik wil spelen zonder spijt.”
+da3fba4127 “Ik wil spelen zoals de ouderejaars.”
+f6448de814 “Ik doe mijn best om iedereen samen te houden.”
+38cc528476 “Ik kijk de partituur nog één keer door voor de repetitie.”
+7e47f00c25 “Onze sectie begint meer samen te klinken.”
+6f36faecf2 Dit stuk
+6def61679a “Ik heb nog al mijn concentratie nodig om {0} te volgen.”
+00b2100b22 “Ik begin muziek te maken met {0}.”
+98efeb9927 “Laten we een goede repetitie hebben.”
+82a0a3eb3a “Samen spelen is zo leuk.”
+2b23a86217 Vorige plaatsen hersteld.
+0d270b940f Lege plaats
+399b964d07 Geen plaats
+c800b0fdb9 Bestemming
+e9417018a1 Verplaatsen
+daf644cece Naar reserves
+207265c0ae Wisselen
+3364e3d51c Naar deze plaats
+ccb3e03088 {1}: {2} → {3}
+153bc28308 {3}: {4} → {5}
+64ad0e4b44 Rust in dit deel
+160607b772 Rust in dit stuk
+f877f7bafe Deze speler beluisteren
+1aa76d9de6 Deze sectie beluisteren

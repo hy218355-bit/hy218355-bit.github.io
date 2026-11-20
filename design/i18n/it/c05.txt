@@ -1,0 +1,120 @@
+1ce2a3dac1 «La prossima volta farò il tifo dal pubblico.»
+04204178f4 «Vorrei poter suonare ancora un po'.»
+afd5ac2cea «Grazie a tutti per essere rimasti con me.»
+15da852f87 «Non dimenticherò mai i vostri volti visti dal podio.»
+ee2d8d1238 Fiducia persa
+3ab6abb68e «Sono contento di non aver mollato allora.»
+642c4da98f {0}: {1} → {2}
+7b2f0b31a5 Il suono all'inizio
+ffc6e023d1 Registrazione più vecchia
+2d206502cd ▶ La loro ultima esibizione
+5283e0e2ac  ({0}{1} punti rispetto ad Automatico)
+14eb1876b3 La tua direzione: {0}={1} · stabilità {2}%{3}
+7ae296a536 Esibizione sul palco…
+f349edbb2e Il primo suono di una banda appena nata. Lo studio comincia da qui. A fine anno confronta questa registrazione di aprile con l'ultima esibizione.
+7960617c24 Congedo del terzo anno
+247cd12667 Settimana prossima
+0e37b29a09 Qualità dell'esibizione
+fc776eb728 punti (agitazione −{4}){5}
+b98928df0b ▶ Riascolta
+be6c614fbc Qualificati per {0}!
+2c59092c8d Oro in Categoria B!
+0872ee543d Argento in Categoria B.
+e5537dd670 Bronzo in Categoria B. L'anno prossimo.
+50e1ce006b Oro, ma niente qualificazione.
+48c7f92c5a Oro al nazionale.
+c01dec9c0c Argento. In quell'esecuzione c'era vera promessa.
+290070ea0e Bronzo. Riproveremo l'anno prossimo.
+0edbaff220  · Obbligo {0} punti · Scelta {1} punti
+ce0b5e96ab {1} · {2} punti
+64feb0b69a ▶ Brano d'obbligo
+c344f7c7a8 Registrazione dell'esibizione
+d5e3cac413 Continua a studiare per il prossimo turno
+0cd35c4d85 Chiudi la stagione
+17c6de3850 {3}{4}{5} · Media della giuria {6} · agitazione −{7}{8}
+b839a00fae Questo codice non inizia con SUIBU1: o SUIBU0:.
+806db1100e Il codice sembra incompleto.
+114a00f89d Questo dispositivo non può leggere salvataggi compressi.
+94dc19507d Il codice potrebbe essere incompleto o danneggiato.
+dfdaa6bf81 Non sembra un salvataggio di School Band Story.
+14d4d3bd17 School_Band_Story_Save_{0}.txt
+05c0686726 Dati di salvataggio
+d7c33217ff Impossibile esportare. Riprova.
+bff6d7988d Salvataggio dell'anno {0} esportato ({1}).
+60d29f7dd9 Codice copiato ({0} KB). Incollalo in una nota per conservarlo.
+8344ef6820 Impossibile copiare. Seleziona il codice qui sotto e copialo tu.
+78cc32b0d8 Prima scegli un file o incolla un codice.
+56eecc46e1 Impossibile importare.
+d56f5960a0 Tocca di nuovo per sostituire il salvataggio attuale
+dcebbbd08d Salvataggio dell'anno scolastico {0}, con {1} membri.
+647b72dd91 Attivo
+17b500293e Disattivo
+3331664a44 Normale
+85fd9f6e98 Breve
+9c3d866e50 Già ottenuto
+5a1cd14290 Non ancora
+dcae29ce21 Miglior risultato: {0} · {1}{2}{3} · media della giuria {4}
+c089ff3ea3  · Brano d'obbligo {0}
+a95d9530ba  (Categoria {0}{1})
+ce8627a851 Concerto annuale: {0} (qualità {1})
+2c8bd1924e Vittoria
+0e371a7b8c Sconfitta
+578c60ca7a Rivale ({0}): {1}, {2} contro {3}. {4}
+13c498dcf9 Concorso d'ensemble: {0} ({1})
+600923fa70  (la tua prima classe)
+829f3ac9be Terzo anno in congedo{0}: {1}
+d8c87081f4 Concorso {4}: {5}
+4f5ae365d1 {1}/{0}
+20787188d9  (ingresso)
+b6356a581e  (prima annotazione nel diario)
+b45265089a Dal {0}{1}
+fb4ebf5f91 Ricordi
+d274c8dbb1  (già diplomato)
+9232569f5a Sta con: {0}{1}
+e481d459c5 Sogno: {0}
+b898038210 Tutti i sogni realizzati!
+6dafd02826 Realizzato
+45cc179d80 Ancora nessuna abilità. I membri possono apprenderle con lo studio e le chiacchierate.
+1ab6c6637f Cresce bene in: {0} · grazie ai tuoi consigli
+0863650adf Torna a tutti
+db42098dcd Ascolta questo musicista
+ae28fcba02 «Sto ascoltando con attenzione tutti.»
+436d35239d  · oggi oltre il suo livello
+b6f920c80d  · oggi bloccato dall'agitazione
+16d9c3c904  · a riposo in questo brano
+5987880598 {2}° anno · {3}{4}
+9bae817724 Sicurezza sul palco {8}{9}{10}{11}
+9dd4e4d49c «Credo di essere un po' stanco…»
+595cc5e9b2 «Mi sento pesante. Il fiato non funziona.»
+b85c1d4605 «Ultimamente il mio suono sta migliorando!»
+61a58042da «Lo studio della settimana scorsa mi ha aiutato molto.»
+37e2810b9a «Con {0} sono proprio in difficoltà…»
+acb0b65ee9 «Vorrei migliorare ancora un po' {0}.»
+d344caa1ee «Solo a pensare all'esibizione mi agito.»
+09c289e09d «Non vedo l'ora dell'esibizione.»
+1017235e9a «Senza accorgermene suono più forte di tutti.»
+d2954b21f9 «Vorrei suonare con più sicurezza.»
+3117532863 «È il mio ultimo anno. Voglio suonare senza rimpianti.»
+da3fba4127 «Voglio suonare come i più grandi.»
+f6448de814 «Farò del mio meglio per tenere unito il gruppo.»
+38cc528476 «Ripasso la partitura ancora una volta prima della prova.»
+7e47f00c25 «La nostra sezione comincia a suonare più unita.»
+6f36faecf2 Questo brano
+6def61679a «Sto ancora usando tutta la concentrazione solo per seguire {0}.»
+00b2100b22 «Comincio a fare musica con {0}.»
+98efeb9927 «Facciamo una bella prova.»
+82a0a3eb3a «Suonare insieme è divertentissimo.»
+2b23a86217 Ripristinati i posti precedenti.
+0d270b940f Posto libero
+399b964d07 Senza posto
+c800b0fdb9 Destinazione
+e9417018a1 Sposta
+daf644cece Metti in riserva
+207265c0ae Scambia
+3364e3d51c Sposta in questo posto
+ccb3e03088 {1}: {2} → {3}
+153bc28308 {3}: {4} → {5}
+64ad0e4b44 A riposo in questa parte
+160607b772 A riposo in questo brano
+f877f7bafe Ascolta questo musicista
+1aa76d9de6 Ascolta questa sezione

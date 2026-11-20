@@ -1,0 +1,120 @@
+1ce2a3dac1 “Lần sau mình sẽ cổ vũ từ hàng ghế khán giả.”
+04204178f4 “Ước gì được chơi thêm chút nữa.”
+afd5ac2cea “Cảm ơn mọi người đã ở bên mình.”
+15da852f87 “Mình sẽ không bao giờ quên gương mặt mọi người nhìn từ bục chỉ huy.”
+ee2d8d1238 Mất tự tin
+3ab6abb68e “Mừng là hồi đó mình đã không bỏ cuộc.”
+642c4da98f {0}: {1} → {2}
+7b2f0b31a5 Âm thanh lúc đầu
+ffc6e023d1 Bản thu cũ nhất
+2d206502cd ▶ Buổi diễn cuối của họ
+5283e0e2ac  ({0}{1} điểm so với Tự động)
+14eb1876b3 Cách chỉ huy của bạn: {0}={1} · ổn định {2}%{3}
+7ae296a536 Đang biểu diễn trên sân khấu…
+f349edbb2e Âm thanh đầu tiên của ban nhạc vừa thành lập. Việc luyện tập bắt đầu từ đây. Cuối năm, hãy so bản thu tháng 4 này với buổi diễn cuối.
+7960617c24 Năm ba chia tay
+247cd12667 Tuần sau
+0e37b29a09 Chất lượng buổi diễn
+fc776eb728 điểm (hồi hộp −{4}){5}
+b98928df0b ▶ Nghe lại
+be6c614fbc Được đi tiếp vào {0}!
+2c59092c8d Vàng bảng B!
+0872ee543d Bạc bảng B.
+e5537dd670 Đồng bảng B. Hẹn năm sau.
+50e1ce006b Vàng, nhưng không được đi tiếp.
+48c7f92c5a Vàng toàn quốc.
+c01dec9c0c Bạc. Phần trình diễn ấy thật sự đầy hứa hẹn.
+290070ea0e Đồng. Năm sau ta thử lại.
+0edbaff220  · Bắt buộc {0} điểm · Tự chọn {1} điểm
+ce0b5e96ab {1} · {2} điểm
+64feb0b69a ▶ Bài bắt buộc
+c344f7c7a8 Bản thu buổi diễn
+d5e3cac413 Tiếp tục luyện cho vòng sau
+0cd35c4d85 Kết thúc mùa thi
+17c6de3850 {3}{4}{5} · Trung bình giám khảo {6} · hồi hộp −{7}{8}
+b839a00fae Mã này không bắt đầu bằng SUIBU1: hoặc SUIBU0:.
+806db1100e Mã có vẻ chưa đầy đủ.
+114a00f89d Thiết bị này không đọc được bản lưu nén.
+94dc19507d Mã có thể chưa đầy đủ hoặc bị hỏng.
+dfdaa6bf81 Đây có vẻ không phải bản lưu của School Band Story.
+14d4d3bd17 School_Band_Story_Save_{0}.txt
+05c0686726 Dữ liệu lưu
+d7c33217ff Không xuất được. Vui lòng thử lại.
+bff6d7988d Đã xuất bản lưu năm {0} ({1}).
+60d29f7dd9 Đã sao chép mã ({0} KB). Hãy dán vào ghi chú để giữ.
+8344ef6820 Không sao chép được. Hãy chọn mã bên dưới và tự sao chép.
+78cc32b0d8 Hãy chọn tệp hoặc dán mã trước.
+56eecc46e1 Không nhập được.
+d56f5960a0 Chạm lần nữa để thay bản lưu hiện tại
+dcebbbd08d Bản lưu năm học {0}, có {1} thành viên.
+647b72dd91 Bật
+17b500293e Tắt
+3331664a44 Bình thường
+85fd9f6e98 Ngắn
+9c3d866e50 Đã đạt
+5a1cd14290 Chưa đạt
+dcae29ce21 Tốt nhất đến nay: {0} · {1}{2}{3} · trung bình giám khảo {4}
+c089ff3ea3  · Bài bắt buộc {0}
+a95d9530ba  (bảng {0}{1})
+ce8627a851 Hòa nhạc thường niên: {0} (chất lượng {1})
+2c8bd1924e Thắng
+0e371a7b8c Thua
+578c60ca7a Đối thủ ({0}): {1}, {2} so với {3}. {4}
+13c498dcf9 Cuộc thi hòa tấu nhóm: {0} ({1})
+600923fa70  (khóa đầu tiên của bạn)
+829f3ac9be Năm ba đã chia tay{0}: {1}
+d8c87081f4 Cuộc thi {4}: {5}
+4f5ae365d1 {1}/{0}
+20787188d9  (vào ban)
+b6356a581e  (ghi chép đầu tiên trong nhật ký)
+b45265089a Từ {0}{1}
+fb4ebf5f91 Kỷ niệm
+d274c8dbb1  (đã tốt nghiệp)
+9232569f5a Đang hẹn hò với: {0}{1}
+e481d459c5 Ước mơ: {0}
+b898038210 Mọi ước mơ đều thành!
+6dafd02826 Đã thành
+45cc179d80 Chưa có kỹ năng. Thành viên có thể học qua luyện tập và tâm sự.
+1ab6c6637f Dễ tiến bộ ở: {0} · nhờ lời khuyên của bạn
+0863650adf Về tất cả
+db42098dcd Nghe người này
+ae28fcba02 “Mình đang lắng nghe mọi người thật kỹ.”
+436d35239d  · hôm nay chơi hơn thường ngày
+b6f920c80d  · hôm nay cứng người vì hồi hộp
+16d9c3c904  · nghỉ trong bài này
+5987880598 Năm {2} · {3}{4}
+9bae817724 Bản lĩnh sân khấu {8}{9}{10}{11}
+9dd4e4d49c “Hình như mình hơi mệt…”
+595cc5e9b2 “Người nặng nề quá. Hơi thở không ổn.”
+b85c1d4605 “Dạo này tiếng của mình hay hơn rồi!”
+61a58042da “Bài tập tuần trước giúp ích nhiều lắm.”
+37e2810b9a “Mình thật sự vật lộn với {0}…”
+acb0b65ee9 “Mình muốn {0} khá hơn chút nữa.”
+d344caa1ee “Chỉ nghĩ tới buổi diễn thôi đã run rồi.”
+09c289e09d “Mong tới buổi diễn quá.”
+1017235e9a “Không để ý là mình đã chơi to hơn mọi người.”
+d2954b21f9 “Ước gì mình chơi tự tin hơn.”
+3117532863 “Năm cuối rồi. Mình muốn chơi không hối tiếc.”
+da3fba4127 “Mình muốn chơi được như các anh chị.”
+f6448de814 “Mình sẽ cố giữ mọi người gắn kết.”
+38cc528476 “Trước buổi hợp tấu mình sẽ xem lại bản nhạc một lần nữa.”
+7e47f00c25 “Bè của tụi mình bắt đầu nghe đều hơn rồi.”
+6f36faecf2 Bài này
+6def61679a “Mình vẫn phải dồn hết sức chỉ để theo kịp {0}.”
+00b2100b22 “Mình bắt đầu chơi nhạc thật sự cùng {0}.”
+98efeb9927 “Cùng hợp tấu thật tốt nhé.”
+82a0a3eb3a “Chơi cùng nhau vui quá.”
+2b23a86217 Đã khôi phục chỗ ngồi trước đó.
+0d270b940f Chỗ trống
+399b964d07 Không có chỗ
+c800b0fdb9 Chỗ mới
+e9417018a1 Di chuyển
+daf644cece Cho làm dự bị
+207265c0ae Đổi chỗ
+3364e3d51c Chuyển đến chỗ này
+ccb3e03088 {1}: {2} → {3}
+153bc28308 {3}: {4} → {5}
+64ad0e4b44 Nghỉ ở đoạn này
+160607b772 Nghỉ trong bài này
+f877f7bafe Nghe người này
+1aa76d9de6 Nghe bè này
