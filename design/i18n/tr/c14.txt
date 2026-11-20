@@ -8,7 +8,7 @@ d23401a224  — sesler tam oturdu, hiç vuru kalmadı.
 e0f79c23af Sonradan {0} yarışma kadrosuna seçildi.
 65821a8b5c Birinci sınıftayken {0} yarışma kadrosuna seçildi.
 3d5f088a55  (herkes çalıyor)
-d116e625e7 Kadro belli oldu: {0}. Çalacak müzisyen sayısı: {1}{2}.
+d116e625e7 Kadro belli oldu: {0}. {1} müzisyen çalacak{2}.
 12ffcf9646 {0} {1} · zorunlu eser
 bdab1b1739  ve 
 e009cbc424 Bazı öğrencilerin gözleri şunları görünce parladı: {0}.

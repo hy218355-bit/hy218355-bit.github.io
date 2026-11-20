@@ -51,7 +51,7 @@ d48067dcc1 Đang tải {0} người. Chạm để hủy
 1db94519fd Dừng nghe thử {0} người
 393c4d2584 Nghe {0} người đã chọn
 ee219683a2 Nghe thử nhóm · {0} người · Nhà văn hóa thành phố
-bd439d9a55 Đã chọn {0}{1}
+bd439d9a55 Đã chọn {0} người{1}
 9b741f03d0 {0} thành viên năm ba đã chia tay.
 a172ce9619 Tháng 11 · đội hình mới
 2942820118 {0}Ban nhạc mới gồm {1} học sinh năm nhất và năm hai. {2}Mùa đông này tập luyện thế nào?

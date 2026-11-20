@@ -9,7 +9,7 @@ ee2d8d1238 Özgüvenini kaybetti
 ffc6e023d1 En eski kayıt
 2d206502cd ▶ Son performansları
 5283e0e2ac  (Otomatik'e göre {0}{1} puan)
-14eb1876b3 Şefliğin: {0}={1} · istikrar %{2}{3}
+14eb1876b3 Şefliğin: {0}={1} · {2}% istikrar{3}
 7ae296a536 Sahnede çalınıyor…
 f349edbb2e Yepyeni bir bandonun ilk sesi. Çalışma buradan başlıyor. Yıl sonunda bu nisan kaydını son performansla karşılaştır.
 7960617c24 Son sınıfların vedası

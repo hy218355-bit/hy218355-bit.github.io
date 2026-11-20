@@ -99,7 +99,7 @@ b7a00c7fd8 Những gì đã thay đổi
 e9d7051772 ♪ Lên dây bằng tai
 7146098272 Mỗi tuần một lần, phát âm chuẩn của máy lên dây cùng nốt của một thành viên. Chỉnh cao độ đến khi hết phách. Việc này cải thiện cao độ của người đó.
 698b659b79 {0}/{1} người
-94b7869799 Đã chọn {0}{1}
+94b7869799 Đã chọn {0} người{1}
 7eab4ba6b5 Dẫn {0} người này đi
 f21e41c586 Chọn tối đa {0} người
 20fc245982 Không có thành viên phù hợp

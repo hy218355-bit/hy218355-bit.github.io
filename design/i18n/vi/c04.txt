@@ -99,7 +99,7 @@ c7c1c2e516 Thời gian luyện · tự chọn {0} / bắt buộc {1}
 fe939f1d3f Đọc bài: tự chọn {3} · bắt buộc {4}. Luyện bài và hợp tấu được chia cho cả hai{5}
 75db2c6590 Những người này có thể lực dưới 30. Không nghỉ thì hiệu quả luyện tập chỉ còn một nửa. Chạm vào khuôn mặt để chọn bài tập.
 d83fd36c8f  (đã định nghỉ)
-065d84ac25 Xem bài tập tuần này của {1}{2}
+065d84ac25 Xem bài tập của {1} tuần này{2}
 6c9b490a2f {0}{1} người mệt
 6d1aff3e46 Về người đang mệt
 c9b5f1c4d4 Người đang mệt

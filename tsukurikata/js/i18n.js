@@ -198,8 +198,9 @@
    // 複数の講評がつながっていても、元の二文以上のまとまりを先に試す。
    const ends=[...trim.matchAll(/。/g)].map(m=>m.index+1).filter(i=>i<trim.length).reverse();
    for(const end of ends){const first=trim.slice(0,end);if(!balanced(first))continue;
-    if(patterns.some(p=>{const m=p.weight>=6&&p.re.exec(first);return m&&m.slice(1).every(balanced)&&p.nameSlots.every(i=>!/[。]/.test(m[i]));})){
-     result=translate(first,depth+1)+' '+translate(trim.slice(end).trim(),depth+1);break;
+    // 選んだ答え（「目指そう。そのための練習をしよう」「修理に出す（その間は予備の楽器）」など）のあとに結果が続く日誌も、答えのまとまりで訳す。
+    if((first.length>4&&exact.has(first.slice(0,-1)))||patterns.some(p=>{const m=p.weight>=6&&p.re.exec(first);return m&&m.slice(1).every(balanced)&&p.nameSlots.every(i=>!/[。]/.test(m[i]));})){
+     result=translate(first,depth+1)+' '+translate(trim.slice(end).trim(),depth+1).replace(/^\s+/,'');break;
     }
    }
   }

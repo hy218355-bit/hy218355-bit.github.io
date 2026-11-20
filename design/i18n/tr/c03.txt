@@ -54,7 +54,7 @@ ee219683a2 Topluluğu dinle · {0} müzisyen · Kültür Merkezi
 bd439d9a55 {0} seçildi{1}
 9b741f03d0 {0} son sınıf müzisyen ayrıldı.
 a172ce9619 Kasım · yeni kadro
-2942820118 {0}{1} birinci ve ikinci sınıftan oluşan yeni bando. {2}Bu kış nasıl çalışalım?
+2942820118 {0}birinci ve ikinci sınıflardan {1} kişilik yeni bando. {2}Bu kış nasıl çalışalım?
 3294d7a073 Ocak · Topluluk Yarışması
 5d9a11fab5 Bu yılın serbest eseriyle, üç ila sekiz kişilik grupların kış yarışması. Bu kadar az müzisyenle her partinin entonasyonu, ritmi, tonu ve ifadesi net duyulur. Katılanlar dinleme becerisi ve özgüven kazanır.
 1190131a19 {0} {1}. sınıf · {2} · {3}

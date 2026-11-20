@@ -99,7 +99,7 @@ c7c1c2e516 Çalışma süresi · serbest {0} / zorunlu {1}
 fe939f1d3f Okuma: serbest {3} · zorunlu {4}. Eser çalışması ve toplu prova ikisi arasında paylaşılır{5}
 75db2c6590 Bu müzisyenlerin dayanıklılığı 30'un altında. Dinlenmeden çalışma faydası yarıya iner. Alıştırmasını seçmek için bir yüze dokun.
 d83fd36c8f  (dinlenme planlandı)
-065d84ac25 Bu haftanın çalışmasını gör: {1}{2}
+065d84ac25 {1} için bu haftanın çalışmasını gör{2}
 6c9b490a2f {0}{1} yorgun müzisyen
 6d1aff3e46 Yorgun müzisyenler hakkında
 c9b5f1c4d4 Yorgun müzisyenler
