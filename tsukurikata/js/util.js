@@ -31,6 +31,13 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', 
 const nativePost = m => { try{ window.webkit.messageHandlers.native.postMessage(m); }catch(e){} };
 // 手ごたえ（振動）：tap＝軽く、success＝うれしい結果、warning＝残念な結果
 const haptic = kind => nativePost({type: 'haptic', kind});
+// 評価のお願い：うれしい本番を見終えた区切りでだけ知らせる。カットインや年度の場面が終わるのを待ってから（最大15秒）。
+// 出すかどうか・間隔はアプリ側とAppleが決める（ブラウザでは何もしない）
+const askReview = reason => {
+  let n = 0;
+  const go = () => { if(typeof FX !== 'undefined' && FX.on && n++ < 30) return setTimeout(go, 500); nativePost({type: 'review', reason}); };
+  setTimeout(go, 300);
+};
 
 function interp(pts, x){
   if(x <= pts[0][0]) return pts[0][1];

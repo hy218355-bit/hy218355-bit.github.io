@@ -1,6 +1,7 @@
 import UIKit
 import WebKit
 import AVFoundation
+import StoreKit
 
 /// ゲームを動かす画面。ページからの知らせ（セーブ・再生中かどうか・エラー）を受けて、アプリ側の処理をする
 final class GameViewController: UIViewController {
@@ -74,6 +75,8 @@ final class GameViewController: UIViewController {
             case "warning": resultFeedback.notificationOccurred(.warning)
             default: tapFeedback.impactOccurred()
             }
+        case "review":
+            requestReview(reason: msg["reason"] as? String ?? "")
         case "file":
             receiveFile(msg)
         case "log":
@@ -82,6 +85,27 @@ final class GameViewController: UIViewController {
             Self.finishSelfTest(ok: (msg["ok"] as? Bool) == true, detail: "\(msg["detail"] ?? "")")
         default:
             break
+        }
+    }
+
+    /// 評価のお願い（Apple標準の窓）。ページが「金賞」「卒業式のあと」の区切りで知らせる。
+    /// こちらでは120日に1回までにし、実際に出すかどうかはAppleが決める（1年に3回まで）。演奏中は出さない。
+    private static let reviewKey = "reviewAskedAt"
+    private func requestReview(reason: String) {
+        let last = UserDefaults.standard.double(forKey: Self.reviewKey)
+        let now = Date().timeIntervalSince1970
+        guard !selfTest, now - last >= 120 * 24 * 60 * 60 else {
+            Self.output("REVIEW skip \(reason)")
+            return
+        }
+        // 次の画面が出てから、少し間をおいて出す
+        Task { @MainActor [weak self] in
+            try? await Task.sleep(nanoseconds: 1_200_000_000)
+            guard let self, !self.audioPlaying, UIApplication.shared.applicationState == .active,
+                  let scene = self.view.window?.windowScene else { return }
+            UserDefaults.standard.set(now, forKey: Self.reviewKey)
+            AppStore.requestReview(in: scene)
+            Self.output("REVIEW ask \(reason)")
         }
     }
 

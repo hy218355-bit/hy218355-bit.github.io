@@ -3002,9 +3002,11 @@ function bind(){
     else if(act === 'stageconduct') startStageConduct();
     else if(act === 'reveal'){ stopPlay(); reveal(); }
     else if(act === 'next'){
+      const gold=S.pending?.kind==='contest'&&S.pending.judge?.award==='gold';
       stopPlay();const firstGuide=onboardingActive() && onboardingEarly(S);commit(finishStage(S));
       if(firstGuide && !onboardingEarly(S)){U.onboarding.active=false;saveOnboarding();}
       renderAll();refreshNow();scrollTo(0,0);
+      if(gold)askReview('gold');
     }
     else if(act === 'newyear'){ stopPlay(); commit(newYear(S)); U.sel = null; U.piece = null; renderAll(); refreshNow(); scrollTo(0, 0); }
     else if(act === 'gradroll') openGradRoll();
@@ -3012,7 +3014,7 @@ function bind(){
     else if(act === 'enslisten')listenEnsemble();
     else if(act === 'ensgo'){ stopPlay(); haptic('tap'); commit(runEnsemble(S, [...U.ensPick])); U.ensHide = S.year; renderAll(); playEnsemble(); }
     else if(act === 'ensskip'){ commit(skipEnsemble(S)); renderAll(); }
-    else if(act === 'wnext'){ stopPlay(); const ny = winterStep(S).id === 'grad'; commit(winterNext(S)); if(ny){ U.sel = null; U.piece = null; } renderAll(); refreshNow(); scrollTo(0, 0); }
+    else if(act === 'wnext'){ stopPlay(); const ny = winterStep(S).id === 'grad'; commit(winterNext(S)); if(ny){ U.sel = null; U.piece = null; } renderAll(); refreshNow(); scrollTo(0, 0); if(ny) askReview('graduation'); }
     else if(act === 'enswatch') playEnsemble();
     else if(act === 'graddone'){ haptic('tap'); commit({...S, winter: {...S.winter, gradDone: true}}); renderAll(); scrollTo(0, 0); }
     else if(act === 'ensreveal'){ stopPlay(); closeWatch(); U.ensHide = null; renderAll(); }
