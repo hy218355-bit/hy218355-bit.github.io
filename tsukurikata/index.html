@@ -765,6 +765,7 @@ tr.empty td{color:var(--ink-soft)}
 #h-ach small{font-family:var(--f-body);font-size:13px;color:var(--ink-soft);margin-left:10px}
 .achlist{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 .achlist li{display:grid;gap:2px;padding:8px 10px;border:1.5px dashed var(--rule);border-radius:8px;opacity:.55}
+.gc-open{margin-top:12px}
 .achlist li.got{border-style:solid;border-color:var(--brass);background:var(--sheet);opacity:1}
 .achlist li b{font-size:13.5px}
 .achlist li.got b{color:var(--brass)}
@@ -2319,6 +2320,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
   <section class="achv" data-tab="log" aria-labelledby="h-ach">
     <h2 id="h-ach">実績<small id="achCount"></small></h2>
     <ol class="achlist" id="achList"></ol>
+    <button class="btn small gc-open" id="gcOpen" type="button" hidden>Game Centerで見る</button>
   </section>
   <section class="history" id="history" data-tab="log" hidden aria-labelledby="h-hist">
     <h2 id="h-hist">部の歴史</h2>
@@ -2408,10 +2410,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
   <button type="button" data-tabgo="log"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5c-.8 0-1.5-.7-1.5-1.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></svg><span>日誌</span></button>
 </nav>
 
-<script src="js/i18n-en.js?v=transfer-2"></script>
+<script src="js/i18n-en.js?v=gc-1"></script>
 <script src="js/i18n-names.js?v=english-names-1"></script>
 <script src="js/i18n-names-ko.js?v=langs-1"></script>
-<script src="js/i18n/langs.js?v=langs-4"></script>
+<script src="js/i18n/langs.js?v=gc-1"></script>
 <script src="js/i18n.js?v=langs-5"></script>
 <script src="js/util.js?v=review-1"></script>
 <script src="js/icons.js?v=beat-note-1"></script>
@@ -2449,7 +2451,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/advisor.js?v=weekly-focus-1"></script>
 <script src="js/growth-listen.js?v=stage-wording-1"></script>
 <script src="js/onboarding.js?v=first-sound-1"></script>
-<script src="js/ui.js?v=review-1"></script>
+<script src="js/ui.js?v=gc-1"></script>
 <script src="js/motion.js?v=motion-1"></script>
 <div class="tip" id="tip" role="tooltip" hidden></div>
 </body>

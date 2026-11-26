@@ -15,6 +15,8 @@ final class GameViewController: UIViewController {
     private var audioObservers: [NSObjectProtocol] = []
     /// 録音の保存：ページから少しずつ届く WAV をためておく
     private var incoming: (id: String, url: URL, handle: FileHandle)?
+    /// Game Center の実績（セルフテストでは使わない）
+    private lazy var gameCenter = GameCenter(host: self)
 
     override func loadView() {
         // WebKitが音を作り始める前に準備し、再生開始後に出力を切り替えない。
@@ -54,6 +56,10 @@ final class GameViewController: UIViewController {
         super.viewDidLoad()
         observeAudioSession()
         webView.load(URLRequest(url: BundleSchemeHandler.startURL))
+        if !selfTest {
+            gameCenter.onAvailability = { [weak self] on in self?.tellGameCenter(on) }
+            gameCenter.start()
+        }
         if selfTest {
             DispatchQueue.main.asyncAfter(deadline: .now() + 420) { Self.finishSelfTest(ok: false, detail: "timeout") }
         }
@@ -75,6 +81,12 @@ final class GameViewController: UIViewController {
             case "warning": resultFeedback.notificationOccurred(.warning)
             default: tapFeedback.impactOccurred()
             }
+        case "gc":
+            guard !selfTest else { break }
+            gameCenter.report(msg["ids"] as? [String] ?? [])
+            tellGameCenter(gameCenter.available)
+        case "gcshow":
+            if !selfTest { gameCenter.show() }
         case "review":
             requestReview(reason: msg["reason"] as? String ?? "")
         case "file":
@@ -86,6 +98,11 @@ final class GameViewController: UIViewController {
         default:
             break
         }
+    }
+
+    /// 日誌の「Game Centerで見る」を出すかどうかをページへ知らせる
+    private func tellGameCenter(_ on: Bool) {
+        webView.evaluateJavaScript("if(typeof onGameCenter==='function')onGameCenter(\(on))", completionHandler: nil)
     }
 
     /// 評価のお願い（Apple標準の窓）。ページが「金賞」「卒業式のあと」の区切りで知らせる。

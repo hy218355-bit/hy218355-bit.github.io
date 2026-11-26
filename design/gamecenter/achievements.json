@@ -1,0 +1,2210 @@
+[
+ {
+  "id": "gold",
+  "gc": "tsukurikata.ach.gold",
+  "points": 15,
+  "art": {
+   "icon": "award",
+   "icon2": null,
+   "mark": ""
+  },
+  "texts": {
+   "ja": {
+    "name": "はじめての金賞",
+    "desc": "コンクールで金賞をとる"
+   },
+   "en-US": {
+    "name": "First gold",
+    "desc": "Win gold in a band competition"
+   },
+   "en-GB": {
+    "name": "First gold",
+    "desc": "Win gold in a band competition"
+   },
+   "en-AU": {
+    "name": "First gold",
+    "desc": "Win gold in a band competition"
+   },
+   "en-CA": {
+    "name": "First gold",
+    "desc": "Win gold in a band competition"
+   },
+   "ko": {
+    "name": "첫 금상",
+    "desc": "콩쿠르에서 금상을 받는다"
+   },
+   "zh-Hans": {
+    "name": "首次金奖",
+    "desc": "在比赛中获得金奖"
+   },
+   "zh-Hant": {
+    "name": "首次金獎",
+    "desc": "在比賽中獲得金獎"
+   },
+   "es-ES": {
+    "name": "Primer oro",
+    "desc": "Ganar oro en un concurso de bandas"
+   },
+   "es-MX": {
+    "name": "Primer oro",
+    "desc": "Ganar oro en un concurso de bandas"
+   },
+   "fr-FR": {
+    "name": "Premier or",
+    "desc": "Gagner l'or à un concours d'orchestres"
+   },
+   "fr-CA": {
+    "name": "Premier or",
+    "desc": "Gagner l'or à un concours d'orchestres"
+   },
+   "de-DE": {
+    "name": "Erstes Gold",
+    "desc": "Gold bei einem Bandwettbewerb gewinnen"
+   },
+   "pt-BR": {
+    "name": "Primeiro ouro",
+    "desc": "Ganhar ouro num concurso de bandas"
+   },
+   "it": {
+    "name": "Primo oro",
+    "desc": "Vincere l'oro a un concorso per banda"
+   },
+   "nl-NL": {
+    "name": "Eerste goud",
+    "desc": "Goud winnen op een bandconcours"
+   },
+   "ru": {
+    "name": "Первое золото",
+    "desc": "Получить золото на конкурсе оркестров"
+   },
+   "tr": {
+    "name": "İlk altın",
+    "desc": "Bando yarışmasında altın almak"
+   },
+   "id": {
+    "name": "Emas pertama",
+    "desc": "Meraih emas di kompetisi band"
+   },
+   "vi": {
+    "name": "Giải vàng đầu tiên",
+    "desc": "Giành giải vàng ở cuộc thi ban nhạc"
+   },
+   "th": {
+    "name": "เหรียญทองครั้งแรก",
+    "desc": "ได้เหรียญทองในการประกวดวงดุริยางค์"
+   }
+  }
+ },
+ {
+  "id": "rep",
+  "gc": "tsukurikata.ach.rep",
+  "points": 25,
+  "art": {
+   "icon": "up",
+   "icon2": null,
+   "mark": ""
+  },
+  "texts": {
+   "ja": {
+    "name": "はじめての代表",
+    "desc": "県大会で、支部大会への代表に選ばれる"
+   },
+   "en-US": {
+    "name": "First selection",
+    "desc": "Be selected at prefecturals to advance to regionals"
+   },
+   "en-GB": {
+    "name": "First selection",
+    "desc": "Be selected at prefecturals to advance to regionals"
+   },
+   "en-AU": {
+    "name": "First selection",
+    "desc": "Be selected at prefecturals to advance to regionals"
+   },
+   "en-CA": {
+    "name": "First selection",
+    "desc": "Be selected at prefecturals to advance to regionals"
+   },
+   "ko": {
+    "name": "첫 대표",
+    "desc": "현 대회에서 지부 대회 대표로 뽑힌다"
+   },
+   "zh-Hans": {
+    "name": "首次获得代表资格",
+    "desc": "在县赛中被选为地区赛代表"
+   },
+   "zh-Hant": {
+    "name": "首次獲得代表資格",
+    "desc": "在縣賽中被選為地區賽代表"
+   },
+   "es-ES": {
+    "name": "Primera clasificación",
+    "desc": "Ser seleccionados en el provincial para el regional"
+   },
+   "es-MX": {
+    "name": "Primera clasificación",
+    "desc": "Ser seleccionados en el provincial para el regional"
+   },
+   "fr-FR": {
+    "name": "Première qualification",
+    "desc": "Être qualifié au départemental pour le régional"
+   },
+   "fr-CA": {
+    "name": "Première qualification",
+    "desc": "Être qualifié au départemental pour le régional"
+   },
+   "de-DE": {
+    "name": "Erstes Weiterkommen",
+    "desc": "Beim Landeswettbewerb für den Regionalwettbewerb ausgewählt werden"
+   },
+   "pt-BR": {
+    "name": "Primeira classificação",
+    "desc": "Ser escolhidos no estadual para o regional"
+   },
+   "it": {
+    "name": "Prima qualificazione",
+    "desc": "Essere scelti al provinciale per passare al regionale"
+   },
+   "nl-NL": {
+    "name": "Eerste keer door",
+    "desc": "In de provinciale ronde doorgaan naar de regionale ronde"
+   },
+   "ru": {
+    "name": "Первый проход дальше",
+    "desc": "Пройти с областного конкурса на региональный"
+   },
+   "tr": {
+    "name": "İlk üst tur",
+    "desc": "İl yarışmasında bölgeye çıkmak üzere seçilmek"
+   },
+   "id": {
+    "name": "Lolos pertama",
+    "desc": "Terpilih di tingkat provinsi untuk lolos ke tingkat wilayah"
+   },
+   "vi": {
+    "name": "Lần đầu đi tiếp",
+    "desc": "Được chọn đi tiếp từ vòng tỉnh lên vòng khu vực"
+   },
+   "th": {
+    "name": "ได้เป็นตัวแทนครั้งแรก",
+    "desc": "ได้รับเลือกจากรอบจังหวัดเป็นตัวแทนไปรอบภาค"
+   }
+  }
+ },
+ {
+  "id": "adiv",
+  "gc": "tsukurikata.ach.adiv",
+  "points": 15,
+  "art": {
+   "icon": "members",
+   "icon2": null,
+   "mark": "A"
+  },
+  "texts": {
+   "ja": {
+    "name": "A部門へ",
+    "desc": "部員15人以上で、A部門に出る"
+   },
+   "en-US": {
+    "name": "Into Division A",
+    "desc": "Enter Division A with at least fifteen members"
+   },
+   "en-GB": {
+    "name": "Into Division A",
+    "desc": "Enter Division A with at least fifteen members"
+   },
+   "en-AU": {
+    "name": "Into Division A",
+    "desc": "Enter Division A with at least fifteen members"
+   },
+   "en-CA": {
+    "name": "Into Division A",
+    "desc": "Enter Division A with at least fifteen members"
+   },
+   "ko": {
+    "name": "A부문으로",
+    "desc": "부원 15명 이상으로 A부문에 나간다"
+   },
+   "zh-Hans": {
+    "name": "迈向A组",
+    "desc": "社员达到15人以上，参加A组"
+   },
+   "zh-Hant": {
+    "name": "邁向A組",
+    "desc": "社員達到15人以上，參加A組"
+   },
+   "es-ES": {
+    "name": "A la Categoría A",
+    "desc": "Participar en la Categoría A con al menos quince miembros"
+   },
+   "es-MX": {
+    "name": "A la Categoría A",
+    "desc": "Participar en la Categoría A con al menos quince miembros"
+   },
+   "fr-FR": {
+    "name": "Vers la Division A",
+    "desc": "Concourir en Division A avec au moins quinze membres"
+   },
+   "fr-CA": {
+    "name": "Vers la Division A",
+    "desc": "Concourir en Division A avec au moins quinze membres"
+   },
+   "de-DE": {
+    "name": "In Klasse A",
+    "desc": "Mit mindestens fünfzehn Mitgliedern in Klasse A antreten"
+   },
+   "pt-BR": {
+    "name": "Rumo à Categoria A",
+    "desc": "Entrar na Categoria A com pelo menos quinze integrantes"
+   },
+   "it": {
+    "name": "Verso la categoria A",
+    "desc": "Partecipare alla categoria A con almeno quindici membri"
+   },
+   "nl-NL": {
+    "name": "Naar divisie A",
+    "desc": "Meedoen in divisie A met minstens vijftien leden"
+   },
+   "ru": {
+    "name": "В категорию A",
+    "desc": "Выступить в категории A, имея не меньше пятнадцати участников"
+   },
+   "tr": {
+    "name": "A kategorisine",
+    "desc": "En az on beş üyeyle A kategorisinde yarışmak"
+   },
+   "id": {
+    "name": "Menuju divisi A",
+    "desc": "Ikut divisi A dengan sedikitnya lima belas anggota"
+   },
+   "vi": {
+    "name": "Lên bảng A",
+    "desc": "Thi bảng A với ít nhất mười lăm thành viên"
+   },
+   "th": {
+    "name": "สู่ประเภท A",
+    "desc": "ลงประเภท A ด้วยสมาชิกตั้งแต่ 15 คนขึ้นไป"
+   }
+  }
+ },
+ {
+  "id": "block",
+  "gc": "tsukurikata.ach.block",
+  "points": 30,
+  "art": {
+   "icon": "stage",
+   "icon2": null,
+   "mark": ""
+  },
+  "texts": {
+   "ja": {
+    "name": "支部大会のステージ",
+    "desc": "支部大会に出る"
+   },
+   "en-US": {
+    "name": "The regional stage",
+    "desc": "Enter regionals"
+   },
+   "en-GB": {
+    "name": "The regional stage",
+    "desc": "Enter regionals"
+   },
+   "en-AU": {
+    "name": "The regional stage",
+    "desc": "Enter regionals"
+   },
+   "en-CA": {
+    "name": "The regional stage",
+    "desc": "Enter regionals"
+   },
+   "ko": {
+    "name": "지부 대회 무대",
+    "desc": "지부 대회에 나간다"
+   },
+   "zh-Hans": {
+    "name": "地区赛的舞台",
+    "desc": "参加地区赛"
+   },
+   "zh-Hant": {
+    "name": "地區賽的舞台",
+    "desc": "參加地區賽"
+   },
+   "es-ES": {
+    "name": "El escenario regional",
+    "desc": "Llegar al regional"
+   },
+   "es-MX": {
+    "name": "El escenario regional",
+    "desc": "Llegar al regional"
+   },
+   "fr-FR": {
+    "name": "La scène régionale",
+    "desc": "Aller au régional"
+   },
+   "fr-CA": {
+    "name": "La scène régionale",
+    "desc": "Aller au régional"
+   },
+   "de-DE": {
+    "name": "Die Regionalbühne",
+    "desc": "Zum Regionalwettbewerb kommen"
+   },
+   "pt-BR": {
+    "name": "O palco regional",
+    "desc": "Chegar ao regional"
+   },
+   "it": {
+    "name": "Il palco regionale",
+    "desc": "Partecipare al regionale"
+   },
+   "nl-NL": {
+    "name": "Het regionale podium",
+    "desc": "Meedoen aan de regionale ronde"
+   },
+   "ru": {
+    "name": "Региональная сцена",
+    "desc": "Выступить на региональном конкурсе"
+   },
+   "tr": {
+    "name": "Bölge sahnesi",
+    "desc": "Bölge yarışmasına katılmak"
+   },
+   "id": {
+    "name": "Panggung tingkat wilayah",
+    "desc": "Tampil di tingkat wilayah"
+   },
+   "vi": {
+    "name": "Sân khấu vòng khu vực",
+    "desc": "Thi vòng khu vực"
+   },
+   "th": {
+    "name": "เวทีรอบภาค",
+    "desc": "ได้ไปรอบภาค"
+   }
+  }
+ },
+ {
+  "id": "national",
+  "gc": "tsukurikata.ach.national",
+  "points": 50,
+  "art": {
+   "icon": "star",
+   "icon2": null,
+   "mark": ""
+  },
+  "texts": {
+   "ja": {
+    "name": "全国大会のステージ",
+    "desc": "全国大会に出る"
+   },
+   "en-US": {
+    "name": "The national stage",
+    "desc": "Enter nationals"
+   },
+   "en-GB": {
+    "name": "The national stage",
+    "desc": "Enter nationals"
+   },
+   "en-AU": {
+    "name": "The national stage",
+    "desc": "Enter nationals"
+   },
+   "en-CA": {
+    "name": "The national stage",
+    "desc": "Enter nationals"
+   },
+   "ko": {
+    "name": "전국 대회 무대",
+    "desc": "전국 대회에 나간다"
+   },
+   "zh-Hans": {
+    "name": "全国赛的舞台",
+    "desc": "参加全国赛"
+   },
+   "zh-Hant": {
+    "name": "全國賽的舞台",
+    "desc": "參加全國賽"
+   },
+   "es-ES": {
+    "name": "El escenario nacional",
+    "desc": "Llegar al nacional"
+   },
+   "es-MX": {
+    "name": "El escenario nacional",
+    "desc": "Llegar al nacional"
+   },
+   "fr-FR": {
+    "name": "La scène nationale",
+    "desc": "Aller au national"
+   },
+   "fr-CA": {
+    "name": "La scène nationale",
+    "desc": "Aller au national"
+   },
+   "de-DE": {
+    "name": "Die Bundesbühne",
+    "desc": "Zum Bundeswettbewerb kommen"
+   },
+   "pt-BR": {
+    "name": "O palco nacional",
+    "desc": "Chegar ao nacional"
+   },
+   "it": {
+    "name": "Il palco nazionale",
+    "desc": "Partecipare al nazionale"
+   },
+   "nl-NL": {
+    "name": "Het landelijke podium",
+    "desc": "Meedoen aan de landelijke ronde"
+   },
+   "ru": {
+    "name": "Национальная сцена",
+    "desc": "Выступить на национальном конкурсе"
+   },
+   "tr": {
+    "name": "Ulusal sahne",
+    "desc": "Ulusal yarışmaya katılmak"
+   },
+   "id": {
+    "name": "Panggung nasional",
+    "desc": "Tampil di tingkat nasional"
+   },
+   "vi": {
+    "name": "Sân khấu toàn quốc",
+    "desc": "Thi vòng toàn quốc"
+   },
+   "th": {
+    "name": "เวทีรอบประเทศ",
+    "desc": "ได้ไปรอบประเทศ"
+   }
+  }
+ },
+ {
+  "id": "ngold",
+  "gc": "tsukurikata.ach.ngold",
+  "points": 60,
+  "art": {
+   "icon": "award",
+   "icon2": "star",
+   "mark": ""
+  },
+  "texts": {
+   "ja": {
+    "name": "全国大会で金賞",
+    "desc": "全国大会で金賞をとる"
+   },
+   "en-US": {
+    "name": "Gold at nationals",
+    "desc": "Win gold at nationals"
+   },
+   "en-GB": {
+    "name": "Gold at nationals",
+    "desc": "Win gold at nationals"
+   },
+   "en-AU": {
+    "name": "Gold at nationals",
+    "desc": "Win gold at nationals"
+   },
+   "en-CA": {
+    "name": "Gold at nationals",
+    "desc": "Win gold at nationals"
+   },
+   "ko": {
+    "name": "전국 대회 금상",
+    "desc": "전국 대회에서 금상을 받는다"
+   },
+   "zh-Hans": {
+    "name": "全国赛金奖",
+    "desc": "在全国赛中获得金奖"
+   },
+   "zh-Hant": {
+    "name": "全國賽金獎",
+    "desc": "在全國賽中獲得金獎"
+   },
+   "es-ES": {
+    "name": "Oro en el nacional",
+    "desc": "Ganar oro en el nacional"
+   },
+   "es-MX": {
+    "name": "Oro en el nacional",
+    "desc": "Ganar oro en el nacional"
+   },
+   "fr-FR": {
+    "name": "Or au national",
+    "desc": "Gagner l'or au national"
+   },
+   "fr-CA": {
+    "name": "Or au national",
+    "desc": "Gagner l'or au national"
+   },
+   "de-DE": {
+    "name": "Gold beim Bundeswettbewerb",
+    "desc": "Beim Bundeswettbewerb Gold gewinnen"
+   },
+   "pt-BR": {
+    "name": "Ouro no nacional",
+    "desc": "Ganhar ouro no nacional"
+   },
+   "it": {
+    "name": "Oro al nazionale",
+    "desc": "Vincere l'oro al nazionale"
+   },
+   "nl-NL": {
+    "name": "Landelijk goud",
+    "desc": "Goud winnen in de landelijke ronde"
+   },
+   "ru": {
+    "name": "Золото на национальном",
+    "desc": "Получить золото на национальном конкурсе"
+   },
+   "tr": {
+    "name": "Ulusalda altın",
+    "desc": "Ulusal yarışmada altın almak"
+   },
+   "id": {
+    "name": "Emas tingkat nasional",
+    "desc": "Meraih emas di tingkat nasional"
+   },
+   "vi": {
+    "name": "Giải vàng toàn quốc",
+    "desc": "Giành giải vàng ở vòng toàn quốc"
+   },
+   "th": {
+    "name": "เหรียญทองรอบประเทศ",
+    "desc": "ได้เหรียญทองในรอบประเทศ"
+   }
+  }
+ },
+ {
+  "id": "allgold",
+  "gc": "tsukurikata.ach.allgold",
+  "points": 30,
+  "art": {
+   "icon": "award",
+   "icon2": "award",
+   "mark": ""
+  },
+  "texts": {
+   "ja": {
+    "name": "金賞の夏",
+    "desc": "1年に出たコンクールが2つ以上、すべて金賞"
+   },
+   "en-US": {
+    "name": "A golden summer",
+    "desc": "Enter at least two contests in one year and earn gold in all of them"
+   },
+   "en-GB": {
+    "name": "A golden summer",
+    "desc": "Enter at least two contests in one year and earn gold in all of them"
+   },
+   "en-AU": {
+    "name": "A golden summer",
+    "desc": "Enter at least two contests in one year and earn gold in all of them"
+   },
+   "en-CA": {
+    "name": "A golden summer",
+    "desc": "Enter at least two contests in one year and earn gold in all of them"
+   },
+   "ko": {
+    "name": "금상의 여름",
+    "desc": "1년 동안 나간 콩쿠르가 2개 이상이고 모두 금상"
+   },
+   "zh-Hans": {
+    "name": "金奖之夏",
+    "desc": "一年中参加2场以上比赛，全部获得金奖"
+   },
+   "zh-Hant": {
+    "name": "金獎之夏",
+    "desc": "一年中參加2場以上比賽，全部獲得金獎"
+   },
+   "es-ES": {
+    "name": "Un verano de oro",
+    "desc": "Participar en al menos dos concursos en un año y ganar oro en todos"
+   },
+   "es-MX": {
+    "name": "Un verano de oro",
+    "desc": "Participar en al menos dos concursos en un año y ganar oro en todos"
+   },
+   "fr-FR": {
+    "name": "Un été en or",
+    "desc": "Participer à au moins deux concours dans l'année et décrocher l'or à chacun"
+   },
+   "fr-CA": {
+    "name": "Un été en or",
+    "desc": "Participer à au moins deux concours dans l'année et décrocher l'or à chacun"
+   },
+   "de-DE": {
+    "name": "Ein goldener Sommer",
+    "desc": "In einem Jahr bei mindestens zwei Wettbewerben antreten und überall Gold holen"
+   },
+   "pt-BR": {
+    "name": "Um verão de ouro",
+    "desc": "Participar de pelo menos dois concursos no ano e ganhar ouro em todos"
+   },
+   "it": {
+    "name": "Un'estate d'oro",
+    "desc": "Partecipare ad almeno due concorsi in un anno e vincere l'oro in tutti"
+   },
+   "nl-NL": {
+    "name": "Een gouden zomer",
+    "desc": "In één jaar minstens twee concoursen spelen en overal goud winnen"
+   },
+   "ru": {
+    "name": "Золотое лето",
+    "desc": "За год выступить минимум на двух конкурсах и везде получить золото"
+   },
+   "tr": {
+    "name": "Altın bir yaz",
+    "desc": "Bir yılda en az iki yarışmaya katılıp hepsinde altın almak"
+   },
+   "id": {
+    "name": "Musim panas emas",
+    "desc": "Ikut sedikitnya dua kompetisi dalam setahun dan meraih emas di semuanya"
+   },
+   "vi": {
+    "name": "Mùa hè vàng",
+    "desc": "Thi ít nhất hai cuộc thi trong một năm và giành giải vàng ở tất cả"
+   },
+   "th": {
+    "name": "ฤดูร้อนสีทอง",
+    "desc": "ใน 1 ปีลงประกวดตั้งแต่ 2 รายการขึ้นไป และได้เหรียญทองทุกรายการ"
+   }
+  }
+ },
+ {
+  "id": "full",
+  "gc": "tsukurikata.ach.full",
+  "points": 30,
+  "art": {
+   "icon": "members",
+   "icon2": null,
+   "mark": "39"
+  },
+  "texts": {
+   "ja": {
+    "name": "39の席がうまる",
+    "desc": "すべての席に部員がそろう"
+   },
+   "en-US": {
+    "name": "All 39 seats filled",
+    "desc": "Have a member in every seat"
+   },
+   "en-GB": {
+    "name": "All 39 seats filled",
+    "desc": "Have a member in every seat"
+   },
+   "en-AU": {
+    "name": "All 39 seats filled",
+    "desc": "Have a member in every seat"
+   },
+   "en-CA": {
+    "name": "All 39 seats filled",
+    "desc": "Have a member in every seat"
+   },
+   "ko": {
+    "name": "39개의 자리가 찬다",
+    "desc": "모든 자리에 부원이 채워진다"
+   },
+   "zh-Hans": {
+    "name": "39个座位全部坐满",
+    "desc": "所有座位都有社员"
+   },
+   "zh-Hant": {
+    "name": "39個座位全部坐滿",
+    "desc": "所有座位都有社員"
+   },
+   "es-ES": {
+    "name": "Los 39 puestos ocupados",
+    "desc": "Tener a alguien en cada puesto"
+   },
+   "es-MX": {
+    "name": "Los 39 puestos ocupados",
+    "desc": "Tener a alguien en cada puesto"
+   },
+   "fr-FR": {
+    "name": "Les 39 places occupées",
+    "desc": "Avoir quelqu'un à chaque place"
+   },
+   "fr-CA": {
+    "name": "Les 39 places occupées",
+    "desc": "Avoir quelqu'un à chaque place"
+   },
+   "de-DE": {
+    "name": "Alle 39 Plätze besetzt",
+    "desc": "Jeden Platz mit einem Mitglied besetzen"
+   },
+   "pt-BR": {
+    "name": "Os 39 lugares ocupados",
+    "desc": "Ter alguém em cada lugar"
+   },
+   "it": {
+    "name": "Tutti i 39 posti occupati",
+    "desc": "Avere un membro in ogni posto"
+   },
+   "nl-NL": {
+    "name": "Alle 39 plaatsen bezet",
+    "desc": "Op elke plaats een lid"
+   },
+   "ru": {
+    "name": "Все 39 мест заняты",
+    "desc": "На каждом месте есть участник"
+   },
+   "tr": {
+    "name": "39 koltuğun hepsi dolu",
+    "desc": "Her koltukta bir üye olsun"
+   },
+   "id": {
+    "name": "Ke-39 kursi terisi",
+    "desc": "Setiap kursi terisi anggota"
+   },
+   "vi": {
+    "name": "Đủ cả 39 chỗ ngồi",
+    "desc": "Chỗ nào cũng có thành viên"
+   },
+   "th": {
+    "name": "ที่นั่งครบทั้ง 39 ที่",
+    "desc": "มีสมาชิกครบทุกที่นั่ง"
+   }
+  }
+ },
+ {
+  "id": "ensgold",
+  "gc": "tsukurikata.ach.ensgold",
+  "points": 20,
+  "art": {
+   "icon": "note",
+   "icon2": null,
+   "mark": ""
+  },
+  "texts": {
+   "ja": {
+    "name": "アンサンブルで金賞",
+    "desc": "アンサンブルコンテストで金賞をとる"
+   },
+   "en-US": {
+    "name": "Ensemble gold",
+    "desc": "Win gold at the Ensemble Contest"
+   },
+   "en-GB": {
+    "name": "Ensemble gold",
+    "desc": "Win gold at the Ensemble Contest"
+   },
+   "en-AU": {
+    "name": "Ensemble gold",
+    "desc": "Win gold at the Ensemble Contest"
+   },
+   "en-CA": {
+    "name": "Ensemble gold",
+    "desc": "Win gold at the Ensemble Contest"
+   },
+   "ko": {
+    "name": "앙상블 금상",
+    "desc": "앙상블 콘테스트에서 금상을 받는다"
+   },
+   "zh-Hans": {
+    "name": "重奏金奖",
+    "desc": "在重奏比赛中获得金奖"
+   },
+   "zh-Hant": {
+    "name": "重奏金獎",
+    "desc": "在重奏比賽中獲得金獎"
+   },
+   "es-ES": {
+    "name": "Oro en conjuntos",
+    "desc": "Ganar oro en el Concurso de conjuntos"
+   },
+   "es-MX": {
+    "name": "Oro en conjuntos",
+    "desc": "Ganar oro en el Concurso de conjuntos"
+   },
+   "fr-FR": {
+    "name": "Or en ensemble",
+    "desc": "Gagner l'or au Concours d'ensembles"
+   },
+   "fr-CA": {
+    "name": "Or en ensemble",
+    "desc": "Gagner l'or au Concours d'ensembles"
+   },
+   "de-DE": {
+    "name": "Ensemble-Gold",
+    "desc": "Beim Ensemblewettbewerb Gold gewinnen"
+   },
+   "pt-BR": {
+    "name": "Ouro em conjunto",
+    "desc": "Ganhar ouro no Concurso de conjuntos"
+   },
+   "it": {
+    "name": "Oro d'ensemble",
+    "desc": "Vincere l'oro al concorso d'ensemble"
+   },
+   "nl-NL": {
+    "name": "Ensemblegoud",
+    "desc": "Goud winnen op het ensembleconcours"
+   },
+   "ru": {
+    "name": "Золото ансамбля",
+    "desc": "Получить золото на конкурсе ансамблей"
+   },
+   "tr": {
+    "name": "Topluluk altını",
+    "desc": "Topluluk Yarışması'nda altın almak"
+   },
+   "id": {
+    "name": "Emas ansambel",
+    "desc": "Meraih emas di Kompetisi Ansambel"
+   },
+   "vi": {
+    "name": "Giải vàng hòa tấu nhóm",
+    "desc": "Giành giải vàng ở cuộc thi hòa tấu nhóm"
+   },
+   "th": {
+    "name": "เหรียญทองวงเล็ก",
+    "desc": "ได้เหรียญทองในการประกวดวงเล็ก"
+   }
+  }
+ },
+ {
+  "id": "ensrep",
+  "gc": "tsukurikata.ach.ensrep",
+  "points": 30,
+  "art": {
+   "icon": "note",
+   "icon2": "up",
+   "mark": ""
+  },
+  "texts": {
+   "ja": {
+    "name": "アンサンブルで県代表",
+    "desc": "アンサンブルコンテストで県の代表に選ばれる"
+   },
+   "en-US": {
+    "name": "Ensemble representative",
+    "desc": "Be selected as the prefectural ensemble representative"
+   },
+   "en-GB": {
+    "name": "Ensemble representative",
+    "desc": "Be selected as the prefectural ensemble representative"
+   },
+   "en-AU": {
+    "name": "Ensemble representative",
+    "desc": "Be selected as the prefectural ensemble representative"
+   },
+   "en-CA": {
+    "name": "Ensemble representative",
+    "desc": "Be selected as the prefectural ensemble representative"
+   },
+   "ko": {
+    "name": "앙상블 현 대표",
+    "desc": "앙상블 콘테스트에서 현 대표로 뽑힌다"
+   },
+   "zh-Hans": {
+    "name": "重奏县代表",
+    "desc": "在重奏比赛中被选为县代表"
+   },
+   "zh-Hant": {
+    "name": "重奏縣代表",
+    "desc": "在重奏比賽中被選為縣代表"
+   },
+   "es-ES": {
+    "name": "Representantes en conjuntos",
+    "desc": "Ser seleccionados como representantes provinciales en conjuntos"
+   },
+   "es-MX": {
+    "name": "Representantes en conjuntos",
+    "desc": "Ser seleccionados como representantes provinciales en conjuntos"
+   },
+   "fr-FR": {
+    "name": "Représentant en ensemble",
+    "desc": "Être sélectionné comme représentant départemental en ensemble"
+   },
+   "fr-CA": {
+    "name": "Représentant en ensemble",
+    "desc": "Être sélectionné comme représentant départemental en ensemble"
+   },
+   "de-DE": {
+    "name": "Ensemble-Landesvertreter",
+    "desc": "Beim Ensemblewettbewerb als Landesvertreter ausgewählt werden"
+   },
+   "pt-BR": {
+    "name": "Representante em conjunto",
+    "desc": "Ser escolhidos como representantes estaduais em conjunto"
+   },
+   "it": {
+    "name": "Rappresentanti d'ensemble",
+    "desc": "Essere scelti come ensemble rappresentante della provincia"
+   },
+   "nl-NL": {
+    "name": "Ensemblevertegenwoordiger",
+    "desc": "Gekozen worden als ensemble dat de provincie vertegenwoordigt"
+   },
+   "ru": {
+    "name": "Ансамбль представляет область",
+    "desc": "Ансамбль выбран представителем области"
+   },
+   "tr": {
+    "name": "Topluluk il temsilcisi",
+    "desc": "Topluluk Yarışması'nda il temsilcisi seçilmek"
+   },
+   "id": {
+    "name": "Ansambel mewakili provinsi",
+    "desc": "Terpilih sebagai ansambel wakil provinsi"
+   },
+   "vi": {
+    "name": "Hòa tấu nhóm đại diện tỉnh",
+    "desc": "Được chọn làm nhóm hòa tấu đại diện tỉnh"
+   },
+   "th": {
+    "name": "วงเล็กตัวแทนจังหวัด",
+    "desc": "ได้รับเลือกเป็นวงเล็กตัวแทนจังหวัด"
+   }
+  }
+ },
+ {
+  "id": "teien",
+  "gc": "tsukurikata.ach.teien",
+  "points": 20,
+  "art": {
+   "icon": "conduct",
+   "icon2": null,
+   "mark": ""
+  },
+  "texts": {
+   "ja": {
+    "name": "満員の定期演奏会",
+    "desc": "定期演奏会で、演奏の出来80点以上"
+   },
+   "en-US": {
+    "name": "A full annual concert",
+    "desc": "Reach at least 80 quality at the annual concert"
+   },
+   "en-GB": {
+    "name": "A full annual concert",
+    "desc": "Reach at least 80 quality at the annual concert"
+   },
+   "en-AU": {
+    "name": "A full annual concert",
+    "desc": "Reach at least 80 quality at the annual concert"
+   },
+   "en-CA": {
+    "name": "A full annual concert",
+    "desc": "Reach at least 80 quality at the annual concert"
+   },
+   "ko": {
+    "name": "만석의 정기 연주회",
+    "desc": "정기 연주회에서 연주 완성도 80점 이상"
+   },
+   "zh-Hans": {
+    "name": "座无虚席的年度演奏会",
+    "desc": "年度演奏会上演奏完成度达到80分以上"
+   },
+   "zh-Hant": {
+    "name": "座無虛席的年度演奏會",
+    "desc": "年度演奏會上演奏完成度達到80分以上"
+   },
+   "es-ES": {
+    "name": "Un concierto anual lleno",
+    "desc": "Lograr una calidad de 80 o más en el concierto anual"
+   },
+   "es-MX": {
+    "name": "Un concierto anual lleno",
+    "desc": "Lograr una calidad de 80 o más en el concierto anual"
+   },
+   "fr-FR": {
+    "name": "Un concert annuel complet",
+    "desc": "Atteindre une qualité d'au moins 80 au concert annuel"
+   },
+   "fr-CA": {
+    "name": "Un concert annuel complet",
+    "desc": "Atteindre une qualité d'au moins 80 au concert annuel"
+   },
+   "de-DE": {
+    "name": "Ein volles Jahreskonzert",
+    "desc": "Beim Jahreskonzert eine Qualität von mindestens 80 erreichen"
+   },
+   "pt-BR": {
+    "name": "Um concerto anual lotado",
+    "desc": "Atingir qualidade 80 ou mais no concerto anual"
+   },
+   "it": {
+    "name": "Un concerto annuale pieno",
+    "desc": "Raggiungere almeno 80 di qualità al concerto annuale"
+   },
+   "nl-NL": {
+    "name": "Een uitverkocht jaarconcert",
+    "desc": "Minstens 80 kwaliteit halen op het jaarconcert"
+   },
+   "ru": {
+    "name": "Аншлаг на ежегодном концерте",
+    "desc": "Набрать не меньше 80 за качество на ежегодном концерте"
+   },
+   "tr": {
+    "name": "Dolu bir yıllık konser",
+    "desc": "Yıllık konserde en az 80 kalite puanına ulaşmak"
+   },
+   "id": {
+    "name": "Konser tahunan yang penuh",
+    "desc": "Meraih kualitas minimal 80 di konser tahunan"
+   },
+   "vi": {
+    "name": "Hòa nhạc thường niên kín chỗ",
+    "desc": "Đạt chất lượng từ 80 trở lên ở buổi hòa nhạc thường niên"
+   },
+   "th": {
+    "name": "คอนเสิร์ตประจำปีที่นั่งเต็ม",
+    "desc": "ผลงานในคอนเสิร์ตประจำปีได้ 80 ขึ้นไป"
+   }
+  }
+ },
+ {
+  "id": "skill2",
+  "gc": "tsukurikata.ach.skill2",
+  "points": 20,
+  "art": {
+   "icon": null,
+   "icon2": null,
+   "mark": "◎"
+  },
+  "texts": {
+   "ja": {
+    "name": "◎の部員",
+    "desc": "スキル◎を持つ部員がいる"
+   },
+   "en-US": {
+    "name": "A master of a skill",
+    "desc": "Have a player with an advanced skill"
+   },
+   "en-GB": {
+    "name": "A master of a skill",
+    "desc": "Have a player with an advanced skill"
+   },
+   "en-AU": {
+    "name": "A master of a skill",
+    "desc": "Have a player with an advanced skill"
+   },
+   "en-CA": {
+    "name": "A master of a skill",
+    "desc": "Have a player with an advanced skill"
+   },
+   "ko": {
+    "name": "◎의 부원",
+    "desc": "스킬 ◎를 가진 부원이 있다"
+   },
+   "zh-Hans": {
+    "name": "◎的社员",
+    "desc": "有拥有◎技能的社员"
+   },
+   "zh-Hant": {
+    "name": "◎的社員",
+    "desc": "有擁有◎技能的社員"
+   },
+   "es-ES": {
+    "name": "Un maestro de su habilidad",
+    "desc": "Tener a alguien con una habilidad avanzada (◎)"
+   },
+   "es-MX": {
+    "name": "Un maestro de su habilidad",
+    "desc": "Tener a alguien con una habilidad avanzada (◎)"
+   },
+   "fr-FR": {
+    "name": "Un maître de sa compétence",
+    "desc": "Avoir un membre avec une compétence avancée (◎)"
+   },
+   "fr-CA": {
+    "name": "Un maître de sa compétence",
+    "desc": "Avoir un membre avec une compétence avancée (◎)"
+   },
+   "de-DE": {
+    "name": "Meister einer Fähigkeit",
+    "desc": "Ein Mitglied mit fortgeschrittener Fähigkeit (◎) haben"
+   },
+   "pt-BR": {
+    "name": "Mestre da habilidade",
+    "desc": "Ter um integrante com habilidade avançada (◎)"
+   },
+   "it": {
+    "name": "Un maestro dell'abilità",
+    "desc": "Avere un musicista con un'abilità avanzata"
+   },
+   "nl-NL": {
+    "name": "Een meester in een vaardigheid",
+    "desc": "Een muzikant hebben met een gevorderde vaardigheid"
+   },
+   "ru": {
+    "name": "Мастер навыка",
+    "desc": "В оркестре есть музыкант с продвинутым навыком"
+   },
+   "tr": {
+    "name": "Yetenek ustası",
+    "desc": "İleri düzey yeteneği olan bir müzisyene sahip olmak"
+   },
+   "id": {
+    "name": "Ahli keahlian",
+    "desc": "Punya pemain dengan keahlian tingkat lanjut"
+   },
+   "vi": {
+    "name": "Bậc thầy kỹ năng",
+    "desc": "Có thành viên sở hữu kỹ năng nâng cao"
+   },
+   "th": {
+    "name": "ปรมาจารย์ทักษะ",
+    "desc": "มีสมาชิกที่มีทักษะ ◎"
+   }
+  }
+ },
+ {
+  "id": "coach5",
+  "gc": "tsukurikata.ach.coach5",
+  "points": 30,
+  "art": {
+   "icon": "metronome",
+   "icon2": null,
+   "mark": "5"
+  },
+  "texts": {
+   "ja": {
+    "name": "定評のある顧問",
+    "desc": "顧問の指導力が Lv5 になる"
+   },
+   "en-US": {
+    "name": "A respected advisor",
+    "desc": "Reach coaching level 5"
+   },
+   "en-GB": {
+    "name": "A respected advisor",
+    "desc": "Reach coaching level 5"
+   },
+   "en-AU": {
+    "name": "A respected advisor",
+    "desc": "Reach coaching level 5"
+   },
+   "en-CA": {
+    "name": "A respected advisor",
+    "desc": "Reach coaching level 5"
+   },
+   "ko": {
+    "name": "정평 있는 고문",
+    "desc": "고문의 지도력이 Lv5가 된다"
+   },
+   "zh-Hans": {
+    "name": "有口皆碑的指导老师",
+    "desc": "指导力达到Lv5"
+   },
+   "zh-Hant": {
+    "name": "有口皆碑的指導老師",
+    "desc": "指導力達到Lv5"
+   },
+   "es-ES": {
+    "name": "Un responsable de prestigio",
+    "desc": "Alcanzar experiencia docente Lv5"
+   },
+   "es-MX": {
+    "name": "Un responsable de prestigio",
+    "desc": "Alcanzar experiencia docente Lv5"
+   },
+   "fr-FR": {
+    "name": "Un professeur reconnu",
+    "desc": "Atteindre le savoir-faire Lv5"
+   },
+   "fr-CA": {
+    "name": "Un professeur reconnu",
+    "desc": "Atteindre le savoir-faire Lv5"
+   },
+   "de-DE": {
+    "name": "Angesehene Betreuung",
+    "desc": "Erfahrung Lv5 erreichen"
+   },
+   "pt-BR": {
+    "name": "Um professor respeitado",
+    "desc": "Chegar à experiência Lv5"
+   },
+   "it": {
+    "name": "Un responsabile stimato",
+    "desc": "Raggiungere il livello 5 di esperienza"
+   },
+   "nl-NL": {
+    "name": "Een gerespecteerde begeleider",
+    "desc": "Ervaringsniveau 5 bereiken"
+   },
+   "ru": {
+    "name": "Уважаемый руководитель",
+    "desc": "Достичь 5-го уровня опыта"
+   },
+   "tr": {
+    "name": "Saygın bir danışman",
+    "desc": "5. deneyim seviyesine ulaşmak"
+   },
+   "id": {
+    "name": "Pembina yang disegani",
+    "desc": "Mencapai pengalaman level 5"
+   },
+   "vi": {
+    "name": "Giáo viên phụ trách có tiếng",
+    "desc": "Đạt kinh nghiệm cấp 5"
+   },
+   "th": {
+    "name": "ครูที่ปรึกษาที่เป็นที่ยอมรับ",
+    "desc": "ประสบการณ์ถึง Lv5"
+   }
+  }
+ },
+ {
+  "id": "firstclass",
+  "gc": "tsukurikata.ach.firstclass",
+  "points": 20,
+  "art": {
+   "icon": "crest",
+   "icon2": null,
+   "mark": "1"
+  },
+  "texts": {
+   "ja": {
+    "name": "最初の代の引退",
+    "desc": "顧問になって最初に入部した代が引退する"
+   },
+   "en-US": {
+    "name": "Your first class retires",
+    "desc": "See the first class who joined under you retire"
+   },
+   "en-GB": {
+    "name": "Your first class retires",
+    "desc": "See the first class who joined under you retire"
+   },
+   "en-AU": {
+    "name": "Your first class retires",
+    "desc": "See the first class who joined under you retire"
+   },
+   "en-CA": {
+    "name": "Your first class retires",
+    "desc": "See the first class who joined under you retire"
+   },
+   "ko": {
+    "name": "첫 학년의 은퇴",
+    "desc": "고문이 되고 처음 입부한 학년이 은퇴한다"
+   },
+   "zh-Hans": {
+    "name": "第一届的退社",
+    "desc": "成为指导老师后第一届入社的社员退社"
+   },
+   "zh-Hant": {
+    "name": "第一屆的退社",
+    "desc": "成為指導老師後第一屆入社的社員退社"
+   },
+   "es-ES": {
+    "name": "Se retira la 1.ª generación",
+    "desc": "Ver retirarse a la primera generación que entró contigo"
+   },
+   "es-MX": {
+    "name": "Se retira la 1.ª generación",
+    "desc": "Ver retirarse a la primera generación que entró contigo"
+   },
+   "fr-FR": {
+    "name": "La première promo part",
+    "desc": "Voir partir la première promo arrivée avec vous"
+   },
+   "fr-CA": {
+    "name": "La première promo part",
+    "desc": "Voir partir la première promo arrivée avec vous"
+   },
+   "de-DE": {
+    "name": "Der erste Jahrgang geht",
+    "desc": "Den ersten Jahrgang, der mit dir begann, verabschieden"
+   },
+   "pt-BR": {
+    "name": "A primeira turma se despede",
+    "desc": "Ver se despedir a primeira turma que entrou com você"
+   },
+   "it": {
+    "name": "Il congedo della prima classe",
+    "desc": "Vedere lasciare la banda la prima classe entrata con te"
+   },
+   "nl-NL": {
+    "name": "Je eerste lichting vertrekt",
+    "desc": "De eerste lichting die onder jou begon, zien afscheid nemen"
+   },
+   "ru": {
+    "name": "Прощание с первым набором",
+    "desc": "Проводить первый набор, пришедший при вас"
+   },
+   "tr": {
+    "name": "İlk dönemin vedası",
+    "desc": "Sizinle başlayan ilk dönemin veda edişini görmek"
+   },
+   "id": {
+    "name": "Angkatan pertamamu pamit",
+    "desc": "Melepas angkatan pertama yang masuk sejak kamu menjadi pembina"
+   },
+   "vi": {
+    "name": "Khóa đầu tiên chia tay",
+    "desc": "Tiễn khóa đầu tiên vào ban nhạc từ khi bạn làm giáo viên phụ trách"
+   },
+   "th": {
+    "name": "รุ่นแรกอำลาวง",
+    "desc": "ส่งรุ่นแรกที่เข้ามาตั้งแต่เป็นครูที่ปรึกษา"
+   }
+  }
+ },
+ {
+  "id": "rivalwin",
+  "gc": "tsukurikata.ach.rivalwin",
+  "points": 20,
+  "art": {
+   "icon": null,
+   "icon2": null,
+   "mark": "VS"
+  },
+  "texts": {
+   "ja": {
+    "name": "ライバルに勝つ",
+    "desc": "コンクールで、ライバル校より高い点をとる"
+   },
+   "en-US": {
+    "name": "Beat your rival",
+    "desc": "Score above your rival school at a competition"
+   },
+   "en-GB": {
+    "name": "Beat your rival",
+    "desc": "Score above your rival school at a competition"
+   },
+   "en-AU": {
+    "name": "Beat your rival",
+    "desc": "Score above your rival school at a competition"
+   },
+   "en-CA": {
+    "name": "Beat your rival",
+    "desc": "Score above your rival school at a competition"
+   },
+   "ko": {
+    "name": "라이벌을 이긴다",
+    "desc": "콩쿠르에서 라이벌 학교보다 높은 점수를 받는다"
+   },
+   "zh-Hans": {
+    "name": "战胜对手",
+    "desc": "在比赛中得分高于对手学校"
+   },
+   "zh-Hant": {
+    "name": "戰勝對手",
+    "desc": "在比賽中得分高於對手學校"
+   },
+   "es-ES": {
+    "name": "Vencer al rival",
+    "desc": "Superar en puntos a la escuela rival en un concurso"
+   },
+   "es-MX": {
+    "name": "Vencer al rival",
+    "desc": "Superar en puntos a la escuela rival en un concurso"
+   },
+   "fr-FR": {
+    "name": "Battre le rival",
+    "desc": "Dépasser le lycée rival au concours"
+   },
+   "fr-CA": {
+    "name": "Battre le rival",
+    "desc": "Dépasser le lycée rival au concours"
+   },
+   "de-DE": {
+    "name": "Den Rivalen schlagen",
+    "desc": "Bei einem Wettbewerb mehr Punkte als die Rivalenschule holen"
+   },
+   "pt-BR": {
+    "name": "Vencer o rival",
+    "desc": "Fazer mais pontos que a escola rival num concurso"
+   },
+   "it": {
+    "name": "Battere la rivale",
+    "desc": "Ottenere più punti della scuola rivale a un concorso"
+   },
+   "nl-NL": {
+    "name": "Je rivaal verslaan",
+    "desc": "Op een concours hoger scoren dan de rivaliserende school"
+   },
+   "ru": {
+    "name": "Победить соперника",
+    "desc": "Набрать на конкурсе больше баллов, чем школа-соперник"
+   },
+   "tr": {
+    "name": "Rakibi yenmek",
+    "desc": "Bir yarışmada rakip okuldan yüksek puan almak"
+   },
+   "id": {
+    "name": "Mengalahkan rival",
+    "desc": "Meraih nilai lebih tinggi dari sekolah rival di kompetisi"
+   },
+   "vi": {
+    "name": "Thắng đối thủ",
+    "desc": "Đạt điểm cao hơn trường đối thủ ở cuộc thi"
+   },
+   "th": {
+    "name": "ชนะคู่แข่ง",
+    "desc": "ได้คะแนนสูงกว่าโรงเรียนคู่แข่งในการประกวด"
+   }
+  }
+ },
+ {
+  "id": "years10",
+  "gc": "tsukurikata.ach.years10",
+  "points": 40,
+  "art": {
+   "icon": "week",
+   "icon2": null,
+   "mark": "10"
+  },
+  "texts": {
+   "ja": {
+    "name": "10年目の顧問",
+    "desc": "顧問を10年続ける"
+   },
+   "en-US": {
+    "name": "Ten years as advisor",
+    "desc": "Lead the band for ten years"
+   },
+   "en-GB": {
+    "name": "Ten years as advisor",
+    "desc": "Lead the band for ten years"
+   },
+   "en-AU": {
+    "name": "Ten years as advisor",
+    "desc": "Lead the band for ten years"
+   },
+   "en-CA": {
+    "name": "Ten years as advisor",
+    "desc": "Lead the band for ten years"
+   },
+   "ko": {
+    "name": "10년 차 고문",
+    "desc": "고문을 10년 계속한다"
+   },
+   "zh-Hans": {
+    "name": "第10年的指导老师",
+    "desc": "担任指导老师满10年"
+   },
+   "zh-Hant": {
+    "name": "第10年的指導老師",
+    "desc": "擔任指導老師滿10年"
+   },
+   "es-ES": {
+    "name": "Diez años al frente",
+    "desc": "Dirigir la banda durante diez años"
+   },
+   "es-MX": {
+    "name": "Diez años al frente",
+    "desc": "Dirigir la banda durante diez años"
+   },
+   "fr-FR": {
+    "name": "Dix ans de direction",
+    "desc": "Diriger l'orchestre pendant dix ans"
+   },
+   "fr-CA": {
+    "name": "Dix ans de direction",
+    "desc": "Diriger l'orchestre pendant dix ans"
+   },
+   "de-DE": {
+    "name": "Zehn Jahre Betreuung",
+    "desc": "Die Band zehn Jahre lang betreuen"
+   },
+   "pt-BR": {
+    "name": "Dez anos à frente",
+    "desc": "Comandar a banda por dez anos"
+   },
+   "it": {
+    "name": "Dieci anni da responsabile",
+    "desc": "Guidare la banda per dieci anni"
+   },
+   "nl-NL": {
+    "name": "Tien jaar begeleider",
+    "desc": "De band tien jaar leiden"
+   },
+   "ru": {
+    "name": "Десять лет руководителем",
+    "desc": "Руководить оркестром десять лет"
+   },
+   "tr": {
+    "name": "On yıllık danışman",
+    "desc": "Bandoyu on yıl yönetmek"
+   },
+   "id": {
+    "name": "Sepuluh tahun menjadi pembina",
+    "desc": "Membina band selama sepuluh tahun"
+   },
+   "vi": {
+    "name": "Mười năm phụ trách",
+    "desc": "Dẫn dắt ban nhạc mười năm"
+   },
+   "th": {
+    "name": "ครูที่ปรึกษาปีที่ 10",
+    "desc": "เป็นครูที่ปรึกษาครบ 10 ปี"
+   }
+  }
+ },
+ {
+  "id": "ngold3",
+  "gc": "tsukurikata.ach.ngold3",
+  "points": 80,
+  "art": {
+   "icon": "star",
+   "icon2": null,
+   "mark": "×3"
+  },
+  "texts": {
+   "ja": {
+    "name": "全国の常連",
+    "desc": "全国大会で、3年続けて金賞をとる"
+   },
+   "en-US": {
+    "name": "Nationals regular",
+    "desc": "Win gold at nationals three years in a row"
+   },
+   "en-GB": {
+    "name": "Nationals regular",
+    "desc": "Win gold at nationals three years in a row"
+   },
+   "en-AU": {
+    "name": "Nationals regular",
+    "desc": "Win gold at nationals three years in a row"
+   },
+   "en-CA": {
+    "name": "Nationals regular",
+    "desc": "Win gold at nationals three years in a row"
+   },
+   "ko": {
+    "name": "전국의 단골",
+    "desc": "전국 대회에서 3년 연속 금상을 받는다"
+   },
+   "zh-Hans": {
+    "name": "全国赛常客",
+    "desc": "在全国赛中连续3年获得金奖"
+   },
+   "zh-Hant": {
+    "name": "全國賽常客",
+    "desc": "在全國賽中連續3年獲得金獎"
+   },
+   "es-ES": {
+    "name": "Habituales del nacional",
+    "desc": "Ganar oro en el nacional tres años seguidos"
+   },
+   "es-MX": {
+    "name": "Habituales del nacional",
+    "desc": "Ganar oro en el nacional tres años seguidos"
+   },
+   "fr-FR": {
+    "name": "Habitués du national",
+    "desc": "Gagner l'or au national trois ans de suite"
+   },
+   "fr-CA": {
+    "name": "Habitués du national",
+    "desc": "Gagner l'or au national trois ans de suite"
+   },
+   "de-DE": {
+    "name": "Stammgast im Bundeswettbewerb",
+    "desc": "Drei Jahre in Folge Gold beim Bundeswettbewerb"
+   },
+   "pt-BR": {
+    "name": "Figurinha do nacional",
+    "desc": "Ganhar ouro no nacional três anos seguidos"
+   },
+   "it": {
+    "name": "Habitué del nazionale",
+    "desc": "Vincere l'oro al nazionale per tre anni di fila"
+   },
+   "nl-NL": {
+    "name": "Vaste gast: landelijke ronde",
+    "desc": "Drie jaar op rij goud winnen in de landelijke ronde"
+   },
+   "ru": {
+    "name": "Завсегдатай национального",
+    "desc": "Получить золото на национальном конкурсе три года подряд"
+   },
+   "tr": {
+    "name": "Ulusalın müdavimi",
+    "desc": "Ulusal yarışmada üç yıl üst üste altın almak"
+   },
+   "id": {
+    "name": "Langganan tingkat nasional",
+    "desc": "Meraih emas di tingkat nasional tiga tahun berturut-turut"
+   },
+   "vi": {
+    "name": "Gương mặt quen ở toàn quốc",
+    "desc": "Giành giải vàng toàn quốc ba năm liên tiếp"
+   },
+   "th": {
+    "name": "ขาประจำรอบประเทศ",
+    "desc": "ได้เหรียญทองรอบประเทศ 3 ปีติดต่อกัน"
+   }
+  }
+ },
+ {
+  "id": "setall",
+  "gc": "tsukurikata.ach.setall",
+  "points": 60,
+  "art": {
+   "icon": "award",
+   "icon2": null,
+   "mark": "6"
+  },
+  "texts": {
+   "ja": {
+    "name": "課題曲をすべて",
+    "desc": "6つの課題曲すべてで、金賞をとる"
+   },
+   "en-US": {
+    "name": "Every set piece",
+    "desc": "Win gold with all six set pieces"
+   },
+   "en-GB": {
+    "name": "Every set piece",
+    "desc": "Win gold with all six set pieces"
+   },
+   "en-AU": {
+    "name": "Every set piece",
+    "desc": "Win gold with all six set pieces"
+   },
+   "en-CA": {
+    "name": "Every set piece",
+    "desc": "Win gold with all six set pieces"
+   },
+   "ko": {
+    "name": "과제곡을 모두",
+    "desc": "6개의 과제곡 모두에서 금상을 받는다"
+   },
+   "zh-Hans": {
+    "name": "全部指定曲",
+    "desc": "用全部6首指定曲获得金奖"
+   },
+   "zh-Hant": {
+    "name": "全部指定曲",
+    "desc": "用全部6首指定曲獲得金獎"
+   },
+   "es-ES": {
+    "name": "Todas las obras obligatorias",
+    "desc": "Ganar oro con las seis obras obligatorias"
+   },
+   "es-MX": {
+    "name": "Todas las obras obligatorias",
+    "desc": "Ganar oro con las seis obras obligatorias"
+   },
+   "fr-FR": {
+    "name": "Tous les morceaux imposés",
+    "desc": "Gagner l'or avec les six morceaux imposés"
+   },
+   "fr-CA": {
+    "name": "Tous les morceaux imposés",
+    "desc": "Gagner l'or avec les six morceaux imposés"
+   },
+   "de-DE": {
+    "name": "Alle Pflichtstücke",
+    "desc": "Mit allen sechs Pflichtstücken Gold gewinnen"
+   },
+   "pt-BR": {
+    "name": "Todas as peças obrigatórias",
+    "desc": "Ganhar ouro com as seis peças obrigatórias"
+   },
+   "it": {
+    "name": "Tutti i brani d'obbligo",
+    "desc": "Vincere l'oro con tutti e sei i brani d'obbligo"
+   },
+   "nl-NL": {
+    "name": "Alle verplichte werken",
+    "desc": "Met alle zes verplichte werken goud winnen"
+   },
+   "ru": {
+    "name": "Все обязательные пьесы",
+    "desc": "Получить золото со всеми шестью обязательными пьесами"
+   },
+   "tr": {
+    "name": "Bütün zorunlu eserler",
+    "desc": "Altı zorunlu eserin hepsiyle altın almak"
+   },
+   "id": {
+    "name": "Semua lagu wajib",
+    "desc": "Meraih emas dengan keenam lagu wajib"
+   },
+   "vi": {
+    "name": "Mọi bài bắt buộc",
+    "desc": "Giành giải vàng với cả sáu bài bắt buộc"
+   },
+   "th": {
+    "name": "เพลงบังคับครบทุกเพลง",
+    "desc": "ได้เหรียญทองด้วยเพลงบังคับครบทั้ง 6 เพลง"
+   }
+  }
+ },
+ {
+  "id": "rival5",
+  "gc": "tsukurikata.ach.rival5",
+  "points": 40,
+  "art": {
+   "icon": null,
+   "icon2": null,
+   "mark": "VS5"
+  },
+  "texts": {
+   "ja": {
+    "name": "ライバルの好敵手",
+    "desc": "ライバル校に、5つの年で勝つ"
+   },
+   "en-US": {
+    "name": "A worthy rival",
+    "desc": "Beat your rival school in five different years"
+   },
+   "en-GB": {
+    "name": "A worthy rival",
+    "desc": "Beat your rival school in five different years"
+   },
+   "en-AU": {
+    "name": "A worthy rival",
+    "desc": "Beat your rival school in five different years"
+   },
+   "en-CA": {
+    "name": "A worthy rival",
+    "desc": "Beat your rival school in five different years"
+   },
+   "ko": {
+    "name": "라이벌의 호적수",
+    "desc": "라이벌 학교에 5개의 해에 이긴다"
+   },
+   "zh-Hans": {
+    "name": "对手的劲敌",
+    "desc": "在5个年度战胜对手学校"
+   },
+   "zh-Hant": {
+    "name": "對手的勁敵",
+    "desc": "在5個年度戰勝對手學校"
+   },
+   "es-ES": {
+    "name": "Un rival a la altura",
+    "desc": "Vencer a la escuela rival en cinco años distintos"
+   },
+   "es-MX": {
+    "name": "Un rival a la altura",
+    "desc": "Vencer a la escuela rival en cinco años distintos"
+   },
+   "fr-FR": {
+    "name": "Un rival à la hauteur",
+    "desc": "Battre le lycée rival lors de cinq années différentes"
+   },
+   "fr-CA": {
+    "name": "Un rival à la hauteur",
+    "desc": "Battre le lycée rival lors de cinq années différentes"
+   },
+   "de-DE": {
+    "name": "Ebenbürtiger Rivale",
+    "desc": "Die Rivalenschule in fünf verschiedenen Jahren schlagen"
+   },
+   "pt-BR": {
+    "name": "Um rival à altura",
+    "desc": "Vencer a escola rival em cinco anos diferentes"
+   },
+   "it": {
+    "name": "Un degno rivale",
+    "desc": "Battere la scuola rivale in cinque anni diversi"
+   },
+   "nl-NL": {
+    "name": "Een waardige rivaal",
+    "desc": "In vijf verschillende jaren van de rivaliserende school winnen"
+   },
+   "ru": {
+    "name": "Достойный соперник",
+    "desc": "Победить школу-соперника в пять разных лет"
+   },
+   "tr": {
+    "name": "Layık bir rakip",
+    "desc": "Rakip okulu beş ayrı yılda yenmek"
+   },
+   "id": {
+    "name": "Rival yang sepadan",
+    "desc": "Mengalahkan sekolah rival di lima tahun yang berbeda"
+   },
+   "vi": {
+    "name": "Đối thủ xứng tầm",
+    "desc": "Thắng trường đối thủ trong năm năm khác nhau"
+   },
+   "th": {
+    "name": "คู่แข่งที่คู่ควร",
+    "desc": "ชนะโรงเรียนคู่แข่งใน 5 ปีที่ต่างกัน"
+   }
+  }
+ },
+ {
+  "id": "grads5",
+  "gc": "tsukurikata.ach.grads5",
+  "points": 40,
+  "art": {
+   "icon": "crest",
+   "icon2": null,
+   "mark": "5"
+  },
+  "texts": {
+   "ja": {
+    "name": "5つの代を送る",
+    "desc": "卒業生を、5つの代ぶん送り出す"
+   },
+   "en-US": {
+    "name": "Five classes sent off",
+    "desc": "See five classes graduate"
+   },
+   "en-GB": {
+    "name": "Five classes sent off",
+    "desc": "See five classes graduate"
+   },
+   "en-AU": {
+    "name": "Five classes sent off",
+    "desc": "See five classes graduate"
+   },
+   "en-CA": {
+    "name": "Five classes sent off",
+    "desc": "See five classes graduate"
+   },
+   "ko": {
+    "name": "5개 학년을 떠나보낸다",
+    "desc": "졸업생을 5개 학년만큼 떠나보낸다"
+   },
+   "zh-Hans": {
+    "name": "送走5届",
+    "desc": "送走5届毕业生"
+   },
+   "zh-Hant": {
+    "name": "送走5屆",
+    "desc": "送走5屆畢業生"
+   },
+   "es-ES": {
+    "name": "Cinco generaciones despedidas",
+    "desc": "Despedir a cinco generaciones de graduados"
+   },
+   "es-MX": {
+    "name": "Cinco generaciones despedidas",
+    "desc": "Despedir a cinco generaciones de graduados"
+   },
+   "fr-FR": {
+    "name": "Cinq promos parties",
+    "desc": "Voir partir cinq promos de diplômés"
+   },
+   "fr-CA": {
+    "name": "Cinq promos parties",
+    "desc": "Voir partir cinq promos de diplômés"
+   },
+   "de-DE": {
+    "name": "Fünf Jahrgänge verabschiedet",
+    "desc": "Fünf Abschlussjahrgänge verabschieden"
+   },
+   "pt-BR": {
+    "name": "Cinco turmas formadas",
+    "desc": "Despedir-se de cinco turmas de formandos"
+   },
+   "it": {
+    "name": "Cinque classi congedate",
+    "desc": "Veder diplomarsi cinque classi"
+   },
+   "nl-NL": {
+    "name": "Vijf lichtingen uitgezwaaid",
+    "desc": "Vijf lichtingen zien afstuderen"
+   },
+   "ru": {
+    "name": "Пять выпусков",
+    "desc": "Проводить пять выпусков"
+   },
+   "tr": {
+    "name": "Beş dönem uğurlandı",
+    "desc": "Beş dönemin mezun oluşunu görmek"
+   },
+   "id": {
+    "name": "Lima angkatan dilepas",
+    "desc": "Melepas lima angkatan lulusan"
+   },
+   "vi": {
+    "name": "Tiễn năm khóa",
+    "desc": "Tiễn năm khóa tốt nghiệp"
+   },
+   "th": {
+    "name": "ส่ง 5 รุ่น",
+    "desc": "ส่งศิษย์เก่าจบการศึกษาครบ 5 รุ่น"
+   }
+  }
+ },
+ {
+  "id": "alumni",
+  "gc": "tsukurikata.ach.alumni",
+  "points": 25,
+  "art": {
+   "icon": "journal",
+   "icon2": null,
+   "mark": ""
+  },
+  "texts": {
+   "ja": {
+    "name": "卒業生が帰ってきた",
+    "desc": "卒業生が、後輩を教えに来てくれる"
+   },
+   "en-US": {
+    "name": "A graduate returns",
+    "desc": "Have a graduate come back to teach younger players"
+   },
+   "en-GB": {
+    "name": "A graduate returns",
+    "desc": "Have a graduate come back to teach younger players"
+   },
+   "en-AU": {
+    "name": "A graduate returns",
+    "desc": "Have a graduate come back to teach younger players"
+   },
+   "en-CA": {
+    "name": "A graduate returns",
+    "desc": "Have a graduate come back to teach younger players"
+   },
+   "ko": {
+    "name": "졸업생이 돌아왔다",
+    "desc": "졸업생이 후배를 가르치러 와 준다"
+   },
+   "zh-Hans": {
+    "name": "毕业生回来了",
+    "desc": "毕业生回来指导学弟学妹"
+   },
+   "zh-Hant": {
+    "name": "畢業生回來了",
+    "desc": "畢業生回來指導學弟學妹"
+   },
+   "es-ES": {
+    "name": "Vuelve un exalumno",
+    "desc": "Que un exalumno vuelva a enseñar a los menores"
+   },
+   "es-MX": {
+    "name": "Vuelve un exalumno",
+    "desc": "Que un exalumno vuelva a enseñar a los menores"
+   },
+   "fr-FR": {
+    "name": "Un ancien revient",
+    "desc": "Qu'un ancien revienne enseigner aux plus jeunes"
+   },
+   "fr-CA": {
+    "name": "Un ancien revient",
+    "desc": "Qu'un ancien revienne enseigner aux plus jeunes"
+   },
+   "de-DE": {
+    "name": "Ein Ehemaliger kehrt zurück",
+    "desc": "Ein Ehemaliger kommt, um die Jüngeren zu unterrichten"
+   },
+   "pt-BR": {
+    "name": "Um ex-aluno volta",
+    "desc": "Ter um ex-aluno voltando para ensinar os mais novos"
+   },
+   "it": {
+    "name": "Torna un ex membro",
+    "desc": "Far tornare un ex membro a insegnare ai più giovani"
+   },
+   "nl-NL": {
+    "name": "Een oud-lid komt terug",
+    "desc": "Een oud-lid laten terugkomen om jongere spelers les te geven"
+   },
+   "ru": {
+    "name": "Выпускник вернулся",
+    "desc": "Выпускник приходит учить младших"
+   },
+   "tr": {
+    "name": "Bir mezun geri döndü",
+    "desc": "Bir mezunun küçüklere ders vermeye gelmesi"
+   },
+   "id": {
+    "name": "Alumni kembali",
+    "desc": "Alumni datang untuk mengajari adik kelas"
+   },
+   "vi": {
+    "name": "Cựu thành viên trở về",
+    "desc": "Cựu thành viên quay lại dạy các em khóa dưới"
+   },
+   "th": {
+    "name": "ศิษย์เก่ากลับมา",
+    "desc": "ศิษย์เก่ากลับมาสอนรุ่นน้อง"
+   }
+  }
+ },
+ {
+  "id": "allb",
+  "gc": "tsukurikata.ach.allb",
+  "points": 50,
+  "art": {
+   "icon": null,
+   "icon2": null,
+   "mark": "B"
+  },
+  "texts": {
+   "ja": {
+    "name": "全員がBランク以上",
+    "desc": "30人以上の部で、席のある部員が全員、4つの力すべてBランク以上"
+   },
+   "en-US": {
+    "name": "Everyone at B or above",
+    "desc": "With 30 or more members, every seated player has B or higher in all four skills"
+   },
+   "en-GB": {
+    "name": "Everyone at B or above",
+    "desc": "With 30 or more members, every seated player has B or higher in all four skills"
+   },
+   "en-AU": {
+    "name": "Everyone at B or above",
+    "desc": "With 30 or more members, every seated player has B or higher in all four skills"
+   },
+   "en-CA": {
+    "name": "Everyone at B or above",
+    "desc": "With 30 or more members, every seated player has B or higher in all four skills"
+   },
+   "ko": {
+    "name": "모두 B랭크 이상",
+    "desc": "30명 이상의 부에서 자리가 있는 부원 모두가 네 능력 모두 B랭크 이상"
+   },
+   "zh-Hans": {
+    "name": "全员B级以上",
+    "desc": "在30人以上的社团中，有座位的社员四项能力全部达到B级以上"
+   },
+   "zh-Hant": {
+    "name": "全員B級以上",
+    "desc": "在30人以上的社團中，有座位的社員四項能力全部達到B級以上"
+   },
+   "es-ES": {
+    "name": "Todos en B o más",
+    "desc": "Con 30 miembros o más, todos los que tienen puesto alcanzan B o más en las cuatro habilidades"
+   },
+   "es-MX": {
+    "name": "Todos en B o más",
+    "desc": "Con 30 miembros o más, todos los que tienen puesto alcanzan B o más en las cuatro habilidades"
+   },
+   "fr-FR": {
+    "name": "Tous au rang B ou plus",
+    "desc": "Avec 30 membres ou plus, tous ceux qui ont une place atteignent B ou plus dans les quatre compétences"
+   },
+   "fr-CA": {
+    "name": "Tous au rang B ou plus",
+    "desc": "Avec 30 membres ou plus, tous ceux qui ont une place atteignent B ou plus dans les quatre compétences"
+   },
+   "de-DE": {
+    "name": "Alle auf B oder höher",
+    "desc": "In einer Band mit 30 oder mehr Mitgliedern haben alle mit Platz in allen vier Fähigkeiten B oder höher"
+   },
+   "pt-BR": {
+    "name": "Todos em B ou mais",
+    "desc": "Com 30 integrantes ou mais, todos que têm lugar chegam a B ou mais nas quatro habilidades"
+   },
+   "it": {
+    "name": "Tutti B o più",
+    "desc": "Con 30 membri o più, ogni musicista con un posto ha B o più in tutte e quattro le abilità"
+   },
+   "nl-NL": {
+    "name": "Iedereen B of hoger",
+    "desc": "Met 30 of meer leden heeft elke speler met een plaats B of hoger in alle vier de vaardigheden"
+   },
+   "ru": {
+    "name": "Все на B и выше",
+    "desc": "В оркестре из 30 и более участников у каждого, у кого есть место, все четыре навыка на B или выше"
+   },
+   "tr": {
+    "name": "Herkes B ve üstü",
+    "desc": "30 veya daha fazla üyeli bandoda yeri olan herkesin dört becerisi de B ve üstü"
+   },
+   "id": {
+    "name": "Semua B ke atas",
+    "desc": "Dengan 30 anggota atau lebih, setiap pemain yang punya kursi bernilai B ke atas di keempat kemampuan"
+   },
+   "vi": {
+    "name": "Mọi người từ hạng B trở lên",
+    "desc": "Ban nhạc từ 30 người trở lên, mọi thành viên có chỗ ngồi đều đạt hạng B trở lên ở cả bốn năng lực"
+   },
+   "th": {
+    "name": "ทุกคนระดับ B ขึ้นไป",
+    "desc": "ในวงที่มี 30 คนขึ้นไป สมาชิกที่มีที่นั่งทุกคนมีฝีมือทั้ง 4 ด้านระดับ B ขึ้นไป"
+   }
+  }
+ },
+ {
+  "id": "years20",
+  "gc": "tsukurikata.ach.years20",
+  "points": 60,
+  "art": {
+   "icon": "week",
+   "icon2": null,
+   "mark": "20"
+  },
+  "texts": {
+   "ja": {
+    "name": "20年目の顧問",
+    "desc": "顧問を20年続ける（異動した学校の年も数える）"
+   },
+   "en-US": {
+    "name": "Twenty years as advisor",
+    "desc": "Lead bands for twenty years · years at other schools count"
+   },
+   "en-GB": {
+    "name": "Twenty years as advisor",
+    "desc": "Lead bands for twenty years · years at other schools count"
+   },
+   "en-AU": {
+    "name": "Twenty years as advisor",
+    "desc": "Lead bands for twenty years · years at other schools count"
+   },
+   "en-CA": {
+    "name": "Twenty years as advisor",
+    "desc": "Lead bands for twenty years · years at other schools count"
+   },
+   "ko": {
+    "name": "20년 차 고문",
+    "desc": "고문을 20년 계속한다(전근한 학교의 해도 센다)"
+   },
+   "zh-Hans": {
+    "name": "第20年的指导老师",
+    "desc": "担任指导老师满20年（调动后学校的年数也计入）"
+   },
+   "zh-Hant": {
+    "name": "第20年的指導老師",
+    "desc": "擔任指導老師滿20年（調動後學校的年數也計入）"
+   },
+   "es-ES": {
+    "name": "Veinte años al frente",
+    "desc": "Dirigir bandas durante veinte años · cuentan los años en otras escuelas"
+   },
+   "es-MX": {
+    "name": "Veinte años al frente",
+    "desc": "Dirigir bandas durante veinte años · cuentan los años en otras escuelas"
+   },
+   "fr-FR": {
+    "name": "Vingt ans de direction",
+    "desc": "Diriger des orchestres pendant vingt ans · les années dans d'autres lycées comptent"
+   },
+   "fr-CA": {
+    "name": "Vingt ans de direction",
+    "desc": "Diriger des orchestres pendant vingt ans · les années dans d'autres lycées comptent"
+   },
+   "de-DE": {
+    "name": "Zwanzig Jahre Betreuung",
+    "desc": "Zwanzig Jahre Bands betreuen · Jahre an anderen Schulen zählen mit"
+   },
+   "pt-BR": {
+    "name": "Vinte anos à frente",
+    "desc": "Comandar bandas por vinte anos · anos em outras escolas contam"
+   },
+   "it": {
+    "name": "Vent'anni da responsabile",
+    "desc": "Guidare bande per vent'anni · contano anche gli anni in altre scuole"
+   },
+   "nl-NL": {
+    "name": "Twintig jaar begeleider",
+    "desc": "Twintig jaar bands leiden · jaren op andere scholen tellen mee"
+   },
+   "ru": {
+    "name": "Двадцать лет руководителем",
+    "desc": "Руководить оркестрами двадцать лет · годы в других школах тоже считаются"
+   },
+   "tr": {
+    "name": "Yirmi yıllık danışman",
+    "desc": "Yirmi yıl bando yönetmek · diğer okullardaki yıllar da sayılır"
+   },
+   "id": {
+    "name": "Dua puluh tahun jadi pembina",
+    "desc": "Membina band selama dua puluh tahun · tahun di sekolah lain ikut dihitung"
+   },
+   "vi": {
+    "name": "Hai mươi năm phụ trách",
+    "desc": "Phụ trách ban nhạc hai mươi năm · tính cả những năm ở trường khác"
+   },
+   "th": {
+    "name": "ครูที่ปรึกษาปีที่ 20",
+    "desc": "เป็นครูที่ปรึกษาครบ 20 ปี (นับปีที่โรงเรียนที่ย้ายไปด้วย)"
+   }
+  }
+ }
+]

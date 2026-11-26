@@ -1134,6 +1134,7 @@ function fxMoments(){
   // 実績：ページを開いたときは、記録するだけ（前のセーブの分をまとめて出さない）
   const got = checkAch(S, first);
   if(got.length){ save(S); if(!first) for(const a of got) fxShow({kind: 'cut', sound: 'level', ms: 2800, html: fxCutHtml('実績を達成', a.name, '', a.desc)}); }
+  gcSync();
   if(S.rivalUp){
     const r = S.rivalUp; delete S.rivalUp; save(S);
     fxShow({kind: 'cut', sound: r.win ? 'level' : 'mile', ms: 2800, html: fxCutHtml(`ライバル校との勝負（${LEVELS[r.level].name}）`, r.win ? '勝った！' : 'まだ届かない', `こちら ${r.ours}点 ／ ${rivalShort(S)} ${r.theirs}点`, r.win ? '練習してきたことが、結果になった。' : '来年こそ。差は確実に縮まっている。')});
@@ -2012,6 +2013,15 @@ function renderPrefs(){
   $('#prefSfx').innerHTML = seg('sfx', [['on', 'オン'], ['off', 'オフ']], U.sfx ? 'on' : 'off');
   $('#prefFx').innerHTML = seg('fx', [['full', 'ふつう'], ['short', '短く'], ['off', 'なし']], U.fxMode);
 }
+// Game Center：ゲームで付いた実績をアプリへ知らせる。同じ内容は送り直さない（アプリがサインインを待って送る）。ブラウザでは何もしない
+function gcSync(){
+  if(!window.TSUKURIKATA_NATIVE) return;
+  const ids = ACHIEVEMENTS.filter(a => S.ach?.[a.id]).map(a => a.id), key = ids.join(',');
+  if(key === U.gcSent) return;
+  U.gcSent = key; nativePost({type: 'gc', ids});
+}
+// アプリが、Game Center を開けるかどうかを知らせてくる（サインイン済み、またはサインインの画面がある）
+function onGameCenter(on){ U.gcOn = !!on; const b = $('#gcOpen'); if(b) b.hidden = !U.gcOn; }
 // 実績の一覧（達成したものは年度つき、まだのものは目標として薄く）
 function renderAch(){
   const el = $('#achList'); if(!el) return;
@@ -2706,6 +2716,7 @@ function bind(){
     if(k === 'sfx' && U.sfx) sfx('skill');
   });
   $('#saveBox').addEventListener('click', e => { const b = e.target.closest('[data-sv]'); if(b){ haptic('tap'); saveAction(b.dataset.sv); } });
+  $('#gcOpen')?.addEventListener('click', () => { haptic('tap'); nativePost({type: 'gcshow'}); });
   $('#svFile').addEventListener('change', async e => { const f = e.target.files?.[0]; if(f){ $('#svCode').value = (await f.text()).trim(); $('#svMsg').textContent = 'ファイルを読んだ。「このセーブで続ける」を押そう。'; } });
   $('#svCode').addEventListener('input', () => { const b = document.querySelector('[data-sv="load"]'); b.dataset.armed = ''; b.textContent = 'このセーブで続ける'; });
   // 画面に触れたら、音を出せる状態にしておく（iPhone は、タップの中でしか鳴らし始められない）
