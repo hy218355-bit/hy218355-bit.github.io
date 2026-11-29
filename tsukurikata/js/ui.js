@@ -937,7 +937,8 @@ function renderWeekBody(){
     const A = divisionFor(S) === 'A';
     w.innerHTML = `<div class="event"><span class="tag">${A ? 'A部門' : 'B部門'}</span><span>${A ? `部員が${A_MIN}人以上いるので、今年はA部門。自由曲のあと、課題曲も選ぶ。2曲で、支部大会・全国大会を目指せる。` : `部員が${A_MIN}人より少ないので、今年はB部門。自由曲だけで、県大会まで。年度のはじめに${A_MIN}人以上いれば、A部門で全国大会を目指せる。`}</span></div>
       <p class="small">コンクールの自由曲を決めよう。「お手本」はうまい部の演奏、「いまの部で」はいまの部員の音。「部の得意に合う」曲は、部員の得意な力が採点で重く見られる。</p>`
-      + PIECE_IDS.map(id => pieceCard(id, {tag: fit[id] ? `部の得意に合う（${fit[id]}）` : '', act: 'choose', label: '決める'})).join('');
+      // 全曲パックがなければ、選べる3曲を先に並べる（鍵のある曲もお手本は聴ける）
+      + [...PIECE_IDS.filter(id => !pieceLocked(id)), ...PIECE_IDS.filter(pieceLocked)].map(id => pieceCard(id, {tag: fit[id] ? `部の得意に合う（${fit[id]}）` : '', act: 'choose', label: '決める'})).join('');
     return;
   }
   // A部門：その年に発表された3曲から、課題曲を選ぶ
@@ -2031,7 +2032,7 @@ function renderAch(){
     return `<li class="${g ? 'got' : ''}"><b>${a.name}</b><small>${g ? (g.old ? 'それまでに達成' : `${g.y}年度 ${g.w >= 100 ? WINTER_STEPS[g.w - 100]?.m ?? 3 : wkMonth(g.w)}月`) : 'まだ'}・${a.desc}</small></li>`; }).join('');
 }
 function renderHistory(){
-  renderAch(); renderPrefs();
+  renderAch(); renderPrefs(); passRefresh();
   const years = (S.history || []).slice().reverse();
   $('#history').hidden = !years.length && !(S.career || []).length;
   // 経歴：異動する前の学校（学校名と年度）
@@ -2494,7 +2495,7 @@ function pieceCard(id, {tag = '', note = '', act, label}){
   return `<div class="pcard" data-piece-card="${id}">${tag ? `<span class="tag fit">${tag}</span>` : ''}<div class="piece-heading"><h3>${pc.title}</h3>${difficultyBadge(id)}</div>${note ? `<p>${note}</p>` : ''}
     <p class="asks">問われる力：<b>${pc.asks}</b></p>
     <details class="pdesc"><summary>どんな曲？</summary><p>${pc.composer}。${pc.full}。${pc.desc}</p></details>
-    <div class="row"><button class="btn small" type="button" data-act="model" data-pid="${id}" aria-pressed="false">${uiIcon('play')}お手本</button><button class="btn small" type="button" data-act="preview" data-pid="${id}" aria-pressed="false">${uiIcon('play')}いまの部で</button><button class="btn small primary" type="button" data-act="${act}" data-pid="${id}">${label}</button></div></div>`;
+    <div class="row"><button class="btn small" type="button" data-act="model" data-pid="${id}" aria-pressed="false">${uiIcon('play')}お手本</button><button class="btn small" type="button" data-act="preview" data-pid="${id}" aria-pressed="false">${uiIcon('play')}いまの部で</button>${act === 'choose' && pieceLocked(id) ? `<button class="btn small lock" type="button" data-act="passopen" data-pid="${id}" aria-expanded="false">${uiIcon('lock')}全曲パック</button>` : `<button class="btn small primary" type="button" data-act="${act}" data-pid="${id}">${label}</button>`}</div></div>`;
 }
 const listenBtns = id => `<button class="btn small" type="button" data-act="model" data-pid="${id}">▶ お手本を聴く</button><button class="btn small" type="button" data-act="preview" data-pid="${id}">▶ いまの部で聴く</button>`;
 
@@ -2976,6 +2977,8 @@ function bind(){
     const act = b.dataset.act;
     // 曲はその年ずっと練習するので、1回押しただけでは決めない。同じボタンをもう一度押して決める
     if(U.pieceArm && U.pieceArm.b !== b) disarmPiece();
+    // 鍵のある曲：選ばずに、カードの中へ全曲パックの案内を開く
+    if(act === 'passopen' || (act === 'choose' && pieceLocked(b.dataset.pid))){ haptic('tap'); passToggle(b.dataset.pid); return; }
     if((act === 'choose' || act === 'chooseset') && !armPiece(b)) return;
     if(act === 'preview' || act === 'model'){
       listenPiece(b.dataset.pid,act);

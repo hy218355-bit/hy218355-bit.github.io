@@ -17,6 +17,8 @@ final class GameViewController: UIViewController {
     private var incoming: (id: String, url: URL, handle: FileHandle)?
     /// Game Center の実績（セルフテストでは使わない）
     private lazy var gameCenter = GameCenter(host: self)
+    /// 全曲パック（ページを読み込む前に作る）
+    private var pass: PiecePass!
 
     override func loadView() {
         // WebKitが音を作り始める前に準備し、再生開始後に出力を切り替えない。
@@ -55,6 +57,7 @@ final class GameViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         observeAudioSession()
+        pass = PiecePass(saves: saves) { [weak self] state in self?.tellPass(state) }
         webView.load(URLRequest(url: BundleSchemeHandler.startURL))
         if !selfTest {
             gameCenter.onAvailability = { [weak self] on in self?.tellGameCenter(on) }
@@ -85,6 +88,8 @@ final class GameViewController: UIViewController {
             guard !selfTest else { break }
             gameCenter.report(msg["ids"] as? [String] ?? [])
             tellGameCenter(gameCenter.available)
+        case "pass":
+            pass.handle(msg["act"] as? String ?? "state")
         case "gcshow":
             if !selfTest { gameCenter.show() }
         case "review":
@@ -98,6 +103,12 @@ final class GameViewController: UIViewController {
         default:
             break
         }
+    }
+
+    /// 全曲パックの状態をページへ知らせる
+    private func tellPass(_ state: [String: Any]) {
+        guard let data = try? JSONSerialization.data(withJSONObject: state), let json = String(data: data, encoding: .utf8) else { return }
+        webView.evaluateJavaScript("if(typeof onPiecePass==='function')onPiecePass(\(json))", completionHandler: nil)
     }
 
     /// 日誌の「Game Centerで見る」を出すかどうかをページへ知らせる

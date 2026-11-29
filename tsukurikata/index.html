@@ -766,6 +766,12 @@ tr.empty td{color:var(--ink-soft)}
 .achlist{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 .achlist li{display:grid;gap:2px;padding:8px 10px;border:1.5px dashed var(--rule);border-radius:8px;opacity:.55}
 .gc-open{margin-top:12px}
+.btn.lock{display:inline-flex;align-items:center;gap:4px}
+.pass-panel{margin-top:10px;padding:10px 12px;border:1.5px solid var(--brass);border-radius:8px;background:var(--sheet);font-size:13px}
+.pass-panel p,.passbox p{margin:0 0 8px}
+.pass-own{display:flex;align-items:center;gap:6px;color:var(--ink)}
+.pass-note{color:var(--ink-soft)}
+.pass-panel a.btn,.passbox a.btn{display:inline-block;text-decoration:none}
 .achlist li.got{border-style:solid;border-color:var(--brass);background:var(--sheet);opacity:1}
 .achlist li b{font-size:13.5px}
 .achlist li.got b{color:var(--brass)}
@@ -1863,6 +1869,7 @@ html:not([lang="ja"]) #prefLanguage button{min-height:44px;min-width:72px}
     <div class="prow"><span>演出</span><div class="seg" id="prefFx"></div></div>
     <p>演出：「短く」は、カットインや月の扉を短く出し、本番の幕と入場をはぶく。「なし」は、カットインを小さな知らせにして、場面の演出をすべてはぶく。この端末だけの設定。</p>
   </div></details>
+  <details class="foot passbox" id="passBox" data-tab="log"><summary>全曲パック</summary><div class="svin" id="passBody"></div></details>
   <details class="foot savebox" id="saveBox" data-tab="log"><summary>セーブの書き出し・読み込み</summary><div class="svin">
     <p>アプリを消す前や、ほかの端末で続けたいときに。いまのセーブをファイルに保存（またはコードをコピー）しておけば、あとで読み込んで続きから遊べる。</p>
     <div class="row"><button class="btn small" type="button" data-sv="file">ファイルに保存</button><button class="btn small" type="button" data-sv="copy">コードをコピー</button></div>
@@ -2416,7 +2423,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/i18n/langs.js?v=gc-1"></script>
 <script src="js/i18n.js?v=langs-5"></script>
 <script src="js/util.js?v=review-1"></script>
-<script src="js/icons.js?v=beat-note-1"></script>
+<script src="js/icons.js?v=pass-1"></script>
 <script src="js/instrument-icons.js?v=selection-polish-1"></script>
 <script src="js/face-cast.js?v=cast100-1"></script>
 <script src="js/faces.js?v=cast100-1"></script>
@@ -2451,7 +2458,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/advisor.js?v=weekly-focus-1"></script>
 <script src="js/growth-listen.js?v=stage-wording-1"></script>
 <script src="js/onboarding.js?v=first-sound-1"></script>
-<script src="js/ui.js?v=gc-1"></script>
+<script src="js/pass.js?v=pass-1"></script>
+<script src="js/ui.js?v=pass-1"></script>
 <script src="js/motion.js?v=motion-1"></script>
 <div class="tip" id="tip" role="tooltip" hidden></div>
 </body>
