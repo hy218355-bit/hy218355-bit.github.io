@@ -1,7 +1,7 @@
 d13cbe4edd Voir dans Game Center
 591842580b Pack toutes les œuvres
-5c37fcc95d Choisissez votre pièce libre parmi toutes les œuvres. Un seul paiement, pour toujours.
-f940cb6cbb Choisissez votre pièce libre parmi toutes les œuvres. Le pack est disponible dans l’app de l’App Store.
+5c37fcc95d Choisissez votre morceau libre parmi toutes les œuvres. Un seul paiement, pour toujours.
+f940cb6cbb Choisissez votre morceau libre parmi toutes les œuvres. Le pack est disponible dans l’app de l’App Store.
 423c22432f Voir sur l’App Store
 9438a434f0 Acheter pour {0}
 3dcc92b12e Acheter
@@ -11,3 +11,7 @@ c14689aa52 Toutes les œuvres sont maintenant disponibles
 503db9c19f En attente de l’accord d’un parent. Vous pourrez les choisir une fois l’achat approuvé.
 ba43046ca0 L’achat n’a pas pu aboutir. Réessayez plus tard.
 6867b974b6 Aucun achat à restaurer.
+426d5d8029 Il n’y a ni compte ni publicité. Vous pouvez choisir gratuitement parmi 3 morceaux libres ; l’achat du « Pack toutes les œuvres » (app uniquement, achat unique) permet de choisir parmi toutes les œuvres. Les achats, paiements et remboursements sont gérés par Apple. L’app fonctionne hors ligne (l’achat et la restauration se connectent à l’App Store). Les frais de connexion liés à la version web, aux e-mails, aux sites externes ou au partage de fichiers sont à la charge de l’utilisateur.
+0ed1369f93 Il n’y a ni publicité ni compte. L’app contient toutes les œuvres et tous les sons d’instruments. Vous pouvez choisir gratuitement parmi 3 morceaux libres ; achetez le « Pack toutes les œuvres » dans le Journal pour choisir parmi toutes les œuvres (vous pouvez aussi y restaurer votre achat). Si vous jouiez à une version précédente, toutes les œuvres restent disponibles. Les e-mails, les sites externes et les services de partage peuvent utiliser une connexion.
+71a8bc8201 Achat du Pack toutes les œuvres
+5810eba3c1 L’achat ou la restauration du « Pack toutes les œuvres » se connecte à l’App Store d’Apple. Les informations de paiement sont gérées par Apple et ne sont pas transmises au développeur. L’historique d’achat est conservé par votre appareil et Apple, et ne fait pas partie de la sauvegarde du jeu.

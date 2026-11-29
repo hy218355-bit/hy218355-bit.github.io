@@ -1,7 +1,7 @@
 d13cbe4edd Ver no Game Center
 591842580b Pacote com todas as músicas
-5c37fcc95d Escolha a música livre entre todas as músicas. Pague uma vez e use para sempre.
-f940cb6cbb Escolha a música livre entre todas as músicas. O pacote está disponível no app da App Store.
+5c37fcc95d Escolha a peça livre entre todas as peças. Pague uma vez e use para sempre.
+f940cb6cbb Escolha a peça livre entre todas as peças. O pacote está disponível no app da App Store.
 423c22432f Ver na App Store
 9438a434f0 Comprar por {0}
 3dcc92b12e Comprar
@@ -11,3 +11,7 @@ c14689aa52 Agora todas as músicas estão disponíveis
 503db9c19f Aguardando a aprovação de um responsável. Depois de aprovado, você poderá escolhê-las.
 ba43046ca0 Não foi possível concluir a compra. Tente novamente mais tarde.
 6867b974b6 Nenhuma compra para restaurar.
+426d5d8029 Não há cadastro de contas nem anúncios. Você pode escolher grátis entre 3 peças livres; ao comprar o “Pacote com todas as músicas” (só no app, compra única), pode escolher entre todas as músicas. Compras, pagamentos e reembolsos são feitos pela Apple. O app funciona sem conexão (comprar e restaurar se conectam à App Store). Custos de conexão da versão web, e-mail, sites externos ou compartilhamento de arquivos são de responsabilidade do usuário.
+0ed1369f93 Não há anúncios nem cadastro de contas. O app inclui todas as músicas e sons de instrumentos. Você pode escolher grátis entre 3 peças livres; compre o “Pacote com todas as músicas” no Diário para escolher entre todas (lá também dá para restaurar a compra). Quem jogava uma versão anterior continua podendo escolher todas as músicas. E-mail, sites externos e serviços de compartilhamento podem usar conexão.
+71a8bc8201 Compra do Pacote com todas as músicas
+5810eba3c1 Ao comprar ou restaurar o “Pacote com todas as músicas”, o app se conecta à App Store da Apple. Os dados de pagamento são tratados pela Apple e não são enviados ao desenvolvedor. O registro da compra fica no seu dispositivo e na Apple, e não faz parte dos dados salvos do jogo.

@@ -1,7 +1,7 @@
 d13cbe4edd Bekijken in Game Center
 591842580b Alle-stukkenpakket
-5c37fcc95d Kies je vrije stuk uit alle stukken. Eén keer betalen, voor altijd.
-f940cb6cbb Kies je vrije stuk uit alle stukken. Het pakket koop je in de app uit de App Store.
+5c37fcc95d Je eigen keuze kan dan elk stuk zijn. Eén keer betalen, voor altijd.
+f940cb6cbb Je eigen keuze kan dan elk stuk zijn. Het pakket koop je in de app uit de App Store.
 423c22432f Bekijken in de App Store
 9438a434f0 Kopen voor {0}
 3dcc92b12e Kopen
@@ -11,3 +11,7 @@ c14689aa52 Nu zijn alle stukken beschikbaar
 503db9c19f Wacht op toestemming van een ouder. Daarna kun je ze kiezen.
 ba43046ca0 De aankoop is niet gelukt. Probeer het later opnieuw.
 6867b974b6 Geen aankopen gevonden om te herstellen.
+426d5d8029 Er zijn geen accounts en geen advertenties. Je kunt gratis kiezen uit 3 stukken voor je eigen keuze; met het ‘Alle-stukkenpakket’ (alleen in de app, eenmalige aankoop) kies je uit alle stukken. Aankopen, betalingen en terugbetalingen worden door Apple afgehandeld. De app werkt offline (kopen en herstellen maken verbinding met de App Store). Verbindingskosten voor de webversie, e-mail, externe websites of het delen van bestanden zijn voor rekening van de gebruiker.
+0ed1369f93 Er zijn geen advertenties en geen accounts. De app bevat alle stukken en instrumentgeluiden. Je kunt gratis kiezen uit 3 stukken voor je eigen keuze; koop het ‘Alle-stukkenpakket’ in het Dagboek om uit alle stukken te kiezen (daar kun je je aankoop ook herstellen). Speelde je al een eerdere versie, dan blijven alle stukken beschikbaar. E-mail, externe websites en deeldiensten kunnen een verbinding gebruiken.
+71a8bc8201 Het Alle-stukkenpakket kopen
+5810eba3c1 Bij het kopen of herstellen van het ‘Alle-stukkenpakket’ maakt de app verbinding met de App Store van Apple. Betaalgegevens worden door Apple verwerkt en niet naar de ontwikkelaar gestuurd. De aankoop wordt bijgehouden door je apparaat en Apple en hoort niet bij de opgeslagen game.

@@ -1,7 +1,7 @@
 d13cbe4edd Xem trong Game Center
 591842580b Gói toàn bộ bản nhạc
-5c37fcc95d Chọn bản tự chọn trong tất cả bản nhạc. Trả một lần, dùng mãi mãi.
-f940cb6cbb Chọn bản tự chọn trong tất cả bản nhạc. Gói này có trong ứng dụng trên App Store.
+5c37fcc95d Bài tự chọn có thể chọn trong tất cả bản nhạc. Trả một lần, dùng mãi mãi.
+f940cb6cbb Bài tự chọn có thể chọn trong tất cả bản nhạc. Gói này có trong ứng dụng trên App Store.
 423c22432f Xem trên App Store
 9438a434f0 Mua với giá {0}
 3dcc92b12e Mua
@@ -11,3 +11,7 @@ c14689aa52 Giờ đã có thể chọn mọi bản nhạc
 503db9c19f Đang chờ phụ huynh phê duyệt. Sau khi được duyệt, bạn có thể chọn.
 ba43046ca0 Không thể hoàn tất giao dịch mua. Vui lòng thử lại sau.
 6867b974b6 Không có giao dịch mua nào để khôi phục.
+426d5d8029 Không có đăng ký tài khoản và quảng cáo. Bạn có thể chọn bài tự chọn miễn phí trong 3 bản nhạc; khi mua “Gói toàn bộ bản nhạc” (chỉ trên ứng dụng, mua một lần), bạn có thể chọn trong tất cả bản nhạc. Apple xử lý việc mua, thanh toán và hoàn tiền. Ứng dụng chơi được khi không có kết nối (khi mua và khôi phục sẽ kết nối với App Store). Chi phí kết nối khi dùng bản web, email, trang web bên ngoài hoặc chia sẻ tệp do người dùng chịu.
+0ed1369f93 Không có quảng cáo và đăng ký tài khoản. Ứng dụng có sẵn mọi bản nhạc và âm thanh nhạc cụ. Bạn có thể chọn bài tự chọn miễn phí trong 3 bản nhạc; mua “Gói toàn bộ bản nhạc” trong Nhật ký để chọn trong tất cả bản nhạc (cũng có thể khôi phục giao dịch mua ở đó). Nếu bạn đã chơi từ phiên bản trước, mọi bản nhạc vẫn được chọn như cũ. Email, trang web bên ngoài và dịch vụ chia sẻ có thể dùng kết nối.
+71a8bc8201 Mua Gói toàn bộ bản nhạc
+5810eba3c1 Khi mua hoặc khôi phục “Gói toàn bộ bản nhạc”, ứng dụng kết nối với App Store của Apple. Thông tin thanh toán do Apple xử lý và không được gửi cho nhà phát triển. Thông tin giao dịch mua do thiết bị và Apple lưu giữ, không nằm trong dữ liệu lưu của trò chơi.

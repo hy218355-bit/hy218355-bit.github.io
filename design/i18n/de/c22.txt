@@ -11,3 +11,7 @@ c14689aa52 Jetzt sind alle Stücke verfügbar
 503db9c19f Warte auf die Zustimmung eines Elternteils. Danach kannst du sie wählen.
 ba43046ca0 Der Kauf konnte nicht abgeschlossen werden. Bitte versuche es später noch einmal.
 6867b974b6 Keine Käufe zum Wiederherstellen gefunden.
+426d5d8029 Es gibt keine Konten und keine Werbung. Drei Selbstwahlstücke sind kostenlos wählbar; mit dem „Alle-Stücke-Paket“ (nur in der App, Einmalkauf) kannst du aus allen Stücken wählen. Käufe, Zahlungen und Erstattungen wickelt Apple ab. Die App ist offline spielbar (Kaufen und Wiederherstellen verbinden sich mit dem App Store). Verbindungskosten für die Webversion, E-Mail, externe Websites oder das Teilen von Dateien trägst du selbst.
+0ed1369f93 Es gibt keine Werbung und keine Konten. Die App enthält alle Stücke und Instrumentenklänge. Drei Selbstwahlstücke sind kostenlos wählbar; kaufe das „Alle-Stücke-Paket“ im Journal, um aus allen Stücken zu wählen (dort kannst du den Kauf auch wiederherstellen). Wer schon eine frühere Version gespielt hat, kann weiterhin alle Stücke wählen. E-Mail, externe Websites und Teilen-Dienste können eine Verbindung nutzen.
+71a8bc8201 Kauf des Alle-Stücke-Pakets
+5810eba3c1 Beim Kaufen oder Wiederherstellen des „Alle-Stücke-Pakets“ verbindet sich die App mit Apples App Store. Zahlungsdaten verarbeitet Apple; sie werden nicht an den Entwickler übermittelt. Kaufbelege verwalten dein Gerät und Apple; sie sind nicht Teil des Spielstands.

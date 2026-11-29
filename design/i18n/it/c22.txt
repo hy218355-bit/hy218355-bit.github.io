@@ -1,7 +1,7 @@
 d13cbe4edd Vedi in Game Center
 591842580b Pacchetto tutti i brani
-5c37fcc95d Scegli il brano libero tra tutti i brani. Paghi una volta e resta tuo per sempre.
-f940cb6cbb Scegli il brano libero tra tutti i brani. Il pacchetto è disponibile nell’app dell’App Store.
+5c37fcc95d Il brano a scelta può essere uno qualsiasi dei brani. Paghi una volta e resta tuo per sempre.
+f940cb6cbb Il brano a scelta può essere uno qualsiasi dei brani. Il pacchetto è disponibile nell’app dell’App Store.
 423c22432f Vedi su App Store
 9438a434f0 Acquista a {0}
 3dcc92b12e Acquista
@@ -11,3 +11,7 @@ c14689aa52 Ora tutti i brani sono disponibili
 503db9c19f In attesa dell’approvazione di un genitore. Potrai sceglierli quando sarà approvato.
 ba43046ca0 Non è stato possibile completare l’acquisto. Riprova più tardi.
 6867b974b6 Nessun acquisto da ripristinare.
+426d5d8029 Non ci sono account né pubblicità. Puoi scegliere gratis tra 3 brani a scelta; acquistando il “Pacchetto tutti i brani” (solo nell’app, acquisto unico) puoi scegliere tra tutti i brani. Acquisti, pagamenti e rimborsi sono gestiti da Apple. L’app funziona offline (acquisto e ripristino si collegano all’App Store). I costi di connessione per la versione web, le e-mail, i siti esterni o la condivisione di file sono a carico dell’utente.
+0ed1369f93 Non ci sono pubblicità né account. L’app include tutti i brani e i suoni degli strumenti. Puoi scegliere gratis tra 3 brani a scelta; acquista il “Pacchetto tutti i brani” nel Diario per scegliere tra tutti (lì puoi anche ripristinare l’acquisto). Chi giocava con una versione precedente può continuare a scegliere tutti i brani. E-mail, siti esterni e servizi di condivisione possono usare una connessione.
+71a8bc8201 Acquisto del Pacchetto tutti i brani
+5810eba3c1 L’acquisto o il ripristino del “Pacchetto tutti i brani” si collega all’App Store di Apple. I dati di pagamento sono gestiti da Apple e non vengono inviati allo sviluppatore. La registrazione dell’acquisto è conservata dal tuo dispositivo e da Apple e non fa parte dei salvataggi del gioco.

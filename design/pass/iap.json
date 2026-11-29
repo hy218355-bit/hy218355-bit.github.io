@@ -1,0 +1,97 @@
+{
+ "appId": "6830030864",
+ "productId": "tsukurikata.allpieces",
+ "name": "全曲パック",
+ "priceJPY": 980,
+ "familySharable": false,
+ "excludeTerritories": [
+  "CHN"
+ ],
+ "reviewNote": "Non-consumable. The first three free-choice pieces (Orpheus in the Underworld, Pomp and Circumstance, Canon) are free; this pack lets players choose any piece as their free-choice piece. Set pieces and all other features stay free. To find it: start a new game, let the instruments be assigned, then on the piece selection screen tap the lock button on any locked piece (or open the Journal tab and the All Pieces Pack section). Restore is next to the buy button. Players who downloaded the app before this version keep all pieces for free.",
+ "localizations": {
+  "ja": {
+   "name": "全曲パック",
+   "description": "自由曲を、すべての曲から選べるようになります"
+  },
+  "en-US": {
+   "name": "All Pieces Pack",
+   "description": "Choose your free piece from every piece"
+  },
+  "en-GB": {
+   "name": "All Pieces Pack",
+   "description": "Choose your free piece from every piece"
+  },
+  "en-AU": {
+   "name": "All Pieces Pack",
+   "description": "Choose your free piece from every piece"
+  },
+  "en-CA": {
+   "name": "All Pieces Pack",
+   "description": "Choose your free piece from every piece"
+  },
+  "ko": {
+   "name": "전곡 팩",
+   "description": "자유곡을 모든 곡 중에서 고를 수 있습니다"
+  },
+  "zh-Hans": {
+   "name": "全曲包",
+   "description": "自选曲可以从所有乐曲中挑选"
+  },
+  "zh-Hant": {
+   "name": "全曲包",
+   "description": "自選曲可以從所有樂曲中挑選"
+  },
+  "es-ES": {
+   "name": "Paquete de todas las obras",
+   "description": "Elige tu obra libre entre todas las obras"
+  },
+  "es-MX": {
+   "name": "Paquete de todas las obras",
+   "description": "Elige tu obra libre entre todas las obras"
+  },
+  "fr-FR": {
+   "name": "Pack toutes les œuvres",
+   "description": "Le morceau libre parmi toutes les œuvres"
+  },
+  "fr-CA": {
+   "name": "Pack toutes les œuvres",
+   "description": "Le morceau libre parmi toutes les œuvres"
+  },
+  "de-DE": {
+   "name": "Alle-Stücke-Paket",
+   "description": "Selbstwahlstück aus allen Stücken wählen"
+  },
+  "pt-BR": {
+   "name": "Pacote com todas as músicas",
+   "description": "Escolha a peça livre entre todas"
+  },
+  "it": {
+   "name": "Pacchetto tutti i brani",
+   "description": "Brano a scelta tra tutti i brani"
+  },
+  "nl-NL": {
+   "name": "Alle-stukkenpakket",
+   "description": "Eigen keuze uit alle stukken"
+  },
+  "ru": {
+   "name": "Пакет «Все произведения»",
+   "description": "Пьеса по выбору — из всех произведений"
+  },
+  "tr": {
+   "name": "Tüm Eserler Paketi",
+   "description": "Serbest eseri tüm eserlerden seçin"
+  },
+  "id": {
+   "name": "Paket Semua Lagu",
+   "description": "Lagu pilihan dari semua lagu"
+  },
+  "vi": {
+   "name": "Gói toàn bộ bản nhạc",
+   "description": "Bài tự chọn từ tất cả bản nhạc"
+  },
+  "th": {
+   "name": "แพ็กเพลงทั้งหมด",
+   "description": "เพลงเลือกได้จากทุกเพลง"
+  }
+ }
+}

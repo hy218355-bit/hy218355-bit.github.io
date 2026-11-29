@@ -11,3 +11,7 @@ c14689aa52 Artık tüm eserler seçilebilir
 503db9c19f Ebeveyn onayı bekleniyor. Onaylanınca seçebilirsiniz.
 ba43046ca0 Satın alma tamamlanamadı. Lütfen daha sonra tekrar deneyin.
 6867b974b6 Geri yüklenecek satın alma bulunamadı.
+426d5d8029 Hesap kaydı ve reklam yoktur. Serbest eser olarak 3 eser arasından ücretsiz seçim yapabilirsiniz; “Tüm Eserler Paketi”ni (yalnızca uygulamada, tek seferlik satın alma) alırsanız tüm eserler arasından seçebilirsiniz. Satın alma, ödeme ve iadeleri Apple yürütür. Uygulama internetsiz oynanabilir (satın alma ve geri yüklemede App Store’a bağlanır). Web sürümü, e-posta, dış siteler veya dosya paylaşımı için gereken bağlantı ücretleri kullanıcıya aittir.
+0ed1369f93 Reklam ve hesap kaydı yoktur. Uygulamada tüm eserler ve enstrüman sesleri bulunur. Serbest eser olarak 3 eser arasından ücretsiz seçim yapabilirsiniz; Günlük’teki “Tüm Eserler Paketi”ni satın alarak tüm eserler arasından seçebilirsiniz (satın almayı da orada geri yükleyebilirsiniz). Önceki bir sürümü oynayanlar tüm eserleri seçmeye devam eder. E-posta, dış siteler ve paylaşım hizmetleri bağlantı kullanabilir.
+71a8bc8201 Tüm Eserler Paketi’ni satın alma
+5810eba3c1 “Tüm Eserler Paketi” satın alınırken veya geri yüklenirken Apple’ın App Store’una bağlanılır. Ödeme bilgilerini Apple işler; geliştiriciye gönderilmez. Satın alma kaydı cihazınızda ve Apple’da tutulur, oyunun kayıt verilerine dahil değildir.

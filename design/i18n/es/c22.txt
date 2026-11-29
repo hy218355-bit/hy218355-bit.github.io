@@ -11,3 +11,7 @@ c14689aa52 Ya puedes elegir todas las obras
 503db9c19f Esperando la aprobación de un padre o tutor. Podrás elegirlas cuando se apruebe.
 ba43046ca0 No se pudo completar la compra. Inténtalo de nuevo más tarde.
 6867b974b6 No hay compras para restaurar.
+426d5d8029 No hay registro de cuentas ni publicidad. Puedes elegir gratis entre 3 obras libres; si compras el «Paquete de todas las obras» (solo en la app, pago único), podrás elegir entre todas las obras. Apple gestiona las compras, los pagos y los reembolsos. La app se puede jugar sin conexión (al comprar y restaurar se conecta con la App Store). Los costes de conexión de la versión web, el correo, los sitios externos o el envío de archivos corren por cuenta del usuario.
+0ed1369f93 No hay publicidad ni registro de cuentas. La app incluye todas las obras y sonidos de instrumentos. Puedes elegir gratis entre 3 obras libres; si compras el «Paquete de todas las obras» en el Diario, podrás elegir entre todas (allí también puedes restaurar la compra). Si jugabas desde una versión anterior, seguirás pudiendo elegir todas las obras. El correo, los sitios externos y los servicios para compartir pueden usar conexión.
+71a8bc8201 Compra del Paquete de todas las obras
+5810eba3c1 Al comprar o restaurar el «Paquete de todas las obras», la app se conecta con la App Store de Apple. Apple gestiona los datos de pago y el desarrollador no los recibe. El registro de la compra lo guardan tu dispositivo y Apple, y no forma parte de los datos guardados del juego.
