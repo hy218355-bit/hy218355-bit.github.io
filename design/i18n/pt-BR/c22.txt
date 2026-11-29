@@ -1,1 +1,13 @@
 d13cbe4edd Ver no Game Center
+591842580b Pacote com todas as músicas
+5c37fcc95d Escolha a música livre entre todas as músicas. Pague uma vez e use para sempre.
+f940cb6cbb Escolha a música livre entre todas as músicas. O pacote está disponível no app da App Store.
+423c22432f Ver na App Store
+9438a434f0 Comprar por {0}
+3dcc92b12e Comprar
+83eb113298 Restaurar compra
+3b93ec880a Todas as músicas estão disponíveis
+c14689aa52 Agora todas as músicas estão disponíveis
+503db9c19f Aguardando a aprovação de um responsável. Depois de aprovado, você poderá escolhê-las.
+ba43046ca0 Não foi possível concluir a compra. Tente novamente mais tarde.
+6867b974b6 Nenhuma compra para restaurar.

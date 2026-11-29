@@ -1,1 +1,13 @@
 d13cbe4edd Lihat di Game Center
+591842580b Paket Semua Lagu
+5c37fcc95d Pilih lagu bebas dari semua lagu. Bayar sekali, pakai selamanya.
+f940cb6cbb Pilih lagu bebas dari semua lagu. Paket ini tersedia di aplikasi dari App Store.
+423c22432f Lihat di App Store
+9438a434f0 Beli seharga {0}
+3dcc92b12e Beli
+83eb113298 Pulihkan pembelian
+3b93ec880a Semua lagu bisa dipilih
+c14689aa52 Sekarang semua lagu bisa dipilih
+503db9c19f Menunggu persetujuan orang tua. Setelah disetujui, lagu bisa dipilih.
+ba43046ca0 Pembelian tidak dapat diselesaikan. Coba lagi nanti.
+6867b974b6 Tidak ada pembelian untuk dipulihkan.

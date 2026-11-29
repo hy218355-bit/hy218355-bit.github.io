@@ -1,1 +1,13 @@
 d13cbe4edd Voir dans Game Center
+591842580b Pack toutes les œuvres
+5c37fcc95d Choisissez votre pièce libre parmi toutes les œuvres. Un seul paiement, pour toujours.
+f940cb6cbb Choisissez votre pièce libre parmi toutes les œuvres. Le pack est disponible dans l’app de l’App Store.
+423c22432f Voir sur l’App Store
+9438a434f0 Acheter pour {0}
+3dcc92b12e Acheter
+83eb113298 Restaurer l’achat
+3b93ec880a Toutes les œuvres sont disponibles
+c14689aa52 Toutes les œuvres sont maintenant disponibles
+503db9c19f En attente de l’accord d’un parent. Vous pourrez les choisir une fois l’achat approuvé.
+ba43046ca0 L’achat n’a pas pu aboutir. Réessayez plus tard.
+6867b974b6 Aucun achat à restaurer.

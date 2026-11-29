@@ -1,1 +1,13 @@
 d13cbe4edd Xem trong Game Center
+591842580b Gói toàn bộ bản nhạc
+5c37fcc95d Chọn bản tự chọn trong tất cả bản nhạc. Trả một lần, dùng mãi mãi.
+f940cb6cbb Chọn bản tự chọn trong tất cả bản nhạc. Gói này có trong ứng dụng trên App Store.
+423c22432f Xem trên App Store
+9438a434f0 Mua với giá {0}
+3dcc92b12e Mua
+83eb113298 Khôi phục giao dịch mua
+3b93ec880a Có thể chọn mọi bản nhạc
+c14689aa52 Giờ đã có thể chọn mọi bản nhạc
+503db9c19f Đang chờ phụ huynh phê duyệt. Sau khi được duyệt, bạn có thể chọn.
+ba43046ca0 Không thể hoàn tất giao dịch mua. Vui lòng thử lại sau.
+6867b974b6 Không có giao dịch mua nào để khôi phục.

@@ -175,5 +175,17 @@
   "別の学校へ異動する": "Transfer to another school",
   "吹奏楽部のつくりかた · バージョン 1.1 · © Yu Studio": "School Band Story · Version 1.1 · © Yu Studio",
   "4月の録音": "April recording",
-  "Game Centerで見る": "View in Game Center"
+  "Game Centerで見る": "View in Game Center",
+  "全曲パック": "All Pieces Pack",
+  "自由曲を、すべての曲から選べるようになります。1回買えば、ずっと使えます。": "Choose your free piece from every piece. Pay once and keep it forever.",
+  "自由曲を、すべての曲から選べるようになります。全曲パックは、App Storeのアプリで買えます。": "Choose your free piece from every piece. The All Pieces Pack is available in the App Store app.",
+  "App Storeで見る": "View on the App Store",
+  "{0}で買う": "Buy for {0}",
+  "買う": "Buy",
+  "買ったものを復元": "Restore Purchase",
+  "すべての曲を選べます": "Every piece is available",
+  "すべての曲を選べるようになった": "Every piece is now available",
+  "おうちの人の承認を待っています。承認されると選べるようになります。": "Waiting for approval from a parent or guardian. You can choose them once it is approved.",
+  "買えませんでした。時間をおいて、もう一度お試しください。": "The purchase could not be completed. Please try again later.",
+  "復元できるものはありませんでした。": "No purchases were found to restore."
 }

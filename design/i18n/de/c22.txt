@@ -1,1 +1,13 @@
 d13cbe4edd In Game Center ansehen
+591842580b Alle-Stücke-Paket
+5c37fcc95d Wähle dein Selbstwahlstück aus allen Stücken. Einmal zahlen, für immer nutzen.
+f940cb6cbb Wähle dein Selbstwahlstück aus allen Stücken. Das Paket gibt es in der App aus dem App Store.
+423c22432f Im App Store ansehen
+9438a434f0 Für {0} kaufen
+3dcc92b12e Kaufen
+83eb113298 Kauf wiederherstellen
+3b93ec880a Alle Stücke sind verfügbar
+c14689aa52 Jetzt sind alle Stücke verfügbar
+503db9c19f Warte auf die Zustimmung eines Elternteils. Danach kannst du sie wählen.
+ba43046ca0 Der Kauf konnte nicht abgeschlossen werden. Bitte versuche es später noch einmal.
+6867b974b6 Keine Käufe zum Wiederherstellen gefunden.

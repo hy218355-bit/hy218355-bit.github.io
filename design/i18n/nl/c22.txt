@@ -1,1 +1,13 @@
 d13cbe4edd Bekijken in Game Center
+591842580b Alle-stukkenpakket
+5c37fcc95d Kies je vrije stuk uit alle stukken. Eén keer betalen, voor altijd.
+f940cb6cbb Kies je vrije stuk uit alle stukken. Het pakket koop je in de app uit de App Store.
+423c22432f Bekijken in de App Store
+9438a434f0 Kopen voor {0}
+3dcc92b12e Kopen
+83eb113298 Aankoop herstellen
+3b93ec880a Alle stukken zijn beschikbaar
+c14689aa52 Nu zijn alle stukken beschikbaar
+503db9c19f Wacht op toestemming van een ouder. Daarna kun je ze kiezen.
+ba43046ca0 De aankoop is niet gelukt. Probeer het later opnieuw.
+6867b974b6 Geen aankopen gevonden om te herstellen.

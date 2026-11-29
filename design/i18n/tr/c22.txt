@@ -1,1 +1,13 @@
 d13cbe4edd Game Center'da gör
+591842580b Tüm Eserler Paketi
+5c37fcc95d Serbest eseri tüm eserler arasından seçin. Bir kez ödeyin, hep kullanın.
+f940cb6cbb Serbest eseri tüm eserler arasından seçin. Paket, App Store’daki uygulamada satın alınabilir.
+423c22432f App Store’da gör
+9438a434f0 {0} karşılığında satın al
+3dcc92b12e Satın al
+83eb113298 Satın almayı geri yükle
+3b93ec880a Tüm eserler seçilebilir
+c14689aa52 Artık tüm eserler seçilebilir
+503db9c19f Ebeveyn onayı bekleniyor. Onaylanınca seçebilirsiniz.
+ba43046ca0 Satın alma tamamlanamadı. Lütfen daha sonra tekrar deneyin.
+6867b974b6 Geri yüklenecek satın alma bulunamadı.

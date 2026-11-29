@@ -1,1 +1,13 @@
 d13cbe4edd Ver en Game Center
+591842580b Paquete de todas las obras
+5c37fcc95d Elige tu obra libre entre todas las obras. Un solo pago, para siempre.
+f940cb6cbb Elige tu obra libre entre todas las obras. El paquete está disponible en la app de la App Store.
+423c22432f Ver en la App Store
+9438a434f0 Comprar por {0}
+3dcc92b12e Comprar
+83eb113298 Restaurar compra
+3b93ec880a Todas las obras están disponibles
+c14689aa52 Ya puedes elegir todas las obras
+503db9c19f Esperando la aprobación de un padre o tutor. Podrás elegirlas cuando se apruebe.
+ba43046ca0 No se pudo completar la compra. Inténtalo de nuevo más tarde.
+6867b974b6 No hay compras para restaurar.

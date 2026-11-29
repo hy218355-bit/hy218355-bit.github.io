@@ -1,1 +1,13 @@
 d13cbe4edd Vedi in Game Center
+591842580b Pacchetto tutti i brani
+5c37fcc95d Scegli il brano libero tra tutti i brani. Paghi una volta e resta tuo per sempre.
+f940cb6cbb Scegli il brano libero tra tutti i brani. Il pacchetto è disponibile nell’app dell’App Store.
+423c22432f Vedi su App Store
+9438a434f0 Acquista a {0}
+3dcc92b12e Acquista
+83eb113298 Ripristina acquisto
+3b93ec880a Tutti i brani sono disponibili
+c14689aa52 Ora tutti i brani sono disponibili
+503db9c19f In attesa dell’approvazione di un genitore. Potrai sceglierli quando sarà approvato.
+ba43046ca0 Non è stato possibile completare l’acquisto. Riprova più tardi.
+6867b974b6 Nessun acquisto da ripristinare.
