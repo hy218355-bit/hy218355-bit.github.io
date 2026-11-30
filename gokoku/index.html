@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>五つの国</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <div class="when"><span id="date">1年 春 1日</span><span id="era" class="era">木の時代</span></div>
+    <div class="speed" role="group" aria-label="時の速さ">
+      <button data-act="speed" data-v="0" aria-label="時を止める">止</button>
+      <button data-act="speed" data-v="1" aria-label="ふつうの速さ">×1</button>
+      <button data-act="speed" data-v="3" aria-label="3倍の速さ">×3</button>
+      <button data-act="speed" data-v="8" aria-label="8倍の速さ">×8</button>
+    </div>
+    <button class="ghost" data-act="help" data-v="open" aria-label="あそびかた">？</button>
+  </header>
+  <div class="stock" id="stock"></div>
+  <div class="stage">
+    <canvas id="map" aria-label="島の地図"></canvas>
+    <div class="realm" id="realm"></div>
+    <div class="toasts" id="toasts" aria-live="polite"></div>
+  </div>
+  <section class="dock" id="dock">
+    <nav class="tabs" role="tablist">
+      <button data-act="tab" data-tab="base" role="tab">拠点</button>
+      <button data-act="tab" data-tab="nation" role="tab">国</button>
+      <button data-act="tab" data-tab="dip" role="tab">外交</button>
+      <button data-act="tab" data-tab="log" role="tab">記録</button>
+    </nav>
+    <div id="pane"></div>
+  </section>
+</div>
+<div id="veil" class="veil" hidden></div>
+<div id="start">
+  <div class="start-in">
+    <div class="five" aria-hidden="true"><i style="--c:#c8434f"></i><i style="--c:#2f78c4"></i><i style="--c:#2c9462"></i><i style="--c:#c98a12"></i><i style="--c:#7d55c0"></i></div>
+    <h1 class="title">五つの国</h1>
+    <p class="lede">ひとつの島を、五つの国が分け合っている。木を切り、魚を獲り、槍を打つ。手を組むのも、裏切るのも自由。都を落とされた国は、滅ぶか、傘下に入る。</p>
+    <div class="pick" id="pick"></div>
+    <div class="start-go" id="go"></div>
+    <details class="how">
+      <summary>あそびかた</summary>
+      <ul>
+        <li>働き手を木こり・漁と畑・鍛冶に割り振り、木と食料と槍をためる。</li>
+        <li>空白の地は、使者でなびかせるか、兵で攻めて取る。</li>
+        <li>時が進むと開拓の時代、鉄の時代が来る。鉄は山でしか掘れない。</li>
+        <li>ほかの国とは同盟も宣戦もできる。同盟国を攻めれば裏切りになる。</li>
+        <li>四国すべてを滅ぼすか傘下に入れれば、天下統一。</li>
+      </ul>
+    </details>
+  </div>
+</div>
+<script src="engine.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
