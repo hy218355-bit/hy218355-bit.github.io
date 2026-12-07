@@ -938,7 +938,8 @@ function renderWeekBody(){
     w.innerHTML = `<div class="event"><span class="tag">${A ? 'A部門' : 'B部門'}</span><span>${A ? `部員が${A_MIN}人以上いるので、今年はA部門。自由曲のあと、課題曲も選ぶ。2曲で、支部大会・全国大会を目指せる。` : `部員が${A_MIN}人より少ないので、今年はB部門。自由曲だけで、県大会まで。年度のはじめに${A_MIN}人以上いれば、A部門で全国大会を目指せる。`}</span></div>
       <p class="small">コンクールの自由曲を決めよう。「お手本」はうまい部の演奏、「いまの部で」はいまの部員の音。「部の得意に合う」曲は、部員の得意な力が採点で重く見られる。</p>`
       // 全曲パックがなければ、選べる3曲を先に並べる（鍵のある曲もお手本は聴ける）
-      + [...PIECE_IDS.filter(id => !pieceLocked(id)), ...PIECE_IDS.filter(pieceLocked)].map(id => pieceCard(id, {tag: fit[id] ? `部の得意に合う（${fit[id]}）` : '', act: 'choose', label: '決める'})).join('');
+      // 鍵のある曲の前に、全曲パックの案内カードを置く（何が増えて・いくらかが、押さなくても見える）
+      + [PIECE_IDS.filter(id => !pieceLocked(id)), PIECE_IDS.filter(pieceLocked)].map((ids, locked) => (locked && ids.length ? passOfferCard() : '') + ids.map(id => pieceCard(id, {tag: fit[id] ? `部の得意に合う（${fit[id]}）` : '', act: 'choose', label: '決める'})).join('')).join('');
     return;
   }
   // A部門：その年に発表された3曲から、課題曲を選ぶ
@@ -2981,7 +2982,10 @@ function bind(){
     if(act === 'passopen' || (act === 'choose' && pieceLocked(b.dataset.pid))){ haptic('tap'); passToggle(b.dataset.pid); return; }
     if((act === 'choose' || act === 'chooseset') && !armPiece(b)) return;
     if(act === 'preview' || act === 'model'){
+      // 鍵のある曲を聴きはじめたら、そのカードに全曲パックの案内を開いておく（選曲のときだけ。止めるときは開かない）
+      const starting = b.getAttribute('aria-pressed') !== 'true';
       listenPiece(b.dataset.pid,act);
+      if(starting && S.phase === 'choose' && pieceLocked(b.dataset.pid)) passOpen(b.dataset.pid);
     }
     else if(act === 'choose'){ stopPlay(); commit(choosePiece(S, b.dataset.pid)); U.piece = null; renderAll(); refreshNow(); scrollTo(0, 0); }
     else if(act === 'chooseset'){ stopPlay(); commit(chooseSetPiece(S, b.dataset.pid)); U.piece = null; renderAll(); refreshNow(); scrollTo(0, 0); }

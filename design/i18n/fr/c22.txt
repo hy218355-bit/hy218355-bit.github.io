@@ -15,3 +15,6 @@ ba43046ca0 L’achat n’a pas pu aboutir. Réessayez plus tard.
 0ed1369f93 Il n’y a ni publicité ni compte. L’app contient toutes les œuvres et tous les sons d’instruments. Vous pouvez choisir gratuitement parmi 3 morceaux libres ; achetez le « Pack toutes les œuvres » dans le Journal pour choisir parmi toutes les œuvres (vous pouvez aussi y restaurer votre achat). Si vous jouiez à une version précédente, toutes les œuvres restent disponibles. Les e-mails, les sites externes et les services de partage peuvent utiliser une connexion.
 71a8bc8201 Achat du Pack toutes les œuvres
 5810eba3c1 L’achat ou la restauration du « Pack toutes les œuvres » se connecte à l’App Store d’Apple. Les informations de paiement sont gérées par Apple et ne sont pas transmises au développeur. L’historique d’achat est conservé par votre appareil et Apple, et ne fait pas partie de la sauvegarde du jeu.
+344990c6cd {0} œuvres de plus
+5678ed1893 Les futures œuvres aussi
+8c7aa88d56 Un seul paiement

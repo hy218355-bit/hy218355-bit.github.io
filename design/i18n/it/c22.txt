@@ -15,3 +15,6 @@ ba43046ca0 Non è stato possibile completare l’acquisto. Riprova più tardi.
 0ed1369f93 Non ci sono pubblicità né account. L’app include tutti i brani e i suoni degli strumenti. Puoi scegliere gratis tra 3 brani a scelta; acquista il “Pacchetto tutti i brani” nel Diario per scegliere tra tutti (lì puoi anche ripristinare l’acquisto). Chi giocava con una versione precedente può continuare a scegliere tutti i brani. E-mail, siti esterni e servizi di condivisione possono usare una connessione.
 71a8bc8201 Acquisto del Pacchetto tutti i brani
 5810eba3c1 L’acquisto o il ripristino del “Pacchetto tutti i brani” si collega all’App Store di Apple. I dati di pagamento sono gestiti da Apple e non vengono inviati allo sviluppatore. La registrazione dell’acquisto è conservata dal tuo dispositivo e da Apple e non fa parte dei salvataggi del gioco.
+344990c6cd Altri {0} brani
+5678ed1893 Anche i brani futuri
+8c7aa88d56 Paghi una volta sola

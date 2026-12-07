@@ -9683,6 +9683,18 @@
 "「全曲パック」を買う・復元するときは、AppleのApp Storeと通信します。支払いの情報はAppleが取り扱い、開発者は受け取りません。購入の記録は端末とAppleが管理し、ゲームのセーブには含めません。",
 "Buying or restoring the All Pieces Pack connects to Apple's App Store. Payment details are handled by Apple and are not sent to the developer. Purchase records are kept by your device and Apple and are not part of the game's save data."
 ],
+"344990c6cd": [
+"あと{0}曲",
+"{0} more pieces"
+],
+"5678ed1893": [
+"これから足す曲も",
+"Future pieces too"
+],
+"8c7aa88d56": [
+"買うのは1回だけ",
+"One-time purchase"
+],
 "23d72c974d": [
 "フルートやダブルリード",
 "Flute and double reeds"

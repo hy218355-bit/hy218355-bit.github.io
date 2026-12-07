@@ -15,3 +15,6 @@ ba43046ca0 Não foi possível concluir a compra. Tente novamente mais tarde.
 0ed1369f93 Não há anúncios nem cadastro de contas. O app inclui todas as músicas e sons de instrumentos. Você pode escolher grátis entre 3 peças livres; compre o “Pacote com todas as músicas” no Diário para escolher entre todas (lá também dá para restaurar a compra). Quem jogava uma versão anterior continua podendo escolher todas as músicas. E-mail, sites externos e serviços de compartilhamento podem usar conexão.
 71a8bc8201 Compra do Pacote com todas as músicas
 5810eba3c1 Ao comprar ou restaurar o “Pacote com todas as músicas”, o app se conecta à App Store da Apple. Os dados de pagamento são tratados pela Apple e não são enviados ao desenvolvedor. O registro da compra fica no seu dispositivo e na Apple, e não faz parte dos dados salvos do jogo.
+344990c6cd Mais {0} músicas
+5678ed1893 Músicas futuras também
+8c7aa88d56 Pagamento único

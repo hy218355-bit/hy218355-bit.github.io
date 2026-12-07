@@ -15,3 +15,6 @@ ba43046ca0 Der Kauf konnte nicht abgeschlossen werden. Bitte versuche es später
 0ed1369f93 Es gibt keine Werbung und keine Konten. Die App enthält alle Stücke und Instrumentenklänge. Drei Selbstwahlstücke sind kostenlos wählbar; kaufe das „Alle-Stücke-Paket“ im Journal, um aus allen Stücken zu wählen (dort kannst du den Kauf auch wiederherstellen). Wer schon eine frühere Version gespielt hat, kann weiterhin alle Stücke wählen. E-Mail, externe Websites und Teilen-Dienste können eine Verbindung nutzen.
 71a8bc8201 Kauf des Alle-Stücke-Pakets
 5810eba3c1 Beim Kaufen oder Wiederherstellen des „Alle-Stücke-Pakets“ verbindet sich die App mit Apples App Store. Zahlungsdaten verarbeitet Apple; sie werden nicht an den Entwickler übermittelt. Kaufbelege verwalten dein Gerät und Apple; sie sind nicht Teil des Spielstands.
+344990c6cd {0} weitere Stücke
+5678ed1893 Auch künftige Stücke
+8c7aa88d56 Einmalig zahlen

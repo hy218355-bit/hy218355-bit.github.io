@@ -15,3 +15,6 @@ ba43046ca0 De aankoop is niet gelukt. Probeer het later opnieuw.
 0ed1369f93 Er zijn geen advertenties en geen accounts. De app bevat alle stukken en instrumentgeluiden. Je kunt gratis kiezen uit 3 stukken voor je eigen keuze; koop het ‘Alle-stukkenpakket’ in het Dagboek om uit alle stukken te kiezen (daar kun je je aankoop ook herstellen). Speelde je al een eerdere versie, dan blijven alle stukken beschikbaar. E-mail, externe websites en deeldiensten kunnen een verbinding gebruiken.
 71a8bc8201 Het Alle-stukkenpakket kopen
 5810eba3c1 Bij het kopen of herstellen van het ‘Alle-stukkenpakket’ maakt de app verbinding met de App Store van Apple. Betaalgegevens worden door Apple verwerkt en niet naar de ontwikkelaar gestuurd. De aankoop wordt bijgehouden door je apparaat en Apple en hoort niet bij de opgeslagen game.
+344990c6cd Nog {0} stukken
+5678ed1893 Ook toekomstige stukken
+8c7aa88d56 Eén keer betalen

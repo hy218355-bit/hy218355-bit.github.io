@@ -15,3 +15,6 @@ ba43046ca0 Không thể hoàn tất giao dịch mua. Vui lòng thử lại sau.
 0ed1369f93 Không có quảng cáo và đăng ký tài khoản. Ứng dụng có sẵn mọi bản nhạc và âm thanh nhạc cụ. Bạn có thể chọn bài tự chọn miễn phí trong 3 bản nhạc; mua “Gói toàn bộ bản nhạc” trong Nhật ký để chọn trong tất cả bản nhạc (cũng có thể khôi phục giao dịch mua ở đó). Nếu bạn đã chơi từ phiên bản trước, mọi bản nhạc vẫn được chọn như cũ. Email, trang web bên ngoài và dịch vụ chia sẻ có thể dùng kết nối.
 71a8bc8201 Mua Gói toàn bộ bản nhạc
 5810eba3c1 Khi mua hoặc khôi phục “Gói toàn bộ bản nhạc”, ứng dụng kết nối với App Store của Apple. Thông tin thanh toán do Apple xử lý và không được gửi cho nhà phát triển. Thông tin giao dịch mua do thiết bị và Apple lưu giữ, không nằm trong dữ liệu lưu của trò chơi.
+344990c6cd Thêm {0} bản nhạc
+5678ed1893 Cả các bản nhạc sắp thêm
+8c7aa88d56 Chỉ trả một lần

@@ -766,7 +766,18 @@ tr.empty td{color:var(--ink-soft)}
 .achlist{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 .achlist li{display:grid;gap:2px;padding:8px 10px;border:1.5px dashed var(--rule);border-radius:8px;opacity:.55}
 .gc-open{margin-top:12px}
-.btn.lock{display:inline-flex;align-items:center;gap:4px}
+.btn.lock{display:inline-flex;align-items:center;gap:4px;border-color:var(--brass);color:var(--brass)}
+.pass-offer{display:grid;gap:10px;padding:12px 14px;border:1.5px solid var(--brass);border-radius:12px;background:var(--brass-soft)}
+.pass-offer h3{display:flex;align-items:center;gap:6px;font-family:var(--f-display);font-weight:400;font-size:17px;line-height:1.35}
+.pass-offer h3 .ui-icon{width:16px;height:16px;color:var(--brass)}
+.pass-facts{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.pass-facts li{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border:1px solid var(--rule);border-radius:999px;background:var(--sheet);font-size:12.5px;line-height:1.4;color:var(--ink)}
+.pass-facts .ui-icon{width:13px;height:13px;flex:none;color:var(--brass)}
+.passbox .pass-facts{margin-bottom:10px}
+.pass-offer .row,.pass-panel .row,.passbox .row{display:flex;flex-wrap:wrap;gap:8px}
+.pass-offer .row .btn,.pass-panel .row .btn,.passbox .row .btn{min-height:44px}
+.pass-offer .row .btn.primary{flex:1 1 auto}
+.pass-offer .pass-note{margin:0;font-size:13px}
 .pass-panel{margin-top:10px;padding:10px 12px;border:1.5px solid var(--brass);border-radius:8px;background:var(--sheet);font-size:13px}
 .pass-panel p,.passbox p{margin:0 0 8px}
 .pass-own{display:flex;align-items:center;gap:6px;color:var(--ink)}
@@ -1600,7 +1611,10 @@ html[data-fx-mode="full"] .recording-save[data-saving="true"]::after{animation:f
 .piece-label-row .eyebrow{margin:0}
 .pcard .row{flex-wrap:nowrap;gap:6px}
 .pcard .row .btn{display:flex;align-items:center;justify-content:center;gap:3px;flex:1;min-width:0;min-height:44px;padding:8px 4px;font-size:11px;white-space:nowrap}
-.pcard .row .ui-icon{width:12px;height:12px}
+.pcard .row .ui-icon{width:12px;height:12px;flex:none}
+/* 長い言語（ロシア語・ドイツ語など）のボタン名でカードが画面より広がらないよう、列は画面の幅までにして、入りきらない名前だけ折り返す */
+.pcard{grid-template-columns:minmax(0,1fr)}
+.pcard .row .btn{white-space:normal;overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto;text-align:center;line-height:1.25}
 .pcard[data-listening="true"]{border-color:var(--brass);box-shadow:inset 0 0 0 1px var(--brass)}
 .pcard [data-act][aria-pressed="true"]{border-color:var(--brass);background:var(--brass-soft);box-shadow:inset 0 0 0 1px var(--brass)}
 
@@ -2418,10 +2432,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
   <button type="button" data-tabgo="log"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5c-.8 0-1.5-.7-1.5-1.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></svg><span>日誌</span></button>
 </nav>
 
-<script src="js/i18n-en.js?v=pass-1"></script>
+<script src="js/i18n-en.js?v=pass-2"></script>
 <script src="js/i18n-names.js?v=english-names-1"></script>
 <script src="js/i18n-names-ko.js?v=langs-1"></script>
-<script src="js/i18n/langs.js?v=pass-1"></script>
+<script src="js/i18n/langs.js?v=pass-2"></script>
 <script src="js/i18n.js?v=langs-5"></script>
 <script src="js/util.js?v=review-1"></script>
 <script src="js/icons.js?v=pass-1"></script>
@@ -2459,8 +2473,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/advisor.js?v=weekly-focus-1"></script>
 <script src="js/growth-listen.js?v=stage-wording-1"></script>
 <script src="js/onboarding.js?v=first-sound-1"></script>
-<script src="js/pass.js?v=pass-1"></script>
-<script src="js/ui.js?v=pass-1"></script>
+<script src="js/pass.js?v=pass-2"></script>
+<script src="js/ui.js?v=pass-2"></script>
 <script src="js/motion.js?v=motion-1"></script>
 <div class="tip" id="tip" role="tooltip" hidden></div>
 </body>

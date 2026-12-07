@@ -15,3 +15,6 @@ ba43046ca0 Pembelian tidak dapat diselesaikan. Coba lagi nanti.
 0ed1369f93 Tidak ada iklan dan pendaftaran akun. Aplikasi sudah berisi semua lagu dan suara instrumen. Kamu bisa memilih lagu pilihan dari 3 lagu secara gratis; beli “Paket Semua Lagu” di Jurnal untuk memilih dari semua lagu (di sana juga bisa memulihkan pembelian). Jika kamu sudah bermain sejak versi sebelumnya, semua lagu tetap bisa dipilih. Email, situs luar, dan layanan berbagi bisa menggunakan koneksi.
 71a8bc8201 Membeli Paket Semua Lagu
 5810eba3c1 Saat membeli atau memulihkan “Paket Semua Lagu”, aplikasi terhubung ke App Store milik Apple. Data pembayaran ditangani oleh Apple dan tidak dikirim ke pengembang. Catatan pembelian disimpan oleh perangkat dan Apple, dan tidak termasuk dalam data simpanan game.
+344990c6cd {0} lagu lagi
+5678ed1893 Termasuk lagu baru nanti
+8c7aa88d56 Bayar sekali saja
