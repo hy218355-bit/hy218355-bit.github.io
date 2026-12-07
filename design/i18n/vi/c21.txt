@@ -1,6 +1,6 @@
 3609c10060 “Bắt đầu lại” xóa dữ liệu lưu hiện tại và bắt đầu lại từ tháng 4 năm đầu tiên. “Chuyển trường” giữ nguyên kinh nghiệm và thành tích, từ năm học sau bạn sẽ xây dựng lại từ đầu một ban nhạc từng ngừng hoạt động ở trường khác.
 244972559b Chuyển sang trường khác
-ae884009e4 School Band Story · Phiên bản 1.2 · © Yu Studio
+27afb2d738 School Band Story · Phiên bản 1.2.1 · © Yu Studio
 dffa7b27d4 Bản thu tháng 4
 23d72c974d sáo và kèn dăm kép
 cfd318131a sáo và clarinet
