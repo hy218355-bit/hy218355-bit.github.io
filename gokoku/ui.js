@@ -17,7 +17,7 @@
   let S = null;      // ゲームの状態
   let P = -1;        // プレイヤーの国（観戦なら -1）
   const ui = {
-    sel: -1, tab: 'base', frac: 1, speed: 0.5, lastSpeed: 0.5, seen: {}, autoPause: true, lastLog: 0, toasts: [], down: false, dirty: false,
+    sel: -1, tab: 'base', frac: 1, speed: 0.5, lastSpeed: 0.5, seen: {}, autoPause: true, marks: [], hover: -1, lastLog: 0, toasts: [], down: false, dirty: false,
     acc: 0, last: 0, pick: 0, paneHtml: '', veilKey: '', confirm: null, notice: [], help: false,
     colors: null, frame: 0, started: false,
   };
@@ -146,6 +146,20 @@
       cx.fillText(G.TERR[nd.terrain].label, x, y + 1);
       const n = nd.owner >= 0 ? String(nd.sp + nd.ir) : '守' + Math.round(G.nodeDef(S, nd));
       pill(x, y + r + 9, n, nd.owner >= 0 ? nat(nd.owner).color : c.road, c);
+    }
+    // 札と同じ番号を、地図の拠点にも付ける
+    for (const m of ui.marks) {
+      const nd = S.nodes[m.id], r = nodeR(nd), bx = px(nd.x) + r * 0.85, by = py(nd.y) - r * 0.85;
+      const hov = ui.hover === m.id;
+      cx.beginPath(); cx.arc(bx, by, hov ? 10 : 8.5, 0, Math.PI * 2);
+      cx.fillStyle = m.call ? c.panel : c.ink; cx.fill();
+      cx.lineWidth = 2; cx.strokeStyle = m.call ? c.ink : c.panel; cx.stroke();
+      cx.fillStyle = m.call ? c.ink : c.bg; cx.font = `800 ${hov ? 12 : 11}px ${BODY}`; cx.fillText(m.label, bx, by + 0.5);
+    }
+    if (ui.hover >= 0) {
+      const nd = S.nodes[ui.hover], r = nodeR(nd);
+      cx.lineWidth = 3; cx.strokeStyle = c.ink; cx.setLineDash([]);
+      shape(px(nd.x), py(nd.y), r + 6 + 2 * Math.sin(now / 160), nd.terrain === 'capital'); cx.stroke();
     }
     // 選んだ拠点
     if (ui.sel >= 0) {
@@ -283,6 +297,23 @@
   function fracSeg() {
     return `<span class="seg" role="group" aria-label="出す兵の割合"><button data-act="frac" data-v="0.5" aria-pressed="${ui.frac === 0.5}">半分</button><button data-act="frac" data-v="1" aria-pressed="${ui.frac === 1}">全軍</button></span>`;
   }
+  const ARROWS = ['→', '↘', '↓', '↙', '←', '↖', '↑', '↗'];
+  function dirArrow(from, to) {
+    const A = S.nodes[from], Bn = S.nodes[to];
+    const a = Math.atan2(Bn.y - A.y, Bn.x - A.x);
+    return ARROWS[((Math.round(a / (Math.PI / 4)) % 8) + 8) % 8];
+  }
+  // 地図の駒と同じ見た目の小さな駒。番号は地図の札と対応する
+  function mini(nd, label, call) {
+    // 同じ拠点が二つの一覧に出るときは、先に付けた番号をそのまま使う
+    const had = ui.marks.find((m) => m.id === nd.id);
+    if (had) { label = had.label; call = had.call; } else ui.marks.push({ id: nd.id, label, call: !!call });
+    return `<span class="mini ${nd.terrain === 'capital' ? 'cap' : ''} ${nd.owner < 0 ? 'neu' : ''}" style="--c:${col(nd.owner)}">${G.TERR[nd.terrain].label}<i class="${call ? 'call' : ''}">${label}</i></span>`;
+  }
+  function who(nd, mark, title, sub, fromId, call) {
+    const dir = fromId != null ? `<span class="dir" title="${S.nodes[fromId].name}から見た向き">${dirArrow(fromId, nd.id)}</span>` : '';
+    return `<div class="who" data-act="sel" data-id="${nd.id}" data-hover="${nd.id}" tabindex="0" role="button">${mini(nd, mark, call)}<span class="txt"><b>${dir}${title}</b><small>${sub}</small></span></div>`;
+  }
   function verdict(att, def) {
     const r = att / Math.max(0.1, def);
     if (r < 0.75) return '<span class="odds-good">このままなら守りきれる</span>';
@@ -322,10 +353,12 @@
     const th = G.threatsTo(S, P).filter((t) => t.node.id === nd.id);
     const limit = th.length ? th[0].strike : 0;
     let h = `<div class="group"><div class="row"><h3 style="flex:1">ここへ兵を呼ぶ</h3>${fracSeg()}</div>`;
-    for (const { x, r } of rows) {
+    let letter = 0;
+    rows.forEach(({ x, r }) => {
+      const k = ui.marks.some((m) => m.id === x.id) ? -1 : letter++;
       const late = limit && r.days > limit;
-      h += `<div class="march"><div class="who" data-act="sel" data-id="${x.id}" tabindex="0" role="button"><b>${x.name}から</b><small>兵 ${x.sp + x.ir}・${r.days}日で着く${limit ? (late ? '・<span class="odds-bad">間に合わない</span>' : '・<span class="odds-good">間に合う</span>') : ''}</small></div>${B('send', '呼ぶ', '', { from: x.id, to: nd.id }, late ? '' : 'pri')}</div>`;
-    }
+      h += `<div class="march">${who(x, 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.charAt(k) || '·', `${x.name}から`, `兵 ${x.sp + x.ir}・${r.days}日で着く${limit ? (late ? '・<span class="odds-bad">間に合わない</span>' : '・<span class="odds-good">間に合う</span>') : ''}`, null, true)}${B('send', '呼ぶ', '', { from: x.id, to: nd.id }, late ? '' : 'pri')}</div>`;
+    });
     return h + '</div>';
   }
   function renderAlerts() {
@@ -381,11 +414,12 @@
       }
       h += '</div></div>';
 
-      h += `<div class="group"><div class="row"><h3 style="flex:1">兵を出す</h3>${fracSeg()}</div>`;
+      h += `<div class="group"><div class="row"><h3 style="flex:1">兵を出す</h3>${fracSeg()}</div><p class="sub">番号は地図の札と同じ。矢印はこの拠点から見た向き。</p>`;
+      let mk = 0;
       for (const j of S.adj[nd.id]) {
         const t = S.nodes[j];
         const days = G.travelDays(S, nd.id, j);
-        h += `<div class="march"><div class="who" data-act="sel" data-id="${j}" tabindex="0" role="button"><b>${t.name}</b><small>${ownerLabel(t)}・守り ${Math.round(G.nodeDef(S, t))}・${days}日</small></div>${sendButton(nd.id, j)}</div>`;
+        h += `<div class="march">${who(t, String(++mk), t.name, `${ownerLabel(t)}・守り ${Math.round(G.nodeDef(S, t))}・${days}日`, nd.id)}${sendButton(nd.id, j)}</div>`;
       }
       h += '</div>';
       h += callGroup(nd);
@@ -410,9 +444,10 @@
     const from = S.adj[nd.id].filter((j) => S.nodes[j].owner === P);
     if (from.length) {
       h += `<div class="group"><div class="row"><h3 style="flex:1">ここへ兵を出す</h3>${fracSeg()}</div>`;
+      let mk = 0;
       for (const j of from) {
         const a = S.nodes[j];
-        h += `<div class="march"><div class="who" data-act="sel" data-id="${j}" tabindex="0" role="button"><b>${a.name}から</b><small>兵 ${a.sp + a.ir}（力 ${Math.round(G.power(a.sp, a.ir, P))}）</small></div>${sendButton(j, nd.id)}</div>`;
+        h += `<div class="march">${who(a, String(++mk), `${a.name}から`, `兵 ${a.sp + a.ir}（力 ${Math.round(G.power(a.sp, a.ir, P))}）・${G.travelDays(S, j, nd.id)}日`, nd.id)}${sendButton(j, nd.id)}</div>`;
       }
       h += '</div>';
     }
@@ -529,6 +564,7 @@
     if (ui.down) { ui.dirty = true; return; }
     ui.dirty = false;
     for (const b of document.querySelectorAll('.tabs button')) b.setAttribute('aria-selected', String(b.dataset.tab === ui.tab));
+    ui.marks = [];
     const h = ui.tab === 'base' ? paneBase() : ui.tab === 'nation' ? paneNation() : ui.tab === 'dip' ? paneDip() : paneLog();
     if (h !== ui.paneHtml) { $('#pane').innerHTML = h; ui.paneHtml = h; }
   }
@@ -684,6 +720,10 @@
     if (ev.key === ' ' && S && ui.started && !ev.target.closest('button') && !$('#veil').innerHTML) { ev.preventDefault(); setSpeed(ui.speed ? 0 : ui.lastSpeed); }
   });
   const dock = $('#dock');
+  const pane = $('#pane');
+  pane.addEventListener('pointerover', (ev) => { const r = ev.target.closest('.march'); const w = r && r.querySelector('[data-hover]'); ui.hover = w ? +w.dataset.hover : -1; });
+  pane.addEventListener('pointerleave', () => { ui.hover = -1; });
+  pane.addEventListener('focusin', (ev) => { const w = ev.target.closest('[data-hover]'); ui.hover = w ? +w.dataset.hover : -1; });
   dock.addEventListener('pointerdown', () => { ui.down = true; });
   const release = () => { if (!ui.down) return; ui.down = false; setTimeout(() => { if (ui.dirty && !ui.down) renderPane(); }, 60); };
   window.addEventListener('pointerup', release);
