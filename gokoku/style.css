@@ -65,7 +65,7 @@ h1, h2, h3, p { margin: 0; }
 #date { font-family: var(--f-display); font-weight: 800; font-size: 18px; letter-spacing: 0.04em; white-space: nowrap; }
 .era { font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 2px; padding: 0 6px; white-space: nowrap; }
 .speed { display: flex; border: 1px solid var(--ink); border-radius: 3px; overflow: hidden; }
-.speed button { border: 0; background: transparent; padding: 6px 10px; font-size: 11px; min-width: 38px; font-weight: 700; }
+.speed button { border: 0; background: transparent; padding: 6px 9px; font-size: 10px; min-width: 36px; font-weight: 700; letter-spacing: -0.15em; }
 .speed button + button { border-left: 1px solid var(--ink); }
 .speed button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
 .ghost { border: 1px solid var(--line); background: transparent; border-radius: 3px; padding: 6px 10px; font-size: 12px; }
@@ -94,6 +94,20 @@ h1, h2, h3, p { margin: 0; }
 .realm .st { font-weight: 700; }
 .realm .st.war { color: var(--danger); }
 .realm .st.ally { color: var(--good); }
+.alerts { position: absolute; left: 6px; top: 34px; display: flex; flex-direction: column; gap: 4px; align-items: flex-start; max-width: calc(100% - 12px); pointer-events: none; }
+.alerts button {
+  pointer-events: auto; display: flex; align-items: center; gap: 6px; text-align: left; max-width: 100%;
+  border: 1.5px solid var(--danger); background: var(--panel); color: var(--ink); border-radius: 2px; padding: 3px 8px 3px 4px; font-size: 11.5px; line-height: 1.35;
+  box-shadow: 0 1px 6px var(--shade);
+}
+.alerts button .dot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
+.alerts button b { color: var(--danger); white-space: nowrap; }
+.alerts .more { font-size: 11px; color: var(--muted); background: var(--panel); padding: 0 6px; border-radius: 2px; }
+.danger-box { border: 1.5px solid var(--danger); border-radius: 3px; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+.danger-box h3 { color: var(--danger) !important; }
+.danger-box p { font-size: 13px; }
+.danger-box .verdict { font-weight: 700; }
+.toggle { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .toasts { position: absolute; left: 8px; right: 8px; bottom: 8px; display: flex; flex-direction: column; gap: 4px; align-items: center; pointer-events: none; }
 .toast {
   background: var(--ink); color: var(--bg); padding: 5px 12px; border-radius: 2px; font-size: 12.5px; max-width: 100%;

@@ -17,7 +17,7 @@
   let S = null;      // ゲームの状態
   let P = -1;        // プレイヤーの国（観戦なら -1）
   const ui = {
-    sel: -1, tab: 'base', frac: 1, speed: 1, lastLog: 0, toasts: [], down: false, dirty: false,
+    sel: -1, tab: 'base', frac: 1, speed: 0.5, lastSpeed: 0.5, seen: {}, autoPause: true, lastLog: 0, toasts: [], down: false, dirty: false,
     acc: 0, last: 0, pick: 0, paneHtml: '', veilKey: '', confirm: null, notice: [], help: false,
     colors: null, frame: 0, started: false,
   };
@@ -161,13 +161,32 @@
     }
     // 行軍
     for (const a of S.armies) {
-      const A = S.nodes[a.from], Bn = S.nodes[a.to];
-      const t = Math.min(1, (a.t + ui.acc) / a.days);
-      const x = px(A.x + (Bn.x - A.x) * t), y = py(A.y + (Bn.y - A.y) * t);
-      cx.beginPath(); cx.moveTo(x, y - 9); cx.lineTo(x + 9, y); cx.lineTo(x, y + 9); cx.lineTo(x - 9, y); cx.closePath();
+      const Bn = S.nodes[a.to];
+      let x, y;
+      const hostile = P >= 0 && Bn.owner === P && a.owner !== P && G.atWar(S, P, a.owner);
+      if (a.sg > 0) {
+        // 取り囲んでいる軍は、拠点のすぐ外に陣取る
+        const A = S.nodes[a.from], d = Math.hypot(A.x - Bn.x, A.y - Bn.y) || 1, off = (nodeR(Bn) + 15) / sc;
+        x = px(Bn.x + ((A.x - Bn.x) / d) * off); y = py(Bn.y + ((A.y - Bn.y) / d) * off);
+        cx.setLineDash([3, 3]); cx.lineWidth = 2; cx.strokeStyle = c.danger;
+        shape(px(Bn.x), py(Bn.y), nodeR(Bn) + 6, Bn.terrain === 'capital'); cx.stroke(); cx.setLineDash([]);
+      } else {
+        const path = a.path || [a.from, a.to];
+        let tt = Math.min(a.days, a.t + ui.acc) * (G.pathDays(S, path) / a.days), i = 1;
+        for (; i < path.length - 1; i++) { const d = G.travelDays(S, path[i - 1], path[i]); if (tt <= d) break; tt -= d; }
+        const A = S.nodes[path[i - 1]], Bp = S.nodes[path[i]], f = Math.min(1, tt / G.travelDays(S, path[i - 1], path[i]));
+        x = px(A.x + (Bp.x - A.x) * f); y = py(A.y + (Bp.y - A.y) * f);
+        if (hostile) {
+          cx.setLineDash([5, 4]); cx.lineWidth = 2; cx.strokeStyle = c.danger;
+          cx.beginPath(); cx.moveTo(x, y); cx.lineTo(px(Bn.x), py(Bn.y)); cx.stroke(); cx.setLineDash([]);
+        }
+      }
+      const R = hostile ? 11 : 9;
+      cx.beginPath(); cx.moveTo(x, y - R); cx.lineTo(x + R, y); cx.lineTo(x, y + R); cx.lineTo(x - R, y); cx.closePath();
       cx.fillStyle = nat(a.owner).color; cx.fill();
-      cx.lineWidth = 1.5; cx.strokeStyle = c.panel; cx.stroke();
+      cx.lineWidth = hostile ? 2.5 : 1.5; cx.strokeStyle = hostile ? c.danger : c.panel; cx.stroke();
       cx.fillStyle = '#fff'; cx.font = `700 9px ${BODY}`; cx.fillText(String(a.sp + a.ir), x, y + 0.5);
+      if (a.sg > 0) pill(x, y + R + 8, `囲${a.sg}日`, c.danger, c);
     }
   }
   cv.addEventListener('click', (ev) => {
@@ -188,6 +207,7 @@
     $('#date').textContent = G.dateOf(S.day).text;
     $('#era').textContent = G.ERA[S.era];
     for (const b of document.querySelectorAll('.speed button')) b.setAttribute('aria-pressed', String(+b.dataset.v === ui.speed));
+    renderAlerts();
     const st = $('#stock');
     if (P < 0) { st.innerHTML = '<span class="sub">観戦中。五つの国はすべて自分で動く。</span>'; return; }
     const N = S.nations[P], e = G.econ(S, P), cap = G.storeCap(e.bases);
@@ -263,6 +283,63 @@
   function fracSeg() {
     return `<span class="seg" role="group" aria-label="出す兵の割合"><button data-act="frac" data-v="0.5" aria-pressed="${ui.frac === 0.5}">半分</button><button data-act="frac" data-v="1" aria-pressed="${ui.frac === 1}">全軍</button></span>`;
   }
+  function verdict(att, def) {
+    const r = att / Math.max(0.1, def);
+    if (r < 0.75) return '<span class="odds-good">このままなら守りきれる</span>';
+    if (r < 1) return '<span>守れそうだが、油断はできない</span>';
+    if (r < 1.3) return '<span class="odds-bad">五分。兵を足さないと危ない</span>';
+    return '<span class="odds-bad">このままでは落ちる</span>';
+  }
+  function threatBox(nd) {
+    const th = G.threatsTo(S, P).filter((x) => x.node.id === nd.id);
+    if (!th.length) return '';
+    let att = 0;
+    for (const x of th) att += G.power(x.a.sp, x.a.ir, x.a.owner);
+    const def = G.nodeDef(S, nd), first = th[0];
+    let h = '<div class="danger-box"><h3>敵が来ている</h3>';
+    for (const x of th) {
+      h += `<p><b>${nat(x.a.owner).name}</b>の兵 ${x.a.sp + x.a.ir}（力 ${Math.round(G.power(x.a.sp, x.a.ir, x.a.owner))}）　` +
+        (x.sieging ? `取り囲まれている。<b>あと${x.strike}日</b>で攻めかかってくる` : `<b>あと${x.arrive}日</b>で着き、${G.siegeDays(S, nd)}日囲んでから攻めてくる`) + '</p>';
+    }
+    h += `<p>守りの力 ${Math.round(def)} 対 攻め ${Math.round(att)}：<span class="verdict">${verdict(att, def)}</span></p>`;
+    const sieging = th.filter((x) => x.sieging);
+    if (sieging.length && nd.sp + nd.ir > 0) {
+      const big = sieging.reduce((m, x) => Math.max(m, G.power(x.a.sp, x.a.ir, x.a.owner)), 0);
+      h += `<div class="row">${odds(G.power(nd.sp, nd.ir, P), big)} ${B('sally', '打って出る', '勝てば包囲が解ける。負ければ兵が半分に', { id: nd.id }, 'warn')}</div>`;
+    }
+    h += `<p class="sub">下の「ここへ兵を呼ぶ」で、${first.strike}日以内に着く拠点から兵を呼べば間に合う。壁を築くのも効く。</p></div>`;
+    return h;
+  }
+  function callGroup(nd) {
+    const rows = [];
+    for (const x of S.nodes) {
+      if (x.owner !== P || x.id === nd.id || x.sp + x.ir === 0) continue;
+      const r = G.route(S, P, x.id, nd.id);
+      if (r) rows.push({ x, r });
+    }
+    if (!rows.length) return '';
+    rows.sort((a, b) => a.r.days - b.r.days);
+    const th = G.threatsTo(S, P).filter((t) => t.node.id === nd.id);
+    const limit = th.length ? th[0].strike : 0;
+    let h = `<div class="group"><div class="row"><h3 style="flex:1">ここへ兵を呼ぶ</h3>${fracSeg()}</div>`;
+    for (const { x, r } of rows) {
+      const late = limit && r.days > limit;
+      h += `<div class="march"><div class="who" data-act="sel" data-id="${x.id}" tabindex="0" role="button"><b>${x.name}から</b><small>兵 ${x.sp + x.ir}・${r.days}日で着く${limit ? (late ? '・<span class="odds-bad">間に合わない</span>' : '・<span class="odds-good">間に合う</span>') : ''}</small></div>${B('send', '呼ぶ', '', { from: x.id, to: nd.id }, late ? '' : 'pri')}</div>`;
+    }
+    return h + '</div>';
+  }
+  function renderAlerts() {
+    const el = $('#alerts');
+    let h = '';
+    if (P >= 0 && S) {
+      const th = G.threatsTo(S, P);
+      for (const x of th.slice(0, 3)) {
+        h += `<button data-act="sel" data-id="${x.node.id}"><i class="dot" style="--c:${nat(x.a.owner).color}"></i><span>${nat(x.a.owner).short} ${x.a.sp + x.a.ir}人 → ${x.node.name}</span><b>${x.sieging ? `包囲 あと${x.strike}日` : `着まで${x.arrive}日`}</b></button>`;
+      }
+      if (th.length > 3) h += `<span class="more">ほか${th.length - 3}隊</span>`;
+    }
+    if (el.dataset.h !== h) { el.innerHTML = h; el.dataset.h = h; }
+  }
   function paneBase() {
     if (ui.sel < 0) return '<p class="hint">地図の拠点を選ぶと、ここに様子が出ます。四角い駒が都、丸い駒が村です。</p>';
     const nd = S.nodes[ui.sel], T = G.TERR[nd.terrain];
@@ -279,6 +356,7 @@
     const N = S.nations[P];
 
     if (mine) {
+      h += threatBox(nd);
       h += `<div class="group"><h3>兵を集める</h3><div class="row">`;
       h += B('recruit', '槍兵 +1', '', { id: nd.id, type: 'spear', n: 1 }, N.spears < 1 ? 'dim' : '');
       h += B('recruit', '槍兵 +5', '', { id: nd.id, type: 'spear', n: 5 }, N.spears < 1 ? 'dim' : '');
@@ -306,9 +384,11 @@
       h += `<div class="group"><div class="row"><h3 style="flex:1">兵を出す</h3>${fracSeg()}</div>`;
       for (const j of S.adj[nd.id]) {
         const t = S.nodes[j];
-        h += `<div class="march"><div class="who" data-act="sel" data-id="${j}" tabindex="0" role="button"><b>${t.name}</b><small>${ownerLabel(t)}・守り ${Math.round(G.nodeDef(S, t))}</small></div>${sendButton(nd.id, j)}</div>`;
+        const days = G.travelDays(S, nd.id, j);
+        h += `<div class="march"><div class="who" data-act="sel" data-id="${j}" tabindex="0" role="button"><b>${t.name}</b><small>${ownerLabel(t)}・守り ${Math.round(G.nodeDef(S, t))}・${days}日</small></div>${sendButton(nd.id, j)}</div>`;
       }
       h += '</div>';
+      h += callGroup(nd);
       return h;
     }
 
@@ -369,6 +449,7 @@
     if (S.era === 2 && !N.ironTech) h += `<div class="row">${B('iron', '製鉄を学ぶ', `木${G.C.IRON_W} 食${G.C.IRON_F}`, {}, 'pri' + (N.wood < G.C.IRON_W || N.food < G.C.IRON_F ? ' dim' : ''))}</div><p class="sub">学んだうえで山の拠点を持つと、鉄が掘れる。${e.mount ? '' : 'いまは山を持っていない。'}</p>`;
     else if (S.era < 2) h += `<p class="sub">${S.era === 0 ? '開拓の時代：土地を広げ、石垣を積める。' : '鉄の時代：製鉄を学び、鉄剣と城壁を作れる。'}</p>`;
     h += '</div>';
+    h += `<div class="group"><h3>設定</h3><div class="toggle"><span>敵が攻めてきたら時を止める</span><span class="seg"><button data-act="autopause" data-v="1" aria-pressed="${ui.autoPause}">入</button><button data-act="autopause" data-v="0" aria-pressed="${!ui.autoPause}">切</button></span></div></div>`;
     return h;
   }
   function paneWatch() {
@@ -479,6 +560,8 @@
       <li>空白の地は、<b>使者</b>を送ってなびかせるか、兵で攻めて取る。使者なら人が減らない。</li>
       <li>兵は拠点で集める。槍が1本要り、食料を倍食べる。</li>
       <li>拠点を選び、隣の拠点へ兵を出す。相手の「守りの力」より強ければ勝てる。壁と都は守りを固くする。</li>
+      <li>敵の拠点に着いた兵は、まず数日取り囲む（壁があれば長く、都はさらに長い）。守る側はその間に、自分の領地のどこからでも兵を呼べる。勝てそうなら打って出てもいい。</li>
+      <li>敵が攻めてきたら時が止まる（「国」の札で切れる）。地図の上の赤い札を押すと、狙われた拠点に飛ぶ。</li>
       <li>時が進むと時代が変わる。開拓の時代で土地を広げ、鉄の時代で鉄剣を打てる。鉄は山でしか掘れない。</li>
       <li><b>外交</b>の札で同盟・宣戦・和平ができる。同盟国を攻めれば裏切りになり、すべての国の信用を失う。</li>
       <li>都を落とされたら、滅ぶか傘下に入るかを選ぶ。傘下からは独立を狙える。</li>
@@ -510,7 +593,7 @@
   }
   let seq = 0;
   function ask(o, fn) { ui.confirm = Object.assign({ id: ++seq, fn }, o); renderVeil(); }
-  function notify(title, body, ok) { ui.notice.push({ id: ++seq, title, body: body || '', ok }); }
+  function notify(title, body, ok, start) { ui.notice.push({ id: ++seq, title, body: body || '', ok, start }); }
 
   function refresh() {
     if (!S) return;
@@ -554,7 +637,7 @@
     if (j.food + j.smith + j.mine > 1.0001) return toast('木こりがもういません。ほかを減らしてください');
     G.setJobs(S, P, j); refresh();
   }
-  function setSpeed(v) { ui.speed = v; refresh(); if (v === 0) save(); }
+  function setSpeed(v) { if (v > 0) ui.lastSpeed = v; ui.speed = v; refresh(); if (v === 0) save(); }
   function act(a, d) {
     switch (a) {
       case 'speed': return setSpeed(+d.v);
@@ -568,6 +651,8 @@
       case 'wall': return say(G.buildWall(S, P, +d.id));
       case 'dev': return say(G.develop(S, P, +d.id));
       case 'envoy': return say(G.envoy(S, P, +d.id));
+      case 'sally': return say(G.sally(S, P, +d.id));
+      case 'autopause': ui.autoPause = d.v === '1'; try { localStorage.setItem('gokoku-autopause', d.v); } catch (e) { /* 無視 */ } return refresh();
       case 'send': return doSend(+d.from, +d.to);
       case 'job': return jobChange(d.k, +d.v);
       case 'pref': S.nations[P].smithPref = d.v; return refresh();
@@ -575,13 +660,13 @@
       case 'dip': return doDip(+d.t, d.a);
       case 'resolve': G.resolve(S, d.v); collectLog(); save(); return refresh();
       case 'confirm': { const c = ui.confirm; ui.confirm = null; if (d.v === 'yes' && c) c.fn(); collectLog(); return refresh(); }
-      case 'notice': ui.notice.shift(); return refresh();
+      case 'notice': { const n = ui.notice.shift(); if (n && n.start) return setSpeed(0.5); return refresh(); }
       case 'help':
         if (d.v === 'open') ui.help = true;
         else { ui.help = false; if (d.v === 'restart') { save(); return showStart(); } }
         return refresh();
       case 'over':
-        if (d.v === 'watch') { S.player = -1; P = -1; S.over = null; G.checkEnd(S); ui.speed = 3; return refresh(); }
+        if (d.v === 'watch') { S.player = -1; P = -1; S.over = null; G.checkEnd(S); ui.speed = 1.25; return refresh(); }
         clearSave(); return showStart();
       case 'pick': ui.pick = +d.n; return renderStart();
       case 'start': return begin(G.newGame({ player: ui.pick }), true);
@@ -596,7 +681,7 @@
   });
   document.addEventListener('keydown', (ev) => {
     if (ev.key === 'Enter' && ev.target.matches && ev.target.matches('[role="button"][data-act]')) act(ev.target.dataset.act, ev.target.dataset);
-    if (ev.key === ' ' && S && ui.started && !ev.target.closest('button') && !$('#veil').innerHTML) { ev.preventDefault(); setSpeed(ui.speed ? 0 : 1); }
+    if (ev.key === ' ' && S && ui.started && !ev.target.closest('button') && !$('#veil').innerHTML) { ev.preventDefault(); setSpeed(ui.speed ? 0 : ui.lastSpeed); }
   });
   const dock = $('#dock');
   dock.addEventListener('pointerdown', () => { ui.down = true; });
@@ -620,8 +705,31 @@
       }
     }
   }
+  function watchThreats() {
+    if (P < 0) return;
+    const fresh = [];
+    for (const x of G.threatsTo(S, P)) {
+      if (x.sieging && !ui.seen['sg' + x.a.id]) {
+        ui.seen['sg' + x.a.id] = ui.seen[x.a.id] = 1;
+        if (ui.autoPause && ui.speed > 0) { ui.speed = 0; ui.sel = x.node.id; ui.tab = 'base'; }
+        toast(`${x.node.name}が取り囲まれた。${x.strike}日後に攻めかかってくる`, true);
+        continue;
+      }
+      if (ui.seen[x.a.id]) continue;
+      ui.seen[x.a.id] = 1;
+      fresh.push(x);
+    }
+    if (!fresh.length) return;
+    const x = fresh[0];
+    const more = fresh.length > 1 ? `ほか${fresh.length - 1}隊も動いている。` : '';
+    if (ui.autoPause && ui.speed > 0) {
+      ui.speed = 0; ui.sel = x.node.id; ui.tab = 'base';
+      toast(`敵襲！ ${nat(x.a.owner).name}の兵${x.a.sp + x.a.ir}が${x.node.name}へ。${more}時を止めた`, true);
+    } else toast(`${nat(x.a.owner).name}の兵${x.a.sp + x.a.ir}が${x.node.name}へ向かっている。${more}`, true);
+  }
   function afterStep() {
     collectLog();
+    watchThreats();
     if (S.day % 20 === 0) save();
     if (S.over) clearSave();
     refresh();
@@ -637,7 +745,7 @@
     if (running()) {
       ui.acc += (dt * ui.speed) / 1000;
       let n = 0;
-      while (ui.acc >= 1 && n < 10) { ui.acc -= 1; n++; if (!G.step(S)) { ui.acc = 0; break; } }
+      while (ui.acc >= 1 && n < 10) { ui.acc -= 1; n++; if (!G.step(S)) { ui.acc = 0; break; } if (P >= 0 && G.threatsTo(S, P).some((x) => !ui.seen[x.sieging ? 'sg' + x.a.id : x.a.id])) { ui.acc = 0; break; } }
       if (n) afterStep();
     }
     if (ui.toasts.length && now > ui.toasts[0].until) { ui.toasts = ui.toasts.filter((x) => now <= x.until); renderToasts(); }
@@ -664,7 +772,9 @@
     S = state; P = S.auto ? -1 : S.player;
     ui.started = true; ui.sel = P >= 0 ? S.nations[P].capital : -1; ui.tab = P >= 0 && fresh ? 'nation' : 'base';
     ui.lastLog = S.logSeq || 0; ui.toasts = []; ui.acc = 0; ui.paneHtml = ''; ui.veilKey = '?'; ui.confirm = null; ui.notice = []; ui.help = false;
-    ui.speed = fresh ? 1 : 0;
+    ui.speed = P < 0 ? 1.25 : 0; ui.lastSpeed = 0.5; ui.seen = {};
+    for (const a of S.armies) ui.seen[a.id] = 1;
+    try { ui.autoPause = localStorage.getItem('gokoku-autopause') !== '0'; } catch (e) { ui.autoPause = true; }
     const rs = document.documentElement.style;
     if (P >= 0) { rs.setProperty('--me', nat(P).color); rs.setProperty('--on-me', '#fff'); } else { rs.removeProperty('--me'); rs.removeProperty('--on-me'); }
     $('#start').hidden = true;
@@ -675,8 +785,10 @@
         <li><b>拠点</b>の札に切り替え、地図で都の隣の村を選び、<b>使者</b>を送る。4回ほどで仲間になる。</li>
         <li>槍がたまったら都で兵を集める。都が落ちれば終わりなので、柵も早めに。</li>
         <li>ほかの国とは、領地が近づくまで行き来がない。</li>
-      </ul>`, '始める');
-    } else if (!fresh) toast('時は止まっている。右上の ×1 で動かす');
+        <li>敵が攻めてきたら時が止まる。敵は拠点を数日取り囲んでから攻めかかるので、その間に兵を呼ぶか、壁を築くか、打って出る。</li>
+        <li>時の速さは右上で変えられる。平和なうちは ▶▶ や ▶▶▶ で進めるとよい。</li>
+      </ul>`, '始める', true);
+    } else if (!fresh) toast('時は止まっている。右上の ▶ で動かす');
     refresh();
   }
 

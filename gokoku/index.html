@@ -14,9 +14,9 @@
     <div class="when"><span id="date">1年 春 1日</span><span id="era" class="era">木の時代</span></div>
     <div class="speed" role="group" aria-label="時の速さ">
       <button data-act="speed" data-v="0" aria-label="時を止める">止</button>
-      <button data-act="speed" data-v="1" aria-label="ふつうの速さ">×1</button>
-      <button data-act="speed" data-v="3" aria-label="3倍の速さ">×3</button>
-      <button data-act="speed" data-v="8" aria-label="8倍の速さ">×8</button>
+      <button data-act="speed" data-v="0.5" aria-label="ゆっくり（2秒で1日）">▶</button>
+      <button data-act="speed" data-v="1.25" aria-label="ふつう">▶▶</button>
+      <button data-act="speed" data-v="4" aria-label="はやい">▶▶▶</button>
     </div>
     <button class="ghost" data-act="help" data-v="open" aria-label="あそびかた">？</button>
   </header>
@@ -24,6 +24,7 @@
   <div class="stage">
     <canvas id="map" aria-label="島の地図"></canvas>
     <div class="realm" id="realm"></div>
+    <div class="alerts" id="alerts"></div>
     <div class="toasts" id="toasts" aria-live="polite"></div>
   </div>
   <section class="dock" id="dock">

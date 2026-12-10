@@ -39,6 +39,7 @@
     SPEAR_WOOD: 3, SWORD_IRON: 3, SWORD_WOOD: 1,
     IRON_POWER: 2.5,
     WALL: 0.3, CAPITAL: 1.0, FOCUS: 0.45, SPEED: 5,
+    SIEGE: 3, SIEGE_WALL: 1, SIEGE_CAP: 2,
   };
 
   const NAMES = {
@@ -316,19 +317,85 @@
     const A = s.nodes[a], B = s.nodes[b];
     return Math.max(2, Math.round(Math.hypot(A.x - B.x, A.y - B.y) / C.SPEED));
   }
-  function dispatch(s, n, from, to, sp, ir) {
+  function pathDays(s, path) { let d = 0; for (let i = 1; i < path.length; i++) d += travelDays(s, path[i - 1], path[i]); return d; }
+  function newArmy(s, o) {
+    s.armySeq = (s.armySeq || 0) + 1;
+    o.id = s.armySeq; o.t = o.t || 0; o.sg = 0;
+    if (!o.path) o.path = [o.from, o.to];
+    if (!o.days) o.days = pathDays(s, o.path);
+    s.armies.push(o);
+    return o;
+  }
+  // 自分の拠点だけを通る道（なければ null）
+  function route(s, n, from, to) {
+    if (from === to) return null;
+    const prev = {}; prev[from] = -1;
+    const q = [from];
+    while (q.length) {
+      const x = q.shift();
+      if (x === to) break;
+      for (const j of s.adj[x]) if (prev[j] === undefined && s.nodes[j].owner === n) { prev[j] = x; q.push(j); }
+    }
+    if (prev[to] === undefined) return null;
+    const path = [];
+    for (let x = to; x !== -1; x = prev[x]) path.unshift(x);
+    return { path, days: pathDays(s, path) };
+  }
+  function dispatch(s, n, from, to, sp, ir, path) {
     const A = s.nodes[from];
     sp = Math.min(sp, A.sp); ir = Math.min(ir, A.ir);
     if (sp + ir <= 0) return false;
     A.sp -= sp; A.ir -= ir;
-    s.armies.push({ owner: n, from, to, sp, ir, t: 0, days: travelDays(s, from, to) });
+    newArmy(s, { owner: n, from, to, sp, ir, path: path || [from, to] });
     return true;
+  }
+  function siegeDays(s, nd) { return C.SIEGE + C.SIEGE_WALL * nd.wall + (isCapital(s, nd) ? C.SIEGE_CAP : 0); }
+  // 拠点を取り囲んでいる軍
+  function besiegers(s, id) { return s.armies.filter((a) => a.sg > 0 && a.to === id); }
+  // 打って出る：守り手が包囲している軍に斬りかかる
+  function sally(s, n, id) {
+    const nd = s.nodes[id];
+    if (nd.owner !== n) return { ok: false, msg: '自分の拠点ではありません' };
+    const foes = besiegers(s, id).filter((a) => atWar(s, n, a.owner));
+    if (!foes.length) return { ok: false, msg: '囲んでいる敵はいません' };
+    if (nd.sp + nd.ir === 0) return { ok: false, msg: '打って出る兵がいません' };
+    foes.sort((x, y) => power(y.sp, y.ir, y.owner) - power(x.sp, x.ir, x.owner));
+    const a = foes[0];
+    const Gp = power(nd.sp, nd.ir, n) * (0.85 + 0.3 * rnd(s));
+    const Ap = power(a.sp, a.ir, a.owner) * (0.85 + 0.3 * rnd(s));
+    if (Gp > Ap) {
+      const r = Ap / Gp;
+      nd.sp = Math.round(nd.sp * (1 - 0.5 * r)); nd.ir = Math.round(nd.ir * (1 - 0.5 * r));
+      s.armies = s.armies.filter((x) => x !== a);
+      const back = { owner: a.owner, from: a.from, to: a.to, sp: Math.round(a.sp * 0.3), ir: Math.round(a.ir * 0.3), days: travelDays(s, a.from, a.to) };
+      if (back.sp + back.ir > 0) sendHome(s, back);
+      log(s, `${nm(n)}が${nd.name}から打って出て、${nm(a.owner)}の包囲を破った`, 'info', [n, a.owner]);
+      return { ok: true, msg: '包囲を破った' };
+    }
+    const r = Gp / Ap;
+    nd.sp = Math.round(nd.sp * 0.5); nd.ir = Math.round(nd.ir * 0.5);
+    a.sp = Math.round(a.sp * (1 - 0.4 * r)); a.ir = Math.round(a.ir * (1 - 0.4 * r));
+    if (a.sp + a.ir === 0) s.armies = s.armies.filter((x) => x !== a);
+    log(s, `${nm(n)}は${nd.name}から打って出たが、押し戻された`, 'info', [n, a.owner]);
+    return { ok: false, msg: '押し戻された。兵の半分を失った' };
+  }
+  // n の拠点へ向かってくる敵（着くまでの日数と、攻めかかるまでの日数つき）
+  function threatsTo(s, n) {
+    const out = [];
+    for (const a of s.armies) {
+      const nd = s.nodes[a.to];
+      if (nd.owner !== n || a.owner === n || !atWar(s, n, a.owner)) continue;
+      const arrive = a.sg > 0 ? 0 : a.days - a.t;
+      out.push({ a, node: nd, arrive, strike: a.sg > 0 ? a.sg : arrive + siegeDays(s, nd), sieging: a.sg > 0 });
+    }
+    out.sort((x, y) => x.strike - y.strike);
+    return out;
   }
   function sendHome(s, a) {
     const N = s.nations[a.owner];
     if (!N.alive) return;
     if (s.nodes[a.from].owner === a.owner) {
-      s.armies.push({ owner: a.owner, from: a.to, to: a.from, sp: a.sp, ir: a.ir, t: 0, days: a.days });
+      newArmy(s, { owner: a.owner, from: a.to, to: a.from, sp: a.sp, ir: a.ir, days: a.days });
     } else if (s.nodes[N.capital].owner === a.owner) {
       s.nodes[N.capital].sp += a.sp; s.nodes[N.capital].ir += a.ir;
     }
@@ -339,7 +406,23 @@
     const nd = s.nodes[a.to];
     if (nd.owner === a.owner) { nd.sp += a.sp; nd.ir += a.ir; return; }
     if (nd.owner >= 0 && !atWar(s, a.owner, nd.owner)) { sendHome(s, a); return; }
-    battle(s, a, nd);
+    if (nd.owner < 0) { battle(s, a, nd); return; }
+    // 取り囲む。同じ国の軍がすでに囲んでいれば合流する
+    const same = s.armies.find((x) => x !== a && x.sg > 0 && x.to === a.to && x.owner === a.owner);
+    if (same) { same.sp += a.sp; same.ir += a.ir; return; }
+    a.sg = siegeDays(s, nd);
+    s.armies.push(a);
+    log(s, `${nm(a.owner)}の兵${a.sp + a.ir}が${nm(nd.owner)}の${nd.name}を取り囲んだ`, 'info', [a.owner, nd.owner]);
+  }
+  function siegeDay(s, a) {
+    const nd = s.nodes[a.to];
+    if (!s.nations[a.owner].alive) return true;
+    if (nd.owner === a.owner) { nd.sp += a.sp; nd.ir += a.ir; return true; }
+    if (nd.owner < 0) { battle(s, a, nd); return true; }
+    if (!atWar(s, a.owner, nd.owner)) { sendHome(s, a); return true; }
+    a.sg--;
+    if (a.sg <= 0) { battle(s, a, nd); return true; }
+    return false;
   }
   function battle(s, a, nd) {
     const A = power(a.sp, a.ir, a.owner) * (0.85 + 0.3 * rnd(s));
@@ -416,7 +499,7 @@
       nd.owner = loser; nd.sp = 0; nd.ir = 0;
       if (sp + ir > 0) {
         if (from != null && s.nodes[from].owner === winner) {
-          s.armies.push({ owner: winner, from: nodeId, to: from, sp, ir, t: 0, days: travelDays(s, nodeId, from) });
+          newArmy(s, { owner: winner, from: nodeId, to: from, sp, ir });
         } else { const c = s.nodes[s.nations[winner].capital]; c.sp += sp; c.ir += ir; }
       }
       log(s, `${nm(loser)}の都が落ちた。`, 'big', [loser, winner]);
@@ -813,6 +896,14 @@
       }
     }
 
+    // 囲まれた拠点：勝てるなら打って出る
+    for (const x of own) {
+      const foes = besiegers(s, x.id).filter((a) => atWar(s, n, a.owner));
+      if (!foes.length) continue;
+      const fp = Math.max(...foes.map((a) => power(a.sp, a.ir, a.owner)));
+      if (power(x.sp, x.ir, n) > 1.6 * fp) sally(s, n, x.id);
+    }
+
     // 配置換え
     const have = {}, w = {};
     for (const x of own) have[x.id] = x.sp + x.ir;
@@ -832,6 +923,7 @@
         } else if (!friendly(s, n, u.owner)) ww += 0.8 + power(u.sp, u.ir, u.owner) * 0.04;
       }
       if (N.capital === x.id) ww = Math.max(ww, 1) + (atW ? 2 : 1);
+      for (const a of s.armies) if (a.to === x.id && a.owner !== n && atWar(s, n, a.owner)) ww += 2 + power(a.sp, a.ir, a.owner) * 0.25;
       w[x.id] = ww; sw += ww;
     }
     if (focus) { const add = Math.max(6, sw * C.FOCUS); w[focus.id] += add; sw += add; }
@@ -958,8 +1050,15 @@
   // 出陣の前に、何が起きるかを調べる
   function sendInfo(s, n, from, to) {
     const A = s.nodes[from], B = s.nodes[to];
-    const info = { kind: 'move', A: power(A.sp, A.ir, n), D: 0 };
+    const info = { kind: 'move', A: power(A.sp, A.ir, n), D: 0, days: 0 };
+    if (A.owner === n && B.owner === n) {
+      const r = route(s, n, from, to);
+      if (!r) { info.kind = 'blocked'; info.why = '自分の領地を通って行けません'; return info; }
+      info.path = r.path; info.days = r.days;
+      return info;
+    }
     if (A.owner !== n || s.adj[from].indexOf(to) < 0) { info.kind = 'blocked'; info.why = '隣り合った自分の拠点からしか出せません'; return info; }
+    info.days = travelDays(s, from, to);
     if (B.owner === n) return info;
     info.D = nodeDef(s, B);
     if (B.owner < 0) { info.kind = 'neutral'; return info; }
@@ -980,8 +1079,8 @@
     if (sp + ir <= 0) { if (A.ir > 0) ir = 1; else if (A.sp > 0) sp = 1; else return no('兵がいません'); }
     if (info.kind === 'rebel') rebel(s, n);
     else if (info.kind === 'war' || info.kind === 'betray') declareWar(s, n, B.owner);
-    dispatch(s, n, from, to, sp, ir);
-    return ok(info.kind === 'move' ? '兵を動かした' : '出陣した');
+    dispatch(s, n, from, to, sp, ir, info.path);
+    return ok(info.kind === 'move' ? `兵を動かした（${info.days}日で着く）` : '出陣した');
   }
   // プレイヤーの外交
   function dipAction(s, n, t, act) {
@@ -1080,10 +1179,14 @@
     if (s.era === 1 && s.day >= C.ERA2) { s.era = 2; log(s, '鉄の時代が来た。山を持つ国は、製鉄を学べば鉄の剣を打てる。', 'big'); }
     for (const N of s.nations) if (N.alive) economyDay(s, N.id);
     // 軍
-    const arrived = [];
-    for (const a of s.armies) { a.t++; if (a.t >= a.days) arrived.push(a); }
+    const arrived = [], sieges = [];
+    for (const a of s.armies) {
+      if (a.sg > 0) sieges.push(a);
+      else { a.t++; if (a.t >= a.days) arrived.push(a); }
+    }
+    for (const a of sieges) if (s.armies.indexOf(a) >= 0 && siegeDay(s, a)) s.armies = s.armies.filter((x) => x !== a);
     if (arrived.length) {
-      s.armies = s.armies.filter((a) => a.t < a.days);
+      s.armies = s.armies.filter((a) => arrived.indexOf(a) < 0);
       for (const a of arrived) arrive(s, a);
     }
     // 空白の地
@@ -1115,7 +1218,7 @@
     root, rel, friendly, atWar, bloc, vassalsOf, aliveRoots, warsOf, alliesOf, D, borders,
     power, nodeDef, capOf, isCapital, milOf, pwOf, pwBloc, milBloc, threatOf, travelDays,
     setJobs, recruit, disband, upgrade, buildWall, develop, learnIron, envoy, canEnvoy, envoyCost,
-    hasMet, wallCost, devCost, sendInfo, send, dipAction, hint, resolve, checkEnd, evalAlly, evalPeace, evalDemand,
+    hasMet, wallCost, devCost, sendInfo, route, siegeDays, besiegers, sally, threatsTo, pathDays, send, dipAction, hint, resolve, checkEnd, evalAlly, evalPeace, evalDemand,
     aiAct, aiDip,
   };
 });
