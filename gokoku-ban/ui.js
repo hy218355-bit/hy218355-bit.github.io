@@ -167,17 +167,17 @@
     drawTop();
     const P = s.posOf[ui.me];
     const desc = [
-      { h: '中央寄り', y: '攻めの拠点', tip: '中つ原と両隣の山に接する。中つ原は五国すべてとつながり、持てば毎手番 勝ち点+1。そのぶん四方から攻められる。都に兵+2・鉄の兵+1、鉄+2' },
-      { h: '中ほど', y: 'どちらにも', tip: '内と外の自国の土地に挟まれ、敵と直に接しない。都に兵+2、食料+2・木+1' },
-      { h: '辺縁', y: '守りと内政の拠点', tip: '島の外れ。隣国とは両脇の浜でだけ接する。中ほどの土地に砦と兵+1、食料+3・木+2' },
+      { h: '中央寄り', y: '攻めの拠点', tip: '中つ原の一つ手前。両隣の国との山に接し、中つ原へは一歩。そのぶん攻められやすい。都に兵+3・鉄の兵+1、鉄+2' },
+      { h: '中ほど', y: 'どちらにも', tip: '自国の土地に挟まれ、敵と直に接しない。都に兵+2、食料+2・木+1' },
+      { h: '辺縁', y: '守りと内政の拠点', tip: '島の外れ。隣国とは両脇の浜でだけ接する。一つ内側の土地に砦と兵+1、食料+3・木+2' },
     ];
     const LB = ['内', '中', '外'];
     const badges = P.map((id, i) => { const S = s.spaces[id]; return { x: S.x - 5.2, y: S.y, label: LB[i], i }; });
     const sv = spView(s.spaces);
-    drawBoard({ sp: sv, hiIds: P, badges, marks: [P[ui.pos]], names: P.concat(s.adj[P[ui.pos]]) });
-    $('note').innerHTML = `<span>${NAT[ui.me].name}の土地は中央から外へ一直線に三つ。都をどこに置く？</span>`;
+    drawBoard({ sp: sv, hiIds: s.landOf[ui.me], badges, marks: [P[ui.pos]], names: [] });
+    $('note').innerHTML = `<span>${NAT[ui.me].name}の土地は中央から外へ一直線に四つ。中つ原のすぐ隣には都を置けない</span>`;
     $('panel').innerHTML = `<div class="card"><h2>都の位置を選ぶ</h2>
-      <p class="hint">選んだ場所が都になり、兵を厚く置く。残りの二つはふつうの土地。ほかの国も同時に選び、すぐ公開される。</p>
+      <p class="hint">中つ原のすぐ隣を除く三か所から選ぶ。選んだ場所が都になり、兵を厚く置く。ほかの国も同時に選び、すぐ公開される。</p>
       <div class="lines3">${desc.map((d, i) => `<button class="line-opt${i === ui.pos ? ' on' : ''}" data-act="pos" data-v="${i}"><span class="lt">${LB[i]}</span><b>${d.h}<small>　${d.y}</small></b><small>${d.tip}</small></button>`).join('')}</div>
       <button class="go" data-act="start">ここに都を置いて始める</button></div>`;
   }
@@ -308,6 +308,11 @@
     let inc = 0; for (const x of w.spaces) if (x.owner === me && x.kind === 'cap') inc += B.C.CAP_FOOD;
     const after = N.f + inc - eat;
     let h = '';
+    if (!N.alive) {
+      $('panel').innerHTML = `<div class="card"><h2>${esc(NAT[me].name)}は滅んだ</h2><p class="hint">土地をすべて失った。残りの国の争いを最後まで見届けるか、もう一局はじめる。</p>
+        <div class="row"><button class="go" data-act="commit">次の手番を見る</button><button class="go sub" data-act="again">もう一局</button></div></div>` + lastLog();
+      return;
+    }
     // 申し出・王手
     for (const o of s.offers) if (o.to === me) {
       h += `<div class="card offer"><h2>${esc(NAT[o.from].name)}から同盟の申し出</h2><p class="hint">受ければ互いに攻め込まない（攻め込めば裏切り）。返事は手数を使わない。</p>
@@ -332,7 +337,7 @@
       }).join('')}</div>`;
     }
     if (ui.sel) h += selPanel(w, opts);
-    h += `<div class="row"><button class="go" data-act="commit" ${ui.plan.length ? '' : 'disabled'}>${ui.plan.length === 3 ? 'この三手で公開する' : '残りは休んで公開する'}</button>${ui.plan.length ? `<button class="go sub" data-act="view">${showNow ? '予定の盤' : 'いまの盤'}</button>` : ''}</div></div>`;
+    h += `<div class="row"><button class="go" data-act="commit">${ui.plan.length === 3 ? 'この三手で公開する' : ui.plan.length ? '残りは休んで公開する' : '三手とも休んで公開する'}</button>${ui.plan.length ? `<button class="go sub" data-act="view">${showNow ? '予定の盤' : 'いまの盤'}</button>` : ''}</div></div>`;
     h += lastLog();
     $('panel').innerHTML = h;
   }

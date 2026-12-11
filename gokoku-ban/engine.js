@@ -70,7 +70,7 @@
   function overlordOf(s, n) { if (s.capOf[n] == null) return -1; const c = s.spaces[s.capOf[n]]; return c.owner !== n && c.owner >= 0 ? c.owner : -1; }
 
   // ---- 盤（リアルタイム版と同じ島） ------------------------------------
-  // 席ごとに、中央から外へ一直線に「内・中・外」の三か所が並ぶ。開始時にこのどれかに都を置く。
+  // 席ごとに、中央から外へ一直線に四つの土地が並ぶ。中つ原のすぐ隣を除いた三か所のどれかに開始時に都を置く。
   // 隣の席とのあいだには山（内寄り）と浜（外寄り）があり、島の真ん中に中つ原がある。
   function buildBoard(s) {
     const used = {};
@@ -90,20 +90,24 @@
     const ids = [];
     for (let k = 0; k < 5; k++) {
       const n = perm[k], th = -90 + 72 * k;
-      const i = add({ terr: 'plain', home: n }, 18.5, th);
-      const c = add({ terr: 'field', home: n }, 33, th);
-      const h = add({ terr: homeT[k], home: n }, 47.5, th);
+      // 中つ原に接する一番内側（i）には都を置けない。都は a・b・h から選ぶ
+      const i = add({ terr: 'plain', home: n }, 16, th);
+      const a2 = add({ terr: 'plain', home: n }, 26, th);
+      const c = add({ terr: 'field', home: n }, 36.5, th);
+      const h = add({ terr: homeT[k], home: n }, 48, th);
       const o = add({ terr: 'coast', kind: 'border', mil: C.MIL_COAST }, 46, th + 36);
-      const m = add({ terr: 'mine', kind: 'border', mil: C.MIL_MOUNT }, 28, th + 36);
+      const m = add({ terr: 'mine', kind: 'border', mil: C.MIL_MOUNT }, 30, th + 36);
       ids[k] = { i, c, h, o, m };
-      s.posOf[n] = [i, c, h];
+      s.posOf[n] = [a2, c, h];
+      s.landOf[n] = [i, a2, c, h];
     }
     const E = (a, b) => s.edges.push([a, b]);
     for (let k = 0; k < 5; k++) {
       const a = ids[k], p = ids[(k + 4) % 5];
-      E(a.i, a.c); E(a.c, a.h);
+      E(a.i, s.posOf[perm[k]][0]); E(s.posOf[perm[k]][0], a.c); E(a.c, a.h);
       E(a.h, a.o); E(a.h, p.o);
-      E(a.i, a.m); E(a.i, p.m);
+      const a2 = s.posOf[perm[k]][0], p2 = s.posOf[perm[(k + 4) % 5]][0];
+      E(a2, a.m); E(a2, p.m);
       E(a.o, a.m);
       E(a.i, Z);
     }
@@ -118,14 +122,14 @@
       seed: (opts.seed != null ? opts.seed : Math.random() * 2147483647) | 0,
       turn: 0, era: 0, phase: 'place', // place → plan → (resolve) → plan … → over
       player: opts.player != null ? opts.player : -1,
-      spaces: [], edges: [], adj: [], capOf: [], posOf: [], seat: [],
+      spaces: [], edges: [], adj: [], capOf: [], posOf: [], landOf: [], seat: [],
       ally: [0, 1, 2, 3, 4].map(() => [false, false, false, false, false]),
       offers: [], // {from,to,turn}
       nations: NAT.map(() => ({ alive: true, f: C.START_FOOD, w: C.START_WOOD, i: 0, infamy: 0, hubVp: 0, pos: -1, trust: [0, 0, 0, 0, 0] })),
       log: [], history: [], winner: -1, winType: '', lastCapture: 0, claim: null,
     };
     buildBoard(s);
-    for (let n = 0; n < 5; n++) for (const id of s.posOf[n]) { const sp = s.spaces[id]; sp.owner = n; sp.u = 1; }
+    for (let n = 0; n < 5; n++) for (const id of s.landOf[n]) { const sp = s.spaces[id]; sp.owner = n; sp.u = 1; }
     s.phase = 'place';
     return s;
   }
