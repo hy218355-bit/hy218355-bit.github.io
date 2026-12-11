@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>五つの国・盤</title>
+<meta name="claude:search" content="五つの国が島を奪い合う、ボードゲーム風の国盗り。各国は一手番に三つの行動を伏せて選び、全国が同時に公開する。都から伸びる三本の道に兵を進め、中央の原を攻めるか、辺縁で守りと内政を固めるかを選ぶ。盤上の兵の数はすべて見えている。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <h1 class="title-s">五つの国<span>・盤</span></h1>
+    <div class="when" id="when"></div>
+    <button class="ghost" data-act="scores">勝ち点</button>
+    <button class="ghost" data-act="help">？</button>
+  </header>
+  <div class="realm" id="realm"></div>
+  <main class="main">
+    <div class="board-wrap">
+      <svg id="board" viewBox="-4 -4 108 106" role="img" aria-label="盤"></svg>
+      <div class="board-note" id="note"></div>
+    </div>
+    <section class="panel" id="panel"></section>
+  </main>
+</div>
+
+<div class="veil" id="veil" hidden>
+  <div class="sheet" id="sheet"></div>
+</div>
+
+<template id="help-t">
+  <h2>あそびかた</h2>
+  <ul class="how">
+    <li><b>一手番に三つ。</b>行動を三つ伏せて選ぶ。全部の国が同時に公開し、一手目→二手目→三手目の順に、全国の同じ番目をいっしょに処理する。</li>
+    <li><b>道はまっすぐ。</b>どの国にも都から三本の道がある。中の道は島の真ん中「中つ原」へ、左右の道は隣の国との境の港へ。進軍は自国の土地が続くかぎり道に沿って一度に進み、自国以外の土地に入ったところで止まって戦う。別の道へ移るには都を通る。</li>
+    <li><b>中は攻め、端は守り。</b>中つ原は五つの国すべてとつながる。持っているあいだ毎手番 勝ち点+1。端の道は隣の一国としか接しないが、田・浜・港で食料と木がよく採れる。</li>
+    <li><b>戦い。</b>力の大きい側が勝つ。兵1人=1、鉄の兵=2。都の守り+2、砦+2。勝った側は負けた側の力の半分（切り上げ）だけ兵を失う。同じ力なら相討ち。向かい合って進んだ軍は道の途中でぶつかる。</li>
+    <li><b>食い扶持。</b>手番の終わりに兵2人で食料1を食べる。足りないと兵が去る。都を持っていれば毎手番 食料2・木1が入る。</li>
+    <li><b>都が落ちると傘下。</b>都を取った国の傘下に入り、毎手番 食料1・木1を貢ぐ。自分の都を取り返せば独り立ち。土地をすべて失えば滅ぶ。</li>
+    <li><b>勝ち方。</b>三つの都を手番の終わりに押さえると「王手」。次の手番の終わりにもまだ押さえていれば天下。ほかに独り立ちした国がなくなっても天下。16手番を終えたら勝ち点で決める。</li>
+    <li><b>勝ち点。</b>都3、その他の土地1、中つ原を持った手番1ずつ、傘下の国2。裏切り（同盟国の土地に攻め込む）一度につき−2。</li>
+  </ul>
+  <h3>行動</h3>
+  <dl class="acts">
+    <dt>進軍</dt><dd>兵を道に沿って動かす。人数を選べる。</dd>
+    <dt>採集</dt><dd>道を一本選び、その道の自国の土地（都を除く）すべてから採る。</dd>
+    <dt>徴兵</dt><dd>都か砦で。食料2・木2で兵3人。</dd>
+    <dt>築城</dt><dd>木3で砦。守り+2、そこでも徴兵できる。</dd>
+    <dt>鍛冶</dt><dd>鉄の時代（6手番〜）から。鉄1で兵1人を鉄の兵に。一度に4人まで。</dd>
+    <dt>使者</dt><dd>食料2。隣の空き地の土地の者を2減らす。0になればなびいて自国に。中つ原には効かない。</dd>
+    <dt>同盟</dt><dd>食料1で申し出る。同盟国とは戦わない。攻め込めば裏切り。</dd>
+  </dl>
+</template>
+
+<script src="engine.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
