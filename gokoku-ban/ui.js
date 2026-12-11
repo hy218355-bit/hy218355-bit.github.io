@@ -7,7 +7,7 @@
   const LET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
   const ACTS = [
     { t: 'march', label: '進軍', sub: '兵を動かす' },
-    { t: 'gather', label: '採集', sub: '道一本' },
+    { t: 'gather', label: '採集', sub: '土地とその隣' },
     { t: 'recruit', label: '徴兵', sub: '食2木2→3人' },
     { t: 'fort', label: '築城', sub: '木3' },
     { t: 'forge', label: '鍛冶', sub: '鉄→鉄の兵' },
@@ -16,9 +16,9 @@
     { t: 'pass', label: '休む', sub: '何もしない' },
   ];
 
-  // ui.mode: pick（国選び）→ line（本道選び）→ plan → replay → plan … → over
+  // ui.mode: pick（国選び）→ place（都の位置選び）→ plan → replay → plan … → over
   let s = null;
-  const ui = { mode: 'pick', me: 0, line: 1, plan: [], sel: null, replay: null, view: 'plan', focus: -1 };
+  const ui = { mode: 'pick', me: 0, pos: 2, plan: [], sel: null, replay: null, view: 'plan', focus: -1 };
 
   // ---- 予定どおり動いたときの盤（自国だけ） ----------------------------
   function project(upto) {
@@ -37,18 +37,17 @@
   }
 
   // ---- 盤を描く ---------------------------------------------------------
-  // view: { sp: [...], arrows: [{path, n, step}], badges: [{x,y,label}], marks: [ids], booms: [ids], hiLines: [lid] }
+  // view: { sp: [...], arrows: [{path, n, step}], badges: [{x,y,label}], marks: [ids], booms: [ids], hiIds: [ids] }
   function drawBoard(view) {
     const sv = $('board');
     const sp = view.sp;
     let h = '';
     // 道
-    for (const L of s.lines) {
-      const hi = view.hiLines && view.hiLines.includes(L.id);
-      for (let i = 0; i < L.seq.length - 1; i++) {
-        const a = s.spaces[L.seq[i]], b = s.spaces[L.seq[i + 1]];
-        h += `<line class="road${hi ? ' hi' : ''}" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"/>`;
-      }
+    const hi = view.hiIds || [];
+    for (const [a0, b0] of s.edges) {
+      const a = s.spaces[a0], b = s.spaces[b0];
+      const on = hi.includes(a0) && hi.includes(b0);
+      h += `<line class="road${on ? ' hi' : ''}" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"/>`;
     }
     // 矢印（進軍）
     for (const ar of view.arrows || []) h += arrowSvg(ar);
@@ -123,13 +122,12 @@
   }
   const spView = (arr) => arr.map((x) => ({ owner: x.owner, u: x.u, iu: x.iu, fort: x.fort, mil: x.mil }));
   const snapView = (snap) => snap.map((x) => ({ owner: x[0], u: x[1], iu: x[2], fort: x[3], mil: x[4] }));
-  const lineMid = (lid) => { const L = s.lines[lid]; const a = s.spaces[L.seq[1]], b = s.spaces[L.seq[2]]; return [(a.x + b.x) / 2, (a.y + b.y) / 2]; };
 
   // ---- 上の帯 -----------------------------------------------------------
   function drawTop(sc) {
     if (!s) { $('when').innerHTML = ''; $('realm').innerHTML = ''; return; }
     const t = Math.min(s.turn, B.C.TURNS);
-    $('when').innerHTML = s.turn ? `<b>第${t}手番</b><span>/ ${B.C.TURNS}</span><span>${B.ERA[s.era]}</span>` : '<span>本道を選ぶ</span>';
+    $('when').innerHTML = s.turn ? `<b>第${t}手番</b><span>/ ${B.C.TURNS}</span><span>${B.ERA[s.era]}</span>` : '<span>都の位置を選ぶ</span>';
     sc = sc || B.scores(s);
     $('realm').innerHTML = NAT.map((P, n) => {
       const N = s.nations[n];
@@ -148,7 +146,7 @@
   // ---- 画面全体 ---------------------------------------------------------
   function render() {
     if (ui.mode === 'pick') return renderPick();
-    if (ui.mode === 'line') return renderLine();
+    if (ui.mode === 'place') return renderPlace();
     if (ui.mode === 'replay') return renderReplay();
     renderPlan();
   }
@@ -165,21 +163,23 @@
       <button class="go sub" data-act="help">あそびかたを読む</button></div>`;
   }
 
-  function renderLine() {
+  function renderPlace() {
     drawTop();
-    const L = s.lineOf[ui.me];
+    const P = s.posOf[ui.me];
     const desc = [
-      { h: '左の道', y: '田・浜・港', tip: '守りと内政。隣の一国とだけ接する。最初の土地に砦、兵+2、食料+3・木+2' },
-      { h: '中の道', y: '野・鉱・中つ原', tip: '攻め。中つ原は五国すべてとつながり、持てば毎手番 勝ち点+1。兵+2・鉄の兵+1、鉄+2' },
-      { h: '右の道', y: '森・浜・港', tip: '守りと内政。隣の一国とだけ接する。最初の土地に砦、兵+2、食料+3・木+2' },
+      { h: '中央寄り', y: '攻めの拠点', tip: '中つ原と両隣の山に接する。中つ原は五国すべてとつながり、持てば毎手番 勝ち点+1。そのぶん四方から攻められる。都に兵+2・鉄の兵+1、鉄+2' },
+      { h: '中ほど', y: 'どちらにも', tip: '内と外の自国の土地に挟まれ、敵と直に接しない。都に兵+2、食料+2・木+1' },
+      { h: '辺縁', y: '守りと内政の拠点', tip: '島の外れ。隣国とは両脇の浜でだけ接する。中ほどの土地に砦と兵+1、食料+3・木+2' },
     ];
-    const badges = L.map((lid, i) => { const m = lineMid(lid); return { x: m[0], y: m[1], label: ['左', '中', '右'][i], i }; });
-    drawBoard({ sp: spView(s.spaces), hiLines: [L[ui.line]], badges, marks: [s.capOf[ui.me]] });
-    $('note').innerHTML = `<span>${NAT[ui.me].name}の都から三本の道</span>`;
-    $('panel').innerHTML = `<div class="card"><h2>本道を選ぶ</h2>
-      <p class="hint">開始時に一本だけ選び、そこに兵を厚く置く。ほかの国も同時に選び、すぐ公開される。</p>
-      <div class="lines3">${desc.map((d, i) => `<button class="line-opt${i === ui.line ? ' on' : ''}" data-act="line" data-v="${i}"><span class="lt">${['左', '中', '右'][i]}</span><b>${d.h}<small>　${d.y}</small></b><small>${d.tip}</small></button>`).join('')}</div>
-      <button class="go" data-act="start">この道で始める</button></div>`;
+    const LB = ['内', '中', '外'];
+    const badges = P.map((id, i) => { const S = s.spaces[id]; return { x: S.x - 5.2, y: S.y, label: LB[i], i }; });
+    const sv = spView(s.spaces);
+    drawBoard({ sp: sv, hiIds: P, badges, marks: [P[ui.pos]], names: P.concat(s.adj[P[ui.pos]]) });
+    $('note').innerHTML = `<span>${NAT[ui.me].name}の土地は中央から外へ一直線に三つ。都をどこに置く？</span>`;
+    $('panel').innerHTML = `<div class="card"><h2>都の位置を選ぶ</h2>
+      <p class="hint">選んだ場所が都になり、兵を厚く置く。残りの二つはふつうの土地。ほかの国も同時に選び、すぐ公開される。</p>
+      <div class="lines3">${desc.map((d, i) => `<button class="line-opt${i === ui.pos ? ' on' : ''}" data-act="pos" data-v="${i}"><span class="lt">${LB[i]}</span><b>${d.h}<small>　${d.y}</small></b><small>${d.tip}</small></button>`).join('')}</div>
+      <button class="go" data-act="start">ここに都を置いて始める</button></div>`;
   }
 
   // ---- 計画 -------------------------------------------------------------
@@ -189,10 +189,9 @@
     const out = [];
     const ok = (a) => !B.check(w, me, a);
     if (t === 'gather') {
-      for (const lid of B.gatherLines(w, me)) {
-        const y = B.lineYield(w, me, lid), L = s.lines[lid];
-        const m = lineMid(lid);
-        out.push({ a: { t, line: lid }, x: m[0], y: m[1], line: lid, title: NAT[L.nat].short + 'の' + B.LINE[L.side], sub: yieldText(y) });
+      for (const id of B.gatherSpots(w, me)) {
+        const y = B.areaYield(w, me, id);
+        out.push({ a: { t, at: id }, at: id, area: y.ids, title: s.spaces[id].name + 'のあたり', sub: yieldText(y) + '（' + y.ids.map((k) => s.spaces[k].name).join('・') + '）' });
       }
     } else if (t === 'recruit' || t === 'fort' || t === 'forge') {
       for (const S of s.spaces) {
@@ -200,7 +199,7 @@
         if (!ok(a)) continue;
         const sp = w.spaces[S.id];
         let sub = '兵' + (sp.u + sp.iu);
-        if (t === 'recruit') sub += ' → ' + (sp.u + sp.iu + B.RECRUIT_N(me));
+        if (t === 'recruit') sub += ' → ' + (sp.u + sp.iu + B.RECRUIT_N(me, s.capOf[me] === S.id));
         if (t === 'forge') sub += '（うち鉄の兵' + sp.iu + '）→ 鉄の兵 +' + Math.min(B.C.FORGE_MAX, sp.u, w.nations[me].i);
         if (t === 'fort') sub += '　守り ' + (B.power(sp) + B.defendBonus(w, sp)) + ' → ' + (B.power(sp) + B.defendBonus(w, sp) + B.C.FORT_DEF);
         out.push({ a, at: S.id, title: S.name, sub });
@@ -278,12 +277,9 @@
       } else if (a.at != null) {
         const S = s.spaces[a.at];
         badges.push({ x: S.x + 3.8, y: S.y + 3.8, label: CIRC[i], c: NAT[me].color });
-      } else if (a.t === 'gather') {
-        const m = lineMid(a.line);
-        badges.push({ x: m[0], y: m[1], label: CIRC[i], c: NAT[me].color });
       }
     });
-    let hiLines = [], tap = [];
+    let hiIds = [], tap = [];
     let opts = [];
     if (ui.sel) {
       opts = selTargets(w, ui.sel.t);
@@ -296,13 +292,12 @@
       }
       if (!(ui.sel.t === 'march' && ui.sel.to != null)) {
         opts.forEach((o, i) => {
-          if (o.line != null) { hiLines.push(o.line); badges.push({ x: o.x, y: o.y, label: LET[i], i }); }
-          else if (o.at != null) { const S = s.spaces[o.at]; badges.push({ x: S.x, y: S.y - (S.kind === 'cap' ? 6.8 : S.kind === 'hub' ? 7.4 : 5.7), label: LET[i], i }); tap.push(o.at); }
+          if (o.at != null) { const S = s.spaces[o.at]; badges.push({ x: S.x, y: S.y - (S.kind === 'cap' ? 6.8 : S.kind === 'hub' ? 7.4 : 5.7), label: LET[i], i }); tap.push(o.at); }
         });
       }
     }
     const showNow = ui.view === 'now';
-    drawBoard({ sp: spView(showNow ? s.spaces : w.spaces), arrows: showNow ? [] : arrows, badges: showNow ? [] : badges, marks, hiLines, tap, names: opts.map((o) => o.at).filter((x) => x != null).concat(marks, ui.sel && ui.sel.to != null ? [ui.sel.to] : []) });
+    drawBoard({ sp: spView(showNow ? s.spaces : w.spaces), arrows: showNow ? [] : arrows, badges: showNow ? [] : badges, marks, hiIds, tap, names: opts.map((o) => o.at).filter((x) => x != null).concat(marks, ui.sel && ui.sel.to != null ? [ui.sel.to] : []) });
     const note = [];
     if (ui.plan.length) note.push(`<span>${showNow ? 'いまの盤' : '予定どおり動いた盤（ほかの国の動きは入っていない）'}</span>`);
     $('note').innerHTML = note.join('');
@@ -483,11 +478,11 @@
       const act = b.dataset.act, v = b.dataset.v;
       switch (act) {
         case 'nation': ui.me = +v; s = null; renderPick(); return;
-        case 'to-line': s = B.newGame({ player: ui.me }); turnBoard(); ui.mode = 'line'; ui.line = 1; render(); return;
-        case 'line': ui.line = +v; render(); return;
+        case 'to-line': s = B.newGame({ player: ui.me }); turnBoard(); ui.mode = 'place'; ui.pos = 1; render(); return;
+        case 'pos': ui.pos = +v; render(); return;
         case 'start': {
-          const picks = [0, 1, 2, 3, 4].map((n) => (n === ui.me ? ui.line : B.aiPickLine(s, n)));
-          B.chooseLines(s, picks);
+          const picks = [0, 1, 2, 3, 4].map((n) => (n === ui.me ? ui.pos : B.aiPickPos(s, n)));
+          B.placeCaps(s, picks);
           ui.mode = 'plan'; ui.plan = []; ui.sel = null; render(); save(); return;
         }
         case 'pick':
@@ -535,7 +530,7 @@
   });
   // 自国の都が盤の真下に来るよう回す（盤の見た目だけ。ルールは位置を使わない）
   function turnBoard() {
-    const c = s.spaces[s.capOf[ui.me]];
+    const c = s.spaces[s.posOf[ui.me][1]];
     const rot = Math.PI / 2 - Math.atan2(c.y - 50, c.x - 50);
     for (const S of s.spaces) {
       const dx = S.x - 50, dy = S.y - 50;
@@ -547,12 +542,12 @@
 
   // ---- 保存（途中の局を残す） ---------------------------------------------
   function save() {
-    try { localStorage.setItem('gokoku-ban', JSON.stringify({ s, me: ui.me, mode: ui.mode === 'replay' ? 'plan' : ui.mode, plan: ui.plan })); } catch (e) { /* 保存できなくても遊べる */ }
+    try { localStorage.setItem('gokoku-ban', JSON.stringify({ v: 2, s, me: ui.me, mode: ui.mode === 'replay' ? 'plan' : ui.mode, plan: ui.plan })); } catch (e) { /* 保存できなくても遊べる */ }
   }
   function load(d) {
-    if (!d || !d.s) return false;
+    if (!d || !d.s || d.v !== 2) return false;
     s = d.s; ui.me = d.me; ui.mode = d.mode || 'plan'; ui.plan = d.plan || [];
-    if (ui.mode === 'line' || ui.mode === 'pick') { s = null; ui.mode = 'pick'; }
+    if (ui.mode === 'place' || ui.mode === 'pick') { s = null; ui.mode = 'pick'; }
     return true;
   }
   function start(data) {
@@ -562,7 +557,7 @@
     if (!ok) { ui.mode = 'pick'; s = null; }
     render();
   }
-  if (window.claude && window.claude.hot && window.claude.hot.snapshot) window.claude.hot.snapshot(() => ({ s, me: ui.me, mode: ui.mode === 'replay' ? 'plan' : ui.mode, plan: ui.plan }));
+  if (window.claude && window.claude.hot && window.claude.hot.snapshot) window.claude.hot.snapshot(() => ({ v: 2, s, me: ui.me, mode: ui.mode === 'replay' ? 'plan' : ui.mode, plan: ui.plan }));
   if (window.claude && window.claude.hot && window.claude.hot.ready) window.claude.hot.ready(start);
   else start(window.claude && window.claude.hot ? window.claude.hot.data : null);
 }

@@ -7,8 +7,8 @@ const lens = [];
 for (let g = 0; g < N; g++) {
   const s = B.newGame({ seed: g * 7919 + 13 });
   s.auto = true;
-  const picks = [0, 1, 2, 3, 4].map((n) => B.aiPickLine(s, n));
-  B.chooseLines(s, picks);
+  const picks = [0, 1, 2, 3, 4].map((n) => B.aiPickPos(s, n));
+  B.placeCaps(s, picks);
   picks.forEach((p) => linePick[p]++);
   let maxGap = 0, last = 1;
   while (s.phase !== 'over') {
@@ -19,7 +19,7 @@ for (let g = 0; g < N; g++) {
   maxGap = Math.max(maxGap, s.turn - last);
   if (maxGap >= 5) stall++;
   win[s.winner]++; type[s.winType] = (type[s.winType] || 0) + 1;
-  lineWin[s.nations[s.winner].line]++;
+  lineWin[s.nations[s.winner].pos]++;
   seatWin[s.seat.indexOf(s.winner)]++;
   turns += s.turn; lens.push(s.turn);
   for (const l of s.log) { if (l.k === 'betray') betrayals++; if (/同盟を結んだ/.test(l.t)) allies++; if (l.k === 'fall' && /落ち/.test(l.t)) falls++; if (/食料が尽き/.test(l.t)) starve++; }
@@ -31,5 +31,5 @@ console.log('局数', N, '平均手番', (turns / N).toFixed(1), '最短', Math.
 console.log('国別勝率', B.NAT.map((p, i) => p.short + ' ' + pct(win[i])).join('  '));
 console.log('席別勝率', seatWin.map(pct).join(' '));
 console.log('勝ち方', type);
-console.log('本道 選ばれた', linePick, ' 勝者の本道', lineWin, ' 勝率(左/中/右)', lineWin.map((w, i) => (w / linePick[i] * 100).toFixed(1) + '%').join(' '));
+console.log('都の位置 選ばれた(内/中/外)', linePick, ' 勝者の位置', lineWin, ' 勝率(内/中/外)', lineWin.map((w, i) => (w / linePick[i] * 100).toFixed(1) + '%').join(' '));
 console.log('膠着(5手番以上奪取なし)の局', pct(stall), ' 1局あたり 裏切り', (betrayals / N).toFixed(2), '同盟', (allies / N).toFixed(2), '都落ち/滅亡', (falls / N).toFixed(2), '飢え', (starve / N).toFixed(2));

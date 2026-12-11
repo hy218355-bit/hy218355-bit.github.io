@@ -10,11 +10,11 @@
   'use strict';
 
   const NAT = [
-    { name: '茜の国', short: '茜', color: '#c8434f', trait: '武勇', desc: '攻め込むとき戦う力 +2', aggr: 0.8, loyal: 0.5 },
+    { name: '茜の国', short: '茜', color: '#c8434f', trait: '武勇', desc: '攻め込むとき戦う力 +1', aggr: 0.8, loyal: 0.5 },
     { name: '蒼の国', short: '蒼', color: '#2f78c4', trait: '漁労', desc: '採集のたび食料 +2', aggr: 0.45, loyal: 0.6 },
     { name: '翠の国', short: '翠', color: '#2c9462', trait: '森の民', desc: '採集のたび木 +1。自国の土地を守るとき戦う力 +1', aggr: 0.35, loyal: 0.8 },
     { name: '琥珀の国', short: '琥珀', color: '#c98a12', trait: '策謀', desc: '使者が食料1で出せる。裏切りの悪名が半分', aggr: 0.6, loyal: 0.2 },
-    { name: '菫の国', short: '菫', color: '#7d55c0', trait: '信義', desc: '徴兵で1人多く集まる', aggr: 0.5, loyal: 0.95 },
+    { name: '菫の国', short: '菫', color: '#7d55c0', trait: '信義', desc: '自国の都で徴兵すると1人多く集まる', aggr: 0.5, loyal: 0.95 },
   ];
 
   // 地形ごとの採集量（食・木・鉄）。鉄は鉄の時代から。
@@ -22,14 +22,14 @@
     cap: { label: '都', f: 0, w: 0, i: 0 },
     field: { label: '田', f: 3, w: 0, i: 0 },
     forest: { label: '森', f: 0, w: 3, i: 0 },
-    coast: { label: '浜', f: 2, w: 1, i: 0 },
-    plain: { label: '野', f: 1, w: 1, i: 0 },
-    mine: { label: '鉱', f: 0, w: 1, i: 2 },
+    coast: { label: '浜', f: 3, w: 0, i: 0 },
+    plain: { label: '野', f: 2, w: 1, i: 0 },
+    mine: { label: '山', f: 0, w: 1, i: 2 },
     hub: { label: '原', f: 2, w: 1, i: 2 },
-    port: { label: '港', f: 2, w: 2, i: 0 },
   };
 
-  const LINE = ['左の道', '中の道', '右の道'];
+  // 都を置く位置：中央から外へ一直線に並ぶ三か所
+  const POS = ['中央寄り', '中ほど', '辺縁'];
   const ERA = ['開拓の時代', '鉄の時代'];
 
   const C = {
@@ -37,21 +37,20 @@
     START_FOOD: 6, START_WOOD: 3,
     CAP_FOOD: 2, CAP_WOOD: 1,
     RECRUIT_FOOD: 2, RECRUIT_WOOD: 2, RECRUIT_N: 3,
-    FORT_WOOD: 3, FORT_DEF: 2, CAP_DEF: 2, FORGE_MAX: 4,
+    FORT_WOOD: 3, FORT_DEF: 2, CAP_DEF: 3, FORGE_MAX: 4,
     ENVOY_FOOD: 2, ENVOY_CUT: 2,
     ALLY_FOOD: 1,
-    MIL_INNER: 2, MIL_BORDER: 3, MIL_HUB: 5,
-    WIN_CAPS: 3,
+    MIL_COAST: 3, MIL_MOUNT: 3, MIL_HUB: 5,
+    WIN_CAPS: 3, CLAIM_FROM: 4,
     VP_CAP: 3, VP_SPACE: 1, VP_VASSAL: 2, VP_INFAMY: 2,
   };
 
   const NAMES = {
-    field: ['ムギホ', 'ヒバリ原', 'アゼミチ', 'ナノハナ', 'イナホ'],
-    forest: ['コダマ', 'クヌギ', 'ヒグラシ', 'ミズナラ', 'ツグミ'],
-    coast: ['シオサイ', 'カモメ浦', 'ナギサ', 'サザナミ', 'イサリ', 'シラホ', 'ハマユウ', 'ウシオ', 'アマモ', 'ミサゴ'],
-    plain: ['カゼクサ', 'ススキ野', 'ノバラ', 'ヨモギ', 'ツユクサ'],
-    mine: ['クロガネ', 'ハガネ岳', 'アカツチ', 'カナヤマ', 'イワツバメ'],
-    port: ['東の港', '南の港', '西の港', '北の港', '辰の港'],
+    forest: ['コダマ村', 'クヌギの里', 'ヒグラシ森', 'モミジ谷', 'ミズナラ村', 'ツグミの森'],
+    coast: ['シオサイ浜', 'カモメ浦', 'ナギサ村', 'ウシオ港', 'サザナミ浜', 'ハマユウ浦', 'イサリ浜', 'シラホ港'],
+    plain: ['ムギホ野', 'ヒバリ原', 'ナノハナ村', 'カゼクサ野', 'アゼミチ村'],
+    field: ['イナホ田', 'アキツ田', 'ミノリ田', 'サナエ田', 'ユウナギ田'],
+    mine: ['クロガネ山', 'イワツバメ峠', 'アカツチ山', 'ハガネ岳', 'カナヤマ'],
   };
 
   // ---- 小道具 ---------------------------------------------------------
@@ -68,53 +67,48 @@
   const units = (sp) => sp.u + sp.iu;
   function allied(s, a, b) { return a >= 0 && b >= 0 && a !== b && s.ally[Math.min(a, b)][Math.max(a, b)]; }
   function setAlly(s, a, b, v) { s.ally[Math.min(a, b)][Math.max(a, b)] = v; }
-  function overlordOf(s, n) { const c = s.spaces[s.capOf[n]]; return c.owner !== n && c.owner >= 0 ? c.owner : -1; }
+  function overlordOf(s, n) { if (s.capOf[n] == null) return -1; const c = s.spaces[s.capOf[n]]; return c.owner !== n && c.owner >= 0 ? c.owner : -1; }
 
-  // ---- 盤 -------------------------------------------------------------
+  // ---- 盤（リアルタイム版と同じ島） ------------------------------------
+  // 席ごとに、中央から外へ一直線に「内・中・外」の三か所が並ぶ。開始時にこのどれかに都を置く。
+  // 隣の席とのあいだには山（内寄り）と浜（外寄り）があり、島の真ん中に中つ原がある。
   function buildBoard(s) {
     const used = {};
-    const add = (o) => {
+    const add = (o, r, deg) => {
       const id = s.spaces.length;
-      if (!o.name) { used[o.terr] = (used[o.terr] || 0); o.name = NAMES[o.terr][used[o.terr]++ % NAMES[o.terr].length]; }
-      s.spaces.push(Object.assign({ id, owner: -1, u: 0, iu: 0, fort: 0, mil: 0, home: -1, lines: [] }, o));
+      const a = (deg * Math.PI) / 180;
+      const jx = r ? (rnd(s) - 0.5) * 2 : 0, jy = r ? (rnd(s) - 0.5) * 2 : 0;
+      if (!o.name) { used[o.terr] = used[o.terr] || 0; o.name = NAMES[o.terr][used[o.terr]++ % NAMES[o.terr].length]; }
+      s.spaces.push(Object.assign({ id, owner: -1, u: 0, iu: 0, fort: 0, mil: 0, home: -1, kind: 'land', x: 50 + r * Math.cos(a) + jx, y: 50 + r * Math.sin(a) + jy }, o));
       return id;
     };
-    const P = (r, deg) => { const a = (deg * Math.PI) / 180; return [50 + r * Math.cos(a), 50 + r * Math.sin(a)]; };
-    const lerp = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
-    const hub = add({ name: '中つ原', terr: 'hub', x: 50, y: 50, mil: C.MIL_HUB, kind: 'hub' });
-    // どの国がどの席に座るかは毎回変わる
+    const Z = add({ name: '中つ原', terr: 'hub', kind: 'hub', mil: C.MIL_HUB }, 0, 0);
+    const homeT = ['forest', 'coast', 'forest', 'coast', 'forest'];
     const perm = [0, 1, 2, 3, 4];
     for (let i = 4; i > 0; i--) { const j = Math.floor(rnd(s) * (i + 1)); const t = perm[i]; perm[i] = perm[j]; perm[j] = t; }
     s.seat = perm.slice();
-    const capP = [], borderId = [];
-    for (let k = 0; k < 5; k++) capP[k] = P(36, -90 + 72 * k);
+    const ids = [];
     for (let k = 0; k < 5; k++) {
-      const bp = P(47, -90 + 72 * k + 36);
-      borderId[k] = add({ terr: 'port', x: bp[0], y: bp[1], mil: C.MIL_BORDER, kind: 'border' });
+      const n = perm[k], th = -90 + 72 * k;
+      const i = add({ terr: 'plain', home: n }, 18.5, th);
+      const c = add({ terr: 'field', home: n }, 33, th);
+      const h = add({ terr: homeT[k], home: n }, 47.5, th);
+      const o = add({ terr: 'coast', kind: 'border', mil: C.MIL_COAST }, 46, th + 36);
+      const m = add({ terr: 'mine', kind: 'border', mil: C.MIL_MOUNT }, 28, th + 36);
+      ids[k] = { i, c, h, o, m };
+      s.posOf[n] = [i, c, h];
     }
-    // 席 k の右の境 = borderId[k]、左の境 = borderId[k-1]
+    const E = (a, b) => s.edges.push([a, b]);
     for (let k = 0; k < 5; k++) {
-      const n = perm[k];
-      const cp = capP[k];
-      const cap = add({ name: NAT[n].short + 'の都', terr: 'cap', x: cp[0], y: cp[1], home: n, kind: 'cap' });
-      s.capOf[n] = cap;
-      const mk = (end, terrs) => {
-        const e = [s.spaces[end].x, s.spaces[end].y];
-        const a = lerp(cp, e, 1 / 3), b = lerp(cp, e, 2 / 3);
-        const i1 = add({ terr: terrs[0], x: a[0], y: a[1], home: n, kind: 'inner' });
-        const i2 = add({ terr: terrs[1], x: b[0], y: b[1], home: n, kind: 'outer', mil: C.MIL_INNER });
-        return [cap, i1, i2, end];
-      };
-      const left = mk(borderId[(k + 4) % 5], ['field', 'coast']);
-      const mid = mk(hub, ['plain', 'mine']);
-      const right = mk(borderId[k], ['forest', 'coast']);
-      [left, mid, right].forEach((seq, side) => {
-        const lid = s.lines.length;
-        s.lines.push({ id: lid, nat: n, side, seq });
-        seq.forEach((sp) => s.spaces[sp].lines.push(lid));
-        s.lineOf[n][side] = lid;
-      });
+      const a = ids[k], p = ids[(k + 4) % 5];
+      E(a.i, a.c); E(a.c, a.h);
+      E(a.h, a.o); E(a.h, p.o);
+      E(a.i, a.m); E(a.i, p.m);
+      E(a.o, a.m);
+      E(a.i, Z);
     }
+    s.adj = s.spaces.map(() => []);
+    for (const e of s.edges) { s.adj[e[0]].push(e[1]); s.adj[e[1]].push(e[0]); }
   }
 
   function newGame(opts) {
@@ -122,60 +116,61 @@
     const s = {
       v: 1,
       seed: (opts.seed != null ? opts.seed : Math.random() * 2147483647) | 0,
-      turn: 0, era: 0, phase: 'line', // line → plan → (resolve) → plan … → over
+      turn: 0, era: 0, phase: 'place', // place → plan → (resolve) → plan … → over
       player: opts.player != null ? opts.player : -1,
-      spaces: [], lines: [], capOf: [], lineOf: [[], [], [], [], []], seat: [],
+      spaces: [], edges: [], adj: [], capOf: [], posOf: [], seat: [],
       ally: [0, 1, 2, 3, 4].map(() => [false, false, false, false, false]),
       offers: [], // {from,to,turn}
-      nations: NAT.map(() => ({ alive: true, f: C.START_FOOD, w: C.START_WOOD, i: 0, infamy: 0, hubVp: 0, line: -1, trust: [0, 0, 0, 0, 0] })),
+      nations: NAT.map(() => ({ alive: true, f: C.START_FOOD, w: C.START_WOOD, i: 0, infamy: 0, hubVp: 0, pos: -1, trust: [0, 0, 0, 0, 0] })),
       log: [], history: [], winner: -1, winType: '', lastCapture: 0, claim: null,
     };
     buildBoard(s);
-    for (let n = 0; n < 5; n++) {
-      const cap = s.spaces[s.capOf[n]];
-      cap.owner = n; cap.u = 4;
-      for (const lid of s.lineOf[n]) { const sp = s.spaces[s.lines[lid].seq[1]]; sp.owner = n; sp.u = 1; }
-    }
+    for (let n = 0; n < 5; n++) for (const id of s.posOf[n]) { const sp = s.spaces[id]; sp.owner = n; sp.u = 1; }
+    s.phase = 'place';
     return s;
   }
 
-  // ---- 開始時の道選び -------------------------------------------------
-  function chooseLines(s, picks) {
+  // ---- 開始時の都の位置選び -------------------------------------------
+  // picks[n] = 0 中央寄り（攻め）/ 1 中ほど / 2 辺縁（守り・内政）
+  function placeCaps(s, picks) {
     for (let n = 0; n < 5; n++) {
-      const side = picks[n];
-      const N = s.nations[n];
-      N.line = side;
-      const sp = s.spaces[s.lines[s.lineOf[n][side]].seq[1]];
-      if (side === 1) { sp.u += 2; sp.iu += 1; N.i += 2; }
-      else { sp.fort = 1; sp.u += 2; N.f += 3; N.w += 2; }
+      const p = picks[n], N = s.nations[n];
+      N.pos = p;
+      const id = s.posOf[n][p], cap = s.spaces[id];
+      cap.kind = 'cap'; cap.terr = 'cap'; cap.name = NAT[n].short + 'の都'; cap.u = 5;
+      s.capOf[n] = id;
+      if (p === 0) { cap.u += 3; cap.iu += 1; N.i += 2; }
+      else if (p === 1) { cap.u += 2; N.f += 2; N.w += 1; }
+      else { const mid = s.spaces[s.posOf[n][1]]; mid.fort = 1; mid.u += 1; N.f += 3; N.w += 2; }
     }
-    const t = [0, 1, 2, 3, 4].map((n) => NAT[n].short + '：' + LINE[picks[n]]).join('　');
-    log(s, '本道を決めた。' + t, 'turn');
+    const t = [0, 1, 2, 3, 4].map((n) => NAT[n].short + '：' + POS[picks[n]]).join('　');
+    log(s, '都の位置が決まった。' + t, 'turn');
     s.turn = 1; s.phase = 'plan';
   }
-  function aiPickLine(s, n) {
+  function aiPickPos(s, n) {
     const P = NAT[n];
     const r = rnd(s);
-    if (r < 0.25 + P.aggr * 0.35) return 1;
-    return rnd(s) < 0.5 ? 0 : 2;
+    if (r < 0.15 + P.aggr * 0.35) return 0;
+    if (r < 0.55 + P.aggr * 0.1) return 1;
+    return 2;
   }
 
   // ---- 移動できる先 ---------------------------------------------------
-  // 自国の土地が続くかぎり道に沿ってまっすぐ進める。最初の自国以外の土地で止まる。
+  // 自国の土地が続くかぎり一度に進める。自国以外の土地に入ったところで止まって戦う。
   function reach(s, n, from) {
     const out = [];
-    const sp0 = s.spaces[from];
-    for (const lid of sp0.lines) {
-      const seq = s.lines[lid].seq, i0 = seq.indexOf(from);
-      for (const dir of [-1, 1]) {
+    const prev = { [from]: -1 };
+    const q = [from];
+    while (q.length) {
+      const x = q.shift();
+      for (const y of s.adj[x]) {
+        if (y in prev) continue;
+        if (!marchAllowed(s, n, y)) continue;
+        prev[y] = x;
         const path = [];
-        for (let i = i0 + dir; i >= 0 && i < seq.length; i += dir) {
-          const id = seq[i], sp = s.spaces[id];
-          path.push(id);
-          if (!marchAllowed(s, n, id)) break;
-          if (!out.some((o) => o.to === id)) out.push({ to: id, path: path.slice(), line: lid });
-          if (sp.owner !== n) break;
-        }
+        for (let z = y; z !== from; z = prev[z]) path.unshift(z);
+        out.push({ to: y, path });
+        if (s.spaces[y].owner === n) q.push(y);
       }
     }
     return out;
@@ -189,20 +184,22 @@
     return true;
   }
 
-  function lineYield(s, n, lid) {
-    const y = { f: 0, w: 0, i: 0, cnt: 0 };
-    for (const id of s.lines[lid].seq) {
+  // 採集：自国の土地を一つ選び、そこと隣り合う自国の土地（都を除く）から採る
+  function areaYield(s, n, at) {
+    const y = { f: 0, w: 0, i: 0, cnt: 0, ids: [] };
+    if (s.spaces[at].owner !== n) return y;
+    for (const id of [at].concat(s.adj[at])) {
       const sp = s.spaces[id];
       if (sp.owner !== n || sp.kind === 'cap') continue;
       const T = TERR[sp.terr];
       y.f += T.f; y.w += T.w; if (s.era >= 1) y.i += T.i;
-      y.cnt++;
+      y.cnt++; y.ids.push(id);
     }
     if (y.cnt) { if (n === 1) y.f += 2; if (n === 2) y.w += 1; }
     return y;
   }
-  function gatherLines(s, n) {
-    return s.lines.filter((L) => lineYield(s, n, L.id).cnt > 0).map((L) => L.id);
+  function gatherSpots(s, n) {
+    return s.spaces.filter((sp) => sp.owner === n && areaYield(s, n, sp.id).cnt > 0).map((sp) => sp.id);
   }
   function canRecruitAt(s, n, id) { const sp = s.spaces[id]; return sp.owner === n && (sp.kind === 'cap' || sp.fort); }
   function envoyTargets(s, n) {
@@ -213,17 +210,9 @@
     }
     return out;
   }
-  function neighbors(s, id) {
-    const out = [];
-    for (const lid of s.spaces[id].lines) {
-      const seq = s.lines[lid].seq, i = seq.indexOf(id);
-      if (i > 0) out.push(seq[i - 1]);
-      if (i < seq.length - 1) out.push(seq[i + 1]);
-    }
-    return out;
-  }
+  function neighbors(s, id) { return s.adj[id]; }
   const ENVOY_COST = (n) => (n === 3 ? 1 : C.ENVOY_FOOD);
-  const RECRUIT_N = (n) => C.RECRUIT_N + (n === 4 ? 1 : 0);
+  const RECRUIT_N = (n, home) => C.RECRUIT_N + (n === 4 && home ? 1 : 0);
 
   // 行動の妥当性（いまの盤で）。理由の文字列か null
   function check(s, n, a) {
@@ -231,7 +220,7 @@
     if (!N.alive) return '滅んでいる';
     switch (a.t) {
       case 'pass': return null;
-      case 'gather': return lineYield(s, n, a.line).cnt > 0 ? null : 'この道に土地がない';
+      case 'gather': return areaYield(s, n, a.at).cnt > 0 ? null : '採れる土地がない';
       case 'recruit':
         if (!canRecruitAt(s, n, a.at)) return '都か砦でしか集められない';
         if (N.f < C.RECRUIT_FOOD) return '食料が足りない';
@@ -275,13 +264,13 @@
     switch (a.t) {
       case 'pass': break;
       case 'gather': {
-        const y = lineYield(s, n, a.line);
+        const y = areaYield(s, n, a.at);
         N.f += y.f; N.w += y.w; N.i += y.i;
         res.push({ n, a, ok: true, y });
         break;
       }
       case 'recruit': {
-        N.f -= C.RECRUIT_FOOD; N.w -= C.RECRUIT_WOOD; s.spaces[a.at].u += RECRUIT_N(n);
+        N.f -= C.RECRUIT_FOOD; N.w -= C.RECRUIT_WOOD; s.spaces[a.at].u += RECRUIT_N(n, s.capOf[n] === a.at);
         res.push({ n, a, ok: true });
         break;
       }
@@ -343,7 +332,7 @@
     while (loss > 0 && top.iu > 0) { top.iu--; loss -= 2; }
     return { winner: top, sides };
   }
-  function attackBonus(n) { return n === 0 ? 2 : 0; }
+  function attackBonus(n) { return n === 0 ? 1 : 0; }
   function defendBonus(s, sp) {
     let b = 0;
     if (sp.kind === 'cap' && sp.owner === sp.home) b += C.CAP_DEF;
@@ -551,7 +540,7 @@
       return true;
     }
     s.claim = null;
-    for (let n = 0; n < 5; n++) if (s.nations[n].alive && capsHeld(s, n) >= C.WIN_CAPS) {
+    if (s.turn >= C.CLAIM_FROM) for (let n = 0; n < 5; n++) if (s.nations[n].alive && capsHeld(s, n) >= C.WIN_CAPS) {
       s.claim = { n, turn: s.turn };
       log(s, nm(n) + 'が三つの都を押さえた。次の手番の終わりまで守れば天下', 'end');
       break;
@@ -563,9 +552,10 @@
   function checkEnd(s) {
     if (s.phase === 'over') return true;
     const free = [0, 1, 2, 3, 4].filter((n) => s.nations[n].alive && overlordOf(s, n) < 0);
-    if (free.length === 1) {
+    // 天下統一：ほかの国がすべて滅ぶか、この国の直接の傘下にある
+    if (free.length === 1 && [0, 1, 2, 3, 4].every((n) => n === free[0] || !s.nations[n].alive || overlordOf(s, n) === free[0])) {
       s.winner = free[0]; s.winType = 'unify'; s.phase = 'over';
-      log(s, nm(free[0]) + 'のほかに独り立ちした国はない。天下統一', 'end');
+      log(s, nm(free[0]) + 'のほかの国はすべて滅ぶか傘下に入った。天下統一', 'end');
       return true;
     }
     return false;
@@ -645,99 +635,6 @@
     const res = []; doEcon(s, n, a, 0, res); return res;
   }
 
-  function candidates(s, n) {
-    const out = [{ t: 'pass' }];
-    for (const lid of gatherLines(s, n)) out.push({ t: 'gather', line: lid });
-    for (const sp of s.spaces) {
-      if (sp.owner !== n) continue;
-      if (canRecruitAt(s, n, sp.id)) out.push({ t: 'recruit', at: sp.id });
-      if (sp.kind !== 'cap' && !sp.fort) out.push({ t: 'fort', at: sp.id });
-      if (s.era >= 1 && sp.u > 0) out.push({ t: 'forge', at: sp.id });
-      if (units(sp) > 0) for (const r of reach(s, n, sp.id)) {
-        const tot = units(sp);
-        out.push({ t: 'march', from: sp.id, to: r.to, n: tot });
-        if (tot >= 3) out.push({ t: 'march', from: sp.id, to: r.to, n: Math.ceil(tot / 2) });
-        if (tot >= 2) out.push({ t: 'march', from: sp.id, to: r.to, n: tot - 1 });
-      }
-    }
-    for (const id of envoyTargets(s, n)) out.push({ t: 'envoy', at: id });
-    for (let k = 0; k < 5; k++) if (k !== n && s.nations[k].alive && !allied(s, n, k)) out.push({ t: 'ally', to: k });
-    return out.filter((a) => !check(s, n, a));
-  }
-
-  function scoreAction(s, n, a, T, ctx) {
-    const P = NAT[n], N = s.nations[n];
-    const need = upkeep(s, n) - income(s, n);
-    switch (a.t) {
-      case 'pass': return 0;
-      case 'gather': {
-        const y = lineYield(s, n, a.line);
-        let v = y.f * (N.f < need * 2 + 3 ? 1.3 : 0.5) + y.w * (N.w < 4 ? 0.8 : 0.35) + y.i * (s.era ? 0.8 : 0);
-        if (ctx.gathered.includes(a.line)) v *= 0.5;
-        return v;
-      }
-      case 'recruit': {
-        const sp = s.spaces[a.at];
-        const spare = Math.min(N.f - C.RECRUIT_FOOD - need, N.w - C.RECRUIT_WOOD);
-        let v = 2.6 + P.aggr * 1.5 + Math.max(0, T[a.at] - power(sp)) * 0.6;
-        if (spare < 0) v -= 3;
-        if (upkeep(s, n) > 14) v -= 2;
-        return v;
-      }
-      case 'fort': {
-        const sp = s.spaces[a.at];
-        const front = T[a.at] > 0 ? 1 : 0;
-        return (front ? 1.5 + value(s, sp, n) * 0.3 : -1) + (sp.kind === 'border' || sp.kind === 'hub' ? 1 : 0) - (N.w < C.FORT_WOOD + 1 ? 0.5 : 0);
-      }
-      case 'forge': {
-        const sp = s.spaces[a.at];
-        const k = Math.min(C.FORGE_MAX, sp.u, N.i);
-        return k * 1.1 + (T[a.at] > 0 ? 0.6 : 0);
-      }
-      case 'envoy': {
-        const sp = s.spaces[a.at];
-        const left = Math.max(0, sp.mil - C.ENVOY_CUT);
-        return (left === 0 ? value(s, sp, n) * 0.8 : 1.2) + (1 - P.aggr) * 1.2 - (N.f < need + 3 ? 2 : 0);
-      }
-      case 'ally': {
-        if (ctx.allied) return -5;
-        const threat = T.reduce((m, v, i) => (s.spaces[i].owner === n ? Math.max(m, v) : m), 0);
-        const adj = adjacentNations(s, n).includes(a.to);
-        return (adj ? 1.5 : 0.4) + (threat > 3 ? 1 : 0) + P.loyal * 0.8 - P.aggr * 1.2 + N.trust[a.to] * 0.3 + (rnd(s) - 0.7) * 2;
-      }
-      case 'march': {
-        const from = s.spaces[a.from], to = s.spaces[a.to];
-        const movP = Math.min(a.n, units(from)) + Math.min(from.iu, a.n) + attackBonus(n);
-        const leftU = units(from) - a.n;
-        const leftP = Math.max(0, power(from) - (movP - attackBonus(n))) + (from.kind === 'cap' && from.home === n ? C.CAP_DEF : 0) + (from.fort ? C.FORT_DEF : 0);
-        let risk = T[a.from] > leftP ? value(s, from, n) * (leftU === 0 ? 0.9 : 0.6) : 0;
-        if (to.owner === n) {
-          // 守りの寄せ・前線への移動
-          const gap = T[a.to] - (power(to) + defendBonus(s, to));
-          let v = gap > 0 ? Math.min(gap, movP) * 0.9 + value(s, to, n) * 0.3 : 0;
-          // 前線（敵や空き地に隣る土地）へ兵を寄せる
-          const front = neighbors(s, a.to).some((j) => s.spaces[j].owner !== n);
-          if (front && from.kind === 'cap' && T[a.from] === 0) v += 1 + P.aggr;
-          if (!front) v -= 1;
-          return v - risk;
-        }
-        let defP = to.owner < 0 ? to.mil : power(to) + defendBonus(s, to);
-        if (to.owner >= 0) defP += Math.max(0, ctx.reinf[a.to] || 0);
-        const margin = movP - defP;
-        if (margin <= 0) return -3 - risk;
-        let v = value(s, to, n) * (to.owner < 0 ? 0.85 : 1) * (0.55 + P.aggr * 0.6) + Math.min(margin, 3) * 0.3;
-        if (to.owner >= 0 && allied(s, n, to.owner)) v -= 6 * P.loyal + 3 + (n === 3 ? -1.5 : 0);
-        if (to.owner >= 0 && to.home === n && to.kind === 'cap') v += 8;
-        // 攻め取ったあと、そこが持ちこたえられるか
-        const keep = movP - Math.ceil(defP / 2);
-        if (to.owner >= 0 && T[a.to] > keep + 1) v -= 2;
-        if (s.turn <= 2 && to.owner >= 0) v -= 2;
-        return v - risk;
-      }
-    }
-    return 0;
-  }
-
   // 敵が守りに寄せられる力（ある敵の土地に対して）
   function reinfMap(s, n) {
     const r = s.spaces.map(() => 0);
@@ -793,7 +690,7 @@
   function aiCands(w, n) {
     const T = threatMap(w, n);
     const out = [{ t: 'pass' }];
-    for (const lid of gatherLines(w, n)) out.push({ t: 'gather', line: lid });
+    for (const id of gatherSpots(w, n)) out.push({ t: 'gather', at: id });
     let forgeAt = -1;
     for (const sp of w.spaces) {
       if (sp.owner !== n) continue;
@@ -842,7 +739,7 @@
           let bonus = 0;
           if (a.t === 'ally') { w2.nations[n].f -= C.ALLY_FOOD; bonus = wish.v * 1.2; }
           else applySolo(w2, n, a);
-          if (a.t === 'gather' && b.plan.some((x) => x.t === 'gather' && x.line === a.line)) bonus -= 0.5;
+          if (a.t === 'gather' && b.plan.some((x) => x.t === 'gather' && x.at === a.at)) bonus -= 0.5;
           const v = evalState(w2, n) + (b.bonus || 0) + bonus + rnd(s) * 0.6;
           next.push({ w: w2, plan: b.plan.concat([a]), v, bonus: (b.bonus || 0) + bonus });
         }
@@ -865,7 +762,7 @@
     const sp = (id) => s.spaces[id].name;
     switch (a.t) {
       case 'pass': return '休む';
-      case 'gather': { const L = s.lines[a.line]; return '採集：' + NAT[L.nat].short + 'の' + LINE[L.side]; }
+      case 'gather': return '採集：' + sp(a.at) + 'のあたり';
       case 'recruit': return '徴兵：' + sp(a.at);
       case 'fort': return '築城：' + sp(a.at);
       case 'forge': return '鍛冶：' + sp(a.at);
@@ -877,8 +774,8 @@
   }
 
   return {
-    NAT, TERR, LINE, ERA, C,
-    newGame, chooseLines, aiPickLine, resolveTurn, planAI, check, reach, lineYield, gatherLines,
+    NAT, TERR, POS, ERA, C,
+    newGame, placeCaps, aiPickPos, resolveTurn, planAI, check, reach, areaYield, gatherSpots,
     envoyTargets, neighbors, canRecruitAt, scores, overlordOf, allied, answerOffer, applySolo, clone,
     lite, snapshot, describe, units, power, capsHeld, ENVOY_COST, RECRUIT_N, attackBonus, defendBonus, threatMap, rnd,
   };
