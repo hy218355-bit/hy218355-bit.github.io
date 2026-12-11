@@ -108,6 +108,16 @@ h1, h2, h3, p { margin: 0; }
 .danger-box p { font-size: 13px; }
 .danger-box .verdict { font-weight: 700; }
 .toggle { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.advice { position: absolute; left: 6px; right: 6px; bottom: 6px; display: flex; justify-content: flex-start; pointer-events: none; }
+.advice button {
+  pointer-events: auto; display: flex; align-items: center; gap: 8px; max-width: 100%; text-align: left;
+  border: 1px solid var(--ink); background: var(--panel); border-radius: 3px; padding: 5px 10px 5px 6px; font-size: 12.5px; line-height: 1.35;
+  box-shadow: 0 1px 6px var(--shade);
+}
+.advice button .k { flex: none; font-family: var(--f-display); font-weight: 800; font-size: 11px; background: var(--me); color: var(--on-me); border-radius: 2px; padding: 1px 5px; }
+.advice button.hot { border-color: var(--danger); }
+.advice button.hot .k { background: var(--danger); color: #fff; }
+.stage.has-advice .toasts { bottom: 44px; }
 .toasts { position: absolute; left: 8px; right: 8px; bottom: 8px; display: flex; flex-direction: column; gap: 4px; align-items: center; pointer-events: none; }
 .toast {
   background: var(--ink); color: var(--bg); padding: 5px 12px; border-radius: 2px; font-size: 12.5px; max-width: 100%;

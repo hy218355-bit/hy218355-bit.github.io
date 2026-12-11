@@ -17,7 +17,7 @@
   let S = null;      // ゲームの状態
   let P = -1;        // プレイヤーの国（観戦なら -1）
   const ui = {
-    sel: -1, tab: 'base', frac: 1, speed: 0.5, lastSpeed: 0.5, seen: {}, autoPause: true, marks: [], hover: -1, lastLog: 0, toasts: [], down: false, dirty: false,
+    sel: -1, tab: 'base', frac: 1, speed: 0.5, lastSpeed: 0.5, seen: {}, autoPause: true, advise: true, fx: [], marks: [], hover: -1, lastLog: 0, toasts: [], down: false, dirty: false,
     acc: 0, last: 0, pick: 0, paneHtml: '', veilKey: '', confirm: null, notice: [], help: false,
     colors: null, frame: 0, started: false,
   };
@@ -202,6 +202,30 @@
       cx.fillStyle = '#fff'; cx.font = `700 9px ${BODY}`; cx.fillText(String(a.sp + a.ir), x, y + 0.5);
       if (a.sg > 0) pill(x, y + R + 8, `囲${a.sg}日`, c.danger, c);
     }
+    drawFx(now, c);
+  }
+  // 戦の決着などを、拠点の上に輪と文字で一瞬見せる
+  const FX = { fall: '陥落', hold: '撃退', siege: '包囲', join: '加入' };
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function drawFx(now, c) {
+    ui.fx = ui.fx.filter((f) => now - f.t < 1900);
+    for (const f of ui.fx) {
+      const nd = S.nodes[f.node], x = px(nd.x), y = py(nd.y), r = nodeR(nd);
+      const k = (now - f.t) / 1900, a = 1 - k;
+      const mineHit = P >= 0 && ((f.type === 'fall' && f.prev === P) || (f.type === 'siege' && nd.owner === P));
+      const colr = f.type === 'hold' ? c.ink : mineHit ? c.danger : f.owner >= 0 ? nat(f.owner).color : c.ink;
+      cx.globalAlpha = Math.max(0, a);
+      if (!reduce) {
+        cx.lineWidth = 3; cx.strokeStyle = colr;
+        cx.beginPath(); cx.arc(x, y, r + 4 + k * 26, 0, Math.PI * 2); cx.stroke();
+      }
+      const label = FX[f.type];
+      cx.font = `800 12px ${DISPLAY}`;
+      const w = cx.measureText(label).width + 12, ly = y - r - 16 - (reduce ? 0 : k * 8);
+      cx.fillStyle = colr; cx.fillRect(x - w / 2, ly - 9, w, 18);
+      cx.fillStyle = '#fff'; cx.fillText(label, x, ly + 0.5);
+      cx.globalAlpha = 1;
+    }
   }
   cv.addEventListener('click', (ev) => {
     if (!S) return;
@@ -222,6 +246,7 @@
     $('#era').textContent = G.ERA[S.era];
     for (const b of document.querySelectorAll('.speed button')) b.setAttribute('aria-pressed', String(+b.dataset.v === ui.speed));
     renderAlerts();
+    renderAdvice();
     const st = $('#stock');
     if (P < 0) { st.innerHTML = '<span class="sub">観戦中。五つの国はすべて自分で動く。</span>'; return; }
     const N = S.nations[P], e = G.econ(S, P), cap = G.storeCap(e.bases);
@@ -246,6 +271,7 @@
       else if (P >= 0 && k !== P) {
         const r = G.rel(S, P, k);
         if (r === 'war') { st = '戦'; cls = 'war'; }
+        else if (N.plan && N.plan.t === G.root(S, P)) { st = '構'; cls = 'war'; }
         else if (r === 'ally') { st = '盟'; cls = 'ally'; }
         else if (r === 'vassal') { st = '従'; cls = 'ally'; }
         else if (r === 'overlord') { st = '主'; cls = 'war'; }
@@ -360,6 +386,40 @@
       h += `<div class="march">${who(x, 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.charAt(k) || '·', `${x.name}から`, `兵 ${x.sp + x.ir}・${r.days}日で着く${limit ? (late ? '・<span class="odds-bad">間に合わない</span>' : '・<span class="odds-good">間に合う</span>') : ''}`, null, true)}${B('send', '呼ぶ', '', { from: x.id, to: nd.id }, late ? '' : 'pri')}</div>`;
     });
     return h + '</div>';
+  }
+  // 次にやるとよいことを一つだけ出す
+  function advice() {
+    if (P < 0 || !ui.advise) return null;
+    const N = S.nations[P], e = G.econ(S, P), cap = S.nodes[N.capital];
+    const k = N.overlord >= 0 ? 1 - G.C.TRIBUTE : 1, net = e.food * k - e.cons;
+    const th = G.threatsTo(S, P);
+    if (th.length) return { hot: true, text: `${th[0].node.name}が狙われている。兵を呼ぶか、打って出る`, sel: th[0].node.id };
+    const omen = S.nations.find((x) => x.alive && x.plan && x.plan.t === G.root(S, P));
+    if (omen) {
+      const front = S.nodes.find((x) => x.owner === P && S.adj[x.id].some((j) => S.nodes[j].owner >= 0 && G.root(S, S.nodes[j].owner) === omen.id));
+      return { hot: true, text: `${nat(omen.id).name}が攻めてきそう。あと${Math.max(0, omen.plan.at - S.day)}日ほど。${front ? front.name + 'を固める' : '国境を固める'}`, sel: front ? front.id : null };
+    }
+    if (net < 0 && N.food / -net < 40) return { text: '食料が足りなくなる。漁と畑に人を回す', tab: 'nation' };
+    if (S.era === 2 && !N.ironTech && N.wood >= G.C.IRON_W && N.food >= G.C.IRON_F) return { text: '製鉄を学べる', tab: 'nation' };
+    if (cap.owner === P && cap.wall === 0 && N.wood >= 40) return { text: '都に柵を築く（木40）', sel: cap.id };
+    if (N.spears === 0 && N.jobs.smith === 0) return { text: '槍がない。鍛冶に人を回す', tab: 'nation' };
+    if (N.food >= G.envoyCost(P) + 30) {
+      const t = S.nodes.find((x) => x.owner < 0 && G.canEnvoy(S, P, x.id) && S.day >= (N.envoyCd[x.id] || 0));
+      if (t) return { text: `${t.name}へ使者を送る（食${G.envoyCost(P)}）`, sel: t.id };
+    }
+    if (N.spears >= 5 && cap.owner === P && cap.pop > 12) return { text: `槍が${N.spears}本ある。都で兵を集める`, sel: cap.id };
+    if (S.era >= 1) {
+      const d = S.nodes.find((x) => x.owner === P && x.pop > G.capOf(x) * 0.85 && G.devCost(x) && N.wood >= G.devCost(x).wood + 30 && N.food >= G.devCost(x).food + 30);
+      if (d) return { text: `${d.name}を開拓して、人を増やす`, sel: d.id };
+    }
+    return null;
+  }
+  function renderAdvice() {
+    const v = advice();
+    ui.adv = v;
+    const h = v ? `<button data-act="adv" class="${v.hot ? 'hot' : ''}"><span class="k">${v.hot ? '急' : '次'}</span><span>${v.text}</span></button>` : '';
+    const el = $('#advice');
+    if (el.dataset.h !== h) { el.innerHTML = h; el.dataset.h = h; el.parentElement.classList.toggle('has-advice', !!v); }
   }
   function renderAlerts() {
     const el = $('#alerts');
@@ -484,7 +544,7 @@
     if (S.era === 2 && !N.ironTech) h += `<div class="row">${B('iron', '製鉄を学ぶ', `木${G.C.IRON_W} 食${G.C.IRON_F}`, {}, 'pri' + (N.wood < G.C.IRON_W || N.food < G.C.IRON_F ? ' dim' : ''))}</div><p class="sub">学んだうえで山の拠点を持つと、鉄が掘れる。${e.mount ? '' : 'いまは山を持っていない。'}</p>`;
     else if (S.era < 2) h += `<p class="sub">${S.era === 0 ? '開拓の時代：土地を広げ、石垣を積める。' : '鉄の時代：製鉄を学び、鉄剣と城壁を作れる。'}</p>`;
     h += '</div>';
-    h += `<div class="group"><h3>設定</h3><div class="toggle"><span>敵が攻めてきたら時を止める</span><span class="seg"><button data-act="autopause" data-v="1" aria-pressed="${ui.autoPause}">入</button><button data-act="autopause" data-v="0" aria-pressed="${!ui.autoPause}">切</button></span></div></div>`;
+    h += `<div class="group"><h3>設定</h3><div class="toggle"><span>敵が攻めてきたら時を止める</span><span class="seg"><button data-act="autopause" data-v="1" aria-pressed="${ui.autoPause}">入</button><button data-act="autopause" data-v="0" aria-pressed="${!ui.autoPause}">切</button></span></div><div class="toggle"><span>次の一手の助言を出す</span><span class="seg"><button data-act="advise" data-v="1" aria-pressed="${ui.advise}">入</button><button data-act="advise" data-v="0" aria-pressed="${!ui.advise}">切</button></span></div></div>`;
     return h;
   }
   function paneWatch() {
@@ -526,7 +586,7 @@
       if (!N.alive) { h += `<div class="nation gone" style="--c:${nat(t).color}"><header><h2>${nat(t).name}</h2><span class="meta">滅亡</span></header></div>`; continue; }
       const m = G.summary(S, t), met = G.hasMet(S, P, t), r = G.rel(S, P, t);
       const tr = G.root(S, t), op = fl(S.op[tr][P]);
-      h += `<div class="nation" style="--c:${nat(t).color}"><header><h2>${nat(t).name}</h2>${met ? relTag(t) : '<span class="tag mute">未接触</span>'}${N.overlord >= 0 && N.overlord !== P ? `<span class="tag mute">${nat(N.overlord).short}の傘下</span>` : ''}<span class="meta">${nat(t).trait}</span></header>`;
+      h += `<div class="nation" style="--c:${nat(t).color}"><header><h2>${nat(t).name}</h2>${met ? relTag(t) : '<span class="tag mute">未接触</span>'}${N.plan && N.plan.t === G.root(S, P) ? `<span class="tag war">戦の支度 あと${Math.max(0, N.plan.at - S.day)}日</span>` : ''}${N.overlord >= 0 && N.overlord !== P ? `<span class="tag mute">${nat(N.overlord).short}の傘下</span>` : ''}<span class="meta">${nat(t).trait}</span></header>`;
       h += `<p class="meta">拠点 ${m.bases}・兵 ${m.sol}${N.overlord < 0 && met ? `・あなたへの気持ち：${opWord(op)}（${op > 0 ? '+' : ''}${op}）` : ''}</p>`;
       const ol = othersLine(t);
       if (ol) h += `<p class="meta">${ol}</p>`;
@@ -597,6 +657,8 @@
       <li>兵は拠点で集める。槍が1本要り、食料を倍食べる。</li>
       <li>拠点を選び、隣の拠点へ兵を出す。相手の「守りの力」より強ければ勝てる。壁と都は守りを固くする。</li>
       <li>敵の拠点に着いた兵は、まず数日取り囲む（壁があれば長く、都はさらに長い）。守る側はその間に、自分の領地のどこからでも兵を呼べる。勝てそうなら打って出てもいい。</li>
+      <li>攻めてくる国は、その前に国境へ兵を集める（「構」の印）。支度は${G.C.OMEN}日ほど。その間に守りを固めたり、贈り物をしたりすれば、思いとどまることもある。</li>
+      <li>地図の下の「次」の札は、次にやるとよいことの助言。押すとその場所に飛ぶ。</li>
       <li>敵が攻めてきたら時が止まる（「国」の札で切れる）。地図の上の赤い札を押すと、狙われた拠点に飛ぶ。</li>
       <li>時が進むと時代が変わる。開拓の時代で土地を広げ、鉄の時代で鉄剣を打てる。鉄は山でしか掘れない。</li>
       <li><b>外交</b>の札で同盟・宣戦・和平ができる。同盟国を攻めれば裏切りになり、すべての国の信用を失う。</li>
@@ -688,6 +750,8 @@
       case 'dev': return say(G.develop(S, P, +d.id));
       case 'envoy': return say(G.envoy(S, P, +d.id));
       case 'sally': return say(G.sally(S, P, +d.id));
+      case 'advise': ui.advise = d.v === '1'; try { localStorage.setItem('gokoku-advise', d.v); } catch (e) { /* 無視 */ } return refresh();
+      case 'adv': { const v = ui.adv; if (!v) return; if (v.sel != null) ui.sel = v.sel; ui.tab = v.tab || 'base'; return refresh(); }
       case 'autopause': ui.autoPause = d.v === '1'; try { localStorage.setItem('gokoku-autopause', d.v); } catch (e) { /* 無視 */ } return refresh();
       case 'send': return doSend(+d.from, +d.to);
       case 'job': return jobChange(d.k, +d.v);
@@ -740,6 +804,13 @@
         notify(l.t.split('。')[0], S.era === 1
           ? '<ul><li>拠点で「開拓する」と、人口の上限が8増える。</li><li>柵の上に石垣を積める。</li><li>空白の地の守りも固くなっている。</li></ul>'
           : '<ul><li>「国」の札で製鉄を学べる。</li><li>山の拠点を持ち、鉱夫を置くと鉄が掘れる。</li><li>鉄剣兵は槍兵の2.5倍強い。山を持たない国は、山を取りに来る。</li></ul>');
+      } else if (l.k === 'omen' && P >= 0 && l.n[1] === G.root(S, P)) {
+        notify(`${nat(l.n[0]).name}が戦の支度をしている`, `<p>斥候の知らせ。${nat(l.n[0]).name}がこちらとの国境に兵を集めている。<b>${G.C.OMEN}日ほど</b>で攻めてきそうだ。</p>
+          <ul><li>国境の拠点に兵を回し、柵や石垣を築く。こちらが強ければ、思いとどまることもある。</li>
+          <li>「外交」で贈り物をして機嫌を取る。ほかの国と同盟を結ぶのも効く。</li></ul>`, '備える');
+        if (ui.autoPause) ui.speed = 0;
+      } else if (l.k === 'omen_off' && P >= 0 && l.n[1] === G.root(S, P)) {
+        toast(`${nat(l.n[0]).name}は国境から兵を引いた`, true);
       } else if (mine && l.n[0] !== P && /宣戦を布告|襲いかかった|独立を宣言/.test(l.t)) {
         notify(l.t, '<p>時を止めた。兵の配置と外交を見直そう。</p>');
       }
@@ -768,6 +839,11 @@
     } else toast(`${nat(x.a.owner).name}の兵${x.a.sp + x.a.ir}が${x.node.name}へ向かっている。${more}`, true);
   }
   function afterStep() {
+    if (S.fx && S.fx.length) {
+      const now = performance.now();
+      for (const f of S.fx) ui.fx.push({ type: f.type, node: f.node, owner: f.owner, t: now, prev: f.prev });
+      S.fx = [];
+    }
     collectLog();
     watchThreats();
     if (S.day % 20 === 0) save();
@@ -814,7 +890,7 @@
     ui.lastLog = S.logSeq || 0; ui.toasts = []; ui.acc = 0; ui.paneHtml = ''; ui.veilKey = '?'; ui.confirm = null; ui.notice = []; ui.help = false;
     ui.speed = P < 0 ? 1.25 : 0; ui.lastSpeed = 0.5; ui.seen = {};
     for (const a of S.armies) ui.seen[a.id] = 1;
-    try { ui.autoPause = localStorage.getItem('gokoku-autopause') !== '0'; } catch (e) { ui.autoPause = true; }
+    try { ui.autoPause = localStorage.getItem('gokoku-autopause') !== '0'; ui.advise = localStorage.getItem('gokoku-advise') !== '0'; } catch (e) { ui.autoPause = true; ui.advise = true; }
     const rs = document.documentElement.style;
     if (P >= 0) { rs.setProperty('--me', nat(P).color); rs.setProperty('--on-me', '#fff'); } else { rs.removeProperty('--me'); rs.removeProperty('--on-me'); }
     $('#start').hidden = true;

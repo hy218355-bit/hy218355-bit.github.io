@@ -40,6 +40,7 @@
     IRON_POWER: 2.5,
     WALL: 0.3, CAPITAL: 1.0, FOCUS: 0.45, SPEED: 5,
     SIEGE: 3, SIEGE_WALL: 1, SIEGE_CAP: 2,
+    OMEN: 20,
   };
 
   const NAMES = {
@@ -63,6 +64,12 @@
     s.logSeq = (s.logSeq || 0) + 1;
     s.log.push({ id: s.logSeq, d: s.day, t: t, k: k || 'info', n: inv || [] });
     if (s.log.length > 300) s.log.splice(0, s.log.length - 300);
+  }
+  // 画面で見せる出来事（戦の決着など）。画面が読んだら空にする
+  function fx(s, type, node, owner, prev) {
+    if (!s.fx) s.fx = [];
+    s.fx.push({ type, node, owner, prev: prev == null ? -1 : prev, d: s.day });
+    if (s.fx.length > 40) s.fx.splice(0, s.fx.length - 40);
   }
   function D(s, a, b) { return a < b ? s.dip[a][b] : s.dip[b][a]; }
   function isHuman(s, n) { return s.player === n && !s.auto; }
@@ -370,6 +377,7 @@
       const back = { owner: a.owner, from: a.from, to: a.to, sp: Math.round(a.sp * 0.3), ir: Math.round(a.ir * 0.3), days: travelDays(s, a.from, a.to) };
       if (back.sp + back.ir > 0) sendHome(s, back);
       log(s, `${nm(n)}が${nd.name}から打って出て、${nm(a.owner)}の包囲を破った`, 'info', [n, a.owner]);
+      fx(s, 'hold', id, n);
       return { ok: true, msg: '包囲を破った' };
     }
     const r = Gp / Ap;
@@ -413,6 +421,7 @@
     a.sg = siegeDays(s, nd);
     s.armies.push(a);
     log(s, `${nm(a.owner)}の兵${a.sp + a.ir}が${nm(nd.owner)}の${nd.name}を取り囲んだ`, 'info', [a.owner, nd.owner]);
+    fx(s, 'siege', nd.id, a.owner);
   }
   function siegeDay(s, a) {
     const nd = s.nodes[a.to];
@@ -444,6 +453,7 @@
         if (d) d.lastCap = s.day;
       }
       log(s, def >= 0 ? `${nm(a.owner)}が${nm(def)}の${nd.name}を攻め落とした` : `${nm(a.owner)}が${nd.name}を力で従えた`, 'info', inv);
+      fx(s, 'fall', nd.id, a.owner, def);
       capture(s, nd, a.owner, sp, ir, a.from);
     } else {
       const r = A / Df;
@@ -452,6 +462,7 @@
         nd.sp = Math.round(nd.sp * (1 - 0.45 * r)); nd.ir = Math.round(nd.ir * (1 - 0.45 * r));
       } else nd.militia *= 1 - 0.45 * r;
       log(s, `${nm(a.owner)}は${nd.name}を攻めたが、押し返された`, 'info', inv);
+      fx(s, 'hold', nd.id, def);
       if (back.sp + back.ir > 0) sendHome(s, back);
     }
   }
@@ -700,26 +711,46 @@
       }
     }
 
+    // 戦の支度：狙いを決めたら、しばらく国境に兵を集めてから宣戦する
+    if (N.plan) {
+      const b = N.plan.t;
+      const valid = s.nations[b].alive && s.nations[b].overlord < 0 && D(s, a, b).st === 'peace' && near(s, a, b);
+      if (!valid) { N.plan = null; }
+      else if (s.day >= N.plan.at) {
+        N.plan = null;
+        if (warDesire(s, a, b, wars.length, th) > -0.15) { declareWar(s, a, b); return; }
+        log(s, `${nm(a)}は${nm(b)}との国境から兵を引いた`, 'omen_off', [a, b]);
+      }
+      return;
+    }
     if (s.day >= C.WAR_FROM && wars.length < (P.aggr > 0.7 ? 2 : 1) && myMil >= 20) {
       let best = -1, bd = 0;
       for (const b of roots) {
         const d = D(s, a, b);
         if (d.st !== 'peace' || s.day < d.truce || !near(s, a, b)) continue;
-        let my = myMil, their = milBloc(s, b) + 3;
-        for (const x of roots) {
-          if (x === b) continue;
-          const xa = D(s, a, x).st === 'ally', xb = D(s, b, x).st === 'ally';
-          if (xa && !xb) my += 0.4 * milBloc(s, x);
-          if (xb && !xa) their += 0.6 * milBloc(s, x);
-        }
-        let des = (my / their) * (0.6 + 0.8 * P.aggr) - s.op[a][b] / 200 - 1.4 + Math.min(0.6, (s.day - Math.max(N.lastWar, C.WAR_FROM)) / 1200);
-        if (th === b) des += 0.25 + (warsOf(s, b).length ? 0.2 : 0);
-        if (wars.length) des -= 0.4;
-        if (roots.length === 1) des += 0.4;
+        const des = warDesire(s, a, b, wars.length, th);
         if (des > bd) { bd = des; best = b; }
       }
-      if (best >= 0 && rnd(s) < 0.5) declareWar(s, a, best);
+      if (best >= 0 && rnd(s) < 0.5) {
+        N.plan = { t: best, at: s.day + C.OMEN };
+        log(s, `斥候の知らせ：${nm(a)}が${nm(best)}との国境に兵を集めている`, 'omen', [a, best]);
+      }
     }
+  }
+  function warDesire(s, a, b, nWars, th) {
+    const P = NAT[a], N = s.nations[a];
+    let my = milBloc(s, a) + 3, their = milBloc(s, b) + 3;
+    for (const x of aliveRoots(s)) {
+      if (x === b || x === a) continue;
+      const xa = D(s, a, x).st === 'ally', xb = D(s, b, x).st === 'ally';
+      if (xa && !xb) my += 0.4 * milBloc(s, x);
+      if (xb && !xa) their += 0.6 * milBloc(s, x);
+    }
+    let des = (my / their) * (0.6 + 0.8 * P.aggr) - s.op[a][b] / 200 - 1.4 + Math.min(0.6, (s.day - Math.max(N.lastWar, C.WAR_FROM)) / 1200);
+    if (th === b) des += 0.25 + (warsOf(s, b).length ? 0.2 : 0);
+    if (nWars) des -= 0.4;
+    if (aliveRoots(s).length === 2) des += 0.4;
+    return des;
   }
 
   function aiVassal(s, v) {
@@ -804,7 +835,7 @@
   }
   function aiRecruit(s, n) {
     const N = s.nations[n], P = NAT[n], e = econ(s, n);
-    const atW = warsOf(s, n).length > 0;
+    const atW = warsOf(s, n).length > 0 || !!N.plan;
     let target = Math.floor((e.pop + e.sol) * (0.18 + 0.2 * Math.max(P.aggr, 0.45) + (atW ? 0.14 : 0) + (threatOf(s, n) >= 0 ? 0.06 : 0)));
     const maxSol = Math.floor(((e.foodAt1 * 0.8 * (N.overlord >= 0 ? 1 - C.TRIBUTE : 1)) / e.ext - e.pop * C.EAT_POP) / C.EAT_SOL);
     target = Math.min(target, maxSol);
@@ -922,6 +953,7 @@
           if (dd < fd) { fd = dd; focus = x; }
         } else if (!friendly(s, n, u.owner)) ww += 0.8 + power(u.sp, u.ir, u.owner) * 0.04;
       }
+      if (N.plan) for (const j of s.adj[x.id]) { const u = s.nodes[j]; if (u.owner >= 0 && root(s, u.owner) === N.plan.t) { ww += 3; break; } }
       if (N.capital === x.id) ww = Math.max(ww, 1) + (atW ? 2 : 1);
       for (const a of s.armies) if (a.to === x.id && a.owner !== n && atWar(s, n, a.owner)) ww += 2 + power(a.sp, a.ir, a.owner) * 0.25;
       w[x.id] = ww; sw += ww;
@@ -1043,6 +1075,7 @@
       nd.owner = n; nd.sp = Math.round(nd.militia * 0.5); nd.ir = 0; nd.infl = [0, 0, 0, 0, 0];
       N.lastGain = s.day;
       log(s, `${nd.name}の人々が${nm(n)}に加わった`, isHuman(s, n) ? 'me' : 'info', [n]);
+      fx(s, 'join', nd.id, n);
       return ok(`${nd.name}が仲間になった`);
     }
     return ok('使者を送った');
