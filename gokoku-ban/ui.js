@@ -127,7 +127,7 @@
   function drawTop(sc) {
     if (!s) { $('when').innerHTML = ''; $('realm').innerHTML = ''; return; }
     const t = Math.min(s.turn, B.C.TURNS);
-    $('when').innerHTML = s.turn ? `<b>第${t}手番</b><span>/ ${B.C.TURNS}</span><span>${B.ERA[s.era]}</span>` : '<span>都の位置を選ぶ</span>';
+    $('when').innerHTML = s.turn ? `<b>第${t}手番</b><span>/ ${B.C.TURNS}</span><span>${B.ERA[s.era]}</span>` : (ui.mode === 'pick' ? '<span>国を選ぶ</span>' : '<span>都の位置を選ぶ</span>');
     sc = sc || B.scores(s);
     $('realm').innerHTML = NAT.map((P, n) => {
       const N = s.nations[n];
@@ -152,10 +152,11 @@
   }
 
   function renderPick() {
-    if (!s) s = B.newGame({ player: ui.me });
+    // 国を選んでいるあいだは同じ島のまま（選び直しても地形は変えない）
+    if (!s) { ui.seed = (Math.random() * 2147483647) | 0; s = B.newGame({ player: ui.me, seed: ui.seed }); }
     drawTop();
     $('note').innerHTML = '';
-    drawBoard({ sp: spView(s.spaces), names: false });
+    drawBoard({ sp: spView(s.spaces), hiIds: s.landOf[ui.me].concat([s.innerOf[ui.me]]), marks: s.landOf[ui.me], names: [] });
     $('panel').innerHTML = `<div class="card"><h2>どの国を率いる？</h2>
       <p class="hint">五つの国が一つの島を分け合う。一手番に三つの行動を伏せて選び、全国が同時に公開する。盤の兵はすべて見えている。</p>
       <div class="nat-pick">${NAT.map((P, n) => `<button data-act="nation" data-v="${n}" aria-pressed="${n === ui.me}" style="--c:${P.color}"><b>${P.name}</b><small>${P.trait}：${P.desc}</small></button>`).join('')}</div>
@@ -482,8 +483,8 @@
     if (b) {
       const act = b.dataset.act, v = b.dataset.v;
       switch (act) {
-        case 'nation': ui.me = +v; s = null; renderPick(); return;
-        case 'to-line': s = B.newGame({ player: ui.me }); turnBoard(); ui.mode = 'place'; ui.pos = 1; render(); return;
+        case 'nation': ui.me = +v; renderPick(); return;
+        case 'to-line': s = B.newGame({ player: ui.me, seed: ui.seed }); turnBoard(); ui.mode = 'place'; ui.pos = 1; render(); return;
         case 'pos': ui.pos = +v; render(); return;
         case 'start': {
           const picks = [0, 1, 2, 3, 4].map((n) => (n === ui.me ? ui.pos : B.aiPickPos(s, n)));
