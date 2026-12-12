@@ -364,6 +364,8 @@
       const big = sieging.reduce((m, x) => Math.max(m, G.power(x.a.sp, x.a.ir, x.a.owner)), 0);
       h += `<div class="row">${odds(G.power(nd.sp, nd.ir, P), big)} ${B('sally', '打って出る', '勝てば包囲が解ける。負ければ兵が半分に', { id: nd.id }, 'warn')}</div>`;
     }
+    const allies = G.alliesOf(S, P).filter((a) => G.giftPlan(S, a, nd.id, 1));
+    if (allies.length) h += `<div class="row">${allies.map((a) => B('dip', `${nat(a).short}に援兵を頼む`, G.hint(S, P, a, 'ask'), { t: a, a: 'askTroops' })).join('')}</div><p class="sub">同盟国の援兵は、いちばん危ない拠点へ送られてくる。</p>`;
     h += `<p class="sub">下の「ここへ兵を呼ぶ」で、${first.strike}日以内に着く拠点から兵を呼べば間に合う。壁を築くのも効く。</p></div>`;
     return h;
   }
@@ -605,6 +607,7 @@
         h += B('dip', '傘下に入れと迫る', G.hint(S, P, t, 'demand'), { t, a: 'demand' });
         h += B('dip', '降って傘下に入る', '', { t, a: 'submit' }, 'warn');
       } else if (r === 'ally') {
+        h += B('dip', '援兵を頼む', G.hint(S, P, t, 'ask'), { t, a: 'askTroops' }, 'pri') + B('dip', '食料を頼む', G.hint(S, P, t, 'ask'), { t, a: 'askFood' });
         h += gift + B('dip', '同盟を解く', '', { t, a: 'break' });
         h += B('dip', '裏切って攻める', '', { t, a: 'war' }, 'warn');
       }
@@ -654,6 +657,15 @@
         }).join('');
         return sheet(E.title, `<p>${E.text(S, P, p.d)}</p>${have}`, cs);
       }
+      case 'ask_troops': {
+        const g = G.giftPlan(S, P, p.node, p.k), nd = S.nodes[p.node];
+        const th = G.threatsTo(S, p.from).find((x) => x.node.id === p.node);
+        return sheet(`${f}が援兵を求めている`, `<p>${f}の${nd.name}に敵が迫っている${th ? `（${th.sieging ? `あと${th.strike}日で攻めかかる` : `あと${th.arrive}日で着く`}）` : ''}。兵を${p.k}人貸してほしいという。</p>
+          <p class="sub">${g ? `${S.nodes[g.from].name}から出せば${g.days}日で着く。` : ''}送った兵は${f}の兵になり、戻ってこない。</p>`,
+          choice('resolve', 'yes', `兵を${p.k}人送る`, '頼みを聞けば、信頼が大きく上がる', 'pri') + choice('resolve', 'no', '断る', '信頼が下がる'));
+      }
+      case 'ask_food': return sheet(`${f}が食料を求めている`, `<p>${f}の蔵が空になりかけている。食料を${p.k}分けてほしいという。</p><p class="sub">いまの食料 ${fl(S.nations[P].food)}</p>`,
+        choice('resolve', 'yes', `食料を${p.k}送る`, '信頼が上がる', 'pri') + choice('resolve', 'no', '断る', '信頼が少し下がる'));
       case 'surrender': return sheet('都が落ちた', `<p>${nat(p.to).name}の兵が都に入った。道はふたつ。</p>`, choice('resolve', 'vassal', '傘下に入る', '都は返される。力を蓄えれば、いつか独立を狙える', 'pri') + choice('resolve', 'destroy', '滅びを選ぶ', 'ここで終わる', 'warn'));
     }
     return '';
@@ -671,6 +683,7 @@
       <li>ときどき出来事が起きる（豊作・流れ者・山賊・旅の鍛冶・商人など）。どうするかを選ぶ。</li>
       <li>敵が攻めてきたら時が止まる（「国」の札で切れる）。地図の上の赤い札を押すと、狙われた拠点に飛ぶ。</li>
       <li>時が進むと時代が変わる。開拓の時代で土地を広げ、鉄の時代で鉄剣を打てる。鉄は山でしか掘れない。</li>
+      <li>同盟国には援兵や食料を頼める。逆に頼まれることもあり、聞けば信頼が上がる。</li>
       <li><b>外交</b>の札で同盟・宣戦・和平ができる。同盟国を攻めれば裏切りになり、すべての国の信用を失う。</li>
       <li>都を落とされたら、滅ぶか傘下に入るかを選ぶ。傘下からは独立を狙える。</li>
     </ul>`, choice('help', 'close', 'つづける', '', 'pri') + choice('help', 'restart', '最初の画面に戻る', 'いまの対局は保存されている'));

@@ -413,6 +413,15 @@
     if (!N.alive) return;
     const nd = s.nodes[a.to];
     if (nd.owner === a.owner) { nd.sp += a.sp; nd.ir += a.ir; return; }
+    if (a.gift) {
+      // 同盟国への援兵：着いたらその国の兵になる
+      if (nd.owner >= 0 && friendly(s, a.owner, nd.owner)) {
+        nd.sp += a.sp; nd.ir += a.ir;
+        log(s, `${nm(a.owner)}の援兵${a.sp + a.ir}が${nm(nd.owner)}の${nd.name}に着いた`, 'info', [a.owner, nd.owner]);
+        fx(s, 'join', nd.id, nd.owner);
+      } else sendHome(s, a);
+      return;
+    }
     if (nd.owner >= 0 && !atWar(s, a.owner, nd.owner)) { sendHome(s, a); return; }
     if (nd.owner < 0) { battle(s, a, nd); return; }
     // 取り囲む。同じ国の軍がすでに囲んでいれば合流する
@@ -751,6 +760,96 @@
     if (nWars) des -= 0.4;
     if (aliveRoots(s).length === 2) des += 0.4;
     return des;
+  }
+
+  // ---- 同盟国どうしの頼みごと -----------------------------------------
+  // n の兵 k 人を、他国の拠点 target へ送る道を探す（自分の領地を通り、最後の一歩で入る）
+  function giftPlan(s, n, target, k) {
+    let best = null;
+    for (const y of s.adj[target]) {
+      if (s.nodes[y].owner !== n) continue;
+      const last = travelDays(s, y, target);
+      for (const x of s.nodes) {
+        if (x.owner !== n || x.sp + x.ir === 0) continue;
+        const r = x.id === y ? { path: [y], days: 0 } : route(s, n, x.id, y);
+        if (!r) continue;
+        const days = r.days + last, enough = x.sp + x.ir >= k;
+        if (!best || (enough && !best.enough) || (enough === best.enough && (enough ? days < best.days : x.sp + x.ir > best.have))) {
+          best = { from: x.id, path: r.path.concat([target]), days, enough, have: x.sp + x.ir };
+        }
+      }
+    }
+    return best;
+  }
+  function sendGift(s, n, target, k) {
+    const g = giftPlan(s, n, target, k);
+    if (!g) return null;
+    const A = s.nodes[g.from];
+    k = Math.min(k, A.sp + A.ir);
+    const ir = Math.min(A.ir, Math.round((k * A.ir) / (A.sp + A.ir))), sp = k - ir;
+    A.sp -= sp; A.ir -= ir;
+    newArmy(s, { owner: n, from: g.from, to: target, sp, ir, path: g.path, gift: true });
+    return { k, days: g.days };
+  }
+  // helper が援兵を届けられる、n のいちばん危ない拠点（届けられなければ -1）
+  function needyNode(s, n, helper, k) {
+    const reach = (id) => !!giftPlan(s, helper, id, k || 1);
+    for (const x of threatsTo(s, n)) if (reach(x.node.id)) return x.node.id;
+    const front = (nd) => s.adj[nd.id].reduce((w, j) => { const o = s.nodes[j].owner; return w + (o >= 0 && atWar(s, n, o) ? 3 : 0); }, 0) + (s.nations[n].capital === nd.id ? 1 : 0);
+    const own = s.nodes.filter((x) => x.owner === n && reach(x.id)).sort((x, y) => front(y) - front(x) || (x.sp + x.ir) - (y.sp + y.ir));
+    return own.length ? own[0].id : -1;
+  }
+  // t が n の頼みをどれだけ聞きたいか（0 以上で聞く）
+  function willHelp(s, t, n) {
+    const tr = root(s, t);
+    let w = s.op[tr][n] + 30 * NAT[t].loyal - 25 - s.nations[n].infamy / 2;
+    if (warsOf(s, t).some((x) => warsOf(s, n).indexOf(x) >= 0)) w += 20;
+    if (threatsTo(s, t).length) w -= 30;
+    return w;
+  }
+  function askHelp(s, n, t, kind) {
+    if (D(s, n, t).st !== 'ally') return no('同盟国にしか頼めません');
+    const key = (kind === 'food' ? 'askF' : 'askT') + t;
+    if (s.day < (s.nations[n].cd[key] || 0)) return no(`少し前に頼んだばかりです（あと${s.nations[n].cd[key] - s.day}日）`);
+    const T = s.nations[t];
+    if (willHelp(s, t, n) < 0) { s.nations[n].cd[key] = s.day + 15; s.op[t][n] = clamp(s.op[t][n] - 3, -100, 100); return no(`${nm(t)}は今は手が離せないと断った`); }
+    if (kind === 'food') {
+      if (T.food < 100) return no(`${nm(t)}にも余る食料がない`);
+      s.nations[n].cd[key] = s.day + 30;
+      T.food -= 40; s.nations[n].food += 40;
+      s.op[t][n] = clamp(s.op[t][n] - 4, -100, 100);
+      log(s, `${nm(t)}が食料40を送ってくれた`, 'me', [t, n]);
+      return ok(`${nm(t)}から食料40が届いた`);
+    }
+    const total = summary(s, t).sol;
+    const k = Math.min(12, Math.floor(total * 0.3));
+    if (k < 2) return no(`${nm(t)}には貸せる兵がいない`);
+    const target = needyNode(s, n, t, k);
+    if (target < 0) return no(`${nm(t)}の領地は、こちらの拠点と接していない`);
+    const g = sendGift(s, t, target, k);
+    s.nations[n].cd[key] = s.day + 30;
+    s.op[t][n] = clamp(s.op[t][n] - 6, -100, 100);
+    log(s, `${nm(t)}が援兵${g.k}を${s.nodes[target].name}へ送った（${g.days}日で着く）`, 'me', [t, n]);
+    return ok(`${nm(t)}の援兵${g.k}が${g.days}日で${s.nodes[target].name}に着く`);
+  }
+  // AI の同盟国が、人間のプレイヤーに頼みごとをする
+  function aiAskHuman(s, a) {
+    const me = s.player;
+    if (me < 0 || s.auto || !s.nations[me].alive || D(s, a, me) == null || a === me) return;
+    if (root(s, me) !== me || D(s, a, me).st !== 'ally') return;
+    if (s.day < (s.nations[a].cd['askP'] || 0)) return;
+    const th = threatsTo(s, a);
+    const myTroops = summary(s, me).sol;
+    if (th.length && myTroops >= 8) {
+      const target = th[0].node.id;
+      const k = Math.min(8, Math.floor(myTroops * 0.25));
+      if (giftPlan(s, me, target, k)) { s.nations[a].cd['askP'] = s.day + 40; pushPending(s, { type: 'ask_troops', from: a, node: target, k }); return; }
+    }
+    const e = econ(s, a);
+    if (s.nations[a].food < e.cons * 12 && s.nations[me].food >= 80) {
+      s.nations[a].cd['askP'] = s.day + 50;
+      pushPending(s, { type: 'ask_food', from: a, k: 40 });
+    }
   }
 
   function aiVassal(s, v) {
@@ -1148,6 +1247,8 @@
       return no(`${nm(t)}は戦いをやめる気がない`);
     }
     if (act === 'submit') { makeVassal(s, n, t); return ok(`${nm(t)}の傘下に入った`); }
+    if (act === 'askTroops') return askHelp(s, n, t, 'troops');
+    if (act === 'askFood') return askHelp(s, n, t, 'food');
     if (act === 'demand') {
       if (!cdOK(s, n, 'demand' + t, 20)) return no('少し前に断られたばかりです');
       if (evalDemand(s, t, n) >= 0) { makeVassal(s, t, n); return ok(`${nm(t)}が傘下に入った`); }
@@ -1161,6 +1262,7 @@
     if (act === 'ally') v = evalAlly(s, t, n) - 15;
     else if (act === 'peace') v = evalPeace(s, t, n) - 30;
     else if (act === 'demand') v = evalDemand(s, t, n);
+    else if (act === 'ask') v = willHelp(s, t, n) - 5;
     else return '';
     return v >= 5 ? '受けそう' : v >= -10 ? 'あと一歩' : '難しい';
   }
@@ -1171,6 +1273,17 @@
     if (p.type === 'event') {
       const msg = applyEvent(s, me, p.ev, p.d, +choice);
       log(s, `${EVENTS[p.ev].title}：${msg}`, 'me', [me]);
+    } else if (p.type === 'ask_troops') {
+      if (choice === 'yes') {
+        const g = sendGift(s, me, p.node, p.k);
+        if (g) { s.op[p.from][me] = clamp(s.op[p.from][me] + 18, -100, 100); log(s, `${nm(me)}が${nm(p.from)}の${s.nodes[p.node].name}へ援兵${g.k}を送った（${g.days}日で着く）`, 'me', [me, p.from]); }
+      } else { s.op[p.from][me] = clamp(s.op[p.from][me] - 12, -100, 100); log(s, `${nm(me)}は${nm(p.from)}の援兵の頼みを断った`, 'me', [me, p.from]); }
+    } else if (p.type === 'ask_food') {
+      if (choice === 'yes' && s.nations[me].food >= p.k) {
+        s.nations[me].food -= p.k; s.nations[p.from].food += p.k;
+        s.op[p.from][me] = clamp(s.op[p.from][me] + 12, -100, 100);
+        log(s, `${nm(me)}が${nm(p.from)}へ食料${p.k}を送った`, 'me', [me, p.from]);
+      } else s.op[p.from][me] = clamp(s.op[p.from][me] - 6, -100, 100);
     } else if (p.type === 'ally_offer') {
       if (choice === 'yes') makeAlly(s, me, p.from); else s.op[p.from][me] = clamp(s.op[p.from][me] - 5, -100, 100);
     } else if (p.type === 'peace_offer') {
@@ -1389,7 +1502,7 @@
       if (isHuman(s, N.id)) continue;
       if (s.pending.length) break;
       if ((s.day + N.id) % 3 === 0) aiAct(s, N.id);
-      if ((s.day + N.id * 2) % 10 === 0) { if (N.overlord < 0) aiDip(s, N.id); else aiVassal(s, N.id); }
+      if ((s.day + N.id * 2) % 10 === 0) { if (N.overlord < 0) { aiDip(s, N.id); aiAskHuman(s, N.id); } else aiVassal(s, N.id); }
     }
     eventsDay(s);
     if (s.day % 10 === 0) { updateMet(s); opinionDrift(s); }
@@ -1408,7 +1521,7 @@
     root, rel, friendly, atWar, bloc, vassalsOf, aliveRoots, warsOf, alliesOf, D, borders,
     power, nodeDef, capOf, isCapital, milOf, pwOf, pwBloc, milBloc, threatOf, travelDays,
     setJobs, recruit, disband, upgrade, buildWall, develop, learnIron, envoy, canEnvoy, envoyCost,
-    hasMet, wallCost, devCost, sendInfo, route, siegeDays, besiegers, sally, threatsTo, pathDays, send, dipAction, hint, resolve, checkEnd, evalAlly, evalPeace, evalDemand,
-    aiAct, aiDip,
+    hasMet, giftPlan, willHelp, needyNode, wallCost, devCost, sendInfo, route, siegeDays, besiegers, sally, threatsTo, pathDays, send, dipAction, hint, resolve, checkEnd, evalAlly, evalPeace, evalDemand,
+    aiAct, aiDip, aiAskHuman,
   };
 });
