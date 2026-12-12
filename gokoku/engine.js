@@ -140,7 +140,7 @@
         wood: 60, food: 80, iron: 0, spears: 4, swords: 0, work: 0,
         jobs: { food: 0.45, smith: 0.1, mine: 0 }, smithPref: 'spear', ironTech: false,
         infamy: 0, starve: 0, lastWar: 0, lastLoss: -999, lastGain: -999, vassalSince: 0,
-        cd: {}, envoyCd: {},
+        cd: {}, envoyCd: {}, nextEv: 25 + Math.floor(rnd(s) * 25),
       });
     }
     for (let a = 0; a < 5; a++) {
@@ -1071,14 +1071,16 @@
     N.food -= envoyCost(n);
     N.envoyCd[id] = s.day + C.ENVOY_CD;
     nd.infl[n] += C.ENVOY_GAIN;
-    if (nd.infl[n] >= 100) {
-      nd.owner = n; nd.sp = Math.round(nd.militia * 0.5); nd.ir = 0; nd.infl = [0, 0, 0, 0, 0];
-      N.lastGain = s.day;
-      log(s, `${nd.name}の人々が${nm(n)}に加わった`, isHuman(s, n) ? 'me' : 'info', [n]);
-      fx(s, 'join', nd.id, n);
-      return ok(`${nd.name}が仲間になった`);
-    }
+    if (joinIfReady(s, n, nd)) return ok(`${nd.name}が仲間になった`);
     return ok('使者を送った');
+  }
+  function joinIfReady(s, n, nd) {
+    if (nd.owner >= 0 || nd.infl[n] < 100) return false;
+    nd.owner = n; nd.sp = Math.round(nd.militia * 0.5); nd.ir = 0; nd.infl = [0, 0, 0, 0, 0];
+    s.nations[n].lastGain = s.day;
+    log(s, `${nd.name}の人々が${nm(n)}に加わった`, isHuman(s, n) ? 'me' : 'info', [n]);
+    fx(s, 'join', nd.id, n);
+    return true;
   }
   // 出陣の前に、何が起きるかを調べる
   function sendInfo(s, n, from, to) {
@@ -1166,7 +1168,10 @@
     const p = s.pending.shift();
     if (!p) return;
     const me = s.player;
-    if (p.type === 'ally_offer') {
+    if (p.type === 'event') {
+      const msg = applyEvent(s, me, p.ev, p.d, +choice);
+      log(s, `${EVENTS[p.ev].title}：${msg}`, 'me', [me]);
+    } else if (p.type === 'ally_offer') {
       if (choice === 'yes') makeAlly(s, me, p.from); else s.op[p.from][me] = clamp(s.op[p.from][me] - 5, -100, 100);
     } else if (p.type === 'peace_offer') {
       if (choice === 'yes') makePeace(s, me, p.from);
@@ -1191,6 +1196,156 @@
       capitulate(s, me, p.to, choice === 'vassal' ? 'vassal' : 'destroy', p.node, p.from);
     }
     checkEnd(s);
+  }
+
+  // ---- 出来事 ---------------------------------------------------------
+  // 各国にときどき起きる。プレイヤーには選択肢として出し、AI は自分で選ぶ
+  const ownNodes = (s, n) => s.nodes.filter((x) => x.owner === n);
+  const EVENTS = {
+    harvest: {
+      title: '豊作',
+      w: (s, n) => 3,
+      make: () => ({}),
+      text: () => '今年は作物がよく実った。',
+      choices: [
+        { label: '蔵に蓄える', sub: '食料 +40', fn: (s, n) => { s.nations[n].food += 40; return '食料を40蓄えた'; } },
+        { label: '祭りを開く', sub: '食料 +10、すべての拠点で人口 +2', fn: (s, n) => { s.nations[n].food += 10; for (const x of ownNodes(s, n)) x.pop += 2; return '祭りで人が集まった'; } },
+      ],
+      ai: (s, n) => (s.nations[n].food < 120 ? 0 : 1),
+    },
+    refugees: {
+      title: '流れ者',
+      w: (s, n) => 2,
+      make: (s) => ({ k: 6 + Math.floor(rnd(s) * 6) }),
+      text: (s, n, d) => `よその土地を追われた${d.k}人が、住まわせてほしいと都に来た。`,
+      choices: [
+        { label: '受け入れる', sub: (s, n, d) => `食料 −${d.k * 3}、都の人口 +${d.k}`, need: (s, n, d) => s.nations[n].food >= d.k * 3,
+          fn: (s, n, d) => { const N = s.nations[n]; N.food -= d.k * 3; s.nodes[N.capital].pop += d.k; return `${d.k}人が都に住みついた`; } },
+        { label: '追い返す', sub: '何も起きない', fn: () => '流れ者は去っていった' },
+      ],
+      ai: (s, n, d) => (s.nations[n].food > d.k * 3 + econ(s, n).cons * 20 ? 0 : 1),
+    },
+    bandits: {
+      title: '山賊',
+      w: (s, n) => 2.5,
+      make: (s, n) => {
+        const own = ownNodes(s, n);
+        const edge = own.filter((x) => s.nations[n].capital !== x.id);
+        const nd = (edge.length ? edge : own)[Math.floor(rnd(s) * (edge.length ? edge.length : own.length))];
+        return { node: nd.id, str: Math.round(5 + s.day / 25), pay: Math.round(15 + s.day / 12) };
+      },
+      text: (s, n, d) => `${s.nodes[d.node].name}の近くに、山賊が出た（力 ${d.str}）。食料を${d.pay}よこせと言ってきた。いまの守りの力は${Math.round(nodeDef(s, s.nodes[d.node]))}。`,
+      choices: [
+        { label: '食料を渡す', sub: (s, n, d) => `食料 −${d.pay}`, need: (s, n, d) => s.nations[n].food >= d.pay,
+          fn: (s, n, d) => { s.nations[n].food -= d.pay; return '山賊は食料を持って去った'; } },
+        { label: '迎え撃つ', sub: '勝てば木 +25。負ければ人と蓄えを奪われる',
+          fn: (s, n, d) => {
+            const nd = s.nodes[d.node], N = s.nations[n];
+            if (nd.owner !== n) return '山賊はどこかへ消えた';
+            if (nodeDef(s, nd) * (0.85 + 0.3 * rnd(s)) >= d.str * (0.85 + 0.3 * rnd(s))) {
+              N.wood += 25; fx(s, 'hold', nd.id, n);
+              return `${nd.name}で山賊を追い払い、木を25手に入れた`;
+            }
+            nd.pop *= 0.75; nd.sp = Math.floor(nd.sp / 2); nd.ir = Math.floor(nd.ir / 2);
+            N.food *= 0.8; N.wood *= 0.8;
+            return `${nd.name}が山賊に荒らされた。人と蓄えを奪われた`;
+          } },
+      ],
+      ai: (s, n, d) => (nodeDef(s, s.nodes[d.node]) > d.str * 1.1 || s.nations[n].food < d.pay ? 1 : 0),
+    },
+    smith: {
+      title: '旅の鍛冶',
+      w: (s, n) => 2,
+      make: () => ({}),
+      text: () => '腕のいい鍛冶が通りかかった。木を出せば、槍を打っていくという。',
+      choices: [
+        { label: '槍を打ってもらう', sub: '木 −30、槍 +5', need: (s, n) => s.nations[n].wood >= 30,
+          fn: (s, n) => { s.nations[n].wood -= 30; s.nations[n].spears += 5; return '槍が5本増えた'; } },
+        { label: '断る', sub: '何も起きない', fn: () => '鍛冶は次の国へ向かった' },
+      ],
+      ai: (s, n) => (s.nations[n].wood >= 60 ? 0 : 1),
+    },
+    rain: {
+      title: '長雨',
+      w: (s, n) => 1.5,
+      make: () => ({}),
+      text: () => '雨がやまない。このままでは蔵の食料が傷む。',
+      choices: [
+        { label: '蔵を建て直す', sub: '木 −35', need: (s, n) => s.nations[n].wood >= 35, fn: (s, n) => { s.nations[n].wood -= 35; return '蔵を守りきった'; } },
+        { label: 'しのぐ', sub: '食料の4分の1が傷む', fn: (s, n) => { s.nations[n].food *= 0.75; return '食料の4分の1が傷んだ'; } },
+      ],
+      ai: (s, n) => (s.nations[n].wood >= 70 ? 0 : 1),
+    },
+    merchant: {
+      title: '商人',
+      w: (s, n) => 2,
+      make: () => ({}),
+      text: () => '海の向こうの商人が、品を取り替えないかと言ってきた。',
+      choices: [
+        { label: '木を食料に', sub: '木 −40、食料 +50', need: (s, n) => s.nations[n].wood >= 40, fn: (s, n) => { s.nations[n].wood -= 40; s.nations[n].food += 50; return '木40を食料50に替えた'; } },
+        { label: '食料を木に', sub: '食料 −40、木 +50', need: (s, n) => s.nations[n].food >= 40, fn: (s, n) => { s.nations[n].food -= 40; s.nations[n].wood += 50; return '食料40を木50に替えた'; } },
+        { label: '断る', sub: '何も起きない', fn: () => '商人は船に戻った' },
+      ],
+      ai: (s, n) => { const N = s.nations[n]; return N.wood > N.food + 60 && N.wood >= 40 ? 0 : N.food > N.wood + 80 && N.food >= 40 ? 1 : 2; },
+    },
+    guide: {
+      title: '顔の利く旅人',
+      w: (s, n) => (s.nodes.some((x) => x.owner < 0 && canEnvoy(s, n, x.id)) ? 2 : 0),
+      make: (s, n) => { const c = s.nodes.filter((x) => x.owner < 0 && canEnvoy(s, n, x.id)); return { node: c[Math.floor(rnd(s) * c.length)].id }; },
+      text: (s, n, d) => `${s.nodes[d.node].name}に顔の利く旅人が、口をきいてやろうと言う。`,
+      choices: [
+        { label: '頼む', sub: '食料 −10、なびき具合 +45', need: (s, n) => s.nations[n].food >= 10,
+          fn: (s, n, d) => {
+            const nd = s.nodes[d.node];
+            if (nd.owner >= 0) return '旅人の口ききは間に合わなかった';
+            s.nations[n].food -= 10; nd.infl[n] += 45;
+            return joinIfReady(s, n, nd) ? `${nd.name}が仲間になった` : `${nd.name}の人々の気持ちがこちらに傾いた`;
+          } },
+        { label: '断る', sub: '何も起きない', fn: () => '旅人は去った' },
+      ],
+      ai: () => 0,
+    },
+    plague: {
+      title: '流行り病',
+      w: (s, n) => (s.day > 120 ? 1 : 0),
+      make: (s, n) => { const own = ownNodes(s, n).sort((x, y) => y.pop - x.pop); return { node: own[0].id }; },
+      text: (s, n, d) => `${s.nodes[d.node].name}で病がはやりはじめた。`,
+      choices: [
+        { label: '薬草を配る', sub: '食料 −25、人口 −5%', need: (s, n) => s.nations[n].food >= 25,
+          fn: (s, n, d) => { s.nations[n].food -= 25; s.nodes[d.node].pop *= 0.95; return '病はおさまった'; } },
+        { label: '耐える', sub: '人口 −20%', fn: (s, n, d) => { s.nodes[d.node].pop *= 0.8; return `${s.nodes[d.node].name}の人が2割減った`; } },
+      ],
+      ai: (s, n) => (s.nations[n].food >= 60 ? 0 : 1),
+    },
+    vein: {
+      title: '鉱脈',
+      w: (s, n) => (s.era === 2 && s.nations[n].ironTech && ownNodes(s, n).some((x) => x.terrain === 'mountain') ? 2 : 0),
+      make: () => ({}),
+      text: () => '山で、質のいい鉱脈が見つかった。',
+      choices: [{ label: '掘り出す', sub: '鉄 +25', fn: (s, n) => { s.nations[n].iron += 25; return '鉄を25掘り出した'; } }],
+      ai: () => 0,
+    },
+  };
+  function choiceSub(c, s, n, d) { return typeof c.sub === 'function' ? c.sub(s, n, d) : c.sub; }
+  function choiceOK(c, s, n, d) { return !c.need || c.need(s, n, d); }
+  function applyEvent(s, n, key, d, i) {
+    const E = EVENTS[key];
+    let c = E.choices[i];
+    if (!c || !choiceOK(c, s, n, d)) c = E.choices.find((x) => choiceOK(x, s, n, d)) || E.choices[E.choices.length - 1];
+    return c.fn(s, n, d);
+  }
+  function eventsDay(s) {
+    for (const N of s.nations) {
+      if (!N.alive || s.day < (N.nextEv || 0)) continue;
+      N.nextEv = s.day + 40 + Math.floor(rnd(s) * 30);
+      if (!ownNodes(s, N.id).length) continue;
+      const keys = Object.keys(EVENTS), ws = keys.map((k) => EVENTS[k].w(s, N.id));
+      let r = rnd(s) * ws.reduce((a, b) => a + b, 0), key = keys[0];
+      for (let i = 0; i < keys.length; i++) { r -= ws[i]; if (r <= 0) { key = keys[i]; break; } }
+      const d = EVENTS[key].make(s, N.id);
+      if (isHuman(s, N.id)) s.pending.push({ type: 'event', ev: key, d });
+      else applyEvent(s, N.id, key, d, EVENTS[key].ai(s, N.id, d));
+    }
   }
 
   // ---- 一日 -----------------------------------------------------------
@@ -1236,6 +1391,7 @@
       if ((s.day + N.id) % 3 === 0) aiAct(s, N.id);
       if ((s.day + N.id * 2) % 10 === 0) { if (N.overlord < 0) aiDip(s, N.id); else aiVassal(s, N.id); }
     }
+    eventsDay(s);
     if (s.day % 10 === 0) { updateMet(s); opinionDrift(s); }
     checkEnd(s);
     return true;
@@ -1247,6 +1403,7 @@
 
   return {
     NAT, TERR, ERA, C,
+    EVENTS, choiceSub, choiceOK,
     newGame, step, econ, summary, dateOf, storeCap,
     root, rel, friendly, atWar, bloc, vassalsOf, aliveRoots, warsOf, alliesOf, D, borders,
     power, nodeDef, capOf, isCapital, milOf, pwOf, pwBloc, milBloc, threatOf, travelDays,

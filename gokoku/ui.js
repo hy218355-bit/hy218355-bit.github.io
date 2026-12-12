@@ -645,6 +645,15 @@
       case 'submit_offer': return sheet(`${f}が傘下に入りたいと言ってきた`, '<p>受ければ戦は終わる。相手は稼ぎの2割を納め、こちらの戦に従う。こちらが弱れば背くこともある。</p>', choice('resolve', 'yes', '受け入れる', '', 'pri') + choice('resolve', 'no', '断って戦いを続ける'));
       case 'submit_demand': return sheet(`${f}が「傘下に入れ」と迫っている`, '<p>入れば攻められなくなる。稼ぎの2割を納め、戦は宗主国に従う。力をつければ独立もできる。</p>', choice('resolve', 'yes', '傘下に入る') + choice('resolve', 'no', '断る', '', 'pri'));
       case 'conquer': return sheet(`${nat(p.loser).name}の都を落とした`, '<p>この国をどうするか。</p>', choice('resolve', 'vassal', '傘下にする', '都は返す。稼ぎの2割が届き、戦では味方になる。いつか背くかもしれない', 'pri') + choice('resolve', 'destroy', '滅ぼす', '都を奪う。残りの村は空白の地に戻り、他国からは恐れられる', 'warn'));
+      case 'event': {
+        const E = G.EVENTS[p.ev], N = S.nations[P];
+        const have = `<p class="sub">いまの蓄え：木 ${fl(N.wood)}・食料 ${fl(N.food)}・槍 ${N.spears}${N.ironTech ? `・鉄 ${fl(N.iron)}` : ''}</p>`;
+        const cs = E.choices.map((c, i) => {
+          const okc = G.choiceOK(c, S, P, p.d);
+          return `<button class="btn ${i === 0 && okc ? 'pri' : ''} ${okc ? '' : 'dim'}" data-act="resolve" data-v="${i}"${okc ? '' : ' disabled'}><b>${c.label}</b><small>${G.choiceSub(c, S, P, p.d)}${okc ? '' : '（足りない）'}</small></button>`;
+        }).join('');
+        return sheet(E.title, `<p>${E.text(S, P, p.d)}</p>${have}`, cs);
+      }
       case 'surrender': return sheet('都が落ちた', `<p>${nat(p.to).name}の兵が都に入った。道はふたつ。</p>`, choice('resolve', 'vassal', '傘下に入る', '都は返される。力を蓄えれば、いつか独立を狙える', 'pri') + choice('resolve', 'destroy', '滅びを選ぶ', 'ここで終わる', 'warn'));
     }
     return '';
@@ -659,6 +668,7 @@
       <li>敵の拠点に着いた兵は、まず数日取り囲む（壁があれば長く、都はさらに長い）。守る側はその間に、自分の領地のどこからでも兵を呼べる。勝てそうなら打って出てもいい。</li>
       <li>攻めてくる国は、その前に国境へ兵を集める（「構」の印）。支度は${G.C.OMEN}日ほど。その間に守りを固めたり、贈り物をしたりすれば、思いとどまることもある。</li>
       <li>地図の下の「次」の札は、次にやるとよいことの助言。押すとその場所に飛ぶ。</li>
+      <li>ときどき出来事が起きる（豊作・流れ者・山賊・旅の鍛冶・商人など）。どうするかを選ぶ。</li>
       <li>敵が攻めてきたら時が止まる（「国」の札で切れる）。地図の上の赤い札を押すと、狙われた拠点に飛ぶ。</li>
       <li>時が進むと時代が変わる。開拓の時代で土地を広げ、鉄の時代で鉄剣を打てる。鉄は山でしか掘れない。</li>
       <li><b>外交</b>の札で同盟・宣戦・和平ができる。同盟国を攻めれば裏切りになり、すべての国の信用を失う。</li>
