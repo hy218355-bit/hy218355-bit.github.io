@@ -167,17 +167,17 @@
     drawTop();
     const P = s.posOf[ui.me];
     const desc = [
-      { h: '中央寄り', y: '攻めの拠点', tip: '中つ原の一つ手前。両隣の国との山に接し、中つ原へは一歩。そのぶん攻められやすい。都に兵+3・鉄の兵+1、鉄+2' },
+      { h: '中央寄り', y: '攻めの拠点', tip: '空き地を一つ挟んで中つ原に向かう。両隣の国との山にも接し、そのぶん攻められやすい。都に兵+3・鉄の兵+1、鉄+2' },
       { h: '中ほど', y: 'どちらにも', tip: '自国の土地に挟まれ、敵と直に接しない。都に兵+2、食料+2・木+1' },
       { h: '辺縁', y: '守りと内政の拠点', tip: '島の外れ。隣国とは両脇の浜でだけ接する。一つ内側の土地に砦と兵+1、食料+3・木+2' },
     ];
     const LB = ['内', '中', '外'];
     const badges = P.map((id, i) => { const S = s.spaces[id]; return { x: S.x - 5.2, y: S.y, label: LB[i], i }; });
     const sv = spView(s.spaces);
-    drawBoard({ sp: sv, hiIds: s.landOf[ui.me], badges, marks: [P[ui.pos]], names: [] });
-    $('note').innerHTML = `<span>${NAT[ui.me].name}の土地は中央から外へ一直線に四つ。中つ原のすぐ隣には都を置けない</span>`;
+    drawBoard({ sp: sv, hiIds: s.landOf[ui.me].concat([s.innerOf[ui.me]]), badges, marks: [P[ui.pos]], names: [] });
+    $('note').innerHTML = `<span>${NAT[ui.me].name}の土地は一直線に三つ。その内側、中つ原の隣は空き地</span>`;
     $('panel').innerHTML = `<div class="card"><h2>都の位置を選ぶ</h2>
-      <p class="hint">中つ原のすぐ隣を除く三か所から選ぶ。選んだ場所が都になり、兵を厚く置く。ほかの国も同時に選び、すぐ公開される。</p>
+      <p class="hint">中つ原の隣の空き地には置けない。自国の三か所から選ぶ。選んだ場所が都になり、兵を厚く置く。ほかの国も同時に選び、すぐ公開される。</p>
       <div class="lines3">${desc.map((d, i) => `<button class="line-opt${i === ui.pos ? ' on' : ''}" data-act="pos" data-v="${i}"><span class="lt">${LB[i]}</span><b>${d.h}<small>　${d.y}</small></b><small>${d.tip}</small></button>`).join('')}</div>
       <button class="go" data-act="start">ここに都を置いて始める</button></div>`;
   }

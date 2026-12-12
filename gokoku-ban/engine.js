@@ -40,7 +40,7 @@
     FORT_WOOD: 3, FORT_DEF: 2, CAP_DEF: 3, FORGE_MAX: 4,
     ENVOY_FOOD: 2, ENVOY_CUT: 2,
     ALLY_FOOD: 1,
-    MIL_COAST: 3, MIL_MOUNT: 3, MIL_HUB: 5,
+    MIL_INNER: 2, MIL_COAST: 3, MIL_MOUNT: 3, MIL_HUB: 5,
     WIN_CAPS: 3, CLAIM_FROM: 4,
     VP_CAP: 3, VP_SPACE: 1, VP_VASSAL: 2, VP_INFAMY: 2,
   };
@@ -70,7 +70,7 @@
   function overlordOf(s, n) { if (s.capOf[n] == null) return -1; const c = s.spaces[s.capOf[n]]; return c.owner !== n && c.owner >= 0 ? c.owner : -1; }
 
   // ---- 盤（リアルタイム版と同じ島） ------------------------------------
-  // 席ごとに、中央から外へ一直線に四つの土地が並ぶ。中つ原のすぐ隣を除いた三か所のどれかに開始時に都を置く。
+  // 席ごとに、中央から外へ一直線に四つの土地が並ぶ。中つ原のすぐ隣は空き地で、残る三か所（自国の土地）のどれかに開始時に都を置く。
   // 隣の席とのあいだには山（内寄り）と浜（外寄り）があり、島の真ん中に中つ原がある。
   function buildBoard(s) {
     const used = {};
@@ -91,7 +91,7 @@
     for (let k = 0; k < 5; k++) {
       const n = perm[k], th = -90 + 72 * k;
       // 中つ原に接する一番内側（i）には都を置けない。都は a・b・h から選ぶ
-      const i = add({ terr: 'plain', home: n }, 16, th);
+      const i = add({ terr: 'plain', mil: C.MIL_INNER }, 16, th); // 中つ原の隣は空き地
       const a2 = add({ terr: 'plain', home: n }, 26, th);
       const c = add({ terr: 'field', home: n }, 36.5, th);
       const h = add({ terr: homeT[k], home: n }, 48, th);
@@ -99,7 +99,8 @@
       const m = add({ terr: 'mine', kind: 'border', mil: C.MIL_MOUNT }, 30, th + 36);
       ids[k] = { i, c, h, o, m };
       s.posOf[n] = [a2, c, h];
-      s.landOf[n] = [i, a2, c, h];
+      s.landOf[n] = [a2, c, h];
+      s.innerOf[n] = i;
     }
     const E = (a, b) => s.edges.push([a, b]);
     for (let k = 0; k < 5; k++) {
@@ -122,7 +123,7 @@
       seed: (opts.seed != null ? opts.seed : Math.random() * 2147483647) | 0,
       turn: 0, era: 0, phase: 'place', // place → plan → (resolve) → plan … → over
       player: opts.player != null ? opts.player : -1,
-      spaces: [], edges: [], adj: [], capOf: [], posOf: [], landOf: [], seat: [],
+      spaces: [], edges: [], adj: [], capOf: [], posOf: [], landOf: [], innerOf: [], seat: [],
       ally: [0, 1, 2, 3, 4].map(() => [false, false, false, false, false]),
       offers: [], // {from,to,turn}
       nations: NAT.map(() => ({ alive: true, f: C.START_FOOD, w: C.START_WOOD, i: 0, infamy: 0, hubVp: 0, pos: -1, trust: [0, 0, 0, 0, 0] })),
