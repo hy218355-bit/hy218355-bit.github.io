@@ -25,6 +25,15 @@
 
   const ERA = ['木の時代', '開拓の時代', '鉄の時代'];
 
+  // 難しさ。me：プレイヤーの国の採れ高、ai：AI の国の採れ高、hate：AI がプレイヤーを狙う気持ち、omen：開戦の支度の日数
+  const DIFF = {
+    easy: { label: 'やさしい', me: 1.3, ai: 1, hate: -0.35, omen: 30 },
+    normal: { label: 'ふつう', me: 1, ai: 1, hate: 0, omen: 20 },
+    hard: { label: 'むずかしい', me: 1, ai: 1.15, hate: 0.15, omen: 15 },
+  };
+  function diffOf(s) { return DIFF[s.diff] || DIFF.normal; }
+  function prodMul(s, n) { if (s.player < 0) return 1; const d = diffOf(s); return n === s.player ? d.me : d.ai; }
+
   // ---- 調整用の数値 ---------------------------------------------------
   const C = {
     WOOD: 0.07, FOOD: 0.12, IRON: 0.03, WORK: 0.06,
@@ -126,6 +135,7 @@
       seed: (opts.seed != null ? opts.seed : (Math.random() * 2147483647)) | 0,
       day: 0, era: 0,
       player: opts.player == null ? -1 : opts.player,
+      diff: opts.diff || 'normal',
       auto: false,
       nodes: [], edges: [], adj: [], nations: [], armies: [], dip: [], op: [],
       log: [], logSeq: 0, pending: [], over: null, met: [],
@@ -259,7 +269,7 @@
     for (const a of s.armies) if (a.owner === n) sol += a.sp + a.ir;
     const j = N.jobs;
     const fw = Math.max(0, 1 - j.food - j.smith - j.mine);
-    const wm = n === 2 ? 1.2 : 1, fm = n === 1 ? 1.2 : 1;
+    const pm = prodMul(s, n), wm = (n === 2 ? 1.2 : 1) * pm, fm = (n === 1 ? 1.2 : 1) * pm;
     const ironOK = N.ironTech && mount > 0;
     const ext = 1 + 0.05 * Math.max(0, bases - 6);
     return {
@@ -267,7 +277,7 @@
       wood: wb * fw * C.WOOD * wm,
       food: fb * j.food * C.FOOD * fm,
       foodAt1: fb * C.FOOD * fm,
-      iron: ironOK ? pop * j.mine * C.IRON * (0.5 + 0.5 * Math.min(mount, 3)) : 0,
+      iron: ironOK ? pop * j.mine * C.IRON * (0.5 + 0.5 * Math.min(mount, 3)) * pm : 0,
       work: pop * j.smith * C.WORK,
       cons: (pop * C.EAT_POP + sol * C.EAT_SOL) * ext,
     };
@@ -741,7 +751,7 @@
         if (des > bd) { bd = des; best = b; }
       }
       if (best >= 0 && rnd(s) < 0.5) {
-        N.plan = { t: best, at: s.day + C.OMEN };
+        N.plan = { t: best, at: s.day + diffOf(s).omen };
         log(s, `斥候の知らせ：${nm(a)}が${nm(best)}との国境に兵を集めている`, 'omen', [a, best]);
       }
     }
@@ -757,6 +767,7 @@
     }
     let des = (my / their) * (0.6 + 0.8 * P.aggr) - s.op[a][b] / 200 - 1.4 + Math.min(0.6, (s.day - Math.max(N.lastWar, C.WAR_FROM)) / 1200);
     if (th === b) des += 0.25 + (warsOf(s, b).length ? 0.2 : 0);
+    if (s.player >= 0 && b === root(s, s.player)) des += diffOf(s).hate;
     if (nWars) des -= 0.4;
     if (aliveRoots(s).length === 2) des += 0.4;
     return des;
@@ -1516,7 +1527,7 @@
 
   return {
     NAT, TERR, ERA, C,
-    EVENTS, choiceSub, choiceOK,
+    EVENTS, choiceSub, choiceOK, DIFF, diffOf,
     newGame, step, econ, summary, dateOf, storeCap,
     root, rel, friendly, atWar, bloc, vassalsOf, aliveRoots, warsOf, alliesOf, D, borders,
     power, nodeDef, capOf, isCapital, milOf, pwOf, pwBloc, milBloc, threatOf, travelDays,

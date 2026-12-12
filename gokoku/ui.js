@@ -18,7 +18,7 @@
   let P = -1;        // プレイヤーの国（観戦なら -1）
   const ui = {
     sel: -1, tab: 'base', frac: 1, speed: 0.5, lastSpeed: 0.5, seen: {}, autoPause: true, advise: true, fx: [], marks: [], hover: -1, lastLog: 0, toasts: [], down: false, dirty: false,
-    acc: 0, last: 0, pick: 0, paneHtml: '', veilKey: '', confirm: null, notice: [], help: false,
+    acc: 0, last: 0, pick: 0, diff: 'normal', paneHtml: '', veilKey: '', confirm: null, notice: [], help: false,
     colors: null, frame: 0, started: false,
   };
 
@@ -546,7 +546,7 @@
     if (S.era === 2 && !N.ironTech) h += `<div class="row">${B('iron', '製鉄を学ぶ', `木${G.C.IRON_W} 食${G.C.IRON_F}`, {}, 'pri' + (N.wood < G.C.IRON_W || N.food < G.C.IRON_F ? ' dim' : ''))}</div><p class="sub">学んだうえで山の拠点を持つと、鉄が掘れる。${e.mount ? '' : 'いまは山を持っていない。'}</p>`;
     else if (S.era < 2) h += `<p class="sub">${S.era === 0 ? '開拓の時代：土地を広げ、石垣を積める。' : '鉄の時代：製鉄を学び、鉄剣と城壁を作れる。'}</p>`;
     h += '</div>';
-    h += `<div class="group"><h3>設定</h3><div class="toggle"><span>敵が攻めてきたら時を止める</span><span class="seg"><button data-act="autopause" data-v="1" aria-pressed="${ui.autoPause}">入</button><button data-act="autopause" data-v="0" aria-pressed="${!ui.autoPause}">切</button></span></div><div class="toggle"><span>次の一手の助言を出す</span><span class="seg"><button data-act="advise" data-v="1" aria-pressed="${ui.advise}">入</button><button data-act="advise" data-v="0" aria-pressed="${!ui.advise}">切</button></span></div></div>`;
+    h += `<div class="group"><h3>設定（難しさ：${G.diffOf(S).label}）</h3><div class="toggle"><span>敵が攻めてきたら時を止める</span><span class="seg"><button data-act="autopause" data-v="1" aria-pressed="${ui.autoPause}">入</button><button data-act="autopause" data-v="0" aria-pressed="${!ui.autoPause}">切</button></span></div><div class="toggle"><span>次の一手の助言を出す</span><span class="seg"><button data-act="advise" data-v="1" aria-pressed="${ui.advise}">入</button><button data-act="advise" data-v="0" aria-pressed="${!ui.advise}">切</button></span></div></div>`;
     return h;
   }
   function paneWatch() {
@@ -691,7 +691,7 @@
   function overSheet() {
     const o = S.over, w = o.winner >= 0 ? nat(o.winner).name : '';
     const d = G.dateOf(o.day).text;
-    const stats = `<p class="sub">${d}・戦 ${S.stats.wars} 回・裏切り ${S.stats.betrayals} 回・滅びた国 ${S.stats.destroyed}</p>`;
+    const stats = `<p class="sub">${G.diffOf(S).label}・${d}・戦 ${S.stats.wars} 回・裏切り ${S.stats.betrayals} 回・滅びた国 ${S.stats.destroyed}</p>`;
     const again = choice('over', 'again', 'もう一度', '', 'pri');
     if (o.result === 'win') return sheet('天下統一', `<p>${w}が島をひとつにまとめた。</p>${stats}`, again);
     if (o.result === 'vassal') return sheet('傘下のまま、世は定まった', `<p>${w}が天下を取り、あなたの国はその下で生き延びた。</p>${stats}`, again);
@@ -792,7 +792,8 @@
         if (d.v === 'watch') { S.player = -1; P = -1; S.over = null; G.checkEnd(S); ui.speed = 1.25; return refresh(); }
         clearSave(); return showStart();
       case 'pick': ui.pick = +d.n; return renderStart();
-      case 'start': return begin(G.newGame({ player: ui.pick }), true);
+      case 'diff': ui.diff = d.v; try { localStorage.setItem('gokoku-diff', d.v); } catch (e) { /* 無視 */ } return renderStart();
+      case 'start': return begin(G.newGame({ player: ui.pick, diff: ui.diff }), true);
       case 'watch': return begin(G.newGame({ player: -1 }), false);
       case 'continue': { const o = loadSave(); if (o) begin(o, false); return; }
     }
@@ -896,12 +897,15 @@
     const el = $('#pick');
     el.innerHTML = G.NAT.map((n, k) => `<button data-act="pick" data-n="${k}" aria-pressed="${k === ui.pick}" style="--c:${n.color}">
       <span class="piece cap" style="--c:${n.color}">${n.short.charAt(0)}</span><span><b>${n.name}</b>　${n.trait}<small>${n.desc}</small></span></button>`).join('');
+    const DD = { easy: '採れ高が3割多く、AI はあまり狙ってこない。支度にも30日かかる', normal: 'AI 同士と同じ条件', hard: 'AI の採れ高が15%多く、こちらを狙いやすい。支度は15日' };
+    $('#diff').innerHTML = `<span class="seg" role="group" aria-label="難しさ">${Object.keys(G.DIFF).map((k) => `<button data-act="diff" data-v="${k}" aria-pressed="${ui.diff === k}">${G.DIFF[k].label}</button>`).join('')}</span><small class="sub">${DD[ui.diff]}</small>`;
     const go = $('#go');
     go.style.setProperty('--c', G.NAT[ui.pick].color);
     go.innerHTML = `<button class="btn pri" data-act="start">${G.NAT[ui.pick].name}で始める</button>` +
       (loadSave() ? '<button class="btn" data-act="continue">つづきから</button>' : '') +
       '<button class="btn" data-act="watch">観戦する<small>五国ともAIに任せる</small></button>';
   }
+  try { const v = localStorage.getItem('gokoku-diff'); if (v && G.DIFF[v]) ui.diff = v; } catch (e) { /* 無視 */ }
   function showStart() {
     ui.started = false; ui.help = false; ui.confirm = null; ui.notice = [];
     $('#start').hidden = false;
