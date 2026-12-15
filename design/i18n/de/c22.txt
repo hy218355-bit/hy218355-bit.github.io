@@ -18,3 +18,5 @@ ba43046ca0 Der Kauf konnte nicht abgeschlossen werden. Bitte versuche es später
 344990c6cd {0} weitere Stücke
 5678ed1893 Auch künftige Stücke
 8c7aa88d56 Einmalig zahlen
+7d2300e004 Diese Woche passt „Automatisch“. Tippe auf „Eine Woche trainieren“, um mit dem Training zu beginnen.
+20968f575a Die Band hat sich verbessert: {0}

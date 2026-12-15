@@ -18,3 +18,5 @@ ba43046ca0 Pembelian tidak dapat diselesaikan. Coba lagi nanti.
 344990c6cd {0} lagu lagi
 5678ed1893 Termasuk lagu baru nanti
 8c7aa88d56 Bayar sekali saja
+7d2300e004 Minggu ini biarkan saja Otomatis. Ketuk “Latihan seminggu” untuk memulai latihan.
+20968f575a Band berkembang: {0}

@@ -907,10 +907,20 @@ function renderWeek(){
   const intro=$('#week .plan > p.small:first-child');
   if(intro){ $('#h-week').insertAdjacentHTML('beforeend', '<button class="help-button" type="button"'+tipAttr('今週の練習',intro.textContent)+'>?</button>');intro.hidden=true; }
   for(const focus of document.querySelectorAll('#week .focus')){const desc=focus.querySelector(':scope>.small'),label=focus.querySelector(':scope>span:first-child');if(desc&&label){label.setAttribute('data-tip',desc.textContent);label.setAttribute('data-tipname',label.textContent);label.setAttribute('role','button');label.tabIndex=0;desc.hidden=true;}}
-  if(!foundingYear(S) || S.week > GUIDE_WEEKS) return;
+  renderGuide();
+}
+// 光る金のボタンは一度に1つ。朝野先生のボタンが先のときは、そちらだけを光らせる
+function renderGuide(){
   const w = $('#week');
+  document.querySelectorAll('.btn.guide').forEach(b => b.classList.remove('guide'));
+  const lead = onboardingLead(), growth = onboardingGrowth(), next = $('#onboarding [data-onboard="next"]');
+  document.documentElement.classList.toggle('onboarding-lead', lead || !!growth);
+  next?.classList.toggle('primary', lead);
+  next?.classList.toggle('quiet', !lead);
+  if(lead || growth){ (growth || next)?.classList.add('guide'); return; }
+  if(!foundingYear(S) || S.week > GUIDE_WEEKS || onboardingTarget()) return;
   const b = GUIDE_ACTS.map(a => w.querySelector(`[data-act="${a}"]:not([disabled])`)).find(Boolean)
-    || (!onboardingActive() && w.querySelector('.tag.fit ~ .row [data-act="choose"]')) || w.querySelector('[data-act="choose"]');
+    || (onboardingActive() ? U.onboardingPiece && !pieceLocked(U.onboardingPiece) && w.querySelector(`[data-piece-card="${U.onboardingPiece}"] [data-act="choose"]`) : w.querySelector('.tag.fit ~ .row [data-act="choose"]')) || w.querySelector('[data-act="choose"]');
   b?.classList.add('guide');
 }
 // 案内は短いひと言だけを見せ、説明は顔を押して開く。ゲームを止める表示にはしない。
@@ -918,7 +928,9 @@ function renderAdvisor(){
   if(onboardingActive() && !S.pending) return;
   const w = $('#week'), h = advisorHint(S, U.lineup);
   const key = `${S.recruitSeed}:${S.year}:${S.week}:${S.phase}:${h.key}`;
-  w.insertAdjacentHTML('afterbegin', `<details class="advisor" data-advisor="${esc(h.key)}"${U.advisorOpen === key ? ' open' : ''}><summary><img src="img/advisor-asano.webp" width="56" height="56" alt="" decoding="async"><span><small>副顧問・朝野先生</small><b>${esc(h.line)}</b></span>${uiIcon('chevron')}</summary><div class="advisor-message"><p>${esc(h.text)}</p></div></details>`);
+  // 部員の話があるときは、その下に置く（選ぶところを先頭に残す）
+  const html = `<details class="advisor" data-advisor="${esc(h.key)}"${U.advisorOpen === key ? ' open' : ''}><summary><img src="img/advisor-asano.webp" width="56" height="56" alt="" decoding="async"><span><small>副顧問・朝野先生</small><b>${esc(h.line)}</b></span>${uiIcon('chevron')}</summary><div class="advisor-message"><p>${esc(h.text)}</p></div></details>`, story = w.querySelector(':scope>.week-story');
+  if(story) story.insertAdjacentHTML('afterend', html); else w.insertAdjacentHTML('afterbegin', html);
   w.querySelector('.advisor').addEventListener('toggle', e => {
     if(e.target.isConnected) U.advisorOpen = e.target.open ? key : null;
   });
@@ -988,27 +1000,32 @@ function renderWeekBody(){
     w.innerHTML = `<div class="event"><span class="tag">${ev.title}</span><span>${ev.text}</span></div><div class="menu"><button class="mbtn wide" type="button" data-act="test"><b>テスト勉強に集中する</b><span>1週すすむ・体力が回復</span></button></div>`;
     return;
   }
-  const parts = [weekResHtml()];
+  // 部員の話（できごと・相談・行事）は、選ぶところなので先頭に置く。先週の成果と今週の予定はそのあと
+  const story = [], parts = [weekResHtml()];
+  const page = () => (story.length ? `<div class="week-story">${story.join('')}</div>` : '') + parts.join('');
   if(ev) parts.push(`<div class="event"><span class="tag">${ev.title}</span><span>${ev.text}</span></div>`);
   // 部員のできごと：対応を選ぶまで、今週の練習は決められない
   const epv = episodeView(S);
   if(epv){
-    const who = [epv.m, epv.o].filter(Boolean).map(x => `${x.grade}年・${esc(instOf(x))}・${esc(x.name)}`).join('　');
-    parts.push(`<div class="episode"><div class="head"><span class="tag">できごと</span><span class="who">${who}</span></div><p class="txt">${esc(epv.text)}</p>
-      <p class="small">顧問として、どうする？</p><div class="choices">${epv.choices.map(c => `<button class="mbtn" type="button" data-ep="${c.k}"><b>${esc(c.label)}</b></button>`).join('')}</div></div>`);
-    w.innerHTML = parts.join('');
+    const people = [epv.m, epv.o].filter(Boolean), pair = people.length > 1;
+    story.push(`<div class="episode consult must"><div class="head${pair ? ' story-pair' : ''}">${people.map(x => `<div class="story-person" data-story-member="${esc(x.id)}">${memberFace(x, pair ? 44 : 56)}${storyName(x, pair ? '' : 'できごと')}</div>`).join('')}</div><p class="txt">${esc(epv.text)}</p>
+      <div class="choices" role="group" aria-label="顧問として、どうする？">${epv.choices.map(c => `<button class="mbtn" type="button" data-ep="${c.k}"><b>${esc(c.label)}</b>${uiIcon('chevron')}</button>`).join('')}</div></div>`);
+    w.innerHTML = page();
     weekResAnimate(w);
     return;
   }
   // 決めたあとの様子と、何が変わったか
   const effHtml = x => x.fx ? '' : (x.effects || x.gains || []).map(g => `<span class="gain">${esc(g)}</span>`).join('');
-  if(S.lastEpisode) parts.push(`<p class="epres"><b>${esc(S.lastEpisode.choice)}</b>${esc(S.lastEpisode.result)}${effHtml(S.lastEpisode)}</p>${changeCard(S.lastEpisode.fx)}`);
+  if(S.lastEpisode){
+    const people = U.epResult?.key === episodeResultKey() ? U.epResult.ids.map(memberById).filter(Boolean) : [];
+    story.push(`<div class="consult-result">${people.length ? `<div class="story-faces">${people.map(m => memberFace(m, 36)).join('')}</div>` : ''}<p class="epres"><b>${esc(S.lastEpisode.choice)}</b>${esc(S.lastEpisode.result)}${effHtml(S.lastEpisode)}</p></div>${changeCard(S.lastEpisode.fx)}`);
+  }
   const cv = consultView(S);
-  if(cv) parts.push(`<div class="episode consult"><div class="head">${memberFace(cv.m,56)}<div class="consult-person"><span class="tag">相談</span><b>${esc(cv.m.name)}</b><span class="who">${cv.m.seat?instrumentIcon(SEAT[cv.m.seat].inst):''}${cv.m.grade}年・${esc(instOf(cv.m))}${skillChips(cv.m)}</span></div><button class="help-button" type="button" aria-label="相談"${tipAttr('相談',`答え方で、${kun(cv.m)}の育ち方が変わる。答えずに練習を進めると、この相談は流れる。`)}>?</button></div><p class="txt">${esc(cv.text)}</p>
+  if(cv) story.push(`<div class="episode consult"><div class="head">${memberFace(cv.m,56)}${storyName(cv.m, '相談', skillChips(cv.m))}<button class="help-button" type="button" aria-label="相談"${tipAttr('相談',`答え方で、${kun(cv.m)}の育ち方が変わる。答えずに練習を進めると、この相談は流れる。`)}>?</button></div><p class="txt">${esc(cv.text)}</p>
     <div class="choices">${cv.choices.map(c => `<button class="mbtn" type="button" data-cs="${c.k}"><b>${esc(c.label)}</b>${uiIcon('chevron')}</button>`).join('')}</div></div>`);
   if(S.lastConsult){
     const speakers=S.members.filter(m=>m.name===S.lastConsult.who||m.originalName===S.lastConsult.who),speaker=speakers.length===1?speakers[0]:null;
-    parts.push(`<div class="consult-result">${speaker?memberFace(speaker,36):''}<p class="epres"><b>${esc(S.lastConsult.choice)}</b>${esc(S.lastConsult.result)}${effHtml(S.lastConsult)}</p></div>${changeCard(S.lastConsult.fx)}`);
+    story.push(`<div class="consult-result">${speaker?memberFace(speaker,36):''}<p class="epres"><b>${esc(S.lastConsult.choice)}</b>${esc(S.lastConsult.result)}${effHtml(S.lastConsult)}</p></div>${changeCard(S.lastConsult.fx)}`);
   }
   // 行事の誘い：連れて行く部員を選ぶ（★は、行くと特に伸びる子）
   const ov = outingView(S);
@@ -1022,15 +1039,15 @@ function renderWeekBody(){
       .map(([sc, l]) => `<div class="out-section"><b class="oplab">${instrumentIcon(SEATS.find(s=>s.sec===sc.id).inst)}${sc.name}</b><div class="out-grid">${l.map(chip).join('')}</div></div>`).join('');
     const fitMs = seated(S).filter(m => ov.fit.has(m.id)), rest = seated(S).filter(m => !ov.fit.has(m.id));
     const k = U.outPick.size;
-    parts.push(`<div class="episode outing" data-selected="${k>0}"><div class="head"><span class="tag">行事</span><span class="who">${esc(ov.o.title)}</span><button class="help-button" type="button" aria-label="行事の見方"${tipAttr('行事',`★は、行くと特に伸びる部員。${ov.o.fitText.replace(/。+$/,'')}。選ばずに練習を進めると、この話は流れる。`)}>?</button></div><p class="txt">${esc(outingText(ov.o, S))}</p>
+    story.push(`<div class="episode outing" data-selected="${k>0}"><div class="head"><span class="tag">行事</span><span class="who">${esc(ov.o.title)}</span><button class="help-button" type="button" aria-label="行事の見方"${tipAttr('行事',`★は、行くと特に伸びる部員。${ov.o.fitText.replace(/。+$/,'')}。選ばずに練習を進めると、この話は流れる。`)}>?</button></div><p class="txt">${esc(outingText(ov.o, S))}</p>
       ${fitMs.length?`<span class="out-legend">${uiIcon('star')}特に伸びる</span>`:''}
       ${bySec(fitMs)}${rest.length ? `<details class="opmore" data-outmore${U.outMore ? ' open' : ''}><summary>${fitMs.length ? 'ほかの部員から選ぶ' : '部員から選ぶ'}（${rest.length}人）</summary>${bySec(rest)}</details>` : ''}
       <div class="outing-actions"><div class="out-selection"><span class="out-selected-faces" aria-hidden="true"></span><b id="outingCount" role="status" aria-live="polite"></b></div><div class="out-action-buttons"><button class="btn primary" type="button" data-act="outing" disabled>部員を選ぶ</button><button class="btn quiet" type="button" data-out-cancel hidden>やめる</button></div></div></div>`);
   }
-  if(S.lastOuting){const people=outingResultPeople(),last=S.lastOuting,gains=effHtml(last);parts.push(`<div class="outing-result">${people.length?`<div class="out-result-faces">${people.map(m=>`<span data-out-result="${esc(m.id)}" title="${esc(m.name)}">${memberFace(m,36)}</span>`).join('')}</div>`:''}<p class="epres"><b tabindex="-1" data-out-result-title>${esc(last.title)}${last.who&&!String(last.result||'').includes(last.who)?`（${esc(last.who)}）`:''}</b>${esc(last.result)}</p>${changeCard(last.fx)}${gains?`<details class="outing-gains"${U.outGains?.key===outingResultKey()&&U.outGains.open?' open':''}><summary>変わったこと</summary><div>${gains}</div></details>`:''}</div>`);}
+  if(S.lastOuting){const people=outingResultPeople(),last=S.lastOuting,gains=effHtml(last);story.push(`<div class="outing-result">${people.length?`<div class="out-result-faces">${people.map(m=>`<span data-out-result="${esc(m.id)}" title="${esc(m.name)}">${memberFace(m,36)}</span>`).join('')}</div>`:''}<p class="epres"><b tabindex="-1" data-out-result-title>${esc(last.title)}${last.who&&!String(last.result||'').includes(last.who)?`（${esc(last.who)}）`:''}</b>${esc(last.result)}</p>${changeCard(last.fx)}${gains?`<details class="outing-gains"${U.outGains?.key===outingResultKey()&&U.outGains.open?' open':''}><summary>変わったこと</summary><div>${gains}</div></details>`:''}</div>`);}
   parts.push(planHtml(ev));
   if(!tuneDone(S)) parts.push(`<div class="tgrow"><button class="btn small" type="button" data-act="tunegame">♪ 耳でチューニング</button><span class="small">週に1回。チューナーの音と部員の音を重ねて、うなりが消えるところまで高さを合わせる。合わせた部員の音程が上がる</span></div>`);
-  w.innerHTML = parts.join('');
+  w.innerHTML = page();
   animateChangeCards(w);
   updateOutingSelection();
   w.querySelector('.outing-gains')?.addEventListener('toggle',e=>{if(e.target.isConnected)U.outGains={key:outingResultKey(),open:e.target.open};});
@@ -1042,6 +1059,19 @@ function renderWeekBody(){
     (U.closedSecs ||= new Set())[d.open?'delete':'add'](d.dataset.sec);
   }));
   weekResAnimate(w);
+}
+// できごとと相談で、顔の横に出す名前・学年・楽器
+const storyName = (m, tag, more = '') => `<div class="consult-person">${tag ? `<span class="tag">${tag}</span>` : ''}<b>${esc(m.name)}</b><span class="who">${m.seat ? instrumentIcon(SEAT[m.seat].inst) : ''}${m.grade}年・${esc(instOf(m))}${more}</span></div>`;
+// できごとの結果に添える顔。画面だけで覚え、セーブには足さない
+const episodeResultKey = () => S.lastEpisode ? `${S.recruitSeed || 0}:${S.year}:${S.week}:${S.lastEpisode.text}` : '';
+// 週が進んだら先頭へ戻す。答えのボタンが下にかくれるときだけ、顔を残したまま少し送る
+function revealWeek(){
+  scrollTo(0, 0);
+  const card = $('#week .week-story .episode.consult');
+  if(!card || !narrow.matches || tabHidden('week')) return;
+  const r = card.getBoundingClientRect(), bars = [...document.querySelectorAll('.tabbar, #mini:not([hidden]), #week .plan>.transport')].filter(el => getComputedStyle(el).position === 'fixed');
+  const floor = Math.min(innerHeight, ...bars.map(el => el.getBoundingClientRect().top)) - 8;
+  if(r.bottom > floor) scrollTo(0, Math.max(0, Math.min(r.bottom - floor, r.top - 12)));
 }
 // 選ぶ間は画面だけを描き直し、確定するまで行事の効果を保存しない。
 function updateOutingSelection(){
@@ -1156,7 +1186,9 @@ function fxMoments(){
   }
   if(S.mileUp?.length){
     const ms = S.mileUp; delete S.mileUp; save(S);
-    for(const x of ms) fxShow({kind: 'cut', sound: 'mile', html: fxCutHtml('部の節目', `部の${STAT_LABEL[x.k]}が${x.at}に`, '', x.text)});
+    // 数字は出さない。同じ週にいくつか越えたら1枚にまとめ、いちばん進んだひと言を添える
+    const keys = STAT_KEYS.filter(k => ms.some(x => x.k === k)), best = ms.reduce((a, x) => x.at >= a.at ? x : a);
+    fxShow({kind: 'cut', sound: 'mile', html: fxCutHtml('部の節目', `部の${keys.map(k => STAT_LABEL[k]).join('・')}が育った`, '', best.text)});
   }
 }
 // 練習の結果：すすめる前の部の様子を写しておき、週のはじめに「先週の練習の成果」として、伸びたぶんを数え上げて見せる
@@ -1222,14 +1254,14 @@ function weekResHtml(){
   const top = S.members.filter(m => b.ms[m.id] != null).map(m => ({m, d: avgStat(m) - b.ms[m.id]})).filter(x => x.d >= 0.5).sort((x, y) => y.d - x.d).slice(0, 3);
   const canPlan = !episodeView(S);
   return `<div class="weekres"><b>${r.n > 1 ? `この${r.n}週の練習の成果` : '先週の練習の成果'}</b>
-    ${rows.map(([nm, a, v]) => `<div class="wr"><span class="nm">${nm}</span><span class="track"><span class="fill" style="width:${clamp(start ? a : v, 0, 100)}%;${rankFill(v)}" data-to="${clamp(v, 0, 100)}"></span></span>${rankBadge(v, v > a && rankOf(a) !== rankOf(v))}</div>`).join('')}
+    <div class="wr-grid">${rows.map(([nm, a, v]) => `<div class="wr"><span class="nm">${nm}</span><span class="track"><span class="fill" style="width:${clamp(start ? a : v, 0, 100)}%;${rankFill(v)}" data-to="${clamp(v, 0, 100)}"></span></span>${rankBadge(v, v > a && rankOf(a) !== rankOf(v))}</div>`).join('')}</div>
     ${top.length ? `<div class="wr-members"><small>よく伸びた</small><div class="wr-people">${top.map(({m}) => {
       // 上がったランクがあれば優先し、同じランクの中で伸びた週は今のランクだけを見せる。
       const gains = STAT_KEYS.map(k => ({k, before: b.stats?.[m.id]?.[k], now: m.stats[k]})).filter(x => x.before != null && x.now > x.before)
         .sort((a, b) => Number(rankOf(b.before) !== rankOf(b.now)) - Number(rankOf(a.before) !== rankOf(a.now)) || (b.now - b.before) - (a.now - a.before));
       const best = gains[0], up = best && rankOf(best.before) !== rankOf(best.now);
       const changeLabel = best ? `${STAT_LABEL[best.k]} ${up ? rankOf(best.before)+'から' : ''}${rankOf(best.now)}` : '';
-      return `<${canPlan?'button type="button"':'div'} class="wr-person"${canPlan?` data-practice-member="${esc(m.id)}" data-practice-source="growth" aria-label="${esc(m.name)} ${changeLabel}、今週の練習を見る"`:''}>${memberFace(m,40)}<b>${esc(m.name)}</b>${best ? `<small>${STAT_LABEL[best.k]}</small><span class="wr-ranks" aria-label="${changeLabel}">${up ? rankBadge(best.before)+'<span aria-hidden="true">→</span>' : ''}${rankBadge(best.now,up)}</span>` : ''}</${canPlan?'button':'div'}>`;
+      return `<${canPlan?'button type="button"':'div'} class="wr-person"${canPlan?` data-practice-member="${esc(m.id)}" data-practice-source="growth" aria-label="${esc(m.name)} ${changeLabel}、今週の練習を見る"`:''}>${memberFace(m,30)}<b>${esc(m.name)}</b>${best ? `<small>${STAT_LABEL[best.k]}</small><span class="wr-ranks" aria-label="${changeLabel}">${up ? rankBadge(best.before)+'<span aria-hidden="true">→</span>' : ''}${rankBadge(best.now,up)}</span>` : ''}</${canPlan?'button':'div'}>`;
     }).join('')}</div></div>` : ''}</div>`;
 }
 // 同じ受け持ちに席がいくつかあるときは、2つ目からの席に「2人目」「3人目」をつける（トランペット 1st は2人、クラリネット 1st は3人で吹く）
@@ -2954,7 +2986,7 @@ function bind(){
       else if(a === 'cancel'){ if(auditionListening()) stopPlay(); U.lineup = false; U.draft = null; renderWeek(); }
       return;
     }
-    if(b.dataset.ep !== undefined){ haptic('tap'); commit(resolveEpisode(S, +b.dataset.ep)); renderAll(); refreshNow(); revealChange(); return; }
+    if(b.dataset.ep !== undefined){ haptic('tap'); const v = episodeView(S), ids = v ? [v.m, v.o].filter(Boolean).map(m => m.id) : []; commit(resolveEpisode(S, +b.dataset.ep)); U.epResult = {key: episodeResultKey(), ids}; renderAll(); refreshNow(); revealChange(); return; }
     if(b.dataset.cs !== undefined){ haptic('tap'); commit(resolveConsult(S, +b.dataset.cs)); renderAll(); refreshNow(); revealChange(); return; }
     if(b.dataset.wplan){ haptic('tap'); commit(chooseWinterPlan(S, b.dataset.wplan)); renderAll(); refreshNow(); scrollTo(0, 0); return; }
     if(b.dataset.ens){ const id = b.dataset.ens; if(U.ensPick.has(id)) U.ensPick.delete(id); else if(U.ensPick.size < ENS_MAX) U.ensPick.add(id); else return; haptic('tap'); updateEnsembleSelection(); return; }
@@ -2986,14 +3018,15 @@ function bind(){
       const starting = b.getAttribute('aria-pressed') !== 'true';
       listenPiece(b.dataset.pid,act);
       if(starting && S.phase === 'choose' && pieceLocked(b.dataset.pid)) passOpen(b.dataset.pid);
+      if(starting) onboardingListened(b.dataset.pid);
     }
     else if(act === 'choose'){ stopPlay(); commit(choosePiece(S, b.dataset.pid)); U.piece = null; renderAll(); refreshNow(); scrollTo(0, 0); }
     else if(act === 'chooseset'){ stopPlay(); commit(chooseSetPiece(S, b.dataset.pid)); U.piece = null; renderAll(); refreshNow(); scrollTo(0, 0); }
     else if(act === 'tunegame') openTuneGame();
     else if(act === 'calm'){ haptic('tap'); commit(calmMember(S, b.dataset.mid)); renderWeek(); }
     else if(act === 'huddle'){ haptic('tap'); commit(huddle(S)); renderWeek(); }
-    else if(act === 'test'){ commit(practiceWeek(S, 'test')); renderAll(); refreshNow(); }
-    else if(act === 'practice'){ if(busy()) return; haptic('tap'); const b0 = weekSnap(S); commit(practiceWeek(S)); U.weekRes = {key: `${S.year}:${S.week}`, b: b0, n: 1}; renderAll(); refreshNow(); }
+    else if(act === 'test'){ commit(practiceWeek(S, 'test')); renderAll(); refreshNow(); revealWeek(); }
+    else if(act === 'practice'){ if(busy()) return; haptic('tap'); const b0 = weekSnap(S); commit(practiceWeek(S)); U.weekRes = {key: `${S.year}:${S.week}`, b: b0, n: 1}; renderAll(); refreshNow(); revealWeek(); }
     else if(act === 'practicemany'){
       // 今週はいまの指示で、2週目からは部の方針どおりに、何か決めることがある週まで進める
       if(busy()) return; haptic('tap');
@@ -3003,7 +3036,7 @@ function bind(){
       U.weekRes = {key: `${S.year}:${S.week}`, b: b0, n};
       const ev = eventAt(S, S.week);
       const why = episodeView(S) ? '部員のできごとが起きた' : outingView(S) ? `行事のおさそいが来た（${outingView(S).o.title}）` : recruitsDue(S) ? '新しい部員が来た' : ev && ev.kind !== 'mod' ? ev.title : '';
-      renderAll(); refreshNow(); setTab('week'); scrollTo(0, 0);
+      renderAll(); refreshNow(); setTab('week'); revealWeek();
       toast(`${n}週すすめた${why ? `。${why}` : ''}`, 3500);
     }
     else if(act === 'lineupopen'){ if(!S.audition || S.audition.y !== S.year) commit(startAudition(S)); U.lineup = true; U.draft = null; renderWeek(); $('#week').scrollIntoView({block: 'start'}); }
@@ -3023,7 +3056,7 @@ function bind(){
       const gold=S.pending?.kind==='contest'&&S.pending.judge?.award==='gold';
       stopPlay();const firstGuide=onboardingActive() && onboardingEarly(S);commit(finishStage(S));
       if(firstGuide && !onboardingEarly(S)){U.onboarding.active=false;saveOnboarding();}
-      renderAll();refreshNow();scrollTo(0,0);
+      renderAll();refreshNow();revealWeek();
       if(gold)askReview('gold');
     }
     else if(act === 'newyear'){ stopPlay(); commit(newYear(S)); U.sel = null; U.piece = null; renderAll(); refreshNow(); scrollTo(0, 0); }

@@ -18,3 +18,5 @@ ba43046ca0 Não foi possível concluir a compra. Tente novamente mais tarde.
 344990c6cd Mais {0} músicas
 5678ed1893 Músicas futuras também
 8c7aa88d56 Pagamento único
+7d2300e004 Nesta semana, pode deixar no Automático. Toque em “Treinar uma semana” para começar o treino.
+20968f575a A banda evoluiu: {0}

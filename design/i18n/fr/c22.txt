@@ -18,3 +18,5 @@ ba43046ca0 L’achat n’a pas pu aboutir. Réessayez plus tard.
 344990c6cd {0} œuvres de plus
 5678ed1893 Les futures œuvres aussi
 8c7aa88d56 Un seul paiement
+7d2300e004 Cette semaine, laissez l'entraînement en Auto. Touchez « S'entraîner une semaine » pour commencer.
+20968f575a L'orchestre a progressé : {0}

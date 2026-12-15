@@ -885,22 +885,26 @@ html[data-season="snow"]{--season-band:linear-gradient(90deg,#DDE8F3,#FFFFFF,#B9
 /* 練習の結果（週のはじめに出す） */
 .weekres{display:grid;gap:5px;border:1.5px solid var(--rule);border-radius:8px;padding:10px 12px;background:var(--sheet)}
 .weekres > b{font-size:13px}
-.weekres .wr{display:grid;grid-template-columns:4.6em minmax(0,1fr) auto;gap:8px;align-items:center;font-size:12.5px}
-.weekres .wr .nm{color:var(--ink-soft)}
+.wr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 12px;margin-top:3px}
+.weekres .wr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 6px;align-items:center;align-content:end;font-size:11px}
+.weekres .wr .nm{grid-column:1/-1;color:var(--ink-soft);line-height:1.35;overflow-wrap:anywhere}
+.weekres .wr .track{height:6px}
+.weekres .wr .rk{width:20px;height:20px;font-size:12px}
 .weekres .wr .fill{transition:width .9s cubic-bezier(.3,.8,.3,1)}
 .weekres .wr b{font-family:var(--f-lcd);font-weight:400;font-size:13px;text-align:right}
 .weekres .wr .d{font-family:var(--f-lcd);font-size:12px;color:var(--good)}
 .weekres .wr .d.minus{color:var(--bad)}
 .weekres .small{margin-top:2px}
-.wr-members{display:grid;gap:8px;margin-top:9px;padding-top:10px;border-top:1px solid var(--rule)}
+.wr-members{display:grid;gap:6px;margin-top:7px;padding-top:8px;border-top:1px solid var(--rule)}
 .wr-members>small{font-size:11px;color:var(--ink-soft)}
 .wr-people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
-.wr-person{display:grid;justify-items:center;align-content:start;gap:6px;min-width:0;padding:10px 4px;border:1px solid var(--rule);border-radius:9px;background:var(--paper);color:var(--ink);font-family:var(--f-body);text-align:center}
+.wr-person{display:grid;grid-template:"face ranks" auto "name name" auto "stat stat" auto/auto minmax(0,1fr);align-items:center;align-content:start;gap:2px 4px;min-width:0;padding:6px 5px;border:1px solid var(--rule);border-radius:9px;background:var(--paper);color:var(--ink);font-family:var(--f-body);text-align:left}
+.wr-person>.member-face{grid-area:face}.wr-person>.wr-ranks{grid-area:ranks}.wr-person>b{grid-area:name}.wr-person>small{grid-area:stat}
 button.wr-person{cursor:pointer}
 .wr-person>b{max-width:100%;font-size:11px;line-height:1.5;overflow-wrap:anywhere}
 .wr-person>small{font-size:10px;color:var(--ink-soft)}
-.wr-ranks{display:flex;align-items:center;gap:3px;font-size:11px}
-.wr-ranks .rk{width:20px;height:22px;font-size:12px}
+.wr-ranks{display:flex;align-items:center;gap:1px;font-size:9px;min-width:0}
+.wr-ranks .rk{flex:none;width:18px;height:20px;font-size:11.5px}
 button.wr-person:hover{border-color:var(--brass)}
 button.wr-person:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
 .countup.pop{animation:cpop .35s ease-out}
@@ -1229,6 +1233,16 @@ button.wr-person:focus-visible{outline:2px solid var(--brass);outline-offset:2px
 .consult .choices .mbtn{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;padding:12px}
 .consult .choices .mbtn b{font-size:13px;line-height:1.65;font-weight:500}
 .consult .choices .mbtn .ui-icon{width:16px;height:16px;transform:rotate(-90deg);color:var(--brass)}
+/* できごと：答えるまで進めないので金のふち。2人の話は顔を並べる */
+.week-story{display:grid;gap:12px}
+.week-story .chg-card{margin:0}
+.episode.consult.must{border-color:var(--brass)}
+.story-person{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
+.episode.consult .head.story-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:10px}
+.story-pair .story-person{gap:8px}
+.story-pair .consult-person>b{font-size:14px}
+.story-person>.member-face{border-radius:10px}
+.story-faces{display:grid;gap:6px;flex:none}
 .consult-result{display:flex;align-items:flex-start;gap:10px;padding:12px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}
 .consult-result>.epres{margin:0;min-width:0}
 #tapRing{position:fixed;left:0;top:0;width:46px;height:46px;margin:-23px 0 0 -23px;border:2px solid var(--brass);border-radius:50%;opacity:0;pointer-events:none;z-index:300}
@@ -1747,6 +1761,8 @@ html[data-fx-mode="full"] .recording-save[data-saving="true"]::after{animation:f
 .onboarding-links{display:grid;grid-template-columns:1fr 1fr;gap:8px}.onboarding-links>.primary{grid-column:1/-1}
 .onboarding-links>.btn{min-height:46px;justify-content:center}
 .onboarding-target{outline:2px solid var(--brass);outline-offset:4px}
+/* 朝野先生のボタンが先のときは、ほかの決定ボタンを静かにする（押すことはできる） */
+.onboarding-lead :is(.asg-actions,.plan>.transport,.stage-actions,.rehearsal-actions) :is(.btn.primary,.btn.brass){background:var(--sheet);border-color:var(--rule);color:var(--ink);box-shadow:none}
 .onboarding :focus-visible{outline:2px solid var(--brass);outline-offset:3px}
 .onboarding-reopen{display:flex;align-items:center;gap:8px;min-height:44px;margin:12px 0 0;color:var(--ink-soft);font-size:12px}
 /* 音の成長は、同じ短い範囲を交互に聴く。操作先を保ったまま再生の印だけを変える。 */
@@ -2432,10 +2448,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
   <button type="button" data-tabgo="log"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5c-.8 0-1.5-.7-1.5-1.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></svg><span>日誌</span></button>
 </nav>
 
-<script src="js/i18n-en.js?v=v121"></script>
+<script src="js/i18n-en.js?v=story-1"></script>
 <script src="js/i18n-names.js?v=english-names-1"></script>
 <script src="js/i18n-names-ko.js?v=langs-1"></script>
-<script src="js/i18n/langs.js?v=v121"></script>
+<script src="js/i18n/langs.js?v=story-1"></script>
 <script src="js/i18n.js?v=langs-5"></script>
 <script src="js/util.js?v=review-1"></script>
 <script src="js/icons.js?v=pass-1"></script>
@@ -2472,9 +2488,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/fx.js?v=stage-cast-1"></script>
 <script src="js/advisor.js?v=weekly-focus-1"></script>
 <script src="js/growth-listen.js?v=stage-wording-1"></script>
-<script src="js/onboarding.js?v=first-sound-1"></script>
+<script src="js/onboarding.js?v=story-4"></script>
 <script src="js/pass.js?v=pass-2"></script>
-<script src="js/ui.js?v=pass-2"></script>
+<script src="js/ui.js?v=story-3"></script>
 <script src="js/motion.js?v=motion-1"></script>
 <div class="tip" id="tip" role="tooltip" hidden></div>
 </body>

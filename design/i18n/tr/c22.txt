@@ -18,3 +18,5 @@ ba43046ca0 Satın alma tamamlanamadı. Lütfen daha sonra tekrar deneyin.
 344990c6cd {0} eser daha
 5678ed1893 Gelecek eserler de
 8c7aa88d56 Tek seferlik ödeme
+7d2300e004 Bu hafta Otomatik yeterli. Çalışmayı başlatmak için “Bir hafta çalış” düğmesine dokun.
+20968f575a Bando gelişti: {0}

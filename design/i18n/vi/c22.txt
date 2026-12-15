@@ -18,3 +18,5 @@ ba43046ca0 Không thể hoàn tất giao dịch mua. Vui lòng thử lại sau.
 344990c6cd Thêm {0} bản nhạc
 5678ed1893 Cả các bản nhạc sắp thêm
 8c7aa88d56 Chỉ trả một lần
+7d2300e004 Tuần này để Tự động là được. Nhấn “Luyện một tuần” để bắt đầu luyện tập.
+20968f575a Ban nhạc tiến bộ: {0}

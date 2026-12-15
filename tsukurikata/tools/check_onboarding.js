@@ -12,7 +12,7 @@ s=assignRecruits(s,autoAssign(s));assert.equal(onboardingStep(s,U.onboarding),1)
 s=choosePiece(s,'galop');assert.equal(onboardingStep(s,U.onboarding),2);
 const atPractice=JSON.stringify(s);onboardingCopy(2);saveOnboarding();assert.equal(JSON.stringify(s),atPractice);
 s=practiceWeek(s);assert.equal(onboardingStep(s,U.onboarding),3);
-let S=s,renders=0;renderOnboarding=()=>{renders++;};
+let S=s,renders=0;const narrow={matches:true},renderGuide=()=>{};renderOnboarding=()=>{renders++;};
 const sound={notes:[{mid:s.members[0].id}],hits:[]};U.perfNow=sound;U.tab='play';
 const beforeListen=JSON.stringify(s);
 onboardingPlayed({notes:[],hits:[]});assert.equal(U.onboarding.heard,false);

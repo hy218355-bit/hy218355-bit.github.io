@@ -18,3 +18,5 @@ ba43046ca0 De aankoop is niet gelukt. Probeer het later opnieuw.
 344990c6cd Nog {0} stukken
 5678ed1893 Ook toekomstige stukken
 8c7aa88d56 Eén keer betalen
+7d2300e004 Deze week is Automatisch prima. Tik op ‘Eén week oefenen’ om te beginnen.
+20968f575a De band is gegroeid: {0}

@@ -194,5 +194,7 @@
   "「全曲パック」を買う・復元するときは、AppleのApp Storeと通信します。支払いの情報はAppleが取り扱い、開発者は受け取りません。購入の記録は端末とAppleが管理し、ゲームのセーブには含めません。": "Buying or restoring the All Pieces Pack connects to Apple's App Store. Payment details are handled by Apple and are not sent to the developer. Purchase records are kept by your device and Apple and are not part of the game's save data.",
   "あと{0}曲": "{0} more pieces",
   "これから足す曲も": "Future pieces too",
-  "買うのは1回だけ": "One-time purchase"
+  "買うのは1回だけ": "One-time purchase",
+  "部の{0}が育った": "The band has grown: {0}",
+  "今週は「おまかせ」のままで進められます。「この内容で1週間すすめる」を押すと、練習が始まります。": "You can leave practice on Auto this week. Tap “Practice one week” to begin."
 }

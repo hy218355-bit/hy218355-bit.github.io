@@ -18,3 +18,5 @@ ba43046ca0 Non è stato possibile completare l’acquisto. Riprova più tardi.
 344990c6cd Altri {0} brani
 5678ed1893 Anche i brani futuri
 8c7aa88d56 Paghi una volta sola
+7d2300e004 Questa settimana va bene Automatico. Tocca «Studia una settimana» per iniziare.
+20968f575a La banda è migliorata: {0}
