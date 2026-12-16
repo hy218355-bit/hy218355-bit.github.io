@@ -610,8 +610,7 @@ button.prep-person{cursor:pointer}.prep-person>b{min-width:0;font-size:12px;over
 /* 部員の行：名前・体力・力のランク（G〜S）と、今週の練習のボタン（押すと一覧が開く）。列の名前は上の見出し（.rkhead）に1回だけ */
 .pm,.rkhead{display:grid;grid-template-columns:minmax(0,1fr) 2.4em auto;column-gap:8px;align-items:center}
 .pm{grid-template-areas:"who sta rks" "pick pick pick" "pgrid pgrid pgrid" "pspan pspan pspan";row-gap:7px;padding:9px 0;border-bottom:1px dashed var(--rule)}
-@media (min-width:600px){.pm,.rkhead{grid-template-columns:minmax(0,1fr) 2.4em auto minmax(0,12em)}.pm{grid-template-areas:"who sta rks pick" "pgrid pgrid pgrid pgrid" "pspan pspan pspan pspan"}}
-@media (min-width:961px) and (max-width:1280px){.pm,.rkhead{grid-template-columns:minmax(0,1fr) 2.4em auto}.pm{grid-template-areas:"who sta rks" "pick pick pick" "pgrid pgrid pgrid" "pspan pspan pspan"}}
+@media (min-width:600px) and (max-width:960px){.pm,.rkhead{grid-template-columns:minmax(0,1fr) 2.4em auto minmax(0,12em)}.pm{grid-template-areas:"who sta rks pick" "pgrid pgrid pgrid pgrid" "pspan pspan pspan pspan"}}
 .pm .who{grid-area:who;display:flex;align-items:baseline;gap:6px;min-width:0;font-size:14px;line-height:1.3}
 .pm .who b{font-weight:700;overflow-wrap:anywhere}
 .pm .who small{font-size:11px;color:var(--ink-soft);white-space:nowrap}
@@ -1540,6 +1539,10 @@ details>summary::after{transition:transform .22s ease}
 #rosterTable .roster-person b{white-space:normal;overflow-wrap:anywhere}
 .plan .pm .who b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .plan .pm .who small{flex:none}
+/* 細い欄（小さいスマホ・iPadの2列）では、学年を名前の下に置き、囲みの余白をつめて、名前が切れないようにする */
+@media(max-width:380px),(min-width:961px){.plan .pm .who{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:6px;row-gap:0;line-height:1.2}.plan .pm .who>.member-face{grid-row:1/3}.plan .pm .who small{font-size:10px}.plan .pm,.plan .rkhead{column-gap:5px}.plan-body{padding:0 8px}.plan .psecs{padding:0 6px}}
+@media(max-width:340px){#week .transport{grid-template-columns:repeat(2,minmax(0,1fr))}#week .transport .btn{min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.25;padding-inline:8px}.prep-tab{grid-template-columns:minmax(0,1fr)}.prep-value{flex-wrap:wrap;white-space:normal;max-width:100%}.prep-tab>b{max-width:100%;overflow-wrap:anywhere;text-align:center}.plan .pm{grid-template-areas:"who who who" ". sta rks" "pick pick pick" "pgrid pgrid pgrid" "pspan pspan pspan"}}
+@media(min-width:961px) and (max-width:1100px){.grid{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}}
 .ens-person b,.cd-member .cm-head b,.consult-person b,.gr-name{overflow-wrap:anywhere}
 /* オーディションは顔と楽器で選び、出る人と控えを同じ札で見比べる。 */
 .aud-intro{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px}
