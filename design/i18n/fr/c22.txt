@@ -41,3 +41,6 @@ d250100649 Morceau imposé : {0}
 caaa3c0bfb Sans {0}, d'autres instruments ont tenu ces rôles. La sonorité voulue du morceau n'est pas encore là.
 583d4d32ec Sans {0} et d'autres, d'autres instruments ont tenu ces rôles. La sonorité voulue du morceau n'est pas encore là.
 42d1bee077 Votre direction : {0}={1} · stabilité {2} %
+73ca938541 . Le travail des morceaux et la répétition sont répartis entre les deux
+0c0be42fae . Le travail des morceaux et la répétition sont répartis entre les deux{0}
+e8c98a5ea8 Mise à jour : {0} · Éditeur : Yu Studio

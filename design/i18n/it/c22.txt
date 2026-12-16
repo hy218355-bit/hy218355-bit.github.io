@@ -41,3 +41,6 @@ d250100649 Brano d'obbligo: {0}
 caaa3c0bfb Senza {0}, altri strumenti hanno coperto quei ruoli. Il suono pensato per questo brano non c'è ancora del tutto.
 583d4d32ec Senza {0} e altri, altri strumenti hanno coperto quei ruoli. Il suono pensato per questo brano non c'è ancora del tutto.
 42d1bee077 La tua direzione: {0}={1} · stabilità {2}%
+73ca938541 . Lo studio dei brani e le prove d'insieme si dividono tra i due
+0c0be42fae . Lo studio dei brani e le prove d'insieme si dividono tra i due{0}
+e8c98a5ea8 Aggiornata: {0} · Gestore: Yu Studio

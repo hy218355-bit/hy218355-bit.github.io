@@ -41,3 +41,6 @@ d250100649 Zorunlu eser: {0}
 caaa3c0bfb {0} olmadığı için bu görevleri başka enstrümanlar üstlendi. Eserin amaçlanan tınısı henüz tam yakalanmadı.
 583d4d32ec {0} ve diğerleri olmadığı için bu görevleri başka enstrümanlar üstlendi. Eserin amaçlanan tınısı henüz tam yakalanmadı.
 42d1bee077 Şefliğin: {0}={1} · {2}% istikrar
+73ca938541 . Eser çalışması ve toplu prova ikisi arasında paylaşılır
+0c0be42fae . Eser çalışması ve toplu prova ikisi arasında paylaşılır{0}
+e8c98a5ea8 Güncelleme: {0} · İşletmeci: Yu Studio

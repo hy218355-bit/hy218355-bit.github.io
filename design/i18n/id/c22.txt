@@ -41,3 +41,6 @@ d250100649 Lagu wajib: {0}
 caaa3c0bfb Karena tidak ada {0}, instrumen lain mengisi perannya. Suara yang dimaksud lagu ini belum sepenuhnya tercapai.
 583d4d32ec Karena tidak ada {0} dan lainnya, instrumen lain mengisi perannya. Suara yang dimaksud lagu ini belum sepenuhnya tercapai.
 42d1bee077 Pimpinanmu: {0}={1} · kestabilan {2}%
+73ca938541 . Latihan lagu dan latihan bersama dibagi di antara keduanya
+0c0be42fae . Latihan lagu dan latihan bersama dibagi di antara keduanya{0}
+e8c98a5ea8 Diperbarui: {0} · Pengelola: Yu Studio

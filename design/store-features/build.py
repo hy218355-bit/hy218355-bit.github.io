@@ -43,6 +43,14 @@ def text(draw, pos, content, lang, size, color, bold=False, max_width=None):
  draw.text(pos, content, font=f, fill=color, anchor='lt')
  return size
 
+def ipad_crop(shot, scene):
+ """iPadの実画面から見せる所を切り出す。卒業のカードは言語で高さが変わるので、上端を画像から探す。"""
+ if scene == 'graduation':
+  bg = shot.getpixel((300, 300))
+  top = next(y for y in range(150, 1200) if sum(abs(a - b) for a, b in zip(shot.getpixel((1030, y)), bg)) > 24 and shot.getpixel((1030, y))[2] > 225)
+  return (470, top - 5, 1590, top + 1300)
+ return {'play': (30, 520, 2030, 2630), 'member': (30, 175, 2030, 1910), 'week': (1245, 175, 2030, 1360), 'members': (30, 185, 2030, 2415)}[scene]
+
 def make(lang, device, number):
  eyebrow, headline, sub, scene = COPY[lang][number-1]
  src = HERE/'screenshots'/f'{lang}-{device}-{scene}-light.png'
@@ -70,7 +78,7 @@ def make(lang, device, number):
  crop = None
  if device == 'ipad':
   # 余白が広いiPadでは、実画面の該当部分を切り出して大きく見せる。
-  crop = {'play':(30,300,2030,2410),'member':(30,175,2030,1840),'week':(1320,175,2005,1360),'members':(30,70,2030,2300),'graduation':(470,730,1590,1935)}[scene]
+  crop = ipad_crop(shot,scene)
   shot = shot.crop(crop)
  sw = 850 if device == 'iphone' else (1100 if scene == 'week' else 1460 if scene == 'graduation' else 1764)
  sh = round(shot.height*sw/shot.width)

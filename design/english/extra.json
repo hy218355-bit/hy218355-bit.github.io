@@ -217,5 +217,8 @@
   "あなたの指揮 {0}={1}、安定度{2}%{3}": "Your conducting: {0}={1} · stability {2}%{3}",
   "{0}がいないため、その受け持ちをほかの楽器で補っていました。この曲本来の響きには、まだ届いていません。": "Without {0}, other instruments covered those roles. The piece's intended sonority is not fully there yet.",
   "{0}などがいないため、その受け持ちをほかの楽器で補っていました。この曲本来の響きには、まだ届いていません。": "Without {0} and others, other instruments covered those roles. The piece's intended sonority is not fully there yet.",
-  "あなたの指揮 {0}={1}、安定度{2}%": "Your conducting: {0}={1} · stability {2}%"
+  "あなたの指揮 {0}={1}、安定度{2}%": "Your conducting: {0}={1} · stability {2}%",
+  "。曲の練習・合奏の伸びを、この配分で2曲に分ける": ". Piece practice and ensemble gains are split between the two",
+  "。曲の練習・合奏の伸びを、この配分で2曲に分ける{0}": ". Piece practice and ensemble gains are split between the two{0}",
+  "更新日：{0} · 運営者：Yu Studio": "Updated: {0} · Operator: Yu Studio"
 }

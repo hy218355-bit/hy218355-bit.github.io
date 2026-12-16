@@ -41,3 +41,6 @@ d250100649 Peça obrigatória: {0}
 caaa3c0bfb Sem {0}, outros instrumentos cobriram esses papéis. A sonoridade própria da peça ainda não aparece.
 583d4d32ec Sem {0} e outros, outros instrumentos cobriram esses papéis. A sonoridade própria da peça ainda não aparece.
 42d1bee077 Sua regência: {0}={1} · estabilidade {2}%
+73ca938541 . O treino de peças e o ensaio são divididos entre as duas
+0c0be42fae . O treino de peças e o ensaio são divididos entre as duas{0}
+e8c98a5ea8 Atualizada: {0} · Responsável: Yu Studio

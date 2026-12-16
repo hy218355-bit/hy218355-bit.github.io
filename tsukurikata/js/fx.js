@@ -38,10 +38,10 @@ function sfx(kind){
 
 /* ----- 順番に出す（カットインと場面） ----- */
 // it：{kind: 'cut'|'scene', html, sound, season, ms}
-// 設定で演出が「なし」なら、カットインは短い知らせにして、場面（月の扉など）は出さない。「短く」なら短い時間で、舞う花びらなどもなし
+// 設定で演出が「なし」なら、カットインは短い知らせにして（つなげる前に1つずつ訳す。つなげた文は辞書になく、日本語が残る）、場面（月の扉など）は出さない。「短く」なら短い時間で、舞う花びらなどもなし
 function fxShow(it){
   if(U.fxMode === 'off'){
-    if(it.kind === 'cut'){ const d = document.createElement('div'); d.innerHTML = it.html; if(it.sound) sfx(it.sound); toast([...d.querySelectorAll('.fx-tag, .fx-title, .fx-who')].map(e => e.textContent).join('　'), 3500); }
+    if(it.kind === 'cut'){ const d = document.createElement('div'); d.innerHTML = it.html; if(it.sound) sfx(it.sound); toast([...d.querySelectorAll('.fx-tag, .fx-title, .fx-who')].map(e => window.SuibuLanguage ? SuibuLanguage.text(e.textContent) : e.textContent).join('　'), 3500); }
     return;
   }
   if(U.fxMode === 'short') it = {...it, ms: Math.min(it.ms || 2400, 1300), season: null};

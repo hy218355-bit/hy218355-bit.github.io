@@ -41,3 +41,6 @@ d250100649 Pflichtstück: {0}
 caaa3c0bfb Ohne {0} übernahmen andere Instrumente diese Aufgaben. Der eigentliche Klang des Stücks ist noch nicht ganz erreicht.
 583d4d32ec Ohne {0} und weitere übernahmen andere Instrumente diese Aufgaben. Der eigentliche Klang des Stücks ist noch nicht ganz erreicht.
 42d1bee077 Dein Dirigat: {0}={1} · Stabilität {2} %
+73ca938541 . Stückübung und Ensembleprobe werden auf beide aufgeteilt
+0c0be42fae . Stückübung und Ensembleprobe werden auf beide aufgeteilt{0}
+e8c98a5ea8 Aktualisiert: {0} · Betreiber: Yu Studio

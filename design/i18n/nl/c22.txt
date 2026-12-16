@@ -41,3 +41,6 @@ d250100649 Verplicht werk: {0}
 caaa3c0bfb Zonder {0} namen andere instrumenten die rollen over. De bedoelde klank van het stuk is er nog niet helemaal.
 583d4d32ec Zonder {0} en meer namen andere instrumenten die rollen over. De bedoelde klank van het stuk is er nog niet helemaal.
 42d1bee077 Jouw directie: {0}={1} · stabiliteit {2}%
+73ca938541 . Stukoefening en samenrepetitie worden over beide verdeeld
+0c0be42fae . Stukoefening en samenrepetitie worden over beide verdeeld{0}
+e8c98a5ea8 Bijgewerkt: {0} · Beheerder: Yu Studio

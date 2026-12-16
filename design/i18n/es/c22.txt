@@ -41,3 +41,6 @@ d250100649 Obra obligatoria: {0}
 caaa3c0bfb Sin {0}, otros instrumentos cubrieron esos papeles. Aún no se alcanza la sonoridad propia de la obra.
 583d4d32ec Sin {0} y otros, otros instrumentos cubrieron esos papeles. Aún no se alcanza la sonoridad propia de la obra.
 42d1bee077 Tu dirección: {0}={1} · estabilidad {2}%
+73ca938541 . La práctica de obra y el ensayo se reparten entre las dos
+0c0be42fae . La práctica de obra y el ensayo se reparten entre las dos{0}
+e8c98a5ea8 Actualizada: {0} · Responsable: Yu Studio

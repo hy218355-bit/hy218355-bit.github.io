@@ -41,3 +41,6 @@ d250100649 Bài bắt buộc: {0}
 caaa3c0bfb Vì không có {0}, nhạc cụ khác đã gánh phần đó. Âm thanh vốn có của bài chưa thật sự đạt được.
 583d4d32ec Vì không có {0} và các bè khác, nhạc cụ khác đã gánh phần đó. Âm thanh vốn có của bài chưa thật sự đạt được.
 42d1bee077 Cách chỉ huy của bạn: {0}={1} · ổn định {2}%
+73ca938541 . Luyện bài và hợp tấu được chia cho cả hai
+0c0be42fae . Luyện bài và hợp tấu được chia cho cả hai{0}
+e8c98a5ea8 Cập nhật: {0} · Đơn vị vận hành: Yu Studio
