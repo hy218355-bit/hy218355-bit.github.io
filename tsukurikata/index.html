@@ -262,7 +262,7 @@ select{background:var(--sheet);border:1.5px solid var(--rule);border-radius:8px;
 .mc-dream{font-size:13px;color:var(--ink-soft)}
 .mc-dream b,.gr-done{color:var(--brass);margin-left:8px;font-weight:700}
 .mc-love{font-size:13px;color:var(--ink-soft);margin:2px 0 0}
-.mc-dreams{list-style:none;margin:2px 0 0;padding:0;font-size:12.5px;color:var(--ink-soft);display:grid;gap:2px}.mc-dreams b{color:var(--brass);font-size:11px;margin-right:6px}.mc-dreams small{margin-left:6px;font-size:11px}
+.mc-dreams{list-style:none;margin:2px 0 0;padding:0;font-size:12.5px;color:var(--ink-soft);display:grid;gap:2px}.mc-dreams b{color:var(--brass);font-size:11px;margin-right:6px}.mc-dreams small{display:inline-block;margin-left:6px;font-size:11px;white-space:nowrap}
 .mc-skills ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
 .mc-skills li{font-size:13px;color:var(--ink-soft);line-height:1.5}
 .mc-skills li b{color:var(--brass);margin-right:8px}
@@ -1322,7 +1322,7 @@ details>summary::after{transition:transform .22s ease}
 .gradroll .gr-person .member-face{width:104px;height:104px;flex:none}
 .gradroll .gr-person>div{min-width:0;gap:6px}
 .gradroll .gr-name{font-size:24px;font-weight:700}
-.gradroll .gr-sub{display:flex;align-items:center;gap:5px;line-height:1.6;font-size:12px;margin:0}
+.gradroll .gr-sub{display:flex;align-items:center;gap:5px;line-height:1.6;font-size:12px;margin:0;line-break:strict;text-wrap:balance}
 .gr-sub .instrument-icon{width:20px;height:20px;flex:none;color:var(--brass)}
 .gr-bye,.senior .bye{margin:0;padding:12px;border:1px solid var(--rule);border-radius:10px;background:var(--paper);font-size:16px;line-height:1.8;text-wrap:balance}
 .gr-mem{margin:0;padding-left:12px;border-left:2px solid var(--brass-soft);gap:10px}
