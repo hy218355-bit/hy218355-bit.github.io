@@ -1317,8 +1317,8 @@ function gradSlide(m){
   // 部にいた年数と、思い出のころの学年（「3年生の7月」）
   const joined = m.joined ?? S.year, years = S.year - joined + 1, when = x => `${(m.joinGrade ?? 1) + (x.y - joined)}年生の${monthOfW(x.w)}月`;
   const sk = skillsOf(m).map(x => x.name + skillMark(x.lv)).join('・');
-  return `<div class="gr-person">${memberFace(m,104)}<div><span class="gr-tag">${years}年間</span><b class="gr-name">${esc(m.name)}</b><small class="gr-sub">${m.seat?instrumentIcon(SEAT[m.seat].inst):''}${esc(inst)}${m.title ? '・' + m.title : ''}</small></div></div>
-    ${f?memberGrowth(m):`<div class="stats">${STAT_KEYS.map(k=>rankRow(STAT_LABEL[k],m.stats[k])).join('')}</div>`}
+  return `<div class="gr-person">${memberFace(m,104,{mood:'joy'})}<div><span class="gr-tag">${years}年間</span><b class="gr-name">${esc(m.name)}</b><small class="gr-sub">${m.seat?instrumentIcon(SEAT[m.seat].inst):''}${esc(inst)}${m.title ? '・' + m.title : ''}</small></div></div>
+    ${f?memberGrowth(m):`${memberYears(m,192)}<div class="stats">${STAT_KEYS.map(k=>rankRow(STAT_LABEL[k],m.stats[k])).join('')}</div>`}
     <p class="gr-bye">${farewellLine(m)}</p>
     ${mem.length ? `<ul class="gr-mem">${mem.map(x => `<li><time>${when(x)}</time>${esc(x.t)}</li>`).join('')}</ul>` : ''}
     <details class="gr-record"><summary>部活の記録</summary>
@@ -1977,7 +1977,7 @@ function seniorCard(m, last){
   const showFirst = first && (!last || first.id !== last.id);
   return `<details class="senior" data-senior="${esc(m.id)}"><summary aria-label="${esc(m.name)} ${esc(inst)}${grow && rankOf(f.stats[grow[0]]) !== rankOf(m.stats[grow[0]]) ? ` ${STAT_LABEL[grow[0]]} ${rankOf(f.stats[grow[0]])}から${rankOf(m.stats[grow[0]])}` : ''}"><span class="senior-person">${memberFace(m,48)}<span><b class="nm">${esc(m.name)}</b><small class="sub">${m.seat?instrumentIcon(SEAT[m.seat].inst):uiIcon('members')}<span class="senior-inst">${esc(inst)}${m.title?'・'+m.title:''}</span></small></span></span>${grow && rankOf(f.stats[grow[0]]) !== rankOf(m.stats[grow[0]]) ? `<span class="grow"><small>${STAT_LABEL[grow[0]]}</small><span>${rankBadge(f.stats[grow[0]])}→${rankBadge(m.stats[grow[0]])}</span></span>` : ''}</summary>
     <div class="body">
-      ${f?memberGrowth(m):`<div class="stats">${STAT_KEYS.map(k=>rankRow(STAT_LABEL[k],m.stats[k])).join('')}</div>`}
+      ${f?memberGrowth(m):`${memberYears(m,192)}<div class="stats">${STAT_KEYS.map(k=>rankRow(STAT_LABEL[k],m.stats[k])).join('')}</div>`}
       <div class="transport">${showFirst ? `<button class="btn small" type="button" data-act="memplay" data-id="${first.id}" data-mid="${m.id}">▶ ${joinedHere ? '入部したころの音' : 'いちばん古い録音'}</button>` : ''}${last && recHas(last, m) ? `<button class="btn small" type="button" data-act="memplay" data-id="${last.id}" data-mid="${m.id}">▶ 最後の本番の音</button><button class="btn small" type="button" data-act="memsave" data-id="${last.id}" data-mid="${m.id}">⤓ 保存</button>` : ''}</div>
       ${(m.story || []).length ? `<ul class="mem">${m.story.map(x => `<li><time>${ymLabel(x.y, x.w)}</time>${esc(x.t)}</li>`).join('')}</ul>` : ''}
       <p class="bye">${farewellLine(m)}</p>
@@ -2165,9 +2165,15 @@ function growthText(m){
   if(!m.first) return '';
   return STAT_KEYS.map(k => `<span class="grk"><span>${STAT_LABEL[k]}</span>${rankBadge(m.first.stats[k])}<span aria-hidden="true">→</span>${rankBadge(m.stats[k])}</span>`).join('');
 }
-function memberGrowth(m){
-  if(!m.first)return '';
-  return `<div class="mc-growth"><p class="small">${ymLabel(m.first.y,m.first.w)}${m.first.y===m.joined?'の入部':'に日誌をつけ始めて'}から</p><div class="mc-growth-grid">${growthText(m)}</div></div>`;
+// 入部してからいまの学年までの姿。1年目の子には出さない（これからの姿は見せない）
+function memberYears(m, height){
+  const now = Faces.gradeOf(m), from = Math.min(now, Math.max(1, m.joinGrade ?? 1));
+  if(from === now) return '';
+  return `<div class="member-years">${Array.from({length: now - from + 1}, (_, i) => `<span>${memberBody(m, height, {grade: from + i})}<small>${from + i}年</small></span>`).join('')}</div>`;
+}
+function memberGrowth(m, height = 192){
+  if(!m.first)return memberYears(m, height);
+  return `${memberYears(m, height)}<div class="mc-growth"><p class="small">${ymLabel(m.first.y,m.first.w)}${m.first.y===m.joined?'の入部':'に日誌をつけ始めて'}から</p><div class="mc-growth-grid">${growthText(m)}</div></div>`;
 }
 function memberStory(m){
   const st = (m.story || []).slice(-5).reverse();
@@ -2392,7 +2398,7 @@ function closeMemberCard(){
 function renderRecordedMemberCard(card, m){
   const pc=PIECES[U.recordPerf.pieceId],part=U.recordPerf.from!==0||U.recordPerf.to!==pc.beats;
   const action=performanceMemberSounds(U.recordPerf,m.id)?`<button class="btn small" type="button" data-mact="recordsolo" aria-pressed="false">${uiIcon('play')}この人だけ聴く</button>`:`<span class="mc-rest">${uiIcon('rest')}${part?'この範囲は休み':'この曲は休み'}</span>`;
-  card.innerHTML=`<button class="help-button mc-close" type="button" data-mact="close" aria-label="閉じる">${uiIcon('close')}</button><div class="mc-portrait">${memberFace(m,112)}<div class="mc-head"><h3>${esc(m.name)}</h3><span class="sub">${instrumentIcon(SEAT[m.seat].inst)}${m.grade ? `${m.grade}年・` : ''}${esc(seatLabel(m.seat))}</span><span class="small">録音時</span></div></div><div class="mc-actions">${action}</div>${memberCurrentRanks(m)}`;
+  card.innerHTML=`<button class="help-button mc-close" type="button" data-mact="close" aria-label="閉じる">${uiIcon('close')}</button><div class="mc-portrait">${memberBody(m,264)}<div class="mc-side"><div class="mc-head"><h3>${esc(m.name)}</h3><span class="sub">${instrumentIcon(SEAT[m.seat].inst)}${m.grade ? `${m.grade}年・` : ''}${esc(seatLabel(m.seat))}</span><span class="small">録音時</span></div><div class="mc-actions">${action}</div></div></div>${memberCurrentRanks(m)}`;
   card.dataset.recorded=m.id;
   renderRecordedMemberSolo();
 }
@@ -2410,16 +2416,16 @@ function renderMemberCard(){
   card.dataset.member = m.id;
   const seat = m.seat && SEAT[m.seat];
   const tr = m.trait && TRAITS[m.trait];
-  card.innerHTML = `<button class="help-button mc-close" type="button" data-mact="close" aria-label="閉じる">${uiIcon('close')}</button><div class="mc-portrait">${memberFace(m,112)}<div class="mc-head"><h3>${esc(m.name)}</h3>${m.title ? `<span class="tag">${m.title}</span>` : ''}<span class="sub">${seat?instrumentIcon(seat.inst):''}${m.grade}年・${seat ? PART_LABEL[seat.part] : '控え（席なし）'}</span><button class="mc-name-edit" type="button" data-mact="rename" aria-expanded="false" aria-controls="memberNameForm">名前を変える</button></div></div>
+  card.innerHTML = `<button class="help-button mc-close" type="button" data-mact="close" aria-label="閉じる">${uiIcon('close')}</button><div class="mc-portrait">${memberBody(m,264)}<div class="mc-side"><div class="mc-head"><h3>${esc(m.name)}</h3>${m.title ? `<span class="tag">${m.title}</span>` : ''}<span class="sub">${seat?instrumentIcon(seat.inst):''}${m.grade}年・${seat ? PART_LABEL[seat.part] : '控え（席なし）'}</span><button class="mc-name-edit" type="button" data-mact="rename" aria-expanded="false" aria-controls="memberNameForm">名前を変える</button></div>
+    <p class="mc-say">${esc(memberSays(m))}</p>
+    ${seat || U.solo !== 'all' ? `<div class="mc-actions">${seat ? `<button class="btn small" type="button" data-mact="solo" aria-pressed="false">${uiIcon('play')}この人だけ聴く</button><span class="mc-rest" data-current-rest hidden>${uiIcon('rest')}<span></span></span><button class="btn small" type="button" data-mact="secsolo" aria-pressed="false">${uiIcon('play')}パートだけ聴く</button>` : ''}<button class="btn small quiet" type="button" data-mact="all"${U.solo==='all'?' hidden':''}>全員の音にもどす</button></div>` : ''}</div></div>
     <form class="mc-name-form" id="memberNameForm" data-mid="${m.id}" hidden novalidate><label for="memberName">名前<small>${memberNameMax(window.SuibuLanguage?.name(m.name)||m.name)}文字まで</small></label><input id="memberName" name="memberName" type="text" value="${esc(window.SuibuLanguage?.name(m.name)||m.name)}" maxlength="48" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-describedby="memberNameError"><p id="memberNameError" class="mc-name-error" role="alert" hidden></p><div><button class="btn quiet" type="button" data-mact="renamecancel">やめる</button><button class="btn primary" type="submit">保存する</button></div></form>
     ${canUndoMemberMove() && U.moveUndo.ids.includes(m.id) ? '<div class="mc-undo"><span>席を移した</span><button class="btn small" type="button" data-mact="moveundo">元に戻す</button></div>' : ''}
-    ${seat || U.solo !== 'all' ? `<div class="mc-actions">${seat ? `<button class="btn small" type="button" data-mact="solo" aria-pressed="false">${uiIcon('play')}この人だけ聴く</button><span class="mc-rest" data-current-rest hidden>${uiIcon('rest')}<span></span></span><button class="btn small" type="button" data-mact="secsolo" aria-pressed="false">${uiIcon('play')}パートだけ聴く</button>` : ''}<button class="btn small quiet" type="button" data-mact="all"${U.solo==='all'?' hidden':''}>全員の音にもどす</button></div>` : ''}
     <details class="mc-move" data-move-to=""><summary>席を移す</summary>${movePicker(m)}<div class="move-preview" id="movePreview" aria-live="polite" hidden></div><div class="mc-actions move-actions"><button class="btn quiet" type="button" data-mact="movecancel">やめる</button><button class="btn brass" type="button" data-mact="move" disabled>移す</button><button class="btn quiet move-stop" type="button" data-mact="movestop" aria-label="止める"${(U.playing || U.waitPlay) && !tabHidden('play') ? '' : ' hidden'}>${uiIcon('stop')}</button></div>
     <p class="small">楽器が変わると、その楽器での音程と音色は基礎からやり直しになる。</p></details>
     ${memberCurrentRanks(m)}
-    <p class="mc-say">${esc(memberSays(m))}</p>
     ${dreamLine(m)}${loveLine(m)}
-    ${m.first ? `<details class="mc-growth-history"><summary>入部からの成長</summary>${memberGrowth(m)}</details>` : ''}
+    ${memberGrowth(m) ? `<details class="mc-growth-history"><summary>入部からの成長</summary>${memberGrowth(m)}</details>` : ''}
     ${S.pieceId?`<details class="mc-reading"><summary>譜読み（${PIECES[S.pieceId].title}）</summary><div class="stats">${readUnits(S.pieceId).map(u=>rankRow(spanShort(u),readOf(m,S.pieceId)[u.i])).join('')}</div></details>`:''}
     <details class="mc-personality"><summary>スキル・癖</summary>${skillList(m)}${tr?`<p class="mc-trait">癖：${tr.name}。${tr.desc}</p>`:'<p class="mc-trait">目立った癖はない。</p>'}</details>
     ${memberStory(m)}`;

@@ -2,7 +2,7 @@
 /* 顔の間隔・席のタップ・録音の部員・舞台の絵の再利用を確かめる。 */
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const root=path.join(__dirname,'..'),images=[];let stamps=0,sourceDraws=0,targetDraws=0;
-class PortraitImage{constructor(){this.complete=false;this.naturalWidth=0;images.push(this);}set src(value){this.url=value;}loaded(){this.complete=true;const item=JSON.parse(fs.readFileSync(path.join(root,'img/faces/manifest.json'),'utf8')).sheets.find(s=>this.url.includes(s.file));this.naturalWidth=item.width;this.naturalHeight=item.height;this.onload?.();}}
+class PortraitImage{constructor(){this.complete=false;this.naturalWidth=0;images.push(this);}set src(value){this.url=value;}loaded(){assert.match(this.url,/img\/people\/s\d{3}\.webp/);this.complete=true;this.naturalWidth=384;this.naturalHeight=384;this.onload?.();}}
 const document={currentScript:{src:'http://local/js/faces.js'},dispatchEvent:()=>{},createElement:()=>{stamps++;return {getContext:()=>({beginPath(){},arc(){},clip(){},drawImage(){sourceDraws++;}})};}};
 const ctx=vm.createContext({URL,Image:PortraitImage,Event:class{},document,console});
 for(const file of ['util.js','instruments.js','band.js','face-cast.js','faces.js'])vm.runInContext(fs.readFileSync(path.join(root,'js',file),'utf8'),ctx);
@@ -55,12 +55,15 @@ assert.equal(stamps,1);assert.equal(sourceDraws,1);assert.equal(targetDraws,100)
 vm.runInContext("for(const [name,n] of [['陽菜',31],['悠真',8]])for(let i=1;i<=n;i++)Faces.draw(target,{id:'m2026-n'+i,name:'佐藤 '+name},20,20,24);",ctx);
 for(const img of images)if(!img.complete)img.loaded();
 vm.runInContext("for(const [name,n] of [['陽菜',31],['悠真',8]])for(let i=1;i<=n;i++)Faces.draw(target,{id:'m2026-n'+i,name:'佐藤 '+name},20,20,24);",ctx);
-assert.equal(images.length,4);assert.equal(stamps,39);assert.equal(sourceDraws,39);
-console.log('240〜720pxの顔の間隔・はみ出し・タップ／楽器決めの位置維持／録音の本人の顔／4枚の読み込みと39個の絵の再利用：確認済み');
+assert.equal(images.length,39);assert.equal(stamps,39);assert.equal(sourceDraws,39);
+console.log('240〜720pxの顔の間隔・はみ出し・タップ／楽器決めの位置維持／録音の本人の顔／39人の絵を1回ずつ読んで再利用：確認済み');
 
-// 新しいidで全候補を引いても、原画10枚と丸い画像100個だけを使い回す。
-vm.runInContext("for(const [name,n] of [['陽菜',71],['悠真',29]])for(let i=1;i<=n;i++)Faces.draw(target,{id:'m2026-n'+i+'-abc',name:'佐藤 '+name},20,20,24);",ctx);
-for(const img of images)if(!img.complete)img.loaded();
-vm.runInContext("for(const [name,n] of [['陽菜',71],['悠真',29]])for(let i=1;i<=n;i++)Faces.draw(target,{id:'m2026-n'+i+'-abc',name:'佐藤 '+name},20,20,24);",ctx);
-assert.equal(images.length,10);assert.equal(stamps,100);assert.equal(sourceDraws,100);
-console.log('100人へ拡張しても原画10枚・丸い画像100個を再利用：確認済み');
+// 新しいidで全候補を引いても、1人1回だけ読む。丸い絵ができたら元の絵は手放す
+const everyone="for(const [name,n] of [['陽菜',71],['悠真',29]])for(let i=1;i<=n;i++)Faces.draw(target,{id:'m2026-n'+i+'-abc',name:'佐藤 '+name},20,20,24);";
+vm.runInContext(everyone,ctx);for(const img of images)if(!img.complete)img.loaded();vm.runInContext(everyone,ctx);vm.runInContext(everyone,ctx);
+assert.equal(images.length,100);assert.equal(stamps,100);assert.equal(sourceDraws,100);
+assert.equal(vm.runInContext('Faces.stageCacheSize().images',ctx),0);
+// 学年が上がると絵が変わる。何年続けても、持っておく絵は増え続けない
+for(const grade of [2,3]){const up=everyone.replace("+name}","+name,grade:"+grade+"}");vm.runInContext(up,ctx);for(const img of images)if(!img.complete)img.loaded();vm.runInContext(up,ctx);}
+assert.equal(images.length,300);assert.ok(vm.runInContext('Faces.stageCacheSize().stamps',ctx)<=120);
+console.log('100人×3学年でも1枚1回だけ読み、持っておく丸い絵は120個まで：確認済み');

@@ -1,11 +1,11 @@
-"""承認済みの39人を保ち、新原画を追加して100人の顔候補を作る。"""
+"""承認済みの39人を保ち、新原画を追加して100人の顔候補を作る（ゲームで使う絵は build_people.py で作る）。"""
 from pathlib import Path
 from PIL import Image
 from io import BytesIO
 import json
 import sys
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / 'tsukurikata/img/faces'
+OUT = ROOT / 'design/people/originals'
 specs = json.loads(Path(sys.argv[1]).read_text())
 previous = json.loads((OUT / 'manifest.json').read_text())
 sheets, cast = previous['sheets'][:4], previous['cast'][:39]

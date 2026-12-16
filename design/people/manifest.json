@@ -1,0 +1,4602 @@
+[
+ {
+  "base": 0,
+  "faces": [
+   {
+    "file": "f000-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27114
+   },
+   {
+    "file": "f000-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26612
+   },
+   {
+    "file": "f000-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25646
+   }
+  ],
+  "small": {
+   "file": "s000.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21686
+  },
+  "body": {
+   "file": "b000.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 48728
+  },
+  "heights": [
+   0.978,
+   0.988,
+   1.0
+  ],
+  "wide": 0.355
+ },
+ {
+  "base": 1,
+  "faces": [
+   {
+    "file": "f001-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30296
+   },
+   {
+    "file": "f001-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25768
+   },
+   {
+    "file": "f001-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28946
+   }
+  ],
+  "small": {
+   "file": "s001.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21522
+  },
+  "body": {
+   "file": "b001.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 48334
+  },
+  "heights": [
+   0.97,
+   0.996,
+   1.0
+  ],
+  "wide": 0.265
+ },
+ {
+  "base": 2,
+  "faces": [
+   {
+    "file": "f002-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32714
+   },
+   {
+    "file": "f002-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26278
+   },
+   {
+    "file": "f002-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28420
+   }
+  ],
+  "small": {
+   "file": "s002.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21582
+  },
+  "body": {
+   "file": "b002.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 49950
+  },
+  "heights": [
+   0.963,
+   0.989,
+   1.0
+  ],
+  "wide": 0.305
+ },
+ {
+  "base": 3,
+  "faces": [
+   {
+    "file": "f003-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32164
+   },
+   {
+    "file": "f003-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30086
+   },
+   {
+    "file": "f003-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28618
+   }
+  ],
+  "small": {
+   "file": "s003.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23668
+  },
+  "body": {
+   "file": "b003.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 47372
+  },
+  "heights": [
+   0.964,
+   0.991,
+   1.0
+  ],
+  "wide": 0.262
+ },
+ {
+  "base": 4,
+  "faces": [
+   {
+    "file": "f004-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30816
+   },
+   {
+    "file": "f004-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30172
+   },
+   {
+    "file": "f004-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28200
+   }
+  ],
+  "small": {
+   "file": "s004.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23456
+  },
+  "body": {
+   "file": "b004.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 41812
+  },
+  "heights": [
+   0.967,
+   0.979,
+   1.0
+  ],
+  "wide": 0.286
+ },
+ {
+  "base": 5,
+  "faces": [
+   {
+    "file": "f005-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30224
+   },
+   {
+    "file": "f005-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29354
+   },
+   {
+    "file": "f005-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26308
+   }
+  ],
+  "small": {
+   "file": "s005.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21640
+  },
+  "body": {
+   "file": "b005.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 45954
+  },
+  "heights": [
+   0.972,
+   0.996,
+   1.0
+  ],
+  "wide": 0.261
+ },
+ {
+  "base": 6,
+  "faces": [
+   {
+    "file": "f006-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 72,
+    "bytes": 32770
+   },
+   {
+    "file": "f006-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31842
+   },
+   {
+    "file": "f006-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29860
+   }
+  ],
+  "small": {
+   "file": "s006.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 23828
+  },
+  "body": {
+   "file": "b006.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 53418
+  },
+  "heights": [
+   0.989,
+   1.0,
+   0.996
+  ],
+  "wide": 0.329
+ },
+ {
+  "base": 7,
+  "faces": [
+   {
+    "file": "f007-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 30166
+   },
+   {
+    "file": "f007-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28552
+   },
+   {
+    "file": "f007-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28118
+   }
+  ],
+  "small": {
+   "file": "s007.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22472
+  },
+  "body": {
+   "file": "b007.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 50976
+  },
+  "heights": [
+   0.968,
+   0.979,
+   1.0
+  ],
+  "wide": 0.332
+ },
+ {
+  "base": 8,
+  "faces": [
+   {
+    "file": "f008-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 29778
+   },
+   {
+    "file": "f008-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29742
+   },
+   {
+    "file": "f008-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30308
+   }
+  ],
+  "small": {
+   "file": "s008.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 23158
+  },
+  "body": {
+   "file": "b008.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 43670
+  },
+  "heights": [
+   0.969,
+   0.979,
+   1.0
+  ],
+  "wide": 0.256
+ },
+ {
+  "base": 9,
+  "faces": [
+   {
+    "file": "f009-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28928
+   },
+   {
+    "file": "f009-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28080
+   },
+   {
+    "file": "f009-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25878
+   }
+  ],
+  "small": {
+   "file": "s009.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23124
+  },
+  "body": {
+   "file": "b009.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 44298
+  },
+  "heights": [
+   0.957,
+   0.983,
+   1.0
+  ],
+  "wide": 0.33
+ },
+ {
+  "base": 10,
+  "faces": [
+   {
+    "file": "f010-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32488
+   },
+   {
+    "file": "f010-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26640
+   },
+   {
+    "file": "f010-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27630
+   }
+  ],
+  "small": {
+   "file": "s010.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21526
+  },
+  "body": {
+   "file": "b010.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 49278
+  },
+  "heights": [
+   0.982,
+   0.984,
+   1.0
+  ],
+  "wide": 0.264
+ },
+ {
+  "base": 11,
+  "faces": [
+   {
+    "file": "f011-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25650
+   },
+   {
+    "file": "f011-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 24628
+   },
+   {
+    "file": "f011-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 23972
+   }
+  ],
+  "small": {
+   "file": "s011.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 20292
+  },
+  "body": {
+   "file": "b011.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 48274
+  },
+  "heights": [
+   0.954,
+   0.986,
+   1.0
+  ],
+  "wide": 0.391
+ },
+ {
+  "base": 12,
+  "faces": [
+   {
+    "file": "f012-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29956
+   },
+   {
+    "file": "f012-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25366
+   },
+   {
+    "file": "f012-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27326
+   }
+  ],
+  "small": {
+   "file": "s012.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22346
+  },
+  "body": {
+   "file": "b012.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 44370
+  },
+  "heights": [
+   0.978,
+   0.987,
+   1.0
+  ],
+  "wide": 0.3
+ },
+ {
+  "base": 13,
+  "faces": [
+   {
+    "file": "f013-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29146
+   },
+   {
+    "file": "f013-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29468
+   },
+   {
+    "file": "f013-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25450
+   }
+  ],
+  "small": {
+   "file": "s013.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 20794
+  },
+  "body": {
+   "file": "b013.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 42268
+  },
+  "heights": [
+   0.981,
+   0.995,
+   1.0
+  ],
+  "wide": 0.251
+ },
+ {
+  "base": 14,
+  "faces": [
+   {
+    "file": "f014-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 32240
+   },
+   {
+    "file": "f014-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 30600
+   },
+   {
+    "file": "f014-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28180
+   }
+  ],
+  "small": {
+   "file": "s014.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 23186
+  },
+  "body": {
+   "file": "b014.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 50014
+  },
+  "heights": [
+   0.967,
+   0.991,
+   1.0
+  ],
+  "wide": 0.252
+ },
+ {
+  "base": 15,
+  "faces": [
+   {
+    "file": "f015-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32206
+   },
+   {
+    "file": "f015-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28106
+   },
+   {
+    "file": "f015-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29064
+   }
+  ],
+  "small": {
+   "file": "s015.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22510
+  },
+  "body": {
+   "file": "b015.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 48128
+  },
+  "heights": [
+   0.96,
+   0.989,
+   1.0
+  ],
+  "wide": 0.305
+ },
+ {
+  "base": 16,
+  "faces": [
+   {
+    "file": "f016-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31204
+   },
+   {
+    "file": "f016-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31392
+   },
+   {
+    "file": "f016-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29418
+   }
+  ],
+  "small": {
+   "file": "s016.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22062
+  },
+  "body": {
+   "file": "b016.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 47182
+  },
+  "heights": [
+   0.96,
+   0.982,
+   1.0
+  ],
+  "wide": 0.268
+ },
+ {
+  "base": 17,
+  "faces": [
+   {
+    "file": "f017-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 30162
+   },
+   {
+    "file": "f017-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29004
+   },
+   {
+    "file": "f017-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 33710
+   }
+  ],
+  "small": {
+   "file": "s017.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23852
+  },
+  "body": {
+   "file": "b017.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 51484
+  },
+  "heights": [
+   0.985,
+   0.997,
+   1.0
+  ],
+  "wide": 0.326
+ },
+ {
+  "base": 18,
+  "faces": [
+   {
+    "file": "f018-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 29438
+   },
+   {
+    "file": "f018-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25330
+   },
+   {
+    "file": "f018-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25698
+   }
+  ],
+  "small": {
+   "file": "s018.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22420
+  },
+  "body": {
+   "file": "b018.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 45986
+  },
+  "heights": [
+   0.994,
+   0.992,
+   1.0
+  ],
+  "wide": 0.293
+ },
+ {
+  "base": 19,
+  "faces": [
+   {
+    "file": "f019-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 33972
+   },
+   {
+    "file": "f019-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32440
+   },
+   {
+    "file": "f019-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28538
+   }
+  ],
+  "small": {
+   "file": "s019.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 23850
+  },
+  "body": {
+   "file": "b019.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 47506
+  },
+  "heights": [
+   0.986,
+   0.995,
+   1.0
+  ],
+  "wide": 0.321
+ },
+ {
+  "base": 20,
+  "faces": [
+   {
+    "file": "f020-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 33170
+   },
+   {
+    "file": "f020-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31550
+   },
+   {
+    "file": "f020-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28158
+   }
+  ],
+  "small": {
+   "file": "s020.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23730
+  },
+  "body": {
+   "file": "b020.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 46946
+  },
+  "heights": [
+   0.975,
+   0.985,
+   1.0
+  ],
+  "wide": 0.287
+ },
+ {
+  "base": 21,
+  "faces": [
+   {
+    "file": "f021-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 29556
+   },
+   {
+    "file": "f021-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31068
+   },
+   {
+    "file": "f021-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30736
+   }
+  ],
+  "small": {
+   "file": "s021.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 68,
+   "bytes": 23048
+  },
+  "body": {
+   "file": "b021.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 48186
+  },
+  "heights": [
+   0.976,
+   0.988,
+   1.0
+  ],
+  "wide": 0.262
+ },
+ {
+  "base": 22,
+  "faces": [
+   {
+    "file": "f022-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27036
+   },
+   {
+    "file": "f022-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26816
+   },
+   {
+    "file": "f022-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 22694
+   }
+  ],
+  "small": {
+   "file": "s022.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 19664
+  },
+  "body": {
+   "file": "b022.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 46614
+  },
+  "heights": [
+   0.971,
+   0.981,
+   1.0
+  ],
+  "wide": 0.315
+ },
+ {
+  "base": 23,
+  "faces": [
+   {
+    "file": "f023-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30822
+   },
+   {
+    "file": "f023-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25720
+   },
+   {
+    "file": "f023-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28060
+   }
+  ],
+  "small": {
+   "file": "s023.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 20432
+  },
+  "body": {
+   "file": "b023.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 43726
+  },
+  "heights": [
+   0.965,
+   0.983,
+   1.0
+  ],
+  "wide": 0.262
+ },
+ {
+  "base": 24,
+  "faces": [
+   {
+    "file": "f024-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31994
+   },
+   {
+    "file": "f024-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30582
+   },
+   {
+    "file": "f024-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28222
+   }
+  ],
+  "small": {
+   "file": "s024.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23414
+  },
+  "body": {
+   "file": "b024.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 44828
+  },
+  "heights": [
+   0.97,
+   0.985,
+   1.0
+  ],
+  "wide": 0.298
+ },
+ {
+  "base": 25,
+  "faces": [
+   {
+    "file": "f025-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 31580
+   },
+   {
+    "file": "f025-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31546
+   },
+   {
+    "file": "f025-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 33910
+   }
+  ],
+  "small": {
+   "file": "s025.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 22464
+  },
+  "body": {
+   "file": "b025.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 52438
+  },
+  "heights": [
+   0.974,
+   0.985,
+   1.0
+  ],
+  "wide": 0.311
+ },
+ {
+  "base": 26,
+  "faces": [
+   {
+    "file": "f026-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31052
+   },
+   {
+    "file": "f026-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26826
+   },
+   {
+    "file": "f026-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 22578
+   }
+  ],
+  "small": {
+   "file": "s026.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 19848
+  },
+  "body": {
+   "file": "b026.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 48352
+  },
+  "heights": [
+   0.973,
+   0.981,
+   1.0
+  ],
+  "wide": 0.267
+ },
+ {
+  "base": 27,
+  "faces": [
+   {
+    "file": "f027-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30300
+   },
+   {
+    "file": "f027-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29474
+   },
+   {
+    "file": "f027-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26578
+   }
+  ],
+  "small": {
+   "file": "s027.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21884
+  },
+  "body": {
+   "file": "b027.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 53278
+  },
+  "heights": [
+   0.973,
+   0.99,
+   1.0
+  ],
+  "wide": 0.344
+ },
+ {
+  "base": 28,
+  "faces": [
+   {
+    "file": "f028-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29216
+   },
+   {
+    "file": "f028-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26598
+   },
+   {
+    "file": "f028-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25240
+   }
+  ],
+  "small": {
+   "file": "s028.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 20840
+  },
+  "body": {
+   "file": "b028.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 45876
+  },
+  "heights": [
+   0.968,
+   0.979,
+   1.0
+  ],
+  "wide": 0.264
+ },
+ {
+  "base": 29,
+  "faces": [
+   {
+    "file": "f029-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30416
+   },
+   {
+    "file": "f029-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28364
+   },
+   {
+    "file": "f029-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30976
+   }
+  ],
+  "small": {
+   "file": "s029.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22012
+  },
+  "body": {
+   "file": "b029.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 45716
+  },
+  "heights": [
+   0.983,
+   0.994,
+   1.0
+  ],
+  "wide": 0.326
+ },
+ {
+  "base": 30,
+  "faces": [
+   {
+    "file": "f030-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30814
+   },
+   {
+    "file": "f030-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29160
+   },
+   {
+    "file": "f030-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27074
+   }
+  ],
+  "small": {
+   "file": "s030.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21684
+  },
+  "body": {
+   "file": "b030.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 45608
+  },
+  "heights": [
+   0.975,
+   0.995,
+   1.0
+  ],
+  "wide": 0.257
+ },
+ {
+  "base": 31,
+  "faces": [
+   {
+    "file": "f031-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30076
+   },
+   {
+    "file": "f031-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26692
+   },
+   {
+    "file": "f031-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29600
+   }
+  ],
+  "small": {
+   "file": "s031.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 20862
+  },
+  "body": {
+   "file": "b031.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 48348
+  },
+  "heights": [
+   0.964,
+   0.988,
+   1.0
+  ],
+  "wide": 0.272
+ },
+ {
+  "base": 32,
+  "faces": [
+   {
+    "file": "f032-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30056
+   },
+   {
+    "file": "f032-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29348
+   },
+   {
+    "file": "f032-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28078
+   }
+  ],
+  "small": {
+   "file": "s032.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21218
+  },
+  "body": {
+   "file": "b032.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 47656
+  },
+  "heights": [
+   0.984,
+   0.993,
+   1.0
+  ],
+  "wide": 0.267
+ },
+ {
+  "base": 33,
+  "faces": [
+   {
+    "file": "f033-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31692
+   },
+   {
+    "file": "f033-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29758
+   },
+   {
+    "file": "f033-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27752
+   }
+  ],
+  "small": {
+   "file": "s033.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22070
+  },
+  "body": {
+   "file": "b033.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 47926
+  },
+  "heights": [
+   0.961,
+   0.99,
+   1.0
+  ],
+  "wide": 0.268
+ },
+ {
+  "base": 34,
+  "faces": [
+   {
+    "file": "f034-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28322
+   },
+   {
+    "file": "f034-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30280
+   },
+   {
+    "file": "f034-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31688
+   }
+  ],
+  "small": {
+   "file": "s034.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22428
+  },
+  "body": {
+   "file": "b034.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 46740
+  },
+  "heights": [
+   0.96,
+   0.99,
+   1.0
+  ],
+  "wide": 0.253
+ },
+ {
+  "base": 35,
+  "faces": [
+   {
+    "file": "f035-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29554
+   },
+   {
+    "file": "f035-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27642
+   },
+   {
+    "file": "f035-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28594
+   }
+  ],
+  "small": {
+   "file": "s035.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22510
+  },
+  "body": {
+   "file": "b035.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 42896
+  },
+  "heights": [
+   0.969,
+   0.983,
+   1.0
+  ],
+  "wide": 0.293
+ },
+ {
+  "base": 36,
+  "faces": [
+   {
+    "file": "f036-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 31444
+   },
+   {
+    "file": "f036-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30192
+   },
+   {
+    "file": "f036-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30464
+   }
+  ],
+  "small": {
+   "file": "s036.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 22950
+  },
+  "body": {
+   "file": "b036.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 47420
+  },
+  "heights": [
+   0.971,
+   0.981,
+   1.0
+  ],
+  "wide": 0.269
+ },
+ {
+  "base": 37,
+  "faces": [
+   {
+    "file": "f037-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31662
+   },
+   {
+    "file": "f037-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30004
+   },
+   {
+    "file": "f037-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27644
+   }
+  ],
+  "small": {
+   "file": "s037.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22260
+  },
+  "body": {
+   "file": "b037.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 46914
+  },
+  "heights": [
+   0.96,
+   0.983,
+   1.0
+  ],
+  "wide": 0.282
+ },
+ {
+  "base": 38,
+  "faces": [
+   {
+    "file": "f038-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27710
+   },
+   {
+    "file": "f038-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26020
+   },
+   {
+    "file": "f038-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29420
+   }
+  ],
+  "small": {
+   "file": "s038.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 20648
+  },
+  "body": {
+   "file": "b038.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 43210
+  },
+  "heights": [
+   0.974,
+   0.992,
+   1.0
+  ],
+  "wide": 0.263
+ },
+ {
+  "base": 39,
+  "faces": [
+   {
+    "file": "f039-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31434
+   },
+   {
+    "file": "f039-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28788
+   },
+   {
+    "file": "f039-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30932
+   }
+  ],
+  "small": {
+   "file": "s039.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23458
+  },
+  "body": {
+   "file": "b039.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 52096
+  },
+  "heights": [
+   0.983,
+   0.993,
+   1.0
+  ],
+  "wide": 0.271
+ },
+ {
+  "base": 40,
+  "faces": [
+   {
+    "file": "f040-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31620
+   },
+   {
+    "file": "f040-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31174
+   },
+   {
+    "file": "f040-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27660
+   }
+  ],
+  "small": {
+   "file": "s040.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22274
+  },
+  "body": {
+   "file": "b040.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 47694
+  },
+  "heights": [
+   0.967,
+   0.983,
+   1.0
+  ],
+  "wide": 0.332
+ },
+ {
+  "base": 41,
+  "faces": [
+   {
+    "file": "f041-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 33640
+   },
+   {
+    "file": "f041-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 30532
+   },
+   {
+    "file": "f041-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29086
+   }
+  ],
+  "small": {
+   "file": "s041.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 23806
+  },
+  "body": {
+   "file": "b041.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 44214
+  },
+  "heights": [
+   0.975,
+   0.995,
+   1.0
+  ],
+  "wide": 0.273
+ },
+ {
+  "base": 42,
+  "faces": [
+   {
+    "file": "f042-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 33490
+   },
+   {
+    "file": "f042-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30668
+   },
+   {
+    "file": "f042-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31364
+   }
+  ],
+  "small": {
+   "file": "s042.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23006
+  },
+  "body": {
+   "file": "b042.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 49910
+  },
+  "heights": [
+   0.969,
+   0.988,
+   1.0
+  ],
+  "wide": 0.333
+ },
+ {
+  "base": 43,
+  "faces": [
+   {
+    "file": "f043-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 30424
+   },
+   {
+    "file": "f043-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31672
+   },
+   {
+    "file": "f043-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27634
+   }
+  ],
+  "small": {
+   "file": "s043.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23218
+  },
+  "body": {
+   "file": "b043.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 48276
+  },
+  "heights": [
+   0.991,
+   1.0,
+   0.993
+  ],
+  "wide": 0.328
+ },
+ {
+  "base": 44,
+  "faces": [
+   {
+    "file": "f044-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29388
+   },
+   {
+    "file": "f044-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26012
+   },
+   {
+    "file": "f044-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25662
+   }
+  ],
+  "small": {
+   "file": "s044.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 20310
+  },
+  "body": {
+   "file": "b044.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 45332
+  },
+  "heights": [
+   0.952,
+   0.98,
+   1.0
+  ],
+  "wide": 0.256
+ },
+ {
+  "base": 45,
+  "faces": [
+   {
+    "file": "f045-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32576
+   },
+   {
+    "file": "f045-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 30454
+   },
+   {
+    "file": "f045-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 30632
+   }
+  ],
+  "small": {
+   "file": "s045.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 23036
+  },
+  "body": {
+   "file": "b045.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 43886
+  },
+  "heights": [
+   0.977,
+   0.994,
+   1.0
+  ],
+  "wide": 0.271
+ },
+ {
+  "base": 46,
+  "faces": [
+   {
+    "file": "f046-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 72,
+    "bytes": 32738
+   },
+   {
+    "file": "f046-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 33328
+   },
+   {
+    "file": "f046-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 33190
+   }
+  ],
+  "small": {
+   "file": "s046.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 60,
+   "bytes": 23318
+  },
+  "body": {
+   "file": "b046.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 54354
+  },
+  "heights": [
+   0.969,
+   0.988,
+   1.0
+  ],
+  "wide": 0.292
+ },
+ {
+  "base": 47,
+  "faces": [
+   {
+    "file": "f047-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 29704
+   },
+   {
+    "file": "f047-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30834
+   },
+   {
+    "file": "f047-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26778
+   }
+  ],
+  "small": {
+   "file": "s047.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22938
+  },
+  "body": {
+   "file": "b047.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 46550
+  },
+  "heights": [
+   0.983,
+   0.996,
+   1.0
+  ],
+  "wide": 0.282
+ },
+ {
+  "base": 48,
+  "faces": [
+   {
+    "file": "f048-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30148
+   },
+   {
+    "file": "f048-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29756
+   },
+   {
+    "file": "f048-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26588
+   }
+  ],
+  "small": {
+   "file": "s048.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23340
+  },
+  "body": {
+   "file": "b048.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 49760
+  },
+  "heights": [
+   0.968,
+   0.988,
+   1.0
+  ],
+  "wide": 0.275
+ },
+ {
+  "base": 49,
+  "faces": [
+   {
+    "file": "f049-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31706
+   },
+   {
+    "file": "f049-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29472
+   },
+   {
+    "file": "f049-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26274
+   }
+  ],
+  "small": {
+   "file": "s049.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21836
+  },
+  "body": {
+   "file": "b049.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 45746
+  },
+  "heights": [
+   0.962,
+   0.989,
+   1.0
+  ],
+  "wide": 0.258
+ },
+ {
+  "base": 50,
+  "faces": [
+   {
+    "file": "f050-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32892
+   },
+   {
+    "file": "f050-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31106
+   },
+   {
+    "file": "f050-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30890
+   }
+  ],
+  "small": {
+   "file": "s050.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23742
+  },
+  "body": {
+   "file": "b050.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 47328
+  },
+  "heights": [
+   0.957,
+   0.984,
+   1.0
+  ],
+  "wide": 0.259
+ },
+ {
+  "base": 51,
+  "faces": [
+   {
+    "file": "f051-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 32108
+   },
+   {
+    "file": "f051-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31276
+   },
+   {
+    "file": "f051-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31848
+   }
+  ],
+  "small": {
+   "file": "s051.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 22952
+  },
+  "body": {
+   "file": "b051.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 47442
+  },
+  "heights": [
+   0.974,
+   0.992,
+   1.0
+  ],
+  "wide": 0.322
+ },
+ {
+  "base": 52,
+  "faces": [
+   {
+    "file": "f052-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32084
+   },
+   {
+    "file": "f052-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25928
+   },
+   {
+    "file": "f052-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29944
+   }
+  ],
+  "small": {
+   "file": "s052.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22934
+  },
+  "body": {
+   "file": "b052.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 46652
+  },
+  "heights": [
+   0.99,
+   0.986,
+   1.0
+  ],
+  "wide": 0.252
+ },
+ {
+  "base": 53,
+  "faces": [
+   {
+    "file": "f053-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31522
+   },
+   {
+    "file": "f053-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 24868
+   },
+   {
+    "file": "f053-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25480
+   }
+  ],
+  "small": {
+   "file": "s053.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 20848
+  },
+  "body": {
+   "file": "b053.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 43930
+  },
+  "heights": [
+   0.971,
+   0.985,
+   1.0
+  ],
+  "wide": 0.267
+ },
+ {
+  "base": 54,
+  "faces": [
+   {
+    "file": "f054-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29306
+   },
+   {
+    "file": "f054-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28900
+   },
+   {
+    "file": "f054-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29070
+   }
+  ],
+  "small": {
+   "file": "s054.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22432
+  },
+  "body": {
+   "file": "b054.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 46676
+  },
+  "heights": [
+   0.975,
+   0.989,
+   1.0
+  ],
+  "wide": 0.271
+ },
+ {
+  "base": 55,
+  "faces": [
+   {
+    "file": "f055-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 32472
+   },
+   {
+    "file": "f055-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29410
+   },
+   {
+    "file": "f055-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29206
+   }
+  ],
+  "small": {
+   "file": "s055.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23630
+  },
+  "body": {
+   "file": "b055.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 49374
+  },
+  "heights": [
+   0.988,
+   0.993,
+   1.0
+  ],
+  "wide": 0.261
+ },
+ {
+  "base": 56,
+  "faces": [
+   {
+    "file": "f056-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31578
+   },
+   {
+    "file": "f056-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30174
+   },
+   {
+    "file": "f056-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25948
+   }
+  ],
+  "small": {
+   "file": "s056.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21174
+  },
+  "body": {
+   "file": "b056.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 43182
+  },
+  "heights": [
+   0.974,
+   0.99,
+   1.0
+  ],
+  "wide": 0.248
+ },
+ {
+  "base": 57,
+  "faces": [
+   {
+    "file": "f057-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 29074
+   },
+   {
+    "file": "f057-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32492
+   },
+   {
+    "file": "f057-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32712
+   }
+  ],
+  "small": {
+   "file": "s057.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 22424
+  },
+  "body": {
+   "file": "b057.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 47502
+  },
+  "heights": [
+   0.956,
+   0.983,
+   1.0
+  ],
+  "wide": 0.28
+ },
+ {
+  "base": 58,
+  "faces": [
+   {
+    "file": "f058-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 72,
+    "bytes": 32782
+   },
+   {
+    "file": "f058-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 29586
+   },
+   {
+    "file": "f058-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30952
+   }
+  ],
+  "small": {
+   "file": "s058.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 68,
+   "bytes": 23300
+  },
+  "body": {
+   "file": "b058.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 51876
+  },
+  "heights": [
+   0.974,
+   0.989,
+   1.0
+  ],
+  "wide": 0.3
+ },
+ {
+  "base": 59,
+  "faces": [
+   {
+    "file": "f059-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 72,
+    "bytes": 33294
+   },
+   {
+    "file": "f059-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32256
+   },
+   {
+    "file": "f059-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29498
+   }
+  ],
+  "small": {
+   "file": "s059.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 23366
+  },
+  "body": {
+   "file": "b059.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 48594
+  },
+  "heights": [
+   0.991,
+   0.995,
+   1.0
+  ],
+  "wide": 0.275
+ },
+ {
+  "base": 60,
+  "faces": [
+   {
+    "file": "f060-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 33472
+   },
+   {
+    "file": "f060-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 33040
+   },
+   {
+    "file": "f060-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29730
+   }
+  ],
+  "small": {
+   "file": "s060.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 22678
+  },
+  "body": {
+   "file": "b060.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 51420
+  },
+  "heights": [
+   0.967,
+   0.989,
+   1.0
+  ],
+  "wide": 0.309
+ },
+ {
+  "base": 61,
+  "faces": [
+   {
+    "file": "f061-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 31028
+   },
+   {
+    "file": "f061-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 32420
+   },
+   {
+    "file": "f061-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31852
+   }
+  ],
+  "small": {
+   "file": "s061.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 68,
+   "bytes": 23212
+  },
+  "body": {
+   "file": "b061.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 47976
+  },
+  "heights": [
+   0.97,
+   0.99,
+   1.0
+  ],
+  "wide": 0.271
+ },
+ {
+  "base": 62,
+  "faces": [
+   {
+    "file": "f062-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32416
+   },
+   {
+    "file": "f062-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29308
+   },
+   {
+    "file": "f062-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31946
+   }
+  ],
+  "small": {
+   "file": "s062.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22712
+  },
+  "body": {
+   "file": "b062.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 51540
+  },
+  "heights": [
+   0.964,
+   0.99,
+   1.0
+  ],
+  "wide": 0.32
+ },
+ {
+  "base": 63,
+  "faces": [
+   {
+    "file": "f063-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30526
+   },
+   {
+    "file": "f063-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28864
+   },
+   {
+    "file": "f063-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27578
+   }
+  ],
+  "small": {
+   "file": "s063.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21668
+  },
+  "body": {
+   "file": "b063.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 43912
+  },
+  "heights": [
+   0.966,
+   0.985,
+   1.0
+  ],
+  "wide": 0.332
+ },
+ {
+  "base": 64,
+  "faces": [
+   {
+    "file": "f064-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29944
+   },
+   {
+    "file": "f064-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28666
+   },
+   {
+    "file": "f064-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26780
+   }
+  ],
+  "small": {
+   "file": "s064.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21928
+  },
+  "body": {
+   "file": "b064.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 46124
+  },
+  "heights": [
+   0.951,
+   0.976,
+   1.0
+  ],
+  "wide": 0.244
+ },
+ {
+  "base": 65,
+  "faces": [
+   {
+    "file": "f065-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 33186
+   },
+   {
+    "file": "f065-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32022
+   },
+   {
+    "file": "f065-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 31610
+   }
+  ],
+  "small": {
+   "file": "s065.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 68,
+   "bytes": 23822
+  },
+  "body": {
+   "file": "b065.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 53444
+  },
+  "heights": [
+   0.967,
+   0.992,
+   1.0
+  ],
+  "wide": 0.281
+ },
+ {
+  "base": 66,
+  "faces": [
+   {
+    "file": "f066-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30250
+   },
+   {
+    "file": "f066-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30936
+   },
+   {
+    "file": "f066-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 33586
+   }
+  ],
+  "small": {
+   "file": "s066.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 22422
+  },
+  "body": {
+   "file": "b066.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 48086
+  },
+  "heights": [
+   0.974,
+   0.998,
+   1.0
+  ],
+  "wide": 0.274
+ },
+ {
+  "base": 67,
+  "faces": [
+   {
+    "file": "f067-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30646
+   },
+   {
+    "file": "f067-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30246
+   },
+   {
+    "file": "f067-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28964
+   }
+  ],
+  "small": {
+   "file": "s067.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23444
+  },
+  "body": {
+   "file": "b067.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 49414
+  },
+  "heights": [
+   0.979,
+   0.991,
+   1.0
+  ],
+  "wide": 0.33
+ },
+ {
+  "base": 68,
+  "faces": [
+   {
+    "file": "f068-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 33128
+   },
+   {
+    "file": "f068-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30496
+   },
+   {
+    "file": "f068-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 30916
+   }
+  ],
+  "small": {
+   "file": "s068.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 23848
+  },
+  "body": {
+   "file": "b068.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 48502
+  },
+  "heights": [
+   0.986,
+   0.988,
+   1.0
+  ],
+  "wide": 0.329
+ },
+ {
+  "base": 69,
+  "faces": [
+   {
+    "file": "f069-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28584
+   },
+   {
+    "file": "f069-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28460
+   },
+   {
+    "file": "f069-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30636
+   }
+  ],
+  "small": {
+   "file": "s069.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22202
+  },
+  "body": {
+   "file": "b069.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 46996
+  },
+  "heights": [
+   0.989,
+   0.996,
+   1.0
+  ],
+  "wide": 0.265
+ },
+ {
+  "base": 70,
+  "faces": [
+   {
+    "file": "f070-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30538
+   },
+   {
+    "file": "f070-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28150
+   },
+   {
+    "file": "f070-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25810
+   }
+  ],
+  "small": {
+   "file": "s070.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21252
+  },
+  "body": {
+   "file": "b070.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 48202
+  },
+  "heights": [
+   0.979,
+   0.992,
+   1.0
+  ],
+  "wide": 0.238
+ },
+ {
+  "base": 71,
+  "faces": [
+   {
+    "file": "f071-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 31750
+   },
+   {
+    "file": "f071-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31826
+   },
+   {
+    "file": "f071-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25834
+   }
+  ],
+  "small": {
+   "file": "s071.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23716
+  },
+  "body": {
+   "file": "b071.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 46322
+  },
+  "heights": [
+   0.977,
+   0.997,
+   1.0
+  ],
+  "wide": 0.266
+ },
+ {
+  "base": 72,
+  "faces": [
+   {
+    "file": "f072-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 33248
+   },
+   {
+    "file": "f072-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32674
+   },
+   {
+    "file": "f072-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 30590
+   }
+  ],
+  "small": {
+   "file": "s072.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 68,
+   "bytes": 23540
+  },
+  "body": {
+   "file": "b072.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 48608
+  },
+  "heights": [
+   0.965,
+   0.98,
+   1.0
+  ],
+  "wide": 0.263
+ },
+ {
+  "base": 73,
+  "faces": [
+   {
+    "file": "f073-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 33956
+   },
+   {
+    "file": "f073-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31256
+   },
+   {
+    "file": "f073-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32926
+   }
+  ],
+  "small": {
+   "file": "s073.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 22924
+  },
+  "body": {
+   "file": "b073.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 49152
+  },
+  "heights": [
+   0.954,
+   0.983,
+   1.0
+  ],
+  "wide": 0.247
+ },
+ {
+  "base": 74,
+  "faces": [
+   {
+    "file": "f074-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 33860
+   },
+   {
+    "file": "f074-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 31578
+   },
+   {
+    "file": "f074-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30764
+   }
+  ],
+  "small": {
+   "file": "s074.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 64,
+   "bytes": 23692
+  },
+  "body": {
+   "file": "b074.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 48322
+  },
+  "heights": [
+   0.99,
+   0.996,
+   1.0
+  ],
+  "wide": 0.251
+ },
+ {
+  "base": 75,
+  "faces": [
+   {
+    "file": "f075-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32780
+   },
+   {
+    "file": "f075-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29994
+   },
+   {
+    "file": "f075-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29390
+   }
+  ],
+  "small": {
+   "file": "s075.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23420
+  },
+  "body": {
+   "file": "b075.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 44074
+  },
+  "heights": [
+   0.975,
+   0.991,
+   1.0
+  ],
+  "wide": 0.258
+ },
+ {
+  "base": 76,
+  "faces": [
+   {
+    "file": "f076-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29374
+   },
+   {
+    "file": "f076-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26958
+   },
+   {
+    "file": "f076-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25826
+   }
+  ],
+  "small": {
+   "file": "s076.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22250
+  },
+  "body": {
+   "file": "b076.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 47246
+  },
+  "heights": [
+   0.982,
+   0.996,
+   1.0
+  ],
+  "wide": 0.28
+ },
+ {
+  "base": 77,
+  "faces": [
+   {
+    "file": "f077-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 33388
+   },
+   {
+    "file": "f077-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 33878
+   },
+   {
+    "file": "f077-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28682
+   }
+  ],
+  "small": {
+   "file": "s077.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 68,
+   "bytes": 23334
+  },
+  "body": {
+   "file": "b077.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 46476
+  },
+  "heights": [
+   0.98,
+   0.99,
+   1.0
+  ],
+  "wide": 0.264
+ },
+ {
+  "base": 78,
+  "faces": [
+   {
+    "file": "f078-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31632
+   },
+   {
+    "file": "f078-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31258
+   },
+   {
+    "file": "f078-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26028
+   }
+  ],
+  "small": {
+   "file": "s078.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23486
+  },
+  "body": {
+   "file": "b078.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 42912
+  },
+  "heights": [
+   0.956,
+   0.996,
+   1.0
+  ],
+  "wide": 0.248
+ },
+ {
+  "base": 79,
+  "faces": [
+   {
+    "file": "f079-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27868
+   },
+   {
+    "file": "f079-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26374
+   },
+   {
+    "file": "f079-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 24566
+   }
+  ],
+  "small": {
+   "file": "s079.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21642
+  },
+  "body": {
+   "file": "b079.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 45082
+  },
+  "heights": [
+   0.968,
+   0.978,
+   1.0
+  ],
+  "wide": 0.312
+ },
+ {
+  "base": 80,
+  "faces": [
+   {
+    "file": "f080-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30904
+   },
+   {
+    "file": "f080-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29804
+   },
+   {
+    "file": "f080-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29000
+   }
+  ],
+  "small": {
+   "file": "s080.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23372
+  },
+  "body": {
+   "file": "b080.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 45234
+  },
+  "heights": [
+   0.981,
+   0.994,
+   1.0
+  ],
+  "wide": 0.349
+ },
+ {
+  "base": 81,
+  "faces": [
+   {
+    "file": "f081-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32238
+   },
+   {
+    "file": "f081-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28378
+   },
+   {
+    "file": "f081-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25252
+   }
+  ],
+  "small": {
+   "file": "s081.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23896
+  },
+  "body": {
+   "file": "b081.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 43964
+  },
+  "heights": [
+   0.961,
+   0.992,
+   1.0
+  ],
+  "wide": 0.309
+ },
+ {
+  "base": 82,
+  "faces": [
+   {
+    "file": "f082-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25006
+   },
+   {
+    "file": "f082-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26584
+   },
+   {
+    "file": "f082-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25590
+   }
+  ],
+  "small": {
+   "file": "s082.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 20176
+  },
+  "body": {
+   "file": "b082.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 42404
+  },
+  "heights": [
+   0.966,
+   0.986,
+   1.0
+  ],
+  "wide": 0.293
+ },
+ {
+  "base": 83,
+  "faces": [
+   {
+    "file": "f083-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 24684
+   },
+   {
+    "file": "f083-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 24242
+   },
+   {
+    "file": "f083-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 21690
+   }
+  ],
+  "small": {
+   "file": "s083.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 19656
+  },
+  "body": {
+   "file": "b083.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 43662
+  },
+  "heights": [
+   0.963,
+   0.989,
+   1.0
+  ],
+  "wide": 0.302
+ },
+ {
+  "base": 84,
+  "faces": [
+   {
+    "file": "f084-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32836
+   },
+   {
+    "file": "f084-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31520
+   },
+   {
+    "file": "f084-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29564
+   }
+  ],
+  "small": {
+   "file": "s084.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 22776
+  },
+  "body": {
+   "file": "b084.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 43366
+  },
+  "heights": [
+   0.968,
+   0.988,
+   1.0
+  ],
+  "wide": 0.272
+ },
+ {
+  "base": 85,
+  "faces": [
+   {
+    "file": "f085-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28184
+   },
+   {
+    "file": "f085-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27448
+   },
+   {
+    "file": "f085-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26318
+   }
+  ],
+  "small": {
+   "file": "s085.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23030
+  },
+  "body": {
+   "file": "b085.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 45014
+  },
+  "heights": [
+   0.982,
+   0.993,
+   1.0
+  ],
+  "wide": 0.327
+ },
+ {
+  "base": 86,
+  "faces": [
+   {
+    "file": "f086-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29162
+   },
+   {
+    "file": "f086-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29090
+   },
+   {
+    "file": "f086-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26588
+   }
+  ],
+  "small": {
+   "file": "s086.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23298
+  },
+  "body": {
+   "file": "b086.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 49574
+  },
+  "heights": [
+   0.949,
+   0.973,
+   1.0
+  ],
+  "wide": 0.347
+ },
+ {
+  "base": 87,
+  "faces": [
+   {
+    "file": "f087-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27296
+   },
+   {
+    "file": "f087-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 24884
+   },
+   {
+    "file": "f087-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26626
+   }
+  ],
+  "small": {
+   "file": "s087.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 20554
+  },
+  "body": {
+   "file": "b087.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 43218
+  },
+  "heights": [
+   0.97,
+   0.989,
+   1.0
+  ],
+  "wide": 0.284
+ },
+ {
+  "base": 88,
+  "faces": [
+   {
+    "file": "f088-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27722
+   },
+   {
+    "file": "f088-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27826
+   },
+   {
+    "file": "f088-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27252
+   }
+  ],
+  "small": {
+   "file": "s088.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22532
+  },
+  "body": {
+   "file": "b088.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 40582
+  },
+  "heights": [
+   0.972,
+   0.992,
+   1.0
+  ],
+  "wide": 0.293
+ },
+ {
+  "base": 89,
+  "faces": [
+   {
+    "file": "f089-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27522
+   },
+   {
+    "file": "f089-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26496
+   },
+   {
+    "file": "f089-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25968
+   }
+  ],
+  "small": {
+   "file": "s089.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21634
+  },
+  "body": {
+   "file": "b089.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 36548
+  },
+  "heights": [
+   0.965,
+   0.987,
+   1.0
+  ],
+  "wide": 0.273
+ },
+ {
+  "base": 90,
+  "faces": [
+   {
+    "file": "f090-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 23028
+   },
+   {
+    "file": "f090-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 22402
+   },
+   {
+    "file": "f090-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 20908
+   }
+  ],
+  "small": {
+   "file": "s090.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 19394
+  },
+  "body": {
+   "file": "b090.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 42054
+  },
+  "heights": [
+   0.951,
+   0.983,
+   1.0
+  ],
+  "wide": 0.312
+ },
+ {
+  "base": 91,
+  "faces": [
+   {
+    "file": "f091-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 30056
+   },
+   {
+    "file": "f091-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 33384
+   },
+   {
+    "file": "f091-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29576
+   }
+  ],
+  "small": {
+   "file": "s091.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 68,
+   "bytes": 23398
+  },
+  "body": {
+   "file": "b091.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 46304
+  },
+  "heights": [
+   0.963,
+   0.991,
+   1.0
+  ],
+  "wide": 0.291
+ },
+ {
+  "base": 92,
+  "faces": [
+   {
+    "file": "f092-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25694
+   },
+   {
+    "file": "f092-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26858
+   },
+   {
+    "file": "f092-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 24484
+   }
+  ],
+  "small": {
+   "file": "s092.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 20580
+  },
+  "body": {
+   "file": "b092.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 42636
+  },
+  "heights": [
+   0.979,
+   0.991,
+   1.0
+  ],
+  "wide": 0.297
+ },
+ {
+  "base": 93,
+  "faces": [
+   {
+    "file": "f093-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31058
+   },
+   {
+    "file": "f093-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31786
+   },
+   {
+    "file": "f093-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29514
+   }
+  ],
+  "small": {
+   "file": "s093.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 22798
+  },
+  "body": {
+   "file": "b093.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 42862
+  },
+  "heights": [
+   0.974,
+   0.985,
+   1.0
+  ],
+  "wide": 0.34
+ },
+ {
+  "base": 94,
+  "faces": [
+   {
+    "file": "f094-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 23668
+   },
+   {
+    "file": "f094-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 23610
+   },
+   {
+    "file": "f094-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 22226
+   }
+  ],
+  "small": {
+   "file": "s094.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 20088
+  },
+  "body": {
+   "file": "b094.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 44310
+  },
+  "heights": [
+   0.972,
+   0.993,
+   1.0
+  ],
+  "wide": 0.311
+ },
+ {
+  "base": 95,
+  "faces": [
+   {
+    "file": "f095-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31528
+   },
+   {
+    "file": "f095-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31182
+   },
+   {
+    "file": "f095-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31018
+   }
+  ],
+  "small": {
+   "file": "s095.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 72,
+   "bytes": 23158
+  },
+  "body": {
+   "file": "b095.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 42208
+  },
+  "heights": [
+   0.962,
+   0.983,
+   1.0
+  ],
+  "wide": 0.271
+ },
+ {
+  "base": 96,
+  "faces": [
+   {
+    "file": "f096-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28302
+   },
+   {
+    "file": "f096-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26774
+   },
+   {
+    "file": "f096-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 24972
+   }
+  ],
+  "small": {
+   "file": "s096.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22286
+  },
+  "body": {
+   "file": "b096.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 44404
+  },
+  "heights": [
+   0.967,
+   0.987,
+   1.0
+  ],
+  "wide": 0.363
+ },
+ {
+  "base": 97,
+  "faces": [
+   {
+    "file": "f097-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29966
+   },
+   {
+    "file": "f097-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26230
+   },
+   {
+    "file": "f097-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28830
+   }
+  ],
+  "small": {
+   "file": "s097.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 21498
+  },
+  "body": {
+   "file": "b097.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 38896
+  },
+  "heights": [
+   0.971,
+   0.978,
+   1.0
+  ],
+  "wide": 0.28
+ },
+ {
+  "base": 98,
+  "faces": [
+   {
+    "file": "f098-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 31352
+   },
+   {
+    "file": "f098-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27858
+   },
+   {
+    "file": "f098-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30280
+   }
+  ],
+  "small": {
+   "file": "s098.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23978
+  },
+  "body": {
+   "file": "b098.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 41370
+  },
+  "heights": [
+   0.961,
+   0.984,
+   1.0
+  ],
+  "wide": 0.281
+ },
+ {
+  "base": 99,
+  "faces": [
+   {
+    "file": "f099-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 27000
+   },
+   {
+    "file": "f099-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25864
+   },
+   {
+    "file": "f099-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 25420
+   }
+  ],
+  "small": {
+   "file": "s099.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 22024
+  },
+  "body": {
+   "file": "b099.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 43664
+  },
+  "heights": [
+   0.97,
+   0.988,
+   1.0
+  ],
+  "wide": 0.291
+ }
+]

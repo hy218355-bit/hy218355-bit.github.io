@@ -72,16 +72,6 @@ assert.ok(moods('regret').every(x => x === 'regret'));
 assert.ok(moods('joy').filter(x => x === 'joy').length > 320 && moods('joy').includes('smile'));
 assert.ok(moods('smile').filter(x => x === 'smile').length > 260);
 assert.deepEqual(moods('joy'), moods('joy'));
-// 表情の絵は、原画の全部の枚数ぶんそろっていて、並びが同じ。原画は変えない
-const faceDir = path.join(root, 'img/faces'), sheets = JSON.parse(fs.readFileSync(path.join(faceDir, 'manifest.json'), 'utf8')).sheets;
-const art = JSON.parse(fs.readFileSync(path.join(root, '../design/face-moods/manifest.json'), 'utf8'));
-assert.equal(art.length, sheets.length * 3);
-for(const s of sheets) for(const mood of ['joy', 'smile', 'regret']){
-  const a = art.find(x => x.file === `${mood}-${s.file}`), file = path.join(faceDir, 'moods', a.file);
-  assert.equal(a.width / s.cols, a.height / s.rows); assert.ok(a.width / s.cols >= 48 * 3);
-  assert.equal(fs.statSync(file).size, a.bytes); assert.ok(a.bytes <= 100000);
-  assert.equal(fs.statSync(path.join(faceDir, s.file)).size, s.bytes, '原画が変わった');
-}
 // 賞の名前を、印のすぐ下でくり返さない
 assert.doesNotMatch(contest.match(/const headTxt = .*/)[0], /[金銀銅]賞/);
 

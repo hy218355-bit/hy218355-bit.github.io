@@ -11,7 +11,7 @@ const E={solo:{type:'all'},setSolo(s){this.solo=s;}};
 const nodes={},card={innerHTML:'',dataset:{}},button={attrs:{},setAttribute(k,v){this.attrs[k]=v;},innerHTML:''};
 function element(){return {value:'',options:[],set innerHTML(s){this.options=[...s.matchAll(/<option value="([^"]*)">([^<]*)<\\/option>/g)].map(m=>({value:m[1],textContent:m[2]}));},get innerHTML(){return '';}};}
 const $=s=>s==='#memberCard [data-mact="recordsolo"]'?(card.innerHTML.includes('data-mact="recordsolo"')?button:null):(nodes[s]||=element());
-const uiIcon=s=>'['+s+']',memberFace=m=>'[顔:'+m.id+']',memberCurrentRanks=()=>'';
+const uiIcon=s=>'['+s+']',memberFace=m=>'[顔:'+m.id+']',memberBody=m=>'[全身:'+m.id+']',memberCurrentRanks=()=>'';
 const instrumentIcon=s=>'[楽器:'+s+']',seatLabel=id=>PART_LABEL[SEAT[id].part];
 const renderListeningSummary=()=>{},renderRecordingLibrary=()=>{},memberById=id=>S.members.find(m=>m.id===id);
 const pieceListening=()=>null;

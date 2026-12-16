@@ -13,23 +13,21 @@
 - `advisor-asano.webp`：本作品のため、組み込みimage_genで新しく制作した架空の若い副顧問。既存の自作部員の原画を画風の参考にし、制服と区別できる紺のカーディガン・丸眼鏡にした。外部作品や素材は使っていない。
 - 1254×1254pxの原画を同じ画素数のWebPへ圧縮（品質85、141,506バイト）。縮小した原稿を拡大表示せず、48〜56pxの枠でも鮮明に見せる。同じ画像を各場面で使い回す。制作記録は `design/growth-guide/portrait-source.json`。
 
-## 部員の顔
+## 部員の顔と全身（2026年12月16日）
 
-- `faces/plain-01.webp`〜`plain-03.webp`：高1寄りの素朴な30人（女子23人・男子7人）を、組み込みimage_genで本作品のために新規制作。普通の目・輪郭・眉・鼻・口の違いを指定し、以前の原画より理想化を控えた。最終プロンプトは `design/stage-faces/prompts.json`。外部作品は使っていない。
-- `faces/portraits-01.webp`：かわいい女子8人・かっこいい男子1人に使う、前回と同じ原画。制作記録は `design/face-revision/prompts.json`。今回の修正でファイルの内容は変更していない。
-- `tools/build_faces.py` で原画の画素数のままWebPへ圧縮。各画像200KB以下。原稿の場所と圧縮品質、表示枠は `faces/manifest.json`。39人の配役は `js/face-cast.js`。減色パレットやSVG化は使わない。
-- カードと名簿は同じ4枚の原画をCSSで表示。演奏の舞台では原画を読み、小さい丸い画像を1回作って使い回す。顔と名前の配役・idでの選択を維持し、セーブに情報を追加しない。
+- `people/f000-1.webp`〜`f099-3.webp`：部員100人の顔。番号の後ろが学年で、1枚に ふだん・うれしい・くやしい が並ぶ。`people/b000.webp`〜`b099.webp`：同じ100人の全身。1枚に1年・2年・3年が並ぶ。`people/s000.webp`〜`s099.webp`：同じ顔を小さく出すために縮めたもの。
+- どちらも、下の「顔の原画」を見本に、Codexの組み込み画像生成で本作品のために新規制作。1人につき1枚の中へ3学年を並べて描かせ、同じ子のまま少しずつ育つようにした。外部の作品・素材・新しいダウンロードはない。部員は架空の人物。
+- 指示の全文と作り方は `design/people/generate.py`、切り分けは `tools/build_people.py`、1枚ごとの大きさは `design/people/manifest.json`。
+- 目や口の線を動かして表情を作っていた前の絵（`faces/moods`）は、口の形が不自然だったため使わない。
 
-## 顔候補を100人へ拡張（2026年10月26日）
+## 顔の原画（上の絵の見本。ゲームには入れない）
 
-- `faces/classmates-04.webp`〜`classmates-09.webp`：60人（女子40・男子20）を組み込みimage_genで本作品向けに新規制作。外部の作品や素材は使っていない。男子の首元だけを追加修正し、ネクタイに統一。プロンプトと原稿は `design/cast100/sources.json`。
-- 元の39人の原画は変更せず、同じ `portraits-01.webp` の未使用セル10の男子1人も追加。合計100候補（女子71・男子29）。大半は素朴な顔立ちで、整った顔は女子18・男子3。
-- `tools/build_faces.py design/cast100/sources.json` で画素数を保ったままWebPへ圧縮。各画像200KB以下。原画10枚から表示し、舞台用の画像も候補ごとに一度だけ生成して使い回す。新たな素材のダウンロードなし。
+置き場所は `design/people/originals/`。
 
-## 本番の結果の表情（2026年12月16日）
-
-- `faces/moods/joy-*.webp`・`smile-*.webp`・`regret-*.webp`：上の部員の原画10枚から、うれしい・ほほえみ・くやしいの3つの表情を `tools/build_face_moods.py` で作成。原画の線を動かし、うれしい顔の口とほおの赤みだけを描き足した。画像生成・外部素材・新しいダウンロードなし。原画のファイルは変えていない。
-- 目と口の位置は、macOS標準の顔の検出（Vision）で手元の原画を測った `design/face-moods/landmarks.json`。1人144pxで、いちばん大きい48pxの表示を3倍の画面でそのまま出せる大きさ。
+- `plain-01.webp`〜`plain-03.webp`：高1寄りの素朴な30人（女子23人・男子7人）を、組み込みimage_genで本作品のために新規制作。最終プロンプトは `design/stage-faces/prompts.json`。外部作品は使っていない。
+- `portraits-01.webp`：かわいい女子8人・かっこいい男子1人と、追加の男子1人。制作記録は `design/face-revision/prompts.json`。
+- `classmates-04.webp`〜`classmates-09.webp`：60人（女子40・男子20）を組み込みimage_genで本作品向けに新規制作。プロンプトと原稿は `design/cast100/sources.json`。
+- 合計100候補（女子71・男子29）。配役は `js/face-cast.js`。`tools/build_faces.py` で画素数のままWebPへ圧縮し、品質と枠は `manifest.json` に記録。
 
 ## アプリアイコン
 
