@@ -50,5 +50,5 @@ be33ec266b „Klang vom letzten Jahr“ ist die Besetzung des letzten Wettbewerb
 8eb647ab36 Neu beginnen · Schule wechseln
 3609c10060 „Neu beginnen“ löscht den aktuellen Spielstand und startet wieder im April des ersten Jahres. „Wechsel“ behält deine Erfahrung und Erfolge und lässt dich ab dem nächsten Schuljahr an einer anderen Schule eine ruhende Band neu aufbauen.
 244972559b An eine andere Schule wechseln
-27afb2d738 School Band Story · Version 1.2.1 · © Yu Studio
+73c8e9313a School Band Story · Version 1.2.2 · © Yu Studio
 dffa7b27d4 Aufnahme vom April
