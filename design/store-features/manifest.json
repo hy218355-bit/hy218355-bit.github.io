@@ -24,8 +24,8 @@
     "description": "得意も苦手も違う部員を、あなたの指導で。",
     "width": 1206,
     "height": 2622,
-    "bytes": 410241,
-    "sha256": "eeaa5fafbf87c8b2a1e096463e99e751ef1599477f9dfc29d4a3ab0052692f2d"
+    "bytes": 361816,
+    "sha256": "922ed2f62b101c4a6b4caa118ba11a46df7eb151229bd6a01db0329cc67289b8"
   },
   {
     "file": "exports/ja-iphone-03-week.png",
@@ -66,8 +66,8 @@
     "description": "成長を振り返り、録音であの日の演奏をもう一度。",
     "width": 1206,
     "height": 2622,
-    "bytes": 457499,
-    "sha256": "884180d9e3cbd90d8a44c778495663a8e2814ef98fd0c226d6f2cf4c7ec1d9f4"
+    "bytes": 488882,
+    "sha256": "1e65dad2a0fb67a4da6f040fd81ce09a796398172271b8a186045156e742052a"
   },
   {
     "file": "exports/ja-ipad-01-play.png",
@@ -95,7 +95,7 @@
       30,
       175,
       2030,
-      1910
+      1738
     ],
     "language": "ja",
     "device": "ipad",
@@ -104,8 +104,8 @@
     "description": "得意も苦手も違う部員を、あなたの指導で。",
     "width": 2064,
     "height": 2752,
-    "bytes": 392972,
-    "sha256": "e6d087203efadd20411cf9125af943329774da663fb00d61ec17052612045e77"
+    "bytes": 333307,
+    "sha256": "fc5d8a8f3dc6f90c31a40102f0c9996ce34b6f98d31dc0800e85406cd335f7ac"
   },
   {
     "file": "exports/ja-ipad-03-week.png",
@@ -161,8 +161,8 @@
     "description": "成長を振り返り、録音であの日の演奏をもう一度。",
     "width": 2064,
     "height": 2752,
-    "bytes": 621757,
-    "sha256": "063715be4cbe5b22eadeb7fa598a7d688cf127f6d4f8c75453fc095044cbb793"
+    "bytes": 628196,
+    "sha256": "2110ca2ea79ec82ab25341796689ec107fe83440408d2666a79f6e10b1f2c32e"
   },
   {
     "file": "exports/en-iphone-01-play.png",
@@ -189,8 +189,8 @@
     "description": "Help each musician grow, one practice at a time.",
     "width": 1206,
     "height": 2622,
-    "bytes": 387111,
-    "sha256": "ff28b70f867106c053fc6d42d62cacd3ad7c1d3296ea24c3981f36129ea45f28"
+    "bytes": 360987,
+    "sha256": "266ea186de810debc93ddf18a8280cb7f86df4d03382137df1c5777e0b4e97e0"
   },
   {
     "file": "exports/en-iphone-03-week.png",
@@ -231,8 +231,8 @@
     "description": "Look back on their growth. Replay the moments you made.",
     "width": 1206,
     "height": 2622,
-    "bytes": 443765,
-    "sha256": "cad2b4a29a695c39f8143a4961f4304a67790eda66aec7d959668fbee29ef8f2"
+    "bytes": 482129,
+    "sha256": "7dd61b5510e1820f030405dcf0c5ac8a91900cd20de166f33ad1aca9a2bf1d0d"
   },
   {
     "file": "exports/en-ipad-01-play.png",
@@ -260,7 +260,7 @@
       30,
       175,
       2030,
-      1910
+      1728
     ],
     "language": "en",
     "device": "ipad",
@@ -269,8 +269,8 @@
     "description": "Help each musician grow, one practice at a time.",
     "width": 2064,
     "height": 2752,
-    "bytes": 351685,
-    "sha256": "1ffdda6d6720aa445e8f0eca2413de3740e64473b3a30b5980bf5e4c55b6f8d8"
+    "bytes": 305959,
+    "sha256": "845d5eb8b347516bfec5a8a2c225b9414ae636d11f92c6a0021189bb40c971ee"
   },
   {
     "file": "exports/en-ipad-03-week.png",
@@ -326,7 +326,7 @@
     "description": "Look back on their growth. Replay the moments you made.",
     "width": 2064,
     "height": 2752,
-    "bytes": 598055,
-    "sha256": "576c76124d1c9dbcb02adda6764868deaceee1c9035f7a1c5aa761aa182e7e10"
+    "bytes": 602090,
+    "sha256": "f8c5bf162a8dc763b059adead01dad726bdf71ecbca73d803db2f0000c0c99ba"
   }
 ]

@@ -113,12 +113,18 @@ def spec(lang, device, n):
   return items
 
 def ipad_crop(shot, scene):
-  """iPadの実画面から見せる所を切り出す。卒業のカードは言語で高さが変わるので、上端を画像から探す。"""
+  """iPadの実画面から見せる所を切り出す。カードの高さは部員と言語で変わるので、卒業は上端、部員カードは下端を画像から探す。"""
   if scene == 'graduation':
     bg = shot.getpixel((300, 300))
     top = next(y for y in range(150, 1200) if sum(abs(a - b) for a, b in zip(shot.getpixel((1030, y)), bg)) > 24 and shot.getpixel((1030, y))[2] > 225)
     return (470, top - 5, 1590, top + 1300)
-  return {'play': (30, 520, 2030, 2630), 'member': (30, 175, 2030, 1910), 'week': (1245, 175, 2030, 1360), 'members': (0, 50, 2064, 2260)}[scene]
+  if scene == 'member':
+    # カードの左の余白を下へたどり、ページの地の色に変わる所の手前で切る（下の検索欄を写さない）
+    page = shot.getpixel((8, 1000))
+    bottom = next((y for y in range(400, 1910) if sum(abs(a - b) for a, b in zip(shot.getpixel((56, y)), page)) < 12), 1910)
+    assert bottom > 1400, '部員カードの下端が見つからない'
+    return (30, 175, 2030, bottom - 12)
+  return {'play': (30, 520, 2030, 2630), 'week': (1245, 175, 2030, 1360), 'members': (0, 50, 2064, 2260)}[scene]
 
 def compose(lang, device, n, items, res):
   scene = SCENES[n - 1]

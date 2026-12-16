@@ -15,7 +15,7 @@ def run(*args,check=True,timeout=60):
 def prepare():
  if COPY.exists(): shutil.rmtree(COPY)
  shutil.copytree(BUILT,COPY)
- js=(HERE/'capture.js').read_text().replace('__FIXTURE__',(HERE.parent/'app-store/fixture.json').read_text()).replace('__LANGUAGE__',json.dumps(args.language))
+ js=(HERE/'capture.js').read_text().replace('__FIXTURE__',(HERE.parent/'app-store/fixture.json').read_text()).replace('__LANGUAGE__',json.dumps(args.language)).replace('__HERO__',json.dumps(args.hero)).replace('__GRADUATE__',json.dumps(args.graduate))
  (COPY/'selftest.js').write_text(js)
  files=list((ROOT/'tsukurikata').rglob('*'))
  checked=0
@@ -26,7 +26,7 @@ def prepare():
     raise RuntimeError('同梱ゲームが一致しません: '+str(src))
    checked+=1
  return checked
-p=argparse.ArgumentParser();p.add_argument('--device',required=True);p.add_argument('--name',required=True);p.add_argument('--language',choices=['ja','en','ko','zh-Hans','zh-Hant','es','fr','de','pt-BR','it','nl','ru','tr','id','vi','th'],required=True);p.add_argument('--shots',nargs='+',default=['week:light','play:light','members:light','member:light','play:dark']);args=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--device',required=True);p.add_argument('--name',required=True);p.add_argument('--language',choices=['ja','en','ko','zh-Hans','zh-Hant','es','fr','de','pt-BR','it','nl','ru','tr','id','vi','th'],required=True);p.add_argument('--hero',default='m2026-j14-79c84182',help='部員カードで見せる部員のid（既定は福田 楓）');p.add_argument('--graduate',default='m2026-n6-79c84182',help='卒業の場面で見せる3年生のid（既定は、3学年の姿が並ぶ小川 栞）');p.add_argument('--shots',nargs='+',default=['week:light','play:light','members:light','member:light','play:dark']);args=p.parse_args()
 checked=prepare()
 run('xcrun','simctl','install',args.device,str(COPY),timeout=120)
 run('xcrun','simctl','status_bar',args.device,'override','--time',os.environ.get('CAPTURE_TIME','9:41'),'--batteryState','charged','--batteryLevel','100','--cellularBars','4','--wifiBars','3')

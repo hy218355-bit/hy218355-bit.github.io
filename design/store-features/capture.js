@@ -43,9 +43,15 @@
   U.onboarding={club:onboardingClub(S),active:false,heard:true};
   renderAll();refreshNow();
   setTab(scene==='member'?'members':['week','play','members','log'].includes(scene)?scene:'week');
-  if(scene==='graduation')openGradRoll(S.gradMembers[0].id);
+  // 部員カードと卒業の場面で見せる部員
+  const hero=__HERO__,graduate=__GRADUATE__;
+  if(scene==='graduation'){
+   if(!S.gradMembers.some(m=>m.id===graduate))throw Error('撮る部員が卒業生にいない');
+   openGradRoll(graduate);
+  }
   if(scene==='member'){
-   const m=S.members.find(m=>m.grade===3&&m.seat)||S.members.find(m=>m.seat);
+   const m=S.members.find(m=>m.id===hero&&m.seat);
+   if(!m)throw Error('撮る部員が席にいない');
    U.sel=m.id;placeCard('roster');renderSelectors();renderMemberCard();renderRoster();
   }
   const end=Date.now()+60000;
@@ -58,7 +64,8 @@
   await Promise.all([...document.images].map(x=>x.decode?.().catch(()=>{})));
   await new Promise(r=>setTimeout(r,4500));
   drawIdle();
-  if(scene==='member')window.scrollTo(0,$('#memberCard').getBoundingClientRect().top+scrollY-88);
+  // iPhoneは、上の見出しと「？」の端が時刻の下に残らない所まで送る
+  if(scene==='member')window.scrollTo(0,$('#memberCard').getBoundingClientRect().top+scrollY-(innerWidth<768?76:88));
   else if(scene==='week'){
    // 練習の指示はふだんたたんであるので、開いてから部員ごとの指示を写す
    const plan=$('details.plan-body');if(plan&&!plan.open){plan.querySelector('summary').click();await new Promise(r=>setTimeout(r,400));}
