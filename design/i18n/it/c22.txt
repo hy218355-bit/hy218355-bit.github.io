@@ -20,3 +20,24 @@ ba43046ca0 Non è stato possibile completare l’acquisto. Riprova più tardi.
 8c7aa88d56 Paghi una volta sola
 7d2300e004 Questa settimana va bene Automatico. Tocca «Studia una settimana» per iniziare.
 20968f575a La banda è migliorata: {0}
+4148cc0f9c Punti forti
+fd2bbedb03 Da migliorare
+17c9fcf345 Commenti della giuria
+ca62426403 Organico
+a5e03de7b4 Ha suonato meglio del solito
+e8ca401163 Vuoto di memoria per l'emozione
+cccfd6242d Sul palco: {0}
+5d1b3e11b3 Un traguardo di tutti.
+10f96b536b A un passo dalla qualificazione.
+08b81a3583 In cima a tutto il Paese.
+916bc68c69 Una prova promettente.
+dd303f9a07 L'anno prossimo andrà meglio.
+cc80c7eecd Un piccolo gruppo in perfetta sintonia.
+7fbc29d42b Un piccolo gruppo che ha suonato bene insieme.
+e91351e200 I piccoli gruppi hanno le loro difficoltà.
+d250100649 Brano d'obbligo: {0}
+1d3e0cd501 Brano a scelta: {0}
+9dbbbeaa0d La tua direzione: {0}={1} · stabilità {2}%{3}
+caaa3c0bfb Senza {0}, altri strumenti hanno coperto quei ruoli. Il suono pensato per questo brano non c'è ancora del tutto.
+583d4d32ec Senza {0} e altri, altri strumenti hanno coperto quei ruoli. Il suono pensato per questo brano non c'è ancora del tutto.
+42d1bee077 La tua direzione: {0}={1} · stabilità {2}%

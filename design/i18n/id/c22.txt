@@ -20,3 +20,24 @@ ba43046ca0 Pembelian tidak dapat diselesaikan. Coba lagi nanti.
 8c7aa88d56 Bayar sekali saja
 7d2300e004 Minggu ini biarkan saja Otomatis. Ketuk “Latihan seminggu” untuk memulai latihan.
 20968f575a Band berkembang: {0}
+4148cc0f9c Kelebihan
+fd2bbedb03 Perlu dilatih
+17c9fcf345 Komentar juri
+ca62426403 Jumlah pemain
+a5e03de7b4 Bermain lebih baik dari biasanya
+e8ca401163 Mendadak blank karena gugup
+cccfd6242d Di panggung: {0}
+5d1b3e11b3 Ini hasil kerja bersama.
+10f96b536b Selangkah lagi untuk lolos.
+08b81a3583 Puncak nasional berhasil diraih.
+916bc68c69 Penampilan yang menjanjikan.
+dd303f9a07 Tahun depan pasti bisa.
+cc80c7eecd Grup kecil yang benar-benar kompak.
+7fbc29d42b Grup kecil yang bermain kompak.
+e91351e200 Grup kecil punya tantangan tersendiri.
+d250100649 Lagu wajib: {0}
+1d3e0cd501 Lagu pilihan: {0}
+9dbbbeaa0d Pimpinanmu: {0}={1} · kestabilan {2}%{3}
+caaa3c0bfb Karena tidak ada {0}, instrumen lain mengisi perannya. Suara yang dimaksud lagu ini belum sepenuhnya tercapai.
+583d4d32ec Karena tidak ada {0} dan lainnya, instrumen lain mengisi perannya. Suara yang dimaksud lagu ini belum sepenuhnya tercapai.
+42d1bee077 Pimpinanmu: {0}={1} · kestabilan {2}%

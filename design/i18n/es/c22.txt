@@ -20,3 +20,24 @@ ba43046ca0 No se pudo completar la compra. Inténtalo de nuevo más tarde.
 8c7aa88d56 Un solo pago
 7d2300e004 Esta semana está bien dejarlo en Automático. Pulsa «Practicar una semana» para empezar la práctica.
 20968f575a La banda ha mejorado: {0}
+4148cc0f9c Puntos fuertes
+fd2bbedb03 Por mejorar
+17c9fcf345 Comentarios del jurado
+ca62426403 Número de músicos
+a5e03de7b4 Tocó mejor que nunca
+e8ca401163 Se quedó en blanco por los nervios
+cccfd6242d En el escenario: {0}
+5d1b3e11b3 Lo logramos entre todos.
+10f96b536b A un paso de clasificarse.
+08b81a3583 Hemos llegado a lo más alto del país.
+916bc68c69 Fue una actuación prometedora.
+dd303f9a07 El año que viene será.
+cc80c7eecd Un grupo pequeño, perfectamente compenetrado.
+7fbc29d42b Un grupo pequeño que tocó muy unido.
+e91351e200 Los grupos pequeños tienen sus propias dificultades.
+d250100649 Obra obligatoria: {0}
+1d3e0cd501 Obra libre: {0}
+9dbbbeaa0d Tu dirección: {0}={1} · estabilidad {2}%{3}
+caaa3c0bfb Sin {0}, otros instrumentos cubrieron esos papeles. Aún no se alcanza la sonoridad propia de la obra.
+583d4d32ec Sin {0} y otros, otros instrumentos cubrieron esos papeles. Aún no se alcanza la sonoridad propia de la obra.
+42d1bee077 Tu dirección: {0}={1} · estabilidad {2}%

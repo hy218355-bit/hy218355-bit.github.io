@@ -20,3 +20,24 @@ ba43046ca0 De aankoop is niet gelukt. Probeer het later opnieuw.
 8c7aa88d56 Eén keer betalen
 7d2300e004 Deze week is Automatisch prima. Tik op ‘Eén week oefenen’ om te beginnen.
 20968f575a De band is gegroeid: {0}
+4148cc0f9c Sterke punten
+fd2bbedb03 Volgende stap
+17c9fcf345 Juryrapport
+ca62426403 Bezetting
+a5e03de7b4 Speelde beter dan ooit
+e8ca401163 Black-out van de zenuwen
+cccfd6242d Op het podium: {0}
+5d1b3e11b3 Samen voor elkaar gekregen.
+10f96b536b Net geen plek in de volgende ronde.
+08b81a3583 De top van het land bereikt.
+916bc68c69 Een veelbelovend optreden.
+dd303f9a07 Volgend jaar lukt het.
+cc80c7eecd Een kleine groep, perfect op elkaar ingespeeld.
+7fbc29d42b Een kleine groep die goed samenspeelde.
+e91351e200 Een klein ensemble heeft zijn eigen uitdagingen.
+d250100649 Verplicht werk: {0}
+1d3e0cd501 Eigen keuze: {0}
+9dbbbeaa0d Jouw directie: {0}={1} · stabiliteit {2}%{3}
+caaa3c0bfb Zonder {0} namen andere instrumenten die rollen over. De bedoelde klank van het stuk is er nog niet helemaal.
+583d4d32ec Zonder {0} en meer namen andere instrumenten die rollen over. De bedoelde klank van het stuk is er nog niet helemaal.
+42d1bee077 Jouw directie: {0}={1} · stabiliteit {2}%

@@ -20,3 +20,24 @@ ba43046ca0 Satın alma tamamlanamadı. Lütfen daha sonra tekrar deneyin.
 8c7aa88d56 Tek seferlik ödeme
 7d2300e004 Bu hafta Otomatik yeterli. Çalışmayı başlatmak için “Bir hafta çalış” düğmesine dokun.
 20968f575a Bando gelişti: {0}
+4148cc0f9c Güçlü yönler
+fd2bbedb03 Geliştirilecek
+17c9fcf345 Jüri yorumları
+ca62426403 Kişi sayısı
+a5e03de7b4 Her zamankinden iyi çaldı
+e8ca401163 Heyecandan donup kaldı
+cccfd6242d Sahnedekiler: {0}
+5d1b3e11b3 Bunu hep birlikte başardık.
+10f96b536b Üst tura bir adım kaldı.
+08b81a3583 Ülkenin zirvesine ulaştık.
+916bc68c69 Umut veren bir performanstı.
+dd303f9a07 Seneye daha iyisi olacak.
+cc80c7eecd Küçük bir grup, kusursuz bir uyum.
+7fbc29d42b Küçük bir grup ama uyumu iyiydi.
+e91351e200 Küçük grupların da kendine göre zorlukları var.
+d250100649 Zorunlu eser: {0}
+1d3e0cd501 Serbest eser: {0}
+9dbbbeaa0d Şefliğin: {0}={1} · {2}% istikrar{3}
+caaa3c0bfb {0} olmadığı için bu görevleri başka enstrümanlar üstlendi. Eserin amaçlanan tınısı henüz tam yakalanmadı.
+583d4d32ec {0} ve diğerleri olmadığı için bu görevleri başka enstrümanlar üstlendi. Eserin amaçlanan tınısı henüz tam yakalanmadı.
+42d1bee077 Şefliğin: {0}={1} · {2}% istikrar

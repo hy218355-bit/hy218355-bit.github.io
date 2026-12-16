@@ -884,11 +884,19 @@ function showHtml(){
   return `<div class="showinst"><span class="small"${tipAttr('見せる楽器')}>見せる楽器</span><div class="chips">${secs.map(x => `<button class="chip${n(x.id) ? '' : ' none'}" type="button" data-act="show" data-sec="${x.id}" aria-pressed="${on.includes(x.id)}">${x.name}</button>`).join('')}</div></div>`;
 }
 // 本番のあと：緊張に飲まれた部員と、いつも以上の音を出した部員
-function mentalNote(p){
-  const nm = kind => (p.mental || []).filter(x => x.kind === kind).map(x => memberById(x.mid)?.name).filter(Boolean).map(esc);
-  const fr = nm('freeze'), zn = nm('zone');
-  if(!fr.length && !zn.length) return '';
-  return `<p class="small mental-note">${fr.length ? `緊張で頭が真っ白に：${fr.join('、')}` : ''}${fr.length && zn.length ? '　' : ''}${zn.length ? `いつも以上の音：${zn.join('、')}` : ''}</p>`;
+// 本番に立った部員。録音の写しから描くので、改名や卒業のあとも当日の顔と名前のまま
+const stageCrew = p => (S.recs.find(r => r.id === p.recId)?.snap.members || []).slice().sort((a, b) => SEATS.indexOf(SEAT[a.seat]) - SEATS.indexOf(SEAT[b.seat]));
+function crewHtml(crew){
+  if(!crew.length) return '';
+  // 少人数なら大きく並べ、7人・8人は2段にそろえる
+  const n = crew.length, few = n <= 8;
+  return `<div class="stage-crew${few ? ' few' : ''}"${few ? ` style="--crew-cols:${n <= 6 ? n : 4}"` : ''} role="img" aria-label="ステージに立った${n}人">${crew.map(m => memberFace(m, few ? (n === 6 ? 42 : 48) : 36)).join('')}</div>`;
+}
+// 本番で、いつも以上の音が出た子と、緊張した子
+function momentsHtml(p, crew){
+  const rows = ['zone', 'freeze'].flatMap(kind => (p.mental || []).filter(x => x.kind === kind).map(x => [kind, crew.find(m => m.id === x.mid) || memberById(x.mid)])).filter(([, m]) => m);
+  if(!rows.length) return '';
+  return `<ul class="stage-moments">${rows.map(([kind, m]) => `<li class="${kind}">${memberFace(m, 32)}<span><b>${esc(m.name)}</b><small>${kind === 'zone' ? 'いつも以上の音' : '緊張で頭が真っ白に'}</small></span>${kind === 'zone' ? uiIcon('star') : ''}</li>`).join('')}</ul>`;
 }
 // 本番の大きさ（緊張のしやすさ）。その日の部員の様子は舞台袖（wingsHtml）に出す
 // 結果に添える本番の大きさ（数字ではなく、舞台袖と同じ3段階の言葉で）
@@ -928,8 +936,8 @@ function renderAdvisor(){
   if(onboardingActive() && !S.pending) return;
   const w = $('#week'), h = advisorHint(S, U.lineup);
   const key = `${S.recruitSeed}:${S.year}:${S.week}:${S.phase}:${h.key}`;
-  // 部員の話があるときは、その下に置く（選ぶところを先頭に残す）
-  const html = `<details class="advisor" data-advisor="${esc(h.key)}"${U.advisorOpen === key ? ' open' : ''}><summary><img src="img/advisor-asano.webp" width="56" height="56" alt="" decoding="async"><span><small>副顧問・朝野先生</small><b>${esc(h.line)}</b></span>${uiIcon('chevron')}</summary><div class="advisor-message"><p>${esc(h.text)}</p></div></details>`, story = w.querySelector(':scope>.week-story');
+  // 部員の話と本番の結果があるときは、その下に置く（いちばん見たいものを先頭に残す）
+  const html = `<details class="advisor" data-advisor="${esc(h.key)}"${U.advisorOpen === key ? ' open' : ''}><summary><img src="img/advisor-asano.webp" width="56" height="56" alt="" decoding="async"><span><small>副顧問・朝野先生</small><b>${esc(h.line)}</b></span>${uiIcon('chevron')}</summary><div class="advisor-message"><p>${esc(h.text)}</p></div></details>`, story = w.querySelector(':scope>.week-story,:scope>.result');
   if(story) story.insertAdjacentHTML('afterend', html); else w.insertAdjacentHTML('afterbegin', html);
   w.querySelector('.advisor').addEventListener('toggle', e => {
     if(e.target.isConnected) U.advisorOpen = e.target.open ? key : null;
@@ -1462,10 +1470,12 @@ function renderWinter(w){
       w.innerHTML = `${intro}<p class="txt">${e.names.map(esc).join('・')}の${e.names.length}人が、舞台に立っている。</p><div class="transport"><button class="btn primary" type="button" data-act="enswatch">演奏を聴く</button><button class="btn quiet" type="button" data-act="ensreveal">結果を見る</button></div>`;
       return;
     }
-    const nm = {gold: '金賞', silver: '銀賞', bronze: '銅賞'}[e.award];
-    w.innerHTML = `${intro}<div class="result" style="--award:var(--${e.award})"><div class="award"><span class="stamp">${nm}</span><div><b>${e.rep ? '県の代表に選ばれた！' : {gold: 'アンサンブルで金賞！', silver: '銀賞。少人数でもよく合っていた。', bronze: '銅賞。少人数のむずかしさを知った。'}[e.award]}</b>
-      <p class="small">${e.names.map(esc).join('・')}（${e.names.length}人）・${e.score}点</p></div></div>
-      <div class="transport"><button class="btn small" type="button" data-act="playrec" data-id="${e.recId}">▶ 聴く</button><button class="btn primary" type="button" data-act="wnext">3月へ</button></div></div>`;
+    w.innerHTML = `<div class="result" style="--award:var(--${e.award})"><div class="result-hero">
+      <div class="result-stamps"><span class="stamp">${AWARD_NM[e.award]}</span>${e.rep ? '<span class="stamp rep">代表</span>' : ''}</div>
+      <h3>${e.rep ? '県の代表に選ばれた！' : {gold: '少人数で、ぴったり息が合った。', silver: '少人数でもよく合っていた。', bronze: '少人数のむずかしさを知った。'}[e.award]}</h3>${crewHtml(stageCrew(e))}
+      <p class="small">${e.names.map(esc).join('・')}（${e.names.length}人）・${e.score}点</p></div>
+      <div class="transport result-listen">${playRecButton(e.recId, '聴く')}</div></div>
+      <div class="transport result-actions"><button class="btn primary" type="button" data-act="wnext">3月へ</button></div>`;
     return;
   }
   const grads = S.gradMembers || [];
@@ -1968,7 +1978,7 @@ const conductNote = p => {
   if(!p.conducted) return '';
   const pc = PIECES[S.recs.find(r => r.id === p.recId)?.pieceId];
   const g = p.conducted.gain;
-  return `・あなたの指揮 ${pc ? beatName(pc) : '♩'}=${p.conducted.bpm}、安定度${p.conducted.stab}%${g != null ? `（おまかせより${g >= 0 ? '+' : '−'}${Math.abs(g).toFixed(1)}点）` : ''}`;
+  return `<span>あなたの指揮 ${pc ? beatName(pc) : '♩'}=${p.conducted.bpm}、安定度${p.conducted.stab}%${g != null ? `（おまかせより${g >= 0 ? '+' : '−'}${Math.abs(g).toFixed(1)}点）` : ''}</span>`;
 };
 // 2曲の本番の呼び方：コンクールは課題曲・自由曲、定期演奏会は1曲目・2曲目
 const partLabel = (ev, first) => ev?.kind === 'contest' ? (first ? '課題曲' : '自由曲') : (first ? '1曲目' : '2曲目');
@@ -1978,21 +1988,41 @@ function renderStageResult(w, ev){
     w.innerHTML = `<div class="stagecard"><span class="tag">${ev.kind === 'contest' ? 'コンクール' : '本番'}</span><h3>${ev.title}</h3><p class="txt">ステージで演奏中…</p><button class="btn" type="button" data-act="reveal">結果を見る</button></div>`;
     return;
   }
+  const crew = stageCrew(p);
   if(p.kind === 'concert'){
-    w.innerHTML = `<div class="stagecard"><span class="tag">本番</span><h3>${ev.title}</h3><p class="small">演奏の出来 <b class="countup" data-key="q:${p.recId}" data-to="${Math.round(p.q)}" data-ms="1200">${FX.done.has(`q:${p.recId}`) ? Math.round(p.q) : 0}</b>点（${stageSize(p.nerves)}）${conductNote(p)}</p>${mentalNote(p)}<p class="txt">${esc(p.text)}</p>${foundingYear(S) && p.q < 10 ? '<p class="small">できたばかりの部の、最初の音。ここから練習を重ねていく。年度の終わりに、4月の録音と最後の本番を聴き比べられる。</p>' : ''}
-      <div class="transport"><button class="btn small" type="button" data-act="playrec" data-id="${p.recId}">▶ もう一度聴く</button><button class="btn small" type="button" data-act="saverec" data-id="${p.recId}">⤓ 保存</button><button class="btn primary" type="button" data-act="next">${ev.final ? (hasSeniors(S) ? '3年生の引退へ' : '冬へ') : '次の週へ'}</button></div></div>`;
+    const done = FX.done.has(`q:${p.recId}`);
+    w.innerHTML = `<div class="result"><div class="result-hero"><h3>${ev.title}</h3>
+      <p class="result-q"><small>演奏の出来</small><span><b class="countup" data-key="q:${p.recId}" data-to="${Math.round(p.q)}" data-ms="1200">${done ? Math.round(p.q) : 0}</b><small>点</small></span></p>
+      ${crewHtml(crew)}</div>
+      <p class="txt">${esc(p.text)}</p>${foundingYear(S) && p.q < 10 ? '<p class="small">できたばかりの部の、最初の音。ここから練習を重ねていく。年度の終わりに、4月の録音と最後の本番を聴き比べられる。</p>' : ''}
+      ${momentsHtml(p, crew)}
+      <div class="transport result-listen">${p.setRecId ? playRecButton(p.setRecId, partLabel(ev, true)) : ''}${playRecButton(p.recId, p.setRecId ? partLabel(ev, false) : 'もう一度聴く')}${saveRecButton(p.recId)}</div>
+      <p class="small result-note"><span>${stageSize(p.nerves)}</span>${conductNote(p)}</p></div>
+      <div class="transport result-actions"><button class="btn primary" type="button" data-act="next">${ev.final ? (hasSeniors(S) ? '3年生の引退へ' : '冬へ') : '次の週へ'}</button></div>`;
     // コンクールは結果発表の読み上げがあるので、数え上げは演奏会だけ
     requestAnimationFrame(() => fxCountUps(w));
     return;
   }
-  const j = p.judge, L = LEVELS[j.level];
-  const nm = {gold: '金賞', silver: '銀賞', bronze: '銅賞'}[j.award];
-  const headTxt = j.rep ? `${L.rep}への代表に選ばれた！` : p.division === 'B' ? ({gold: 'B部門で金賞！', silver: 'B部門で銀賞。', bronze: 'B部門で銅賞。来年こそ。'}[j.award]) : j.award === 'gold' && L.rep ? '金賞。でも代表には届かなかった（ダメ金）。' : j.award === 'gold' ? '全国大会で金賞。' : j.award === 'silver' ? '銀賞。手応えはあった。' : '銅賞。来年こそ。';
+  const j = p.judge, L = LEVELS[j.level], marks = judgeMarks(j), marked = marks.good.length + marks.next.length > 0;
+  // 賞は大きな印で見せるので、ひと言ではくり返さない
+  const headTxt = j.rep ? `${L.rep}への代表に選ばれた！` : j.award === 'gold' ? (p.division === 'B' ? 'みんなで、つかんだ。' : L.rep ? '代表まで、あと一歩。' : '全国の頂点に、手が届いた。') : j.award === 'silver' ? '手応えはあった。' : '来年こそ。';
+  const markRow = (kind, title, icon) => marks[kind].length ? `<div class="${kind}"><dt>${uiIcon(icon)}${title}</dt><dd>${marks[kind].map(k => `<span>${MARK_LABEL[k]}</span>`).join('')}</dd></div>` : '';
   w.innerHTML = `<div class="result" style="--award:var(--${j.award})">
-    <div class="award"><span class="stamp">${nm}</span><div><b>${headTxt}</b><p class="small">${L.name}${p.division ? `（${p.division}部門）` : ''}${p.parts ? `・課題曲 ${p.parts.set}点・自由曲 ${p.parts.free}点` : ''}・審査員平均 ${j.avg.toFixed(1)}点・${stageSize(p.nerves)}${conductNote(p)}</p>${mentalNote(p)}</div></div>
-    <ol class="judges">${j.judges.map(x => `<li><span class="grade">${x.grade}</span><p class="cmt"><small>${esc(x.name)}・${x.score}点</small>${esc(x.comment)}</p></li>`).join('')}</ol>
-    <div class="transport">${p.setRecId ? `<button class="btn small" type="button" data-act="playrec" data-id="${p.setRecId}">▶ ${partLabel(ev, true)}</button>` : ''}<button class="btn small" type="button" data-act="playrec" data-id="${p.recId}">▶ ${p.setRecId ? partLabel(ev, false) : '本番の録音'}</button><button class="btn small" type="button" data-act="saverec" data-id="${p.recId}">⤓ 保存</button><button class="btn primary" type="button" data-act="next">${j.rep ? '次の大会に向けて練習を続ける' : 'シーズンを終える'}</button></div></div>`;
+    <div class="result-hero"><p class="result-place"><span>${L.name}</span>${p.division ? `<span>${p.division}部門</span>` : ''}</p>
+      <div class="result-stamps"><span class="stamp">${AWARD_NM[j.award]}</span>${j.rep ? '<span class="stamp rep">代表</span>' : ''}</div>
+      <h3>${headTxt}</h3>${crewHtml(crew)}</div>
+    ${marked ? `<dl class="result-marks">${markRow('good', 'よかった所', 'check')}${markRow('next', '次の課題', 'up')}</dl>` : ''}
+    <details class="judge-more"${U.judgeOpen === p.recId || !marked ? ' open' : ''}><summary><b>審査員の講評</b><span class="judge-sum">${j.judges.map(x => `<span class="grade">${x.grade}</span>`).join('')}<span>${j.avg.toFixed(1)}点</span></span>${uiIcon('chevron')}</summary>
+      <ol class="judges">${j.judges.map(x => `<li><span class="grade">${x.grade}</span><p class="cmt"><small>${esc(x.name)}・${x.score}点</small>${esc(x.comment)}</p></li>`).join('')}</ol>
+      <p class="small result-note">${p.parts ? `<span>課題曲 ${p.parts.set}点</span><span>自由曲 ${p.parts.free}点</span>` : ''}<span>${stageSize(p.nerves)}</span>${conductNote(p)}</p></details>
+    ${momentsHtml(p, crew)}
+    <div class="transport result-listen">${p.setRecId ? playRecButton(p.setRecId, partLabel(ev, true)) : ''}${playRecButton(p.recId, p.setRecId ? partLabel(ev, false) : '本番の録音')}${saveRecButton(p.recId)}</div></div>
+    <div class="transport result-actions"><button class="btn primary" type="button" data-act="next">${j.rep ? '次の大会に向けて練習を続ける' : 'シーズンを終える'}</button></div>`;
+  // 録音を聴くなどで描き直しても、開いた講評は閉じない
+  w.querySelector('.judge-more').addEventListener('toggle', e => { if(e.target.isConnected) U.judgeOpen = e.target.open ? p.recId : null; });
 }
+const playRecButton = (id, label) => `<button class="btn small" type="button" data-act="playrec" data-id="${id}">▶ ${label}</button>`;
+const saveRecButton = id => `<button class="btn small" type="button" data-act="saverec" data-id="${id}">⤓ 保存</button>`;
 // 部の歴史：年度ごとの曲・結果・引退した部員と、残してある録音
 const AWARD_NM = {gold: '金賞', silver: '銀賞', bronze: '銅賞'};
 const resultText = results => results.map(r => `${LEVELS[r.level].name}${AWARD_NM[r.award]}${r.rep ? '（代表）' : ''}`).join('→');

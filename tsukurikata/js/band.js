@@ -678,6 +678,8 @@ function analyze(perf){
 }
 
 /* ===== 審査 ===== */
+// 講評の印（よかった所・次の課題）の名前
+const MARK_LABEL = {...STAT_LABEL, balance: 'バランス', thick: '厚み', mel: '旋律', read: '譜読み', lineup: '人選', size: '人数', lead: '指揮'};
 const JUDGES = [
   {name: '審査員A（指揮者）',   w: {pitch: .38, tone: .27, rhythm: .15, expr: .1, balance: .1}},
   {name: '審査員B（作曲家）',   w: {expr: .4, balance: .2, tone: .15, pitch: .15, rhythm: .1}},
@@ -767,25 +769,25 @@ function judge(perf, a, levelId){
       for(const k of list){
         if(good ? a.score[k] < 70 : a.score[k] >= 72) continue;
         const c = commentFor(k, a, good);
-        if(!used.has(c)){ used.add(c); return c; }
+        if(!used.has(c)){ used.add(c); marks[good ? 'good' : 'next'].push(k); return c; }
       }
       return null;
     };
-    const comments = [];
+    const comments = [], marks = {good: [], next: []};
     const strong = pick(dims.slice().sort((x, y) => a.score[y] - a.score[x]), true);
     const weak = pick(dims.slice().sort((x, y) => a.score[x] - a.score[y]), false);
     if(strong) comments.push(strong);
     if(weak) comments.push(weak);
     if(i === 1 && it.notes.length) comments.push(it.notes[0]);
-    if(i === 2 && a.wrong >= 4) comments.push('まだ譜面が手の内に入っていない箇所が見られます。');
-    if(i === 0 && a.missingMel.length) comments.push('人数の少ないパートの旋律が聞こえにくくなっていました。');
-    if(i === 0 && a.lack.pts >= 1) comments.push(`${lackNames(a.lack.miss.slice(0, 2)).join('と')}${a.lack.miss.length > 2 ? 'など' : ''}がいないため、その受け持ちをほかの楽器で補っていました。この曲本来の響きには、まだ届いていません。`);
-    else if(i === 0 && a.disruption >= 3) comments.push('音程やリズムが不安定な奏者の音が重なり、全体の響きが乱れています。本番に出るメンバーを見直しましょう。');
-    else if(i === 0 && a.thin >= 4) comments.push(a.thin >= 7 ? '少ない人数でよく工夫していますが、響きの厚みはまだこれからです。' : '人数がもう少しそろうと、響きに厚みが出てきそうです。');
-    else if(i === 0 && a.fullness >= 2) comments.push('安定した音が重なり、厚みのある響きになっています。');
-    if(i === 0 && perf.conducted && perf.jitter > 0.2) comments.push('指揮の拍が安定せず、合奏が落ち着きませんでした。');
+    if(i === 2 && a.wrong >= 4){ marks.next.push('read'); comments.push('まだ譜面が手の内に入っていない箇所が見られます。'); }
+    if(i === 0 && a.missingMel.length){ marks.next.push('mel'); comments.push('人数の少ないパートの旋律が聞こえにくくなっていました。'); }
+    if(i === 0 && a.lack.pts >= 1) comments.push(`${lackNames(a.lack.miss.slice(0, 2)).join('や')}${a.lack.miss.length > 2 ? 'など' : ''}がいないため、その受け持ちをほかの楽器で補っていました。この曲本来の響きには、まだ届いていません。`);
+    else if(i === 0 && a.disruption >= 3){ marks.next.push('lineup'); comments.push('音程やリズムが不安定な奏者の音が重なり、全体の響きが乱れています。本番に出るメンバーを見直しましょう。'); }
+    else if(i === 0 && a.thin >= 4){ marks.next.push('size'); comments.push(a.thin >= 7 ? '少ない人数でよく工夫していますが、響きの厚みはまだこれからです。' : '人数がもう少しそろうと、響きに厚みが出てきそうです。'); }
+    else if(i === 0 && a.fullness >= 2){ marks.good.push('thick'); comments.push('安定した音が重なり、厚みのある響きになっています。'); }
+    if(i === 0 && perf.conducted && perf.jitter > 0.2){ marks.next.push('lead'); comments.push('指揮の拍が安定せず、合奏が落ち着きませんでした。'); }
     if(!comments.length) comments.push('全体によくまとまっています。あと一歩の磨き込みを期待します。');
-    return {name: j.name, score: sc, grade: sc >= L.A ? 'A' : sc >= L.B ? 'B' : 'C', comment: comments.join('')};
+    return {name: j.name, score: sc, grade: sc >= L.A ? 'A' : sc >= L.B ? 'B' : 'C', comment: comments.join(''), marks};
   });
   return {judges, ...awardOf(judges, levelId), level: levelId};
 }
@@ -797,12 +799,18 @@ function awardOf(judges, levelId){
   const rep = !!L.rep && award === 'gold' && judges.every(j => j.grade === 'A');
   return {avg, award, rep};
 }
+// 3人の印を1つにまとめる。ほめた人と課題と言った人がいれば、課題のほうに出す。印のない前の結果は空
+function judgeMarks(j){
+  const all = k => [...new Set(j.judges.flatMap(x => x.marks?.[k] || []))].filter(x => MARK_LABEL[x]), next = all('next');
+  return {good: all('good').filter(k => !next.includes(k)), next};
+}
 // A部門：課題曲（js）と自由曲（jf）の採点を、審査員ごとに w：1−w で合わせる。講評は自由曲から（2人目の審査員は課題曲にもふれる）
 function mergeJudges(js, jf, levelId, w){
   const L = LEVELS[levelId] || LEVELS.pref;
   const judges = jf.judges.map((x, i) => {
     const sc = Math.round(w * js.judges[i].score + (1 - w) * x.score);
-    return {name: x.name, score: sc, grade: sc >= L.A ? 'A' : sc >= L.B ? 'B' : 'C', comment: i === 1 ? `課題曲は、${js.judges[i].comment}自由曲は、${x.comment}` : x.comment};
+    return {name: x.name, score: sc, grade: sc >= L.A ? 'A' : sc >= L.B ? 'B' : 'C', comment: i === 1 ? `課題曲は、${js.judges[i].comment}自由曲は、${x.comment}` : x.comment,
+      marks: i === 1 ? {good: [...js.judges[i].marks.good, ...x.marks.good], next: [...js.judges[i].marks.next, ...x.marks.next]} : x.marks};
   });
   return {judges, ...awardOf(judges, levelId), level: levelId};
 }

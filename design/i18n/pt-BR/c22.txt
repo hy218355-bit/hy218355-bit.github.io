@@ -20,3 +20,24 @@ ba43046ca0 Não foi possível concluir a compra. Tente novamente mais tarde.
 8c7aa88d56 Pagamento único
 7d2300e004 Nesta semana, pode deixar no Automático. Toque em “Treinar uma semana” para começar o treino.
 20968f575a A banda evoluiu: {0}
+4148cc0f9c Pontos fortes
+fd2bbedb03 A melhorar
+17c9fcf345 Comentários do júri
+ca62426403 Número de músicos
+a5e03de7b4 Tocou melhor do que nunca
+e8ca401163 Deu branco de nervoso
+cccfd6242d No palco: {0}
+5d1b3e11b3 Uma conquista de todos.
+10f96b536b A um passo da classificação.
+08b81a3583 Chegamos ao topo do país.
+916bc68c69 Foi uma apresentação promissora.
+dd303f9a07 Ano que vem vai dar certo.
+cc80c7eecd Um grupo pequeno em perfeita sintonia.
+7fbc29d42b Um grupo pequeno que tocou bem junto.
+e91351e200 Grupos pequenos têm seus próprios desafios.
+d250100649 Peça obrigatória: {0}
+1d3e0cd501 Peça livre: {0}
+9dbbbeaa0d Sua regência: {0}={1} · estabilidade {2}%{3}
+caaa3c0bfb Sem {0}, outros instrumentos cobriram esses papéis. A sonoridade própria da peça ainda não aparece.
+583d4d32ec Sem {0} e outros, outros instrumentos cobriram esses papéis. A sonoridade própria da peça ainda não aparece.
+42d1bee077 Sua regência: {0}={1} · estabilidade {2}%

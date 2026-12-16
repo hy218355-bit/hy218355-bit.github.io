@@ -20,3 +20,24 @@ ba43046ca0 Der Kauf konnte nicht abgeschlossen werden. Bitte versuche es später
 8c7aa88d56 Einmalig zahlen
 7d2300e004 Diese Woche passt „Automatisch“. Tippe auf „Eine Woche trainieren“, um mit dem Training zu beginnen.
 20968f575a Die Band hat sich verbessert: {0}
+4148cc0f9c Stärken
+fd2bbedb03 Nächstes Ziel
+17c9fcf345 Kommentare der Jury
+ca62426403 Besetzungsgröße
+a5e03de7b4 Besser gespielt als sonst
+e8ca401163 Blackout vor Nervosität
+cccfd6242d Auf der Bühne: {0}
+5d1b3e11b3 Gemeinsam geschafft.
+10f96b536b Ein Schritt fehlte zum Weiterkommen.
+08b81a3583 Ganz oben beim Landesfinale.
+916bc68c69 Ein vielversprechender Auftritt.
+dd303f9a07 Nächstes Jahr klappt es.
+cc80c7eecd Eine kleine Gruppe in perfektem Einklang.
+7fbc29d42b Eine kleine Gruppe, die gut zusammenspielte.
+e91351e200 Kleine Ensembles haben ihre eigenen Tücken.
+d250100649 Pflichtstück: {0}
+1d3e0cd501 Selbstwahlstück: {0}
+9dbbbeaa0d Dein Dirigat: {0}={1} · Stabilität {2} %{3}
+caaa3c0bfb Ohne {0} übernahmen andere Instrumente diese Aufgaben. Der eigentliche Klang des Stücks ist noch nicht ganz erreicht.
+583d4d32ec Ohne {0} und weitere übernahmen andere Instrumente diese Aufgaben. Der eigentliche Klang des Stücks ist noch nicht ganz erreicht.
+42d1bee077 Dein Dirigat: {0}={1} · Stabilität {2} %

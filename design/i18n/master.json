@@ -9703,6 +9703,90 @@
 "今週は「おまかせ」のままで進められます。「この内容で1週間すすめる」を押すと、練習が始まります。",
 "You can leave practice on Auto this week. Tap “Practice one week” to begin."
 ],
+"4148cc0f9c": [
+"よかった所",
+"Strengths"
+],
+"fd2bbedb03": [
+"次の課題",
+"Work on next"
+],
+"17c9fcf345": [
+"審査員の講評",
+"Judges' comments"
+],
+"ca62426403": [
+"人数",
+"Band size"
+],
+"a5e03de7b4": [
+"いつも以上の音",
+"Played above their usual level"
+],
+"e8ca401163": [
+"緊張で頭が真っ白に",
+"Froze with nerves"
+],
+"cccfd6242d": [
+"ステージに立った{0}人",
+"On stage: {0}"
+],
+"5d1b3e11b3": [
+"みんなで、つかんだ。",
+"You earned it together."
+],
+"10f96b536b": [
+"代表まで、あと一歩。",
+"One step short of advancing."
+],
+"08b81a3583": [
+"全国の頂点に、手が届いた。",
+"You reached the top at nationals."
+],
+"916bc68c69": [
+"手応えはあった。",
+"There was real promise in that performance."
+],
+"dd303f9a07": [
+"来年こそ。",
+"We'll try again next year."
+],
+"cc80c7eecd": [
+"少人数で、ぴったり息が合った。",
+"A small group, perfectly in step."
+],
+"7fbc29d42b": [
+"少人数でもよく合っていた。",
+"A small group, playing well together."
+],
+"e91351e200": [
+"少人数のむずかしさを知った。",
+"Small ensembles have their own challenges."
+],
+"d250100649": [
+"課題曲 {0}点",
+"Set piece: {0}"
+],
+"1d3e0cd501": [
+"自由曲 {0}点",
+"Free piece: {0}"
+],
+"9dbbbeaa0d": [
+"あなたの指揮 {0}={1}、安定度{2}%{3}",
+"Your conducting: {0}={1} · stability {2}%{3}"
+],
+"caaa3c0bfb": [
+"{0}がいないため、その受け持ちをほかの楽器で補っていました。この曲本来の響きには、まだ届いていません。",
+"Without {0}, other instruments covered those roles. The piece's intended sonority is not fully there yet."
+],
+"583d4d32ec": [
+"{0}などがいないため、その受け持ちをほかの楽器で補っていました。この曲本来の響きには、まだ届いていません。",
+"Without {0} and others, other instruments covered those roles. The piece's intended sonority is not fully there yet."
+],
+"42d1bee077": [
+"あなたの指揮 {0}={1}、安定度{2}%",
+"Your conducting: {0}={1} · stability {2}%"
+],
 "23d72c974d": [
 "フルートやダブルリード",
 "Flute and double reeds"

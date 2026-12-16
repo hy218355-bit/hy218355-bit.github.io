@@ -20,3 +20,24 @@ ba43046ca0 L’achat n’a pas pu aboutir. Réessayez plus tard.
 8c7aa88d56 Un seul paiement
 7d2300e004 Cette semaine, laissez l'entraînement en Auto. Touchez « S'entraîner une semaine » pour commencer.
 20968f575a L'orchestre a progressé : {0}
+4148cc0f9c Points forts
+fd2bbedb03 À travailler
+17c9fcf345 Avis du jury
+ca62426403 Effectif
+a5e03de7b4 A joué mieux que d'habitude
+e8ca401163 Trou noir à cause du trac
+cccfd6242d Sur scène : {0}
+5d1b3e11b3 Une réussite de toute la bande.
+10f96b536b À un pas de la qualification.
+08b81a3583 Vous voilà au sommet du pays.
+916bc68c69 Une prestation prometteuse.
+dd303f9a07 L'an prochain, ce sera la bonne.
+cc80c7eecd Un petit groupe en parfaite harmonie.
+7fbc29d42b Un petit groupe qui a bien joué ensemble.
+e91351e200 Les petits ensembles ont leurs propres difficultés.
+d250100649 Morceau imposé : {0}
+1d3e0cd501 Morceau libre : {0}
+9dbbbeaa0d Votre direction : {0}={1} · stabilité {2} %{3}
+caaa3c0bfb Sans {0}, d'autres instruments ont tenu ces rôles. La sonorité voulue du morceau n'est pas encore là.
+583d4d32ec Sans {0} et d'autres, d'autres instruments ont tenu ces rôles. La sonorité voulue du morceau n'est pas encore là.
+42d1bee077 Votre direction : {0}={1} · stabilité {2} %

@@ -12,7 +12,7 @@ assert.match(body, /story\.length \? `<div class="week-story">/);
 assert.equal((body.match(/w\.innerHTML = page\(\)/g) || []).length, 2);
 assert.doesNotMatch(body, /parts\.push\(`<div class="(episode|consult-result|outing-result)/);
 for(const kind of ['episode consult must', 'episode consult"', 'episode outing', 'outing-result']) assert.ok(body.includes('story.push(') && body.includes(kind), kind);
-assert.match(between(ui, 'function renderAdvisor()', '\nfunction renderWeekBody'), /:scope>\.week-story'[\s\S]*insertAdjacentHTML\('afterend'/);
+assert.match(between(ui, 'function renderAdvisor()', '\nfunction renderWeekBody'), /:scope>\.week-story,:scope>\.result'[\s\S]*insertAdjacentHTML\('afterend'/);
 
 // できごとの顔は本人のもの。結果の顔はセーブへ足さない
 assert.match(body, /\[epv\.m, epv\.o\]\.filter\(Boolean\)/);

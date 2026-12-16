@@ -20,3 +20,24 @@ ba43046ca0 Không thể hoàn tất giao dịch mua. Vui lòng thử lại sau.
 8c7aa88d56 Chỉ trả một lần
 7d2300e004 Tuần này để Tự động là được. Nhấn “Luyện một tuần” để bắt đầu luyện tập.
 20968f575a Ban nhạc tiến bộ: {0}
+4148cc0f9c Điểm tốt
+fd2bbedb03 Cần cải thiện
+17c9fcf345 Nhận xét giám khảo
+ca62426403 Số người
+a5e03de7b4 Chơi hay hơn thường ngày
+e8ca401163 Đầu óc trống rỗng vì run
+cccfd6242d Trên sân khấu: {0}
+5d1b3e11b3 Thành quả của tất cả mọi người.
+10f96b536b Chỉ còn một bước nữa là đi tiếp.
+08b81a3583 Đã chạm tới đỉnh cao toàn quốc.
+916bc68c69 Một màn trình diễn đầy hứa hẹn.
+dd303f9a07 Năm sau nhất định được.
+cc80c7eecd Nhóm nhỏ nhưng ăn ý tuyệt đối.
+7fbc29d42b Nhóm nhỏ nhưng chơi rất ăn ý.
+e91351e200 Nhóm nhỏ có cái khó riêng.
+d250100649 Bài bắt buộc: {0}
+1d3e0cd501 Bài tự chọn: {0}
+9dbbbeaa0d Cách chỉ huy của bạn: {0}={1} · ổn định {2}%{3}
+caaa3c0bfb Vì không có {0}, nhạc cụ khác đã gánh phần đó. Âm thanh vốn có của bài chưa thật sự đạt được.
+583d4d32ec Vì không có {0} và các bè khác, nhạc cụ khác đã gánh phần đó. Âm thanh vốn có của bài chưa thật sự đạt được.
+42d1bee077 Cách chỉ huy của bạn: {0}={1} · ổn định {2}%
