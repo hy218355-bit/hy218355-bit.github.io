@@ -28,15 +28,18 @@ function features(member){
   if(featuresCache.size>=256)featuresCache.delete(featuresCache.keys().next().value);
   featuresCache.set(key,face);return face;
 }
-function portrait(face,size,extra=''){
+function portrait(face,size,extra='',file=sheets[face.sheet].file){
   const sheet=sheets[face.sheet],col=face.cell%sheet.cols,row=Math.floor(face.cell/sheet.cols);
   const x=100*col/(sheet.cols-1),y=100*row/(sheet.rows-1);
   // 同じ原画をブラウザが使い回す。画素を減らすSVG化や顔ごとの絵のコピーはしない。
-  return `<span class="member-face" aria-hidden="true" data-template="${face.base}" data-presentation="${face.style}" data-standout="${face.standout}" ${extra} style="--face-size:${size}px;background-image:url('${root+sheet.file+'?v='+FACE_CAST.version}');background-size:${sheet.cols*100}% ${sheet.rows*100}%;background-position:${x}% ${y}%"></span>`;
+  return `<span class="member-face" aria-hidden="true" data-template="${face.base}" data-presentation="${face.style}" data-standout="${face.standout}" ${extra} style="--face-size:${size}px;background-image:url('${root+file+'?v='+FACE_CAST.version}');background-size:${sheet.cols*100}% ${sheet.rows*100}%;background-position:${x}% ${y}%"></span>`;
 }
+// うれしい・ほほえみ・くやしいの絵は、原画と同じ並びの別の絵（tools/build_face_moods.py）。ほかの気分は原画のまま
+const MOOD_ART=['joy','smile','regret'];
 function image(member,size=36,options={}){
-  const m=typeof member==='object'?member:{id:String(member)},mood=options.mood||((m.sta??100)<30?'tired':'normal');
-  return portrait(features(m),size,`data-face="${esc(String(m.id))}" data-mood="${mood}"`);
+  const m=typeof member==='object'?member:{id:String(member)},mood=options.mood||((m.sta??100)<30?'tired':'normal'),face=features(m);
+  const file=sheets[face.sheet].file;
+  return portrait(face,size,`data-face="${esc(String(m.id))}" data-mood="${mood}"`,MOOD_ART.includes(mood)?`moods/${mood}-${file}`:file);
 }
 // 舞台の顔は原画を一度だけ読み、丸い小さな絵を作って毎フレーム使い回す。
 function stageStamp(face){

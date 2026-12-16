@@ -44,7 +44,7 @@ assert.deepEqual(run(`return judgeMarks({judges: [{score: 70, comment: 'a'}, {sc
 // 画面：賞と顔 → 印 → 講評（たたむ）→ 録音。次へは1つだけ、固定の場所に
 const card = between(ui, 'function renderStageResult(w, ev){', '\nconst playRecButton');
 const contest = card.slice(card.indexOf('const j = p.judge'));
-const order = ['class="result-hero"', 'class="stamp"', 'crewHtml(crew)', 'class="result-marks"', 'class="judge-more"', 'class="judges"', 'result-listen', 'result-actions'].map(x => contest.indexOf(x));
+const order = ['class="result-hero"', 'class="stamp"', 'crewHtml(crew, ', 'class="result-marks"', 'class="judge-more"', 'class="judges"', 'result-listen', 'result-actions'].map(x => contest.indexOf(x));
 assert.deepEqual(order, order.slice().sort((a, b) => a - b)); assert.ok(order.every(x => x >= 0));
 assert.match(contest, /U\.judgeOpen === p\.recId \|\| !marked \? ' open' : ''/);
 assert.equal((ui.match(/class="transport result-actions"/g) || []).length, 3);
@@ -53,6 +53,35 @@ assert.match(html, /\.tabbed:has\(\.mini:not\(\[hidden\]\)\) \.result-actions\{b
 // 顔は録音の写しから描き、セーブへ足さない
 assert.match(ui, /const stageCrew = p => \(S\.recs\.find\(r => r\.id === p\.recId\)\?\.snap\.members/);
 assert.doesNotMatch(read('js/game.js'), /judgeOpen|stageCrew/);
+// 顔の並び：重ならず、スマホの枠（290px）に収まり、最後の段が1人だけにならない
+const crewCtx = vm.createContext({Math, hash: (...a) => vm.runInContext(`hash(${a.map(x => JSON.stringify(x)).join(',')})`, ctx)});
+vm.runInContext(between(ui, 'const awardMood', 'function crewHtml('), crewCtx);
+const crew = code => JSON.parse(vm.runInContext(`JSON.stringify(${code})`, crewCtx));
+for(let n = 1; n <= 39; n++){
+  const {size, gap, cols} = crew(`crewGrid(${n})`);
+  assert.ok(gap >= 4 && cols * size + (cols - 1) * gap <= 290, `${n}人が1段に収まらない`);
+  assert.ok(Math.floor((290 + gap) / (size + gap)) >= cols);
+  if(n > 1) assert.ok(n % cols !== 1 || cols === 1, `${n}人の最後の段が1人だけ`);
+}
+assert.doesNotMatch(html.match(/\.stage-crew[^\n]*\n[^\n]*/)[0], /margin:[^;}]*-/);
+// 表情：賞に合わせる。銅賞に笑った顔を混ぜない。だれが違う笑い方かは、描き直しても変わらない
+assert.deepEqual(['gold', 'silver', 'bronze'].map(a => crew(`awardMood('${a}')`)), ['joy', 'smile', 'regret']);
+assert.equal(crew(`awardMood('gold', true)`), 'smile');
+const moods = m => Array.from({length: 400}, (_, i) => crew(`crewMood({id: 'm2026-j${i}-ab12'}, '${m}')`));
+assert.ok(moods('regret').every(x => x === 'regret'));
+assert.ok(moods('joy').filter(x => x === 'joy').length > 320 && moods('joy').includes('smile'));
+assert.ok(moods('smile').filter(x => x === 'smile').length > 260);
+assert.deepEqual(moods('joy'), moods('joy'));
+// 表情の絵は、原画の全部の枚数ぶんそろっていて、並びが同じ。原画は変えない
+const faceDir = path.join(root, 'img/faces'), sheets = JSON.parse(fs.readFileSync(path.join(faceDir, 'manifest.json'), 'utf8')).sheets;
+const art = JSON.parse(fs.readFileSync(path.join(root, '../design/face-moods/manifest.json'), 'utf8'));
+assert.equal(art.length, sheets.length * 3);
+for(const s of sheets) for(const mood of ['joy', 'smile', 'regret']){
+  const a = art.find(x => x.file === `${mood}-${s.file}`), file = path.join(faceDir, 'moods', a.file);
+  assert.equal(a.width / s.cols, a.height / s.rows); assert.ok(a.width / s.cols >= 48 * 3);
+  assert.equal(fs.statSync(file).size, a.bytes); assert.ok(a.bytes <= 100000);
+  assert.equal(fs.statSync(path.join(faceDir, s.file)).size, s.bytes, '原画が変わった');
+}
 // 賞の名前を、印のすぐ下でくり返さない
 assert.doesNotMatch(contest.match(/const headTxt = .*/)[0], /[金銀銅]賞/);
 

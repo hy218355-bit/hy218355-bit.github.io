@@ -719,10 +719,8 @@ th.num{text-align:center}
 .stamp.rep{font-size:24px;padding:12px 12px 10px;border:2px solid var(--brass);color:var(--brass);transform:rotate(3deg)}
 .result-q{display:grid;gap:2px;color:var(--ink-soft)}
 .result-q b{font-family:var(--f-lcd);font-weight:400;font-size:52px;line-height:1;color:var(--ink)}
-.stage-crew{display:flex;flex-wrap:wrap;justify-content:center;max-width:100%;padding:0 4px 0 12px}
-.stage-crew .member-face{margin:0 0 -4px -8px;border-radius:50%;box-shadow:0 0 0 2px var(--paper)}
-.stage-crew.few{display:grid;grid-template-columns:repeat(var(--crew-cols),auto);gap:6px;padding:0}
-.stage-crew.few .member-face{margin:0}
+.stage-crew{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--crew-gap);max-width:min(100%,calc(var(--crew-cols)*(var(--crew-face) + var(--crew-gap))))}
+.stage-crew .member-face,.stage-moments .member-face{border-radius:50%;box-shadow:0 0 0 1px var(--rule)}
 .result-marks{display:grid;gap:10px;margin:0;padding:12px 14px;border:1px solid var(--rule);border-radius:12px}
 .result-marks>div{display:grid;grid-template-columns:minmax(0,7.2em) minmax(0,1fr);align-items:center;gap:8px;font-size:13px}
 .result-marks dt{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;line-height:1.4}
@@ -742,7 +740,6 @@ th.num{text-align:center}
 .judge-more>.result-note{border-top:1px solid var(--rule)}
 .result-note{display:flex;flex-wrap:wrap;gap:2px 12px;color:var(--ink-soft)}
 .stage-moments{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px;margin:0;padding:0;list-style:none}
-.stage-moments .member-face{border-radius:50%}
 .stage-moments li{display:flex;align-items:center;gap:8px;min-width:0;padding:7px 9px;border:1px solid var(--rule);border-radius:10px}
 .stage-moments li.zone{border-color:var(--brass)}
 .stage-moments li>span:not(.member-face){display:grid;gap:1px;min-width:0;flex:1}
@@ -2502,7 +2499,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/icons.js?v=pass-1"></script>
 <script src="js/instrument-icons.js?v=selection-polish-1"></script>
 <script src="js/face-cast.js?v=cast100-1"></script>
-<script src="js/faces.js?v=cast100-1"></script>
+<script src="js/faces.js?v=mood-1"></script>
 <script src="js/instruments.js"></script>
 <script src="js/venues.js?v=venue-fade-1"></script>
 <script src="js/samples.js?v=late-schedule-1"></script>
@@ -2528,14 +2525,14 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/game.js?v=weekly-focus-1"></script>
 <script src="js/engine.js?v=playback-stop-1"></script>
 <script src="js/conduct.js?v=stage-wording-1"></script>
-<script src="js/announce.js?v=announce-navigation-1"></script>
+<script src="js/announce.js?v=mood-2"></script>
 <script src="js/tunegame.js"></script>
 <script src="js/fx.js?v=stage-cast-1"></script>
 <script src="js/advisor.js?v=weekly-focus-1"></script>
 <script src="js/growth-listen.js?v=stage-wording-1"></script>
 <script src="js/onboarding.js?v=story-4"></script>
 <script src="js/pass.js?v=pass-2"></script>
-<script src="js/ui.js?v=result-5"></script>
+<script src="js/ui.js?v=mood-2"></script>
 <script src="js/motion.js?v=motion-1"></script>
 <div class="tip" id="tip" role="tooltip" hidden></div>
 </body>

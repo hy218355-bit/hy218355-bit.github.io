@@ -97,7 +97,7 @@ function showAnnounce(j, levelId, onDone, div = null){
   const ours = list.find(r => r.ours);
   const rec=S.recs.find(r=>r.id===S.pending?.recId);
   const performers=rec?.snap?.members||stagers(S);
-  const crew=performers.slice(0,8).map(m=>memberFace(m,28)).join('');
+  const crew=performers.slice(0,8).map(m=>memberFace(m,28,{mood:crewMood(m,awardMood(j.award))})).join('');
   AN.onDone = onDone;
   const token = AN.token = {};
   $('#anTitle').textContent = `${L.name}${div ? `（${div}部門）` : ''}　審査結果発表`;

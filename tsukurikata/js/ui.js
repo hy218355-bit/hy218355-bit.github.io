@@ -886,17 +886,26 @@ function showHtml(){
 // 本番のあと：緊張に飲まれた部員と、いつも以上の音を出した部員
 // 本番に立った部員。録音の写しから描くので、改名や卒業のあとも当日の顔と名前のまま
 const stageCrew = p => (S.recs.find(r => r.id === p.recId)?.snap.members || []).slice().sort((a, b) => SEATS.indexOf(SEAT[a.seat]) - SEATS.indexOf(SEAT[b.seat]));
-function crewHtml(crew){
+// 賞に合わせた表情。代表に届かなかった金賞と銀賞はほほえみ、銅賞はくやしい顔
+const awardMood = (award, missed = false) => award === 'gold' && !missed ? 'joy' : award === 'bronze' ? 'regret' : 'smile';
+// 全員が同じ顔にならないよう、何人かは笑い方を変える（だれが変わるかは部員ごとに決まっている）
+const crewMood = (m, mood) => { const h = hash(String(m.id), 'crew-mood'); return mood === 'joy' && h < .12 ? 'smile' : mood === 'smile' && h > .75 ? 'joy' : mood; };
+// スマホの結果の枠（幅290px）に収まる顔の大きさと、1段の人数。最後の段に1人だけ残さない
+function crewGrid(n){
+  const [size, gap, per] = n <= 5 ? [48, 6, 5] : n === 6 ? [42, 6, 6] : n <= 8 ? [48, 6, 4] : n <= 28 ? [36, 6, 7] : [32, 4, 8];
+  return {size, gap, cols: Math.ceil(n / Math.ceil(n / per))};
+}
+function crewHtml(crew, mood){
   if(!crew.length) return '';
-  // 少人数なら大きく並べ、7人・8人は2段にそろえる
-  const n = crew.length, few = n <= 8;
-  return `<div class="stage-crew${few ? ' few' : ''}"${few ? ` style="--crew-cols:${n <= 6 ? n : 4}"` : ''} role="img" aria-label="ステージに立った${n}人">${crew.map(m => memberFace(m, few ? (n === 6 ? 42 : 48) : 36)).join('')}</div>`;
+  // 顔は重ねない。少人数なら大きく、多いときは1段の人数をそろえて並べる
+  const n = crew.length, {size, gap, cols} = crewGrid(n);
+  return `<div class="stage-crew" style="--crew-cols:${cols};--crew-face:${size}px;--crew-gap:${gap}px" role="img" aria-label="ステージに立った${n}人">${crew.map(m => memberFace(m, size, {mood: crewMood(m, mood)})).join('')}</div>`;
 }
 // 本番で、いつも以上の音が出た子と、緊張した子
 function momentsHtml(p, crew){
   const rows = ['zone', 'freeze'].flatMap(kind => (p.mental || []).filter(x => x.kind === kind).map(x => [kind, crew.find(m => m.id === x.mid) || memberById(x.mid)])).filter(([, m]) => m);
   if(!rows.length) return '';
-  return `<ul class="stage-moments">${rows.map(([kind, m]) => `<li class="${kind}">${memberFace(m, 32)}<span><b>${esc(m.name)}</b><small>${kind === 'zone' ? 'いつも以上の音' : '緊張で頭が真っ白に'}</small></span>${kind === 'zone' ? uiIcon('star') : ''}</li>`).join('')}</ul>`;
+  return `<ul class="stage-moments">${rows.map(([kind, m]) => `<li class="${kind}">${memberFace(m, 36, {mood: kind === 'zone' ? 'joy' : 'regret'})}<span><b>${esc(m.name)}</b><small>${kind === 'zone' ? 'いつも以上の音' : '緊張で頭が真っ白に'}</small></span>${kind === 'zone' ? uiIcon('star') : ''}</li>`).join('')}</ul>`;
 }
 // 本番の大きさ（緊張のしやすさ）。その日の部員の様子は舞台袖（wingsHtml）に出す
 // 結果に添える本番の大きさ（数字ではなく、舞台袖と同じ3段階の言葉で）
@@ -1472,7 +1481,7 @@ function renderWinter(w){
     }
     w.innerHTML = `<div class="result" style="--award:var(--${e.award})"><div class="result-hero">
       <div class="result-stamps"><span class="stamp">${AWARD_NM[e.award]}</span>${e.rep ? '<span class="stamp rep">代表</span>' : ''}</div>
-      <h3>${e.rep ? '県の代表に選ばれた！' : {gold: '少人数で、ぴったり息が合った。', silver: '少人数でもよく合っていた。', bronze: '少人数のむずかしさを知った。'}[e.award]}</h3>${crewHtml(stageCrew(e))}
+      <h3>${e.rep ? '県の代表に選ばれた！' : {gold: '少人数で、ぴったり息が合った。', silver: '少人数でもよく合っていた。', bronze: '少人数のむずかしさを知った。'}[e.award]}</h3>${crewHtml(stageCrew(e), awardMood(e.award))}
       <p class="small">${e.names.map(esc).join('・')}（${e.names.length}人）・${e.score}点</p></div>
       <div class="transport result-listen">${playRecButton(e.recId, '聴く')}</div></div>
       <div class="transport result-actions"><button class="btn primary" type="button" data-act="wnext">3月へ</button></div>`;
@@ -1993,7 +2002,7 @@ function renderStageResult(w, ev){
     const done = FX.done.has(`q:${p.recId}`);
     w.innerHTML = `<div class="result"><div class="result-hero"><h3>${ev.title}</h3>
       <p class="result-q"><small>演奏の出来</small><span><b class="countup" data-key="q:${p.recId}" data-to="${Math.round(p.q)}" data-ms="1200">${done ? Math.round(p.q) : 0}</b><small>点</small></span></p>
-      ${crewHtml(crew)}</div>
+      ${crewHtml(crew, p.q >= 60 ? 'joy' : 'smile')}</div>
       <p class="txt">${esc(p.text)}</p>${foundingYear(S) && p.q < 10 ? '<p class="small">できたばかりの部の、最初の音。ここから練習を重ねていく。年度の終わりに、4月の録音と最後の本番を聴き比べられる。</p>' : ''}
       ${momentsHtml(p, crew)}
       <div class="transport result-listen">${p.setRecId ? playRecButton(p.setRecId, partLabel(ev, true)) : ''}${playRecButton(p.recId, p.setRecId ? partLabel(ev, false) : 'もう一度聴く')}${saveRecButton(p.recId)}</div>
@@ -2010,7 +2019,7 @@ function renderStageResult(w, ev){
   w.innerHTML = `<div class="result" style="--award:var(--${j.award})">
     <div class="result-hero"><p class="result-place"><span>${L.name}</span>${p.division ? `<span>${p.division}部門</span>` : ''}</p>
       <div class="result-stamps"><span class="stamp">${AWARD_NM[j.award]}</span>${j.rep ? '<span class="stamp rep">代表</span>' : ''}</div>
-      <h3>${headTxt}</h3>${crewHtml(crew)}</div>
+      <h3>${headTxt}</h3>${crewHtml(crew, awardMood(j.award, p.division !== 'B' && !!L.rep && !j.rep))}</div>
     ${marked ? `<dl class="result-marks">${markRow('good', 'よかった所', 'check')}${markRow('next', '次の課題', 'up')}</dl>` : ''}
     <details class="judge-more"${U.judgeOpen === p.recId || !marked ? ' open' : ''}><summary><b>審査員の講評</b><span class="judge-sum">${j.judges.map(x => `<span class="grade">${x.grade}</span>`).join('')}<span>${j.avg.toFixed(1)}点</span></span>${uiIcon('chevron')}</summary>
       <ol class="judges">${j.judges.map(x => `<li><span class="grade">${x.grade}</span><p class="cmt"><small>${esc(x.name)}・${x.score}点</small>${esc(x.comment)}</p></li>`).join('')}</ol>
