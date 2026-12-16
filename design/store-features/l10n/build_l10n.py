@@ -118,7 +118,7 @@ def ipad_crop(shot, scene):
     bg = shot.getpixel((300, 300))
     top = next(y for y in range(150, 1200) if sum(abs(a - b) for a, b in zip(shot.getpixel((1030, y)), bg)) > 24 and shot.getpixel((1030, y))[2] > 225)
     return (470, top - 5, 1590, top + 1300)
-  return {'play': (30, 520, 2030, 2630), 'member': (30, 175, 2030, 1910), 'week': (1245, 175, 2030, 1360), 'members': (30, 185, 2030, 2415)}[scene]
+  return {'play': (30, 520, 2030, 2630), 'member': (30, 175, 2030, 1910), 'week': (1245, 175, 2030, 1360), 'members': (0, 50, 2064, 2260)}[scene]
 
 def compose(lang, device, n, items, res):
   scene = SCENES[n - 1]
@@ -137,7 +137,7 @@ def compose(lang, device, n, items, res):
     shot = shot.crop(crop)
   sw = 850 if device == 'iphone' else (1100 if scene == 'week' else 1460 if scene == 'graduation' else 1764)
   sh = round(shot.height * sw / shot.width); x = (w - sw) // 2
-  sy = 680 if device == 'iphone' else (850 if scene in ('member', 'graduation') else 700)
+  sy = 680 if device == 'iphone' else (850 if scene in ('member','graduation') else 790 if scene == 'week' else 730)
   border = 15 if device == 'iphone' else 20; rad = 62 if device == 'iphone' else 38
   box = (x - border, sy - border, x + sw + border, sy + sh + border)
   shadow = Image.new('RGBA', (w, h))

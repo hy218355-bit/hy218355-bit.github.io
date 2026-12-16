@@ -1,2 +1,3 @@
+AUDIO prepared-before-web category=AVAudioSessionCategoryPlayback volume=0.6 ports=Speaker
 [web] audio running t=0.00
 [web] CAPTURE_READY {"scene":"week","year":2028,"week":5,"members":39,"width":1032,"scrollWidth":1032,"height":1376,"statusBarBandHeight":32,"theme":"light","portraits":39,"fonts":["Share Tech Mono"],"brokenImages":[]}

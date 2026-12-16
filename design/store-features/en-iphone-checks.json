@@ -11,13 +11,11 @@
     "theme": "light",
     "portraits": 39,
     "fonts": [
-      "Zen Kaku Gothic New",
-      "Klee One",
       "Share Tech Mono"
     ],
     "brokenImages": [],
     "file": "en-iphone-play-light.png",
-    "matchingGameResources": 196
+    "matchingGameResources": 714
   },
   {
     "scene": "member",
@@ -36,7 +34,7 @@
     ],
     "brokenImages": [],
     "file": "en-iphone-member-light.png",
-    "matchingGameResources": 196
+    "matchingGameResources": 714
   },
   {
     "scene": "week",
@@ -50,12 +48,11 @@
     "theme": "light",
     "portraits": 39,
     "fonts": [
-      "Zen Kaku Gothic New",
       "Share Tech Mono"
     ],
     "brokenImages": [],
     "file": "en-iphone-week-light.png",
-    "matchingGameResources": 196
+    "matchingGameResources": 714
   },
   {
     "scene": "members",
@@ -74,7 +71,7 @@
     ],
     "brokenImages": [],
     "file": "en-iphone-members-light.png",
-    "matchingGameResources": 196
+    "matchingGameResources": 714
   },
   {
     "scene": "graduation",
@@ -93,6 +90,6 @@
     ],
     "brokenImages": [],
     "file": "en-iphone-graduation-light.png",
-    "matchingGameResources": 196
+    "matchingGameResources": 714
   }
 ]

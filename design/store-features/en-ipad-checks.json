@@ -1,5 +1,59 @@
 [
   {
+    "scene": "play",
+    "year": 2028,
+    "week": 5,
+    "members": 39,
+    "width": 1032,
+    "scrollWidth": 1032,
+    "height": 1376,
+    "statusBarBandHeight": 32,
+    "theme": "light",
+    "portraits": 39,
+    "fonts": [
+      "Share Tech Mono"
+    ],
+    "brokenImages": [],
+    "file": "en-ipad-play-light.png",
+    "matchingGameResources": 714
+  },
+  {
+    "scene": "member",
+    "year": 2028,
+    "week": 5,
+    "members": 39,
+    "width": 1032,
+    "scrollWidth": 1032,
+    "height": 1376,
+    "statusBarBandHeight": 32,
+    "theme": "light",
+    "portraits": 39,
+    "fonts": [
+      "Share Tech Mono"
+    ],
+    "brokenImages": [],
+    "file": "en-ipad-member-light.png",
+    "matchingGameResources": 714
+  },
+  {
+    "scene": "week",
+    "year": 2028,
+    "week": 5,
+    "members": 39,
+    "width": 1032,
+    "scrollWidth": 1032,
+    "height": 1376,
+    "statusBarBandHeight": 32,
+    "theme": "light",
+    "portraits": 39,
+    "fonts": [
+      "Share Tech Mono"
+    ],
+    "brokenImages": [],
+    "file": "en-ipad-week-light.png",
+    "matchingGameResources": 714
+  },
+  {
     "scene": "members",
     "year": 2028,
     "week": 5,
@@ -12,12 +66,28 @@
     "portraits": 39,
     "fonts": [
       "Zen Kaku Gothic New",
-      "Zen Kaku Gothic New",
-      "Klee One",
       "Share Tech Mono"
     ],
     "brokenImages": [],
     "file": "en-ipad-members-light.png",
-    "matchingGameResources": 196
+    "matchingGameResources": 714
+  },
+  {
+    "scene": "graduation",
+    "year": 2028,
+    "week": 26,
+    "members": 26,
+    "width": 1032,
+    "scrollWidth": 1032,
+    "height": 1376,
+    "statusBarBandHeight": 32,
+    "theme": "light",
+    "portraits": 39,
+    "fonts": [
+      "Share Tech Mono"
+    ],
+    "brokenImages": [],
+    "file": "en-ipad-graduation-light.png",
+    "matchingGameResources": 714
   }
 ]

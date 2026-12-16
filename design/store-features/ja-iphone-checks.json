@@ -19,7 +19,7 @@
     ],
     "brokenImages": [],
     "file": "ja-iphone-play-light.png",
-    "matchingGameResources": 196
+    "matchingGameResources": 714
   },
   {
     "scene": "member",
@@ -41,7 +41,7 @@
     ],
     "brokenImages": [],
     "file": "ja-iphone-member-light.png",
-    "matchingGameResources": 196
+    "matchingGameResources": 714
   },
   {
     "scene": "week",
@@ -63,7 +63,7 @@
     ],
     "brokenImages": [],
     "file": "ja-iphone-week-light.png",
-    "matchingGameResources": 196
+    "matchingGameResources": 714
   },
   {
     "scene": "members",
@@ -85,7 +85,7 @@
     ],
     "brokenImages": [],
     "file": "ja-iphone-members-light.png",
-    "matchingGameResources": 196
+    "matchingGameResources": 714
   },
   {
     "scene": "graduation",
@@ -107,6 +107,6 @@
     ],
     "brokenImages": [],
     "file": "ja-iphone-graduation-light.png",
-    "matchingGameResources": 196
+    "matchingGameResources": 714
   }
 ]

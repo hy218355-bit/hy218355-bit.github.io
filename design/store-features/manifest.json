@@ -10,8 +10,8 @@
     "description": "練習の成果を、実際の合奏で聴こう。",
     "width": 1206,
     "height": 2622,
-    "bytes": 743095,
-    "sha256": "0a430797d1c97d155343ecef368ec3e90c6485ebd421bbf8233f02b381b666aa"
+    "bytes": 736949,
+    "sha256": "ac4b1dde25cf356786ba249ee1189b163d57f6ee3f4860b59be4575d16ccd9e4"
   },
   {
     "file": "exports/ja-iphone-02-member.png",
@@ -24,8 +24,8 @@
     "description": "得意も苦手も違う部員を、あなたの指導で。",
     "width": 1206,
     "height": 2622,
-    "bytes": 400490,
-    "sha256": "ae87cf6b78142663b0eb4f08e5fe0239fec4bff0dbfa98b59e181689a9fbb65e"
+    "bytes": 410241,
+    "sha256": "eeaa5fafbf87c8b2a1e096463e99e751ef1599477f9dfc29d4a3ab0052692f2d"
   },
   {
     "file": "exports/ja-iphone-03-week.png",
@@ -38,8 +38,8 @@
     "description": "基礎・譜読み・合奏。ひとりずつ練習を選ぼう。",
     "width": 1206,
     "height": 2622,
-    "bytes": 375388,
-    "sha256": "d4efd36789db3aaf2f96b16eb2ee13a19779d15f74f13a2af543ad0281472576"
+    "bytes": 372185,
+    "sha256": "045d06871d2efe9242013d9d634142db0c041e719734ee823602fd3d115b5e27"
   },
   {
     "file": "exports/ja-iphone-04-members.png",
@@ -52,8 +52,8 @@
     "description": "楽器とメンバーを選び、ひとつの音をつくろう。",
     "width": 1206,
     "height": 2622,
-    "bytes": 349878,
-    "sha256": "1c2ed8f3832380aca888e73f12525634a41da4ab945ee7bc0eec18f1147b9253"
+    "bytes": 347984,
+    "sha256": "a60da3244ad61d0e4884958176376c671aa4afac6edc0f2d0cfa85aff3cc2766"
   },
   {
     "file": "exports/ja-iphone-05-graduation.png",
@@ -66,17 +66,17 @@
     "description": "成長を振り返り、録音であの日の演奏をもう一度。",
     "width": 1206,
     "height": 2622,
-    "bytes": 437361,
-    "sha256": "378734d4b87d254b92af0c71dcca38e4bf045e3123138ea1fd11017a65b1b722"
+    "bytes": 457499,
+    "sha256": "884180d9e3cbd90d8a44c778495663a8e2814ef98fd0c226d6f2cf4c7ec1d9f4"
   },
   {
     "file": "exports/ja-ipad-01-play.png",
     "source": "screenshots/ja-ipad-play-light.png",
     "sourceCrop": [
       30,
-      300,
+      520,
       2030,
-      2410
+      2630
     ],
     "language": "ja",
     "device": "ipad",
@@ -85,8 +85,8 @@
     "description": "練習の成果を、実際の合奏で聴こう。",
     "width": 2064,
     "height": 2752,
-    "bytes": 1513263,
-    "sha256": "f023f9e5b9e8961c3bb8dda4a32b6919a50921cee3325a8144833c88a32ec27c"
+    "bytes": 1088930,
+    "sha256": "a73e6230caa9d6d250dd2bb9990525e8e742f1ebbae80f66c3a4c9a2b6d5ffb6"
   },
   {
     "file": "exports/ja-ipad-02-member.png",
@@ -95,7 +95,7 @@
       30,
       175,
       2030,
-      1840
+      1910
     ],
     "language": "ja",
     "device": "ipad",
@@ -104,16 +104,16 @@
     "description": "得意も苦手も違う部員を、あなたの指導で。",
     "width": 2064,
     "height": 2752,
-    "bytes": 375450,
-    "sha256": "38fc99215c6cdc8cab8849fba205b2290dac735878324704348c41ef1b3d7807"
+    "bytes": 392972,
+    "sha256": "e6d087203efadd20411cf9125af943329774da663fb00d61ec17052612045e77"
   },
   {
     "file": "exports/ja-ipad-03-week.png",
     "source": "screenshots/ja-ipad-week-light.png",
     "sourceCrop": [
-      1320,
+      1245,
       175,
-      2005,
+      2030,
       1360
     ],
     "language": "ja",
@@ -123,17 +123,17 @@
     "description": "基礎・譜読み・合奏。ひとりずつ練習を選ぼう。",
     "width": 2064,
     "height": 2752,
-    "bytes": 508390,
-    "sha256": "9f17722808509ac264f93bcc42079fa6fc14e390277cfc6761e797f358ef11ac"
+    "bytes": 450720,
+    "sha256": "4eca2fb4f667ccd2331ff3b93a72a7e650715532a244ef487f2d8579eedad7ae"
   },
   {
     "file": "exports/ja-ipad-04-members.png",
     "source": "screenshots/ja-ipad-members-light.png",
     "sourceCrop": [
-      30,
-      70,
-      2030,
-      2300
+      0,
+      50,
+      2064,
+      2260
     ],
     "language": "ja",
     "device": "ipad",
@@ -142,17 +142,17 @@
     "description": "楽器とメンバーを選び、ひとつの音をつくろう。",
     "width": 2064,
     "height": 2752,
-    "bytes": 449442,
-    "sha256": "033b00003d2a3ea239b1422d2501a2a256baba8cf7513573edc30bfa697c7f30"
+    "bytes": 438065,
+    "sha256": "523b90211b6baac94797e5d4ba4dae0fe3121e028bf24c67dcc3b092653580b2"
   },
   {
     "file": "exports/ja-ipad-05-graduation.png",
     "source": "screenshots/ja-ipad-graduation-light.png",
     "sourceCrop": [
       470,
-      730,
+      484,
       1590,
-      1935
+      1789
     ],
     "language": "ja",
     "device": "ipad",
@@ -161,8 +161,8 @@
     "description": "成長を振り返り、録音であの日の演奏をもう一度。",
     "width": 2064,
     "height": 2752,
-    "bytes": 594367,
-    "sha256": "e19c99ea4201b56840c733b4bebd8af1003a9ce75fd538576b8a025b1758c397"
+    "bytes": 621757,
+    "sha256": "063715be4cbe5b22eadeb7fa598a7d688cf127f6d4f8c75453fc095044cbb793"
   },
   {
     "file": "exports/en-iphone-01-play.png",
@@ -175,8 +175,8 @@
     "description": "Hear your practice come to life in every performance.",
     "width": 1206,
     "height": 2622,
-    "bytes": 719874,
-    "sha256": "1a1f3b12c4b45f77c18294d4894338296876a1f77a3dca98103276244e3ea75d"
+    "bytes": 714430,
+    "sha256": "a9d2e02cb449daf773bc9097e63cfde14b4cd0ec0991b581d826216c53c9771e"
   },
   {
     "file": "exports/en-iphone-02-member.png",
@@ -189,8 +189,8 @@
     "description": "Help each musician grow, one practice at a time.",
     "width": 1206,
     "height": 2622,
-    "bytes": 378491,
-    "sha256": "2a588b2182d96424ee8363db2aeaa10ffe8402e98e66461894804d3dfd135986"
+    "bytes": 387111,
+    "sha256": "ff28b70f867106c053fc6d42d62cacd3ad7c1d3296ea24c3981f36129ea45f28"
   },
   {
     "file": "exports/en-iphone-03-week.png",
@@ -203,8 +203,8 @@
     "description": "Choose fundamentals, score reading or band rehearsal.",
     "width": 1206,
     "height": 2622,
-    "bytes": 367877,
-    "sha256": "1384f3df77be040714bd3500aff8ee6a0b3cecbc6f1e8661e87b601cc83c569f"
+    "bytes": 362869,
+    "sha256": "1a314c115d66819db0a3267a8eabd00a98ce79182711d7452f6f761a21ca2534"
   },
   {
     "file": "exports/en-iphone-04-members.png",
@@ -217,8 +217,8 @@
     "description": "Choose the instruments and musicians that shape your sound.",
     "width": 1206,
     "height": 2622,
-    "bytes": 361654,
-    "sha256": "f5fb91521ebdfcdb68378578f3a09243ff114fd923a72e00dc88eb00355e8952"
+    "bytes": 358665,
+    "sha256": "bd35232ad3223a41bdbde2a8e226c33a56daff9c00d715744206bc1ff3821fe7"
   },
   {
     "file": "exports/en-iphone-05-graduation.png",
@@ -231,17 +231,17 @@
     "description": "Look back on their growth. Replay the moments you made.",
     "width": 1206,
     "height": 2622,
-    "bytes": 421460,
-    "sha256": "b761f062222c13e4d7b8f8247f6c86be07cf13356ff2e1bc52e23d4cd1fbfc5c"
+    "bytes": 443765,
+    "sha256": "cad2b4a29a695c39f8143a4961f4304a67790eda66aec7d959668fbee29ef8f2"
   },
   {
     "file": "exports/en-ipad-01-play.png",
     "source": "screenshots/en-ipad-play-light.png",
     "sourceCrop": [
       30,
-      300,
+      520,
       2030,
-      2410
+      2630
     ],
     "language": "en",
     "device": "ipad",
@@ -250,8 +250,8 @@
     "description": "Hear your practice come to life in every performance.",
     "width": 2064,
     "height": 2752,
-    "bytes": 1486768,
-    "sha256": "77d6fdc98ce4203c791ebb24bef1a63f3f244ac413502607b76a05bffac05301"
+    "bytes": 1101046,
+    "sha256": "ec7ffdd65dc3a8478f6ac4fbf03c69a6e9767a613ffc1c1c2babddc5767bf47b"
   },
   {
     "file": "exports/en-ipad-02-member.png",
@@ -260,7 +260,7 @@
       30,
       175,
       2030,
-      1840
+      1910
     ],
     "language": "en",
     "device": "ipad",
@@ -269,16 +269,16 @@
     "description": "Help each musician grow, one practice at a time.",
     "width": 2064,
     "height": 2752,
-    "bytes": 332595,
-    "sha256": "55a6401d5c75e552e10550294185f9c883487934e00fd10024eec906de41133e"
+    "bytes": 351685,
+    "sha256": "1ffdda6d6720aa445e8f0eca2413de3740e64473b3a30b5980bf5e4c55b6f8d8"
   },
   {
     "file": "exports/en-ipad-03-week.png",
     "source": "screenshots/en-ipad-week-light.png",
     "sourceCrop": [
-      1320,
+      1245,
       175,
-      2005,
+      2030,
       1360
     ],
     "language": "en",
@@ -288,17 +288,17 @@
     "description": "Choose fundamentals, score reading or band rehearsal.",
     "width": 2064,
     "height": 2752,
-    "bytes": 487829,
-    "sha256": "e19f84ce576bdbaa8b460e063c60b1b99724f97fd878da89e5689d91da865f84"
+    "bytes": 419529,
+    "sha256": "e210a7021bd1976b333154b989ae604bf33125f832800f79176a71fb94db766a"
   },
   {
     "file": "exports/en-ipad-04-members.png",
     "source": "screenshots/en-ipad-members-light.png",
     "sourceCrop": [
-      30,
-      70,
-      2030,
-      2300
+      0,
+      50,
+      2064,
+      2260
     ],
     "language": "en",
     "device": "ipad",
@@ -307,17 +307,17 @@
     "description": "Choose the instruments and musicians that shape your sound.",
     "width": 2064,
     "height": 2752,
-    "bytes": 460534,
-    "sha256": "ae7dffff8daed986572a28d48019b3baf8bfc37939a6bfbf02aee0d5d1c24dc7"
+    "bytes": 430589,
+    "sha256": "32c593bd435db9d45dcc6432bdab1642b85a3b3c944ef0a69b1fe7b78002ac41"
   },
   {
     "file": "exports/en-ipad-05-graduation.png",
     "source": "screenshots/en-ipad-graduation-light.png",
     "sourceCrop": [
       470,
-      730,
+      486,
       1590,
-      1935
+      1791
     ],
     "language": "en",
     "device": "ipad",
@@ -326,7 +326,7 @@
     "description": "Look back on their growth. Replay the moments you made.",
     "width": 2064,
     "height": 2752,
-    "bytes": 553882,
-    "sha256": "f9f0d3c98c61e5f936095800179b7c6fcb190ce43a5ac6dcaca7f44a0459e5dd"
+    "bytes": 598055,
+    "sha256": "576c76124d1c9dbcb02adda6764868deaceee1c9035f7a1c5aa761aa182e7e10"
   }
 ]
