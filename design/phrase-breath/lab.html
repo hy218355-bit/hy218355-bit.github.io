@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>間合いとビブラートの試作（確認用）</title>
+</head>
+<body>
+<p>演奏の音を書き出して測る確認用のページ。ゲームのセーブは読まない・書かない。</p>
+<pre id="log"></pre>
+<script src="../../tsukurikata/js/util.js"></script>
+<script src="../../tsukurikata/js/instruments.js"></script>
+<script src="../../tsukurikata/js/venues.js"></script>
+<script src="../../tsukurikata/js/scores.js"></script>
+<script src="proto.js"></script>
+<script>
+// 曲は製品の index.html と同じ順に読む
+window.LAB_BOOT = fetch('../../tsukurikata/js/samples.js?t=' + Date.now()).then(r => r.text()).then(t => { const e = document.createElement('script'); e.textContent = PROTO.patch(t); document.body.appendChild(e); return fetch('../../tsukurikata/index.html'); }).then(r => r.text()).then(async html => {
+  const files = [...html.matchAll(/src="js\/(pieces\/[^"?]+\.js)/g)].map(m => m[1]);
+  const add = src => new Promise((res, rej) => { const s = document.createElement('script'); s.src = '../../tsukurikata/js/' + src + '?t=' + Date.now(); s.onload = res; s.onerror = rej; document.body.appendChild(s); });
+  for(const f of files) await add(f);
+  await add('band.js'); await add('engine.js');
+});
+const LAB = {
+  async ready(){
+    await window.LAB_BOOT;
+    await loadSamples('../../tsukurikata/snd/');
+    await loadVenueIRs('../../tsukurikata/snd/ir/');
+    return {samples: SAMPLES.ready, pieces: PIECE_IDS.length};
+  },
+  // お手本（全員100の部・ホール）。ゲームの modelPerf と同じ
+  model(pid, from, to, stats = 100){
+    return perform({members: fullBand({pitch: stats, rhythm: stats, tone: stats, expr: stats}), pieceId: pid, cohesion: 100, fam: 100,
+      interp: {tempo: 1, dyn: 1, rub: 1}, venue: 'hall', seed: 'band', lead: () => 1, ...(from != null ? {from, to} : {})});
+  },
+  // BS.1770 の K 特性をかけた波形
+  kweight(buf){
+    const fs = buf.sampleRate;
+    const biq = (f0, Q, shelfDb) => {
+      const K = Math.tan(Math.PI * f0 / fs), a0 = 1 + K / Q + K * K, a = [1, 2 * (K * K - 1) / a0, (1 - K / Q + K * K) / a0];
+      if(shelfDb == null) return {b: [1, -2, 1], a};
+      const Vh = Math.pow(10, shelfDb / 20), Vb = Math.pow(Vh, 0.4996667741545416);
+      return {b: [(Vh + Vb * K / Q + K * K) / a0, 2 * (K * K - Vh) / a0, (Vh - Vb * K / Q + K * K) / a0], a};
+    };
+    const shelf = biq(1681.974450955533, 0.7071752369554196, 3.999843853973347), hp = biq(38.13547087602444, 0.5003270373238773);
+    const filt = (x, c) => { const y = new Float32Array(x.length); let x1 = 0, x2 = 0, y1 = 0, y2 = 0;
+      for(let i = 0; i < x.length; i++){ const v = c.b[0] * x[i] + c.b[1] * x1 + c.b[2] * x2 - c.a[1] * y1 - c.a[2] * y2; x2 = x1; x1 = x[i]; y2 = y1; y1 = v; y[i] = v; } return y; };
+    return Array.from({length: buf.numberOfChannels}, (_, c) => filt(filt(buf.getChannelData(c), shelf), hp));
+  },
+  // 大きさの流れ：win 秒の窓を hop 秒ごとに（dB、K特性）
+  curve(buf, win = 0.4, hop = 0.1){
+    const ch = LAB.kweight(buf), fs = buf.sampleRate, N = Math.floor(win * fs), step = Math.floor(hop * fs), out = [];
+    for(let i = 0; i + N <= ch[0].length; i += step){ let s = 0; for(const c of ch) for(let j = i; j < i + N; j++) s += c[j] * c[j]; out.push(+(-0.691 + 10 * Math.log10(s / N + 1e-12)).toFixed(2)); }
+    return out;
+  },
+  // 全体の大きさ（ゲート付き LUFS）といちばん大きい点
+  loud(buf){
+    const blocks = LAB.curve(buf).map(db => Math.pow(10, (db + 0.691) / 10));
+    const L = z => -0.691 + 10 * Math.log10(z);
+    const abs = blocks.filter(z => L(z) > -70), m1 = abs.reduce((a, z) => a + z, 0) / abs.length, rel = abs.filter(z => L(z) > L(m1) - 10);
+    let pk = 0; for(let c = 0; c < buf.numberOfChannels; c++){ const d = buf.getChannelData(c); for(let i = 0; i < d.length; i++) pk = Math.max(pk, Math.abs(d[i])); }
+    return {lufs: +L(rel.reduce((a, z) => a + z, 0) / rel.length).toFixed(2), peak: +(20 * Math.log10(pk)).toFixed(2)};
+  },
+  // 音の明るさ：区間 [t0, t1] のスペクトル重心（Hz）と大きさ（dB）
+  bright(buf, t0, t1){
+    const fs = buf.sampleRate, d = buf.getChannelData(0), N = 4096, a = Math.floor(t0 * fs), b = Math.min(d.length, Math.floor(t1 * fs));
+    const re = new Float32Array(N), im = new Float32Array(N), mag = new Float64Array(N / 2);
+    let frames = 0, pw = 0;
+    for(let s = a; s + N <= b; s += N / 2){
+      for(let i = 0; i < N; i++){ re[i] = d[s + i] * (0.5 - 0.5 * Math.cos(2 * Math.PI * i / (N - 1))); im[i] = 0; pw += d[s + i] * d[s + i]; }
+      LAB.fft(re, im);
+      for(let k = 0; k < N / 2; k++) mag[k] += re[k] * re[k] + im[k] * im[k];
+      frames++;
+    }
+    let num = 0, den = 0, hi = 0;
+    for(let k = 1; k < N / 2; k++){ const f = k * fs / N; num += f * mag[k]; den += mag[k]; if(f > 3000) hi += mag[k]; }
+    return {centroid: Math.round(num / (den || 1)), hiDb: +(10 * Math.log10((hi + 1e-20) / (den || 1))).toFixed(1), db: +(10 * Math.log10(pw / Math.max(1, frames * N) + 1e-12)).toFixed(1)};
+  },
+  fft(re, im){
+    const n = re.length;
+    for(let i = 1, j = 0; i < n; i++){ let bit = n >> 1; for(; j & bit; bit >>= 1) j ^= bit; j ^= bit; if(i < j){ [re[i], re[j]] = [re[j], re[i]]; [im[i], im[j]] = [im[j], im[i]]; } }
+    for(let len = 2; len <= n; len <<= 1){
+      const ang = -2 * Math.PI / len, wr = Math.cos(ang), wi = Math.sin(ang);
+      for(let i = 0; i < n; i += len){ let cr = 1, ci = 0;
+        for(let k = 0; k < len / 2; k++){ const ur = re[i + k], ui = im[i + k], vr = re[i + k + len / 2] * cr - im[i + k + len / 2] * ci, vi = re[i + k + len / 2] * ci + im[i + k + len / 2] * cr;
+          re[i + k] = ur + vr; im[i + k] = ui + vi; re[i + k + len / 2] = ur - vr; im[i + k + len / 2] = ui - vi;
+          const nr = cr * wr - ci * wi; ci = cr * wi + ci * wr; cr = nr; } }
+    }
+  },
+  // 直す前の音を再現する：歌い方の仕上げ（n.sg）を外し、強さによる音色の足し引きを0にする（確認用。製品の動きは変えない）
+  before(on){
+    LAB.isBefore = !!on;
+    if(on){ LAB.tiltAt ||= SampleVoice.prototype.tiltAt; SampleVoice.prototype.tiltAt = () => 0; }
+    else if(LAB.tiltAt) SampleVoice.prototype.tiltAt = LAB.tiltAt;
+  },
+  perf(pid, from, to, stats){ const p = LAB.model(pid, from, to, stats); if(LAB.isBefore) for(const n of p.notes) delete n.sg; return p; },
+  // 聴き比べ用の WAV：直す前・後を同じ倍率で書き出す（encodeWav は1本ずつ最大音量をそろえるので、比べると大きさがずれる）
+  wav(buf, gain){
+    const L = buf.getChannelData(0), R = buf.getChannelData(1), n = L.length, out = new ArrayBuffer(44 + n * 4), v = new DataView(out);
+    const str = (p, s) => { for(let i = 0; i < s.length; i++) v.setUint8(p + i, s.charCodeAt(i)); };
+    str(0, 'RIFF'); v.setUint32(4, 36 + n * 4, true); str(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 2, true);
+    v.setUint32(24, buf.sampleRate, true); v.setUint32(28, buf.sampleRate * 4, true); v.setUint16(32, 4, true); v.setUint16(34, 16, true); str(36, 'data'); v.setUint32(40, n * 4, true);
+    for(let i = 0; i < n; i++){ v.setInt16(44 + i * 4, Math.max(-1, Math.min(1, L[i] * gain)) * 32767, true); v.setInt16(46 + i * 4, Math.max(-1, Math.min(1, R[i] * gain)) * 32767, true); }
+    return out;
+  },
+  async postFixed(name, buf, gain){
+    const wav = LAB.wav(buf, gain);
+    const r = await fetch('http://127.0.0.1:8017/' + encodeURIComponent(name), {method: 'POST', body: wav});
+    return r.status + ' ' + wav.byteLength;
+  },
+  // 楽器1本・1音を、響きなしで鳴らす（強さ v0 → v1）。comp: 明るくしたぶんの音量の補い（測るときは0にする）
+  async tone(instId, midi, v0, v1 = v0, dur = 2, comp = null){
+    const off = new OfflineAudioContext(1, Math.ceil((dur + 1) * 44100), 44100);
+    const voice = new SampleVoice(off, off.destination, instId, {alt: 0});
+    if(comp != null) voice.tiltComp = [comp, comp];
+    const env = []; for(let j = 0; j <= 8; j++) env.push([dur * j / 8, v0 + (v1 - v0) * j / 8]);
+    voice.play({t: 0, d: dur, midi, T: 1, E: 1, env, cents: 0, scoop: 0, sag: 0, vib: 0, blat: 1, att: 0.03, settle: 0.03, key: 'lab', art: 'norm'}, null, 0.1);
+    return off.startRendering();
+  },
+  // 書き出した音を WAV にして、受け取り用のサーバーへ送る（確認用の音声を残すため）
+  async post(name, buf, info = {}){
+    const wav = encodeWav(buf, info);
+    const r = await fetch('http://127.0.0.1:8017/' + encodeURIComponent(name), {method: 'POST', body: wav});
+    return r.status + ' ' + wav.byteLength;
+  },
+};
+</script>
+</body>
+</html>

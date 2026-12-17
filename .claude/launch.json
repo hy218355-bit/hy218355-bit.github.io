@@ -6,6 +6,12 @@
       "runtimeExecutable": "python3",
       "runtimeArgs": ["-m", "http.server", "8000", "--directory", "tsukurikata"],
       "port": 8000
+    },
+    {
+      "name": "design",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["design/serve.py", "--port", "8005"],
+      "port": 8005
     }
   ]
 }
