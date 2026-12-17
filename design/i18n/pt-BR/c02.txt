@@ -46,7 +46,7 @@ db29f8058c Os do terceiro ano que se despedem
 d8c70e85a6 Evento
 f23f577944  (Categoria {0})
 92be3ae513  (ano passado: {0}{1})
-6cdc0998a2 O colégio rival {0}{1} também participa.
+6cdc0998a2 Seu rival, {0}{1}, também participa.
 9d1322c6e5 Obrigatória: {0} → Livre: {1} · em sequência
 aeb05a7acd Peça livre: {0}
 c5ef32081e . A categoria B vai até o estadual

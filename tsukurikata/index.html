@@ -1870,8 +1870,11 @@ html:not([lang="ja"]) .prep-tab>b{max-width:100%;text-align:center;overflow-wrap
 html:not([lang="ja"]) .prep-value{max-width:100%;font-size:14px;white-space:normal;text-align:center}
 html:not([lang="ja"]) .rkhead>span:nth-child(2){font-size:8.5px;letter-spacing:-.02em}
 html:not([lang="ja"]) #achList :is(b,small){min-width:0;overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}
-html:not([lang="ja"]) .cal .wint .mo{left:auto;right:calc(-200% - 6px)}
-html:not([lang="ja"]) :is(.asg-actions,.plan>.transport,.result-actions) .btn{min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.25}
+html:not([lang="ja"]) .cal .wint .mo{left:auto;right:calc(-200% - 11px)}
+html:not(:lang(ja),:lang(ko),:lang(zh)) .chg-row{grid-template-columns:9.4em minmax(0,1fr) 16px}
+html:not([lang="ja"]) .chg-row .nm{min-width:0;line-height:1.25;overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}
+html:not([lang="ja"]) .grk{white-space:normal}
+html:not([lang="ja"]) :is(.asg-actions,.ens-actions,.plan>.transport,.result-actions) .btn{min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.25}
 #prefLanguage{flex-wrap:wrap;gap:6px}#prefLanguage button{min-height:44px;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
 .lang-picker{position:fixed;inset:0;z-index:500;display:grid;place-items:center;overflow-y:auto;padding:max(24px,env(safe-area-inset-top)) 16px max(24px,env(safe-area-inset-bottom));background:var(--paper)}
 .lang-picker-card{display:grid;justify-items:center;gap:16px;width:min(420px,100%)}

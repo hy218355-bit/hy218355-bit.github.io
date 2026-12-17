@@ -44,3 +44,7 @@ caaa3c0bfb Sans {0}, d'autres instruments ont tenu ces rôles. La sonorité voul
 73ca938541 . Le travail des morceaux et la répétition sont répartis entre les deux
 0c0be42fae . Le travail des morceaux et la répétition sont répartis entre les deux{0}
 e8c98a5ea8 Mise à jour : {0} · Éditeur : Yu Studio
+5b8539762f Temps et tempo
+3f56177e68 Moyenne de l'orchestre
+ba6e4ede02 Imp.
+c8c0555ddc Libre

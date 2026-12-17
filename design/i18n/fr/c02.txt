@@ -46,7 +46,7 @@ db29f8058c Les élèves de terminale qui partent
 d8c70e85a6 Événement
 f23f577944  (division {0})
 92be3ae513  (l'an dernier : {0}{1})
-6cdc0998a2 Le lycée rival {0}{1} participe aussi.
+6cdc0998a2 Votre rival, {0}{1}, participe aussi.
 9d1322c6e5 Imposé : {0} → Libre : {1} · enchaînés
 aeb05a7acd Morceau libre : {0}
 c5ef32081e . La division B s'arrête au départemental

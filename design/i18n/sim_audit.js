@@ -8,6 +8,10 @@
   const adv=want=>{let state=structuredClone(fixture.state);
    for(let i=0;i<180;i++){
     if(want==='consult'&&state.consult)break;
+    if(want==='aud'&&eventAt(state,state.week)?.kind==='audition'&&state.audition&&!state.audition.decided)break;
+    if(want==='stage'&&eventAt(state,state.week)?.kind==='contest'&&!state.pending)break;
+    if(want==='ens'&&state.phase==='winter'&&winterStep(state).id==='ens'&&!state.winter.ens)break;
+    if(want==='year'&&state.phase==='winter'&&winterStep(state).id==='grad'){state.winter.gradDone=true;break;}
     if(want==='episode'&&state.episode)break;
     if(want==='outing'&&state.outing)break;
     if(want==='result'&&state.pending?.kind==='contest'){break;}
@@ -32,7 +36,9 @@
     state=practiceWeek(state);
    }return state;};
   const states={week:structuredClone(fixture.state),fresh:freshState(2026)};
-  for(const k of ['consult','outing','result','concert','choose','end','grad','plan'])states[k]=adv(k);
+  for(const k of ['consult','episode','outing','aud','stage','result','concert','choose','end','plan','ens','grad','year'])states[k]=adv(k);
+  // 答えたあとの「変わったこと」。項目の名前がいちばん長い組み合わせで見る
+const d=adv('consult'),v=consultView(d);states.done=resolveConsult(d,v.choices[0].k);states.done.lastConsult.fx={club:[['morale','やる気'],['cohesion','まとまり'],['rep','評判'],['stamina','体力'],['read','譜読み'],['hall','会場慣れ']].map(([k,l],i)=>({k,l,a:40,b:i%2?30:60})),people:states.done.members.slice(0,5).map((m,i)=>({id:m.id,name:m.name,items:[{k:'pitch',l:'音程',a:40,b:60},{k:'mental',l:'本番の強さ',a:30,b:50},{k:'bent',l:'リズム',a:0,b:.2},{k:'read',l:'譜読み',a:20,b:60}].slice(i%3)})),more:3};
   const visible=e=>{for(let x=e;x&&x!==document.body;x=x.parentElement){if(x.tagName==='DETAILS'&&!x.open&&!e.closest('summary'))return false;}const b=e.getBoundingClientRect();return b.width>0&&b.height>0;};
   const scan=()=>{const out=[];const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
    while(w.nextNode()){const t=w.currentNode;if(!t.data.trim())continue;let e=t.parentElement;if(!e||e.closest('script,style,svg,select,option,#langPicker'))continue;
@@ -50,9 +56,9 @@
   for(const l of langs){
    const pick=document.querySelector('#langPicker [data-pick-language="'+l+'"]');if(pick)pick.click();
    await SuibuLanguage.set(l);
-   const found={};
+   const found={};U.lineup=false;
    for(const k in states){commit(structuredClone(states[k]));U.onboarding={club:onboardingClub(S),active:k==='fresh',heard:true};renderAll();refreshNow();
-    for(const tab of (k==='week'?['week','play','members','log']:['week'])){setTab(tab);await wait(250);
+    for(const tab of (k==='week'?['week','play','members','log']:['week'])){setTab(tab);if(k==='aud'){document.querySelector('[data-act="lineupopen"]')?.click();await wait(500);}await wait(250);
      document.querySelectorAll('.app details').forEach(d=>{if(d.checkVisibility())d.open=true;});await wait(350);
      if(tab==='members'){const m=S.members.find(m=>m.grade===3&&m.seat);if(m){U.sel=m.id;placeCard('roster');renderSelectors();renderMemberCard();renderRoster();await wait(300);document.querySelectorAll('#memberCard details').forEach(d=>d.open=true);await wait(200);}}
      for(const x of scan()){(found[x]=found[x]||[]).push(k+'/'+tab);}

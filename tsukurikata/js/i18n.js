@@ -65,7 +65,7 @@
   th:['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม']};
  // ロシア語の数のかたち（1・2〜4・5以上）
  const ruN=(n,one,few,many)=>{const k=Math.abs(Number(String(n).replace(/[^0-9]/g,'')))||0,a=k%10,b=k%100;return a===1&&b!==11?one:a>=2&&a<=4&&(b<12||b>14)?few:many;};
- const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+ const cap=s=>s.charAt(0).toLocaleUpperCase(language)+s.slice(1);
  const FMT={
   en:{date:(y,m,w)=>MONTHS.en[m-1]+(y?' '+y:'')+(w?' · Week '+w:''),joined:(y,m)=>'Since joining in '+MONTHS.en[m-1]+' '+y,people:n=>n+' players',school:r=>r+' High School'},
   ko:{date:(y,m,w)=>(y?y+'년 ':'')+m+'월'+(w?' '+w+'주차':''),joined:(y,m)=>y+'년 '+m+'월 입부부터',people:n=>n+'명'},
@@ -110,6 +110,16 @@
   '葵':['Aoi','아오이'],'鈴':['Suzu','스즈'],'霞':['Kasumi','가스미'],'萩':['Hagi','하기']};
  const SCHOOL_TAIL={'ヶ丘':['gaoka','가오카'],'台':['dai','다이'],'浜':['hama','하마'],'野':['no','노'],'が原':['gahara','가하라'],'坂':['saka','사카'],'川':['kawa','카와'],'崎':['saki','사키'],
   '見':['mi','미'],'里':['sato','사토'],'森':['mori','모리'],'沢':['sawa','사와']};
+ // 中国語の学校名は元の字を生かし、かなを外して、その字体にそろえる（「県立桜ヶ丘」→「县立樱丘」）
+ const ZH_SCHOOL={'桜':'樱櫻','緑':'绿綠','風':'风風','楓':'枫楓','鈴':'铃鈴','浜':'滨濱','沢':'泽澤','県':'县縣','見':'见見','潮':'潮潮','学':'学學','園':'园園'};
+ const zhSchool=name=>[...name.replace(/[ヶが]/g,'')].map(ch=>ZH_SCHOOL[ch]?.[language==='zh-Hant'?1:0]??ch).join('');
+ // 「支部大会金賞」など。県大会の訳の書き方（「·」や空白）にそろえる
+ const contestAward=text=>{
+  const m=/^(県大会|支部大会|全国大会)(金賞|銀賞|銅賞)$/.exec(text),base=m&&exact.get('県大会'+m[2]);if(!base)return undefined;
+  const level=exact.get(m[1]),home=exact.get('県大会');if(!level)return undefined;
+  if(base.startsWith(home))return level+base.slice(home.length);
+  const at=base.indexOf(' · ');return at<0?level+' '+exact.get(m[2]):level+base.slice(at);
+ };
  function registerNames(values){
   memberNames=new Set();customNames=new Set();
   for(const value of values){
@@ -125,8 +135,8 @@
  }
  const escape=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
  const balanced=text=>{
-  const pairs={'（':'）','「':'」','『':'』'},stack=[];
-  for(const ch of text){if(pairs[ch])stack.push(pairs[ch]);else if(['）','」','』'].includes(ch)&&stack.pop()!==ch)return false;}
+  const pairs={'（':'）','「':'」','『':'』','【':'】'},stack=[];
+  for(const ch of text){if(pairs[ch])stack.push(pairs[ch]);else if(['）','」','』','】'].includes(ch)&&stack.pop()!==ch)return false;}
   return !stack.length;
  };
  function splitTop(text,delimiters){
@@ -144,22 +154,56 @@
   if(!/\{\d+\}/.test(source)){exact.set(source,target);return;}
   const fixed=source.replace(/\{\d+\}/g,'');
   if(/^(から|を|の|と|は|が|へ|に)$/.test(fixed.replace(/[\s・：:／/。→（）「」]/g,'')))return;
-  const numeric=/^\{\d+\}(?:人|年|月|週|席|件|つ|年間|年度|人目|点)[・。]?$/u.test(source);
+  const numeric=/^\{\d+\}(?:人|年|月|週|席|件|つ|年間|年度|人目|点|曲)[・。]?$/u.test(source);
   const grade=/^\{\d+\}年・\{\d+\}$/u.test(source);
   // 一文字の助詞だけでどの文にも合う翻訳を作らない。短い単位は数値に限る。
   if(fixed.length<3&&!numeric&&!grade&&!['【{0}】{1}','{0}：{1}','{0}連続','{0}点','+{0}点','−{0}点','部の{0}','体力{0}','{0}だけ','{1}だけ','{0}曲'].includes(source))return;
   const brief=/^(?:[^{}【】：:。、\s]{1,4}\{\d+\}|\{\d+\}[^{}【】：:。、\s]{1,4})$/.test(source)&&!numeric;
-  const ids=[],nameSlots=[];let from=0,body='';
+  const ids=[],nameSlots=[],strict=[],inner=[];let from=0,body='';
   for(const match of source.matchAll(/\{(\d+)\}/g)){
    body+=escape(source.slice(from,match.index));const id=Number(match[1]),prior=ids.indexOf(id);
    const numberSlot=/^(?:年|月|週|人|点|か所|席|件|文字|回|%|％)/u.test(source.slice(match.index+match[0].length))||/Lv$/.test(source.slice(0,match.index));
    // 「部の{0}」「パート{0}」のような短い型は名前だけに使う。「パートで、一人ずつ吹く練習をする。……」のような文には合わせない
-   if(brief||/^(は|が|の夢|と|を)/.test(source.slice(match.index+match[0].length)))nameSlots.push(ids.length+1);
-   if(prior>=0)body+='\\'+(prior+1);else{ids.push(id);body+=numeric||numberSlot||(grade&&ids.length===1)?'([0-9.,+−-]+)':source.slice(match.index+match[0].length).startsWith(' スキル')?'([^／]+?)':source.slice(0,match.index).endsWith('。')?'([\\s\\S]*?)':'([\\s\\S]+?)';}
+   // 「{0}{1}がいないため」のように続く変数は、まとめてひとつの名前として見る
+   if(brief||/^(?:\{\d+\})*(?:は|が|の|と|を|に|で|も)/.test(source.slice(match.index+match[0].length)))nameSlots.push(ids.length+1);
+   const before=source.slice(0,match.index),after=source.slice(match.index+match[0].length);
+   // 絵や前の文が入るところは、空のこともある：文のあと・文の先頭（「{0}おすすめ」）・終わり（「{0}人を選んだ{1}」）・数のすぐあと（「{4}点{5}）」）
+   const empty=before.endsWith('。')||(!before&&!brief&&/^[^{}はがのをとにでへもさ、。・：（）「」｜\s　][^{}]{3,}/.test(after)&&!/^(?:たち|など|だけ)/.test(after))||(!after&&!brief&&/[^{}]{3,}[^{}（「：はがをとにで\s　]$/.test(before))||/\}(?:人|点|件|回|か所)$/.test(before);
+   // 文のすぐ前やかっこの中でない変数。前の文の途中からここまでを、ひとつの言葉として取らない
+   if(prior<0&&after&&!/^[。」』）\n]/.test(after))strict.push(ids.length+1);
+   // かっこの中身をまるごと入れる変数
+   if(prior<0&&/[（「『]$/.test(before)&&/^[）」』]/.test(after))inner.push(ids.length+1);
+   if(prior>=0)body+='\\'+(prior+1);else{ids.push(id);body+=numeric||numberSlot||(grade&&ids.length===1)?'([0-9.,+−-]+)':after.startsWith(' スキル')?'([^／]+?)':empty?'([\\s\\S]*?)':'([\\s\\S]+?)';}
    from=match.index+match[0].length;
   }
   // 名前のあとの「さん」は先に外すことがあるので、型の側では「さん」をなくてもよいものにする
-  body+=escape(source.slice(from));body=body.replace(/\)さん/g,')(?:さん)?');patterns.push({re:new RegExp('^'+body+'$'),ids,nameSlots,brief,target,weight:source.replace(/\{\d+\}/g,'').length});
+  body+=escape(source.slice(from));body=body.replace(/\)さん/g,')(?:さん)?');patterns.push({re:new RegExp('^'+body+'$'),ids,nameSlots,strict,inner,brief,head:brief&&!source.startsWith('{'),wide:source.includes('　'),slash:source.includes('／'),tail:source.endsWith('}')?ids.length:0,target,weight:source.replace(/\{\d+\}/g,'').length});
+ }
+ // 型に合うか。かっこの途中で切れたり、知らせの「見出し　名前」や「部のやる気+1／中島 遥 表現の伸び+5%」の「／」をまたいだりする合い方は使わない。
+ // 「大ホール（支部・全国）（残響 約2.8秒）」のように短く取ると切れるものは、長く取り直して確かめる
+ const fits=(p,m)=>m&&m.slice(1).every((v,i)=>balanced(v)&&(p.slash||p.inner.includes(i+1)||!v.includes('／')||exact.has(v.trim())||splitTop(v,'／').length===1)&&(p.wide||i+1===p.tail||!v.includes('　')||customNames.has(v.trim())))&&p.strict.every(i=>(!m[i].includes('。')||/[。！？」』）]\s*$/.test(m[i])))&&p.nameSlots.every(i=>!(p.head?/[。、・：　]/:p.brief?/[。、]/:/。/).test(m[i]));
+ function match(p,text){
+  const m=p.re.exec(text);if(!m||fits(p,m))return m;
+  if(p.ids.length<2)return null;
+  p.far=p.far||new RegExp(p.re.source.replace(/([*+])\?\)/g,'$1)'));
+  const far=p.far.exec(text);return fits(p,far)?far:null;
+ }
+ // 変数に入った文のすぐあとに、次の文が続くときは空白をあける（中国語・タイ語は「。」や空白の書き方がちがうので足さない）
+ const spaced=()=>!/^(?:zh|th)/.test(language);
+ function fill(p,m,depth){
+  const end=/[.!?…][”"»“]?$/,open=language==='de'?/^[\p{L}\p{N}„]/u:/^[\p{L}\p{N}“«¿¡]/u;
+  let out='',from=0,top=false;
+  // 文の頭になる所は大文字で始める（変数が空のときは、すぐあとの言葉）
+  const put=text=>{out+=top?cap(text):text;};
+  for(const g of p.target.matchAll(/\{\d+\}(?:\{\d+\})*/g)){
+   put(p.target.slice(from,g.index));from=g.index+g[0].length;
+   const value=translate([...g[0].matchAll(/\{(\d+)\}/g)].map(([,id])=>m[p.ids.indexOf(Number(id))+1]||'').join(''),depth+1);
+   top=!out?false:/[.!?][”"»“]? $/.test(out);
+   if(!value){top=top||!out&&m[1]==='';continue;}
+   put(value);top=spaced()&&end.test(value)&&open.test(p.target.slice(from));
+   if(top)out+=' ';
+  }
+  put(p.target.slice(from));return out;
  }
  // 「。」のすぐあと（続く空白ごと）と、空白の並びで区切る。区切りも配列に残す（後読みの正規表現はiOS 16.3以前で読めないので使わない）
  function splitAfter(s){
@@ -171,8 +215,15 @@
   }
   out.push(s.slice(start));return out;
  }
+ // 名前の並びの「、」や文末の「。」など、言葉を訳したあとに残る日本語の記号を、その言語の書き方にする。略語のあとの「..」は1つに
+ function tidy(text){
+  if(language==='ja')return text;
+  const one=text.replace(/(^|[^.])\.\.(?=[^.]|$)/g,'$1.');
+  if(language.startsWith('zh'))return one;
+  return one.replace(/^・/,'· ').replace(/ *、 */g,', ').replace(/。(?=[^\s」』）)”’»"])/g,'. ').replace(/。/g,'.').replace(/ *： */g,language==='fr'?' : ':': ').replace(/ *（/g,' (').replace(/）/g,')');
+ }
  function translate(value,depth=0){
-  const text=String(value??'');if(language==='ja'||!japanese.test(text))return text;
+  const text=String(value??'');if(language==='ja')return text;if(!japanese.test(text))return depth?text:tidy(text);
   if(memberNames.has(text.trim()))return englishName(text);
   // 思い出の「高木先輩」「和田さん」は姓だけ。日本語以外では敬称を外し、姓をその言語の名前にする
   const called=/^([^\s　]{1,4})(?:先輩|さん)$/.exec(text.trim());
@@ -189,27 +240,34 @@
   // 「パーカッション4（シンバル・鍵盤）（コンクール控え）」のように、かっこが2つ続くものは、うしろの1つだけ分ける
   const twin=result===undefined&&/^(.+）)(（[^（）]+）)$/.exec(trim);
   if(twin&&balanced(twin[1])&&exact.has(twin[1].replace(/^[^・]*年・/,'')))result=translate(twin[1],depth+1)+translate(twin[2],depth+1);
+  if(result===undefined)result=contestAward(trim);
   const skill=/^(.*)([○◎])$/.exec(trim);
   if(result===undefined&&skill&&exact.has(skill[1]))result=exact.get(skill[1])+skill[2];
   if(result===undefined&&trim.startsWith('→')&&depth<20)result='→ '+translate(trim.slice(1).trim(),depth+1);
-  if(result===undefined&&/[。.]+$/.test(trim)&&exact.has(trim.replace(/[。.]+$/,'')))result=exact.get(trim.replace(/[。.]+$/,''))+'.';
+  if(result===undefined&&/[。.]+$/.test(trim)&&exact.has(trim.replace(/[。.]+$/,'')))result=exact.get(trim.replace(/[。.]+$/,''))+(language.startsWith('zh')?'。':language==='th'?'':'.');
   if(result===undefined&&/(?:高等学校|高校)$/.test(trim)){
    const name=trim.replace(/^(県立|市立|私立)/,'').replace(/高等学校$|高校$/,'');
-   if(language.startsWith('zh'))result=trim.replace(/高等学校$|高校$/,'高中');
+   if(language.startsWith('zh'))result=zhSchool(trim.replace(/高等学校$|高校$/,'高中'));
    else for(const [first,reading]of Object.entries(SCHOOL_HEAD)){
     const tail=SCHOOL_TAIL[name.slice(first.length)];
     if(!name.startsWith(first)||!tail)continue;
     result=language==='ko'?reading[1]+tail[1]+' 고등학교':(fmt().school||FMT.en.school)(reading[0]+tail[0]);
    }
   }
+  // 「後藤 遥 表現の伸び+5%」は、名前と項目を分けて訳す
+  const gain=result===undefined&&/^([^／。（「]+?)[ 　](\S+の伸び\+[0-9.]+%)$/.exec(trim);
+  if(gain&&depth<20)result=translate(gain[1],depth+1)+' '+translate(gain[2],depth+1);
   const date=/^(?:(\d{4})年)?(1[0-2]|[1-9])月(?:\s*第?(\d+)週)?$/.exec(trim);
   const joined=/^(\d{4})年(1[0-2]|[1-9])月の入部から$/.exec(trim);
   if(joined)result=fmt().joined(joined[1],Number(joined[2]));
   const ranks=/^([GFSABCDE])から([GFSABCDE])$/.exec(trim);
   if(ranks)result=ranks[1]+' → '+ranks[2];
   if(date)result=fmt().date(date[1],Number(date[2]),date[3]);
+  // 見出しと実績の「2026年度 1月」。年度なので月の名前だけを添える
+  const term=!/^(?:ko|zh)/.test(language)&&/^(\d{4})年度 (1[0-2]|[1-9])月$/.exec(trim);
+  if(term)result=term[1]+' · '+fmt().date(undefined,Number(term[2]));
   if(result===undefined&&depth<20){
-   for(const p of patterns){const m=p.re.exec(trim);if(m&&m.slice(1).every(balanced)&&p.nameSlots.every(i=>!(p.brief?/[。、]/:/。/).test(m[i]))){result=p.target.replace(/\{\d+\}(?:\{\d+\})*/g,group=>translate([...group.matchAll(/\{(\d+)\}/g)].map(([,id])=>m[p.ids.indexOf(Number(id))+1]||'').join(''),depth+1));break;}}
+   for(const p of patterns){const m=match(p,trim);if(m){result=fill(p,m,depth);break;}}
   }
   if(result===undefined&&depth<20){
    const sentence=sentences.find(([source])=>trim.startsWith(source));
@@ -220,14 +278,15 @@
    const ends=[...trim.matchAll(/。/g)].map(m=>m.index+1).filter(i=>i<trim.length).reverse();
    for(const end of ends){const first=trim.slice(0,end);if(!balanced(first))continue;
     // 選んだ答え（「目指そう。そのための練習をしよう」「修理に出す（その間は予備の楽器）」など）のあとに結果が続く日誌も、答えのまとまりで訳す。
-    if((first.length>4&&exact.has(first.slice(0,-1)))||patterns.some(p=>{const m=p.weight>=6&&p.re.exec(first);return m&&m.slice(1).every(balanced)&&p.nameSlots.every(i=>!(p.brief?/[。、]/:/。/).test(m[i]));})){
-     result=translate(first,depth+1)+' '+translate(trim.slice(end).trim(),depth+1).replace(/^\s+/,'');break;
+    if((first.length>4&&exact.has(first.slice(0,-1)))||patterns.some(p=>p.weight>=6&&match(p,first))){
+     result=translate(first,depth+1)+' '+cap(translate(trim.slice(end).trim(),depth+1).replace(/^\s+/,''));break;
     }
    }
   }
   if(result===undefined&&depth<20){
    // 日誌や選択欄でつながった短い表示は、意味の切れ目ごとに訳す。
-   let parts=/。\s*（/.test(trim)?splitTop(trim,'（）'):[trim];
+   const words=trim.split(/([\s　]+)/);
+   let parts=words.length>1&&words.every(balanced)&&words.some(w=>/[（「《]/.test(w)&&exact.has(w))?words:/。\s*（/.test(trim)?splitTop(trim,'（）'):[trim];
    for(const delimiters of ['／/','・','：:','【】','（）'])if(parts.length===1)parts=splitTop(trim,delimiters);
    const at=trim.indexOf('。');
    if(parts.length===1&&at>=0&&at<trim.length-1&&balanced(trim.slice(0,at+1)))parts=[trim.slice(0,at+1),' ',trim.slice(at+1).trim()];
@@ -246,9 +305,14 @@
    }
   }
   if(result===undefined)result=loose.get(trim);
+  // 卒業した先輩など、いまの名簿にいない人の姓や名だけが残ったとき
+  if(result===undefined&&cast)result=cast.family[trim]||cast.given[trim];
   if(result===undefined)return text;
   if(language==='en')result=result.replace(/\b1 (players|weeks|recordings|seats|characters)\b/g,(_,word)=>'1 '+word.slice(0,-1));
+  // 中国語は「。」のあとを空けない
+  if(language.startsWith('zh'))result=result.replace(/([。！？]) +(?=\S)/g,'$1');
   result=text.slice(0,text.indexOf(trim))+result+text.slice(text.indexOf(trim)+trim.length);
+  if(!depth)result=tidy(result);
   if(cache.size>2000)cache.clear();cache.set(depth+':'+text,result);return result;
  }
  function original(node,current,map){
@@ -256,7 +320,7 @@
   return previous&&current===previous.last?previous.source:current;
  }
  // ゲームが「・」でつないだ名前などの並びは、日本語以外ではその言語の区切りにする（文字と文字のあいだだけ）
- const joins=text=>language==='ja'||!text.includes('・')?text:text.replace(/([\p{L}\p{N}）)」])・(?=[\p{L}\p{N}（(「])/gu,(m,a)=>a+(language.startsWith('zh')?'、':', '));
+ const joins=text=>language==='ja'||!text.includes('・')?text:text.replace(/([\p{L}\p{M}\p{N}）)」])・(?=[\p{L}\p{N}（(「])/gu,(m,a)=>a+(language.startsWith('zh')?'、':', '));
  function textNode(node){
   const parent=node.parentElement;if(!parent||parent.closest('script,style,pre,textarea,input,[data-no-i18n]'))return;
   const current=node.nodeValue,source=original(node,current,rawText);
@@ -305,8 +369,13 @@
    if(window.SUIBU_SCHOOL_FRAGMENTS?.includes(source))continue;
    add(source,target);
    // 「▶ 最後の本番の音」「・特に伸びる」「（コンクール控え）」は、記号を絵にしたり文をつないだりすると中の言葉だけが出る。ほかに訳がないときに使う
-   const part=/^(?:▶ |・)([^・（）]+)$|^（([^（）]+)）$/.exec(source);
-   if(part&&!/\{\d+\}/.test(source)){const word=target.trim().replace(/^(?:▶|·|・)\s*/,'').replace(/^[(（](.*)[)）]$/,'$1');loose.set(part[1]||part[2],part[1]?cap(word):word);}
+   const part=/^(?:▶ |・|♪：|。)([^・（）]+)$|^（([^（）]+)）$/.exec(source);
+   if(part&&!/\{\d+\}/.test(source)){const word=target.trim().replace(/^(?:▶|·|・|♪\s*[:：]|[.。])\s*/,'').replace(/^[(（](.*)[)）]$/,'$1');loose.set(part[1]||part[2],part[1]?cap(word):word);}
+   // 「{3}おすすめ」のように絵が先に付くボタンは、言葉だけが出る
+   const label=/^\{\d+\}([^{}]{3,4})$/.exec(source),said=label&&/^\{\d+\}([^{}]+)$/.exec(target);if(said)loose.set(label[1],cap(said[1].trim()));
+   // 「（控え{0}人）」「（去年は{0}{1}）」も、かっこを外した中だけが出る
+   const inner=/\{\d+\}/.test(source)&&/^（([^（）]+)）$/.exec(source),open=inner&&/^\s*[(（](.*)[)）]$/.exec(target);
+   if(open&&!merged[inner[1]]&&!/^(?:[^{}]{1,4}\{\d+\}|\{\d+\}[^{}]{1,4})$/.test(inner[1]))add(inner[1],open[1]);
   }
   patterns.sort((a,b)=>b.weight-a.weight);
   sentences.push(...[...exact].filter(([s])=>s.length>=5&&s.endsWith('。')).sort((a,b)=>b[0].length-a[0].length));

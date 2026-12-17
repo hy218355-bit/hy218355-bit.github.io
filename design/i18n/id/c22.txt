@@ -44,3 +44,7 @@ caaa3c0bfb Karena tidak ada {0}, instrumen lain mengisi perannya. Suara yang dim
 73ca938541 . Latihan lagu dan latihan bersama dibagi di antara keduanya
 0c0be42fae . Latihan lagu dan latihan bersama dibagi di antara keduanya{0}
 e8c98a5ea8 Diperbarui: {0} · Pengelola: Yu Studio
+5b8539762f Ketukan dan tempo
+3f56177e68 Rata-rata band
+ba6e4ede02 Wajib
+c8c0555ddc Pilih

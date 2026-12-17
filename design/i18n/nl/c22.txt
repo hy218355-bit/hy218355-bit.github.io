@@ -44,3 +44,7 @@ caaa3c0bfb Zonder {0} namen andere instrumenten die rollen over. De bedoelde kla
 73ca938541 . Stukoefening en samenrepetitie worden over beide verdeeld
 0c0be42fae . Stukoefening en samenrepetitie worden over beide verdeeld{0}
 e8c98a5ea8 Bijgewerkt: {0} · Beheerder: Yu Studio
+5b8539762f Tel en tempo
+3f56177e68 Bandgemiddelde
+ba6e4ede02 Verpl.
+c8c0555ddc Eigen

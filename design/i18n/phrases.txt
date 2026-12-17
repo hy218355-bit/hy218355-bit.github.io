@@ -1,0 +1,90 @@
+# 訳す仕組みで崩れやすい文の見本（画面に出る日本語<タブ>英語）。check.jsが、日本語の残り・文と文の間の空白を全言語で、言葉の入れ違いを英語で確かめる。
+# 崩れた文を見つけたら、直してからここへ1行足す。英語の言い回しを変えたときは、右側もそろえる。
+課	Set
+自	Free
+部の平均	Band average
+おすすめ	Recommended
+拍とテンポ	Beat and tempo
+部員を見る	View members
+今週を見る	View this week
+合奏を開く	Open rehearsal
+全員で聴く	Hear everyone
+選んだ0人	0 selected
+0人を選んだ	0 selected
+全国大会金賞	Nationals · Gold
+譜読み：自由曲	Reading: Free piece
+：この曲で旋律を吹く席	: Seats that play the melody
+部の節目　部の音色が育った	Band milestone · The band has grown: Tone
+自由曲：「カルメン」前奏曲	Free piece: Carmen Prelude
+▶ 定期演奏会（3年生の引退公演）	▶ Annual concert · third years' farewell
+自由曲 「木星」。B部門は県大会まで	Free piece: Jupiter. Division B ends at prefecturals
+県大会（B部門）　銅賞（平均45点）	Prefecturals (Division B) · Bronze (average 45 points)
+今月：パート内のもめごと・合同演奏会	This month: A disagreement in the section · Joint concert
+2027 定期演奏会（3年生の引退公演）	2027 Annual concert · third years' farewell
+コンクールの出場メンバー：9人（控え3人）	Competition lineup: 9 players (3 reserves)
+あこがれの柴田先輩みたいに、うまくなりたい	Play as well as Patterson, an older member I admire
+1曲目 「歓喜の歌」・2曲目 「威風堂々」	First piece Ode to Joy · Second piece Pomp and Circumstance
+夢：あこがれの柴田先輩みたいに、うまくなりたい	Dream: Play as well as Patterson, an older member I admire
+桜井 朔 コントラバス（弦バス） 表現 GからA	Jude Hamilton Double bass Expr. G → A
+県大会（B部門）の結果は銅賞。B部門は県大会まで。	Prefecturals (Division B) result: Bronze. Division B ends at prefecturals.
+1・2年生9人の新しい部になった。部長は酒井 隼。	A new band of 9 first and second years began. Max Hughes is the new band captain.
+コンクール（A部門・課題曲 「歓喜の歌」）：県大会金賞	Competition  (Division A · Set piece Ode to Joy): Prefecturals · Gold
+ライバル：月見台高校（去年は県大会金賞）も、この大会に出る。	Rival school Tsukimidai High School (last year: Prefecturals · Gold) is also entering.
+定期演奏会：「威風堂々」・「カルメン」前奏曲（演奏の出来 83点）	Annual concert: Pomp and Circumstance · Carmen Prelude (quality 83)
+2033 定期演奏会（3年生の引退公演）・「木星」・市民会館を聴く	Listen to 2033 Annual concert · third years' farewell · Jupiter · Civic Hall
+2033 定期演奏会（3年生の引退公演）・「木星」・市民会館を保存	Save 2033 Annual concert · third years' farewell · Jupiter · Civic Hall
+これまでの最高：2033年度 全国大会金賞・審査員平均 87.0点	Best so far: 2033 · Nationals · Gold · judges' average 87.0
+夢だった「あこがれの柴田先輩みたいに、うまくなりたい」が、かなった。	The dream of Play as well as Patterson, an older member I admire came true.
+夢がかなった　「あこがれの柴田先輩みたいに、うまくなりたい」　和田 明里	A dream came true　“Play as well as Patterson, an older member I admire”　Ivy Henderson
+これまでの最高：2033年度 支部大会金賞（代表）・審査員平均 84.7点	Best so far: 2033 · Regionals · Gold (Advancing) · judges' average 84.7
+1・2年生9人の新しい部。部長は酒井 隼。冬のあいだ、どんな練習をしようか。	A new band of 9 first and second years. Max Hughes is the new band captain. How shall we practice this winter?
+コンクール（A部門・課題曲 「凱旋行進曲」）：県大会金賞（代表）→支部大会金賞	Competition  (Division A · Set piece Triumphal March): Prefecturals · Gold (Advancing)→ Regionals · Gold
+2038年度　「カノン」　県大会金賞（代表）→支部大会金賞（代表）→全国大会金賞	2038 · Canon · Prefecturals · Gold (Advancing)→ Regionals · Gold (Advancing)→ Nationals · Gold
+3年生12人が引退した。1・2年生0人の新しい部。冬のあいだ、どんな練習をしようか。	12 third-year players retired. A new band of 0 first and second years. How shall we practice this winter?
+3年生1人が引退した。1・2年生11人の新しい部。部長は森 凛。冬のあいだ、どんな練習をしようか。	1 third-year players retired. A new band of 11 first and second years. Mia Baker is the new band captain. How shall we practice this winter?
+コンクール（A部門・課題曲 「威風堂々」）：県大会金賞（代表）→支部大会金賞（代表）→全国大会金賞	Competition  (Division A · Set piece Pomp and Circumstance): Prefecturals · Gold (Advancing)→ Regionals · Gold (Advancing)→ Nationals · Gold
+課題曲は、低音の柔らかく芯のある音色が印象的です。自由曲は、低音の柔らかく芯のある音色が印象的です。	Set piece: The warm, focused tone of Low voices was impressive. Free piece: The warm, focused tone of Low voices was impressive.
+【できごと】石田 澪と小野 詩（低音）が、フレーズの吹き方で言い合いになった。パート練習の空気が重い。	Event: Leah Coleman and Aria Wood (Low voices) argued about phrasing. Section practice feels tense.
+3年生1人が、この演奏会で引退する。冬には新しい部でアンサンブルコンテストに出て、3月に1年をふり返る。	1 third-year players retire after this concert. The new band will enter the ensemble contest in winter, then look back on the year in March.
+部員は9人。引退する3年生はまだいない。冬には新しい部でアンサンブルコンテストに出て、3月に1年をふり返る。	The band has 9 members. No third years are retiring yet. The new band will enter the ensemble contest in winter, then look back on the year in March.
+課題曲は、旋律がよく聞こえ、伴奏とのバランスが見事です。自由曲は、ホルンの柔らかく芯のある音色が印象的です。	Set piece: The melody was clear, with excellent balance against the accompaniment. Free piece: The warm, focused tone of Horn was impressive.
+会場：大ホール（支部・全国）（残響 約2.8秒）。支部大会・全国大会の会場。響きは長く、ステージが遠く感じる。	Venue: Grand Hall · regionals / nationals (Reverb: about 2.8s). The regional and national venue. Long reverberation makes the stage feel distant.
+石井 航の夢「あこがれの佐々木先輩みたいに、うまくなりたい」が、かなった。次の夢は「パートリーダーになりたい」。	Finn Roberts's dream came true: Play as well as Walker, an older member I admire. Next dream: Become a section leader.
+工藤 海斗の夢「好きな人に、気持ちを伝えたい」が、かなった。次の夢は「あこがれの佐々木先輩みたいに、うまくなりたい」。	Miles Myers's dream came true: Tell someone how I feel. Next dream: Play as well as Walker, an older member I admire.
+和田 明里の夢「あこがれの柴田先輩みたいに、うまくなりたい」が、かなった。次の夢は「得意わざ（スキル）を2つ持ちたい」。	Ivy Henderson's dream came true: Play as well as Patterson, an older member I admire. Next dream: Learn two skills.
+課題曲は、サックスを中心に音程がよく合い、和音が豊かに響いていました。自由曲は、ホルンの柔らかく芯のある音色が印象的です。	Set piece: Saxophone led well-tuned playing, allowing the chords to resonate richly. Free piece: The warm, focused tone of Horn was impressive.
+和田 明里の夢「あこがれの先輩みたいに、うまくなりたい」が、かなった。次の夢は「あこがれの柴田先輩みたいに、うまくなりたい」。	Ivy Henderson's dream came true: Play as well as an older member I admire. Next dream: Play as well as Patterson, an older member I admire.
+工藤 海斗の夢「あこがれの佐々木先輩みたいに、うまくなりたい」が、かなった。次の夢は「あこがれの工藤先輩みたいに、うまくなりたい」。	Miles Myers's dream came true: Play as well as Walker, an older member I admire. Next dream: Play as well as Myers, an older member I admire.
+あと4週、いまの方針で本番まで練習を続けたときの、審査員の平均点の目安。金賞の目安は72点、代表は3人ともA（78点）。本番の日の調子や指揮でも上下する。	Estimated average judging score after 4 more weeks of practice with the current policy. Gold is usually around 72 points. To advance, all three judges must give A (78 points). Form on the day and conducting can change the result.
+低音が大きく、旋律が埋もれてしまう場面がありました。 ダブルリードの柔らかく芯のある音色が印象的です。 まだ譜読みが終わっておらず、16か所で音を間違えている。	Low voices was too loud and sometimes buried the melody. The warm, focused tone of Double reeds was impressive. The parts are not fully learned yet. There are 16 wrong notes.
+縦の線がよくそろい、テンポも安定していました。サックスや低音などがいないため、その受け持ちをほかの楽器で補っていました。この曲本来の響きには、まだ届いていません。	Entrances were aligned and the tempo was steady. Without Saxophone and low voices and others, other instruments covered those roles. The piece's intended sonority is not fully there yet.
+低音の柔らかく芯のある音色が印象的です。フルートやダブルリードなどがいないため、その受け持ちをほかの楽器で補っていました。この曲本来の響きには、まだ届いていません。	The warm, focused tone of Low voices was impressive. Without Flute and double reeds and others, other instruments covered those roles. The piece's intended sonority is not fully there yet.
+課題曲は、サックスの柔らかく芯のある音色が印象的です。トランペットが大きく、旋律が埋もれてしまう場面がありました。自由曲は、低音の柔らかく芯のある音色が印象的です。	Set piece: The warm, focused tone of Saxophone was impressive. Trumpet was too loud and sometimes buried the melody. Free piece: The warm, focused tone of Low voices was impressive.
+ダブルリードの柔らかく芯のある音色が印象的です。クラリネットの音程にばらつきがあり、ユニゾンのうなりが気になりました。チューナーだけでなく、隣の音を聴き合いましょう。	The warm, focused tone of Double reeds was impressive. Uneven pitch in Clarinet caused noticeable unison beats. Listen to neighboring players as well as the tuner.
+ホルンを中心に音程がよく合い、和音が豊かに響いていました。サックスの出だしがそろわず、縦の線が乱れています。少ない人数でよく工夫していますが、響きの厚みはまだこれからです。	Horn led well-tuned playing, allowing the chords to resonate richly. Uneven entrances in Saxophone disrupted the ensemble. The small group made a good effort, but the sound needs more fullness.
+→ 任せてみる。柴田 悠斗の仕切りで、ダブルリードパートの練習が見違えるように引き締まった。（部のやる気+2／柴田 悠斗 リズム+1.5 表現+2.0／宮本 大翔 表現+1.5）	→ Let them lead. With Jack Patterson leading, the Double reeds section's practice became noticeably more focused. (Band Motivation+2 / Jack Patterson Rhythm+1.5 Expr.+2.0 / James Russell Expr.+1.5)
+低音を中心に音程がよく合い、和音が豊かに響いていました。トランペットやパーカッションなどがいないため、その受け持ちをほかの楽器で補っていました。この曲本来の響きには、まだ届いていません。	Low voices led well-tuned playing, allowing the chords to resonate richly. Without Trumpet and percussion and others, other instruments covered those roles. The piece's intended sonority is not fully there yet.
+あと4週、いまの方針で本番まで練習を続けたときの、審査員の平均点の目安。課題曲4割・自由曲6割で見ている。金賞の目安は72点、代表は3人ともA（78点）。本番の日の調子や指揮でも上下する。	Estimated average judging score after 4 more weeks of practice with the current policy. Weighted 40% set piece and 60% free piece. Gold is usually around 72 points. To advance, all three judges must give A (78 points). Form on the day and conducting can change the result.
+音が裏返る場面が15回ありました。トロンボーンは息の支えを見直しましょう。サックスや低音などがいないため、その受け持ちをほかの楽器で補っていました。この曲本来の響きには、まだ届いていません。	Notes cracked 15 times. Trombone should work on breath support. Without Saxophone and low voices and others, other instruments covered those roles. The piece's intended sonority is not fully there yet.
+トロンボーンの柔らかく芯のある音色が印象的です。トランペットの出だしがそろわず、縦の線が乱れています。フルートやダブルリードがいないため、その受け持ちをほかの楽器で補っていました。この曲本来の響きには、まだ届いていません。	The warm, focused tone of Trombone was impressive. Uneven entrances in Trumpet disrupted the ensemble. Without Flute and double reeds, other instruments covered those roles. The piece's intended sonority is not fully there yet.
+→ 合奏の基礎練習を任せる。原 航の指揮で基礎合奏をした。部員たちはいつもより真剣な顔をしていた。（松本 亮 リズム+0.8／小島 優奈 リズム+0.8／高橋 柚 リズム+0.8／松本 紬 リズム+0.8／田中 歩 リズム+0.8／ほか34人も）	→ Let them lead ensemble fundamentals. The band rehearsed fundamentals under Finn Powell. Everyone looked more serious than usual. (Alex Allen Rhythm+0.8 / Lucy Hayes Rhythm+0.8 / Hazel Wilson Rhythm+0.8 / Amelia Allen Rhythm+0.8 / Skye Taylor Rhythm+0.8 / and 34 others)
+よその学校の先生から講評をもらった。「トランペットの柔らかく芯のある音色が印象的です。トランペットの出だしがそろわず、縦の線が乱れています。フルートやダブルリードがいないため、その受け持ちをほかの楽器で補っていました。この曲本来の響きには、まだ届いていません。」	Another school's teacher offered a comment: “The warm, focused tone of Trumpet was impressive. Uneven entrances in Trumpet disrupted the ensemble. Without Flute and double reeds, other instruments covered those roles. The piece's intended sonority is not fully there yet.”
+よその学校の先生から講評をもらった。「ダブルリードを中心に音程がよく合い、和音が豊かに響いていました。クラリネットの出だしがそろわず、縦の線が乱れています。トランペットやホルンがいないため、その受け持ちをほかの楽器で補っていました。この曲本来の響きには、まだ届いていません。」	Another school's teacher offered a comment: “Double reeds led well-tuned playing, allowing the chords to resonate richly. Uneven entrances in Clarinet disrupted the ensemble. Without Trumpet and horn, other instruments covered those roles. The piece's intended sonority is not fully there yet.”
+よその学校の先生から講評をもらった。「ダブルリードの柔らかく芯のある音色が印象的です。フルートの音程にばらつきがあり、ユニゾンのうなりが気になりました。チューナーだけでなく、隣の音を聴き合いましょう。音程やリズムが不安定な奏者の音が重なり、全体の響きが乱れています。本番に出るメンバーを見直しましょう。」	Another school's teacher offered a comment: “The warm, focused tone of Double reeds was impressive. Uneven pitch in Flute caused noticeable unison beats. Listen to neighboring players as well as the tuner. Unreliable pitch and rhythm overlapped and unsettled the whole band. Reconsider the performance lineup.”
+演奏を聴いた1年生の中島 陽菜、1年生の近藤 千夏が、「私も入りたいです」と音楽室に来た。	After hearing the performance, Year 1: Emma Carter, Year 1: Summer Stewart came to the music room. “I want to join too.”
+加藤 詩、小野 理央は、本番でいつも以上の音を出した。	Aria White, Riley Wood played above their usual level.
+選んだ5人：森田 碧、加藤 詩、千葉 朔、藤原 翔、小野 理央	5 selected: Jade Jenkins, Aria White, Jude Graham, Ryan Ward, Riley Wood
+冬の練習は「勉強と両立させる」。テストや進級に配慮して、練習は短めに。やる気と体力がしっかり戻る。	Winter plan: Balance band and study. Shorter practice leaves time for exams and the next year. Motivation and stamina recover well.
+「表現、もう少しなんとかしたいです」	“I want to improve my Expr. a little more.”
+県大会（A部門）の結果は銅賞（課題曲 50.3・自由曲 49.3）。	Prefecturals (Division A) result: Bronze (Set piece 50.3 · Free piece 49.3).
+県大会（A部門）の結果は金賞（課題曲 80.3・自由曲 77.3）。支部大会への代表に選ばれた！	Prefecturals (Division A) result: Gold (Set piece 80.3 · Free piece 77.3). Selected to advance to Regionals!
+今週の練習：合奏 5人・休む 1人。部の平均 音程+2.9　リズム+3.6　音色+2.5　表現+5.5	This week's practice: Rehearse 5 players · Rest 1 player. Band average Pitch+2.9　Rhythm+3.6　Tone+2.5　Expr.+5.5
+→ 行きたい人だけ行かせる。藤原 翔たちは、次の日の練習で聴いてきた音の話ばかりしていた。（森田 碧 表現+1.5／加藤 詩 表現+1.5／林 凛 表現+1.5／千葉 朔 表現+1.5／藤原 翔 表現+1.5／ほか8人も）	→ Let those who want to attend go. The next day, Ryan Ward and the others could talk of little but the sound they had heard. (Jade Jenkins Expr.+1.5 / Aria White Expr.+1.5 / Mia Wright Expr.+1.5 / Jude Graham Expr.+1.5 / Ryan Ward Expr.+1.5 / and 8 others)
+→ 和音で合わせる練習をパートでする。クラリネットパートで和音をのばした。響きが合った瞬間、みんなの顔がぱっと明るくなった。（部のまとまり+2／森田 碧 音程+1.5／小野 理央 音程+1.5／小島 遥 音程+1.5／小川 早紀 音程+1.5／山口 美咲 音程+1.5）	→ Practice tuning sustained chords as a section. The Clarinet section held a chord. When it finally rang together, everyone's face lit up. (Band Togetherness+2 / Jade Jenkins Pitch+1.5 / Riley Wood Pitch+1.5 / Claire Hayes Pitch+1.5 / Sadie Turner Pitch+1.5 / Sophia Hall Pitch+1.5)
+2026年度 11月	2026 · November
+2029年度 1月・アンサンブルコンテストで金賞をとる	2029 · January · Win gold at the Ensemble Contest
+コンクールが終わった。3年生の最後の本番は、10月 第3週の定期演奏会。	The competition season is over. The third years' final performance: the annual concert in October · Week 3.
+卒業生の高木 葵さんが、音楽室に顔を出した。「後輩に、教えさせてください」。部員を4人まで見てもらえる。	Ava Simmons, a graduate, stopped by the music room: “Let me teach the younger players.” Up to four members can join.
+→ ほかのパートの音もよく聴いてみよう。合奏で、響はほかのパートの音に耳をすませるようになった。（部のまとまり+1／山口 響 音程の伸び+4%）	→ Listen closely to the other sections, too. In rehearsal, Belle began listening more carefully to other sections. (Band Togetherness+1 / Belle Hall Pitch growth +4%)
+→ 通してから帰す。通し終わると、誰も何も言わずに楽器を片づけた。いい顔をしていた。（部の体力−6／伊藤 雫 譜読み+2）	→ Let them play through before leaving. After the last note, everyone packed away in silence. They looked ready.  (Band Stamina −6 / Daisy Anderson · Reading +2)
+G.ビゼー／E.ギロー編（1879年）｜問われる力：音色・表現・バランス	G. Bizet, arr. E. Guiraud · 1879 | Skills: Tone · expression · balance

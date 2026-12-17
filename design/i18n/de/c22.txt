@@ -44,3 +44,7 @@ caaa3c0bfb Ohne {0} übernahmen andere Instrumente diese Aufgaben. Der eigentlic
 73ca938541 . Stückübung und Ensembleprobe werden auf beide aufgeteilt
 0c0be42fae . Stückübung und Ensembleprobe werden auf beide aufgeteilt{0}
 e8c98a5ea8 Aktualisiert: {0} · Betreiber: Yu Studio
+5b8539762f Schlag und Tempo
+3f56177e68 Banddurchschnitt
+ba6e4ede02 Pfl.
+c8c0555ddc Wahl

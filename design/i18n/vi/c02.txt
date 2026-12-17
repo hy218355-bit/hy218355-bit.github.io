@@ -61,7 +61,7 @@ db29f8058c Năm ba chia tay
 d8c70e85a6 Sự kiện
 f23f577944  (bảng {0})
 92be3ae513  (năm ngoái: {0}{1})
-6cdc0998a2 Trường đối thủ {0}{1} cũng tham gia.
+6cdc0998a2 Đối thủ của bạn, {0}{1}, cũng tham gia.
 9d1322c6e5 Bài bắt buộc: {0} → Bài tự chọn: {1} · chơi liền nhau
 aeb05a7acd Bài tự chọn: {0}
 c5ef32081e . Bảng B dừng ở vòng tỉnh

@@ -44,3 +44,7 @@ caaa3c0bfb Vì không có {0}, nhạc cụ khác đã gánh phần đó. Âm tha
 73ca938541 . Luyện bài và hợp tấu được chia cho cả hai
 0c0be42fae . Luyện bài và hợp tấu được chia cho cả hai{0}
 e8c98a5ea8 Cập nhật: {0} · Đơn vị vận hành: Yu Studio
+5b8539762f Phách và nhịp độ
+3f56177e68 Trung bình ban nhạc
+ba6e4ede02 B.buộc
+c8c0555ddc T.chọn

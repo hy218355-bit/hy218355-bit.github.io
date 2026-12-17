@@ -46,7 +46,7 @@ db29f8058c Los de tercero que se despiden
 d8c70e85a6 Suceso
 f23f577944  (Categoría {0})
 92be3ae513  (el año pasado: {0}{1})
-6cdc0998a2 El instituto rival {0}{1} también participa.
+6cdc0998a2 Tu rival, {0}{1}, también participa.
 9d1322c6e5 Obligatoria: {0} → Libre: {1} · seguidas
 aeb05a7acd Obra libre: {0}
 c5ef32081e . La categoría B termina en el provincial
