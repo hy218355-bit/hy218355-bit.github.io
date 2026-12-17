@@ -239,15 +239,63 @@ function leadAtTaps(taps, b){
   // 直前の2打をならす（1打だけ外しても、すぐには崩れない）
   return i > 0 && taps[i].k - taps[i - 1].k <= 2 ? (2 * tapLead(taps[i]) + tapLead(taps[i - 1])) / 3 : tapLead(taps[i]);
 }
+/* ===== フレーズ（聴くときの音だけ） =====
+   曲ごとの切れ目（pc.phr.at の [拍, 息の深さ]）から、ひと息ぶんのまとまりと、その山の音を決める。
+   休みのない旋律（木星など）でも、切れ目で息をつぎ、山へ向かって歌えるようにする。採点・図・保存には使わない。
+   vol 音量の山（dB）、gap 息つぎで早く離す長さ（秒。浅い息 gap0 〜 深い息 gap1）、taper 離す前に抜く量（dB）、
+   sway まん中へ流れて終わりでゆるむ量、end 切れ目の前をのばす量、pre 山の前のため、peak 山の音のゆとり（1拍の長さに対する割合） */
+const PHRASE = {vol: 1.5, gap0: 0.02, gap1: 0.2, taper0: 1, taper1: 3, sway: 0.045, end: 0.16, pre: 0.07, peak: 0.05};
+const PHRASE_CACHE = new Map();
+function phrasesOf(pid){
+  const pc = PIECES[pid];
+  if(!pc?.phr) return null;
+  if(PHRASE_CACHE.has(pid)) return PHRASE_CACHE.get(pid);
+  const on = (b, k) => Math.abs(b / k - Math.round(b / k)) < 1e-6, pts = [[pc.phr.from, 0], ...pc.phr.at, [pc.beats, 0]], list = [];
+  for(let i = 0; i + 1 < pts.length; i++){
+    const a = pts[i][0], z = pts[i + 1][0];
+    // 山の音：高い音・長い音・小節の頭ほど点が高い。拍の頭の音から選び、フレーズの出だしは避ける
+    let pk = (a + z) / 2, best = -Infinity;
+    for(const e of pc.mel){
+      if(e.m == null || e.b < a - 1e-6 || e.b >= z - 1e-6 || !on(e.b, 1)) continue;
+      const v = e.m + 1.5 * Math.log2(e.d) + (on(e.b, pc.meter) ? 2 : 0) - (e.b - a < 1 ? 3 : 0);
+      if(v > best){ best = v; pk = e.b; }
+    }
+    list.push({a, z, pk, w: pts[i + 1][1], last: i + 2 === pts.length});
+  }
+  PHRASE_CACHE.set(pid, list);
+  return list;
+}
+const phraseAt = (list, b) => { if(!list || b < list[0].a - 1e-6) return null; let i = list.length - 1; while(i > 0 && b < list[i].a - 1e-6) i--; return list[i]; };
+// フレーズの中での音量の山（-0.64〜+0.36。平均はほぼ0）
+function phraseSwell(ph, b){
+  const p = clamp((ph.pk - ph.a) / (ph.z - ph.a), 0.35, 0.8), u = clamp01((b - ph.a) / (ph.z - ph.a));
+  return Math.sin(Math.PI * (u < p ? u / p / 2 : 0.5 + (u - p) / (1 - p) / 2)) - 2 / Math.PI;
+}
+// 間合い：拍 b での、1拍の長さの倍率。S は効き目（0〜1）。のばす・ためる長さは、速い曲では2拍にまたがる
+function phraseStretch(list, b, S, L){
+  const ph = phraseAt(list, b);
+  if(!ph || b >= ph.z) return 1;
+  const u = (b - ph.a) / (ph.z - ph.a);
+  // 中ほどへ向かって少し流れ、終わりへ向かってゆるむ（平均は0なので、曲の長さはほぼ変わらない）
+  let x = PHRASE.sway * ((u < 0.45 ? 0.5 * ((0.45 - u) / 0.45) ** 2 : ((u - 0.45) / 0.55) ** 2) - 0.258);
+  // 切れ目の前をのばす（曲の終わりは、楽譜の rit. に任せる）
+  if(!ph.last && b >= ph.z - L) x += 2 * PHRASE.end * ph.w * (b - (ph.z - L)) / L;
+  // 山の前で少しためて、山の音をたっぷり
+  if(b >= ph.pk - L && b < ph.pk) x += 2 * PHRASE.pre * (b - (ph.pk - L)) / L;
+  if(b >= ph.pk && b < ph.pk + L) x += PHRASE.peak;
+  return 1 + S * x;
+}
 /* ===== 歌い方の仕上げ（聴くときの音だけ） =====
    楽譜の強弱が同じところでも、うまい奏者は1音ずつ同じ強さでは吹かない。一人ぶんの旋律・対旋律を休みで区切ったフレーズごとに見て、
    音の高い山へ向かって少しふくらませ、細かい音は拍の頭に重みを置き、フレーズの終わりののばす音は静かに抜く。
+   フレーズの切れ目がある曲では、山はその切れ目ごとにつけ、切れ目の前の音を少し早く離して息をつぐ。
    効き目は表現の力（n.E）に比例するので、育つ前の部ではほとんど平らなまま。
-   n.sg（[出だし, 終わり] のdB）として音にだけ渡し、採点・図・保存には使わない（n.env は変えない） */
+   n.sg（[出だし, 終わり] のdB）・n.br（息つぎで早く離す秒）・n.vw（ビブラートの深さの重み）として音にだけ渡し、
+   採点・図・保存には使わない（n.env・n.t・n.d は変えない） */
 const SING = {contour: 0.22, contourMax: 2, arch: 1.2, pulse: 0.6, off: -0.4, bar: 0.3, taper: 3, lo: -3, hi: 2.5};
-function singLine(list, pc){
+function singLine(list, pc, breath = 0){
   const lineNote = n => LINE_ROLES.has(n.role) || n.solo;
-  const mel = [], orn = new Set();
+  const mel = [], orn = new Set(), phrases = phrasesOf(pc.id);
   list.forEach((n, i) => { if(!lineNote(n)) return; if(n.orn) orn.add(n.b); else mel.push({n, i}); });
   for(let a = 0; a < mel.length;){
     let z = a + 1;
@@ -261,7 +309,7 @@ function singLine(list, pc){
       for(const q of P){ if(Math.abs(q.b - n.b) > win) continue; const w = Math.min(2, q.db); sw += w; sm += w * q.midi; }
       let g = clamp(SING.contour * (n.midi - sm / sw), -SING.contourMax, SING.contourMax);
       // フレーズの山：まん中あたりへ向かってふくらみ、終わりへ向かって収める（息ひとつぶんの長さのフレーズだけ）
-      if(P.length >= 3 && span >= 1.5 && span <= 12) g += SING.arch * (Math.sin(Math.PI * (n.t - t0) / span) - 2 / Math.PI);
+      if(!phrases && P.length >= 3 && span >= 1.5 && span <= 12) g += SING.arch * (Math.sin(Math.PI * (n.t - t0) / span) - 2 / Math.PI);
       // 細かい音の並び：拍の頭に重みを置く（楽譜にアクセントのある音は、そのアクセントに任せる）
       if(!n.acc && short(n) && (short(P[k-1]) || short(P[k+1]))){
         const fr = n.b - Math.floor(n.b + 1e-6), bar = n.b / pc.meter;
@@ -282,6 +330,20 @@ function singLine(list, pc){
     }
     a = z;
   }
+  if(phrases) list.forEach((n, i) => {
+    const ph = phraseAt(phrases, n.b), e = n.b + n.db, line = lineNote(n);
+    // のばす音・山の音ほど、ビブラートを深く。伴奏は浅く
+    n.vw = clamp((line ? 0.85 + 0.3 * Math.log2(Math.max(0.5, n.db * 80 / pc.tempi[1])) + (ph && Math.abs(n.b - ph.pk) < 0.01 ? 0.25 : 0) : 0.5) * (0.85 + 0.3 * n.env[0][1]), 0.3, 1.5);
+    if(!line || !ph) return;
+    if(!n.orn){ const g = n.sg || [0, 0]; n.sg = [g[0] + PHRASE.vol * phraseSwell(ph, n.b) * n.E, g[1] + PHRASE.vol * phraseSwell(ph, e) * n.E]; }
+    // 息つぎ：切れ目で終わる音を早めに抜いて離し、次の音を吹き直す（一人ずつ少しずらす）。休みの前の音は、上で抜いてある
+    const nx = list[i + 1], end = phraseAt(phrases, e - 0.02);
+    if(!end || end.last || !end.w || Math.abs(end.z - e) > 0.01 || !nx || nx.b < e - 0.01 || nx.b - e > 0.2) return;
+    n.br = lerp(PHRASE.gap0, PHRASE.gap1, end.w) * breath * (0.75 + 0.5 * hash(n.mid, 'breath', e));
+    nx.join = false;
+    if(n.d >= 0.45 && !n.acc && n.art !== 'stac' && !orn.has(n.b) && n.env[n.env.length - 1][1] <= n.env[0][1] * 1.03)
+      n.sg = [n.sg[0], n.sg[1] - lerp(PHRASE.taper0, PHRASE.taper1, end.w) * n.E];
+  });
   // 前打音・トリルの細かい音は、もとの音の出だしと同じ強さで
   if(orn.size){
     const at = new Map(mel.filter(x => x.n.sg).map(x => [x.n.b, x.n.sg[0]]));
@@ -497,7 +559,7 @@ function perform(ctx){
       n.join = !!(pr && pr.leg && n.t - (pr.t + pr.d) < 0.12);
       notes.push(n);
     }
-    singLine(mine, pc);
+    singLine(mine, pc, rubUse * clamp01(bandE));
   }
   hits.sort((a, b) => a.t - b.t);
   const bars = [];

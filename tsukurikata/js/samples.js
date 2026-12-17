@@ -199,6 +199,11 @@ function playSegments(ac, dest, bank, smp, t0, t1, rate, firstOffset, srcs, onSr
 /* ===== 管楽器・弦バス：録音で吹く奏者1人ぶんの声 =====
    音色が育っていない奏者は、こもった細い音・ゆらぐ音量・裏返り・不安定な音程で表す（雑音は足さない）。
    同じパートの部員は、使う録音・ごく小さな音程と出だしの差を一人ずつ変えて、合奏らしい重なりにする。 */
+// ビブラートの形：高さ（±セント）・音量（±dB）・明るさ（±dB）。同じ揺れを3つに分けて使う。
+// 録音はほぼまっすぐな音なので、表情はここで付ける。ピッコロだけは録音が初めから揺れているので浅く。
+// クラリネット・ホルン・チューバなど、ここにない楽器にはかけない
+const VIB_FORM = {picc: [3, .3, .2], fl: [13, 1.1, 1], ob: [11, .7, .6], fg: [9, .6, .5], asax: [14, .7, .6], tsax: [14, .7, .6], bsax: [6, .3, .2],
+  tp: [7, .5, .5], tb: [6, .35, .3], euph: [13, .6, .5], cb: [9, .3, .2]};
 class SampleVoice {
   constructor(ac, dest, instId, opts){
     this.ac = ac;
@@ -233,6 +238,7 @@ class SampleVoice {
     }
     node.connect(dest);
     this.vibRate = (this.inst.vibRate || 5) * (opts.vibRateMul || 1);
+    this.vibForm = VIB_FORM[instId] || null;
     this.prev = null;
   }
   start(){}
@@ -265,9 +271,18 @@ class SampleVoice {
     this.tiltDb = db; this.tiltT = t;
   }
 
+  // ビブラートの深さの流れ（vd：[時刻, 割合] の並び）を、k 倍で置いた音量の部品
+  vibDepth(vd, k, s){
+    const g = this.ac.createGain();
+    g.gain.setValueAtTime(0, s);
+    for(const [t, x] of vd) g.gain.linearRampToValueAtTime(x * k, t);
+    return g;
+  }
   play(n, next, T0){
     const ac = this.ac, tb = this.tb, cfg = this.cfg;
     T0 += this.dt;
+    // フレーズの切れ目の息つぎ：少し早く離す（短い音では、長さの3割まで）
+    if(n.br){ const d = n.d - Math.min(n.d * 0.3, n.br), k = d / n.d; n = {...n, d, env: n.env.map(([x, v]) => [x * k, v])}; }
     const joined = !!n.join && !!this.prev;
     const smooth = joined && (n.slur || n.art === 'tie');
     // 短い音はスタッカートの録音をそのまま鳴らす
@@ -328,8 +343,31 @@ class SampleVoice {
 
     // 1音ぶんの音量（強弱の流れ）
     const g = ac.createGain();
-    g.connect(this.in);
     const G = g.gain;
+    // ビブラート：長い音・フレーズの山ほど深い（n.vw）。音の長さが足りないときはかけない
+    const vf = this.vibForm, vk = vf && endT - s > 0.45 ? (n.vw || 0) * n.E * Math.sqrt(n.T) : 0;
+    const vib = vk * (vf ? vf[0] : 0) > 0.5 ? vf[0] * vk : 0;
+    let lfo = null, vd = null, out = this.in;
+    if(vib){
+      const D = endT - s, r = this.vibRate * (0.96 + 0.08 * hash(n.key, 'vr'));
+      // まっすぐ入って、音の奥でだんだん深く、終わりで少しおさまる
+      const on = s + Math.min(0.4, D * 0.3) * (0.8 + 0.4 * hash(n.key, 'von'));
+      vd = [[on, 0], [on + Math.min(0.3, D * 0.22), 0.55], [s + D * 0.78, 1], [endT, 0.5]];
+      lfo = ac.createOscillator();
+      // 速さも、少しゆっくり始まって奥で少し速くなる。揺れの始まりは一人ずつずらす（そろえると、合奏が1つの機械のように揺れる）
+      lfo.frequency.setValueAtTime(r * 0.93, s);
+      lfo.frequency.linearRampToValueAtTime(r * 1.05, s + D * 0.78);
+      lfo.frequency.linearRampToValueAtTime(r * 0.98, endT);
+      lfo.start(s + hash(n.key, 'vph') / r); lfo.stop(relEnd + 0.05);
+      this.srcs.push(lfo);
+      const sway = out = ac.createGain(), loud = this.vibDepth(vd, Math.pow(10, vf[1] * vk / 20) - 1, s), light = this.vibDepth(vd, vf[2] * vk, s);
+      sway.connect(this.in);
+      lfo.connect(loud); loud.connect(sway.gain);
+      lfo.connect(light); light.connect(this.tilt.gain);
+      // 奏者のフィルターにつないだままにしない
+      lfo.onended = () => { try{ loud.disconnect(); light.disconnect(); }catch(e){} };
+    }
+    g.connect(out);
     // スラーでつなぐ音は、前の音と同じ長さ（LEG_XF）で、合わせた大きさが変わらない形（等パワー）で入れかえる
     // iPhone（WebKit）は、曲線（setValueCurveAtTime）の時間の中にほかの変化を予約するとエラーにし、そこから先の音が鳴らなくなる。
     // 曲線は、その音が曲線より長いときだけ使い、曲線が終わったところに一度値を置いてから次の変化を予約する。短い音は直線で
@@ -365,14 +403,6 @@ class SampleVoice {
 
     // 再生速度で音程を動かす（ずり上がり → 落ち着く → 息が続かず下がる、音の裏返り）
     const firstOffset = smooth ? 0.08 : 0;
-    const vib = n.vib > 0.5 && endT - s > 0.6 ? n.vib : 0;
-    let lfo = null, vibOn = 0;
-    if(vib){
-      vibOn = s + Math.min(0.35, (endT - s) * 0.3);
-      lfo = ac.createOscillator(); lfo.frequency.value = this.vibRate;
-      lfo.start(vibOn); lfo.stop(relEnd + 0.05);
-      this.srcs.push(lfo);
-    }
     const sagAt1 = s + (endT - s) * 0.6, sagAt2 = s + (endT - s) * 0.85;
     const useSag = Math.abs(n.sag) > 3 && endT - s > 0.5;
     // 録音1つぶんを鳴らす（高さの動きは、その録音の元の高さから計算する）
@@ -380,12 +410,7 @@ class SampleVoice {
       const base = Math.pow(2, (n.midi - sm.m) / 12) * smpTune(sm);
       const R = c => base * Math.pow(2, (c + this.det) / 1200);
       let vg = null;
-      if(lfo){
-        vg = ac.createGain();
-        vg.gain.setValueAtTime(0, vibOn);
-        vg.gain.linearRampToValueAtTime(base * (Math.pow(2, vib / 1200) - 1), Math.min(endT, vibOn + 0.4));
-        lfo.connect(vg);
-      }
+      if(lfo){ vg = this.vibDepth(vd, base * (Math.pow(2, vib / 1200) - 1), s); lfo.connect(vg); }
       playSegments(ac, out, this.bank, sm, s, relEnd, base, firstOffset, this.srcs, (src, t0, t1) => {
         const P = src.playbackRate;
         if(t0 <= s + 0.001){

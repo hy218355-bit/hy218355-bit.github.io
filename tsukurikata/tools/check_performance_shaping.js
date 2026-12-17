@@ -12,7 +12,7 @@ const boot=()=>{
 const SETUP=`
 const band=stats=>fullBand({pitch:stats,rhythm:stats,tone:stats,expr:stats});
 const play=(pid,stats,fam,lead=()=>1)=>perform({members:band(stats),pieceId:pid,cohesion:stats,fam,interp:{tempo:1,dyn:1,rub:1},venue:'hall',seed:'band',lead});
-const strip=perf=>JSON.stringify(perf.notes.map(n=>{const {sg,...rest}=n;return rest;}));
+const strip=perf=>JSON.stringify(perf.notes.map(n=>{const {sg,br,vw,join,...rest}=n;return rest;}));
 `;
 // 1. 仕上げを外した演奏と、音の強さの流れ・時刻・長さ・点数が同じ
 const on=boot(),off=boot();
@@ -36,11 +36,14 @@ for(const pid of PIECE_IDS){
   for(const n of perf.notes){
     if(!n.sg){continue;}
     assert.ok(line(n),pid+'：旋律・対旋律・ソロだけにかける');
-    assert.ok(n.sg[0]>=SING.lo-1e-9&&n.sg[0]<=SING.hi+1e-9,pid+'：出だしは決めた幅の中');
-    assert.ok(n.sg[1]<=n.sg[0]+1e-9&&n.sg[1]>=n.sg[0]-SING.taper-1e-9,pid+'：終わりは出だし以下で、抜く量は決めた幅の中');
-    if(n.sg[1]<n.sg[0]-1e-9){
+    // フレーズの音量の山（PHRASE.vol）を引いた残りが、音ごとの抑揚と抜き
+    const ph=phraseAt(phrasesOf(pid),n.b),arch=b=>ph&&!n.orn?PHRASE.vol*phraseSwell(ph,b)*n.E:0,g0=n.sg[0]-arch(n.b),g1=n.sg[1]-arch(n.b+n.db);
+    if(n.orn)continue;
+    assert.ok(g0>=SING.lo-1e-9&&g0<=SING.hi+1e-9,pid+'：出だしは決めた幅の中');
+    assert.ok(g1<=g0+1e-9&&g1>=g0-Math.max(SING.taper,PHRASE.taper1)-1e-9,pid+'：抜く量は決めた幅の中');
+    if(g1<g0-1e-9){
       tapered++;
-      assert.ok(n.db>=1&&!n.acc&&n.art!=='stac',pid+'：抜くのは、のばす音だけ');
+      assert.ok((n.db>=1||n.br)&&n.d>=.45&&!n.acc&&n.art!=='stac',pid+'：抜くのは、のばす音だけ');
       assert.ok(n.b+n.db<pc.beats-1e-6,pid+'：曲の最後の音は抜かない');
       assert.ok(n.env[n.env.length-1][1]<=n.env[0][1]*1.03+1e-9,pid+'：cresc. の途中の音は抜かない');
     }
@@ -50,7 +53,7 @@ for(const pid of PIECE_IDS){
   assert.ok(perf.hits.every(h=>!h.sg));
   // 育つ前の部は、ほとんど平らなまま
   const young=play(pid,20,0,null);   // 指揮はおまかせ
-  assert.ok(young.notes.every(n=>!n.sg||Math.max(Math.abs(n.sg[0]),Math.abs(n.sg[1]))<0.5),pid+'：育つ前の部には、ほとんどかからない');
+  assert.ok(young.notes.every(n=>!n.sg||Math.max(Math.abs(n.sg[0]),Math.abs(n.sg[1]))<0.75),pid+'：育つ前の部には、ほとんどかからない');
   // 同じ楽譜を吹く人は、同じ歌い方になる
   const by={};
   for(const n of perf.notes)if(!n.orn)(by[n.part+':'+n.b+':'+n.role]||=[]).push(n.sg?n.sg.join():'');

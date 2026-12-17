@@ -185,6 +185,7 @@
   const qPiece = pc => ({
     ...pc, beats: pc.beats * Q,
     spans: pc.spans.map(s => ({...s, from: s.from * Q, to: s.to * Q})),
+    phr: {...pc.phr, at: qPts(pc.phr.at)},
     slur: qPts(pc.slur), scale: qPts(pc.scale), dyn: qPts(pc.dyn), rubato: qPts(pc.rubato),
     mel: qEv(pc.mel), chords: qEv(pc.chords), bass: qEv(pc.bass),
     lines: Object.fromEntries(Object.entries(pc.lines).map(([k, v]) => [k, qEv(v)])),
@@ -220,6 +221,8 @@
       [33.75,.95],[49.9,.95],[50,1],[57.9,.96],[58,.98],[62.9,.95],[63,.92],[68.9,.9],[69,.9],[70,1],[93,1]],
     // テンポはずっと Allegro vivace のまま。最後の和音だけ少しのばす
     rubato: [[0,1],[91,1],[92,1.08],[93,1.25]],
+    // フレーズの切れ目 [拍, 息の深さ（1 大きく・.5 小さく・0 切らない）]。time は間合いの量。主題は4小節ごと、16分音符2つの前で息をつぐ
+    phr: {from: 0, time: .15, at: [[2,0],[6,0],[14,0],[17.75,0],[21.75,.5],[25.75,.5],[29.75,.5],[33.75,.5],[37.75,.5],[41.75,.5],[45.75,.5],[50,0],[54,0],[58,0],[62.75,.5],[70,0],[76,0],[80,0],[84,0],[88,0]]},
     groups: teGroups(),
     roles: {
       // ピッコロ：2回目の pp から旋律を2オクターブ上（実音）、ff は1オクターブ上。終わりはフルートの1オクターブ上

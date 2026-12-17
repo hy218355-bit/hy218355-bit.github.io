@@ -198,6 +198,38 @@ class BeatClock {
   savedTaps(){ return this.taps.map(x => [x.k, +x.off.toFixed(3)]); }
 }
 
+/* ===== フレーズの間合い =====
+   指揮していない演奏の、拍の進み方。フレーズの切れ目で少しのばし、山の前でためる（band.js の phraseStretch）。
+   全員が同じ流れに乗るので合奏はずれない。指揮しているときは指揮（BeatClock）に任せて使わない。
+   時刻を置き直すのは鳴らすときだけ。perf の時刻・採点・図・保存は変えず、再生の位置は now() が楽譜どおりの時刻に直して返す */
+class PhraseClock {
+  static of(perf, T0){
+    const pc = PIECES[perf.pieceId], list = phrasesOf(perf.pieceId);
+    const S = list ? perf.rubUse * clamp01(perf.bandE) * pc.phr.time : 0;
+    return S > 0.005 ? new PhraseClock(perf, list, S, T0) : null;
+  }
+  constructor(perf, list, S, T0){
+    this.t0 = T0; this.b0 = perf.from; this.step = 1 / 16; this.at = [0];
+    const L = Math.max(1, Math.round(0.75 * perf.bpm / 60)), n = Math.ceil((perf.to + 8 - perf.from) / this.step);
+    for(let i = 0, t = perf.b2t(this.b0); i < n; i++){
+      const t1 = perf.b2t(this.b0 + (i + 1) * this.step);
+      this.at.push(this.at[i] + (t1 - t) * phraseStretch(list, this.b0 + (i + 0.5) * this.step, S, L));
+      t = t1;
+    }
+  }
+  timeOf(b){
+    const x = (b - this.b0) / this.step, i = clamp(Math.floor(x), 0, this.at.length - 2);
+    return this.t0 + this.at[i] + (this.at[i + 1] - this.at[i]) * (x - i);
+  }
+  beatAt(t){
+    const x = t - this.t0, A = this.at;
+    let lo = 0, hi = A.length - 2;
+    while(lo < hi){ const mid = (lo + hi + 1) >> 1; if(A[mid] <= x) lo = mid; else hi = mid - 1; }
+    return this.b0 + (lo + (x - A[lo]) / (A[lo + 1] - A[lo])) * this.step;
+  }
+  joltAt(){ return 0; }
+}
+
 // ステージの奥行き：後ろの列ほど音が遅れて届き、高音が減り、直接届く音（dir）が小さくなる。
 // 響きの量は席によらず同じにする（響きに送る量を 1 - dir だけ足す）ので、奥の列は少し小さく、響きがちに聞こえる。
 // ホルンはベルが後ろを向いているので、直接届く音が少なく、こもった間接音が多い
@@ -213,8 +245,9 @@ class Playback {
   constructor(engine, perf, onEnd, opts = {}){
     const ac = this.ac = engine.ac;
     this.engine = engine; this.perf = perf; this.onEnd = onEnd;
-    this.clock = opts.clock || null;
-    this.T0 = this.clock ? this.clock.t0 : ac.currentTime + 0.25;
+    this.conducted = !!opts.clock;
+    this.T0 = this.conducted ? opts.clock.t0 : ac.currentTime + 0.25;
+    this.clock = opts.clock || PhraseClock.of(perf, this.T0);
     // 聴くときの音量（採点には関わらない）：曲ごとの大きさをそろえる倍率（outGain）と、人数の少ない部の上乗せ。
     // 5人の部は39人の部より 9dB ほど小さいが、録音のマイクを近づけるように、差を 4dB ほどにして聴かせる（部が大きくなると音も大きくなるのは残す）
     const players = new Set([...perf.notes.map(x => x.mid), ...perf.hits.map(h => h.mid)]).size;
@@ -296,7 +329,7 @@ class Playback {
     this.bus.gain.setTargetAtTime(g * this.out, at, 0.12);
     this.wet.gain.setTargetAtTime(g * this.out, at, 0.12);
   }
-  pump(until = this.ac.currentTime + (this.clock ? 0.3 : 1.4)){
+  pump(until = this.ac.currentTime + (this.conducted ? 0.3 : 1.4)){
     this.updateListeningGain();
     const W = n => this.warp(n);
     for(const q of this.queues){
@@ -383,7 +416,9 @@ class Playback {
 async function renderPerf(perf, {venue = 'hall', pos = 'center', conduct = null, solo = null, onProgress = null} = {}){
   const sr = 44100;
   const clock = conduct ? BeatClock.fromSaved(conduct.ev, 0.5, conduct.taps) : null;
-  const dur = clock ? clock.timeOf(perf.to) - clock.t0 + 1.5 : perf.total;
+  // 指揮していない演奏は、フレーズの間合いでのびるぶんも足す
+  const sway = clock ? null : PhraseClock.of(perf, 0);
+  const dur = clock ? clock.timeOf(perf.to) - clock.t0 + 1.5 : perf.total + (sway ? Math.max(0, sway.timeOf(perf.to) - perf.b2t(perf.to)) : 0);
   const len = Math.ceil((dur + 3.5) * sr);
   const OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
   const off = new OAC(2, len, sr);

@@ -3,29 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>間合いとビブラートの試作（確認用）</title>
+<title>間合い・息つぎ・ビブラート（確認用）</title>
 </head>
 <body>
 <p>演奏の音を書き出して測る確認用のページ。ゲームのセーブは読まない・書かない。</p>
 <pre id="log"></pre>
-<script src="../../tsukurikata/js/util.js"></script>
-<script src="../../tsukurikata/js/instruments.js"></script>
-<script src="../../tsukurikata/js/venues.js"></script>
-<script src="../../tsukurikata/js/scores.js"></script>
-<script src="proto.js"></script>
 <script>
-// 曲は製品の index.html と同じ順に読む
-window.LAB_BOOT = fetch('../../tsukurikata/js/samples.js?t=' + Date.now()).then(r => r.text()).then(t => { const e = document.createElement('script'); e.textContent = PROTO.patch(t); document.body.appendChild(e); return fetch('../../tsukurikata/index.html'); }).then(r => r.text()).then(async html => {
+// 製品の js をそのまま読む。?base=（フォルダ） で、別の版（直す前の写しなど）の js に切り替えて同じ測り方でくらべる
+const BASE = new URLSearchParams(location.search).get('base') || '../../tsukurikata/';
+const SND = '../../tsukurikata/snd/';
+window.LAB_BOOT = fetch(BASE + 'index.html').then(r => r.text()).then(async html => {
   const files = [...html.matchAll(/src="js\/(pieces\/[^"?]+\.js)/g)].map(m => m[1]);
-  const add = src => new Promise((res, rej) => { const s = document.createElement('script'); s.src = '../../tsukurikata/js/' + src + '?t=' + Date.now(); s.onload = res; s.onerror = rej; document.body.appendChild(s); });
-  for(const f of files) await add(f);
-  await add('band.js'); await add('engine.js');
+  const add = src => new Promise((res, rej) => { const s = document.createElement('script'); s.src = BASE + 'js/' + src + '?t=' + Date.now(); s.onload = res; s.onerror = rej; document.body.appendChild(s); });
+  for(const f of ['util.js', 'instruments.js', 'venues.js', 'samples.js', 'scores.js', ...files, 'band.js', 'engine.js']) await add(f);
 });
 const LAB = {
   async ready(){
     await window.LAB_BOOT;
-    await loadSamples('../../tsukurikata/snd/');
-    await loadVenueIRs('../../tsukurikata/snd/ir/');
+    await loadSamples(SND);
+    await loadVenueIRs(SND + 'ir/');
     return {samples: SAMPLES.ready, pieces: PIECE_IDS.length};
   },
   // お手本（全員100の部・ホール）。ゲームの modelPerf と同じ
