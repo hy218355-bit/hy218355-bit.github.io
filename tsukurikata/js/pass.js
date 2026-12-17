@@ -25,20 +25,23 @@ function onPiecePass(st){
       none: '復元できるものはありませんでした。'}[st.result] || '';
   }
   if(PASS.owned && !was && st.result) toast('すべての曲を選べるようになった', 3500);
+  statPassResult(st.result, PASS.owned && !was);
   // 承認待ちのあいだは、どの曲から買おうとしたかを覚えておく（あとで承認されたら、その曲へ戻る）
   const from = PASS.from;
   if(PASS.owned || (st.result && st.result !== 'pending')) PASS.from = null;
   passRefresh();
   if(PASS.owned && !was) passLand(from);
 }
-// from：買う・復元を押したときの曲（選曲のカードの中から押したときだけ）
-function passBuy(from){
+// from：買う・復元を押したときの曲（選曲のカードの中から押したときだけ）／where：押した場所（利用状況の記録だけに使う）
+function passBuy(from, where){
   if(!window.TSUKURIKATA_NATIVE || PASS.busy || PASS.owned) return;
   PASS.busy = true; PASS.note = ''; PASS.from = from || null; passRefresh();
+  statPassBuy(where || 'log');
   nativePost({type: 'pass', act: 'buy'});
 }
 function passRestore(from){
   if(!window.TSUKURIKATA_NATIVE || PASS.busy) return;
+  STATS.buy = '';   // 復元の結果を、買うの結果として数えない
   PASS.busy = true; PASS.note = ''; PASS.from = from || null; passRefresh();
   nativePost({type: 'pass', act: 'restore'});
 }
@@ -99,6 +102,7 @@ function passToggle(pid){
   box.className = 'pass-panel'; box.dataset.passPanel = pid; box.innerHTML = passPanel();
   card.appendChild(box);
   card.querySelector('[data-act="passopen"]')?.setAttribute('aria-expanded', 'true');
+  statPassSeen('card');
 }
 // 鍵のついた曲を聴きはじめたら、そのカードに案内を開いておく（もう開いていれば何もしない）。聴きたいと思ったその場で、買えることが分かるように
 function passOpen(pid){
@@ -108,7 +112,8 @@ function passOpen(pid){
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-pass]'); if(!b) return;
   const from = b.closest('[data-piece-card]')?.dataset.pieceCard;
-  if(b.dataset.pass === 'buy') passBuy(from); else if(b.dataset.pass === 'restore') passRestore(from);
+  const where = b.closest('[data-pass-panel]') ? 'card' : b.closest('[data-pass-offer]') ? 'choose' : 'log';
+  if(b.dataset.pass === 'buy') passBuy(from, where); else if(b.dataset.pass === 'restore') passRestore(from);
 });
 // アプリに、いまの状態をたずねる（答えは onPiecePass で届く）
 if(window.TSUKURIKATA_NATIVE) nativePost({type: 'pass', act: 'state'});

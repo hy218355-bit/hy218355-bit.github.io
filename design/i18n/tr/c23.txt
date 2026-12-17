@@ -1,0 +1,14 @@
+c7728cf494 Kullanım verilerini gönder
+e17a7f2668 Oyunu iyileştirmek için ne kadar ilerlediğin gibi verileri isimsiz gönderir. Üye adları ve kaydın gönderilmez.
+5d6383e0d7 İlerlemen cihazında kalır. Reklam, izleme ya da hesap yok. Yalnızca uygulama, isimsiz kullanım verileri gönderir (Ayarlar'dan kapatabilirsin).
+25b27eb220 Üye adları (değiştirilmiş adlar dâhil), çalışmalar, sonuçlar, icra kayıtları, ayarlar ve başlangıç rehberindeki ilerleme, oynamaya devam edebilmen için cihazında saklanır. Bu kayıtlar geliştiricinin sunucusuna asla gönderilmez. Oyun gerçek adını, adresini, konumunu ya da reklam kimliklerini almaz; reklam veya izleme SDK'sı içermez.
+20204520ab Kullanım verileri (uygulama sürümü)
+4b06ab46a3 Oyunu iyileştirmek için iPhone ve iPad uygulaması, 1.2.3 sürümünden itibaren kullanım verilerini PostHog analiz hizmetine (PostHog, Inc., ABD) gönderir. Web sürümü göndermez.
+039419d5d0 Gönderilenler: uygulamanın açıldığı; ulaştığın yıl, ay ve aşama; çıktığın ekran; Tüm Eserler Paketi teklifini nerede gördüğün ve satın alma düğmesinin sonucu; her birinin tarihi ve saati; ilk kullandığın gün; önceki bir sürümü oynayıp oynamadığın; uygulama sürümü; dil; cihaz türü (iPhone, iPad vb.); her cihazda oluşturulan ve hiçbir adla ilgisi olmayan bir numara.
+4b309fde57 Gönderilmeyenler: üye veya okul adları, kaydın, ses kayıtları, gerçek adın, iletişim bilgilerin, konumun ve reklam kimlikleri.
+f5b8387d8a İnternetin işleyişi gereği IP adresin PostHog'a ulaşır. Bu adresten konum tahmini kapalıdır. Veriler yalnızca oyunu iyileştirmek için kullanılır; kim olduğunu bulmak, reklam ya da izleme için asla kullanılmaz.
+3d722435c3 Durdurmak için: Günlük'teki “Ayarlar” bölümünde “Kullanım verilerini gönder” seçeneğini kapat. Henüz gönderilmemiş veriler ve numara cihazından silinir, başka bir şey gönderilmez. Gönderilmiş verilerin süresi bir yıl sonra dolar ve sırayla silinir.
+905c0af291 AB, Birleşik Krallık veya benzer bölgelerde yaşıyorsan: bu verileri oyunu iyileştirmeye yönelik meşru menfaatimize (GDPR madde 6(1)(f)) dayanarak işleriz. Aşağıdaki adresten bize ulaşabilirsin.
+83ca6a4f7b Oyun ve bu bilgiler uygulamaya dâhildir ve çevrimdışı çalışır. Çevrimiçiyken yukarıda açıklanan kullanım verileri gönderilir. Harici bir web sitesini veya e-posta bağlantısını açarsan tarayıcın ya da e-posta uygulaman internete bağlanabilir.
+484e498d7c Oyun yaşını sormaz, ad veya iletişim bilgisi toplamaz. Yukarıda açıklanan kullanım verileri kime ait olduğu belli olmayacak biçimde gönderilir ve Ayarlar'dan kapatılabilir. Bir soruya kişisel bilgi eklemeden önce ebeveyninle veya vasinle konuş. Bilgilerin işlenme şekli değişirse bu sayfayı ve uygulamadaki bilgileri güncelleriz.
+074a26f96f Uygulama isimsiz kullanım verileri gönderir. Günlük'teki “Ayarlar” bölümünden kapatabilirsin.

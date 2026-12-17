@@ -19,6 +19,8 @@ final class GameViewController: UIViewController {
     private lazy var gameCenter = GameCenter(host: self)
     /// 全曲パック（ページを読み込む前に作る）
     private var pass: PiecePass!
+    /// 利用状況の記録（ページを読み込む前に作る。セルフテストでは使わない）
+    private var stats: Stats!
 
     override func loadView() {
         // WebKitが音を作り始める前に準備し、再生開始後に出力を切り替えない。
@@ -57,6 +59,7 @@ final class GameViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         observeAudioSession()
+        stats = Stats(saves: saves)
         pass = PiecePass(saves: saves) { [weak self] state in self?.tellPass(state) }
         webView.load(URLRequest(url: BundleSchemeHandler.startURL))
         if !selfTest {
@@ -90,6 +93,13 @@ final class GameViewController: UIViewController {
             tellGameCenter(gameCenter.available)
         case "pass":
             pass.handle(msg["act"] as? String ?? "state")
+        case "stat":
+            guard !selfTest, let name = msg["name"] as? String else { break }
+            stats.record(name, props: msg["props"] as? [String: Any] ?? [:], lang: msg["lang"] as? String ?? "")
+        case "stats":
+            // 日誌の設定「利用状況を送る」：on があれば変え、いまの状態をページへ知らせる
+            if let on = msg["on"] as? Bool { stats.setOn(on) }
+            webView.evaluateJavaScript("if(typeof onStats==='function')onStats(\(stats.isOn))", completionHandler: nil)
         case "gcshow":
             if !selfTest { gameCenter.show() }
         case "review":

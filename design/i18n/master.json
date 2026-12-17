@@ -9815,6 +9815,62 @@
 "自",
 "Free"
 ],
+"c7728cf494": [
+"利用状況を送る",
+"Send usage data"
+],
+"e17a7f2668": [
+"遊びを良くするために、どこまで進んだかなどを、名前なしで送る。部員の名前やセーブの中身は送らない。",
+"Sends things like how far you have progressed, without names, to help improve the game. Member names and your save data are never sent."
+],
+"5d6383e0d7": [
+"遊んだ記録は端末に保存します。広告・追跡・アカウント登録はありません。アプリ版だけ、名前のつかない利用状況を送ります（設定で止められます）。",
+"Your play records stay on your device. No ads, tracking or accounts. Only the app sends usage data without names (you can turn it off in Settings)."
+],
+"25b27eb220": [
+"部員の名前（変更した名前を含む）・練習・結果・演奏の記録と設定、初回案内の進み具合を、遊びを続けるために端末に保存します。これらの記録を開発者のサーバーへ送ることはありません。氏名・住所・位置情報・広告用の識別子をゲームから取得せず、広告やトラッキング用のSDKも使いません。",
+"Member names (including changed names), practice, results, performance records, settings and starter-guide progress are stored on your device so you can keep playing. These records are never sent to a developer's server. The game does not obtain your real name, address, location or advertising identifiers, and includes no advertising or tracking SDKs."
+],
+"20204520ab": [
+"利用状況の記録（アプリ版）",
+"Usage data (app version)"
+],
+"4b06ab46a3": [
+"遊びを良くするために、iPhone・iPadアプリのバージョン1.2.3から、利用状況を解析サービスPostHog（米国のPostHog, Inc.）へ送ります。Web版では送りません。",
+"To improve the game, the iPhone and iPad app sends usage data to the analytics service PostHog (PostHog, Inc., USA) from version 1.2.3. The web version does not."
+],
+"039419d5d0": [
+"送るもの：アプリを開いたこと、何年目の何月のどの場面まで進んだか、離れたときの画面、全曲パックの案内を見た場所と買うボタンを押した結果、それぞれの日時、初めて使った日、前のバージョンから遊んでいるか、アプリのバージョン、言語、端末の種類（iPhone・iPadなど）、端末ごとに作る名前と関係のない番号。",
+"What is sent: that the app was opened; the year, month and stage of play you have reached; the screen you left from; where you saw the All-pieces pack offer and the result of pressing Buy; the date and time of each; the day you first used the app; whether you played an earlier version; the app version; the language; the kind of device (iPhone, iPad, etc.); and a number created on each device that is unrelated to any name."
+],
+"4b309fde57": [
+"送らないもの：部員や学校の名前、セーブの中身、録音、氏名、連絡先、位置情報、広告用の識別子。",
+"What is not sent: member or school names, your save data, recordings, your real name, contact details, location or advertising identifiers."
+],
+"f5b8387d8a": [
+"通信の性質上、IPアドレスがPostHogに届きます。IPアドレスから位置を推定する機能は止めています。記録は遊びを良くするためだけに使い、利用者が誰かを調べたり、広告や追跡に使ったりしません。",
+"Because of how the internet works, your IP address reaches PostHog. Estimating location from it is turned off. The data is used only to improve the game, never to find out who you are, and never for ads or tracking."
+],
+"3d722435c3": [
+"止め方：日誌の「設定」で「利用状況を送る」をオフにします。オフにすると、まだ送っていない記録と番号を端末から消し、以後は送りません。送った記録は1年で期限が切れ、順に消されます。",
+"To stop: turn off “Send usage data” under Settings in the Journal. This deletes unsent data and the number from your device, and nothing more is sent. Data already sent expires after one year and is then deleted in turn."
+],
+"905c0af291": [
+"EU・英国などにお住まいの方：この記録は、遊びを良くするための正当な利益（GDPR第6条1項(f)）にもとづいて扱います。ご相談は下記窓口で受け付けます。",
+"If you live in the EU, the UK or similar regions: this data is handled on the basis of our legitimate interest in improving the game (GDPR Article 6(1)(f)). You can contact us at the address below."
+],
+"83ca6a4f7b": [
+"アプリ版のゲームとこの案内は同梱され、通信なしで使えます。つながっているときは、上の「利用状況の記録」を送ります。外部サイトやメールのリンクを自分で開くと、ブラウザ・メールアプリなどが通信します。",
+"The app's game and this information are bundled and work offline. When you are online, the usage data described above is sent. If you open an external website or email link, your browser or mail app may connect."
+],
+"484e498d7c": [
+"ゲームは年齢をたずねず、名前や連絡先を集めません。上の「利用状況の記録」は、誰のものか分からない形で送り、設定で止められます。お問い合わせに個人情報を含める際は、保護者の方と相談してください。情報の扱いを変える場合は、本ページとアプリ内の案内を更新します。",
+"The game does not ask your age or collect names or contact details. The usage data described above is sent in a form that does not show whose it is, and can be turned off in Settings. Talk to a parent or guardian before including personal information in an inquiry. If our handling of information changes, we will update this page and the information in the app."
+],
+"074a26f96f": [
+"アプリ版は、名前のつかない利用状況を送ります。日誌の「設定」で止められます。",
+"The app sends usage data without names. You can turn it off under Settings in the Journal."
+],
 "23d72c974d": [
 "フルートやダブルリード",
 "Flute and double reeds"

@@ -1,0 +1,14 @@
+c7728cf494 Kirim data penggunaan
+e17a7f2668 Mengirim tanpa nama data seperti sejauh mana kemajuanmu, untuk memperbaiki game. Nama anggota dan simpananmu tidak dikirim.
+5d6383e0d7 Progresmu tersimpan di perangkatmu. Tanpa iklan, pelacakan, atau akun. Hanya aplikasi yang mengirim data penggunaan tanpa nama (bisa dimatikan di Pengaturan).
+25b27eb220 Nama anggota (termasuk nama yang diubah), latihan, hasil, catatan penampilan, pengaturan, dan kemajuan panduan awal disimpan di perangkatmu agar kamu bisa terus bermain. Catatan ini tidak pernah dikirim ke server pengembang. Game tidak mengambil nama asli, alamat, lokasi, atau pengenal iklan, dan tidak memuat SDK iklan atau pelacakan.
+20204520ab Data penggunaan (versi aplikasi)
+4b06ab46a3 Untuk memperbaiki game, aplikasi iPhone dan iPad mengirim data penggunaan ke layanan analitik PostHog (PostHog, Inc., AS) mulai versi 1.2.3. Versi web tidak mengirimnya.
+039419d5d0 Yang dikirim: bahwa aplikasi dibuka; tahun, bulan, dan tahap yang kamu capai; layar saat kamu keluar; tempat kamu melihat penawaran Paket Semua Lagu dan hasil menekan tombol beli; tanggal dan waktu masing-masing; hari pertama kamu memakainya; apakah kamu sudah bermain sejak versi sebelumnya; versi aplikasi; bahasa; jenis perangkat (iPhone, iPad, dll.); dan nomor yang dibuat di tiap perangkat dan tidak terkait dengan nama apa pun.
+4b309fde57 Yang tidak dikirim: nama anggota atau sekolah, simpananmu, rekaman, nama asli, kontak, lokasi, atau pengenal iklan.
+f5b8387d8a Karena cara kerja internet, alamat IP-mu sampai ke PostHog. Perkiraan lokasi dari alamat itu dimatikan. Data hanya dipakai untuk memperbaiki game, tidak pernah untuk mencari tahu siapa kamu, dan tidak untuk iklan atau pelacakan.
+3d722435c3 Cara menghentikan: di Jurnal, pada “Pengaturan”, matikan “Kirim data penggunaan”. Data yang belum terkirim dan nomornya akan dihapus dari perangkat, dan tidak ada lagi yang dikirim. Data yang sudah terkirim kedaluwarsa setelah satu tahun lalu dihapus bertahap.
+905c0af291 Jika kamu tinggal di UE, Britania Raya, atau wilayah serupa: data ini diproses berdasarkan kepentingan sah kami untuk memperbaiki game (Pasal 6(1)(f) GDPR). Kamu bisa menghubungi kami melalui alamat di bawah.
+83ca6a4f7b Game dan informasi ini sudah ada di dalam aplikasi dan bisa dipakai tanpa internet. Saat terhubung, data penggunaan yang dijelaskan di atas dikirim. Jika kamu membuka situs luar atau tautan email, browser atau aplikasi email dapat terhubung ke internet.
+484e498d7c Game tidak menanyakan usia dan tidak mengumpulkan nama atau kontak. Data penggunaan di atas dikirim tanpa menunjukkan milik siapa, dan bisa dimatikan di Pengaturan. Diskusikan dengan orang tua atau wali sebelum memasukkan informasi pribadi dalam pertanyaan. Jika penanganan informasi berubah, kami akan memperbarui halaman ini dan informasi di aplikasi.
+074a26f96f Aplikasi mengirim data penggunaan tanpa nama. Kamu bisa mematikannya di Jurnal, pada “Pengaturan”.

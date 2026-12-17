@@ -18,7 +18,7 @@ const E={pb:null,solo:{type:'all'},venueId:'room',ac:{currentTime:0},ensure:()=>
 const cancelAnimationFrame=()=>{},requestAnimationFrame=()=>0,updateMini=()=>{},clearRecordedMember=()=>{},renderPiece=()=>{},renderDiag=()=>{},drawIdle=()=>{},renderSelectors=()=>{},renderMemberCard=()=>{},renderRoster=()=>{};
 const ensembleListening=()=>null,busy=()=>!!(S.pending&&!S.pending.revealed),playPiece=()=>U.piece||S.pieceId||'largo';
 const setNowPlaying=()=>renderPieceListening(),renderPlayButtons=()=>renderPieceListening(),refreshNow=()=>{U.perfNow=null;},setVenue=id=>{U.venue=id;E.setVenue(id);refreshNow();};
-save=()=>{};
+save=()=>{};var statProgress=()=>{};
 function fresh(ready=true){
  S=freshState(2028);S.members=fullBand({pitch:47,rhythm:59,tone:63,expr:38}).slice(0,5);S.pieceId='galop';S.recs=[];S.phase='choose';S.members.forEach(m=>{m.fam={largo:25,galop:42};m.sta=75;});
  U.piece=null;U.range='0';U.venue='room';U.solo='member:前の本人';U.playing=false;U.waitPlay=null;U.shown=null;U.onEnd=null;U.pieceListen=null;U.recordMember=null;U.perfNow=null;U.refreshT=0;

@@ -10,9 +10,10 @@
 | `Tsukurikata/TsukurikataApp.swift` | アプリの入口。消音スイッチが入っていても音が出るように、オーディオを「再生」扱いにする |
 | `Tsukurikata/GameViewController.swift` | WKWebView でゲームを表示。ページからの知らせ（セーブ・演奏中・エラー）を受ける |
 | `Tsukurikata/BundleSchemeHandler.swift` | `app://tsukurikata/…` で同梱ファイルを配る（`file://` だと `fetch()` で録音を読めないため） |
+| `Tsukurikata/Stats.swift` | 利用状況の記録。決めた項目だけをPostHogへ送る（`Analytics.md`） |
 | `Tsukurikata/SaveStore.swift` | セーブ（localStorage）をアプリ側にも控え、WebKit が消してしまっても書き戻す |
 | `Tsukurikata/selftest.js` | CI用。起動引数 `-selftest` のときだけ、数小節を書き出して音が出るか確かめる |
-| `Tsukurikata/PrivacyInfo.xcprivacy` | プライバシーマニフェスト（追跡なし・データ収集なし。自分の保存領域・検証用ファイルのサイズ確認を宣言） |
+| `Tsukurikata/PrivacyInfo.xcprivacy` | プライバシーマニフェスト（追跡なし。1.2.3から、利用状況の記録として製品の操作・購入履歴を関連付けなしで宣言。自分の保存領域・検証用ファイルのサイズ確認を宣言） |
 
 - ゲーム本体は `../tsukurikata` をビルド時にアプリの `Game/tsukurikata/` へコピーします。Web版を直せば、次のビルドでアプリにも入ります。
 - 演奏を聴いているあいだは画面が暗くならないようにしています（ロックされると音が止まるため）。
@@ -54,7 +55,7 @@ Mac にある開発用の証明書からチームを見つけ、ケーブルか�
 - App Store Connect に入れる項目の例
   - サポートURL：`https://hy218355-bit.github.io/tsukurikata-support/`
   - プライバシーポリシーURL：`https://hy218355-bit.github.io/tsukurikata-privacy/`
-  - App のプライバシー：「データの収集なし」
+  - App のプライバシー：1.2.2までは「データの収集なし」。1.2.3からの変更は`Analytics.md`
   - カテゴリ：ゲーム（シミュレーション）／ミュージック
   - 年齢制限：現在のApp Store Connectの質問票に、実際の内容（部員の恋愛の話など）に沿って回答して決める。広告・課金がないことだけで4+と断定しない
   - 輸出コンプライアンス：暗号化を使わない（`ITSAppUsesNonExemptEncryption = NO` 設定済み）

@@ -10,6 +10,7 @@ const posts=[],toasts=[],log=[];
 const nativePost=m=>posts.push(m),toast=t=>toasts.push(t),uiIcon=n=>'<i data-icon="'+n+'"></i>',esc=s=>String(s);
 const fxCalm=()=>true,U={fxMode:'full'},S={phase:'log'};
 const window={TSUKURIKATA_NATIVE:true};
+const STATS={buy:''},statPassSeen=()=>{},statPassBuy=w=>{STATS.buy=w;},statPassResult=()=>{};
 // 曲のカード1枚ぶんの、最小限の画面
 const button={cls:new Set(),classList:{add:c=>button.cls.add(c)},focus:()=>log.push('focus')};
 const card={panel:null,scrollIntoView:o=>log.push('scroll:'+o.block+':'+o.behavior),

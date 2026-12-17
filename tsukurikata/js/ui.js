@@ -88,6 +88,7 @@ function commit(next){
   U.moveUndo = null;
   $('#memberCard .mc-undo')?.remove();
   S = next; save(S);
+  statProgress();
   // 次の再生では、保存後の部員と編成から音を作る。再生中の演奏は保つ。
   U.perfNow = null;
 }
@@ -917,6 +918,7 @@ function moodText(n){
 const GUIDE_WEEKS = 3, GUIDE_ACTS = ['assign', 'reveal', 'next', 'stage', 'practice'];
 function renderWeek(){
   renderWeekBody();
+  statPassOffer();
   renderDiagPractice();
   renderAdvisor();
   renderOnboarding();
@@ -2085,6 +2087,9 @@ function renderPrefs(){
   const seg = (k, opts, cur) => opts.map(([v, nm]) => `<button type="button" data-pref="${k}:${v}" aria-pressed="${cur === v}">${nm}</button>`).join('');
   $('#prefSfx').innerHTML = seg('sfx', [['on', 'オン'], ['off', 'オフ']], U.sfx ? 'on' : 'off');
   $('#prefFx').innerHTML = seg('fx', [['full', 'ふつう'], ['short', '短く'], ['off', 'なし']], U.fxMode);
+  // 利用状況を送るのはアプリの中だけなので、アプリから知らせが来たときだけ出す
+  for(const el of document.querySelectorAll('[data-stats-pref]')) el.hidden = STATS.on === null;
+  $('#prefStats').innerHTML = seg('stats', [['on', 'オン'], ['off', 'オフ']], STATS.on === false ? 'off' : 'on');
 }
 // Game Center：ゲームで付いた実績をアプリへ知らせる。同じ内容は送り直さない（アプリがサインインを待って送る）。ブラウザでは何もしない
 function gcSync(){
@@ -2790,7 +2795,7 @@ function bind(){
   $('#prefBox').addEventListener('click', e => {
     const b = e.target.closest('[data-pref]'); if(!b) return;
     const [k, v] = b.dataset.pref.split(':');
-    if(k === 'sfx') U.sfx = v === 'on'; else U.fxMode = v;
+    if(k === 'stats') statSet(v === 'on'); else if(k === 'sfx') U.sfx = v === 'on'; else U.fxMode = v;
     saveUI(); renderPrefs(); haptic('tap');
     if(k === 'sfx' && U.sfx) sfx('skill');
   });
@@ -3189,6 +3194,7 @@ function start(data){
   renderAll();
   bind();
   setTab(window.TSUKURIKATA_LAUNCH?.tab || 'week');
+  statStart();
   renderSnd();
   loadSamples('snd/', renderSnd).then(renderSnd, renderSnd);
   // 響きの読み込みが再生より後になったら、読み込めた時点で計算した響きに切り替える

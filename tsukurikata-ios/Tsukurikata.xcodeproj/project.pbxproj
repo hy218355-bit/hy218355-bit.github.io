@@ -14,6 +14,7 @@
 		3A457334CEE1714E2BE3FB7B /* SaveStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5FBBB6199F62168C6AE9DCA /* SaveStore.swift */; };
 		E2000000000000000000A001 /* GameCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2000000000000000000A002 /* GameCenter.swift */; };
 		E2000000000000000000A004 /* PiecePass.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2000000000000000000A005 /* PiecePass.swift */; };
+		E2000000000000000000A007 /* Stats.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2000000000000000000A008 /* Stats.swift */; };
 		A6070B9CF28E71610AA267AE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A790BB479B2477E3A634A1EB /* Assets.xcassets */; };
 		0B986C876E3EC44800452396 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C45E8EE69BEC76964CA40C2E /* PrivacyInfo.xcprivacy */; };
 		CBF6B15AEA2443D97859AA5F /* selftest.js in Resources */ = {isa = PBXBuildFile; fileRef = C896D4AB6BD132EC9030910A /* selftest.js */; };
@@ -44,6 +45,7 @@
 		D5FBBB6199F62168C6AE9DCA /* SaveStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveStore.swift; sourceTree = "<group>"; };
 		E2000000000000000000A002 /* GameCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCenter.swift; sourceTree = "<group>"; };
 		E2000000000000000000A005 /* PiecePass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PiecePass.swift; sourceTree = "<group>"; };
+		E2000000000000000000A008 /* Stats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stats.swift; sourceTree = "<group>"; };
 		E2000000000000000000A003 /* Tsukurikata.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Tsukurikata.entitlements; sourceTree = "<group>"; };
 		A790BB479B2477E3A634A1EB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C45E8EE69BEC76964CA40C2E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
@@ -103,6 +105,7 @@
 				D5FBBB6199F62168C6AE9DCA /* SaveStore.swift */,
 				E2000000000000000000A002 /* GameCenter.swift */,
 				E2000000000000000000A005 /* PiecePass.swift */,
+				E2000000000000000000A008 /* Stats.swift */,
 				E2000000000000000000A003 /* Tsukurikata.entitlements */,
 				A790BB479B2477E3A634A1EB /* Assets.xcassets */,
 				C45E8EE69BEC76964CA40C2E /* PrivacyInfo.xcprivacy */,
@@ -216,6 +219,7 @@
 				3A457334CEE1714E2BE3FB7B /* SaveStore.swift in Sources */,
 				E2000000000000000000A001 /* GameCenter.swift in Sources */,
 				E2000000000000000000A004 /* PiecePass.swift in Sources */,
+				E2000000000000000000A007 /* Stats.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

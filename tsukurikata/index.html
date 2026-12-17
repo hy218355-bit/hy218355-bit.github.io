@@ -800,6 +800,8 @@ tr.empty td{color:var(--ink-soft)}
 .savebox .svin,.prefbox .svin{display:grid;gap:8px}
 .prefbox .prow{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--ink)}
 .prefbox .prow > span{min-width:4em}
+/* 「利」「良」がゲーム用のフォントにないので、この2行は案内と同じ端末の標準フォントで出す（次にフォントを作り直したら外せる） */
+.prefbox .prow[data-stats-pref]>span,.prefbox p[data-stats-pref]{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",system-ui,sans-serif}
 .savebox .row{display:flex;flex-wrap:wrap;gap:8px}
 .savebox textarea{width:100%;font:12px/1.4 var(--f-lcd);padding:6px 8px;border:1.5px solid var(--rule);border-radius:6px;background:var(--sheet);color:var(--ink);resize:vertical;word-break:break-all}
 .savebox input[type=file]{font-size:12px;color:var(--ink-soft)}
@@ -1864,6 +1866,8 @@ html:not([lang="ja"]) .plan-body>summary b{white-space:normal}
 html:not([lang="ja"]) .plan-body>summary .what{grid-column:1;grid-row:2}
 html:not([lang="ja"]) .plan-body>summary::after{grid-column:2;grid-row:1/3}
 html:not([lang="ja"]) .prefbox .prow>span{flex:none;width:7.6em;overflow-wrap:anywhere}
+html:not([lang="ja"]) .prefbox .prow[data-stats-pref]>span{flex:0 1 auto;width:auto}
+.prefbox .prow[data-stats-pref]>.seg{flex:none}
 html:is(:lang(id),:lang(th)) .rks i{font-size:7px}
 html:not([lang="ja"]) .prep-tab{grid-template-columns:minmax(0,1fr)}
 html:not([lang="ja"]) .prep-tab>b{max-width:100%;text-align:center;overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}
@@ -1963,6 +1967,8 @@ html:not([lang="ja"]) :is(.asg-actions,.ens-actions,.plan>.transport,.result-act
     <div class="prow"><span>効果音</span><div class="seg" id="prefSfx"></div></div>
     <div class="prow"><span>演出</span><div class="seg" id="prefFx"></div></div>
     <p>演出：「短く」は、カットインや月の扉を短く出し、本番の幕と入場をはぶく。「なし」は、カットインを小さな知らせにして、場面の演出をすべてはぶく。この端末だけの設定。</p>
+    <div class="prow" data-stats-pref hidden><span>利用状況を送る</span><div class="seg" id="prefStats"></div></div>
+    <p data-stats-pref hidden>遊びを良くするために、どこまで進んだかなどを、名前なしで送る。部員の名前やセーブの中身は送らない。</p>
   </div></details>
   <details class="foot passbox" id="passBox" data-tab="log"><summary>全曲パック</summary><div class="svin" id="passBody"></div></details>
   <details class="foot savebox" id="saveBox" data-tab="log"><summary>セーブの書き出し・読み込み</summary><div class="svin">
@@ -1982,19 +1988,20 @@ html:not([lang="ja"]) :is(.asg-actions,.ens-actions,.plan>.transport,.result-act
 <!-- アプリの案内：build_legal.py で生成 -->
 <details class="foot legal-info" id="appInfo" data-tab="log"><summary>このアプリについて</summary>
 <p class="legal-meta">吹奏楽部のつくりかた · バージョン 1.2.2 · © Yu Studio</p>
-<details class="legal-document" id="legal-privacy"><summary>プライバシーポリシー</summary><div class="legal-body"><p class="legal-meta">更新日：2026-11-29 · 運営者：Yu Studio</p>
-<p>遊んだ記録は端末に保存します。広告・追跡・アカウント登録はありません。</p>
+<details class="legal-document" id="legal-privacy"><summary>プライバシーポリシー</summary><div class="legal-body"><p class="legal-meta">更新日：2026-12-17 · 運営者：Yu Studio</p>
+<p>遊んだ記録は端末に保存します。広告・追跡・アカウント登録はありません。アプリ版だけ、名前のつかない利用状況を送ります（設定で止められます）。</p>
 <section><h3>対象と運営者</h3><p>「吹奏楽部のつくりかた」のiPhone・iPadアプリとWeb版について、運営者 Yu Studio が情報の取り扱いを説明します。</p></section>
-<section><h3>ゲーム内の情報</h3><p>部員の名前（変更した名前を含む）・練習・結果・演奏の記録と設定、初回案内の進み具合を、遊びを続けるために端末に保存します。開発者のサーバーへ自動送信しません。氏名・住所・位置情報・広告用の識別子をゲームから取得せず、広告・アクセス解析・トラッキング用SDKも使いません。</p></section>
+<section><h3>ゲーム内の情報</h3><p>部員の名前（変更した名前を含む）・練習・結果・演奏の記録と設定、初回案内の進み具合を、遊びを続けるために端末に保存します。これらの記録を開発者のサーバーへ送ることはありません。氏名・住所・位置情報・広告用の識別子をゲームから取得せず、広告やトラッキング用のSDKも使いません。</p></section>
+<section><h3>利用状況の記録（アプリ版）</h3><p>遊びを良くするために、iPhone・iPadアプリのバージョン1.2.3から、利用状況を解析サービスPostHog（米国のPostHog, Inc.）へ送ります。Web版では送りません。<br>送るもの：アプリを開いたこと、何年目の何月のどの場面まで進んだか、離れたときの画面、全曲パックの案内を見た場所と買うボタンを押した結果、それぞれの日時、初めて使った日、前のバージョンから遊んでいるか、アプリのバージョン、言語、端末の種類（iPhone・iPadなど）、端末ごとに作る名前と関係のない番号。<br>送らないもの：部員や学校の名前、セーブの中身、録音、氏名、連絡先、位置情報、広告用の識別子。<br>通信の性質上、IPアドレスがPostHogに届きます。IPアドレスから位置を推定する機能は止めています。記録は遊びを良くするためだけに使い、利用者が誰かを調べたり、広告や追跡に使ったりしません。<br>止め方：日誌の「設定」で「利用状況を送る」をオフにします。オフにすると、まだ送っていない記録と番号を端末から消し、以後は送りません。送った記録は1年で期限が切れ、順に消されます。<br>EU・英国などにお住まいの方：この記録は、遊びを良くするための正当な利益（GDPR第6条1項(f)）にもとづいて扱います。ご相談は下記窓口で受け付けます。</p></section>
 <section><h3>演奏と端末の機能</h3><p>「録音」はゲームが作った演奏の記録です。マイクで周囲の音や声を録る機能ではありません。カメラ・マイク・連絡先・位置情報へのアクセスは求めません。</p></section>
 <section><h3>保存・バックアップ・削除</h3><p>アプリ版ではWebの保存領域とアプリ内の控えに保存します。端末の設定によっては、OSのバックアップに含まれることがあります。独自のクラウド同期はありません。Web版は利用中のブラウザに保存します。<br>アプリ内のデータを消すには、iOSの設定から「Appを削除」を選びます。「Appを取り除く」ではデータが残ります。Web版はブラウザのサイトデータを削除します。OSのバックアップや、書き出したファイル・送信先のコピーは別に削除してください。バックアップを復元するとデータが戻る場合があります。</p></section>
 <section><h3>自分で書き出す・共有する場合</h3><p>「セーブの書き出し」や演奏の「保存」を操作すると、ファイルを端末内で作り、保存先・共有先を自分で選べます。セーブには部員の名前やプレイの記録が含まれます。音声ファイルには学校名・年度などの情報が含まれる場合があります。選んだ保存先・共有先のサービスの規定が適用されます。クリップボードへのコピーは操作したときだけ行います。</p></section>
-<section><h3>通信する場合</h3><p>アプリ版のゲームとこの案内は同梱され、通信なしで使えます。外部サイトやメールのリンクを自分で開くと、ブラウザ・メールアプリなどが通信します。<br>Web版や公開サポートページの表示には通信が必要です。配信元のGitHub Pagesでは、IPアドレスなどの接続情報をGitHubが取り扱います。詳しくは <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">GitHubのプライバシーに関する説明</a> をご確認ください。独自のアクセス解析や広告用Cookieは設置していません。</p></section>
+<section><h3>通信する場合</h3><p>アプリ版のゲームとこの案内は同梱され、通信なしで使えます。つながっているときは、上の「利用状況の記録」を送ります。外部サイトやメールのリンクを自分で開くと、ブラウザ・メールアプリなどが通信します。<br>Web版や公開サポートページの表示には通信が必要です。配信元のGitHub Pagesでは、IPアドレスなどの接続情報をGitHubが取り扱います。詳しくは <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">GitHubのプライバシーに関する説明</a> をご確認ください。独自のアクセス解析や広告用Cookieは設置していません。</p></section>
 <section><h3>全曲パックの購入</h3><p>「全曲パック」を買う・復元するときは、AppleのApp Storeと通信します。支払いの情報はAppleが取り扱い、開発者は受け取りません。購入の記録は端末とAppleが管理し、ゲームのセーブには含めません。</p></section>
 <section><h3>お問い合わせの情報</h3><p>メールでお送りいただいたメールアドレス・本文・添付ファイルは、回答と不具合の確認に利用します。メールの送受信・保存にはGmailを利用します。対応に必要な期間保管し、不要になった情報を削除します。法令に基づく場合を除き、本人の同意なく広告利用や第三者への提供はしません。削除などのご相談も下記窓口で受け付けます。実名やセーブの送付は必須ではありません。</p></section>
-<section><h3>子どもの利用と変更</h3><p>ゲームは年齢を取得せず、子どもからの情報収集も行いません。お問い合わせに個人情報を含める際は、保護者の方と相談してください。情報の扱いを変える場合は、本ページとアプリ内の案内を更新します。</p></section>
+<section><h3>子どもの利用と変更</h3><p>ゲームは年齢をたずねず、名前や連絡先を集めません。上の「利用状況の記録」は、誰のものか分からない形で送り、設定で止められます。お問い合わせに個人情報を含める際は、保護者の方と相談してください。情報の扱いを変える場合は、本ページとアプリ内の案内を更新します。</p></section>
 <section><h3>お問い合わせ</h3><p>運営者：Yu Studio<br>窓口：<a href="mailto:hy218355@gmail.com?subject=%E5%90%B9%E5%A5%8F%E6%A5%BD%E9%83%A8%E3%81%AE%E3%81%A4%E3%81%8F%E3%82%8A%E3%81%8B%E3%81%9F">hy218355@gmail.com</a></p></section></div></details>
-<details class="legal-document" id="legal-terms"><summary>利用規約</summary><div class="legal-body"><p class="legal-meta">更新日：2026-11-29 · 運営者：Yu Studio</p>
+<details class="legal-document" id="legal-terms"><summary>利用規約</summary><div class="legal-body"><p class="legal-meta">更新日：2026-12-17 · 運営者：Yu Studio</p>
 <p>安心して遊んでもらうための、利用とデータについての案内です。</p>
 <section><h3>対象</h3><p>Yu Studio が提供する「吹奏楽部のつくりかた」に適用します。App Storeから入手したアプリの使用許諾には、Appleの標準使用許諾契約も適用されます。本案内はそれに代わる独自のEULAではありません。<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noreferrer">Appleの標準使用許諾契約（外部サイト）</a>。</p></section>
 <section><h3>遊び方と料金</h3><p>アカウント登録と広告はありません。自由曲は3曲を無料で選べ、「全曲パック」（アプリ版だけ・1回の買い切り）を買うと、すべての曲から選べます。購入・支払い・返金はAppleが取り扱います。アプリ版のゲームは通信なしで遊べます（買う・復元するときはApp Storeと通信します）。Web版の表示、メールや外部サイト、ファイルの共有に必要な通信料などは利用者の負担です。</p></section>
@@ -2004,7 +2011,7 @@ html:not([lang="ja"]) :is(.asg-actions,.ens-actions,.plan>.transport,.result-act
 <section><h3>データを守るために</h3><p>進み具合は端末に保存します。削除・端末の故障・ブラウザのデータ消去などで失われる場合があります。日誌の「セーブの書き出し・読み込み」から、ときどき別の場所へ控えを保存してください。すべての端末での動作やデータの復元は保証できません。</p></section>
 <section><h3>更新と責任</h3><p>不具合の修正などで機能・表示・内容を更新する場合があります。重要な変更はアプリ内やサポートページでお知らせします。運営者の故意・重大な過失による責任や、消費者契約法その他の法令で免除・制限できない責任を免除するものではありません。法令上認められた利用者の権利を妨げません。</p></section>
 <section><h3>準拠法・お問い合わせ</h3><p>日本法に従って解釈します。ご不明な点は Yu Studio（<a href="mailto:hy218355@gmail.com?subject=%E5%90%B9%E5%A5%8F%E6%A5%BD%E9%83%A8%E3%81%AE%E3%81%A4%E3%81%8F%E3%82%8A%E3%81%8B%E3%81%9F">hy218355@gmail.com</a>）へご連絡ください。情報の取り扱いはプライバシーポリシーをご覧ください。</p></section></div></details>
-<details class="legal-document" id="legal-support"><summary>サポート・お問い合わせ</summary><div class="legal-body"><p class="legal-meta">更新日：2026-11-29 · 運営者：Yu Studio</p>
+<details class="legal-document" id="legal-support"><summary>サポート・お問い合わせ</summary><div class="legal-body"><p class="legal-meta">更新日：2026-12-17 · 運営者：Yu Studio</p>
 <p>困ったときの確認方法と、お問い合わせ先です。</p>
 <section><h3>お問い合わせ</h3><p>運営者：Yu Studio<br>窓口：<a href="mailto:hy218355@gmail.com?subject=%E5%90%B9%E5%A5%8F%E6%A5%BD%E9%83%A8%E3%81%AE%E3%81%A4%E3%81%8F%E3%82%8A%E3%81%8B%E3%81%9F">hy218355@gmail.com</a><br>ご利用の機種・OSのバージョン・起きたこと・直前の操作を、分かる範囲でお知らせください。実名やセーブの送付は必須ではありません。添付画像には個人情報が写らないようにしてください。返信までお時間をいただく場合があります。メールアプリの設定と通信が必要です。</p></section>
 <section><h3>音が出ない・小さい</h3><p>端末とイヤホンの音量、Bluetoothなどの出力先を確かめてください。アプリ版は消音モードでも音が出ます。合奏に「読み直す」が出ている場合は試してください。改善しなければ、一度停止してアプリを開き直してください。</p></section>
@@ -2012,8 +2019,8 @@ html:not([lang="ja"]) :is(.asg-actions,.ens-actions,.plan>.transport,.result-act
 <section><h3>機種変更・セーブを守る</h3><p>日誌の「セーブの書き出し・読み込み」でファイルを保存し、新しい端末で読み込みます。読み込みは今のセーブを上書きするため、先に控えを残してください。OSのバックアップから戻せる場合もありますが、確実な引き継ぎのため手動の書き出しをおすすめします。Web版とアプリ版は自動で同期しません。</p></section>
 <section><h3>演奏を書き出したい</h3><p>本番の結果や合奏の録音一覧の「保存」を使います。アプリ版は通常m4a、変換できないときはWAVで書き出します。Web版はWAVです。保存先や送信先は共有画面で選べます。マイクで録音する機能ではありません。</p></section>
 <section><h3>データを消したい</h3><p>アプリ版はiOSの設定の「Appを削除」、Web版はブラウザのサイトデータを削除します。消す前に必要なセーブを書き出してください。書き出したファイルやOSのバックアップは別に管理してください。「新しい部」で始め直しても、画面設定などは残ります。</p></section>
-<section><h3>料金・通信について</h3><p>広告とアカウント登録はありません。アプリ版はすべての曲・音源を同梱しています。自由曲は3曲を無料で選べ、日誌の「全曲パック」から買うと、すべての曲から選べます（同じ場所で購入を復元できます）。前のバージョンから遊んでいる人は、そのまますべての曲を選べます。メールや外部サイト・共有先を使うときは通信する場合があります。</p></section></div></details>
-<details class="legal-document" id="legal-credits"><summary>クレジット・ライセンス</summary><div class="legal-body"><p class="legal-meta">更新日：2026-11-29 · 運営者：Yu Studio</p>
+<section><h3>料金・通信について</h3><p>広告とアカウント登録はありません。アプリ版はすべての曲・音源を同梱しています。自由曲は3曲を無料で選べ、日誌の「全曲パック」から買うと、すべての曲から選べます（同じ場所で購入を復元できます）。前のバージョンから遊んでいる人は、そのまますべての曲を選べます。メールや外部サイト・共有先を使うときは通信する場合があります。<br>アプリ版は、名前のつかない利用状況を送ります。日誌の「設定」で止められます。</p></section></div></details>
+<details class="legal-document" id="legal-credits"><summary>クレジット・ライセンス</summary><div class="legal-body"><p class="legal-meta">更新日：2026-12-17 · 運営者：Yu Studio</p>
 <p>音楽・楽器の録音・絵・文字の出典です。</p>
 <section><h3>音楽</h3><p>原曲は、ドヴォルザーク《新世界より》第2楽章、ベートーヴェン「歓喜の歌」、オッフェンバック「天国と地獄」、エルガー「威風堂々」、ヴェルディ「凱旋行進曲」、ヘンデル「見よ、勇者は帰る」、ホルスト「木星」、ブラームス「ハンガリー舞曲第5番」、チャイコフスキー「花のワルツ」・《白鳥の湖》より「情景」、ロッシーニ「ウィリアム・テル」序曲、ビゼー《カルメン》前奏曲、ワーグナー「ワルキューレの騎行」、ヴィヴァルディ「春」、パッヘルベル「カノン」、ビゼー《アルルの女》第2組曲より「メヌエット」、グルック「精霊の踊り」。パブリックドメインの総譜をもとに本作品用の吹奏楽へ編曲し、一部はPDMX（CC0）も参照しています。演奏は部員の力に応じて端末内で組み立てます。</p></section>
 <section><h3>楽器の録音</h3><p>Versilian Studios「VSCO 2 Community Edition」・「VCSL」、Karoryfer Samples「Bear Sax」はCC0 1.0。アイオワ大学 Electronic Music Studios「Musical Instrument Samples」は、同サイトで用途を制限せず利用可能とされる録音を使用しています。<br><a href="https://github.com/sgossner/VSCO-2-CE" rel="noreferrer">VSCO 2 CE</a> ／ <a href="https://github.com/sgossner/VCSL" rel="noreferrer">VCSL</a> ／ <a href="https://github.com/sfzinstruments/karoryfer.bear-sax" rel="noreferrer">Bear Sax</a> ／ <a href="https://theremin.music.uiowa.edu/MIS.html" rel="noreferrer">アイオワ大学</a>。<br>必要な音を切り出し、モノラル化・頭出し・音量調整・ループ処理をしています。一部は高さを補間し、ユーフォニアムはトロンボーンの録音を加工しています。</p></section>
@@ -2513,10 +2520,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
   <button type="button" data-tabgo="log"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5c-.8 0-1.5-.7-1.5-1.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></svg><span>日誌</span></button>
 </nav>
 
-<script src="js/i18n-en.js?v=v122c"></script>
+<script src="js/i18n-en.js?v=v123"></script>
 <script src="js/i18n-names.js?v=english-names-1"></script>
 <script src="js/i18n-names-ko.js?v=langs-1"></script>
-<script src="js/i18n/langs.js?v=v122"></script>
+<script src="js/i18n/langs.js?v=v123"></script>
 <script src="js/i18n.js?v=v122c"></script>
 <script src="js/util.js?v=review-1"></script>
 <script src="js/icons.js?v=pass-1"></script>
@@ -2554,8 +2561,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/advisor.js?v=weekly-focus-1"></script>
 <script src="js/growth-listen.js?v=stage-wording-1"></script>
 <script src="js/onboarding.js?v=story-4"></script>
-<script src="js/pass.js?v=pass-2"></script>
-<script src="js/ui.js?v=people-2"></script>
+<script src="js/stats.js?v=stats-1"></script>
+<script src="js/pass.js?v=stats-1"></script>
+<script src="js/ui.js?v=stats-1"></script>
 <script src="js/motion.js?v=motion-1"></script>
 <div class="tip" id="tip" role="tooltip" hidden></div>
 </body>

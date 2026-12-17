@@ -1,0 +1,14 @@
+c7728cf494 Gửi dữ liệu sử dụng
+e17a7f2668 Gửi những dữ liệu như bạn đã chơi đến đâu, không kèm tên, để cải thiện trò chơi. Tên thành viên và dữ liệu lưu không được gửi.
+5d6383e0d7 Tiến trình chơi được lưu trên thiết bị của bạn. Không quảng cáo, không theo dõi, không tài khoản. Chỉ ứng dụng gửi dữ liệu sử dụng không kèm tên (có thể tắt trong Cài đặt).
+25b27eb220 Tên thành viên (kể cả tên đã đổi), luyện tập, kết quả, bản ghi biểu diễn, cài đặt và tiến độ hướng dẫn ban đầu được lưu trên thiết bị để bạn chơi tiếp. Những dữ liệu này không bao giờ được gửi đến máy chủ của nhà phát triển. Trò chơi không lấy họ tên thật, địa chỉ, vị trí hay mã định danh quảng cáo, và không dùng SDK quảng cáo hay theo dõi.
+20204520ab Dữ liệu sử dụng (bản ứng dụng)
+4b06ab46a3 Để cải thiện trò chơi, ứng dụng iPhone và iPad gửi dữ liệu sử dụng đến dịch vụ phân tích PostHog (PostHog, Inc., Hoa Kỳ) từ phiên bản 1.2.3. Bản web không gửi.
+039419d5d0 Dữ liệu được gửi: việc mở ứng dụng; năm, tháng và giai đoạn bạn đã chơi đến; màn hình khi bạn rời đi; nơi bạn thấy lời mời mua gói toàn bộ bản nhạc và kết quả khi nhấn nút mua; ngày giờ của từng mục; ngày dùng lần đầu; bạn có chơi từ phiên bản trước hay không; phiên bản ứng dụng; ngôn ngữ; loại thiết bị (iPhone, iPad, v.v.); và một số được tạo trên mỗi thiết bị, không liên quan đến tên nào.
+4b309fde57 Dữ liệu không được gửi: tên thành viên hay tên trường, dữ liệu lưu, bản ghi âm, họ tên thật, thông tin liên hệ, vị trí hay mã định danh quảng cáo.
+f5b8387d8a Do cách hoạt động của mạng, địa chỉ IP của bạn sẽ đến PostHog. Việc ước đoán vị trí từ địa chỉ này đã được tắt. Dữ liệu chỉ dùng để cải thiện trò chơi, không bao giờ dùng để tìm hiểu bạn là ai, cũng không dùng cho quảng cáo hay theo dõi.
+3d722435c3 Cách tắt: trong Nhật ký, ở mục “Cài đặt”, hãy tắt “Gửi dữ liệu sử dụng”. Dữ liệu chưa gửi và số nói trên sẽ bị xóa khỏi thiết bị, và không có gì được gửi nữa. Dữ liệu đã gửi hết hạn sau một năm và lần lượt bị xóa.
+905c0af291 Nếu bạn sống ở EU, Vương quốc Anh hoặc khu vực tương tự: chúng tôi xử lý dữ liệu này dựa trên lợi ích chính đáng là cải thiện trò chơi (Điều 6(1)(f) GDPR). Bạn có thể liên hệ theo địa chỉ bên dưới.
+83ca6a4f7b Trò chơi và phần thông tin này được tích hợp trong ứng dụng, dùng được không cần mạng. Khi có mạng, dữ liệu sử dụng nêu trên sẽ được gửi. Nếu bạn mở trang web bên ngoài hoặc liên kết email, trình duyệt hay ứng dụng email có thể kết nối internet.
+484e498d7c Trò chơi không hỏi tuổi và không thu thập tên hay thông tin liên hệ. Dữ liệu sử dụng nêu trên được gửi mà không cho biết là của ai, và có thể tắt trong Cài đặt. Trước khi đưa thông tin cá nhân vào câu hỏi, hãy trao đổi với phụ huynh hoặc người giám hộ. Nếu cách xử lý thông tin thay đổi, chúng tôi sẽ cập nhật trang này và phần thông tin trong ứng dụng.
+074a26f96f Ứng dụng gửi dữ liệu sử dụng không kèm tên. Bạn có thể tắt trong Nhật ký, ở mục “Cài đặt”.
