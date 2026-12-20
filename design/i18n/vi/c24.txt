@@ -1,0 +1,49 @@
+3a82b8854e The Stars and Stripes Forever
+aefda018d4 Sousa · Hành khúc The Stars and Stripes Forever
+2ed3e27631 J. P. Sousa · 1896
+310acaf298 Mi♭ trưởng (từ đoạn trio: La♭ trưởng)
+96b4fb1815 Hành khúc nổi tiếng nhất của Sousa, người đã viết rất nhiều hành khúc. Sau đoạn hành khúc thứ nhất nhẹ nhàng, đoạn thứ hai mạnh mẽ và đoạn trio hát khẽ là phần kết: kèn piccolo chạy nhảy ở âm vực cao trong khi giai điệu đối của trombone và giai điệu của cả ban nhạc vang lên hiên ngang. Đòi hỏi bước hành khúc đều và đồng bộ.
+5f348971c2 Phần đầu · hành khúc thứ nhất và thứ hai
+a2e1d3c5ae Trio
+c28777be55 Bài ca cuối · cả ban nhạc
+c4555aef89 Ngón tay không theo kịp tốc độ, bước hành khúc nghe vội vàng.
+0ad778d446 Bước đi nặng nề so với một hành khúc; nên tiến lên nhanh nhẹn hơn một chút.
+cd91d46ff2 Hành khúc sẽ chặt chẽ khi tiến bước đều đặn, không làm chao tempo.
+80db47d8d9 Tổ khúc số 1: Chaconne
+bfccb33365 Holst · Chaconne trong Tổ khúc số 1 giọng Mi♭ cho ban nhạc kèn
+90dbad356e G. Holst · 1909
+fcb79c2f23 Chương đầu của tổ khúc Holst viết cho ban nhạc kèn. Chủ đề tám ô nhịp bắt đầu ở bè trầm được lặp lại nhiều lần, đổi nhạc cụ đảm nhận: hợp âm êm của kèn đồng, tiếng hát mượt của kèn gỗ, staccato nhẹ nhàng. Cuối cùng cả ban nhạc thổi lên hùng tráng. Đòi hỏi sự nối liền khi chuyền chủ đề, cùng âm sắc và cao độ ở những đoạn nhỏ.
+4053342226 Âm sắc · cân bằng · biểu cảm
+993d36d387 Chủ đề và hợp âm êm của kèn đồng
+ebf36740d3 Tiếng hát kèn gỗ và biến tấu nhẹ
+8703b4b4e1 Biến tấu
+c671d57dff Cả ban nhạc hùng tráng đến cuối
+402eb2efcd Ngón tay không theo kịp tốc độ, chủ đề lặp lại nghe hấp tấp.
+20cc665735 Ở tempo chậm hơi thở không đủ, hợp âm êm bị mỏng đi giữa chừng.
+7f7a388368 Không lấy hơi ở chỗ mỗi lượt chủ đề thay đổi, khó nghe ra sự chuyền tiếp.
+8c15db9fbc Vũ khúc Polovtsian
+699b9ef57a Borodin · Vũ khúc Polovtsian trong nhạc kịch Hoàng tử Igor
+92f95810ce A. Borodin · 1890
+d646b0b4a1 La trưởng
+5ce82dac2f Nhạc múa trong nhạc kịch Hoàng tử Igor, để tiếp đãi vị hoàng tử bị bắt. Mở đầu khẽ khàng bằng nét oboe mảnh mai; cả ban nhạc hát vang bài ca mượt mà của các thiếu nữ, rồi đến điệu múa nhanh đầy những nốt chạy vùn vụt. Cuối cùng tất cả cùng dâng lên tới cái kết nồng nhiệt. Đòi hỏi cả biểu cảm hát chậm lẫn ngón tay nhanh.
+b0fcd88fa4 Biểu cảm · nhịp điệu · âm sắc
+aec8d94d06 Mở đầu và điệu múa thiếu nữ
+df79670744 Thiếu nữ
+5d83c779db Điệu múa nhanh
+e57ef484c8 Kết · tất cả cùng dâng lên
+f5abb1f906 Ngón tay không theo kịp tốc độ, những nốt nhanh của điệu múa bị nhòe.
+7eac5c9cf4 Ở tempo chậm hơi thở không đủ, bài ca của các thiếu nữ mỏng đi giữa chừng.
+4c927e3b9d Giai điệu của các thiếu nữ thổi quá thẳng, khó nghe ra nét hát mượt mà.
+ffb8c60419 Trong cung điện của vua núi
+ab20541bec Grieg · Trong cung điện của vua núi trong tổ khúc Peer Gynt số 1
+bc220c5c36 E. Grieg · 1876
+a716285535 Nhạc cho vở kịch Peer Gynt: cảnh lũ quỷ troll vây quanh Peer khi anh lạc vào đại sảnh của vua núi. Các nhạc cụ trầm bắt đầu như đi rón rén; mỗi lần cùng giai điệu lặp lại, nhạc cụ lại tăng thêm, ngày càng nhanh và to, cho đến khi cả ban nhạc lao về đích.
+188d3737bb Nhịp điệu · biểu cảm · âm sắc
+a037ff9b55 Rón rén · bắt đầu từ bè trầm
+25b1544e96 Rón rén
+b1d044a210 Ngày càng gần
+4eb51b2cca Đại sảnh vua núi · cả ban nhạc lao đi
+9bf16eef60 Đại sảnh vua núi
+68d91b44e1 Ở tempo nhanh, các nốt móc đơn không đều ở chỗ tăng tốc cuối bài, khí thế lao đi bị vỡ.
+c0c82ac532 Ở tempo chậm, tiếng bước chân tiến lại gần không có khí thế.
+be9fd0baab Bài này nhanh dần từng chút với cùng một bước đi, nhưng tempo lại chao đảo quá nhiều.

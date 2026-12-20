@@ -9187,10 +9187,6 @@
 "部の節目　{0}",
 "Band milestone · {0}"
 ],
-"54cc614d43": [
-"原曲は、ドヴォルザーク《新世界より》第2楽章、ベートーヴェン「歓喜の歌」、オッフェンバック「天国と地獄」、エルガー「威風堂々」、ヴェルディ「凱旋行進曲」、ヘンデル「見よ、勇者は帰る」、ホルスト「木星」、ブラームス「ハンガリー舞曲第5番」、チャイコフスキー「花のワルツ」・《白鳥の湖》より「情景」、ロッシーニ「ウィリアム・テル」序曲、ビゼー《カルメン》前奏曲、ワーグナー「ワルキューレの騎行」、ヴィヴァルディ「春」、パッヘルベル「カノン」、ビゼー《アルルの女》第2組曲より「メヌエット」、グルック「精霊の踊り」。パブリックドメインの総譜をもとに本作品用の吹奏楽へ編曲し、一部はPDMX（CC0）も参照しています。演奏は部員の力に応じて端末内で組み立てます。",
-"Original works: Dvořák's New World Symphony, second movement; Beethoven's Ode to Joy; Offenbach's Orpheus in the Underworld; Elgar's Pomp and Circumstance; Verdi's Triumphal March; Handel's See, the Conqu'ring Hero Comes; Holst's Jupiter; Brahms's Hungarian Dance No. 5; Tchaikovsky's Waltz of the Flowers and Swan Lake Scene; Rossini's William Tell Overture; Bizet's Carmen Prelude; Wagner's Ride of the Valkyries; Vivaldi's Spring; Pachelbel's Canon; the Menuet from Bizet's L'Arlésienne Suite No. 2; and Gluck's Dance of the Blessed Spirits. They were arranged for this game's wind band from public-domain full scores, with some reference to PDMX (CC0). Performances are generated on the device according to the members' abilities."
-],
 "044b76703b": [
 "「メヌエット」",
 "Menuet"
@@ -9870,6 +9866,206 @@
 "074a26f96f": [
 "アプリ版は、名前のつかない利用状況を送ります。日誌の「設定」で止められます。",
 "The app sends usage data without names. You can turn it off under Settings in the Journal."
+],
+"3a82b8854e": [
+"「星条旗よ永遠なれ」",
+"The Stars and Stripes Forever"
+],
+"aefda018d4": [
+"スーザ 行進曲「星条旗よ永遠なれ」",
+"Sousa · The Stars and Stripes Forever (march)"
+],
+"2ed3e27631": [
+"J.P.スーザ（1896年）",
+"J. P. Sousa · 1896"
+],
+"310acaf298": [
+"変ホ長調（トリオから変イ長調）",
+"E-flat major (A-flat major from the trio)"
+],
+"96b4fb1815": [
+"行進曲をたくさん書いたスーザの、いちばん有名な行進曲。軽やかな第1マーチ、力強い第2マーチ、静かに歌うトリオと進み、最後はピッコロが高い音でかけ回る上で、トロンボーンの対旋律と全員の旋律が堂々と鳴る。行進曲らしい、そろった足どりが問われる。",
+"The most famous march by Sousa, who wrote a great many. A light first strain, a strong second strain and a quietly singing trio lead to the finale, where the piccolo races up high while the trombone countermelody and the full band's melody ring out proudly. It tests a steady march step played together."
+],
+"5f348971c2": [
+"前半（第1・第2マーチ）",
+"First half · first and second strains"
+],
+"a2e1d3c5ae": [
+"トリオ",
+"Trio"
+],
+"c28777be55": [
+"最後の歌（全員で）",
+"Final song · full band"
+],
+"c4555aef89": [
+"速さに指がついていかず、行進曲の足どりが前のめりに聞こえました。",
+"Fingers couldn't keep up with the speed, so the march step sounded rushed."
+],
+"0ad778d446": [
+"行進曲にしては足どりが重く、もう少しきびきびと進んでほしいところです。",
+"The step was heavy for a march; it should move a bit more briskly."
+],
+"cd91d46ff2": [
+"行進曲はテンポを揺らさず、一定の足どりで進むと引き締まります。",
+"A march stays tight when it keeps a steady step without pushing and pulling the tempo."
+],
+"80db47d8d9": [
+"第1組曲「シャコンヌ」",
+"First Suite: Chaconne"
+],
+"bfccb33365": [
+"ホルスト 吹奏楽のための第1組曲 変ホ長調 より「シャコンヌ」",
+"Holst · Chaconne from the First Suite in E-flat for Military Band"
+],
+"90dbad356e": [
+"G.ホルスト（1909年）",
+"G. Holst · 1909"
+],
+"fcb79c2f23": [
+"ホルストが吹奏楽のために書いた組曲の1曲目。低音で始まる8小節の主題を、金管の静かな和音、木管のなめらかな歌、軽やかなスタッカートと、受け持つ楽器を変えながらくり返し、最後は全員で堂々と吹き上げる。主題を受け渡すつながりと、静かなところの音色・音程が問われる。",
+"The first movement of the suite Holst wrote for wind band. An eight-bar theme that begins in the low instruments repeats again and again as it moves between instruments: quiet brass chords, smooth woodwind singing, light staccato. At the end the whole band plays it out grandly. It tests how smoothly the theme is handed on, and tone and pitch in the quiet passages."
+],
+"4053342226": [
+"音色・バランス・表現",
+"Tone · balance · expression"
+],
+"993d36d387": [
+"主題と、金管の静かな和音",
+"Theme and quiet brass chords"
+],
+"ebf36740d3": [
+"木管の歌と、軽やかな変奏",
+"Woodwind song and light variations"
+],
+"8703b4b4e1": [
+"変奏",
+"Variations"
+],
+"c671d57dff": [
+"全員で堂々と、終わりまで",
+"Full band, grandly, to the end"
+],
+"402eb2efcd": [
+"速さに指がついていかず、くり返す主題がせかせかと聞こえました。",
+"Fingers couldn't keep up with the speed, so the repeating theme sounded hurried."
+],
+"20cc665735": [
+"ゆっくりしたテンポで息が続かず、静かな和音が途中でやせて聞こえました。",
+"Breath ran short at the slow tempo, so the quiet chords thinned out midway."
+],
+"7f7a388368": [
+"主題の回の変わり目で息をとらず、受け渡しのつながりが聞き取りにくくなりました。",
+"No breath was taken where each round of the theme changes, so the handoffs were hard to follow."
+],
+"8c15db9fbc": [
+"「ダッタン人の踊り」",
+"Polovtsian Dances"
+],
+"699b9ef57a": [
+"ボロディン 歌劇《イーゴリ公》より「ダッタン人の踊り」",
+"Borodin · Polovtsian Dances from Prince Igor"
+],
+"92f95810ce": [
+"A.ボロディン（1890年）",
+"A. Borodin · 1890"
+],
+"d646b0b4a1": [
+"イ長調",
+"A major"
+],
+"5ce82dac2f": [
+"歌劇《イーゴリ公》で、とらわれの公をもてなすために踊られる音楽。オーボエの細い線で静かに始まり、娘たちのなめらかな歌を全員で大きく歌い上げたあと、細かい音がかけめぐる速い踊りへ。最後は全員が上りつめて熱く終わる。ゆっくり歌う表現と、速い指づかいの両方が問われる。",
+"Dance music from the opera Prince Igor, performed to entertain the captive prince. It begins quietly with a thin oboe line; the whole band sings out the maidens' smooth song, then comes a fast dance full of racing notes. At the end everyone climbs together to a fiery finish. It tests both slow, singing expression and fast fingers."
+],
+"b0fcd88fa4": [
+"表現・リズム・音色",
+"Expression · rhythm · tone"
+],
+"aec8d94d06": [
+"序奏と娘たちの踊り",
+"Introduction and maidens' dance"
+],
+"df79670744": [
+"娘たち",
+"Maidens"
+],
+"5d83c779db": [
+"速い踊り",
+"Fast dance"
+],
+"e57ef484c8": [
+"終わり（全員で上りつめる）",
+"Finale · everyone climbs together"
+],
+"f5abb1f906": [
+"速さに指がついていかず、速い踊りの細かい音がつぶれて聞こえました。",
+"Fingers couldn't keep up with the speed, so the quick notes of the fast dance were smeared."
+],
+"7eac5c9cf4": [
+"ゆっくりしたテンポで息が続かず、娘たちの踊りの歌が途中でやせて聞こえました。",
+"Breath ran short at the slow tempo, so the maidens' song thinned out midway."
+],
+"4c927e3b9d": [
+"娘たちの踊りの旋律をまっすぐ吹いてしまい、なめらかな歌い回しが聞こえにくくなりました。",
+"The maidens' melody was played too straight, so its smooth, singing turns were hard to hear."
+],
+"ffb8c60419": [
+"「山の魔王の宮殿にて」",
+"In the Hall of the Mountain King"
+],
+"ab20541bec": [
+"グリーグ 劇音楽《ペール・ギュント》第1組曲より「山の魔王の宮殿にて」",
+"Grieg · In the Hall of the Mountain King from Peer Gynt Suite No. 1"
+],
+"bc220c5c36": [
+"E.グリーグ（1876年）",
+"E. Grieg · 1876"
+],
+"a716285535": [
+"劇音楽《ペール・ギュント》で、山の魔王の広間にまぎれこんだペールを、トロルたちが取り囲む場面の音楽。低い楽器がこっそり歩くように始まり、同じ旋律をくり返すたびに楽器が増えて、だんだん速く、大きくなり、最後は全員で駆け抜ける。",
+"Incidental music for Peer Gynt: the scene where trolls surround Peer after he strays into the Mountain King's hall. The low instruments start out as if tiptoeing; each time the same melody repeats, more instruments join, faster and louder, until the whole band races to the end."
+],
+"188d3737bb": [
+"リズム・表現・音色",
+"Rhythm · expression · tone"
+],
+"a037ff9b55": [
+"しのび足（低い楽器から）",
+"Tiptoe · low instruments first"
+],
+"25b1544e96": [
+"しのび足",
+"Tiptoe"
+],
+"b1d044a210": [
+"だんだん近づく",
+"Coming closer"
+],
+"4eb51b2cca": [
+"魔王の広間（全員で駆け抜ける）",
+"The Mountain King's hall · the full band races on"
+],
+"9bf16eef60": [
+"魔王の広間",
+"The King's hall"
+],
+"68d91b44e1": [
+"速いテンポで、最後に速めていくところの8分音符がそろわず、駆け抜ける勢いがくずれました。",
+"At the fast tempo the eighth notes fell apart where the music speeds up at the end, and the rush lost its drive."
+],
+"c0c82ac532": [
+"ゆっくりしたテンポで、だんだん近づいてくる足音の勢いが出ませんでした。",
+"At the slow tempo, the approaching footsteps never built up momentum."
+],
+"be9fd0baab": [
+"同じ足どりで少しずつ速くなる曲なのに、テンポを揺らしすぎました。",
+"This piece speeds up little by little at the same step, but the tempo wavered too much."
+],
+"3e65edf97a": [
+"原曲は、ドヴォルザーク《新世界より》第2楽章、ベートーヴェン「歓喜の歌」、オッフェンバック「天国と地獄」、エルガー「威風堂々」、ヴェルディ「凱旋行進曲」、ヘンデル「見よ、勇者は帰る」、ホルスト「木星」、ブラームス「ハンガリー舞曲第5番」、チャイコフスキー「花のワルツ」・《白鳥の湖》より「情景」、ロッシーニ「ウィリアム・テル」序曲、ビゼー《カルメン》前奏曲、ワーグナー「ワルキューレの騎行」、ヴィヴァルディ「春」、パッヘルベル「カノン」、ビゼー《アルルの女》第2組曲より「メヌエット」、グルック「精霊の踊り」、スーザ「星条旗よ永遠なれ」、ホルスト「吹奏楽のための第1組曲」より「シャコンヌ」、ボロディン「ダッタン人の踊り」、グリーグ「山の魔王の宮殿にて」。パブリックドメインの総譜をもとに本作品用の吹奏楽へ編曲し、一部はPDMX（CC0）も参照しています。演奏は部員の力に応じて端末内で組み立てます。",
+"Original works: Dvořák's New World Symphony, second movement; Beethoven's Ode to Joy; Offenbach's Orpheus in the Underworld; Elgar's Pomp and Circumstance; Verdi's Triumphal March; Handel's See, the Conqu'ring Hero Comes; Holst's Jupiter; Brahms's Hungarian Dance No. 5; Tchaikovsky's Waltz of the Flowers and Swan Lake Scene; Rossini's William Tell Overture; Bizet's Carmen Prelude; Wagner's Ride of the Valkyries; Vivaldi's Spring; Pachelbel's Canon; the Menuet from Bizet's L'Arlésienne Suite No. 2; Gluck's Dance of the Blessed Spirits; Sousa's The Stars and Stripes Forever; the Chaconne from Holst's First Suite for Military Band; Borodin's Polovtsian Dances; and Grieg's In the Hall of the Mountain King. They were arranged for this game's wind band from public-domain full scores, with some reference to PDMX (CC0). Performances are generated on the device according to the members' abilities."
 ],
 "23d72c974d": [
 "フルートやダブルリード",

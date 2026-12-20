@@ -1,0 +1,49 @@
+3a82b8854e The Stars and Stripes Forever
+aefda018d4 Sousa · The Stars and Stripes Forever marşı
+2ed3e27631 J. P. Sousa · 1896
+310acaf298 Mi♭ majör (triodan itibaren La♭ majör)
+96b4fb1815 Pek çok marş yazan Sousa'nın en ünlü marşı. Hafif birinci marş, güçlü ikinci marş ve sessizce şarkı söyleyen trio finale götürür: pikolo tizde koşuştururken trombonların karşı ezgisi ve tüm bandonun ezgisi gururla çınlar. Düzenli ve birlikte atılan bir marş adımı ister.
+5f348971c2 İlk bölüm · birinci ve ikinci marş
+a2e1d3c5ae Trio
+c28777be55 Son şarkı · tüm bando
+c4555aef89 Parmaklar hıza yetişemedi, marş adımı aceleci duyuldu.
+0ad778d446 Bir marş için adım ağırdı; biraz daha çevik ilerlemeli.
+cd91d46ff2 Marş, tempoyu oynatmadan sabit adımla ilerlediğinde toparlanır.
+80db47d8d9 Birinci Süit: Chaconne
+bfccb33365 Holst · Askeri bando için Mi♭ Birinci Süit'ten Chaconne
+90dbad356e G. Holst · 1909
+fcb79c2f23 Holst'un nefesli çalgılar orkestrası için yazdığı süitin ilk bölümü. Bas çalgılarla başlayan sekiz ölçülük tema, çalgı değiştirerek tekrar tekrar gelir: bakır çalgıların yumuşak akorları, tahta çalgıların akıcı şarkısı, hafif staccato. Sonunda tüm bando onu görkemle çalar. Temanın akıcı biçimde devredilmesi ve sessiz yerlerde ton ile entonasyon önemlidir.
+4053342226 Ton · denge · ifade
+993d36d387 Tema ve bakırların yumuşak akorları
+ebf36740d3 Tahtaların şarkısı ve hafif varyasyonlar
+8703b4b4e1 Varyasyonlar
+c671d57dff Tüm bando görkemle sonuna kadar
+402eb2efcd Parmaklar hıza yetişemedi, tekrarlanan tema telaşlı duyuldu.
+20cc665735 Yavaş tempoda nefes yetmedi, yumuşak akorlar yarı yolda inceldi.
+7f7a388368 Temanın her turunun değiştiği yerde nefes alınmadı, devirler zor takip edildi.
+8c15db9fbc Polovtsi Dansları
+699b9ef57a Borodin · Prens İgor operasından Polovtsi Dansları
+92f95810ce A. Borodin · 1890
+d646b0b4a1 La majör
+5ce82dac2f Prens İgor operasında, esir prensi eğlendirmek için yapılan dansın müziği. İnce bir obua çizgisiyle sessizce başlar; tüm bando kızların akıcı şarkısını coşkuyla söyler, ardından koşuşan notalarla dolu hızlı bir dans gelir. Sonunda herkes birlikte yükselerek ateşli bir finalle biter. Hem yavaş, şarkı söyler gibi ifade hem de hızlı parmaklar ister.
+b0fcd88fa4 İfade · ritim · ton
+aec8d94d06 Giriş ve kızların dansı
+df79670744 Kızlar
+5d83c779db Hızlı dans
+e57ef484c8 Final · herkes birlikte yükselir
+f5abb1f906 Parmaklar hıza yetişemedi, hızlı dansın notaları birbirine karıştı.
+7eac5c9cf4 Yavaş tempoda nefes yetmedi, kızların şarkısı yarı yolda inceldi.
+4c927e3b9d Kızların ezgisi fazla düz çalındı, akıcı şarkı söyleyişi zor duyuldu.
+ffb8c60419 Dağ Kralının Sarayında
+ab20541bec Grieg · Peer Gynt 1 No.lu Süit'ten Dağ Kralının Sarayında
+bc220c5c36 E. Grieg · 1876
+a716285535 Peer Gynt oyunu için sahne müziği: dağ kralının salonuna yanlışlıkla giren Peer'i troller çevreler. Bas çalgılar parmak uçlarında yürür gibi başlar; aynı ezgi her tekrarlandığında yeni çalgılar katılır, giderek hızlanır ve güçlenir, sonunda tüm bando sona doğru koşar.
+188d3737bb Ritim · ifade · ton
+a037ff9b55 Parmak uçlarında · önce bas çalgılar
+25b1544e96 Parmak uçlarında
+b1d044a210 Gittikçe yaklaşıyor
+4eb51b2cca Kralın salonu · tüm bando koşuyor
+9bf16eef60 Kralın salonu
+68d91b44e1 Hızlı tempoda, sonda hızlanan yerde sekizlikler dağıldı ve koşunun gücü çöktü.
+c0c82ac532 Yavaş tempoda yaklaşan ayak sesleri bir türlü güç kazanamadı.
+be9fd0baab Eser aynı adımla yavaş yavaş hızlanır, ama tempo fazla oynadı.

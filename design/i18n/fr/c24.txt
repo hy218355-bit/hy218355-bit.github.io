@@ -1,0 +1,49 @@
+3a82b8854e The Stars and Stripes Forever
+aefda018d4 Sousa · The Stars and Stripes Forever (marche)
+2ed3e27631 J. P. Sousa · 1896
+310acaf298 Mi♭ majeur (La♭ majeur à partir du trio)
+96b4fb1815 La plus célèbre des nombreuses marches de Sousa. Une première marche légère, une deuxième marche vigoureuse et un trio qui chante doucement mènent au final : le piccolo virevolte dans l'aigu pendant que le contrechant des trombones et la mélodie de tout l'orchestre sonnent fièrement. Elle demande un pas de marche régulier et ensemble.
+5f348971c2 Première partie · 1re et 2e marches
+a2e1d3c5ae Trio
+c28777be55 Chant final · tout l'orchestre
+c4555aef89 Les doigts n'ont pas suivi la vitesse : le pas de la marche s'est précipité.
+0ad778d446 Le pas était lourd pour une marche ; il faudrait avancer plus vivement.
+cd91d46ff2 Une marche reste nette quand elle avance d'un pas régulier, sans bouger le tempo.
+80db47d8d9 Première suite : Chaconne
+bfccb33365 Holst · Chaconne, de la Première suite en mi♭ pour orchestre d'harmonie
+90dbad356e G. Holst · 1909
+fcb79c2f23 Le premier mouvement de la suite que Holst a écrite pour orchestre d'harmonie. Un thème de huit mesures qui commence dans les graves revient sans cesse en changeant d'instruments : accords doux des cuivres, chant souple des bois, staccato léger. À la fin, tout l'orchestre le joue avec grandeur. Elle demande des relais fluides du thème, ainsi qu'un beau timbre et une bonne justesse dans les passages doux.
+4053342226 Timbre · équilibre · expression
+993d36d387 Thème et accords doux des cuivres
+ebf36740d3 Chant des bois et variations légères
+8703b4b4e1 Variations
+c671d57dff Tout l'orchestre, avec grandeur, jusqu'à la fin
+402eb2efcd Les doigts n'ont pas suivi la vitesse : le thème répété a sonné pressé.
+20cc665735 Au tempo lent, le souffle a manqué et les accords doux se sont amincis en route.
+7f7a388368 Sans respiration aux changements de tour du thème, les relais étaient difficiles à suivre.
+8c15db9fbc Danses polovtsiennes
+699b9ef57a Borodine · Danses polovtsiennes, du Prince Igor
+92f95810ce A. Borodine · 1890
+d646b0b4a1 La majeur
+5ce82dac2f Musique de danse de l'opéra Le Prince Igor, pour divertir le prince captif. Elle commence doucement par une fine ligne de hautbois ; tout l'orchestre chante en grand le chant souple des jeunes filles, puis vient une danse rapide pleine de notes qui filent. À la fin, tous montent ensemble vers une conclusion ardente. Elle demande à la fois une expression lente et chantante et des doigts rapides.
+b0fcd88fa4 Expression · rythme · timbre
+aec8d94d06 Introduction et danse des jeunes filles
+df79670744 Jeunes filles
+5d83c779db Danse rapide
+e57ef484c8 Final · tous montent ensemble
+f5abb1f906 Les doigts n'ont pas suivi la vitesse : les notes rapides de la danse se sont brouillées.
+7eac5c9cf4 Au tempo lent, le souffle a manqué et le chant des jeunes filles s'est aminci en route.
+4c927e3b9d La mélodie des jeunes filles a été jouée trop droite : son chant souple s'entendait mal.
+ffb8c60419 Dans l'antre du roi de la montagne
+ab20541bec Grieg · Dans l'antre du roi de la montagne, de la suite n° 1 de Peer Gynt
+bc220c5c36 E. Grieg · 1876
+a716285535 Musique de scène pour Peer Gynt : les trolls encerclent Peer, égaré dans la salle du roi de la montagne. Les graves commencent comme sur la pointe des pieds ; à chaque reprise de la même mélodie, de nouveaux instruments s'ajoutent, de plus en plus vite et fort, jusqu'à ce que tout l'orchestre file vers la fin.
+188d3737bb Rythme · expression · timbre
+a037ff9b55 Pointe des pieds · d'abord les graves
+25b1544e96 Pointe des pieds
+b1d044a210 De plus en plus près
+4eb51b2cca La salle du roi · tout l'orchestre s'emballe
+9bf16eef60 La salle du roi
+68d91b44e1 Au tempo rapide, les croches se sont désunies là où la musique accélère à la fin, et l'élan s'est effondré.
+c0c82ac532 Au tempo lent, les pas qui approchent n'ont jamais pris d'élan.
+be9fd0baab Ce morceau accélère peu à peu au même pas, mais le tempo a trop bougé.

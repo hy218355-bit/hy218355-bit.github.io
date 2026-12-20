@@ -1,0 +1,49 @@
+3a82b8854e The Stars and Stripes Forever
+aefda018d4 Sousa · Mars The Stars and Stripes Forever
+2ed3e27631 J. P. Sousa · 1896
+310acaf298 E♭ mayor (A♭ mayor mulai trio)
+96b4fb1815 Mars paling terkenal dari Sousa, yang menulis sangat banyak mars. Setelah mars pertama yang ringan, mars kedua yang kuat, dan trio yang bernyanyi pelan, tibalah bagian akhir: piccolo berlarian di nada tinggi sementara melodi tandingan trombon dan melodi seluruh band berbunyi gagah. Menuntut langkah mars yang mantap dan kompak.
+5f348971c2 Bagian pertama · mars pertama dan kedua
+a2e1d3c5ae Trio
+c28777be55 Lagu terakhir · seluruh band
+c4555aef89 Jari tidak bisa mengikuti kecepatan, sehingga langkah mars terdengar terburu-buru.
+0ad778d446 Langkahnya terlalu berat untuk sebuah mars; sebaiknya maju sedikit lebih lincah.
+cd91d46ff2 Mars terdengar rapi jika maju dengan langkah tetap tanpa menggoyang tempo.
+80db47d8d9 Suite Pertama: Chaconne
+bfccb33365 Holst · Chaconne dari First Suite in E♭ untuk band militer
+90dbad356e G. Holst · 1909
+fcb79c2f23 Bagian pertama dari suite yang ditulis Holst untuk band tiup. Tema delapan birama yang dimulai di nada rendah diulang terus sambil berganti alat musik: akor lembut brass, nyanyian halus woodwind, staccato ringan. Di akhir, seluruh band memainkannya dengan megah. Menuntut sambungan yang mulus saat tema diserahkan, serta warna suara dan nada di bagian lembut.
+4053342226 Warna suara · keseimbangan · ekspresi
+993d36d387 Tema dan akor lembut brass
+ebf36740d3 Nyanyian woodwind dan variasi ringan
+8703b4b4e1 Variasi
+c671d57dff Seluruh band dengan megah sampai akhir
+402eb2efcd Jari tidak bisa mengikuti kecepatan, sehingga tema yang berulang terdengar tergesa-gesa.
+20cc665735 Pada tempo lambat napas tidak cukup, sehingga akor lembut menipis di tengah jalan.
+7f7a388368 Tidak ada tarikan napas di pergantian putaran tema, sehingga perpindahannya sulit diikuti.
+8c15db9fbc Polovtsian Dances
+699b9ef57a Borodin · Polovtsian Dances dari opera Prince Igor
+92f95810ce A. Borodin · 1890
+d646b0b4a1 A mayor
+5ce82dac2f Musik tari dari opera Prince Igor, untuk menjamu sang pangeran tawanan. Dimulai pelan dengan garis oboe yang tipis; seluruh band menyanyikan lagu halus para gadis dengan lantang, lalu datang tarian cepat penuh nada yang berlarian. Di akhir semuanya naik bersama menuju penutup yang membara. Menuntut ekspresi lambat yang bernyanyi sekaligus jari yang cepat.
+b0fcd88fa4 Ekspresi · ritme · warna suara
+aec8d94d06 Pembukaan dan tarian para gadis
+df79670744 Para gadis
+5d83c779db Tarian cepat
+e57ef484c8 Akhir · semuanya naik bersama
+f5abb1f906 Jari tidak bisa mengikuti kecepatan, sehingga nada-nada cepat tarian terdengar kabur.
+7eac5c9cf4 Pada tempo lambat napas tidak cukup, sehingga lagu para gadis menipis di tengah jalan.
+4c927e3b9d Melodi para gadis dimainkan terlalu datar, sehingga alunan nyanyiannya yang halus sulit terdengar.
+ffb8c60419 In the Hall of the Mountain King
+ab20541bec Grieg · In the Hall of the Mountain King dari Peer Gynt Suite No. 1
+bc220c5c36 E. Grieg · 1876
+a716285535 Musik panggung untuk Peer Gynt: para troll mengepung Peer yang tersesat ke aula Raja Gunung. Alat musik rendah mulai seperti berjingkat; setiap kali melodi yang sama diulang, alat musik bertambah, makin cepat dan makin keras, hingga seluruh band berlari menuju akhir.
+188d3737bb Ritme · ekspresi · warna suara
+a037ff9b55 Berjingkat · mulai dari nada rendah
+25b1544e96 Berjingkat
+b1d044a210 Makin dekat
+4eb51b2cca Aula Raja Gunung · seluruh band berlari
+9bf16eef60 Aula Raja Gunung
+68d91b44e1 Pada tempo cepat, not seperdelapan tidak kompak di bagian yang makin cepat di akhir, dan dorongannya runtuh.
+c0c82ac532 Pada tempo lambat, langkah kaki yang mendekat tidak pernah mendapat dorongan.
+be9fd0baab Lagu ini makin cepat sedikit demi sedikit dengan langkah yang sama, tetapi temponya terlalu goyah.

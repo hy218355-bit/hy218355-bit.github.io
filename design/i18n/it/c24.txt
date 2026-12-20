@@ -1,0 +1,49 @@
+3a82b8854e The Stars and Stripes Forever
+aefda018d4 Sousa · The Stars and Stripes Forever (marcia)
+2ed3e27631 J. P. Sousa · 1896
+310acaf298 Mi♭ maggiore (La♭ maggiore dal trio)
+96b4fb1815 La più famosa delle tante marce di Sousa. Dopo una prima marcia leggera, una seconda marcia vigorosa e un trio che canta piano, arriva il finale: l'ottavino corre nell'acuto mentre il controcanto dei tromboni e la melodia di tutta la banda risuonano fieri. Richiede un passo di marcia regolare e compatto.
+5f348971c2 Prima parte · prima e seconda marcia
+a2e1d3c5ae Trio
+c28777be55 Canto finale · tutta la banda
+c4555aef89 Le dita non hanno tenuto la velocità e il passo della marcia è sembrato affrettato.
+0ad778d446 Il passo era pesante per una marcia; dovrebbe procedere con più brio.
+cd91d46ff2 Una marcia resta compatta se avanza con passo costante, senza far oscillare il tempo.
+80db47d8d9 Prima suite: Ciaccona
+bfccb33365 Holst · Ciaccona dalla Prima suite in Mi♭ per banda militare
+90dbad356e G. Holst · 1909
+fcb79c2f23 Il primo movimento della suite che Holst scrisse per banda. Un tema di otto battute che parte dai bassi si ripete più volte cambiando strumenti: accordi morbidi degli ottoni, canto fluido dei legni, staccato leggero. Alla fine tutta la banda lo suona con grandezza. Richiede continuità nel passarsi il tema, e timbro e intonazione nei passaggi piano.
+4053342226 Timbro · equilibrio · espressione
+993d36d387 Tema e accordi morbidi degli ottoni
+ebf36740d3 Canto dei legni e variazioni leggere
+8703b4b4e1 Variazioni
+c671d57dff Tutta la banda, con grandezza, fino alla fine
+402eb2efcd Le dita non hanno tenuto la velocità e il tema ripetuto è sembrato frettoloso.
+20cc665735 A tempo lento è mancato il fiato e gli accordi piano si sono assottigliati a metà.
+7f7a388368 Non si è respirato ai cambi di giro del tema, e i passaggi erano difficili da seguire.
+8c15db9fbc Danze polovesiane
+699b9ef57a Borodin · Danze polovesiane dal Principe Igor
+92f95810ce A. Borodin · 1890
+d646b0b4a1 La maggiore
+5ce82dac2f Musica di danza dall'opera Il principe Igor, per intrattenere il principe prigioniero. Inizia piano con una sottile linea d'oboe; tutta la banda canta in grande la dolce melodia delle fanciulle, poi arriva una danza veloce piena di note che corrono. Alla fine tutti salgono insieme fino a una chiusa ardente. Richiede sia un'espressione lenta e cantabile sia dita veloci.
+b0fcd88fa4 Espressione · ritmo · timbro
+aec8d94d06 Introduzione e danza delle fanciulle
+df79670744 Fanciulle
+5d83c779db Danza veloce
+e57ef484c8 Finale · tutti salgono insieme
+f5abb1f906 Le dita non hanno tenuto la velocità e le note rapide della danza si sono impastate.
+7eac5c9cf4 A tempo lento è mancato il fiato e il canto delle fanciulle si è assottigliato a metà.
+4c927e3b9d La melodia delle fanciulle è stata suonata troppo dritta e il suo canto fluido si sentiva poco.
+ffb8c60419 Nell'antro del re della montagna
+ab20541bec Grieg · Nell'antro del re della montagna dalla Suite n. 1 del Peer Gynt
+bc220c5c36 E. Grieg · 1876
+a716285535 Musiche di scena per Peer Gynt: i troll circondano Peer, finito nella sala del re della montagna. I bassi iniziano come in punta di piedi; a ogni ripetizione della stessa melodia si aggiungono strumenti, sempre più veloce e più forte, finché tutta la banda corre verso la fine.
+188d3737bb Ritmo · espressione · timbro
+a037ff9b55 In punta di piedi · prima i bassi
+25b1544e96 In punta di piedi
+b1d044a210 Sempre più vicino
+4eb51b2cca La sala del re · tutta la banda di corsa
+9bf16eef60 La sala del re
+68d91b44e1 A tempo veloce le crome si sono sfasate dove la musica accelera alla fine, e lo slancio è crollato.
+c0c82ac532 A tempo lento i passi che si avvicinano non hanno mai preso slancio.
+be9fd0baab Il brano accelera poco a poco con lo stesso passo, ma il tempo ha oscillato troppo.

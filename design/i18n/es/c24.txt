@@ -1,0 +1,49 @@
+3a82b8854e The Stars and Stripes Forever
+aefda018d4 Sousa · The Stars and Stripes Forever (marcha)
+2ed3e27631 J. P. Sousa · 1896
+310acaf298 Mi♭ mayor (La♭ mayor desde el trío)
+96b4fb1815 La marcha más famosa de Sousa, que escribió muchísimas. Tras una primera marcha ligera, una segunda marcha enérgica y un trío que canta en voz baja, llega el final: el flautín corretea en el agudo mientras el contracanto de los trombones y la melodía de toda la banda suenan con grandeza. Pone a prueba un paso de marcha firme y conjunto.
+5f348971c2 Primera parte · primera y segunda marcha
+a2e1d3c5ae Trío
+c28777be55 Canto final · toda la banda
+c4555aef89 Los dedos no siguieron la velocidad y el paso de la marcha sonó precipitado.
+0ad778d446 El paso era pesado para una marcha; debería avanzar con más agilidad.
+cd91d46ff2 Una marcha suena firme si avanza con paso constante, sin mover el tempo.
+80db47d8d9 Primera suite: Chacona
+bfccb33365 Holst · Chacona de la Primera suite en Mi♭ para banda militar
+90dbad356e G. Holst · 1909
+fcb79c2f23 El primer movimiento de la suite que Holst escribió para banda. Un tema de ocho compases que empieza en los graves se repite una y otra vez cambiando de instrumentos: acordes suaves de los metales, canto fluido de las maderas, staccato ligero. Al final, toda la banda lo toca con grandeza. Pone a prueba la continuidad al pasar el tema, y el timbre y la afinación en los pasajes suaves.
+4053342226 Timbre · equilibrio · expresión
+993d36d387 Tema y acordes suaves de los metales
+ebf36740d3 Canto de las maderas y variaciones ligeras
+8703b4b4e1 Variaciones
+c671d57dff Toda la banda, con grandeza, hasta el final
+402eb2efcd Los dedos no siguieron la velocidad y el tema repetido sonó apresurado.
+20cc665735 A tempo lento faltó el aire y los acordes suaves se adelgazaron a mitad.
+7f7a388368 No se respiró donde cambia cada vuelta del tema y costó seguir el relevo.
+8c15db9fbc Danzas polovtsianas
+699b9ef57a Borodin · Danzas polovtsianas, de El príncipe Ígor
+92f95810ce A. Borodin · 1890
+d646b0b4a1 La mayor
+5ce82dac2f Música de baile de la ópera El príncipe Ígor, para agasajar al príncipe cautivo. Empieza en silencio con una fina línea de oboe; toda la banda canta a lo grande la melodía suave de las doncellas y luego llega una danza rápida llena de notas veloces. Al final todos suben juntos hasta un cierre ardiente. Pone a prueba tanto la expresión lenta y cantada como los dedos rápidos.
+b0fcd88fa4 Expresión · ritmo · timbre
+aec8d94d06 Introducción y danza de las doncellas
+df79670744 Doncellas
+5d83c779db Danza rápida
+e57ef484c8 Final · todos suben juntos
+f5abb1f906 Los dedos no siguieron la velocidad y las notas rápidas de la danza sonaron borrosas.
+7eac5c9cf4 A tempo lento faltó el aire y el canto de las doncellas se adelgazó a mitad.
+4c927e3b9d La melodía de las doncellas sonó demasiado recta y costó oír su canto fluido.
+ffb8c60419 En la gruta del rey de la montaña
+ab20541bec Grieg · En la gruta del rey de la montaña, de la Suite n.º 1 de Peer Gynt
+bc220c5c36 E. Grieg · 1876
+a716285535 Música incidental de Peer Gynt: la escena en que los trols rodean a Peer cuando se mete en la sala del rey de la montaña. Los graves empiezan como de puntillas; cada vez que se repite la melodía se suman instrumentos, cada vez más rápido y más fuerte, hasta que toda la banda corre hacia el final.
+188d3737bb Ritmo · expresión · timbre
+a037ff9b55 De puntillas · primero los graves
+25b1544e96 De puntillas
+b1d044a210 Cada vez más cerca
+4eb51b2cca La sala del rey · toda la banda a la carrera
+9bf16eef60 La sala del rey
+68d91b44e1 A tempo rápido las corcheas no cuadraron donde la música acelera al final y la carrera perdió fuerza.
+c0c82ac532 A tempo lento, los pasos que se acercan nunca tomaron impulso.
+be9fd0baab La obra acelera poco a poco con el mismo paso, pero el tempo osciló demasiado.

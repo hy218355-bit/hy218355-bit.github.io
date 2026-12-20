@@ -1,0 +1,49 @@
+3a82b8854e The Stars and Stripes Forever
+aefda018d4 Sousa · The Stars and Stripes Forever (marcha)
+2ed3e27631 J. P. Sousa · 1896
+310acaf298 Mi♭ maior (Lá♭ maior a partir do trio)
+96b4fb1815 A marcha mais famosa de Sousa, que escreveu muitíssimas. Depois de uma primeira marcha leve, uma segunda marcha vigorosa e um trio que canta baixinho, vem o final: o flautim corre no agudo enquanto o contracanto dos trombones e a melodia da banda inteira soam com imponência. Exige um passo de marcha firme e junto.
+5f348971c2 Primeira parte · primeira e segunda marchas
+a2e1d3c5ae Trio
+c28777be55 Canto final · banda inteira
+c4555aef89 Os dedos não acompanharam a velocidade, e o passo da marcha soou apressado.
+0ad778d446 O passo ficou pesado para uma marcha; deveria seguir com mais agilidade.
+cd91d46ff2 Uma marcha fica firme quando segue com passo constante, sem balançar o tempo.
+80db47d8d9 Primeira suíte: Chacona
+bfccb33365 Holst · Chacona da Primeira suíte em Mi♭ para banda militar
+90dbad356e G. Holst · 1909
+fcb79c2f23 O primeiro movimento da suíte que Holst escreveu para banda. Um tema de oito compassos que começa nos graves se repete várias vezes trocando de instrumentos: acordes suaves dos metais, canto fluido das madeiras, staccato leve. No fim, a banda inteira o toca com imponência. Exige continuidade ao passar o tema, e timbre e afinação nos trechos suaves.
+4053342226 Timbre · equilíbrio · expressão
+993d36d387 Tema e acordes suaves dos metais
+ebf36740d3 Canto das madeiras e variações leves
+8703b4b4e1 Variações
+c671d57dff Banda inteira, com imponência, até o fim
+402eb2efcd Os dedos não acompanharam a velocidade, e o tema repetido soou afobado.
+20cc665735 No tempo lento faltou fôlego, e os acordes suaves afinaram no meio.
+7f7a388368 Não houve respiração onde cada volta do tema muda, e a passagem ficou difícil de acompanhar.
+8c15db9fbc Danças polovtsianas
+699b9ef57a Borodin · Danças polovtsianas, de O príncipe Igor
+92f95810ce A. Borodin · 1890
+d646b0b4a1 Lá maior
+5ce82dac2f Música de dança da ópera O príncipe Igor, para entreter o príncipe prisioneiro. Começa quieta com uma linha fina de oboé; a banda inteira canta em grande a melodia suave das donzelas e depois vem uma dança rápida cheia de notas velozes. No fim todos sobem juntos até um final ardente. Exige tanto expressão lenta e cantada quanto dedos rápidos.
+b0fcd88fa4 Expressão · ritmo · timbre
+aec8d94d06 Introdução e dança das donzelas
+df79670744 Donzelas
+5d83c779db Dança rápida
+e57ef484c8 Final · todos sobem juntos
+f5abb1f906 Os dedos não acompanharam a velocidade, e as notas rápidas da dança ficaram borradas.
+7eac5c9cf4 No tempo lento faltou fôlego, e o canto das donzelas afinou no meio.
+4c927e3b9d A melodia das donzelas soou reta demais, e seu canto fluido ficou difícil de ouvir.
+ffb8c60419 Na gruta do rei da montanha
+ab20541bec Grieg · Na gruta do rei da montanha, da Suíte nº 1 de Peer Gynt
+bc220c5c36 E. Grieg · 1876
+a716285535 Música de cena para Peer Gynt: os trolls cercam Peer depois que ele se perde no salão do rei da montanha. Os graves começam como na ponta dos pés; a cada repetição da mesma melodia entram mais instrumentos, cada vez mais rápido e mais forte, até a banda inteira disparar rumo ao fim.
+188d3737bb Ritmo · expressão · timbre
+a037ff9b55 Na ponta dos pés · primeiro os graves
+25b1544e96 Na ponta dos pés
+b1d044a210 Cada vez mais perto
+4eb51b2cca O salão do rei · a banda inteira dispara
+9bf16eef60 O salão do rei
+68d91b44e1 No tempo rápido, as colcheias se desencontraram onde a música acelera no fim, e o embalo desmoronou.
+c0c82ac532 No tempo lento, os passos que se aproximam nunca ganharam impulso.
+be9fd0baab A peça acelera aos poucos no mesmo passo, mas o tempo oscilou demais.

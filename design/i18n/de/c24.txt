@@ -1,0 +1,49 @@
+3a82b8854e The Stars and Stripes Forever
+aefda018d4 Sousa · Marsch „The Stars and Stripes Forever“
+2ed3e27631 J. P. Sousa · 1896
+310acaf298 Es-Dur (ab dem Trio As-Dur)
+96b4fb1815 Der berühmteste der vielen Märsche von Sousa. Auf einen leichten ersten Teil, einen kräftigen zweiten Teil und ein leise singendes Trio folgt das Finale: Die Piccoloflöte wirbelt in der Höhe, während die Gegenmelodie der Posaunen und die Melodie der ganzen Band stolz erklingen. Gefragt ist ein gleichmäßiger, gemeinsamer Marschschritt.
+5f348971c2 Erster Teil · 1. und 2. Marschteil
+a2e1d3c5ae Trio
+c28777be55 Schlussgesang · ganze Band
+c4555aef89 Die Finger kamen beim Tempo nicht mit, der Marschschritt klang überhastet.
+0ad778d446 Für einen Marsch war der Schritt schwer; er sollte etwas zügiger vorangehen.
+cd91d46ff2 Ein Marsch wirkt straff, wenn er ohne Temposchwankungen gleichmäßig voranschreitet.
+80db47d8d9 Erste Suite: Chaconne
+bfccb33365 Holst · Chaconne aus der Ersten Suite in Es für Militärkapelle
+90dbad356e G. Holst · 1909
+fcb79c2f23 Der erste Satz der Suite, die Holst für Blasorchester schrieb. Ein achttaktiges Thema, das in den tiefen Instrumenten beginnt, kehrt immer wieder und wechselt dabei die Instrumente: leise Blechbläserakkorde, fließender Gesang der Holzbläser, leichtes Staccato. Am Ende spielt es die ganze Band prachtvoll. Gefragt sind nahtlose Übergaben des Themas sowie Klang und Intonation in den leisen Stellen.
+4053342226 Klang · Balance · Ausdruck
+993d36d387 Thema und leise Blechbläserakkorde
+ebf36740d3 Holzbläsergesang und leichte Variationen
+8703b4b4e1 Variationen
+c671d57dff Die ganze Band prachtvoll bis zum Schluss
+402eb2efcd Die Finger kamen beim Tempo nicht mit, das wiederkehrende Thema klang gehetzt.
+20cc665735 Im langsamen Tempo reichte der Atem nicht, die leisen Akkorde wurden unterwegs dünn.
+7f7a388368 An den Wechseln der Themendurchgänge wurde nicht geatmet, die Übergaben waren schwer zu verfolgen.
+8c15db9fbc Polowetzer Tänze
+699b9ef57a Borodin · Polowetzer Tänze aus „Fürst Igor“
+92f95810ce A. Borodin · 1890
+d646b0b4a1 A-Dur
+5ce82dac2f Tanzmusik aus der Oper „Fürst Igor“, mit der der gefangene Fürst unterhalten wird. Sie beginnt leise mit einer dünnen Oboenlinie; die ganze Band singt das sanfte Lied der Mädchen groß aus, dann folgt ein schneller Tanz voller rasender Töne. Am Ende steigern sich alle gemeinsam zu einem feurigen Schluss. Gefragt sind langsames, singendes Spiel und schnelle Finger zugleich.
+b0fcd88fa4 Ausdruck · Rhythmus · Klang
+aec8d94d06 Einleitung und Tanz der Mädchen
+df79670744 Mädchen
+5d83c779db Schneller Tanz
+e57ef484c8 Schluss · alle steigern sich gemeinsam
+f5abb1f906 Die Finger kamen beim Tempo nicht mit, die schnellen Töne des Tanzes verschwammen.
+7eac5c9cf4 Im langsamen Tempo reichte der Atem nicht, das Lied der Mädchen wurde unterwegs dünn.
+4c927e3b9d Die Melodie der Mädchen klang zu gerade, ihre fließenden Wendungen waren kaum zu hören.
+ffb8c60419 In der Halle des Bergkönigs
+ab20541bec Grieg · In der Halle des Bergkönigs aus der „Peer-Gynt-Suite Nr. 1“
+bc220c5c36 E. Grieg · 1876
+a716285535 Schauspielmusik zu „Peer Gynt“: Trolle umringen Peer, der sich in die Halle des Bergkönigs verirrt hat. Die tiefen Instrumente beginnen wie auf Zehenspitzen; mit jeder Wiederholung derselben Melodie kommen Instrumente hinzu, es wird schneller und lauter, bis die ganze Band zum Schluss rast.
+188d3737bb Rhythmus · Ausdruck · Klang
+a037ff9b55 Auf Zehenspitzen · zuerst die tiefen Instrumente
+25b1544e96 Auf Zehenspitzen
+b1d044a210 Immer näher
+4eb51b2cca Die Halle des Bergkönigs · die ganze Band rast
+9bf16eef60 Halle des Bergkönigs
+68d91b44e1 Im schnellen Tempo fielen die Achtel dort auseinander, wo die Musik am Ende beschleunigt, und der Schwung brach ein.
+c0c82ac532 Im langsamen Tempo kamen die näher rückenden Schritte nie in Fahrt.
+be9fd0baab Das Stück wird im gleichen Schritt allmählich schneller, doch das Tempo schwankte zu sehr.
