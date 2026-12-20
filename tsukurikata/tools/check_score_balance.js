@@ -7,8 +7,8 @@ const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const pieces=[...html.matchAll(/src="js\/(pieces\/[^"?]+)\.js/g)].map(m=>m[1]);
 for(const f of ['util','instruments','venues','scores',...pieces,'band','game'])vm.runInContext(fs.readFileSync(path.join(root,'js',f+'.js'),'utf8'),ctx,{filename:f+'.js'});
 vm.runInContext(`
-const before={largo:1,ode:.96,galop:.99,pomp:.98,aida:.96,hero:1,holst:.97,hungarian:.96,flowers:.96,tell:.96,carmen:.96,valkyrie:.96,swan:.97,spring:.97,canon:.98,menuet:.96,seirei:.98,stars:.97};
-assert.equal(PIECE_IDS.length,18);
+const before={largo:1,ode:.96,galop:.99,pomp:.98,aida:.96,hero:1,holst:.97,hungarian:.96,flowers:.96,tell:.96,carmen:.96,valkyrie:.96,swan:.97,spring:.97,canon:.98,menuet:.96,seirei:.98,stars:.97,suite1:.955};
+assert.equal(PIECE_IDS.length,19);
 for(const id of PIECE_IDS){
  const pc=PIECES[id],after=pc.ceiling,level=pc.readDifficulty,load=readingLoad(id);
  assert.ok(after>0&&after<=before[id]);
