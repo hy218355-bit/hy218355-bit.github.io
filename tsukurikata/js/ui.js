@@ -2229,12 +2229,11 @@ function showCdMember(id){
   }
   const C = tok(), mood = (CD.perf?.mental || []).find(x => x.mid === m.id)?.kind;
   const plays = CD.sounding?.has(m.id), solo = U.solo === `member:${m.id}`;
-  el.innerHTML = `<div class="cm-head">${memberFace(m,54,{mood})}<span><b id="cdMemberName">${esc(m.name)}</b><small>${m.grade}年・${esc(PART_LABEL[SEAT[m.seat].part])}${m.title ? '・' + esc(m.title) : ''}</small></span><button class="btn small quiet" type="button" data-cdm="close">閉じる</button></div>
+  el.innerHTML = `${memberBody(m,196)}<div class="cm-main"><div class="cm-head"><span><b id="cdMemberName">${esc(m.name)}</b><small>${m.grade}年・${esc(PART_LABEL[SEAT[m.seat].part])}${m.title ? '・' + esc(m.title) : ''}</small></span><button class="help-button cm-close" type="button" data-cdm="close" aria-label="閉じる">${uiIcon('close')}</button></div>
     ${plays ? `<div class="row"><button class="btn small" type="button" data-cdm="solo" aria-pressed="${solo}">${solo ? '全員の音にもどす' : 'この子の音だけ聴く'}</button></div>` : ''}
     <p class="cm-say">${esc(plays?memberSays(m,CD.perf.pieceId):'「みんなの音を、よく聴いています」')}</p>
     <div class="cm-stats">${STAT_KEYS.map(k => `<span class="cm-st">${STAT_LABEL[k]}<span class="track"><span class="fill" style="width:${clamp(m.stats[k], 0, 100)}%;background:${skillColor(C, m.stats[k])}"></span></span>${rankBadge(m.stats[k])}</span>`).join('')}</div>
-    <p class="cm-note">本番の強さ ${rankBadge(m.mental ?? 40)}${mood === 'zone' ? '・今日は、いつも以上の音が出ている' : mood === 'freeze' ? '・今日は、緊張で頭が真っ白になっている' : ''}${plays ? '' : '・この曲は休み'}${skillChips(m)}</p>
-    `;
+    <p class="cm-note">本番の強さ ${rankBadge(m.mental ?? 40)}${mood === 'zone' ? '・今日は、いつも以上の音が出ている' : mood === 'freeze' ? '・今日は、緊張で頭が真っ白になっている' : ''}${plays ? '' : '・この曲は休み'}${skillChips(m)}</p></div>`;
   el.hidden = false;
   if(CD.phase==='watch')el.querySelector('[data-cdm="close"]').focus({preventScroll:true});
   if(CD.phase==='watch'&&narrow.matches)el.scrollIntoView({block:'nearest',behavior:!fxCalm()&&U.fxMode==='full'?'smooth':'auto'});
