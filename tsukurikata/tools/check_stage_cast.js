@@ -8,7 +8,7 @@ const ui=fs.readFileSync(path.join(root,'js/ui.js'),'utf8'),conduct=fs.readFileS
 vm.runInContext('let S;const CD={};',ctx);
 vm.runInContext(ui.slice(ui.indexOf('const STAGE_PERFORMERS ='),ui.indexOf('function levelAt(')),ctx);
 vm.runInContext(conduct.slice(conduct.indexOf('function stagePerformance('),conduct.indexOf('// stage を渡すと')),ctx);
-vm.runInContext(ui.slice(ui.indexOf('function memberSays('),ui.indexOf('function closeMemberNameForm(')),ctx);
+vm.runInContext(ui.slice(ui.indexOf('function memberLines('),ui.indexOf('function closeMemberNameForm(')),ctx);
 vm.runInContext(`
 let silent=0,checked=0;
 for(const pieceId of PIECE_IDS){

@@ -20,7 +20,8 @@
 /* Layout: 合奏室。上に部の垂れ幕と週カレンダー、左にステージ（座席・譜面台）、右にホワイトボード（実力・診断・今週・日誌）、下に名簿と部の歴史 */
 :root{
   --paper:#F0EEE5;
-  --veil:#0B141BB3; /* 全身を大きく出すときの、裏の暗さ。ライトもダークも同じ */
+  /* 部員が飛び出したときの、裏の暗さ・舞台の明かり・暗い所と紙の上の文字。ライトもダークも同じ */
+  --veil:#0B141BC4; --spot:#FFE3A8; --on-veil:#FBF6EC; --on-face-paper:#22323B;
   --face-paper:#FBF6EC; /* 部員の絵の背景。絵に合わせて、ライトもダークも同じ */
   --sheet:#FFFCF5;
   --sheet-soft:#E8EBDF;
@@ -1112,16 +1113,31 @@ button.wr-person:focus-visible{outline:2px solid var(--brass);outline-offset:2px
 .ui-icon{display:inline-block;flex:none;width:1.1em;height:1.1em;vertical-align:-.13em;color:inherit}.brand-mark{width:23px;height:29px;vertical-align:-7px;margin-right:8px;color:var(--room-soft)}.btn .ui-icon{width:17px;height:17px}.tabbar .ui-icon{width:22px;height:22px}.mini-stop .ui-icon{width:16px;height:16px}.rk.up::after{content:none}.rk>.ui-icon{position:absolute;top:-9px;right:-5px;width:11px;height:11px;color:var(--good);stroke-width:3}.psecd>summary::after{content:'';width:8px;height:8px;border-right:1.5px solid var(--ink-soft);border-bottom:1.5px solid var(--ink-soft);transform:rotate(45deg);margin:0 4px 4px}.psecd[open]>summary::after{transform:rotate(225deg);margin-bottom:0}
 /* 部員の顔：同じidのSVGは使い回す。小さい行では名前を折り返さない。 */
 .member-face{display:inline-block;width:var(--face-size,36px);height:var(--face-size,36px);flex:none;border-radius:8px;background-color:var(--sheet-soft);background-repeat:no-repeat;vertical-align:middle}.member-body{display:block;flex:none;height:var(--body-height,264px);aspect-ratio:330/792;border-radius:12px;background-color:var(--face-paper);background-repeat:no-repeat;background-size:300% 100%}.member-face[data-face],.member-body[data-body],.pm .who,.story-person{cursor:pointer;-webkit-tap-highlight-color:transparent}
-.member-peek{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px));background:var(--veil);color:var(--ink);cursor:pointer;touch-action:none;overflow:hidden;-webkit-tap-highlight-color:transparent}
+.member-peek{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:calc(62px + env(safe-area-inset-top,0px)) 16px calc(14px + env(safe-area-inset-bottom,0px));background:var(--veil);color:var(--on-veil);cursor:pointer;touch-action:none;overflow:hidden;-webkit-tap-highlight-color:transparent}
 .member-peek[open]{display:grid;place-items:center}
 .member-peek::backdrop{background:none}
-.peek-card{--peek-body:min(68vh,560px,calc((100vw - 72px)*2.4));display:grid;justify-items:center;gap:4px;max-width:100%;padding:14px 20px 16px;border-radius:20px;background:var(--sheet);box-shadow:0 24px 60px -18px var(--veil)}
-.peek-card .member-body{height:var(--peek-body);border-radius:14px}
-.peek-card b{margin-top:8px;font-size:20px;line-height:1.4;text-align:center;overflow-wrap:anywhere}
-.peek-card small{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-soft)}.peek-card small .instrument-icon{width:20px;height:20px;color:var(--brass)}
-.member-peek .peek-close{position:absolute;right:calc(12px + env(safe-area-inset-right,0px));top:calc(12px + env(safe-area-inset-top,0px));width:44px;height:44px;background:var(--sheet)}
-.member-peek[data-motion=full] .peek-card{animation:peek-in .34s cubic-bezier(.2,.9,.3,1.25)}.member-peek[data-motion=full]{animation:peek-veil .2s ease-out}
-@keyframes peek-in{from{opacity:0;transform:translateY(34px) scale(.86)}}@keyframes peek-veil{from{opacity:0}}
+html.peeking :is(#cdMember,#memberCard){visibility:hidden}
+.peek-stage{--peek-body:min(58vh,520px,calc((100vw - 96px)*2.4));position:relative;display:grid;justify-items:center;gap:10px;width:100%;padding-top:80px}
+.peek-beam{position:absolute;left:50%;bottom:0;width:calc(var(--peek-body)*1.05);height:120vh;margin-left:calc(var(--peek-body)*-.525);pointer-events:none;background:linear-gradient(to top,transparent 5%,color-mix(in srgb,var(--spot) 34%,transparent) 14%,color-mix(in srgb,var(--spot) 13%,transparent) 62%,transparent);clip-path:polygon(42% 0,58% 0,100% 94%,82% 100%,18% 100%,0 94%)}
+.peek-say{position:absolute;z-index:1;left:50%;bottom:calc(100% - 68px);translate:-50% 0;width:max-content;max-width:min(340px,100%);margin:0;padding:9px 14px;border-radius:16px;background:var(--face-paper);color:var(--on-face-paper);font-family:var(--f-hand);font-size:14.5px;line-height:1.55;text-align:center;text-wrap:balance;overflow-wrap:anywhere;transform-origin:50% 120%}
+.peek-say[hidden]{display:none}.peek-say::after{content:'';position:absolute;left:50%;bottom:-6px;width:14px;height:14px;margin-left:-7px;background:inherit;transform:rotate(45deg);border-radius:0 0 4px}
+.peek-figure{position:relative;display:block;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.peek-figure:focus-visible{outline:2px solid var(--spot);outline-offset:4px;border-radius:14px}
+.peek-jump{position:relative;display:block;transform-origin:50% 100%}
+.peek-jump .member-body{height:var(--peek-body);border-radius:0;background-color:transparent}
+.peek-floor{position:absolute;left:50%;bottom:-3.5%;width:150%;height:13%;margin-left:-75%;border-radius:50%;background:radial-gradient(closest-side,var(--spot),color-mix(in srgb,var(--spot) 42%,transparent) 55%,transparent);opacity:.72;transition:opacity .25s,scale .25s}
+.member-peek[data-sounding] .peek-floor{opacity:1;scale:1.12}
+.peek-notes{position:absolute;left:50%;top:14%;width:0;height:0;pointer-events:none}.peek-notes i{position:absolute;left:-13px;top:-13px;color:var(--spot)}.peek-notes .ui-icon{width:26px;height:26px;stroke-width:2}
+.peek-name{position:relative;display:grid;justify-items:center;gap:1px;margin-top:4px;text-align:center}.peek-name b{font-size:21px;line-height:1.35;overflow-wrap:anywhere}
+.peek-name small{display:flex;align-items:center;gap:6px;font-size:13px;opacity:.88}.peek-name .instrument-icon{width:20px;height:20px;color:var(--spot)}
+.member-peek .peek-listen{position:relative;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 18px;border-radius:22px;border-color:var(--spot);background:var(--on-face-paper);color:var(--on-veil)}.member-peek .peek-listen[hidden]{display:none}.member-peek .peek-listen[aria-pressed=true]{background:var(--spot);color:var(--on-face-paper)}.peek-listen .ui-icon{width:17px;height:17px}
+.member-peek .peek-close{position:absolute;right:calc(12px + env(safe-area-inset-right,0px));top:calc(12px + env(safe-area-inset-top,0px));width:44px;height:44px;border-color:color-mix(in srgb,var(--on-veil) 40%,transparent);color:var(--on-veil)}
+@media(max-height:720px){.peek-stage{--peek-body:min(52vh,520px,calc((100vw - 96px)*2.4));gap:7px}}
+@media(max-height:620px){.peek-stage{--peek-body:46vh;gap:5px}.peek-say{font-size:14px;padding:7px 12px}.peek-name b{font-size:18px}}
+.member-peek[data-motion=full]{animation:peek-veil .22s ease-out}.member-peek[data-motion=full] :is(.peek-beam,.peek-floor){animation:peek-veil .3s .3s ease-out backwards}.member-peek[data-motion=full] :is(.peek-name,.peek-listen){animation:peek-rise .26s .4s ease-out backwards}
+.member-peek[data-motion=full] .member-body{animation:peek-breath 2.6s 1s ease-in-out infinite alternate;transform-origin:50% 100%}
+.member-peek[data-motion=out]{opacity:0;transition:opacity .18s ease-in}
+@keyframes peek-veil{from{opacity:0}}@keyframes peek-rise{from{opacity:0;transform:translateY(10px)}}@keyframes peek-breath{to{transform:scale(.997,1.008)}}
 .mc-portrait{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:stretch;gap:14px;padding:2px 0 5px}.mc-side{display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-width:0}.mc-portrait .mc-head{display:flex;flex-direction:column;align-items:flex-start;gap:5px}.mc-portrait .mc-close{margin:0;font-size:12px}.roster-person{display:flex;align-items:center;gap:9px;min-width:0}.roster-person>span{min-width:0}.roster-person b{display:block}.roster-person small{display:block}.pm .who>.member-face{border-radius:5px}.episode.consult{padding-left:62px}.episode.consult>.member-face{position:absolute;left:13px;top:15px}.gr-person{display:flex;align-items:center;gap:16px;padding-bottom:10px}.gr-person>div{display:grid;gap:8px}.gr-person .member-face{border:3px solid var(--sheet);border-radius:12px;box-shadow:0 6px 18px var(--shadow)}.senior summary{align-items:center}.cd-member{grid-template-columns:auto minmax(0,1fr);gap:12px}html:not(:lang(ja),:lang(zh),:lang(ko)) .cd-member .cm-st{grid-template-columns:5.9em minmax(0,1fr) auto}.cd-member .cm-main{display:grid;align-content:start;gap:6px;min-width:0}.cd-member .cm-close{width:44px;height:44px;margin:-6px -6px -8px 0}.cd-member .cm-close .ui-icon{width:18px;height:18px}.cd-member .cm-head b{display:block}.cd-member .cm-head small{font-size:11px}.episode.consult .who{font-size:11px}.mc-portrait .sub{font-size:12px;color:var(--ink-soft)}
 @media(max-width:960px){.mc-portrait{gap:12px}.mc-portrait .mc-head h3{font-size:20px}.roster-person{gap:7px}.roster-person>.member-face{width:32px;height:32px}.roster-person b{font-size:12px}.roster-person small{font-size:10px}.gr-name{font-size:25px}.gr-person{gap:12px}.gr-person .member-face{width:82px;height:82px}}
 /* 舞台・カットイン・結果発表を、紺の幕と真鍮の光で揃える。 */
@@ -2543,7 +2559,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/icons.js?v=pass-1"></script>
 <script src="js/instrument-icons.js?v=selection-polish-1"></script>
 <script src="js/face-cast.js?v=cast100-1"></script>
-<script src="js/faces.js?v=conduct-easy-1"></script>
+<script src="js/faces.js?v=peek-2"></script>
 <script src="js/instruments.js"></script>
 <script src="js/venues.js?v=venue-fade-1"></script>
 <script src="js/samples.js?v=phrase-1"></script>
@@ -2582,8 +2598,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/onboarding.js?v=story-4"></script>
 <script src="js/stats.js?v=stats-1"></script>
 <script src="js/pass.js?v=stats-1"></script>
-<script src="js/ui.js?v=peek-1"></script>
-<script src="js/member-peek.js?v=peek-1"></script>
+<script src="js/ui.js?v=peek-2"></script>
+<script src="js/member-peek.js?v=peek-2"></script>
 <script src="js/motion.js?v=motion-1"></script>
 <div class="tip" id="tip" role="tooltip" hidden></div>
 <dialog class="member-peek" id="memberPeek" aria-labelledby="memberPeekName"></dialog>

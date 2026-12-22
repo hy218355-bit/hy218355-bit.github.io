@@ -3,7 +3,7 @@
    名前はこの作品の配役表に合わせ、顔の情報をセーブに足さない。絵は tools/build_people.py で作る。 */
 const Faces=(()=>{
 const root=new URL('../img/people/',document.currentScript.src).href;
-const atlas=FACE_CAST.cast,ART='2',SMALL=48,STAMP=96;
+const atlas=FACE_CAST.cast,ART='3',SMALL=48,STAMP=96;
 const pools=Object.fromEntries(['female','male'].map(style=>[style,atlas.filter(face=>face.style===style).sort((a,b)=>hash('portrait-cast-v2',a.base)-hash('portrait-cast-v2',b.base))]));
 const legacyPools=Object.fromEntries(['female','male'].map(style=>[style,pools[style].filter(face=>face.base<39)]));
 const draws=new Map();

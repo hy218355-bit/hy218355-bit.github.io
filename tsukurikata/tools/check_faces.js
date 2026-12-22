@@ -46,7 +46,8 @@ for(const x of art){
   assert.ok(Math.min(...x.heights)>.85,'全身が途中で切れている: '+x.base);
 }
 assert.deepEqual(fs.readdirSync(dir).filter(f=>f.endsWith('.webp')).sort(),[...files].sort(),'使わない絵が残っている');
-assert.ok(bytes<17e6,'絵が大きすぎる');
+// 全身の背景を抜いたぶん（約1.8MB）、上限を17MBから上げた（2026年12月22日）
+assert.ok(bytes<18e6,'絵が大きすぎる');
 console.log(`100人の絵（3学年の顔と表情・全身、${(bytes/1e6).toFixed(1)}MB）／元の39人の内訳維持／名前生成／名前と顔の対応／旧セーブ不変／キャッシュ：確認済み`);
 const ui=fs.readFileSync(path.join(root,'js/ui.js'),'utf8');vm.runInContext(ui.slice(ui.indexOf('const RANKS ='),ui.indexOf('// up：')),ctx);
 for(const [v,r] of [[-10,'G'],[0,'G'],[19,'G'],[20,'F'],[89,'A'],[90,'S'],[101,'S']])assert.equal(vm.runInContext('rankOf('+v+')',ctx),r);

@@ -6,9 +6,10 @@
 書き出すのは img/people/ の
   f<番号>-<学年>.webp … 横に ふだん・うれしい・くやしい（1つ264px）
   s<番号>.webp        … 小さく出すときの顔。横に表情、縦に1年・2年・3年（1つ128px）
-  b<番号>.webp        … 横に1年・2年・3年の全身（1つ 330×792px。背の高さの差はそのまま）
+  b<番号>.webp        … 横に1年・2年・3年の全身（1つ 330×792px。背の高さの差はそのまま。背景は抜いてある）
 
-使い方: python3 tsukurikata/tools/build_people.py <元の絵のフォルダ（000〜099）> [番号...]
+使い方: python3 tsukurikata/tools/build_people.py <元の絵のフォルダ（000〜099）> [--body] [番号...]
+  --body を付けると、顔はそのままで全身だけ作り直す
 """
 from io import BytesIO
 from pathlib import Path
@@ -16,6 +17,7 @@ import json
 import sys
 import numpy as np
 from PIL import Image
+from scipy import ndimage
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'tsukurikata/img/people'
@@ -37,6 +39,97 @@ def toned(a, base):
     a = np.clip(a * (1 + (PAPER / base - 1) * np.clip((a.min(2, keepdims=True) - 90) / 130, 0, 1)), 0, 255)
     far = np.abs(a - PAPER).max(2, keepdims=True)
     return PAPER + (a - PAPER) * np.clip((far - 5) / 9, 0, 1)
+
+
+def cutout(a, boxes):
+    """紙の背景を抜いて、色（0〜255）と透け具合（0〜1）にする。足もとの影は、透ける黒として残す"""
+    h, w = a.shape[:2]
+    far = np.abs(a - PAPER).max(2)
+    bottom = np.flatnonzero((far > 60).sum(1) > 4)[-1]
+    foot = np.arange(h)[:, None] > bottom - h * .045
+    k = (a / PAPER).mean(2)
+    # 影：足もとで、紙の色がそのまま暗くなった所。茶色い靴のつやは、もっと赤いので分かれる
+    shade = foot & (np.abs(a - PAPER * k[..., None]).max(2) < 26) & (k > .42) & (a[..., 0] < a[..., 2] * np.where(k > .64, 1.42, 1.17))
+    # 紙の色：明るくて、少しだけ黄色い。白いシャツは青みがあり、肌はもっと赤いので分かれる
+    warm = a[..., 0] - a[..., 2]
+    pale = (a.min(2) > 188) & (warm > 7) & (warm < 40)
+    # 首元の白いシャツは紙の色と近い子がいるので、囲まれたすき間として抜かない。範囲は、紺の上着が始まる高さから決める
+    chest = np.zeros((h, w), bool)
+    # 上着は紺から墨色まで。髪は茶色がかっているので分かれる
+    navy = ndimage.binary_opening((warm < 2) & (a.max(2) < 130), np.ones((3, 3)))
+    collars = []
+    for x0, x1, y0, y1 in boxes:
+        tall = y1 - y0
+        head = far[y0:y0 + int(tall * .12), x0:x1] > 60
+        middle = x0 + np.average(np.arange(x1 - x0), weights=head.sum(0))
+        inside = navy[:, int(middle - tall * .11):int(middle + tall * .11)].sum(1)
+        top = y0 + int(tall * .1) + np.argmax(inside[y0 + int(tall * .1):] > tall * .035)
+        # 首をかしげている子がいるので、首元のまん中は頭と上着の中間にする
+        coat = navy[top + int(tall * .04):top + int(tall * .14), x0:x1]
+        middle = (middle + x0 + np.average(np.arange(x1 - x0), weights=coat.sum(0) + 1e-6)) / 2
+        collars.append((slice(int(top - tall * .05), int(top + tall * .07)), slice(int(middle - tall * .055), int(middle + tall * .055))))
+        for y in range(int(top - tall * .016), int(y0 + tall * .38)):
+            # 襟の所で広く、下へ行くほど細い。広いままだと、腕と腰の間まで守ってしまう
+            half = max(.02, min(.036 + (y - top) / tall * .7, .058 - (y - top) / tall * .16)) * tall
+            chest[y, int(middle - half):int(middle + half)] = True
+    # 外から続く紙の色。シャツへは、細いすき間から入りこまないよう、広くつながる所だけ
+    flat = far < 7
+    def reach(m):
+        label, n = ndimage.label(m)
+        edge = np.unique(np.concatenate([label[0], label[-1], label[:, 0], label[:, -1]]))
+        return np.isin(label, edge[edge > 0])
+    back = reach(flat & ~chest) | ndimage.binary_dilation(reach(ndimage.binary_erosion(flat, iterations=2, border_value=1)), iterations=3, mask=flat)
+    # 髪のすき間、足の間、腕と体の間。まわりを囲まれていても、紙の色そのものを含むなら背景
+    hole, n = ndimage.label(pale & ~back & ~chest, np.ones((3, 3)))
+    if n:
+        ids = np.arange(1, n + 1)
+        size, pure = ndimage.sum(pale, hole, ids), ndimage.sum(far < 7, hole, ids)
+        back |= np.isin(hole, ids[(pure > 5) & (pure > size * .22)])
+    # 髪のまわりの白いにじみ。袖口や襟も白くて小さいので、まわりの暗い色が髪の茶色か、上着の紺かで見分ける
+    speck, n = ndimage.label((a.min(2) > 170) & (np.abs(warm) < 45) & ~back & ~chest, np.ones((3, 3)))
+    deep = a.max(2) < 150
+    for i, at in enumerate(ndimage.find_objects(speck), 1):
+        y, x = (slice(max(0, v.start - 6), v.stop + 6) for v in at)
+        me = speck[y, x] == i
+        if me.sum() > 900 or not (ndimage.binary_dilation(me, iterations=3) & back[y, x]).any():
+            continue
+        ring = ndimage.binary_dilation(me, iterations=5) & deep[y, x]
+        if ring.sum() > 6 and np.median(warm[y, x][ring]) > 3:
+            back[y, x] |= me
+    back = ndimage.binary_propagation(back, mask=back | (pale & ~chest & ndimage.binary_dilation(back, iterations=3)) | shade)
+    # 首と紺の上着にはさまれた所はシャツの襟。背景として抜けていたら戻す
+    coats = ndimage.binary_opening(navy, np.ones((3, 3)), iterations=2)
+    left = lambda m: np.logical_or.accumulate(m, 1)
+    right = lambda m: left(m[:, ::-1])[:, ::-1]
+    for at in collars:
+        body, coat = ~back[at], coats[at] & ~back[at]
+        back[at] &= ~((left(coat) & right(body)) | (left(body) & right(coat)))
+    # 体から離れた、ごく小さなかけらは消す
+    bits, n = ndimage.label(~back, np.ones((3, 3)))
+    back |= np.isin(bits, np.flatnonzero(ndimage.sum(~back, bits, np.arange(n + 1)) < 140)) & (bits > 0)
+    # ふちの3px：内がわの濃い色から、紙の色がどれだけまざっているかを出して、にじみを消す
+    solid = ndimage.binary_erosion(~back, iterations=3, border_value=1)
+    near = ndimage.binary_dilation(back, np.ones((3, 3)), iterations=3) & ~back
+    at = ndimage.distance_transform_edt(~solid, return_distances=False, return_indices=True)
+    ink = a[at[0], at[1]]
+    away = ink - PAPER
+    span = (away ** 2).sum(2)
+    mix = np.clip(((a - PAPER) * away).sum(2) / np.maximum(span, 1), 0, 1)
+    alpha = np.where(back, 0., np.where(near & (span > 44 ** 2), mix, 1.))
+    color = np.where((alpha > .05)[..., None], PAPER + (a - PAPER) / np.maximum(alpha, .05)[..., None], ink)
+    dark = back & shade & (k < .985)
+    alpha = np.where(dark, np.clip(1 - k, 0, 1) * 1.05, alpha)
+    color = np.where(dark[..., None], 30., color)
+    return np.dstack([np.clip(color, 0, 255), np.clip(alpha, 0, 1) * 255])
+
+
+def shrink(a, size):
+    # 透ける所の色がにじまないよう、透け具合を掛けてから縮める
+    alpha = a[..., 3:] / 255
+    planes = [Image.fromarray(x.astype('float32')).resize(size, Image.LANCZOS) for x in np.moveaxis(np.dstack([a[..., :3] * alpha, alpha * 255]), 2, 0)]
+    out = np.dstack([np.asarray(x) for x in planes])
+    cover = np.clip(out[..., 3:], 0, 255) / 255
+    return Image.fromarray(np.dstack([np.clip(out[..., :3] / np.maximum(cover, .004), 0, 255), cover * 255]).round().astype('uint8'))
 
 
 def lanczos(a, size):
@@ -99,14 +192,14 @@ def figures(path):
     tall = max(b[3] - b[2] for b in boxes)
     wide = max(b[1] - b[0] for b in boxes)
     scale = min((BODY[1] - 16) / tall, (BODY[0] - 10) / wide)
-    a = toned(a, base)
-    board = Image.new('RGB', (BODY[0] * 3, BODY[1]), tuple(int(v) for v in PAPER))
+    a = cutout(toned(a, base), boxes)
+    board = Image.new('RGBA', (BODY[0] * 3, BODY[1]), (0, 0, 0, 0))
     for i, (x0, x1, y0, y1) in enumerate(boxes):
         pad = int(a.shape[1] * .004)
         x0, x1 = max(0, x0 - pad), min(a.shape[1], x1 + pad)
         y0, y1 = max(0, y0 - pad), min(a.shape[0], y1 + pad)
         size = (int(round((x1 - x0) * scale)), int(round((y1 - y0) * scale)))
-        part = lanczos(a[y0:y1, x0:x1], size)
+        part = shrink(a[y0:y1, x0:x1], size)
         # 足の位置をそろえて、まん中に置く。となりの枠へははみ出させない
         left = max(0, (BODY[0] - size[0]) // 2)
         board.paste(part.crop((0, 0, min(size[0], BODY[0]), size[1])), (i * BODY[0] + left, BODY[1] - 6 - size[1]))
@@ -116,7 +209,7 @@ def figures(path):
 def save(picture, file, quality, limit):
     for q in range(quality, 50, -4):
         buffer = BytesIO()
-        picture.save(buffer, 'WEBP', quality=q, method=6)
+        picture.save(buffer, 'WEBP', quality=q, method=6, alpha_quality=60)
         if buffer.tell() <= limit:
             break
     (OUT / file).write_bytes(buffer.getvalue())
@@ -125,12 +218,18 @@ def save(picture, file, quality, limit):
 
 def main():
     source = Path(sys.argv[1])
-    todo = [int(x) for x in sys.argv[2:]] or list(range(100))
+    only = '--body' in sys.argv
+    todo = [int(x) for x in sys.argv[2:] if x != '--body'] or list(range(100))
     OUT.mkdir(parents=True, exist_ok=True)
     RECORD.parent.mkdir(parents=True, exist_ok=True)
     record = {x['base']: x for x in json.loads(RECORD.read_text())} if RECORD.exists() else {}
     for base in todo:
         folder = source / f'{base:03d}'
+        if only:
+            board, heights, wide = figures(folder / 'body.png')
+            record[base].update(body=save(board, f'b{base:03d}.webp', 84, 90000), heights=heights, wide=wide)
+            print(base, record[base]['body']['bytes'], heights, wide, flush=True)
+            continue
         cut = faces(folder / 'faces.png')
         strips = [save(s, f'f{base:03d}-{i + 1}.webp', 80, 34000) for i, s in enumerate(cut)]
         tiny = save(small(cut), f's{base:03d}.webp', 76, 24000)

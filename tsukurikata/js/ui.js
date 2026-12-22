@@ -2247,7 +2247,8 @@ function toggleCdMemberSolo(){
   // ボタンを作り直さず、操作先と読んでいるカードの位置を保つ。
   button.setAttribute('aria-pressed',String(solo));button.textContent=solo?'全員の音にもどす':'この子の音だけ聴く';
 }
-function memberSays(m,pieceId=S.pieceId){
+// いまの様子に合う言葉のすべて。カードには週ごとに1つ、飛び出した本人は押すたびに順に話す
+function memberLines(m,pieceId=S.pieceId){
   const lines = [], wk = STAT_LABEL[weakest(m)], up = m.last?.d ? Math.max(0, ...STAT_KEYS.map(k => m.last.d[k] || 0)) : 0;
   if((m.sta ?? 100) < 30) lines.push('「ちょっと、疲れがたまってるかもしれません……」', '「体が重くて、思うように息が入らないです」');
   if(up >= 4) lines.push('「最近、音がよく出るようになってきました！」', '「先週の練習、手ごたえがありました」');
@@ -2266,6 +2267,10 @@ function memberSays(m,pieceId=S.pieceId){
   if(pieceId && reading < 40) lines.push(`「${song}、まだ楽譜を追うので精一杯です」`);
   if(pieceId && reading >= 90) lines.push(`「${song}、だいぶ歌えるようになってきました」`);
   if(!lines.length) lines.push('「今日もよろしくお願いします」', '「合奏、楽しいです」');
+  return lines;
+}
+function memberSays(m,pieceId=S.pieceId){
+  const lines=memberLines(m,pieceId);
   return lines[Math.floor(hash(m.id, S.year, S.week, 'say') * lines.length)];
 }
 function closeMemberNameForm(){
@@ -2849,7 +2854,9 @@ function bind(){
   $('#cdStage').addEventListener('click', e => {
     if(CD.phase !== 'watch' || CD.intro) return;
     const s = seatAt(e, $('#cdStage')), m = s && CD.stageMembers?.get(s.id);
-    haptic('tap'); showCdMember(m && m.id !== CD.sel ? m.id : null);
+    const next = m && m.id !== CD.sel ? m : null;
+    haptic('tap'); showCdMember(next && next.id);
+    if(next) peekFromStage(next, e, true);
   });
   $('#cdMember').addEventListener('click', e => {
     const b = e.target.closest('[data-cdm]'); if(!b) return;
@@ -2870,6 +2877,7 @@ function bind(){
     renderSelectors(); renderMemberCard(); renderRoster(); drawIdle();
     if(m&&recorded)$('#memberCard [data-mact="close"]').focus({preventScroll:true});
     if(m) $('#memberCard').scrollIntoView({block:narrow.matches?'start':'nearest',behavior:!fxCalm()&&U.fxMode==='full'?'smooth':'auto'});
+    if(m) peekFromStage(m, e, false);
   });
   $('#secGrid').addEventListener('click', e => {
     const b = e.target.closest('[data-sec]'); if(!b) return;
