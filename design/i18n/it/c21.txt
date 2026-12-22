@@ -1,6 +1,6 @@
 3609c10060 «Ricomincia» cancella il salvataggio attuale e riparte da aprile del primo anno. «Trasferimento» conserva esperienza e traguardi e ti fa ricostruire da zero una banda ferma in un'altra scuola dal prossimo anno scolastico.
 244972559b Trasferisciti in un'altra scuola
-3b45d4d64b School Band Story · Versione 1.3 · © Yu Studio
+2707f26599 School Band Story · Versione 1.3.1 · © Yu Studio
 dffa7b27d4 Registrazione di aprile
 23d72c974d flauto e ance doppie
 cfd318131a flauto e clarinetto
