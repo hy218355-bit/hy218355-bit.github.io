@@ -232,12 +232,13 @@ const LEAD_AUTO = 0.5;
 // LEAD_LIFT・LEAD_DROP：歌い方への効き、LEAD_TIGHT：出だしのそろい方への効き（engine.js）、JIT_K：指揮の拍のがたつきの減点
 const AUTO_E_CAP = 0.85, LEAD_LIFT = 0.25, LEAD_DROP = 0.25, LEAD_TIGHT = 0.35, JIT_K = 1;
 const tapLead = x => { const a = Math.abs(x.off); return a <= 0.07 ? 1 : a <= 0.15 ? 0.8 : 0.35; };
-function leadAtTaps(taps, b){
+function leadAtTaps(taps, b, step = 1){
+  const far = Math.max(2, step);   // 速い曲は1小節に1回振るので、その間は切れたとみなさない
   let i = taps.length - 1;
   while(i >= 0 && taps[i].k > b) i--;
-  if(i < 0 || b - taps[i].k > 2) return LEAD_AUTO;
+  if(i < 0 || b - taps[i].k > far) return LEAD_AUTO;
   // 直前の2打をならす（1打だけ外しても、すぐには崩れない）
-  return i > 0 && taps[i].k - taps[i - 1].k <= 2 ? (2 * tapLead(taps[i]) + tapLead(taps[i - 1])) / 3 : tapLead(taps[i]);
+  return i > 0 && taps[i].k - taps[i - 1].k <= far ? (2 * tapLead(taps[i]) + tapLead(taps[i - 1])) / 3 : tapLead(taps[i]);
 }
 /* ===== フレーズ（聴くときの音だけ） =====
    曲ごとの切れ目（pc.phr.at の [拍, 息の深さ]）から、ひと息ぶんのまとまりと、その山の音を決める。

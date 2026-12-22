@@ -1,0 +1,8 @@
+cd09c1b2b2 Bir yüz geldiğinde sıra o üyede. Tutturursan gülümser
+5174c23498 Her zamankinden yukarı dokun: güçlü, aşağı dokun: hafif
+b6195bb8e2 Buradan sonra hızlanıyor. Işığı takip et.
+8198c87b73 Buradan sonra yavaşlıyor. Işığı takip et.
+9f168217fd Yeni kişisel rekor
+b291cf535d Giriş işaretlerin
+4ac1ae5a6d Şeflik: 3 üzerinden {0}
+32c73457ac Işığın çizgiye düştüğü anda dokun. Biraz kaçırsan da bando tempoyu korur. Hızı değiştirmek için istediğin hızda dokunmaya devam et, bando sana uyar. Bir yüz, o üyenin giriş işaretidir. Büyük altın işaret parçanın doruk noktasıdır. Yukarı dokununca güçlü, aşağı dokununca hafif çalar. Durursan da müzik devam eder.

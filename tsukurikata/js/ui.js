@@ -378,22 +378,30 @@ function drawStage(t = -1, cv = $('#stage'), who = null){
   const main = cv.id === 'stage';
   const G = stageGeom(Math.max(240, cv.parentElement.clientWidth), true);
   G.conducting=cv.id==='cdStage'&&!$('#conduct').classList.contains('watch');
-  if(G.conducting){G.H=Math.round(Math.min(G.H,Math.max(270,window.innerHeight*.39)));G.r=Math.min(G.r,(G.H-100)/4/3.7);}
+  if(G.conducting){G.H=Math.round(Math.min(G.H,window.innerHeight<620?224:Math.max(270,window.innerHeight*.39)));G.r=Math.min(G.r,(G.H-100)/4/3.7);}
   const {g, W, H} = fitCanvas(cv, G.H);
   const C = tok();
+  const gold=C.brass;
   if(G.conducting)Object.assign(C,C.conduct);
   stageFloor(g, G, C);
+  if(G.conducting)cdStageLight(g, G, C, gold);
 
   const viewSec = main && U.view !== 'mel' ? U.view : null;
   const sel = main ? U.recordMember || (U.sel && memberById(U.sel)) : cdMemberById(CD.sel);
   let portraits=0,focus=null;
   for(const s of SEATS){
-    const [x, y] = seatXY(s, G);
+    let [x, y] = seatXY(s, G);
     const cast=main ? (U.playing || U.waitPlay || t>=0 ? U.stageMembers : null) : CD.stageMembers;
     const person = cast ? cast.get(s.id) : S.members.find(mm => mm.seat === s.id);
     const m = person && (!who || who.has(person.id)) ? person : null;
     const dim = viewSec && s.sec !== viewSec;
     g.globalAlpha = dim ? 0.3 : 1;
+    // 指揮している間は、部員が拍に合わせて小さくゆれ、合図が届くとうれしい顔で光る
+    const look = G.conducting && m ? cdStageLook(m.id) : null;
+    if(look){
+      y += look.dy;
+      if(look.glow > 0.02){ g.fillStyle = gold; g.globalAlpha = 0.75 * look.glow; g.beginPath(); g.arc(x, y, G.r + 7, 0, Math.PI * 2); g.fill(); g.globalAlpha = 1; }
+    }
     const p = t >= 0 && U.ptr?.[s.id];
     if(p){
       const st = levelAt(p, t);
@@ -408,7 +416,7 @@ function drawStage(t = -1, cv = $('#stage'), who = null){
     if(m){
       g.fillStyle = skillColor(C, avgStats(m));
       g.beginPath(); g.arc(x, y, G.r, 0, Math.PI * 2); g.fill();
-      const painted=Faces.draw(g,m,x,y,G.r*2-2);if(painted)portraits++;
+      const painted=Faces.draw(g,m,x,y,G.r*2-2,look?.joy?'joy':'normal');if(painted)portraits++;
       g.strokeStyle=skillColor(C,avgStats(m));g.lineWidth=2;g.beginPath();g.arc(x,y,G.r,0,Math.PI*2);g.stroke();
       if(m.grade === 1){ g.strokeStyle = C.sheet; g.lineWidth = 1; g.beginPath(); g.arc(x, y, G.r - 1.7, 0, Math.PI * 2); g.stroke(); }
     } else {

@@ -1,0 +1,8 @@
+cd09c1b2b2 Kommt ein Gesicht, ist diese Person dran. Triffst du, lächelt sie
+5174c23498 Höher als sonst tippen: lauter, tiefer: leiser
+b6195bb8e2 Ab hier wird es schneller. Folge dem Licht.
+8198c87b73 Ab hier wird es langsamer. Folge dem Licht.
+9f168217fd Neue Bestleistung
+b291cf535d Deine Einsätze
+4ac1ae5a6d Dirigat: {0} von 3
+32c73457ac Tippe dort, wo das Licht auf die Linie fällt. Auch wenn du leicht danebenliegst, hält das Orchester den Takt. Willst du das Tempo ändern, tippe im gewünschten Tempo weiter, dann folgt es dir. Ein Gesicht ist der Einsatz dieser Person. Ein großes goldenes Zeichen ist ein Höhepunkt des Stücks. Oben tippen: laut, unten: leise. Hörst du auf, spielt das Orchester weiter.

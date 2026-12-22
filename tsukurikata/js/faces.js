@@ -50,8 +50,8 @@ function body(member,height=240,options={}){
   return `<span class="member-body" aria-hidden="true" data-body="${esc(String(m.id))}" data-grade="${grade}" style="--body-height:${height}px;background-image:url('${bodyFile(features(m))}');background-position:${(grade-1)*50}% 0"></span>`;
 }
 // 舞台の顔は一度だけ読み、丸い小さな絵を作って毎フレーム使い回す。元の絵は丸い絵ができたら手放す。
-function stageStamp(face,grade){
-  const key=face.base+'-'+grade;
+function stageStamp(face,grade,mood='normal'){
+  const key=face.base+'-'+grade+(MOOD_AT[mood]?'-'+mood:'');
   if(stageStamps.has(key))return stageStamps.get(key);
   let img=stageImages.get(key);
   if(!img){
@@ -63,13 +63,15 @@ function stageStamp(face,grade){
   const stamp=document.createElement('canvas');stamp.width=stamp.height=STAMP;
   const g=stamp.getContext('2d'),side=img.naturalHeight/3;
   g.imageSmoothingQuality='high';g.beginPath();g.arc(STAMP/2,STAMP/2,STAMP/2,0,Math.PI*2);g.clip();
-  g.drawImage(img,0,(grade-1)*side,side,side,0,0,STAMP,STAMP);
+  g.drawImage(img,(MOOD_AT[mood]||0)*side,(grade-1)*side,side,side,0,0,STAMP,STAMP);
   // 長く続けても増え続けないよう、古い学年の絵から捨てる
   if(stageStamps.size>=120)stageStamps.delete(stageStamps.keys().next().value);
   stageStamps.set(key,stamp);stageImages.delete(key);return stamp;
 }
-function draw(g,member,x,y,size){
-  const stamp=stageStamp(features(member),gradeOf(member));if(!stamp)return false;
+function draw(g,member,x,y,size,mood='normal'){
+  const face=features(member),grade=gradeOf(member);
+  // 表情の絵を読み終わるまでは、ふだんの顔を出しておく
+  const stamp=stageStamp(face,grade,mood)||(mood!=='normal'&&stageStamp(face,grade));if(!stamp)return false;
   g.drawImage(stamp,x-size/2,y-size/2,size,size);return true;
 }
 return {image,draw,features,catalog:atlas,body,gradeOf,preview:(base,size=112,grade=1,mood='normal')=>portrait(atlas[base],size,'',grade,mood),fingerprint:member=>features(member).base,cacheSize:()=>featuresCache.size,stageCacheSize:()=>({images:stageImages.size,stamps:stageStamps.size})};

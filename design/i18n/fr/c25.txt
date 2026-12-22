@@ -1,0 +1,8 @@
+cd09c1b2b2 Quand un visage arrive, c'est à son tour. Si vous tombez juste, il sourit
+5174c23498 Touchez plus haut que d'habitude pour jouer fort, plus bas pour jouer doux
+b6195bb8e2 Ça accélère à partir d'ici. Suivez la lumière.
+8198c87b73 Ça ralentit à partir d'ici. Suivez la lumière.
+9f168217fd Nouveau record
+b291cf535d Vos départs
+4ac1ae5a6d Direction : {0} sur 3
+32c73457ac Touchez là où la lumière tombe sur la ligne. Même un peu à côté, l'orchestre garde la pulsation. Pour changer de vitesse, continuez à toucher à la vitesse voulue et l'orchestre vous suivra. Un visage, c'est le départ de cette personne. Une grande marque dorée, c'est un sommet du morceau. En haut, c'est fort ; en bas, c'est doux. Si vous vous arrêtez, l'orchestre continue.

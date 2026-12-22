@@ -1,0 +1,8 @@
+cd09c1b2b2 Saat sebuah wajah datang, giliran anggota itu. Kalau pas, ia tersenyum
+5174c23498 Ketuk lebih atas dari biasa agar keras, lebih bawah agar lembut
+b6195bb8e2 Mulai sini makin cepat. Ikuti cahayanya.
+8198c87b73 Mulai sini melambat. Ikuti cahayanya.
+9f168217fd Rekor pribadi baru
+b291cf535d Aba-aba masukmu
+4ac1ae5a6d Hasil memimpin: {0} dari 3
+32c73457ac Ketuk saat cahaya jatuh di garis. Meski sedikit meleset, para anggota tetap menjaga ketukan. Untuk mengubah kecepatan, terus ketuk dengan kecepatan yang kamu mau dan mereka akan mengikuti. Wajah adalah aba-aba masuk anggota itu. Tanda emas besar adalah puncak lagu. Ketuk atas untuk keras, bawah untuk lembut. Kalau berhenti, permainan tetap berlanjut.

@@ -1,0 +1,8 @@
+cd09c1b2b2 Cuando llega una cara, le toca a esa persona. Si aciertas, sonríe
+5174c23498 Toca más arriba de lo habitual para sonar fuerte y más abajo para sonar suave
+b6195bb8e2 Desde aquí se acelera. Sigue la luz.
+8198c87b73 Desde aquí va más lento. Sigue la luz.
+9f168217fd Nueva mejor marca
+b291cf535d Tus entradas
+4ac1ae5a6d Dirección: {0} de 3
+32c73457ac Toca donde la luz cae sobre la línea. Aunque te desvíes un poco, la banda mantiene el pulso. Para cambiar la velocidad, sigue tocando a la que quieras y la banda te seguirá. Una cara es la entrada de esa persona. Una marca dorada grande es un punto culminante de la obra. Arriba suena fuerte y abajo, suave. Si te detienes, la banda sigue tocando.

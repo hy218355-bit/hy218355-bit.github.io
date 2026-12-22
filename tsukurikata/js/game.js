@@ -178,7 +178,7 @@ function addRec(s, label, extra){
 const recCtx = rec => ({
   members: rec.snap.members, pieceId: rec.pieceId, cohesion: rec.snap.cohesion, fam: rec.snap.fam, interp: rec.snap.interp,
   venue: rec.venue, nerves: rec.snap.nerves || 0, fatigue: rec.snap.fatigue || 0, seed: 'band', take: rec.snap.take, form: rec.snap.form,
-  lead: rec.conduct?.taps ? (taps => b => leadAtTaps(taps, b))(rec.conduct.taps.map(([k, off]) => ({k, off}))) : undefined,
+  lead: rec.conduct?.taps ? (taps => b => leadAtTaps(taps, b, rec.conduct.step))(rec.conduct.taps.map(([k, off]) => ({k, off}))) : undefined,
 });
 
 /* ===== コンクールの部門 =====
@@ -1722,7 +1722,7 @@ function conductStage(s0, conduct){
   rec.conduct = conduct;
   // 同じ日の同じ調子で、指揮しなかった（おまかせの）ときの点。指揮でどれだけ変わったかを見せる
   const scoreOf = x => x.kind === 'concert' ? x.q : x.judge.avg, before = scoreOf(p);
-  const perf = warpPerf(perform(recCtx(rec)), BeatClock.fromSaved(conduct.ev, 0, conduct.taps));
+  const perf = warpPerf(perform(recCtx(rec)), BeatClock.fromSaved(conduct.ev, 0, conduct.taps, conduct.step));
   stageResult(s, ev, rec, perf, p.nerves, p.setRecId ? s.recs.find(r => r.id === p.setRecId) : null);
   s.pending.conducted = {bpm: conduct.bpm, stab: conduct.stab, gain: Math.round((scoreOf(s.pending) - before) * 10) / 10};
   return s;

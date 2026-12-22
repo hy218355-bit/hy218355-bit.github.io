@@ -154,43 +154,113 @@ function warpPerf(perf, clock){
 }
 
 /* ===== 指揮の拍 =====
-   タップのたびに速さを決め直し、次の拍で指揮に追いつく。拍の進み方は途切れず、逆戻りもしない。
-   ev は「拍 b の時刻 t から、1拍 P 秒で進む」という区切りの並び（jolt は速さの変わり方の大きさ） */
-const CD_FOLLOW = 0.35;
+   部員は自分たちの拍（はじめのテンポ出しの速さ × 楽譜の上のテンポの変化）を保ち、指揮の速さが続けて変わったときだけついていく。
+   1打ごとの小さなずれ・その人のくせ（いつも少し早い・遅い）・イヤホンの音の遅れでは、速さも拍の位置も動かさない。
+   前は1打のずれを次の拍で全部追いかけていたので、光より0.03秒早く叩くだけで、部員がどこまでも速くなっていた。
+   ev は「拍 b の時刻 t から、1拍 P 秒で進む」という区切りの並び（jolt は速さの変わり方の大きさ）。保存した録音も、この並びで鳴らす */
+const CD_CLOCK = {
+  hitP: [0.07, 0.042], hitG: [0.15, 0.095],  // ぴったり・いい感じの幅（1打の間隔に対する割合と、秒の下限。速い曲でも指が追いつく幅）
+  rel: 0.09, noise: 0.13, top: 2.2,          // 速さの差が、これより大きく続いたら「指揮が変えた」とみなす（人の手のぶれより大きい所から）
+  follow: 0.6, phase: 0.7,                   // 変えたとみなした分の、速さと位置のついていき方
+  far: 0.12, farS: 0.075, catchUp: 0.5, trim: 0.08,   // 速さは同じでも、位置がずれたまま続くときの追いつき方
+  bias0: 0.35, bias: 0.15, biasMin: -0.07, biasMax: 0.17,  // その人のくせの覚え方（秒）
+  home: 0.08, settle: 0.35, learn: 0.12, range: 1.6,   // 落ち着く速さへもどる力、変えた速さ・叩いている速さへ落ち着く早さ、速さを変えられる範囲
+};
 class BeatClock {
-  constructor(ev, taps = []){ this.ev = ev; this.P = ev[ev.length - 1].P; this.last = null; this.taps = taps; }
-  // 入りの合図の最後のタップが b0 の1拍前（t0 - P）。次のタップが b0 になる
-  static start(t0, b0, P){ const c = new BeatClock([{b: b0, t: t0, P, jolt: 0}]); c.last = {k: b0 - 1, t: t0 - P}; return c; }
+  constructor(ev, taps = [], step = 1){ this.ev = ev; this.P = ev[ev.length - 1].P; this.last = null; this.taps = taps; this.step = step; }
+  // 入りの合図の最後のタップが b0 の1打前。次のタップが b0 になる。
+  // P：はじめの1拍の秒数。step：1打が何拍ぶんか。tm：楽譜の上の1拍の長さの倍率。to：曲の終わりの拍。count：入りの合図の数
+  static start(t0, b0, P, {step = 1, tm = null, to = b0, count = 1, bias = 0} = {}){
+    const c = new BeatClock([{b: b0, t: t0, P, jolt: 0}], [], step);
+    c.b0 = b0; c.rates = [];
+    if(tm) for(let b = b0; b < to + 8; b++) c.rates.push(tm(b + 0.5));
+    c.sums = [0]; for(const r of c.rates) c.sums.push(c.sums[c.sums.length - 1] + r);
+    c.P = c.base = c.P0 = P / c.rate(b0);
+    c.bias = bias; c.astray = 0; c.side = 0;
+    c.hist = Array.from({length: count}, (_, i) => ({k: b0 - (count - i) * step, t: t0 - (count - i) * step * P}));
+    c.last = c.hist[c.hist.length - 1];
+    c.ev = c.lay(b0, t0, c.P, 0);
+    return c;
+  }
   // 保存した拍の進み方（t は演奏の始まりからの秒）から作り直す
-  static fromSaved(ev, t0, taps = []){ return new BeatClock(ev.map(e => ({...e, t: e.t + t0})), taps.map(([k, off]) => ({k, off}))); }
-  leadAt(b){ return leadAtTaps(this.taps, b); }
+  static fromSaved(ev, t0, taps = [], step = 1){ return new BeatClock(ev.map(e => ({...e, t: e.t + t0})), taps.map(([k, off]) => ({k, off})), step); }
+  leadAt(b){ return leadAtTaps(this.taps, b, this.step); }
+  // 楽譜の上のテンポの変化：その拍の長さの倍率と、はじめからの合計
+  rate(b){ const R = this.rates; return R.length ? R[clamp(Math.floor(b - this.b0 + 1e-6), 0, R.length - 1)] : 1; }
+  units(b){
+    const x = b - this.b0, R = this.rates;
+    if(x <= 0 || !R.length) return x * this.rate(this.b0);
+    const i = Math.min(Math.floor(x), R.length - 1);
+    return this.sums[i] + R[i] * (x - i);
+  }
+  // 拍 b（時刻 t）から曲の終わりまで、楽譜どおりに進む並び
+  lay(b, t, P, jolt){
+    const out = [{b, t, P: P * this.rate(b), jolt}];
+    for(let i = Math.floor(b - this.b0 + 1e-6) + 1; i < this.rates.length; i++){
+      const e = out[out.length - 1], q = P * this.rates[i];
+      if(Math.abs(q / e.P - 1) > 1e-6) out.push({b: this.b0 + i, t: e.t + (this.b0 + i - e.b) * e.P, P: q, jolt: 0});
+    }
+    return out;
+  }
   get t0(){ return this.ev[0].t; }
   seg(b){ let i = this.ev.length - 1; while(i > 0 && this.ev[i].b > b) i--; return this.ev[i]; }
   segT(t){ let i = this.ev.length - 1; while(i > 0 && this.ev[i].t > t) i--; return this.ev[i]; }
   timeOf(b){ const e = this.seg(b); return e.t + (b - e.b) * e.P; }
   beatAt(t){ const e = this.segT(t); return e.b + (t - e.t) / e.P; }
   joltAt(b){ return this.seg(b).jolt || 0; }
-  // 演奏中のタップ（AudioContext の時計の秒）。タップは1回ごとに「次の拍」。
-  // 間が大きく空いたときだけ、空いた分の拍を数える（部員の位置から拍を当て推量すると、ずれが自分で大きくなるため）
+  // 1打の間隔（秒）
+  gap(b){ return this.P * this.rate(b) * this.step; }
+  // 演奏中のタップ（AudioContext の時計の秒）。いちばん近い拍を叩いたものとして、その拍を返す。
+  // 同じ拍をもう一度叩いた分（余分な1打）は数えず null を返す。叩かなかった拍は、部員だけで進む
   tap(tau){
-    const bp = this.beatAt(tau);
-    let P = this.P, k;
-    if(this.last){
-      const gap = tau - this.last.t;
-      const nb = gap >= 1.6 * P ? Math.max(1, Math.round(gap / P)) : 1;
-      k = this.last.k + nb;
-      // 1打のずれでテンポががたつかないよう、部員は速さの変化に少しずつついていく
-      if(nb <= 4) P = clamp(P + CD_FOLLOW * (clamp(gap / nb, 0.6 * P, 1.6 * P) - P), 0.25, 2.0);
-    } else k = Math.round(bp);
-    // 部員は「いま k 拍目」にいるはず。ずれていれば次の拍までに追いつく／待つ（行きすぎても戻らない）
-    const ahead = clamp(bp - k, -0.75, 0.75);
-    const jolt = Math.abs(P / this.P - 1) + 0.5 * Math.abs(bp - k);
-    while(this.ev.length > 1 && this.ev[this.ev.length - 1].b > bp) this.ev.pop();
-    // いまから P 秒後（指揮の次の拍）に、部員の数え方で 1 - ahead 拍ぶん進んだところへ着く
-    this.ev.push({b: bp, t: tau, P: P / (1 - ahead), jolt}, {b: bp + 1 - ahead, t: tau + P, P, jolt});
-    this.P = P; this.last = {k, t: tau};
-    this.taps.push({t: tau, k, P, off: bp - k});
+    const {step, b0} = this, K = CD_CLOCK;
+    const k = b0 + Math.max(0, Math.round((this.beatAt(tau - this.bias) - b0) / step)) * step;
+    if(k <= this.last.k) return null;
+    const beat = this.gap(k), at = this.timeOf(k), e = tau - at - this.bias, h = this.hist;
+    if(Math.abs(e) > 0.36 * beat && tau - this.last.t < 0.62 * beat) return null;   // 拍と拍の間に入った余分な1打
+    h.push({k, t: tau}); if(h.length > 8) h.shift();
+    // 最近 n 打の速さが、部員の拍とどれだけ違うか（正なら遅い）。手のぶれより大きい分だけを取る
+    const slope = n => { const a = h[h.length - 1 - n]; return a && k - a.k <= (n + 2) * step ? (tau - a.t) / (this.units(k) - this.units(a.k)) / this.P - 1 : 0; };
+    const lim = n => Math.max(K.rel / Math.sqrt(n), K.noise / (n * beat));
+    const over = (x, n) => { const lo = lim(n); return clamp01((Math.abs(x) - lo) / ((K.top - 1) * lo)); };
+    const s4 = slope(4); let w = over(s4, 4), d = s4;
+    for(const n of [2, 7]){ const s = slope(n), v = n === 2 && s * s4 < 0 ? 0 : over(s, n); if(v > w){ w = v; d = s; } }
+    let shift = w * K.phase * e;
+    const side = Math.sign(e);
+    this.astray = Math.abs(e) > Math.max(K.far * beat, K.farS) && (!this.astray || side === this.side) ? this.astray + 1 : 0; this.side = side;
+    const astray = this.astray >= 2;
+    if(astray && Math.abs(shift) < K.catchUp * Math.abs(e)) shift = K.catchUp * e;
+    // ずれたままの間は、残った小さな速さの差も少しずつつめる
+    let P = this.P * (1 + w * K.follow * clamp(d, -0.3, 0.3) + (astray ? K.trim * clamp(e / beat, -0.3, 0.3) : 0));
+    if(astray) w = Math.max(w, 0.5);
+    this.base += K.settle * w * (P - this.base) + (Math.abs(slope(7)) > 0.6 * lim(7) ? K.learn * (P * (1 + clamp(slope(7), -0.1, 0.1)) - this.base) : 0);
+    P = clamp(P + K.home * (1 - w) * (this.base - P), this.P0 / K.range, this.P0 * K.range);
+    if(Math.abs(P / this.P - 1) > 3e-4 || shift){
+      // 次の1打で、ねらった所へ着くように進み方を引き直す（もう鳴らした拍はもどさない）
+      const k1 = k + step, t1 = at + (this.units(k1) - this.units(k)) * P + shift, now = Math.max(tau, at), b = this.beatAt(now);
+      const jolt = Math.abs(P / this.P - 1) + 0.5 * Math.abs(shift) / beat;
+      while(this.ev.length > 1 && this.ev[this.ev.length - 1].b >= b) this.ev.pop();
+      const run = (t1 - now) / (k1 - b);
+      if(k1 - b > 0.05 && run > 0.05) this.ev.push({b, t: now, P: run, jolt}, ...this.lay(k1, t1, P, jolt));
+      else this.ev.push(...this.lay(b, now, P, jolt));
+      this.P = P;
+    }
+    this.bias = astray ? this.bias * 0.7 : clamp(this.bias + (this.taps.length < 4 ? K.bias0 : K.bias) * (e - shift), K.biasMin, K.biasMax);
+    this.last = {k, t: tau};
+    this.taps.push({t: tau, k, P, off: this.score(tau, k, e, beat)});
     return k;
+  }
+  // 1打の正確さ。くせを除いたずれを、ぴったり（0.07まで）・いい感じ（0.15まで）の物差しに直す（band.js の tapLead と同じ数字で、保存もこの形）
+  score(tau, k, e, beat){
+    const K = CD_CLOCK, wp = Math.max(K.hitP[0] * beat, K.hitP[1]), wg = Math.max(K.hitG[0] * beat, K.hitG[1]), h = this.hist;
+    let a = Math.abs(e);
+    // 速さを変えている途中でも、自分の拍を保って振れていれば外れにしない（部員が追いつくまでの間）
+    const p1 = h[h.length - 2], p4 = h[h.length - 5];
+    if(a > wg && a < 0.45 * beat && p1 && p4){
+      const pace = (p1.t - p4.t) / (this.units(p1.k) - this.units(p4.k));
+      if(Math.abs(tau - p1.t - pace * (this.units(k) - this.units(p1.k))) <= wp) a = wg * 0.99;
+    }
+    return Math.sign(e) * (a <= wp ? 0.07 * a / wp : a <= wg ? 0.07 + 0.08 * (a - wp) / (wg - wp) : Math.min(0.75, 0.151 + (a - wg) / beat));
   }
   // 保存用（時刻は演奏の始まりからの秒）
   saved(){ const t0 = this.t0; return this.ev.map(e => ({b: +e.b.toFixed(4), t: +(e.t - t0).toFixed(4), P: +e.P.toFixed(4), jolt: +(e.jolt || 0).toFixed(3)})); }
@@ -415,7 +485,7 @@ class Playback {
    指揮した演奏は、保存してある拍の進み方（conduct.ev）と振りの大きさ（conduct.lv）で鳴らす。 */
 async function renderPerf(perf, {venue = 'hall', pos = 'center', conduct = null, solo = null, onProgress = null} = {}){
   const sr = 44100;
-  const clock = conduct ? BeatClock.fromSaved(conduct.ev, 0.5, conduct.taps) : null;
+  const clock = conduct ? BeatClock.fromSaved(conduct.ev, 0.5, conduct.taps, conduct.step) : null;
   // 指揮していない演奏は、フレーズの間合いでのびるぶんも足す
   const sway = clock ? null : PhraseClock.of(perf, 0);
   const dur = clock ? clock.timeOf(perf.to) - clock.t0 + 1.5 : perf.total + (sway ? Math.max(0, sway.timeOf(perf.to) - perf.b2t(perf.to)) : 0);

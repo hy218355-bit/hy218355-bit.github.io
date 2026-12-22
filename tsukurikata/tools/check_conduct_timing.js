@@ -5,20 +5,20 @@ const root=path.join(__dirname,'..'),ctx=vm.createContext({assert,console,setTim
 const pieces=[...fs.readFileSync(path.join(root,'index.html'),'utf8').matchAll(/src="js\/(pieces\/[^"?]+)\.js/g)].map(m=>m[1]);
 for(const f of ['util','instruments','venues','scores',...pieces,'band','game'])vm.runInContext(fs.readFileSync(path.join(root,'js',f+'.js'),'utf8'),ctx,{filename:f+'.js'});
 const engine=fs.readFileSync(path.join(root,'js/engine.js'),'utf8');
-vm.runInContext(engine.slice(engine.indexOf('const CD_FOLLOW'),engine.indexOf('// ステージの奥行き')),ctx);
+vm.runInContext(engine.slice(engine.indexOf('const CD_CLOCK'),engine.indexOf('/* ===== フレーズの間合い')),ctx);
 vm.runInContext(`
 let wallNow=1000;const performance={now:()=>wallNow,timeOrigin:1700000000000};
-const node=()=>({style:{},textContent:'',appendChild(){},remove(){},getBoundingClientRect:()=>({left:0,top:0,width:300,height:300})});
+const node=()=>({style:{},textContent:'',className:'',classList:{add(){},remove(){},toggle(){}},appendChild(){},remove(){},getBoundingClientRect:()=>({left:0,top:0,width:300,height:300})});
 const nodes={},$=id=>nodes[id]||=(node()),document={createElement:node},E={ac:{currentTime:0},pb:{setLevel(){}}},U={venue:'room',fxMode:'full'};
-const fxCalm=()=>false,playPerf=()=>{};
+const fxCalm=()=>false,playPerf=()=>{},avgStats=()=>50;
 `,ctx);
-vm.runInContext(fs.readFileSync(path.join(root,'js/conduct.js'),'utf8'),ctx);
+for(const f of ['conduct','conduct-pad'])vm.runInContext(fs.readFileSync(path.join(root,'js',f+'.js'),'utf8'),ctx);
 vm.runInContext(`
 cdClick=()=>{};cdPress=()=>{};
 const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-7,a+' ≠ '+b);
 function fresh(phase='play'){
  CD.phase=phase;CD.perf={pieceId:'pomp',meter:4,from:0,to:80,interp:{tempo:1}};CD.stage=null;
- CD.clock=BeatClock.start(20,0,.5);CD.count=[];CD.lastTap=0;CD.level=1;CD.lv=[];CD.cuePeriod=.5;CD.cueStart=10;
+ CD.clock=BeatClock.start(20,0,.5);CD.count=[];CD.homes=[];CD.cues=new Map();CD.hits=new Map();CD.joy=new Map();CD.heat=0;CD.sparks=[];CD.waves=[];CD.sounding=new Set();CD.lastTap=0;CD.level=1;CD.lv=[];CD.cuePeriod=.5;CD.cueStart=10;
  CD.judge={p:0,g:0,e:0,l:0};CD.combo=CD.best=0;
 }
 function touch(at,delay=0,extra={}){

@@ -1,0 +1,8 @@
+cd09c1b2b2 Quando chega um rosto, é a vez dessa pessoa. Se acertar, ela sorri
+5174c23498 Toque mais acima do que o normal para tocar forte e mais abaixo para tocar suave
+b6195bb8e2 Daqui em diante acelera. Siga a luz.
+8198c87b73 Daqui em diante fica mais lento. Siga a luz.
+9f168217fd Novo recorde pessoal
+b291cf535d Suas entradas
+4ac1ae5a6d Regência: {0} de 3
+32c73457ac Toque onde a luz cai na linha. Mesmo errando um pouco, a banda mantém o pulso. Para mudar a velocidade, continue tocando na velocidade que quiser e a banda vai seguir. Um rosto é a entrada dessa pessoa. Uma marca dourada grande é um ponto alto da peça. Em cima fica forte, embaixo fica suave. Se você parar, a banda continua tocando.

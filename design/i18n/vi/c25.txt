@@ -1,0 +1,8 @@
+cd09c1b2b2 Khi một gương mặt trôi tới, đó là lượt của bạn ấy. Đúng nhịp thì bạn ấy sẽ cười
+5174c23498 Chạm cao hơn thường lệ để chơi to, thấp hơn để chơi nhỏ
+b6195bb8e2 Từ đây nhanh dần. Hãy theo ánh sáng.
+8198c87b73 Từ đây chậm lại. Hãy theo ánh sáng.
+9f168217fd Kỷ lục cá nhân mới
+b291cf535d Hiệu lệnh vào nhạc
+4ac1ae5a6d Chỉ huy: {0} trên 3
+32c73457ac Chạm khi ánh sáng rơi xuống vạch. Lệch một chút thì ban nhạc vẫn giữ nhịp. Muốn đổi tốc độ, hãy tiếp tục chạm theo tốc độ bạn muốn, ban nhạc sẽ theo. Gương mặt là hiệu lệnh để bạn ấy vào nhạc. Dấu vàng lớn là cao trào của bản nhạc. Chạm cao thì to, chạm thấp thì nhỏ. Nếu dừng giữa chừng, bản nhạc vẫn tiếp tục.

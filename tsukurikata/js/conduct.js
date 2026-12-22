@@ -1,21 +1,24 @@
 'use strict';
 /* 指揮モードと、録音の保存
-   指揮：拍に合わせて画面をタップすると、部員がそのテンポについてくる。上のほうを叩くほど大きく、下ほど小さく。
-   はじめに1小節ぶん叩いてテンポを示すと、次の拍から演奏が始まる。
+   指揮：はずむ光が線に落ちる所でタップする。部員は自分たちの拍を保ち、速さを続けて変えるとついてくる（engine.js の BeatClock）。
+   いつもの所より上を叩くと大きく、下を叩くと小さく。はじめに数回叩いてテンポを示すと、次の拍から演奏が始まる。
+   操作面の絵・入りの合図・部員の反応・ふり返りは conduct-pad.js。
    保存：録音を会場の響きつきで書き出し、ファイルとして保存・共有する（iOSアプリでは共有シートから）。 */
 
 const CD = {phase: 'idle', perf: null, clock: null, count: [], lv: [], level: 1, raf: 0, lastTap: 0, rec: null};
 
-// 最初にテンポを示すタップの数（2拍子は2小節ぶん）
-const cdCountN = () => CD.perf.meter <= 2 ? CD.perf.meter * 2 : CD.perf.meter;
+// 最初にテンポを示すタップの数（2拍子は2小節ぶん。1小節に1回振る曲と8拍子は4回）
+const cdCountN = () => cdStep(CD.perf) > 1 || CD.perf.meter >= 6 ? 4 : CD.perf.meter <= 2 ? CD.perf.meter * 2 : CD.perf.meter;
 const cdCueCalm = () => fxCalm() || U.fxMode !== 'full';
 const cdCueHint = () => cdCueCalm() ? 'ラインが光ったらタップ' : '光がラインに届いたらタップ';
 // はじめて指揮するときだけ、やることを3つ見せる。見た印は端末に置き、セーブへ足さない
-const CD_GUIDE_KEY = 'suibu-conduct-guide-v1';
+const CD_GUIDE_KEY = 'suibu-conduct-guide-v2';
 function cdGuideDue(){ try{ return !localStorage.getItem(CD_GUIDE_KEY); }catch(e){ return false; } }
 function cdGuideOpen(begin){
   CD.phase = 'wait'; CD.guideGo = begin;
   $('#cdGuideCue').textContent = cdCueHint();
+  const who = [...CD.cues.values()].find(c => c.m)?.m || [...CD.stageMembers.values()][0];
+  $('#cdGuideFace').innerHTML = who ? memberFace(who, 38, {mood: 'joy'}) : '';
   $('#cdPad').hidden = true; cdMsg('');
   $('#cdGuide').hidden = false;
 }
@@ -26,12 +29,24 @@ function cdGuideClose(){
   go?.();
   $('#cdPad').focus({preventScroll: true});
 }
+// 数え始めの1打の間隔。光の速さに合わせて叩いている間は、1打ごとのずれで光を動かさない。
+// 光とはっきり違う速さで叩いたら、その人の速さにする
+const cdOwnPace = () => { const c = CD.count; return c.slice(1).some((t, i) => Math.abs((t - c[i]) / CD.cuePeriod - 1) > 0.16); };
 const cdCountPeriod = () => {
+  if(CD.count.length<2||!cdOwnPace())return CD.cuePeriod;
   const iv=CD.count.slice(1).map((t,i)=>t-CD.count[i]).sort((a,b)=>a-b);
-  return iv.length?clamp(iv[Math.floor(iv.length/2)],0.3,1.6):CD.cuePeriod;
+  return clamp(iv[Math.floor(iv.length/2)],0.3,1.6);
 };
+// 数え始めの最初の打の時刻。光に合わせている間は、見えている光（CD.grid）をそのまま続ける（少し早め・遅めに叩く人でも、光がずれていかない）
+const cdCountBase = P => cdOwnPace() ? CD.count[CD.count.length - 1] - (CD.count.length - 1) * P : CD.grid;
+// 最初の1打：光の近くなら光に、はなれていれば叩いた所に合わせる
+function cdSetGrid(t){
+  const P = CD.cuePeriod, near = CD.cueStart + Math.max(1, Math.round((t - CD.cueStart) / P)) * P;
+  CD.grid = Math.abs(t - near) <= 0.22 * P ? near : t;
+}
 function cdCountReady(now){
-  CD.count=[];CD.cueStart=now;CD.lastTap=0;CD.tapUntil=0;
+  CD.count=[];CD.homes=[];CD.cueStart=now;CD.lastTap=0;
+  cdBig(cdCountN());
   cdMsg(`まず${cdCountN()}回、${cdCueHint()}`);
 }
 function cdResetCount(now){
@@ -119,10 +134,11 @@ function openConduct(stage = null){
   CD.perf = stage ? stagePerformance(stage.rec) : currentPerformance();
   // 舞台にいる部員（本番ならオーディションで選んだメンバー）を、指揮台から見えるように描く
   cdSetMembers(CD.perf);
-  CD.phase = 'count'; CD.count = []; CD.lv = []; CD.level = 1; CD.clock = null; CD.rec = null; CD.lastTap = 0; CD.idleHint = false; CD.beatShown = -1; CD.tmHint = null; CD.tapUntil = 0;
+  CD.phase = 'count'; CD.count = []; CD.lv = []; CD.level = 1; CD.clock = null; CD.rec = null; CD.lastTap = 0; CD.idleHint = false; CD.tmHint = null; CD.homes = [];
+  CD.hits = new Map(); CD.joy = new Map(); CD.warmAt = new Map(); CD.heat = 0; CD.beatF = 0; CD.tok = null;
   CD.judge = {p: 0, g: 0, e: 0, l: 0}; CD.combo = 0; CD.best = 0;
   cdClearJudge();
-  $('#cdCombo').textContent = '';
+  CD.cues = cdCues(CD.perf, [...CD.stageMembers.values()]);
   const pc = PIECES[CD.perf.pieceId];
   $('#cdTitle').textContent = pc.title;
   $('#cdEyebrow').textContent = stage ? stage.ev.title : '指揮';
@@ -135,8 +151,8 @@ function openConduct(stage = null){
   $('#cdTempo').textContent = '--';
   $('#cdResult').hidden = true; $('#cdPad').hidden = false;
   const ready = () => { CD.phase = 'count'; cdCountReady(E.ac.currentTime); };
-  CD.cuePeriod=clamp(60/bpmAt(pc,CD.perf.interp.tempo??1,CD.perf.from),0.3,1.6);
-  CD.cueNodes=null;
+  CD.cuePeriod=clamp(60/bpmAt(pc,CD.perf.interp.tempo??1,CD.perf.from)*cdStep(CD.perf),0.3,1.6);
+  cdBuildPad();
   const begin = () => {
     if(SAMPLES.use && !SAMPLES.ready && SAMPLES.loading && !SAMPLES.error){
       // 録音を読み込み終わるまでは待ってもらう（合成音で始まらないように）
@@ -147,7 +163,6 @@ function openConduct(stage = null){
   };
   const guide = cdGuideDue();
   if(guide) cdGuideOpen(begin); else begin();
-  cdBuildCue();
   $('#conduct').hidden = false;
   document.documentElement.classList.add('conducting');
   renderRecordingLibrary();
@@ -232,6 +247,15 @@ function cdInputTime(e, now, received = performance.now()){
   if(age>250)return null;
   return Math.max(0,now-Math.max(0,age)/1000);
 }
+// 指の高さで音量を変える。数え始めに叩いた所を「いつもの所」とし、その近くはふつうの大きさ
+function cdLevelAt(y, height){
+  if(y == null || !CD.homes.length) return 1;
+  const home = CD.homes.reduce((a, b) => a + b, 0) / CD.homes.length, d = home - y, under = height - home;
+  const free = 24, low = Math.min(free, under * 0.4);   // 下のはじに近い所を叩く人は、下のふつうの幅をせまくして、小さくもできるように
+  const up = clamp(home - 12 - free, 50, 110), down = clamp(under - 6 - low, 24, 110);
+  return d > free ? 1 + 0.45 * clamp01((d - free) / up) : -d > low ? 1 - 0.5 * clamp01((-d - low) / down) : 1;
+}
+const cdBig = text => { $('#cdBig').textContent = text; };
 function cdTap(e){
   if(CD.phase !== 'count' && CD.phase !== 'play') return;
   if(e.isPrimary===false||(e.pointerType==='mouse'&&e.button!==0))return;
@@ -241,132 +265,96 @@ function cdTap(e){
   cdResetCount(tapped);
   if(tapped-CD.lastTap<0.12)return; // 二度押し
   CD.lastTap = tapped;
-  haptic('tap');
-  const pad = $('#cdPad').getBoundingClientRect();
-  const y = e.clientY != null ? e.clientY : pad.top + pad.height / 2;
-  const level = clamp(0.5 + 0.95 * (1 - (y - pad.top) / pad.height), 0.5, 1.45);
-  cdPress();
-  $('#cdLevel').style.top = `${(1.45-level)/.95*100}%`;
-  $('#cdLevelLine').style.top = $('#cdLevel').style.top;
+  const pad = $('#cdPad').getBoundingClientRect(), y = e.clientY != null ? e.clientY - pad.top : null;
+  if(CD.phase === 'count' && y != null) CD.homes.push(y);
+  const level = cdLevelAt(y, pad.height);
+  cdPress(e.clientX != null ? e.clientX - pad.left : null, y);
+  $('#cdLevel').style.top = `${(level >= 1 ? 0.5 - (level - 1) / 0.9 : 0.5 + (1 - level)) * 100}%`;
   if(CD.phase === 'count'){
+    if(!CD.count.length) cdSetGrid(tapped);
     CD.count.push(tapped);
-    cdClick(now, (CD.perf.from + CD.count.length - 1) % CD.perf.meter === 0);
-    if(CD.count.length < cdCountN()){ cdMsg(`あと${cdCountN()-CD.count.length}回`); return; }
-    // 叩いた間隔の中央値をテンポにして、次の拍から始める
-    const P = cdCountPeriod();
-    CD.clock = BeatClock.start(tapped + P, CD.perf.from, P);
-    CD.level = level; CD.lv = [[0, +level.toFixed(2)]];
+    haptic('tap');
+    const N = cdCountN(), j = CD.count.length - 1 - N, {from, meter} = CD.perf, step = cdStep(CD.perf);
+    cdClick(now, step > 1 ? CD.count.length === 1 : (((from + j) % meter) + meter) % meter === 0);
+    if(CD.count.length < N){ cdBig(N - CD.count.length); return; }
+    // 次の打から始める。光とほとんど同じ速さなら指定のテンポ、続けて少し違うなら、叩いた速さの平均にする
+    let P = cdCountPeriod();
+    const mean = (tapped - CD.count[0]) / (N - 1);
+    if(!cdOwnPace() && Math.abs(mean / P - 1) > 0.07) P = clamp(mean, 0.3, 1.6);
+    const base = cdCountBase(P), habit = CD.count.reduce((a, t, i) => a + t - base - i * P, 0) / N;
+    CD.clock = BeatClock.start(base + N * P, from, P / step, {...cdClockOpts(CD.perf), count: N, bias: clamp(habit, -0.08, 0.08)});
+    CD.level = 1; CD.lv = [[0, 1]];
     CD.phase = 'play';
-    $('#cdTempo').textContent = Math.round(60 / P);
+    cdBig('');
+    $('#cdTempo').textContent = Math.round(60 * step / P);
     cdMsg('演奏が始まった。このままタップを続けよう');
     playPerf(CD.perf, CD.stage ? `${CD.stage.rec.label}（あなたの指揮）` : `あなたの指揮：${PIECES[CD.perf.pieceId].title}（${VENUE[U.venue].name}）`, cdFinish, {clock: CD.clock});
-    E.pb?.setLevel(level, CD.clock.t0);
+    E.pb?.setLevel(1, CD.clock.t0);
     return;
   }
-  CD.clock.tap(tapped);
-  cdJudge(e, pad, CD.clock.taps[CD.clock.taps.length - 1].off);
+  // 同じ拍をもう一度叩いた分は、数えないし、外れにもしない
+  if(CD.clock.tap(tapped) == null) return;
+  const x = CD.clock.taps[CD.clock.taps.length - 1];
+  cdJudge(x.off);
+  cdReact(Math.round((x.k - CD.perf.from) / cdStep(CD.perf)), cdKind(x.off));
   if(CD.idleHint)cdMsg(cdCueHint());
   CD.idleHint = false;
-  $('#cdTempo').textContent = Math.round(60 / CD.clock.P);
+  if(CD.clock.taps.length === 8 && !CD.tmHint) cdMsg('');
   if(Math.abs(level - CD.level) > 0.04){
     CD.level = level;
     E.pb?.setLevel(level);
     CD.lv.push([+(now - CD.clock.t0).toFixed(3), +level.toFixed(2)]);
   }
 }
-function cdPress(){
-  // 押した反応は面の色だけ。合図や文字を隠す円を毎回作らない。
-  CD.tapUntil=E.ac.currentTime+.12;
+// 押した反応：指の所の波と、面の色（どちらも描き直しだけで、要素は作らない）
+function cdPress(x, y){
+  const now = E.ac.currentTime, pad = $('#cdPad');
+  if(x != null) CD.press = {t: now, x, y};
+  pad.classList.add('is-pressed'); clearTimeout(CD.pressT);
+  CD.pressT = setTimeout(() => pad.classList.remove('is-pressed'), 120);
 }
 
-// 1打ごとの判定：部員がちょうどその拍にいたか（叩くのが早いとテンポが前へ、遅いと後ろへ引っぱられる）
+// 1打ごとの判定：部員の拍に合っていたか（その人のくせは除いてある。幅は engine.js の CD_CLOCK）
 const CD_JUDGE = {p: 'ぴったり', g: 'いい感じ', e: '早い', l: '遅い'};
+const cdKind = off => { const a = Math.abs(off); return a <= 0.07 ? 'p' : a <= 0.15 ? 'g' : off < 0 ? 'e' : 'l'; };
 function cdClearJudge(){
   const el=$('#cdFeedback');
   el.textContent='';el.className='cd-feedback';
+  $('#cdCombo').textContent='';
 }
-function cdJudge(e, pad, off){
-  const a = Math.abs(off), kind = a <= 0.07 ? 'p' : a <= 0.15 ? 'g' : off < 0 ? 'e' : 'l';
+function cdJudge(off){
+  const kind = cdKind(off);
   CD.judge[kind]++;
   CD.combo = kind === 'p' || kind === 'g' ? CD.combo + 1 : 0;
   CD.best = Math.max(CD.best, CD.combo);
-  // 同じ場所に文字を置き、操作面や指で隠れず、速い拍でも重ならないようにする。
+  // 同じ場所に文字を置き、速い拍でも重ならないようにする。
   const el = $('#cdFeedback');
   el.className = 'cd-feedback ' + kind;
   el.textContent = CD_JUDGE[kind];
   $('#cdCombo').textContent = CD.combo >= 4 ? `${CD.combo}連続` : '';
 }
 
-// 2拍先まで見せる。表示は音の時計を読むだけで、指揮や判定の時計を動かさない。
-function cdCueState(now){
-  if(CD.phase!=='count'&&CD.phase!=='play')return null;
-  let b;
-  if(CD.phase==='play')b=CD.clock.beatAt(now)-CD.perf.from;
-  else {
-    const count=CD.count,P=cdCountPeriod();
-    b=count.length?count.length-1+(now-count[count.length-1])/P:(now-CD.cueStart)/P-1;
-  }
-  const i=Math.floor(b),f=b-i,meter=CD.perf.meter;
-  // 曲の途中から練習するときも、楽譜の拍の位置を保つ。
-  const beat=k=>(((k+CD.perf.from)%meter)+meter)%meter+1;
-  return {b,i,f,beat:beat(i),next:[1,2].map(d=>({k:i+d,beat:beat(i+d),distance:d-f,show:CD.phase==='count'||i+d<CD.perf.to-CD.perf.from})),count:CD.count.length};
-}
-function cdBuildCue(){
-  const svg=$('#cdPattern');
-  svg.innerHTML=`<path class="cue-track" d="M24 44H319"/>
-    <path class="cue-target" d="M92 13V75"/>
-    <g id="cdCueNow" class="cue-now"><rect x="84" y="20" width="16" height="48" rx="8"/></g>
-    ${[0,1].map(i=>`<g id="cdCueNext${i}" class="cue-next"><rect x="-4" y="23" width="8" height="42" rx="4"/></g>`).join('')}
-    <g class="cue-steps">${[0,1,2,3].map(i=>`<path id="cdCueStep${i}" d="M${77+i*9} 85h4"/>`).join('')}</g>`;
-  $('#cdBeatRow').innerHTML=Array.from({length:CD.perf.meter},(_,i)=>`<i>${i+1}</i>`).join('');
-  $('#cdLevel').style.top=$('#cdLevelLine').style.top='47.4%';
-  CD.cueNodes={svg,now:$('#cdCueNow'),next:[$('#cdCueNext0'),$('#cdCueNext1')],steps:[0,1,2,3].map(i=>$('#cdCueStep'+i)),beats:Array.from($('#cdBeatRow').children),pad:$('#cdPad')};
-}
-function cdDrawCue(now){
-  const q=cdCueState(now),n=CD.cueNodes;
-  if(!n)return;
-  n.svg.style.visibility=q?'visible':'hidden';
-  if(!q)return;
-  const calm=cdCueCalm(),hit=q.f<0.14&&q.i>=0;
-  n.svg.dataset.calm=String(calm);n.svg.dataset.mode=CD.phase;n.svg.dataset.nextBeat=q.next[0].beat;
-  n.now.classList.toggle('hit',hit);
-  n.now.classList.toggle('downbeat',q.beat===1);
-  n.pad.classList.toggle('on-beat',hit);
-  n.pad.classList.toggle('downbeat',hit&&q.beat===1);
-  n.pad.classList.toggle('is-pressed',now<CD.tapUntil);
-  for(let i=0;i<2;i++){
-    const el=n.next[i],next=q.next[i];
-    el.style.visibility=next.show?'visible':'hidden';
-    el.setAttribute('transform',`translate(${calm?192+i*100:(92+100*next.distance).toFixed(1)} 0)`);
-    el.classList.toggle('downbeat',next.beat===1);
-  }
-  // 演出なし・短く・動きを減らす設定では、固定した4つの目印で拍までの残りを示す。
-  for(let i=0;i<4;i++)n.steps[i].classList.toggle('on',i<=Math.floor(q.f*4));
-  const meter=CD.perf.meter,start=((CD.perf.from%meter)+meter)%meter;
-  n.beats.forEach((el,i)=>{
-    el.classList.toggle('on',q.i>=0&&i===q.beat-1);
-    el.classList.toggle('counted',CD.phase==='count'&&(i-start+meter)%meter<q.count%meter);
-  });
-}
 function cdFrame(){
   CD.raf = requestAnimationFrame(cdFrame);
-  if(E.ac){cdResetCount(E.ac.currentTime);cdDrawCue(E.ac.currentTime);}
+  if(E.ac){cdResetCount(E.ac.currentTime);cdDrawPad(E.ac.currentTime);}
   if(CD.phase !== 'play' || !CD.clock || !E.ac) return;
-  const b = CD.clock.beatAt(E.ac.currentTime) - CD.perf.from;
+  const bt = CD.clock.beatAt(E.ac.currentTime), b = bt - CD.perf.from, step = cdStep(CD.perf);
+  CD.beatF = b < 0 ? 0 : b / step % 1;
   if(b < 0) return;
-  // 楽譜の上でテンポが変わる曲（だんだん速くなる、など）は、指定のテンポを表示しなおし、変わり始める少し前に知らせる
+  const bpm = String(Math.round(60 / (CD.clock.P * CD.clock.rate(bt))));
+  if(bpm !== $('#cdTempo').textContent) $('#cdTempo').textContent = bpm;
+  // 楽譜の上でテンポが変わる曲（だんだん速くなる、など）は、光も部員も楽譜どおりに変わる。指定のテンポを表示しなおし、変わり始める少し前に知らせる
   const pc = PIECES[CD.perf.pieceId];
   if(pc.tmap || pc.tcurve){
-    const now = b + CD.perf.from, ti = CD.perf.interp.tempo ?? 1;
-    const ref = bpmAt(pc, ti, now), ahead = bpmAt(pc, ti, now + 4);
+    const ti = CD.perf.interp.tempo ?? 1, ref = bpmAt(pc, ti, bt), ahead = bpmAt(pc, ti, bt + 4);
     if(String(ref) !== $('#cdRef').textContent) $('#cdRef').textContent = ref;
     if(!CD.tmHint && Math.abs(ahead - ref) >= 2){
       CD.tmHint = true;
-      cdMsg(`ここからテンポがだんだん${ahead > ref ? '速く' : '遅く'}なる。部員の音を聴きながら、振る速さを${ahead > ref ? '上げて' : '落として'}いこう。`);
+      cdMsg(ahead > ref ? 'ここから速くなる。光についていこう。' : 'ここからゆっくりになる。光についていこう。');
     }
   }
-  if(E.ac.currentTime - (CD.clock.last?.t ?? CD.clock.t0) > 4 * CD.clock.P && !CD.idleHint){
-    CD.idleHint = true;
+  if(E.ac.currentTime - (CD.clock.last?.t ?? CD.clock.t0) > 4 * CD.clock.gap(bt) && !CD.idleHint){
+    CD.idleHint = true; CD.combo = 0;
     cdClearJudge();
     cdMsg('タップが止まっても、部員は最後のテンポで吹き続ける。');
   }
@@ -391,23 +379,23 @@ function cdFinish(natural){
       <div class="transport"><button class="btn primary" type="button" data-cd="retry">もう一度指揮する</button><button class="btn quiet" type="button" data-cd="close">閉じる</button></div>`;
     return;
   }
-  const c = CD.clock, taps = c.taps, pc = PIECES[CD.perf.pieceId];
+  const c = CD.clock, taps = c.taps, pc = PIECES[CD.perf.pieceId], step = cdStep(CD.perf);
   // 拍の間隔（楽譜の上でテンポが変わる曲は、その分をならして比べる）
   const iv = [];
-  for(let i = 1; i < taps.length; i++) if(taps[i].k - taps[i - 1].k === 1) iv.push((taps[i].t - taps[i - 1].t) / tmAt(pc, taps[i - 1].k));
+  for(let i = 1; i < taps.length; i++) if(taps[i].k - taps[i - 1].k === step) iv.push((taps[i].t - taps[i - 1].t) / step / tmAt(pc, taps[i - 1].k));
   const mean = iv.length ? iv.reduce((a, b) => a + b, 0) / iv.length : c.P;
   const sd = iv.length > 2 ? Math.sqrt(iv.reduce((a, b) => a + (b - mean) ** 2, 0) / iv.length) : 0;
-  const bpm = Math.round(60 / mean), ref = CD.perf.bpm;
+  const bpm = Math.round(60 / mean), grade = cdGrade();
   const stab = Math.round(100 * clamp(1 - 2.2 * sd / mean, 0, 1));
   const followed = taps.length >= 4;
-  const speed = bpm > ref * 1.12 ? '指定よりかなり速め' : bpm > ref * 1.04 ? '指定より少し速め' : bpm < ref * 0.88 ? '指定よりかなりゆっくり' : bpm < ref * 0.96 ? '指定より少しゆっくり' : 'ほぼ指定どおりの速さ';
   const comment = !followed ? '途中から指揮が止まり、部員は最初のテンポのまま吹き切った。'
-    : stab >= 85 ? 'ぶれない指揮で、部員も安心して吹けた。'
-    : stab >= 65 ? 'ところどころテンポが揺れたが、部員はよくついてきた。'
+    : grade.stars >= 3 ? 'ぶれない指揮で、部員も安心して吹けた。'
+    : grade.stars >= 2 ? 'ところどころテンポが揺れたが、部員はよくついてきた。'
     : 'テンポが大きく揺れ、リズムの苦手な部員ほどついてくるのに苦労した。';
   const J = CD.judge;
   const judgeRow = `<p class="cd-num judge"><span>ぴったり<b>${J.p}</b></span><span>いい感じ<b>${J.g}</b></span><span>早い・遅い<b>${J.e + J.l}</b></span><span>最大連続<b>${CD.best}</b></span></p>`;
-  const conduct = {ev: c.saved(), lv: CD.lv, bpm, stab, judge: {...J, best: CD.best}, taps: c.savedTaps()};
+  const review = cdReview() + judgeRow, tempoRow = `<p class="cd-tempo-row">平均テンポ${cdAverageTempo(pc,bpm)}</p>`;
+  const conduct = {ev: c.saved(), lv: CD.lv, bpm, stab, judge: {...J, best: CD.best}, taps: c.savedTaps(), ...(step > 1 ? {step} : {})};
   if(CD.stage){
     // 本番：この指揮で演奏した結果で採点し直す
     commit(conductStage(S, conduct));
@@ -418,12 +406,11 @@ function cdFinish(natural){
     $('#cdPad').hidden = true; cdMsg('');
     $('#cdResult').hidden = false;
     $('#cdResult').innerHTML = `<h3>演奏おわり</h3>
-      <p class="cd-num"><span>平均テンポ${cdAverageTempo(pc,bpm)}</span><span>安定度<b>${followed ? stab + '%' : '—'}</b></span></p>
-      ${judgeRow}
-      <p>${speed}。${comment}</p>
+      ${review}
+      <p>${comment}</p>
       ${g != null ? `<p class="cd-gain">${g >= 0.05 ? `あなたの指揮で、おまかせより <b>+${g.toFixed(1)}点</b>` : g <= -0.05 ? `おまかせより <b>−${Math.abs(g).toFixed(1)}点</b>。タップを拍にぴったり合わせると、部員の出だしがそろう` : 'おまかせとほぼ同じ出来'}</p>` : ''}
       <div class="transport"><button class="btn primary" type="button" data-cd="reveal">結果を見る</button></div>`;
-    haptic(stab >= 85 ? 'success' : 'tap');
+    haptic(grade.stars >= 3 ? 'success' : 'tap');
     return;
   }
   const rec = addRec(S, `あなたの指揮：${pc.title}（${nowWhen()}）`, {pieceId: CD.perf.pieceId, venue: U.venue});
@@ -436,12 +423,12 @@ function cdFinish(natural){
   cdMsg('');
   $('#cdResult').hidden = false;
   $('#cdResult').innerHTML = `<h3>演奏おわり</h3>
-    <p class="cd-num"><span>平均テンポ${cdAverageTempo(pc,bpm)}</span><span>安定度<b>${followed ? stab + '%' : '—'}</b></span></p>
-    ${judgeRow}
-    <p>${speed}。${comment}</p>
+    ${review}
+    <p>${comment}</p>
+    ${tempoRow}
     <p class="small">この演奏は「録音」に残った。会場の響きつきで保存して、何度でも聴き返せる。</p>
     <div class="transport"><button class="btn primary" type="button" data-cd="again" aria-pressed="false">${uiIcon('play')}もう一度聴く</button><button class="btn" type="button" data-cd="save">${uiIcon('download')}保存する</button><button class="btn" type="button" data-cd="retry">${uiIcon('conduct')}もう一度指揮する</button><button class="btn quiet" type="button" data-cd="close">閉じる</button></div>`;
-  haptic(stab >= 85 ? 'success' : 'tap');
+  haptic(grade.stars >= 3 ? 'success' : 'tap');
 }
 
 // 結果の同じボタンで聴く・止める。別の録音の再生や待機を取り違えない。
@@ -468,7 +455,7 @@ function playRecording(rec, label, onEnd = null, onWaitCancel = null){
   stopPlay();
   setVenue(rec.venue);
   const perf = recPerf(rec);
-  const opts = rec.conduct ? {clock: BeatClock.fromSaved(rec.conduct.ev, E.ac.currentTime + 0.3, rec.conduct.taps), lv: rec.conduct.lv} : {};
+  const opts = rec.conduct ? {clock: BeatClock.fromSaved(rec.conduct.ev, E.ac.currentTime + 0.3, rec.conduct.taps, rec.conduct.step), lv: rec.conduct.lv} : {};
   playPerf(perf, label, onEnd, opts, onWaitCancel);
 }
 // 録音の中の、ひとりの部員の音だけを聴く（鳴り終わったら全員に戻す）

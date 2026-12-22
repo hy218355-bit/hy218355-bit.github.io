@@ -1,0 +1,8 @@
+cd09c1b2b2 Quando arriva un volto, tocca a quella persona. Se vai a tempo, sorride
+5174c23498 Tocca più in alto del solito per suonare forte, più in basso per suonare piano
+b6195bb8e2 Da qui si accelera. Segui la luce.
+8198c87b73 Da qui si rallenta. Segui la luce.
+9f168217fd Nuovo record personale
+b291cf535d I tuoi attacchi
+4ac1ae5a6d Direzione: {0} su 3
+32c73457ac Tocca dove la luce cade sulla linea. Anche se sbagli di poco, la banda tiene il tempo. Per cambiare velocità, continua a toccare alla velocità che vuoi e la banda ti seguirà. Un volto è l'attacco di quella persona. Un grande segno dorato è un momento culminante del brano. In alto suona forte, in basso piano. Se ti fermi, la banda continua a suonare.
