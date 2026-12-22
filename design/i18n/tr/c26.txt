@@ -1,0 +1,80 @@
+b81392613d Güneş gibi
+713ad29874 “Günaydın! Bugün de harika bir ses çıkaracağım!”
+524d582ea3 “Enerjisi az olan var mı? Benimkinden vereyim!”
+db3cd299f4 “Ben gülünce herkesin sesi de neşeleniyor.”
+2f57439996 Uykucu
+65c01c800d “Aaah... a, uyanığım, uyanığım.”
+718291eacb “Akort sesleri tıpkı ninni gibi...”
+8cee859d25 “Bir tek performans günleri tam uyanık oluyorum.”
+f1a68a9d73 Hep kulaklıklı
+09bd7513ab “...Ah, özür dilerim. Örnek bandoyu dinliyordum.”
+74edb8a78c “Eserin bu yerini kaç kez dinlesem bıkmam.”
+f2e5a2c8f6 “Şu an en çok herkesin sesini dinlemek istiyorum.”
+a874b3de45 Hanımefendi
+8b094dc96c “İyi günler. Sizinle prova yapmak bir zevk.”
+ddc197806b “İlk kez marketten pirinç topu yedim. Çok duygulandım.”
+738232f857 “Bu bandoya katıldığım için gerçekten mutluyum.”
+3fbef1ab68 Kitap kurdu
+8b9ce73500 “Besteci hakkında bir kitap ödünç aldım.”
+7a50ce337c “Bu eserin hikâyesini biliyor musunuz? Biraz uzun ama...”
+1dfac110ab “Nota okudukça içinde yeni şeyler buluyorsun.”
+413abfffc0 Boğazına düşkün
+069e5c31c6 “Provadan sonraki ekmek en lezzetlisi!”
+bddc63b603 “Karnım acıkınca sesim de küçülüyor.”
+e6c05179cf “Al, yarı yarıya. Önce en çok çalışanlar.”
+558e457df5 Herkesin hayranı olduğu
+567881a112 “Havalı denmesine hâlâ alışamadım.”
+da6f7516e4 “Ağır çalgıları ben taşırım. Bana verin.”
+1a2c0dac9b “Merak etmeyin. Benim sesimi izleyin.”
+1cd2bf6fde Utangaç
+402729b48b “B-biri bakınca nefesim kesiliyor...”
+1766d827d7 “Şey... bugün birazcık daha yüksek çaldım.”
+eb08c482e3 “Kâkülümü tutturdum. Artık herkesin yüzünü iyi görüyorum.”
+96bdd950e4 Modaya düşkün
+cf9f32f9b0 “Bugünkü tokaları esere göre seçtim.”
+b2ff93e59d “Çalgımı da pırıl pırıl yaptım. Bakın!”
+826cfb9085 “Performans günü herkesin saçını bana bırakın.”
+ac918f5f74 Koşmayı sever
+52e7f98214 “Sabah koştum! Daha çok nefesim var!”
+925225ee3d “Uzun notalarda beni kimse geçemez.”
+bd03c0e2d3 “Son performansa kadar tüm gücümle koşacağım!”
+4fab488cf6 Hayalperest
+d2eda930b5 “Az önce bir nota şu tarafa uçtu.”
+3001390382 “Ayın güzel olduğu gecelerde ses daha uzağa gider.”
+9fd00a4a52 “Herkesin sesi birleşince yıldızlı gökyüzü gibi oluyor.”
+8f6ae5d028 Güvenilir
+68733015b1 “Bugünkü provanın sırasını yazdım.”
+a7dfd3c3f1 “Notasını unutan var mı? Yedeği var.”
+4f0f478405 “Küçükleri bana bırakın. Onlara göz kulak oluyorum.”
+58bc812853 Cana yakın
+91704f0226 “Dinleyin lütfen! Başardım!”
+69fe310e09 “Bugün de ilk ben geldim! Beni övün!”
+1f13109739 “Bizden küçükler geldi, her gün çok mutluyum!”
+0ffadf3f47 Yavru kedisiyle
+47794e35f6 “...O kendisi peşimden geliyor.”
+ee5d9655b1 “Yalnız falan değilim. ...Ama provayı seviyorum.”
+47d8c1fac8 “Galiba o da herkesin sesini seviyor.”
+5bb49d1e28 Sakin
+2a952dedf0 “Acele etmeyin. Notalar kaçmaz.”
+b36b06e50f “Fazladan pirinç topu yaptım. Buyurun.”
+bb0f6ebef0 “Ben sağlam durunca herkes rahatlıyor galiba.”
+541fed964b Şakacı
+df2e38f544 “Bugünkü provada ilk gülen kaybeder, tamam mı?”
+c7231fbda1 “Onu bilerek yaptım. ...Özür dilerim, yanlış çaldım.”
+9473a08aca “Herkes gerilince sıra bana gelir.”
+a4e268e0d5 Kaybetmeyi sevmez
+b1ea727937 “Boyum da sesim de çabucak büyüyecek!”
+b9d72211fe “Bir daha! Sadece bir kez daha, lütfen!”
+adb31859d7 “Bakın! Gerçekten büyüdüm, sesim de büyüdü!”
+8284ffe947 Küçük profesör
+6dea718b19 “Metronomun içi nasıl, biliyor musunuz?”
+d24fb58318 “İyi sesin neden iyi çıktığını defterime yazıyorum.”
+472b52f250 “Hesabıma göre... yok, artık kulağımla anlıyorum.”
+378f81dcd4 Beyaz atlı prens
+202bd77f1e “Önce siz buyurun. Kapıyı ben tutarım.”
+f098cebf31 “Güzel ses, güzel duruşla başlar.”
+73b17a8fea “Bu üç yılın sesini herkese armağan etmek istiyorum.”
+c0d55c5dac Çay sever
+19ca350f85 “Hele bir durun, önce bir çay içelim.”
+79e6f011c7 “Acele işe şeytan karışır derler.”
+ee23065aac “Küçükleri dinlerken torununun gösterisindeki dede gibi oluyorum.”

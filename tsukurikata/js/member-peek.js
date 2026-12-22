@@ -18,8 +18,8 @@ function peekMember(id, el){
 function peekLines(m, grade, inStage){
   if(grade !== Faces.gradeOf(m)) return [];
   if(inStage && !CD.sounding?.has(m.id)) return ['「みんなの音を、よく聴いています」'];
-  if(!inStage && !S.members.includes(m)) return (S.gradMembers || []).includes(m) ? [farewellLine(m)] : [];
-  const piece = inStage ? CD.perf.pieceId : S.pieceId, lines = [...new Set([...memberLines(m, piece), '「今日もよろしくお願いします」', '「合奏、楽しいです」'])], first = lines.indexOf(memberSays(m, piece));
+  if(!inStage && !S.members.includes(m)) return (S.gradMembers || []).includes(m) ? [farewellLine(m), ...characterSays(m)] : characterSays(m);
+  const piece = inStage ? CD.perf.pieceId : S.pieceId, lines = [...new Set([...characterSays(m), ...memberLines(m, piece), '「今日もよろしくお願いします」', '「合奏、楽しいです」'])], first = lines.indexOf(memberSays(m, piece));
   return [...lines.slice(first), ...lines.slice(0, first)];
 }
 function peekSay(){
@@ -43,7 +43,7 @@ function openMemberPeek(m, {grade = Faces.gradeOf(m), at = null, inStage = false
   // 小さいころの姿を開いたときは、いまの楽器を重ねて書かない
   d.innerHTML = `<div class="peek-stage"><i class="peek-beam" aria-hidden="true"></i><p class="peek-say" aria-live="polite"${PEEK.lines.length ? '' : ' hidden'}></p>
     <button class="peek-figure" type="button" aria-label="${esc(m.name)}"><i class="peek-floor" aria-hidden="true"></i><span class="peek-jump">${memberBody(m, 0, {grade})}</span><span class="peek-notes" aria-hidden="true"></span></button>
-    <div class="peek-name"><b id="memberPeekName">${esc(m.name)}</b><small>${now && seat ? instrumentIcon(seat.inst) : ''}<span>${grade}年${now && seat ? '・' + esc(PART_LABEL[seat.part]) : ''}</span></small></div>
+    <div class="peek-name"><b id="memberPeekName">${esc(m.name)}</b>${characterTag(m)}<small>${now && seat ? instrumentIcon(seat.inst) : ''}<span>${grade}年${now && seat ? '・' + esc(PART_LABEL[seat.part]) : ''}</span></small></div>
     <button class="btn small peek-listen" type="button" aria-pressed="false" hidden></button></div><button class="help-button peek-close" type="button" aria-label="閉じる">${uiIcon('close')}</button>`;
   d.dataset.motion = peekFull() ? 'full' : 'off';
   hideTip(); haptic('tap');

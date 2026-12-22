@@ -1,0 +1,80 @@
+b81392613d Un rayo de sol
+713ad29874 “¡Buenos días! ¡Hoy también voy a sacar un sonido precioso!”
+524d582ea3 “¿A alguien le falta energía? ¡Yo le doy un poco de la mía!”
+db3cd299f4 “Cuando yo sonrío, el sonido de todos se vuelve más alegre.”
+2f57439996 Dormilona
+65c01c800d “Aaah... Ah, estoy despierta, estoy despierta.”
+718291eacb “Las notas de afinación parecen una canción de cuna...”
+8cee859d25 “Solo los días de actuación me despierto del todo.”
+f1a68a9d73 Siempre con auriculares
+09bd7513ab “...Ah, perdón. Estaba escuchando la banda modelo.”
+74edb8a78c “No me canso de oír esta parte de la obra.”
+f2e5a2c8f6 “Ahora lo que más quiero escuchar es el sonido de todos.”
+a874b3de45 Señorita refinada
+8b094dc96c “Buenos días. Será un placer ensayar hoy.”
+ddc197806b “He probado mi primera bola de arroz de supermercado. Me ha emocionado.”
+738232f857 “Me alegro de corazón de haber entrado en esta banda.”
+3fbef1ab68 Ratón de biblioteca
+8b9ce73500 “He sacado un libro sobre el compositor.”
+7a50ce337c “¿Conoce la historia de esta obra? Es un poco larga...”
+1dfac110ab “Cuanto más se lee una partitura, más cosas nuevas aparecen.”
+413abfffc0 Comilona
+069e5c31c6 “¡El pan de después del ensayo es el más rico!”
+bddc63b603 “Cuando tengo hambre, mi sonido también se encoge.”
+e6c05179cf “Toma, a medias. Primero, quien más se ha esforzado.”
+558e457df5 La admiración de todos
+567881a112 “Aún no me acostumbro a que me digan que molo.”
+da6f7516e4 “Yo llevo los instrumentos pesados. Pásamelos.”
+1a2c0dac9b “Tranquilos. Seguid mi sonido.”
+1cd2bf6fde Vergonzosa
+402729b48b “S-si me miran, me quedo sin aire...”
+1766d827d7 “Esto... hoy he tocado un poquito más fuerte.”
+eb08c482e3 “Me he recogido el flequillo. Ahora veo bien la cara de todos.”
+96bdd950e4 Amante de la moda
+cf9f32f9b0 “He elegido las horquillas de hoy pensando en la obra.”
+b2ff93e59d “He dejado el instrumento reluciente. ¡Mire!”
+826cfb9085 “El día de la actuación, dejadme a mí el peinado de todos.”
+ac918f5f74 Le encanta correr
+52e7f98214 “¡Esta mañana he salido a correr! ¡Me queda aire de sobra!”
+925225ee3d “En las notas largas no me gana nadie.”
+bd03c0e2d3 “¡Correré a tope hasta la última actuación!”
+4fab488cf6 Soñadora
+d2eda930b5 “Ahora mismo una nota ha salido volando hacia allí.”
+3001390382 “En las noches de luna bonita, el sonido llega más lejos.”
+9fd00a4a52 “Cuando se juntan los sonidos de todos, parece un cielo estrellado.”
+8f6ae5d028 Responsable
+68733015b1 “He dejado escrito el orden del ensayo de hoy.”
+a7dfd3c3f1 “¿Alguien ha olvidado la partitura? Tengo copias.”
+4f0f478405 “Déjeme a mí a los de cursos inferiores. Yo los cuido.”
+58bc812853 Un encanto
+91704f0226 “¡Escúcheme, por favor! ¡Ya me sale!”
+69fe310e09 “¡Hoy también he llegado el primero! ¡Felicíteme!”
+1f13109739 “¡Tener compañeros más pequeños me alegra todos los días!”
+0ffadf3f47 Con su gatito
+47794e35f6 “...Es él quien me sigue a todas partes.”
+ee5d9655b1 “No es que me sienta solo. ...Aunque ensayar sí me gusta.”
+47d8c1fac8 “Parece que a él también le gusta el sonido de todos.”
+5bb49d1e28 Tranquilo
+2a952dedf0 “No hay prisa. Las notas no se escapan.”
+b36b06e50f “He hecho bolas de arroz de más. Coja una.”
+bb0f6ebef0 “Parece que todos se calman cuando yo estoy firme.”
+541fed964b Bromista
+df2e38f544 “En el ensayo de hoy, el que se ría pierde, ¿vale?”
+c7231fbda1 “Lo he hecho a propósito. ...Perdón, me he equivocado.”
+9473a08aca “Cuando todos se ponen tensos, me toca a mí.”
+a4e268e0d5 Odia perder
+b1ea727937 “¡Pronto seré más alto y sonaré más fuerte!”
+b9d72211fe “¡Otra vez! ¡Solo una vez más, por favor!”
+adb31859d7 “¡Mire! ¡He crecido de verdad, y mi sonido también!”
+8284ffe947 Pequeño profesor
+6dea718b19 “¿Sabe qué hay dentro de un metrónomo?”
+d24fb58318 “Apunto en un cuaderno por qué ha salido bien cada sonido.”
+472b52f250 “Según mis cálculos... no, ya lo noto de oído.”
+378f81dcd4 Todo un príncipe
+202bd77f1e “Usted primero. Yo sujeto la puerta.”
+f098cebf31 “Un sonido bonito empieza por una postura bonita.”
+73b17a8fea “Quiero regalarles a todos el sonido de estos tres años.”
+c0d55c5dac Amante del té
+19ca350f85 “Bueno, bueno, primero una taza de té.”
+79e6f011c7 “Vísteme despacio, que tengo prisa, como suele decirse.”
+ee23065aac “Oyendo a los más jóvenes me siento como un abuelo en un recital.”

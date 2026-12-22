@@ -1,16 +1,19 @@
 'use strict';
-/* 部員100人の顔と全身。1人ずつ1年・2年・3年の絵があり、学年が上がると少しずつ変わる。
+/* 部員100人と、個性のある20人（band.js の CHARACTERS）の顔と全身。1人ずつ1年・2年・3年の絵があり、学年が上がると少しずつ変わる。
    名前はこの作品の配役表に合わせ、顔の情報をセーブに足さない。絵は tools/build_people.py で作る。 */
 const Faces=(()=>{
 const root=new URL('../img/people/',document.currentScript.src).href;
-const atlas=FACE_CAST.cast,ART='3',SMALL=48,STAMP=96;
-const pools=Object.fromEntries(['female','male'].map(style=>[style,atlas.filter(face=>face.style===style).sort((a,b)=>hash('portrait-cast-v2',a.base)-hash('portrait-cast-v2',b.base))]));
+// 個性のある20人は番号100から。くじの候補には入れず、idで決まった子だけがこの顔になる
+const atlas=[...FACE_CAST.cast,...CHARACTERS.map(({base,style})=>Object.freeze({base,style,standout:true}))],ART='3',SMALL=48,STAMP=96;
+const pools=Object.fromEntries(['female','male'].map(style=>[style,FACE_CAST.cast.filter(face=>face.style===style).sort((a,b)=>hash('portrait-cast-v2',a.base)-hash('portrait-cast-v2',b.base))]));
 const legacyPools=Object.fromEntries(['female','male'].map(style=>[style,pools[style].filter(face=>face.base<39)]));
 const draws=new Map();
 const featuresCache=new Map();
 const stageImages=new Map(),stageStamps=new Map();
 function features(member){
-  const m=typeof member==='object'?member:{id:String(member)},id=String(m.id),style=namePresentation(m),key=id+'|'+style;
+  const m=typeof member==='object'?member:{id:String(member)},own=characterOf(m);
+  if(own)return atlas[own.base];
+  const id=String(m.id),style=namePresentation(m),key=id+'|'+style;
   if(featuresCache.has(key))return featuresCache.get(key);
   const match=/-(?:j|n)(\d+)$/.exec(id),seq=match?Number(match[1]):null;
   const newer=/-(?:j|n)(\d+)-([0-9a-f]+)$/.exec(id);

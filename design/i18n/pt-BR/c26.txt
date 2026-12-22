@@ -1,0 +1,80 @@
+b81392613d Raio de sol
+713ad29874 “Bom dia! Hoje também vou tirar um som lindo!”
+524d582ea3 “Alguém sem energia? Eu divido a minha!”
+db3cd299f4 “Quando eu sorrio, o som de todo mundo fica mais alegre.”
+2f57439996 Dorminhoca
+65c01c800d “Uaah... ah, estou acordada, estou acordada.”
+718291eacb “As notas de afinação parecem uma canção de ninar...”
+8cee859d25 “Só no dia da apresentação eu acordo de verdade.”
+f1a68a9d73 Sempre de fone
+09bd7513ab “...Ah, desculpa. Eu estava ouvindo a banda modelo.”
+74edb8a78c “Nunca me canso de ouvir esta parte da peça.”
+f2e5a2c8f6 “Agora, o que mais quero ouvir é o som de todos.”
+a874b3de45 Mocinha refinada
+8b094dc96c “Bom dia. Será um prazer ensaiar hoje.”
+ddc197806b “Provei meu primeiro bolinho de arroz de loja. Fiquei comovida.”
+738232f857 “Fico sinceramente feliz por ter entrado nesta banda.”
+3fbef1ab68 Rata de biblioteca
+8b9ce73500 “Peguei emprestado um livro sobre o compositor.”
+7a50ce337c “Você conhece a história desta peça? É meio longa...”
+1dfac110ab “Quanto mais se lê uma partitura, mais coisas novas aparecem.”
+413abfffc0 Comilona
+069e5c31c6 “O pão depois do ensaio é o mais gostoso!”
+bddc63b603 “Quando fico com fome, meu som encolhe também.”
+e6c05179cf “Toma, metade para cada. Primeiro quem se esforçou mais.”
+558e457df5 Admirada por todos
+567881a112 “Ainda não me acostumei a ouvir que sou estilosa.”
+da6f7516e4 “Eu levo os instrumentos pesados. Pode me dar.”
+1a2c0dac9b “Fiquem tranquilos. É só seguir o meu som.”
+1cd2bf6fde Tímida
+402729b48b “Q-quando me olham, eu fico sem ar...”
+1766d827d7 “É... hoje eu toquei um pouquinho mais alto.”
+eb08c482e3 “Prendi a franja. Agora vejo bem o rosto de todos.”
+96bdd950e4 Fã de moda
+cf9f32f9b0 “Escolhi as presilhas de hoje pensando na peça.”
+b2ff93e59d “Deixei o instrumento brilhando. Olha só!”
+826cfb9085 “No dia da apresentação, deixem o cabelo de todos comigo.”
+ac918f5f74 Adora correr
+52e7f98214 “Corri hoje de manhã! Ainda tenho muito fôlego!”
+925225ee3d “Em nota longa, ninguém ganha de mim.”
+bd03c0e2d3 “Vou correr com tudo até a última apresentação!”
+4fab488cf6 Sonhadora
+d2eda930b5 “Uma nota acabou de sair voando para lá.”
+3001390382 “Em noite de lua bonita, o som vai mais longe.”
+9fd00a4a52 “Quando os sons de todos se juntam, vira um céu estrelado.”
+8f6ae5d028 Responsável
+68733015b1 “Já deixei anotada a ordem do ensaio de hoje.”
+a7dfd3c3f1 “Alguém esqueceu a partitura? Tenho cópias.”
+4f0f478405 “Pode deixar os mais novos comigo. Estou cuidando deles.”
+58bc812853 Muito carinhoso
+91704f0226 “Escuta só! Eu consegui!”
+69fe310e09 “Hoje cheguei primeiro de novo! Me elogia!”
+1f13109739 “Ter colegas mais novos me deixa feliz todo dia!”
+0ffadf3f47 Com seu gatinho
+47794e35f6 “...É ele que vem atrás de mim.”
+ee5d9655b1 “Não é que eu me sinta só. ...Mas gosto do ensaio.”
+47d8c1fac8 “Parece que ele também gosta do som de todos.”
+5bb49d1e28 Sossegado
+2a952dedf0 “Não precisa correr. As notas não fogem.”
+b36b06e50f “Fiz bolinhos de arroz a mais. Pode pegar.”
+bb0f6ebef0 “Parece que todos se acalmam quando eu fico firme.”
+541fed964b Brincalhão
+df2e38f544 “No ensaio de hoje, quem rir primeiro perde, tá?”
+c7231fbda1 “Essa foi de propósito. ...Desculpa, eu errei.”
+9473a08aca “Quando todo mundo fica tenso, é a minha vez.”
+a4e268e0d5 Odeia perder
+b1ea727937 “Logo vou ficar mais alto, e o meu som também!”
+b9d72211fe “De novo! Só mais uma vez, por favor!”
+adb31859d7 “Olha! Eu cresci mesmo, e o meu som também!”
+8284ffe947 Pequeno professor
+6dea718b19 “Você sabe como é um metrônomo por dentro?”
+d24fb58318 “Anoto no caderno por que o som saiu bom.”
+472b52f250 “Pelos meus cálculos... não, agora eu percebo de ouvido.”
+378f81dcd4 Um príncipe
+202bd77f1e “Pode passar. Eu seguro a porta.”
+f098cebf31 “Um som bonito começa com uma postura bonita.”
+73b17a8fea “Quero dar a todos o som destes três anos.”
+c0d55c5dac Fã de chá
+19ca350f85 “Calma, calma, primeiro um chazinho.”
+79e6f011c7 “Devagar se vai ao longe, como dizem.”
+ee23065aac “Ouvindo os mais novos, me sinto um avô num recital.”

@@ -1,0 +1,80 @@
+b81392613d Rayon de soleil
+713ad29874 « Bonjour ! Aujourd'hui encore, je vais sortir un beau son ! »
+524d582ea3 « Quelqu'un manque d'énergie ? Je partage la mienne ! »
+db3cd299f4 « Quand je souris, le son de tout le monde devient plus lumineux. »
+2f57439996 Marmotte
+65c01c800d « Aaah... ah, je suis réveillée, je suis réveillée. »
+718291eacb « Les notes d'accord, on dirait une berceuse... »
+8cee859d25 « Il n'y a que les jours de concert où je suis bien réveillée. »
+f1a68a9d73 Toujours au casque
+09bd7513ab « ...Ah, pardon. J'écoutais l'orchestre modèle. »
+74edb8a78c « Je ne me lasse pas de ce passage du morceau. »
+f2e5a2c8f6 « En ce moment, c'est le son de tous que je veux entendre. »
+a874b3de45 Jeune fille distinguée
+8b094dc96c « Bien le bonjour. Je me réjouis de répéter avec vous. »
+ddc197806b « J'ai goûté ma première boulette de riz de supérette. Quelle émotion. »
+738232f857 « Je suis sincèrement heureuse d'être entrée dans cet orchestre. »
+3fbef1ab68 Rat de bibliothèque
+8b9ce73500 « J'ai emprunté un livre sur le compositeur. »
+7a50ce337c « Connaissez-vous l'histoire de ce morceau ? Elle est longue... »
+1dfac110ab « Plus on lit une partition, plus on y découvre de choses. »
+413abfffc0 Gourmande
+069e5c31c6 « Le pain d'après la répétition est le meilleur ! »
+bddc63b603 « Quand j'ai faim, mon son rétrécit aussi. »
+e6c05179cf « Tenez, on partage. Les plus courageux d'abord. »
+558e457df5 Admirée de tous
+567881a112 « Je n'ai pas encore l'habitude qu'on me trouve classe. »
+da6f7516e4 « Je porte les instruments lourds. Donnez-les-moi. »
+1a2c0dac9b « Ne vous en faites pas. Suivez mon son. »
+1cd2bf6fde Timide
+402729b48b « Qu-quand on me regarde, je n'ai plus de souffle... »
+1766d827d7 « Euh... aujourd'hui, j'ai joué un tout petit peu plus fort. »
+eb08c482e3 « J'ai attaché ma frange. Je vois bien le visage de chacun. »
+96bdd950e4 Fan de mode
+cf9f32f9b0 « J'ai choisi mes barrettes d'après le morceau. »
+b2ff93e59d « J'ai astiqué mon instrument. Regardez ! »
+826cfb9085 « Le jour du concert, confiez-moi les coiffures de tout le monde. »
+ac918f5f74 Adore courir
+52e7f98214 « J'ai couru ce matin ! J'ai encore plein de souffle ! »
+925225ee3d « Aux notes longues, personne ne me bat. »
+bd03c0e2d3 « Je courrai à fond jusqu'au dernier concert ! »
+4fab488cf6 Rêveuse
+d2eda930b5 « Une note vient de s'envoler par là-bas. »
+3001390382 « Les nuits de belle lune, les sons portent plus loin. »
+9fd00a4a52 « Quand tous nos sons se mêlent, on dirait un ciel étoilé. »
+8f6ae5d028 Sur qui compter
+68733015b1 « J'ai noté l'ordre de la répétition d'aujourd'hui. »
+a7dfd3c3f1 « Quelqu'un a oublié sa partition ? J'en ai en réserve. »
+4f0f478405 « Confiez-moi les plus jeunes. Je veille sur eux. »
+58bc812853 Très affectueux
+91704f0226 « Écoutez-moi ! J'y arrive enfin ! »
+69fe310e09 « Encore le premier arrivé ! Félicitez-moi ! »
+1f13109739 « Avoir des plus jeunes avec nous me rend heureux chaque jour ! »
+0ffadf3f47 Avec son chaton
+47794e35f6 « ...C'est lui qui me suit, c'est tout. »
+ee5d9655b1 « Je ne me sens pas seul. ...Mais j'aime bien les répétitions. »
+47d8c1fac8 « On dirait que lui aussi aime le son de tous. »
+5bb49d1e28 Tranquille
+2a952dedf0 « Inutile de se presser. Les notes ne s'enfuient pas. »
+b36b06e50f « J'ai fait des boulettes de riz en plus. Servez-vous. »
+bb0f6ebef0 « Quand je reste solide, tout le monde semble rassuré. »
+541fed964b Farceur
+df2e38f544 « À la répétition, le premier qui rit a perdu, d'accord ? »
+c7231fbda1 « C'était fait exprès. ...Pardon, je me suis trompé. »
+9473a08aca « Quand tout le monde se crispe, c'est à moi de jouer. »
+a4e268e0d5 Mauvais perdant
+b1ea727937 « Je vais vite grandir, et mon son aussi ! »
+b9d72211fe « Encore une fois ! Rien qu'une fois, s'il vous plaît ! »
+adb31859d7 « Regardez ! J'ai vraiment grandi, et mon son aussi ! »
+8284ffe947 Petit professeur
+6dea718b19 « Savez-vous ce qu'il y a dans un métronome ? »
+d24fb58318 « Je note pourquoi les beaux sons ont été beaux. »
+472b52f250 « D'après mes calculs... non, maintenant je l'entends à l'oreille. »
+378f81dcd4 Prince charmant
+202bd77f1e « Après vous. Je tiens la porte. »
+f098cebf31 « Un beau son commence par une belle posture. »
+73b17a8fea « Je voudrais offrir à tous le son de ces trois années. »
+c0d55c5dac Amateur de thé
+19ca350f85 « Allons, allons, d'abord une tasse de thé. »
+79e6f011c7 « Hâte-toi lentement, comme on dit. »
+ee23065aac « En écoutant les plus jeunes, je me sens comme un papi à un gala. »

@@ -1,0 +1,80 @@
+b81392613d Sonnenschein
+713ad29874 „Guten Morgen! Heute klinge ich wieder richtig gut!“
+524d582ea3 „Fehlt jemandem Energie? Ich gebe was ab!“
+db3cd299f4 „Wenn ich lache, klingen auch alle anderen heller.“
+2f57439996 Schlafmütze
+65c01c800d „Uaah ... oh, ich bin wach, ich bin wach.“
+718291eacb „Stimmtöne klingen wie ein Wiegenlied ...“
+8cee859d25 „Nur an Auftrittstagen bin ich hellwach.“
+f1a68a9d73 Immer mit Kopfhörern
+09bd7513ab „... Oh, Entschuldigung. Ich habe die Vorbild-Band gehört.“
+74edb8a78c „An dieser Stelle höre ich mich nie satt.“
+f2e5a2c8f6 „Jetzt möchte ich am liebsten den Klang von allen hören.“
+a874b3de45 Feine Dame
+8b094dc96c „Guten Tag. Ich freue mich auf die Probe mit Ihnen.“
+ddc197806b „Ich habe mein erstes Reisbällchen vom Kiosk gegessen. Ich war gerührt.“
+738232f857 „Ich bin von Herzen froh, in dieser Band zu sein.“
+3fbef1ab68 Leseratte
+8b9ce73500 „Ich habe ein Buch über den Komponisten ausgeliehen.“
+7a50ce337c „Kennen Sie die Geschichte zu diesem Stück? Sie ist lang ...“
+1dfac110ab „Je öfter man Noten liest, desto mehr Neues steht darin.“
+413abfffc0 Naschkatze
+069e5c31c6 „Brot nach der Probe schmeckt am besten!“
+bddc63b603 „Wenn ich Hunger habe, schrumpft auch mein Klang.“
+e6c05179cf „Hier, wir teilen. Die Fleißigsten zuerst.“
+558e457df5 Von allen bewundert
+567881a112 „Ich bin es noch nicht gewohnt, cool genannt zu werden.“
+da6f7516e4 „Die schweren Instrumente trage ich. Her damit.“
+1a2c0dac9b „Keine Sorge. Folgt einfach meinem Klang.“
+1cd2bf6fde Schüchtern
+402729b48b „W-wenn mich jemand ansieht, bleibt mir die Luft weg ...“
+1766d827d7 „Ähm ... heute habe ich ein kleines bisschen lauter gespielt.“
+eb08c482e3 „Ich habe den Pony festgesteckt. Jetzt sehe ich alle Gesichter.“
+96bdd950e4 Modefan
+cf9f32f9b0 „Die Haarspangen heute passen zum Stück.“
+b2ff93e59d „Mein Instrument ist blitzblank. Schauen Sie!“
+826cfb9085 „Am Auftrittstag kümmere ich mich um die Haare von allen.“
+ac918f5f74 Läuft gern
+52e7f98214 „Ich war heute früh laufen! Ich habe noch viel Luft!“
+925225ee3d „Bei langen Tönen schlägt mich niemand.“
+bd03c0e2d3 „Ich gebe Vollgas bis zum letzten Auftritt!“
+4fab488cf6 Träumerin
+d2eda930b5 „Gerade ist ein Ton dorthin davongeflogen.“
+3001390382 „In Nächten mit schönem Mond tragen Töne weiter.“
+9fd00a4a52 „Wenn alle zusammenklingen, wird es ein Sternenhimmel.“
+8f6ae5d028 Zuverlässig
+68733015b1 „Ich habe den Ablauf der Probe aufgeschrieben.“
+a7dfd3c3f1 „Hat jemand Noten vergessen? Ich habe Ersatz.“
+4f0f478405 „Überlassen Sie mir die Jüngeren. Ich passe gut auf.“
+58bc812853 Anhänglich
+91704f0226 „Hören Sie mal! Ich kann es jetzt!“
+69fe310e09 „Heute war ich wieder der Erste! Loben Sie mich!“
+1f13109739 „Dass wir Jüngere haben, freut mich jeden Tag!“
+0ffadf3f47 Mit Kätzchen
+47794e35f6 „... Es läuft mir einfach nach.“
+ee5d9655b1 „Ich bin nicht einsam. ... Aber die Proben mag ich.“
+47d8c1fac8 „Das Kätzchen mag anscheinend auch unseren Klang.“
+5bb49d1e28 Gemütlich
+2a952dedf0 „Keine Eile. Die Töne laufen nicht weg.“
+b36b06e50f „Ich habe mehr Reisbällchen gemacht. Bitte sehr.“
+bb0f6ebef0 „Wenn ich ruhig bleibe, sind wohl alle beruhigt.“
+541fed964b Spaßvogel
+df2e38f544 „Wer heute in der Probe zuerst lacht, verliert, ja?“
+c7231fbda1 „Das war Absicht. ... Entschuldigung, verspielt.“
+9473a08aca „Wenn alle verkrampfen, komme ich dran.“
+a4e268e0d5 Will nie verlieren
+b1ea727937 „Ich werde ganz schnell größer und lauter!“
+b9d72211fe „Noch einmal! Bitte, nur noch ein einziges Mal!“
+adb31859d7 „Schauen Sie! Ich bin gewachsen und mein Klang auch!“
+8284ffe947 Kleiner Professor
+6dea718b19 „Wissen Sie, wie ein Metronom innen aussieht?“
+d24fb58318 „Ich schreibe auf, warum ein Ton gut geklungen hat.“
+472b52f250 „Nach meiner Rechnung ... nein, das höre ich jetzt so.“
+378f81dcd4 Märchenprinz
+202bd77f1e „Nach Ihnen. Ich halte die Tür auf.“
+f098cebf31 „Ein schöner Klang beginnt mit schöner Haltung.“
+73b17a8fea „Ich möchte allen den Klang dieser drei Jahre schenken.“
+c0d55c5dac Teeliebhaber
+19ca350f85 „Na, na, erst einmal eine Tasse Tee.“
+79e6f011c7 „Eile mit Weile, wie man so sagt.“
+ee23065aac „Wenn die Jüngeren spielen, fühle ich mich wie ein Opa beim Vorspiel.“

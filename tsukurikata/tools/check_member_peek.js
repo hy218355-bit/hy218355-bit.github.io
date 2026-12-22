@@ -13,7 +13,7 @@ const ctx=vm.createContext({console,Math,JSON,URL,Map,Set,Object,Array,Number,St
   window:{addEventListener:(k,f,capture)=>{win[k]={f,capture};}},
   $:q=>q==='#memberPeek'?dialog:q==='#conduct'?conduct:q.startsWith('#memberPeek ')?dialog.querySelector(q.slice(12)):null,
   hideTip(){},haptic(){},fxCalm:()=>!full,pauseGradRoll:()=>{paused++;},uiIcon:n=>`<i ${n}>`,instrumentIcon:n=>`<i ${n}>`,
-  memberLines:()=>['「一つめ」','「二つめ」','「三つめ」'],memberSays:()=>'「二つめ」',farewellLine:()=>'「ありがとう」',levelAt:p=>({lv:p.lv})});
+  memberLines:()=>['「一つめ」','「二つめ」','「三つめ」'],memberSays:()=>'「二つめ」',farewellLine:()=>'「ありがとう」',characterTag:m=>m.id.endsWith('-c105')?'<span class="tag persona">食いしん坊</span>':'',levelAt:p=>({lv:p.lv})});
 for(const f of ['util.js','instruments.js','band.js','face-cast.js','faces.js'])vm.runInContext(fs.readFileSync(path.join(root,'js',f),'utf8'),ctx);
 vm.runInContext(`
   const person=(id,name,grade,seat)=>({id,name,grade,seat});

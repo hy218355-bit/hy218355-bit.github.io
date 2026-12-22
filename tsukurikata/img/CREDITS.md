@@ -20,6 +20,11 @@
 - 指示の全文と作り方は `design/people/generate.py`、切り分けは `tools/build_people.py`、1枚ごとの大きさは `design/people/manifest.json`。
 - 目や口の線を動かして表情を作っていた前の絵（`faces/moods`）は、口の形が不自然だったため使わない。
 
+## 個性のある20人の顔と全身（2026年12月22日）
+
+- `people/f100-1.webp`〜`f119-3.webp`・`people/b100.webp`〜`b119.webp`・`people/s100.webp`〜`s119.webp`：形式は上の100人と同じ。Codexの組み込み画像生成で本作品のために新規制作。画風の見本には本作品の部員の顔だけを使い、外部の作品・素材・新しいダウンロードはない。全員が架空の人物。
+- 設定は `design/people/characters.py`、指示の全文は `design/people/generate_new.py`。背景はmacOS標準の切り抜きを手がかりに、自作の `tools/build_people.py` で抜いた。
+
 ## 顔の原画（上の絵の見本。ゲームには入れない）
 
 置き場所は `design/people/originals/`。

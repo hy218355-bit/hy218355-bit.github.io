@@ -1550,7 +1550,7 @@ function asgUpdate(){
   if(r){
     const seat = A.picks[r.id], index = S.recruits.indexOf(r), hopeSec = SEATS.find(s => s.inst === r.hope)?.sec;
     if(A.seatFor !== r.id){ A.seatFor = r.id; A.openParts = new Set([hopeSec, seat && SEAT[seat].sec].filter(Boolean)); }
-    $('#asgFocus').innerHTML = `<div class="asg-person">${memberFace(r,48)}<div><b>${esc(r.name)}</b><small>${seat ? seatLabel(seat) : '控え（席なし）'}</small></div><div class="asg-nav"><button type="button" data-asgnav="-1" aria-label="前の部員"${index ? '' : ' disabled'}>${uiIcon('chevron')}</button><button type="button" data-asgnav="1" aria-label="次の部員"${index < S.recruits.length - 1 ? '' : ' disabled'}>${uiIcon('chevron')}</button></div></div>
+    $('#asgFocus').innerHTML = `<div class="asg-person">${memberFace(r,48)}<div><b>${esc(r.name)}</b>${characterTag(r)}<small>${seat ? seatLabel(seat) : '控え（席なし）'}</small></div><div class="asg-nav"><button type="button" data-asgnav="-1" aria-label="前の部員"${index ? '' : ' disabled'}>${uiIcon('chevron')}</button><button type="button" data-asgnav="1" aria-label="次の部員"${index < S.recruits.length - 1 ? '' : ' disabled'}>${uiIcon('chevron')}</button></div></div>
       <div class="asg-seat-title"><b>担当を選ぶ</b><button class="help-button" type="button" ${tipAttr('楽器決め','部員を選んでから、空いている席を選ぼう。希望の楽器だとやる気が上がる。席のない部員は控えになる。')} aria-label="楽器決めの説明">?</button><span>${instrumentIcon(r.hope)}希望：${INST[r.hope].name}</span></div>`;
     const free = SEATS.filter(s => !S.members.some(m => m.seat === s.id) && !Object.entries(A.picks).some(([id, pick]) => id !== r.id && pick === s.id));
     $('#asgSeats').innerHTML = SECTIONS.map(sec => {
@@ -2269,8 +2269,11 @@ function memberLines(m,pieceId=S.pieceId){
   if(!lines.length) lines.push('「今日もよろしくお願いします」', '「合奏、楽しいです」');
   return lines;
 }
+// 個性のある子の、ひと言で言うと
+const characterTag = m => { const c = characterOf(m); return c ? `<span class="tag persona">${c.tag}</span>` : ''; };
 function memberSays(m,pieceId=S.pieceId){
-  const lines=memberLines(m,pieceId);
+  // 個性のある子は、その子だけのひと言が先に出やすい。疲れているときは、そちらを優先する
+  const own=characterSays(m),lines=own.length&&(m.sta??100)>=30&&hash(m.id,S.year,S.week,'own')<.65?own:memberLines(m,pieceId);
   return lines[Math.floor(hash(m.id, S.year, S.week, 'say') * lines.length)];
 }
 function closeMemberNameForm(){
@@ -2433,7 +2436,7 @@ function renderMemberCard(){
   card.dataset.member = m.id;
   const seat = m.seat && SEAT[m.seat];
   const tr = m.trait && TRAITS[m.trait];
-  card.innerHTML = `<button class="help-button mc-close" type="button" data-mact="close" aria-label="閉じる">${uiIcon('close')}</button><div class="mc-portrait">${memberBody(m,264)}<div class="mc-side"><div class="mc-head"><h3>${esc(m.name)}</h3>${m.title ? `<span class="tag">${m.title}</span>` : ''}<span class="sub">${seat?instrumentIcon(seat.inst):''}${m.grade}年・${seat ? PART_LABEL[seat.part] : '控え（席なし）'}</span><button class="mc-name-edit" type="button" data-mact="rename" aria-expanded="false" aria-controls="memberNameForm">名前を変える</button></div>
+  card.innerHTML = `<button class="help-button mc-close" type="button" data-mact="close" aria-label="閉じる">${uiIcon('close')}</button><div class="mc-portrait">${memberBody(m,264)}<div class="mc-side"><div class="mc-head"><h3>${esc(m.name)}</h3>${m.title ? `<span class="tag">${m.title}</span>` : ''}${characterTag(m)}<span class="sub">${seat?instrumentIcon(seat.inst):''}${m.grade}年・${seat ? PART_LABEL[seat.part] : '控え（席なし）'}</span><button class="mc-name-edit" type="button" data-mact="rename" aria-expanded="false" aria-controls="memberNameForm">名前を変える</button></div>
     <p class="mc-say">${esc(memberSays(m))}</p>
     ${seat || U.solo !== 'all' ? `<div class="mc-actions">${seat ? `<button class="btn small" type="button" data-mact="solo" aria-pressed="false">${uiIcon('play')}この人だけ聴く</button><span class="mc-rest" data-current-rest hidden>${uiIcon('rest')}<span></span></span><button class="btn small" type="button" data-mact="secsolo" aria-pressed="false">${uiIcon('play')}パートだけ聴く</button>` : ''}<button class="btn small quiet" type="button" data-mact="all"${U.solo==='all'?' hidden':''}>全員の音にもどす</button></div>` : ''}</div></div>
     <form class="mc-name-form" id="memberNameForm" data-mid="${m.id}" hidden novalidate><label for="memberName">名前<small>${memberNameMax(window.SuibuLanguage?.name(m.name)||m.name)}文字まで</small></label><input id="memberName" name="memberName" type="text" value="${esc(window.SuibuLanguage?.name(m.name)||m.name)}" maxlength="48" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-describedby="memberNameError"><p id="memberNameError" class="mc-name-error" role="alert" hidden></p><div><button class="btn quiet" type="button" data-mact="renamecancel">やめる</button><button class="btn primary" type="submit">保存する</button></div></form>

@@ -4,11 +4,12 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 const root=path.join(__dirname,'..'),ctx=vm.createContext({URL,document:{currentScript:{src:'http://local/js/faces.js'}},console});
 for(const file of ['util.js','instruments.js','band.js','face-cast.js','faces.js'])vm.runInContext(fs.readFileSync(path.join(root,'js',file),'utf8'),ctx);
 vm.runInContext(`
-if(Faces.catalog.length!==100)throw Error('100人でない');
+if(FACE_CAST.cast.length!==100||Faces.catalog.length!==120)throw Error('100人と、個性のある20人でない');
+if(Faces.catalog.some((f,i)=>f.base!==i))throw Error('番号の順でない');
 if(Faces.catalog.filter(f=>f.base<39&&f.style==='female'&&f.standout).length!==8)throw Error('かわいい女子が8人でない');
 if(Faces.catalog.filter(f=>f.base<39&&f.style==='male'&&f.standout).length!==1)throw Error('かっこいい男子が1人でない');
 if(Faces.catalog.filter(f=>f.base<39&&!f.standout).length!==30)throw Error('自然な顔立ちの30人でない');
-if(new Set(Faces.catalog.map(f=>f.sheet+':'+f.cell)).size!==100)throw Error('原画が重複');
+if(new Set(FACE_CAST.cast.map(f=>f.sheet+':'+f.cell)).size!==100)throw Error('原画が重複');
 // 名前を作る処理は、比率を入れる前と同じ。既存名も変更しない。
 function originalName(used,...seed){for(let k=0;k<50;k++){const n=SURNAMES[Math.floor(hash(...seed,'s',k)*SURNAMES.length)]+' '+GIVEN[Math.floor(hash(...seed,'g',k)*GIVEN.length)];if(!used.has(n)){used.add(n);return n;}}return '新入部員';}
 const a=new Set(),b=new Set();for(let i=1;i<=200;i++)if(makeName(a,'recruit',2026,i)!==originalName(b,'recruit',2026,i))throw Error('名前生成が元に戻っていない');
@@ -33,9 +34,9 @@ if(!Faces.image({...old,grade:undefined},88).includes('f'+num+'-1.webp')||!membe
 if(JSON.stringify(old)!==before)throw Error('前の部員を変更した');
 for(let i=0;i<1000;i++)Faces.features({id:'old-save-'+i,name:'佐藤 陽菜'});if(Faces.cacheSize()>256)throw Error('キャッシュが増え続ける');
 `,ctx);
-// 100人ぶんの絵がそろっていて、記録と同じ。顔は3学年×3表情、全身は3学年
+// 120人ぶんの絵がそろっていて、記録と同じ。顔は3学年×3表情、全身は3学年
 const art=JSON.parse(fs.readFileSync(path.join(root,'../design/people/manifest.json'),'utf8')),dir=path.join(root,'img/people');
-assert.deepEqual(art.map(x=>x.base),Array.from({length:100},(_,i)=>i));
+assert.deepEqual(art.map(x=>x.base),Array.from({length:120},(_,i)=>i));
 const files=new Set();let bytes=0;
 for(const x of art){
   assert.equal(x.faces.length,3);
@@ -46,9 +47,9 @@ for(const x of art){
   assert.ok(Math.min(...x.heights)>.85,'全身が途中で切れている: '+x.base);
 }
 assert.deepEqual(fs.readdirSync(dir).filter(f=>f.endsWith('.webp')).sort(),[...files].sort(),'使わない絵が残っている');
-// 全身の背景を抜いたぶん（約1.8MB）、上限を17MBから上げた（2026年12月22日）
-assert.ok(bytes<18e6,'絵が大きすぎる');
-console.log(`100人の絵（3学年の顔と表情・全身、${(bytes/1e6).toFixed(1)}MB）／元の39人の内訳維持／名前生成／名前と顔の対応／旧セーブ不変／キャッシュ：確認済み`);
+// 全身の背景を抜いたぶん（約1.8MB）と、個性のある20人のぶん（約4MB）、上限を17MBから上げた（2026年12月22日）
+assert.ok(bytes<22.5e6,'絵が大きすぎる');
+console.log(`120人の絵（3学年の顔と表情・全身、${(bytes/1e6).toFixed(1)}MB）／元の39人の内訳維持／名前生成／名前と顔の対応／旧セーブ不変／キャッシュ：確認済み`);
 const ui=fs.readFileSync(path.join(root,'js/ui.js'),'utf8');vm.runInContext(ui.slice(ui.indexOf('const RANKS ='),ui.indexOf('// up：')),ctx);
 for(const [v,r] of [[-10,'G'],[0,'G'],[19,'G'],[20,'F'],[89,'A'],[90,'S'],[101,'S']])assert.equal(vm.runInContext('rankOf('+v+')',ctx),r);
 console.log('ランクの境界：確認済み');

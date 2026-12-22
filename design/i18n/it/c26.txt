@@ -1,0 +1,80 @@
+b81392613d Raggio di sole
+713ad29874 «Buongiorno! Anche oggi farò un suono bellissimo!»
+524d582ea3 «Qualcuno è giù di energia? Gli do un po' della mia!»
+db3cd299f4 «Quando sorrido, anche il suono di tutti si illumina.»
+2f57439996 Dormigliona
+65c01c800d «Aaah... ah, sono sveglia, sono sveglia.»
+718291eacb «Le note di accordatura sembrano una ninna nanna...»
+8cee859d25 «Solo il giorno dell'esibizione sono sveglia davvero.»
+f1a68a9d73 Sempre in cuffia
+09bd7513ab «...Ah, scusi. Stavo ascoltando la banda modello.»
+74edb8a78c «Non mi stanco mai di questo punto del brano.»
+f2e5a2c8f6 «Adesso quello che voglio ascoltare di più è il suono di tutti.»
+a874b3de45 Signorina perbene
+8b094dc96c «Buongiorno. Sarà un piacere provare oggi.»
+ddc197806b «Ho assaggiato la mia prima polpetta di riso del minimarket. Che emozione.»
+738232f857 «Sono davvero felice di essere entrata in questa banda.»
+3fbef1ab68 Topo di biblioteca
+8b9ce73500 «Ho preso in prestito un libro sul compositore.»
+7a50ce337c «Conosce la storia di questo brano? È un po' lunga...»
+1dfac110ab «Più si legge una partitura, più cose nuove si trovano.»
+413abfffc0 Golosa
+069e5c31c6 «Il pane dopo la prova è il più buono!»
+bddc63b603 «Quando ho fame, si restringe anche il mio suono.»
+e6c05179cf «Ecco, facciamo a metà. Prima chi si è impegnato di più.»
+558e457df5 Ammirata da tutti
+567881a112 «Non sono ancora abituata a sentirmi dire che ho stile.»
+da6f7516e4 «Gli strumenti pesanti li porto io. Date qua.»
+1a2c0dac9b «Tranquilli. Seguite il mio suono.»
+1cd2bf6fde Timida
+402729b48b «S-se mi guardano, mi manca il fiato...»
+1766d827d7 «Ecco... oggi ho suonato un pochino più forte.»
+eb08c482e3 «Ho fermato la frangia. Ora vedo bene il viso di tutti.»
+96bdd950e4 Appassionata di moda
+cf9f32f9b0 «Le mollette di oggi le ho scelte pensando al brano.»
+b2ff93e59d «Ho lucidato lo strumento. Guardi!»
+826cfb9085 «Il giorno dell'esibizione, ai capelli di tutti penso io.»
+ac918f5f74 Ama correre
+52e7f98214 «Stamattina ho corso! Ho ancora fiato da vendere!»
+925225ee3d «Nelle note lunghe non mi batte nessuno.»
+bd03c0e2d3 «Correrò al massimo fino all'ultima esibizione!»
+4fab488cf6 Sognatrice
+d2eda930b5 «Proprio ora una nota è volata via da quella parte.»
+3001390382 «Nelle notti di bella luna il suono arriva più lontano.»
+9fd00a4a52 «Quando i suoni di tutti si uniscono, sembra un cielo stellato.»
+8f6ae5d028 Affidabile
+68733015b1 «Ho scritto l'ordine della prova di oggi.»
+a7dfd3c3f1 «Qualcuno ha dimenticato lo spartito? Ne ho di riserva.»
+4f0f478405 «Ai più giovani penso io. Li tengo d'occhio.»
+58bc812853 Affettuoso
+91704f0226 «Mi ascolti! Ci sono riuscito!»
+69fe310e09 «Anche oggi sono arrivato per primo! Mi faccia i complimenti!»
+1f13109739 «Avere dei compagni più giovani mi rende felice ogni giorno!»
+0ffadf3f47 Con il suo gattino
+47794e35f6 «...È lui che mi viene dietro.»
+ee5d9655b1 «Non è che mi senta solo. ...Però le prove mi piacciono.»
+47d8c1fac8 «Pare che anche a lui piaccia il suono di tutti.»
+5bb49d1e28 Placido
+2a952dedf0 «Non c'è fretta. Le note non scappano.»
+b36b06e50f «Ho fatto qualche polpetta di riso in più. Prego.»
+bb0f6ebef0 «Se io sto saldo, pare che tutti si tranquillizzino.»
+541fed964b Burlone
+df2e38f544 «Alla prova di oggi, chi ride per primo perde, ok?»
+c7231fbda1 «L'ho fatto apposta. ...Scusi, ho sbagliato.»
+9473a08aca «Quando tutti si irrigidiscono, tocca a me.»
+a4e268e0d5 Odia perdere
+b1ea727937 «Diventerò presto più alto, e il mio suono più grande!»
+b9d72211fe «Ancora una volta! Solo una, per favore!»
+adb31859d7 «Guardi! Sono cresciuto davvero, e anche il mio suono!»
+8284ffe947 Piccolo professore
+6dea718b19 «Lo sa com'è fatto dentro un metronomo?»
+d24fb58318 «Annoto sul quaderno perché un suono è venuto bene.»
+472b52f250 «Secondo i miei calcoli... no, ormai lo sento a orecchio.»
+378f81dcd4 Principe azzurro
+202bd77f1e «Dopo di lei. Tengo io la porta.»
+f098cebf31 «Un bel suono nasce da una bella postura.»
+73b17a8fea «Vorrei regalare a tutti il suono di questi tre anni.»
+c0d55c5dac Amante del tè
+19ca350f85 «Su, su, prima una tazza di tè.»
+79e6f011c7 «Chi va piano va sano e va lontano, come si dice.»
+ee23065aac «Sentendo i più giovani, mi pare di essere un nonno al saggio.»

@@ -78,7 +78,7 @@ Landscape 3:2 canvas, plain warm ivory background, no text, no numbers, no borde
 Everyday friendly expressions as in the top row of IMAGE 1. Realistic teenage proportions, about 6.5 to 7 heads tall, natural build that matches the face, anatomically correct hands. Plain modest school uniform: navy blazer, white shirt, {neck}, {wear}. Wholesome everyday student. No instrument, no bag, no props.
 '''
 def used():
-    for f in sorted(glob.glob(os.path.expanduser('~/.codex/sessions/*/*/*/rollout-*.jsonl')),key=os.path.getmtime)[::-1][:6]:
+    for f in sorted(glob.glob(os.path.expanduser('~/.codex/sessions/*/*/*/rollout-*.jsonl')),key=os.path.basename)[::-1][:6]:
         m=re.findall(r'"used_percent":([0-9.]+)',open(f,errors='ignore').read())
         if m:return float(m[-1])
     return None

@@ -2253,7 +2253,25 @@ function makeRecruits(s, n, opts = {}){
       r.name=makeNameFromPool(used,GIVEN_FEMALE,'fl-cast',r.id);
     }
   }
+  castCharacters(s,out,used,opts,placement);
   return out;
+}
+// 個性のある20人（band.js の CHARACTERS）を、1年に2人まで新入生にまぜる。並びはセーブごとに変わり、10年でひと回りする。
+// その子の番号をidの後ろに付けるだけで、希望・席・経験は変えない。今いる部員と入部待ちの子には触らない。
+function castCharacters(s,rs,used,opts,placement){
+  const deck=CHARACTERS.slice().sort((a,b)=>hash('chara',s.recruitSeed,a.base)-hash('chara',s.recruitSeed,b.base)),year=Math.max(0,s.year-(s.startYear??s.history?.[0]?.year??s.year))*2;
+  const here=new Set([...s.members,...(s.recruits||[]),...(s.gradMembers||[])].map(m=>characterOf(m)?.base));
+  const next=[deck[year%deck.length],deck[(year+1)%deck.length]].filter(c=>!here.has(c.base));
+  // 最初の5人には1人。新入生が多い年は2人。途中から入る子は、その年の残りがいればときどき
+  const take=opts.joiners?(hash('chara-join',s.recruitSeed,s.year,s.seq)<.3?1:0):opts.founders||rs.length<5?1:2;
+  const flute=r=>r.hope==='fl'||r.hope==='picc'||SEAT[placement[r.id]]?.sec==='fl',free=rs.slice().sort((a,b)=>hash('chara-who',a.id)-hash('chara-who',b.id));
+  for(const c of next.slice(0,take)){
+    const at=free.findIndex(r=>namePresentation(r)===c.style),r=at>=0?free[at]:free.find(r=>c.style==='female'||!flute(r));
+    if(!r)continue;
+    free.splice(free.indexOf(r),1);
+    if(at<0){used.delete(r.name);r.name=makeNameFromPool(used,c.style==='female'?GIVEN_FEMALE:GIVEN_MALE,'chara-name',r.id);}
+    r.id+=`-c${c.base}`;
+  }
 }
 // その楽器の空いている席のうち、どこに座ってもらうのがよいか：誰もいないパート → 1stの席 → 和音が欠けやすい席の順
 function seatRank(s, taken){
