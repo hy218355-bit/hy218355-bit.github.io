@@ -5518,5 +5518,51 @@
    1.0
   ],
   "wide": 0.343
+ },
+ {
+  "base": 120,
+  "faces": [
+   {
+    "file": "f120-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 28834
+   },
+   {
+    "file": "f120-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26674
+   },
+   {
+    "file": "f120-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 26740
+   }
+  ],
+  "small": {
+   "file": "s120.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 20898
+  },
+  "body": {
+   "file": "b120.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 63782
+  },
+  "heights": [
+   0.994,
+   0.998,
+   1.0
+  ],
+  "wide": 0.254
  }
 ]

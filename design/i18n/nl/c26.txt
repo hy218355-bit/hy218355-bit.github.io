@@ -78,3 +78,7 @@ c0d55c5dac Theeliefhebber
 19ca350f85 “Rustig, rustig, eerst een kopje thee.”
 79e6f011c7 “Haastige spoed is zelden goed, zeggen ze.”
 ee23065aac “Als ik de jongeren hoor, voel ik me een opa bij een voorspeelavond.”
+fc4ccde99f Sierlijk
+c77ebeccc6 “Goedemorgen. Ik heb de ramen vast opengezet.”
+c1ca4ad37b “Hoe zachter de noot, hoe zorgvuldiger ik wil spelen.”
+177e207507 “Ik heb altijd van de ochtendstilte in het muzieklokaal gehouden.”

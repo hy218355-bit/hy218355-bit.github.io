@@ -1,4 +1,4 @@
-"""個性のある20人（characters.py）の絵を、Codexの画像生成へ1人ずつ頼む。頼み方の仕組みは generate.py と同じ。
+"""個性のある21人（characters.py）の絵を、Codexの画像生成へ1人ずつ頼む。頼み方の仕組みは generate.py と同じ。
 
 使い方: python3 design/people/generate_new.py <元の絵を置くフォルダ> [番号...]
 """

@@ -78,3 +78,7 @@ c0d55c5dac Mê trà
 19ca350f85 “Nào nào, uống chén trà đã.”
 79e6f011c7 “Dục tốc bất đạt mà.”
 ee23065aac “Nghe các em khóa dưới, mình như ông đi xem cháu diễn.”
+fc4ccde99f Dịu dàng
+c77ebeccc6 “Chào buổi sáng ạ. Em mở sẵn cửa sổ rồi.”
+c1ca4ad37b “Âm càng nhỏ, em càng muốn chơi thật nâng niu.”
+177e207507 “Em luôn yêu sự tĩnh lặng của phòng nhạc buổi sáng.”

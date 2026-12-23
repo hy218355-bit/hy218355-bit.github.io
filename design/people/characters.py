@@ -1,4 +1,4 @@
-"""個性のある20人（番号100〜119）の設定。2026年12月22日、オーナーの「キャラクター20人ほど増やそうかな　個性溢れる」。
+"""個性のある21人（番号100〜120）の設定。2026年12月22日、オーナーの「キャラクター20人ほど増やそうかな　個性溢れる」。12月23日、「清楚系の子がいない」で120を足した。
 
 顔立ち（目・鼻・輪郭）で差をつけない。髪型・小物・しぐさ・話し方で、ひと目で分かるようにする。かわいさを最優先にする。
 nick＝ひと言で言うと、mark＝目印、look＝1年生の姿、hair＝2年・3年の髪、keep＝3年間変わらない目印、
@@ -48,4 +48,6 @@ CHARACTERS={
  'one hand on the chest, polite and a little shy|a graceful small bow with one arm across the waist|one hand offering a single small white daisy, warm smile','polished, courteous, sweet',(98,9,97)),
 119:c(M,'おじいちゃんみたいに落ち着いた子','湯のみと、えんじ色のひざかけ','neat short black hair with a straight side parting, calm smiling narrow eyes','the same neat hair, slightly longer|neat side-parted hair, dignified','a dark red knitted scarf worn neatly around the neck',
  'holding a Japanese teacup with both hands, content|pouring tea from a small thermos into a cup|holding a teacup in one hand, serene warm smile','calm, old-fashioned, wise beyond his years',(80,92,82)),
+120:c(F,'清楚な子','まっすぐな黒髪と水色のリボン','straight soft black hair a little below the shoulders, airy natural fringe, all hair down','the same straight hair down to the chest, tucked behind one ear|long straight silky black hair tied low at the nape with the ribbon, a few soft strands in front of the ears','a thin pale-blue ribbon in the hair at one side and a neat, spotless, perfectly buttoned uniform',
+ 'both hands loosely clasped in front, shy gentle smile|holding a small sprig of lily of the valley with both hands at the chest|one hand lightly holding her hair at the shoulder, serene warm smile','pure, neat, gentle and quietly graceful, clear translucent fair skin, calm kind eyes, fresh as a clean morning',(6,75,17)),
 }

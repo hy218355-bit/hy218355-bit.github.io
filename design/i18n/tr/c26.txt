@@ -78,3 +78,7 @@ c0d55c5dac Çay sever
 19ca350f85 “Hele bir durun, önce bir çay içelim.”
 79e6f011c7 “Acele işe şeytan karışır derler.”
 ee23065aac “Küçükleri dinlerken torununun gösterisindeki dede gibi oluyorum.”
+fc4ccde99f Zarif
+c77ebeccc6 “Günaydın. Pencereleri açtım bile.”
+c1ca4ad37b “Ses ne kadar hafifse, o kadar özenle çalmak istiyorum.”
+177e207507 “Müzik odasının sabah sessizliğini hep çok sevdim.”

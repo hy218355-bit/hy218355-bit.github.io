@@ -78,3 +78,7 @@ c0d55c5dac Suka teh
 19ca350f85 “Sudah, sudah, minum teh dulu.”
 79e6f011c7 “Biar lambat asal selamat, kata orang.”
 ee23065aac “Mendengar adik kelas, rasanya seperti kakek di pentas cucunya.”
+fc4ccde99f Anggun
+c77ebeccc6 “Selamat pagi. Jendelanya sudah kubuka.”
+c1ca4ad37b “Makin lembut nadanya, makin ingin kumainkan dengan hati-hati.”
+177e207507 “Aku selalu suka heningnya ruang musik di pagi hari.”
