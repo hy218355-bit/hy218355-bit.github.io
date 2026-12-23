@@ -3,7 +3,7 @@ import Vision
 import CoreImage
 import ImageIO
 import UniformTypeIdentifiers
-// 全身の絵から人物を見分ける下書きのマスクを、macOSの切り抜きで作る（個性のある20人の body.png → mask.png）。
+// 全身の絵から人物を見分ける下書きのマスクを、macOSの切り抜きで作る（個性のある部員の body.png → mask.png）。
 // 使い方: swift mask.swift <元の絵> <書き出すマスク> …（2つずつ）
 let ctx = CIContext()
 var a = Array(CommandLine.arguments.dropFirst())

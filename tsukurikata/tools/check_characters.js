@@ -1,5 +1,5 @@
 'use strict';
-/* 個性のある21人：1年に2人までまじる・同じ部で重ならない・11年でひと回り・名前と顔の対応・前の部員はそのまま・ひと言と訳がそろうこと。 */
+/* 個性のある23人：1年に2人までまじる・同じ部で重ならない・12年でひと回り・名前と顔の対応・前の部員はそのまま・ひと言と訳がそろうこと。 */
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const root=path.join(__dirname,'..'),read=f=>fs.readFileSync(path.join(root,f),'utf8');
 const ctx=vm.createContext({console,assert,URL,document:{currentScript:{src:'http://local/js/faces.js'}}});
@@ -9,15 +9,15 @@ for(const f of ['util','instruments','venues','scores',...order.filter(f=>f.star
 const ui=read('js/ui.js'),part=(a,b)=>ui.slice(ui.indexOf(a),ui.indexOf(b));
 vm.runInContext('let S=null;'+part('function memberLines(','function closeMemberNameForm('),ctx);
 vm.runInContext(`
-assert.equal(CHARACTERS.length,21);assert.equal(CHARACTERS.filter(c=>c.style==='female').length,13);
-assert.equal(JSON.stringify(CHARACTERS.map(c=>c.base)),JSON.stringify(Array.from({length:21},(_,i)=>100+i)));
-assert.equal(new Set(CHARACTERS.flatMap(c=>[c.tag,...c.says])).size,84,'同じ呼び名やひと言がある');
+assert.equal(CHARACTERS.length,23);assert.equal(CHARACTERS.filter(c=>c.style==='female').length,15);
+assert.equal(JSON.stringify(CHARACTERS.map(c=>c.base)),JSON.stringify(Array.from({length:23},(_,i)=>100+i)));
+assert.equal(new Set(CHARACTERS.flatMap(c=>[c.tag,...c.says])).size,92,'同じ呼び名やひと言がある');
 for(const c of CHARACTERS){assert.equal(c.says.length,3);assert.ok(c.tag.length<=9,c.tag);for(const t of c.says)assert.ok(/^「.+」$/.test(t)&&t.length<=30,t);}
 
 const base=freshState(2026);let years=0,people=0;const flute=[];
 for(let seed=1;seed<=60;seed++){
   const s={...clone(base),year:2026,startYear:2026,week:0,seq:0,members:[],recruits:null,gradMembers:null,recruitSeed:seed*7919,rep:50},seen=new Set();
-  for(let y=0;y<11;y++){
+  for(let y=0;y<12;y++){
     s.year=2026+y;s.members=s.members.filter(m=>m.joined>s.year-3);
     let count=0;
     const batches=[...(y?[]:[[5,{founders:true}]]),[8,{}],[2,{joiners:true}],[1,{joiners:true}]];
@@ -37,7 +37,7 @@ for(let seed=1;seed<=60;seed++){
     assert.ok(count>=1&&count<=2,'1年に1〜2人でない: '+count);years++;people+=count;
     const now=s.members.map(m=>characterOf(m)?.base).filter(Boolean);assert.equal(new Set(now).size,now.length,'同じ部に同じ子がいる');
   }
-  assert.equal(seen.size,21,'11年で全員に会えない: '+seen.size);
+  assert.equal(seen.size,23,'12年で全員に会えない: '+seen.size);
 }
 // まじる子がいても、ほかの子の名前・希望・経験は変わらない。同じ部なら引き直さない
 for(let seed=1;seed<=40;seed++){
@@ -67,4 +67,4 @@ globalThis.words=JSON.stringify(CHARACTERS.flatMap(c=>[c.tag,...c.says]));global
 const words=JSON.parse(ctx.words),langs=fs.readdirSync(path.join(root,'js/i18n')).filter(f=>f!=='langs.js');
 for(const f of langs)for(const w of words)assert.ok(read('js/i18n/'+f).includes(JSON.stringify(w)+':'),f+' '+w);
 const en=read('js/i18n-en.js');for(const w of words)assert.ok(en.includes(JSON.stringify(w)+':'),'英語 '+w);
-console.log('個性のある21人（'+ctx.report+'）／1年に1〜2人／同じ部で重ならない／11年でひと回り／名前・希望・前の顔／ひと言と'+(langs.length+1)+'言語の訳：確認済み');
+console.log('個性のある23人（'+ctx.report+'）／1年に1〜2人／同じ部で重ならない／12年でひと回り／名前・希望・前の顔／ひと言と'+(langs.length+1)+'言語の訳：確認済み');

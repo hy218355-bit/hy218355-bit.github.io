@@ -82,3 +82,11 @@ fc4ccde99f Delicada
 c77ebeccc6 “Bom dia. Já abri as janelas.”
 c1ca4ad37b “Quanto mais suave a nota, mais cuidado quero ter com ela.”
 177e207507 “Sempre amei o silêncio da sala de música de manhã.”
+a86fe12796 Mascote do clube
+3d6357d7f1 “A estante bem baixinha, por favor!”
+6326df2696 “Sou pequena, mas meu som é grande!”
+a91c17ff36 “Os mais novos são mais altos, mas a veterana sou eu!”
+89581f1dde Beleza serena
+13fa1f2dff “É difícil falar comigo? Que nada, de verdade.”
+e35932a9e4 “Dizem que pareço distante. É só nervosismo.”
+45e93b7142 “O que mais me alegra é ouvir que meu som é bonito.”

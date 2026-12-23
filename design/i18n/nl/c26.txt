@@ -82,3 +82,11 @@ fc4ccde99f Sierlijk
 c77ebeccc6 “Goedemorgen. Ik heb de ramen vast opengezet.”
 c1ca4ad37b “Hoe zachter de noot, hoe zorgvuldiger ik wil spelen.”
 177e207507 “Ik heb altijd van de ochtendstilte in het muzieklokaal gehouden.”
+a86fe12796 Clubmascotte
+3d6357d7f1 “De muziekstandaard op z'n laagst, graag!”
+6326df2696 “Ik ben klein, maar mijn klank is groot!”
+a91c17ff36 “De jongeren zijn langer, maar ik ben hier de oudste!”
+89581f1dde Stille schoonheid
+13fa1f2dff “Ben ik moeilijk aan te spreken? Helemaal niet.”
+e35932a9e4 “Ze vinden me afstandelijk. Ik ben gewoon zenuwachtig.”
+45e93b7142 “Het mooiste compliment is dat mijn klank mooi is.”

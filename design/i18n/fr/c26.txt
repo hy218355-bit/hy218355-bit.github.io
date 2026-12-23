@@ -82,3 +82,11 @@ fc4ccde99f Tout en grâce
 c77ebeccc6 « Bonjour. J'ai déjà ouvert les fenêtres. »
 c1ca4ad37b « Plus la note est douce, plus je veux en prendre soin. »
 177e207507 « J'ai toujours aimé le calme de la salle de musique le matin. »
+a86fe12796 La mascotte
+3d6357d7f1 « Le pupitre tout en bas, s'il vous plaît ! »
+6326df2696 « Je suis petite, mais j'ai un grand son ! »
+a91c17ff36 « Les plus jeunes sont plus grands, mais l'aînée, c'est moi ! »
+89581f1dde Beauté discrète
+13fa1f2dff « On n'ose pas me parler ? Il ne faut pas hésiter. »
+e35932a9e4 « On me dit distante. Je suis juste intimidée. »
+45e93b7142 « Ce qui me touche le plus, c'est qu'on trouve mon son beau. »

@@ -82,3 +82,11 @@ fc4ccde99f Anmutig
 c77ebeccc6 „Guten Morgen. Die Fenster habe ich schon geöffnet.“
 c1ca4ad37b „Je leiser der Ton, desto sorgfältiger möchte ich ihn spielen.“
 177e207507 „Die morgendliche Stille im Musikraum habe ich immer geliebt.“
+a86fe12796 Maskottchen
+3d6357d7f1 „Den Notenständer bitte ganz niedrig einstellen, ja?“
+6326df2696 „Ich bin klein, aber mein Ton ist groß!“
+a91c17ff36 „Die Jüngeren sind größer, aber die Ältere bin ich!“
+89581f1dde Stille Schönheit
+13fa1f2dff „Bin ich schwer anzusprechen? Aber gar nicht.“
+e35932a9e4 „Alle sagen, ich wirke kühl. Ich bin nur nervös.“
+45e93b7142 „Am meisten freut mich, wenn jemand meinen Ton schön findet.“

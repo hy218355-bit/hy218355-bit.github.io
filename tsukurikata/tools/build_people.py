@@ -1,4 +1,4 @@
-"""部員121人の絵（Codexの画像生成）を、ゲームで使う形に切り分ける。
+"""部員123人の絵（Codexの画像生成）を、ゲームで使う形に切り分ける。
 
 元の絵は1人に2枚。
   faces.png … 横3列が1年・2年・3年、縦3段が ふだん・うれしい・くやしい
@@ -8,9 +8,9 @@
   s<番号>.webp        … 小さく出すときの顔。横に表情、縦に1年・2年・3年（1つ128px）
   b<番号>.webp        … 横に1年・2年・3年の全身（1つ 330×792px。背の高さの差はそのまま。背景は抜いてある）
 
-使い方: python3 tsukurikata/tools/build_people.py <元の絵のフォルダ（000〜120）> [--body] [番号...]
+使い方: python3 tsukurikata/tools/build_people.py <元の絵のフォルダ（000〜122）> [--body] [番号...]
   --body を付けると、顔はそのままで全身だけ作り直す
-  100〜120 は動きのあるポーズなので、同じフォルダの mask.png（design/people/mask.swift で作る）も使って背景を抜く
+  100〜122 は動きのあるポーズなので、同じフォルダの mask.png（design/people/mask.swift で作る）も使って背景を抜く
 """
 from io import BytesIO
 from pathlib import Path
@@ -28,12 +28,28 @@ SMALL = 128                 # 48px以下の表示用。大きな絵をブラウ�
 BODY = (330, 792)           # 高さ264pxの表示を3倍の画面でそのまま出せる大きさ
 # 背景と色が近く、見分けにくい白い小物の場所（縦・横・半径。元の絵の画素）。花の髪かざり・巻いた紙・ひなぎく・湯のみ・すずらん
 KEEP = {107: [(114, 258, 17), (96, 696, 17), (85, 1150, 17)], 117: [(368, 1374, 78)], 118: [(232, 1162, 25)], 119: [(312, 316, 34)], 120: [(252, 790, 32)]}
-# 細い毛先と水色のリボンがある子の場所（上・下・左・右）。髪のすき間は紙の色だけを抜き、毛先は濃さ、リボンは青みで、すけ具合を決める
-FINE = {120: dict(
-    hair=[(8, 205, 215, 256), (140, 205, 215, 283), (8, 205, 352, 392), (160, 205, 342, 392), (8, 205, 672, 716), (8, 205, 806, 842),
-          (8, 185, 1142, 1176), (128, 162, 1142, 1194), (162, 182, 1142, 1184), (8, 120, 1262, 1286), (130, 205, 1255, 1300)],
-    ear=[(94, 137, 340, 362), (86, 128, 795, 814), (104, 138, 1158, 1190), (92, 129, 1250, 1273)],
-    ribbon=[(72, 142, 352, 384), (74, 146, 800, 836), (128, 186, 1245, 1296)])}
+# 細い毛先やリボンがある子の場所（上・下・左・右）。hair は髪のすき間の紙の色だけを抜き、毛先は濃さですけ具合を決める所、
+# ribbon は水色のリボン（青みで決める）、keep は hair の中でも耳・ぽんぽん・濃い色のリボンなのでふつうに抜く所、tone は髪の色
+FINE = {
+    120: dict(
+        hair=[(8, 205, 215, 256), (140, 205, 215, 283), (8, 205, 352, 392), (160, 205, 342, 392), (8, 205, 672, 716), (8, 205, 806, 842),
+              (8, 185, 1142, 1176), (128, 162, 1142, 1194), (162, 182, 1142, 1184), (8, 120, 1262, 1286), (130, 205, 1255, 1300)],
+        keep=[(94, 137, 340, 362), (86, 128, 795, 814), (104, 138, 1158, 1190), (92, 129, 1250, 1273)],
+        ribbon=[(72, 142, 352, 384), (74, 146, 800, 836), (128, 186, 1245, 1296)]),
+    121: dict(
+        tone=(155, 118, 100),
+        hair=[(45, 92, 245, 490), (45, 200, 245, 300), (200, 255, 240, 320), (45, 195, 426, 490), (194, 255, 412, 490),
+              (25, 80, 655, 890), (25, 180, 655, 705), (195, 245, 655, 705), (178, 206, 722, 746), (25, 170, 838, 890), (190, 245, 825, 890), (178, 206, 799, 826),
+              (8, 52, 1045, 1320), (8, 228, 1045, 1106), (8, 232, 1244, 1320)],
+        keep=[(195, 222, 280, 314), (194, 222, 412, 445), (180, 206, 687, 722), (175, 202, 821, 856), (18, 49, 1203, 1234)]),
+    122: dict(
+        tone=(96, 76, 70),
+        hair=[(25, 66, 232, 408), (25, 220, 232, 262), (30, 220, 365, 408),
+              (12, 58, 664, 830), (12, 168, 664, 702), (12, 140, 800, 830), (140, 182, 791, 804),
+              (8, 54, 1098, 1276), (8, 170, 1098, 1150), (165, 326, 1062, 1124), (134, 195, 1246, 1276)],
+        keep=[(76, 130, 355, 388), (100, 140, 353, 368), (92, 133, 795, 813), (134, 200, 804, 836), (70, 137, 1250, 1290)]),
+}
+SIZE = {121: .9}                        # 小柄な子は、ほかの部員とならんだときも背が低く見えるようにする
 HAIR = np.array([72., 60., 58.])        # 毛先のすけ具合を決めるときの、髪の濃い色
 PAPER = np.array([251., 246., 236.])    # 絵の背景をそろえる色（画面の --face-paper と同じ）
 
@@ -61,9 +77,9 @@ def within(shape, boxes):
 def strands(a, fine):
     # 髪と紙だけの所。ほお・耳（赤みのある、まとまった面）は除く
     warm = a[..., 0] - a[..., 2]
-    skin = ndimage.binary_dilation(ndimage.binary_opening((warm > 26) & (a.min(2) > 120), iterations=3), iterations=4)
-    blue = within(a.shape[:2], fine['ribbon']) & (warm < -4)
-    return within(a.shape[:2], fine['hair']) & ~within(a.shape[:2], fine['ear']) & ~skin & ~blue, blue
+    skin = ndimage.binary_dilation(ndimage.binary_opening((warm > 26) & (a.min(2) > 175), iterations=3), iterations=4)
+    blue = within(a.shape[:2], fine.get('ribbon', ())) & (warm < -4)
+    return within(a.shape[:2], fine['hair']) & ~within(a.shape[:2], fine['keep']) & ~skin & ~blue, blue
 
 
 def matte(a, back, dark, k, fine=None):
@@ -74,13 +90,13 @@ def matte(a, back, dark, k, fine=None):
     ink = a[at[0], at[1]]
     if fine:
         hair, blue = strands(a, fine)
-        ink = np.where(hair[..., None], HAIR, ink)
+        ink = np.where(hair[..., None], np.array(fine.get('tone', HAIR)), ink)
     away = ink - PAPER
     span = (away ** 2).sum(2)
     mix = np.clip(((a - PAPER) * away).sum(2) / np.maximum(span, 1), 0, 1)
     alpha = np.where(back, 0., np.where(near & (span > 44 ** 2), mix, 1.))
     if fine:
-        alpha = np.where(hair & ~near & ~back, 1 - (1 - mix) * np.clip((k - .55) / .15, 0, 1), alpha)      # 毛と毛の間の、紙が見えている所
+        alpha = np.where(hair & ~near & ndimage.binary_dilation(back, iterations=8) & ~back, 1 - (1 - mix) * np.clip((k - .55) / .15, 0, 1), alpha)      # 毛と毛の間の、紙が見えている所
         alpha = np.where(blue & near, np.clip(np.maximum((15 - a[..., 0] + a[..., 2]) / 40, (1 - k) / .4), 0, 1), alpha)
     color = np.where((alpha > .05)[..., None], PAPER + (a - PAPER) / np.maximum(alpha, .05)[..., None], ink)
     alpha = np.where(dark, np.clip(1 - k, 0, 1) * 1.05, alpha)
@@ -174,7 +190,7 @@ def face_area(a, box):
 
 
 def cutout_active(a, boxes, sure, keep=(), fine=None):
-    """動きのあるポーズ（個性のある20人）の背景を抜く。上げた腕と首の間も抜き、歯・白いヘアバンド・髪かざりは残す。
+    """動きのあるポーズ（個性のある部員）の背景を抜く。上げた腕と首の間も抜き、歯・白いヘアバンド・髪かざりは残す。
     sure は macOS の切り抜きが人物とみた強さ（0〜1、design/people/mask.swift）"""
     h, w = a.shape[:2]
     far = np.abs(a - PAPER).max(2)
@@ -227,7 +243,8 @@ def cutout_active(a, boxes, sure, keep=(), fine=None):
     back |= np.isin(bits, np.flatnonzero(ndimage.sum(~back, bits, np.arange(n + 1)) < 140)) & (bits > 0)
     if fine:
         hair, blue = strands(a, fine)
-        back = np.where(hair, a.min(2) > 205, back & ~blue)
+        gap = within((h, w), fine['hair']) & ~within((h, w), fine['keep']) & (far < 14)      # 首や手のそばの、紙の色そのもの
+        back = np.where(hair, a.min(2) > 205, (back | gap) & ~blue)
     return matte(a, back, back & shade & (k < .985), k, fine)
 
 
@@ -299,7 +316,7 @@ def figures(path):
     # 3人とも同じ倍率にして、背の伸びが分かるようにする
     tall = max(b[3] - b[2] for b in boxes)
     wide = max(b[1] - b[0] for b in boxes)
-    scale = min((BODY[1] - 16) / tall, (BODY[0] - 10) / wide)
+    scale = min((BODY[1] - 16) / tall, (BODY[0] - 10) / wide) * SIZE.get(int(path.parent.name), 1)
     mask = path.with_name('mask.png')
     a = cutout_active(toned(a, base), boxes, np.asarray(Image.open(mask).convert('L')) / 255, KEEP.get(int(path.parent.name), ()), FINE.get(int(path.parent.name))) if mask.exists() else cutout(toned(a, base), boxes)
     board = Image.new('RGBA', (BODY[0] * 3, BODY[1]), (0, 0, 0, 0))
@@ -328,7 +345,7 @@ def save(picture, file, quality, limit):
 def main():
     source = Path(sys.argv[1])
     only = '--body' in sys.argv
-    todo = [int(x) for x in sys.argv[2:] if x != '--body'] or list(range(121))
+    todo = [int(x) for x in sys.argv[2:] if x != '--body'] or list(range(123))
     OUT.mkdir(parents=True, exist_ok=True)
     RECORD.parent.mkdir(parents=True, exist_ok=True)
     record = {x['base']: x for x in json.loads(RECORD.read_text())} if RECORD.exists() else {}

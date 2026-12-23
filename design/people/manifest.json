@@ -5556,7 +5556,7 @@
    "width": 990,
    "height": 792,
    "quality": 84,
-   "bytes": 63782
+   "bytes": 63786
   },
   "heights": [
    0.994,
@@ -5564,5 +5564,97 @@
    1.0
   ],
   "wide": 0.254
+ },
+ {
+  "base": 121,
+  "faces": [
+   {
+    "file": "f121-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 29886
+   },
+   {
+    "file": "f121-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 29250
+   },
+   {
+    "file": "f121-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 76,
+    "bytes": 31958
+   }
+  ],
+  "small": {
+   "file": "s121.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 68,
+   "bytes": 23046
+  },
+  "body": {
+   "file": "b121.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 58840
+  },
+  "heights": [
+   0.961,
+   0.98,
+   1.0
+  ],
+  "wide": 0.254
+ },
+ {
+  "base": 122,
+  "faces": [
+   {
+    "file": "f122-1.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 29564
+   },
+   {
+    "file": "f122-2.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 30732
+   },
+   {
+    "file": "f122-3.webp",
+    "width": 792,
+    "height": 264,
+    "quality": 80,
+    "bytes": 32272
+   }
+  ],
+  "small": {
+   "file": "s122.webp",
+   "width": 384,
+   "height": 384,
+   "quality": 76,
+   "bytes": 23296
+  },
+  "body": {
+   "file": "b122.webp",
+   "width": 990,
+   "height": 792,
+   "quality": 84,
+   "bytes": 67502
+  },
+  "heights": [
+   0.982,
+   0.994,
+   1.0
+  ],
+  "wide": 0.27
  }
 ]

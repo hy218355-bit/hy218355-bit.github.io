@@ -82,3 +82,11 @@ fc4ccde99f Dịu dàng
 c77ebeccc6 “Chào buổi sáng ạ. Em mở sẵn cửa sổ rồi.”
 c1ca4ad37b “Âm càng nhỏ, em càng muốn chơi thật nâng niu.”
 177e207507 “Em luôn yêu sự tĩnh lặng của phòng nhạc buổi sáng.”
+a86fe12796 Linh vật của đội
+3d6357d7f1 “Giá nhạc để thấp nhất giúp em nhé!”
+6326df2696 “Người nhỏ nhưng tiếng to lắm ạ!”
+a91c17ff36 “Các em khóa dưới cao hơn, nhưng em mới là đàn chị!”
+89581f1dde Vẻ đẹp trầm lặng
+13fa1f2dff “Khó bắt chuyện với em ạ? Không hề đâu.”
+e35932a9e4 “Ai cũng bảo em lạnh lùng. Em chỉ hồi hộp thôi.”
+45e93b7142 “Vui nhất là khi được khen tiếng nhạc đẹp.”

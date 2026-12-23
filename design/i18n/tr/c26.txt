@@ -82,3 +82,11 @@ fc4ccde99f Zarif
 c77ebeccc6 “Günaydın. Pencereleri açtım bile.”
 c1ca4ad37b “Ses ne kadar hafifse, o kadar özenle çalmak istiyorum.”
 177e207507 “Müzik odasının sabah sessizliğini hep çok sevdim.”
+a86fe12796 Kulübün maskotu
+3d6357d7f1 “Nota sehpasını en alçağa getirir misiniz?”
+6326df2696 “Boyum küçük ama sesim büyük!”
+a91c17ff36 “Küçükler benden uzun ama abla benim!”
+89581f1dde Sessiz güzel
+13fa1f2dff “Benimle konuşmak zor mu? Hiç de değil.”
+e35932a9e4 “Soğuk göründüğümü söylerler. Sadece heyecanlıyım.”
+45e93b7142 “En çok, sesim güzel denince mutlu oluyorum.”

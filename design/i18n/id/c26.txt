@@ -82,3 +82,11 @@ fc4ccde99f Anggun
 c77ebeccc6 “Selamat pagi. Jendelanya sudah kubuka.”
 c1ca4ad37b “Makin lembut nadanya, makin ingin kumainkan dengan hati-hati.”
 177e207507 “Aku selalu suka heningnya ruang musik di pagi hari.”
+a86fe12796 Maskot klub
+3d6357d7f1 “Penyangga partiturnya paling rendah, ya.”
+6326df2696 “Badanku kecil, tapi suaraku besar!”
+a91c17ff36 “Adik kelas lebih tinggi, tapi akulah kakak kelasnya!”
+89581f1dde Cantik anggun
+13fa1f2dff “Aku susah diajak bicara? Tidak, kok.”
+e35932a9e4 “Katanya aku terlihat dingin. Padahal cuma gugup.”
+45e93b7142 “Paling senang kalau dibilang suaraku indah.”
