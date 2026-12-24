@@ -14,7 +14,7 @@ def is_ja(c):
     return '\u3000' <= c <= '\u30ff' or '\u3400' <= c <= '\u9fff' or '\uf900' <= c <= '\ufaff' or '\uff00' <= c <= '\uffef'
 for f in sorted(glob.glob(os.path.join(ROOT, 'js/**/*.js'), recursive=True)):
     name = os.path.basename(f)
-    if os.path.basename(os.path.dirname(f)) == 'i18n' or name in ('i18n-names-ko.js', 'i18n.js'):
+    if os.path.basename(os.path.dirname(f)) == 'i18n' or name in ('i18n-names-ko.js', 'i18n-names-world.js', 'i18n.js'):
         continue
     text = open(f, encoding='utf-8').read()
     src += ''.join(c for c in text if is_ja(c)) if name == 'i18n-en.js' else text

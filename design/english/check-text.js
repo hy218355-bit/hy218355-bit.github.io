@@ -8,7 +8,7 @@ const ctx=vm.createContext({console,Map,Set,WeakMap,RegExp,String,Number,Object,
  MutationObserver:class{observe(){}disconnect(){}},navigator:{language:'en'},localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},
  document:{readyState:'loading',body,documentElement:{lang:'ja'},createTreeWalker:()=>({nextNode:()=>null}),querySelectorAll:()=>[],addEventListener:(type,cb)=>handlers[type]=cb,dispatchEvent:()=>{}},
  requestAnimationFrame:()=>1,alert:x=>x,confirm:x=>x,prompt:x=>x});ctx.window=ctx;
-for(const file of ['i18n-en.js','i18n-names.js','i18n.js'])vm.runInContext(fs.readFileSync(path.resolve(__dirname,'../../tsukurikata/js',file),'utf8'),ctx);
+for(const file of ['i18n-en.js','i18n-names.js','i18n-names-world.js','i18n.js'])vm.runInContext(fs.readFileSync(path.resolve(__dirname,'../../tsukurikata/js',file),'utf8'),ctx);
 handlers.DOMContentLoaded();
 const t=s=>ctx.SuibuLanguage.text(s);
 ctx.SuibuLanguage.names(['佐藤 葵','佐藤 陽菜']);

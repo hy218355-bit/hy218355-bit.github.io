@@ -9,6 +9,10 @@ for(const id of ['log','logMore','achList','achTodo','gcOpen','hist','history','
   assert.equal(html.split(`id="${id}"`).length,2,id+' が1つでない');assert.ok(box.includes(`id="${id}"`),id+' が日誌の箱の外にある');
 }
 assert.ok(box.includes('data-onboard="open"'),'はじめての案内へ戻れる');
+// 評価とご意見：一覧の中に1行ずつ。評価は、アプリのときだけ見せる。宛先は案内のページと同じ
+const row=id=>box.match(new RegExp('<a class="set-row" id="'+id+'"[^>]*>'))?.[0]||'';
+assert.match(row('rateApp'),/href="https:\/\/apps\.apple\.com\/app\/id6830030864\?action=write-review" hidden>/);assert.ok(ui.includes("$('#rateApp').hidden = !window.TSUKURIKATA_NATIVE"));
+const mail=row('sendVoice').match(/href="(mailto:[^"?]+)\?subject=/)?.[1];assert.ok(mail&&read('legal/documents.json').includes(mail+'?'),'宛先が案内のページと違う');
 const panes=[...box.matchAll(/data-logpane="(\w+)"/g)].map(m=>m[1]),tabs=[...box.matchAll(/data-logview="(\w+)"/g)].map(m=>m[1]);
 assert.deepEqual(tabs,['diary','ach','hist','set']);assert.deepEqual(panes,tabs);
 // 最小の画面

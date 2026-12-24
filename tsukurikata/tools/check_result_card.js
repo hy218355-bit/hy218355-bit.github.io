@@ -89,7 +89,7 @@ for(const lang of ['en', ...langs]){
   const t = vm.createContext({console, Map, Set, WeakMap, RegExp, String, Number, Object, Array, CustomEvent: class{}, Node: {TEXT_NODE: 3, ELEMENT_NODE: 1}, NodeFilter: {SHOW_ELEMENT: 1, SHOW_TEXT: 4}, CanvasRenderingContext2D: class{}, MutationObserver: class{observe(){} disconnect(){}}, navigator: {language: lang}, localStorage: {getItem: k => storage.get(k), setItem: (k, v) => storage.set(k, v)},
     document: {readyState: 'loading', body: {nodeType: 1, closest: () => false, hasAttribute: () => false, isConnected: true}, documentElement: {lang: 'ja'}, createTreeWalker: () => ({nextNode: () => null}), querySelectorAll: () => [], querySelector: () => null, getElementById: () => null, addEventListener: (k, f) => { handlers[k] = f; }, dispatchEvent(){}, write(){}, createElement: () => ({style: {}, setAttribute(){}, append(){}}), head: {append(){}}}, addEventListener(){}, dispatchEvent(){}, requestAnimationFrame: () => 1});
   t.window = t;
-  for(const f of ['i18n-en.js', 'i18n-names.js', 'i18n-names-ko.js', 'i18n/langs.js', ...(lang === 'en' ? [] : [`i18n/${lang}.js`]), 'i18n.js']) vm.runInContext(read('js/' + f), t);
+  for(const f of ['i18n-en.js', 'i18n-names.js', 'i18n-names-ko.js', 'i18n-names-world.js', 'i18n/langs.js', ...(lang === 'en' ? [] : [`i18n/${lang}.js`]), 'i18n.js']) vm.runInContext(read('js/' + f), t);
   handlers.DOMContentLoaded?.(); t.SuibuLanguage.set(lang);
   for(const x of texts){ const u = t.SuibuLanguage.text(x); if(/[ぁ-んァ-ヶ]/.test(u)){ left++; if(left <= 12) console.log(lang, x, '→', u); } }
 }

@@ -1,0 +1,106 @@
+adaf3925b2 Lacht immer
+c94d711020 „Draußen klingt es, als käme der Ton bis zum Himmel, oder?“
+5a310288e6 „Im Dorf meines Opas gibt es mehr Schafe als Menschen.“
+2596dbac94 „Vor lauter Lachen geht mir jetzt nie mehr die Luft aus.“
+d91f3675da Summt immer
+f1e9abb206 „Ehe ich es merke, singe ich schon.“
+5348777d75 „Bei uns wird sonntags ab dem Morgen gesungen.“
+c2c22c0ef4 „Aus eurem Summen sind lauter Lieder von mir geworden.“
+60d6e54c15 Rhythmus im Blut
+8146f9646f „Tisch, Tasche ... worauf man klopfen kann, ist ein Instrument.“
+e960189982 „Bei unserem Straßenfest wecken einen die Trommeln.“
+c59fb96abb „Auch in den Pausen steckt Rhythmus, oder?“
+ecb98ab715 Wolkenguckerin
+c9f198c637 „Sieht die Wolke da nicht aus wie eine Tuba?“
+f3c48f593d „Bei uns bleibt es im Sommer sogar nachts hell.“
+53ac4eee8c „Unter weitem Himmel kommt auch der Klang weit.“
+457d787094 Rätselfan
+f54767c15d „Rätsel: Was wird leichter, je mehr man spielt?“
+3e230cabec „Meine Oma kennt hundert Rätsel.“
+db635fa862 „Das letzte Rätsel. Die Lösung sind diese drei Jahre.“
+627f13f839 Strickender Junge
+ed9fcbe414 „Äh ... ist Ihnen am Hals nicht kalt? Ich stricke was.“
+8e60386826 „Bei uns ist es so windig, dass es ohne Wolle nicht geht.“
+9efeb58580 „Die Schals für alle sind fertig.“
+b3fd51e752 Tanzverrückt
+cd6f9c1eb2 „Still sitzen und zuhören? Unmöglich!“
+cffcb28e7a „Bei uns wird an Geburtstagen bis zum Morgen getanzt.“
+a2f79f54a6 „Alle Schritte zu diesem Stück können jetzt auch die Jüngeren.“
+52801f09bc Sternenkennerin
+87c30e9064 „Heute Nacht sieht man den Südhimmel besonders schön.“
+204d5ee761 „Auf meiner Insel spiegeln sich die Sterne im Meer.“
+1df572dd7e „Am liebsten würde ich nach jedem einen Stern benennen.“
+188450078f Macht nur Witze
+d0b3310a25 „Ich muss Ihnen was Wichtiges sagen ... Reingelegt!“
+75122284bb „Ich habe so viele Verwandte, dass immer gefeiert wird.“
+1472a97ee3 „Ich sagte, ihr werdet mir fehlen, und alle lachten.“
+e85c4fe598 Sanfter Riese
+c51691bd03 „Soll ich Ihnen die Noten von oben holen?“
+3994e3993e „Bei uns geht keiner, bevor er drei Gläser Tee hatte.“
+5a7839fe95 „Manchmal kommt die tiefe Stimme am weitesten.“
+ed35893420 Redet nur von Zügen
+28e5435082 „Oh, der Ton klingt genau wie schließende Zugtüren!“
+c27bea38be „Mit einem Nachtzug fuhr ich durch drei Länder.“
+cab68328d0 „Es gibt also auch Reisen ohne Eile.“
+e2952c37a0 Erfinderin
+2fb148b422 „Ich habe einen Notenwender gebaut. Mal sehen?“
+65a8833ac5 „Ich bin in Opas Werkstatt zwischen Schrauben groß geworden.“
+a16458191a „Hundert Fehlversuche, und ich kann keinen wegwerfen.“
+1ab4b939ce Hübscher Kalender
+893c07c266 „Für jeden Übungstag klebe ich eine Blume in den Kalender.“
+495bc9cf80 „Am Tag des ersten Schnees meldet man sich bei lieben Menschen.“
+1a987895eb „Wenn ich meine drei Kalender lese, kommen mir die Tränen.“
+b9db0c5d66 Liest den Wind
+c434b1fbc5 „Guter Wind heute. Lassen wir einen Drachen steigen?“
+d3419a7d2e „Bei uns ist der Himmel im Frühling voller Drachen.“
+2de04288c9 „Eine Schnur halten, einen Ton halten: Das ist dasselbe.“
+692643a40f Mag Regentage
+784cac80d7 „Klingt Regen nicht ein bisschen wie Applaus?“
+b5c9b720de „Bei uns regnet es so oft, dass es überall Schirmläden gibt.“
+9460cff9a4 „Inzwischen mag ich auch sonnige Tage.“
+256a82f4c5 Dichterin
+bc2c8adcfc „In Worten hätte dieses Stück die Farbe der Morgenröte.“
+30a8a9ddc2 „Der Bäcker bei uns singt schon ab fünf Uhr früh.“
+e908fa289f „Meinem Gedicht über drei Jahre fehlt nur die letzte Zeile.“
+f5b52f65cc Oberster Anfeuerer
+5a5b6daeda „Los, los! Oh ... war ich zu laut?“
+32b1d1b628 „Bei uns gibt es um zehn Uhr abends Abendessen.“
+45b357f070 „Ich dachte, ich feuere an, dabei habt ihr mich angefeuert.“
+3a1fabd164 Vogelstimmen-Profi
+483b4c75e7 „Das war ich. Kein Vogel.“
+f4e2f61a0e „Bei uns ist es so flach, dass man überall hinradeln kann.“
+f3095ba11b „Ein Vogel hat mir geantwortet. Ganz ehrlich!“
+6758fa3bd8 Stickkünstlerin
+c459529f4d „Stich für Stich entsteht jedes Bild.“
+1ffef0489c „Für meine Oma war der Winter die Zeit zum Sticken.“
+1b7e716330 „Ich habe für alle eine Notentasche genäht.“
+8d5a020b27 Würfelkönig
+2426b26480 „Würfeln wir, wer als Nächster dran ist?“
+9ba6c68087 „In meiner Stadt führt eine Brücke auf einen anderen Kontinent.“
+e76178046d „Glück habe ich schon, aber geübt habe ich auch.“
+16397e7af0 Blumenkennerin
+151dfbd31a „Auch die Blumen am Wegrand haben Namen.“
+1681a50284 „Zu Neujahr schmücken wir mit Pfirsichblüten.“
+3d6a4ea7af „Auch wir haben drei Jahre zum Aufblühen gebraucht.“
+8015920c02 Angst vor Geistern
+1e916b4743 „Nachts im Musikraum wäre ich lieber nicht allein ...“
+3ac38b7f04 „Im April bespritzt sich bei uns die ganze Stadt mit Wasser.“
+4aaee6966c „Vor dem Auftritt hatte ich mehr Angst als vor Geistern.“
+98037eda13 Liebt Wellen
+0f76ad7403 „Mit geschlossenen Augen klingt das Orchester wie Wellen.“
+412db2dcbb „Bei uns feiert man Weihnachten am Sommerstrand.“
+f77cb4aaf0 „Gute Wellen kommen nur zu denen, die warten.“
+bb22205786 Erzählerin
+87cb6ef183 „Es war einmal ... Ach so, erst üben?“
+55f51d93e5 „Auf dem Markt bei uns sind sogar die Stimmen bunt.“
+4811921aad „Diese drei Jahre sind meine schönste Geschichte.“
+22b018cd59 Liebt Schnee
+c6b33a7f01 „Wenn es schneit, wecken Sie mich bitte.“
+cb4b99d7db „Bei uns läuft man im Winter auf Schlittschuhen über den See.“
+02b2c36dd8 „Ich möchte klingen wie eine stille Schneenacht.“
+70cba258c8 Kind der Berge
+55f345b952 „Beim tiefen Einatmen schlägt mich keiner!“
+7e8d8f90e8 „Ich komme von über den Wolken. Wirklich.“
+b585d30427 „Jetzt reicht mein Ton bis zum Gipfel.“
+a518b4140d Im App Store bewerten
+f8cdc6d25c Feedback senden

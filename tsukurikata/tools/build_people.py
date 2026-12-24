@@ -1,4 +1,4 @@
-"""部員123人の絵（Codexの画像生成）を、ゲームで使う形に切り分ける。
+"""部員149人の絵（Codexの画像生成）を、ゲームで使う形に切り分ける。
 
 元の絵は1人に2枚。
   faces.png … 横3列が1年・2年・3年、縦3段が ふだん・うれしい・くやしい
@@ -8,12 +8,13 @@
   s<番号>.webp        … 小さく出すときの顔。横に表情、縦に1年・2年・3年（1つ128px）
   b<番号>.webp        … 横に1年・2年・3年の全身（1つ 330×792px。背の高さの差はそのまま。背景は抜いてある）
 
-使い方: python3 tsukurikata/tools/build_people.py <元の絵のフォルダ（000〜122）> [--body] [番号...]
+使い方: python3 tsukurikata/tools/build_people.py <元の絵のフォルダ（000〜148）> [--body] [番号...]
   --body を付けると、顔はそのままで全身だけ作り直す
-  100〜122 は動きのあるポーズなので、同じフォルダの mask.png（design/people/mask.swift で作る）も使って背景を抜く
+  100〜148 は動きのあるポーズなので、同じフォルダの mask.png（design/people/mask.swift で作る）も使って背景を抜く
 """
 from io import BytesIO
 from pathlib import Path
+import fcntl
 import json
 import sys
 import numpy as np
@@ -50,6 +51,14 @@ FINE = {
         keep=[(76, 130, 355, 388), (100, 140, 353, 368), (92, 133, 795, 813), (134, 200, 804, 836), (70, 137, 1250, 1290)]),
 }
 SIZE = {121: .9}                        # 小柄な子は、ほかの部員とならんだときも背が低く見えるようにする
+# となりの人と手足が上下にすれちがう絵。（この高さより上は、この横位置で分ける・下は、この横位置で分ける）で、右の人たちを離す
+APART = {129: (650, 578, 500)}
+# 巻き毛や長い髪で、毛のすき間に紙の色が残る子。その子の髪の濃い色と、髪のある高さ（背に対する割合）から、すき間を自動で抜く
+WISP = {
+    123: ((150, 88, 52), .4), 124: ((66, 48, 42), .48), 125: ((58, 44, 42), .2), 127: ((48, 42, 46), .2), 128: ((140, 74, 44), .2),
+    129: ((84, 56, 46), .42), 131: ((62, 50, 48), .42), 134: ((92, 60, 44), .26), 137: ((92, 66, 56), .36), 138: ((104, 70, 56), .28), 139: ((70, 50, 44), .2),
+    142: ((66, 48, 42), .2), 143: ((62, 54, 54), .56), 146: ((72, 52, 44), .42), 148: ((56, 44, 46), .3),
+}
 HAIR = np.array([72., 60., 58.])        # 毛先のすけ具合を決めるときの、髪の濃い色
 PAPER = np.array([251., 246., 236.])    # 絵の背景をそろえる色（画面の --face-paper と同じ）
 
@@ -82,6 +91,39 @@ def strands(a, fine):
     return within(a.shape[:2], fine['hair']) & ~within(a.shape[:2], fine['keep']) & ~skin & ~blue, blue
 
 
+def wisps(a, boxes, tone, low):
+    # 髪と、髪のすき間の紙。髪の色から紙の色までの、まっすぐな線の上にある色だけを選ぶ（肌・上着・シャツは外れる）
+    h, w = a.shape[:2]
+    warm, line = a[..., 0] - a[..., 2], PAPER - tone
+    t = np.clip(((a - tone) * line).sum(2) / (line ** 2).sum(), 0, 1)
+    off = np.sqrt(((a - tone - t[..., None] * line) ** 2).sum(2))
+    navy = ndimage.binary_opening((warm < 3) & (a.max(2) < 135), iterations=2)
+    skin = ndimage.binary_dilation(ndimage.binary_opening((warm > 34) & (a[..., 0] > 128) & (a.min(2) > (150 if tone[0] > 130 else 74)) & (off > 13), iterations=4), iterations=3)
+    core = ndimage.binary_opening((off < 34) & (t < .5) & ~navy & ~skin & (warm > 2))
+    bits, n = ndimage.label(core, np.ones((3, 3)))
+    core = np.isin(bits, 1 + np.flatnonzero(ndimage.sum(core, bits, np.arange(1, n + 1)) > 700))      # 手のりんかく線などは髪と数えない
+    palm = ndimage.binary_dilation(ndimage.binary_opening(skin, iterations=8), iterations=9)            # 手首のそばの袖口は抜かない
+    nearer = ndimage.distance_transform_edt(~core)
+    area = np.zeros((h, w), bool)
+    for x0, x1, y0, y1 in boxes:
+        tall = y1 - y0
+        area[max(0, y0 - 4):int(y0 + tall * low), max(0, x0 - 4):x1 + 4] = True
+        part = skin[y0:y0 + int(tall * .22), x0:x1]
+        label, n = ndimage.label(part)
+        if not n:
+            continue
+        # いちばん高い所の大きな肌＝顔。目と歯、その下の襟は守る
+        face = min((s for i, s in enumerate(ndimage.find_objects(label), 1) if (label[s] == i).sum() > tall * tall * .0022), key=lambda s: abs((s[1].start + s[1].stop) / 2 - (x1 - x0) / 2) + s[0].start, default=None)
+        if face is None:
+            continue
+        top, bottom, left, right = y0 + face[0].start, y0 + face[0].stop, x0 + face[1].start, x0 + face[1].stop
+        inset = int((right - left) * .12)
+        area[top:bottom, left + inset:right - inset] = False
+        middle = (left + right) // 2
+        area[bottom - int(tall * .01):bottom + int(tall * .2), middle - int(tall * .062):middle + int(tall * .062)] = False
+    return area & (off < 30) & ~skin & ~palm & (nearer < 9) & (nearer < ndimage.distance_transform_edt(~navy) + 2)
+
+
 def matte(a, back, dark, k, fine=None):
     # ふちの3px：内がわの濃い色から、紙の色がどれだけまざっているかを出して、にじみを消す
     solid = ndimage.binary_erosion(~back, iterations=3, border_value=1)
@@ -89,7 +131,7 @@ def matte(a, back, dark, k, fine=None):
     at = ndimage.distance_transform_edt(~solid, return_distances=False, return_indices=True)
     ink = a[at[0], at[1]]
     if fine:
-        hair, blue = strands(a, fine)
+        hair, blue = fine['area'] if 'area' in fine else strands(a, fine)
         ink = np.where(hair[..., None], np.array(fine.get('tone', HAIR)), ink)
     away = ink - PAPER
     span = (away ** 2).sum(2)
@@ -189,7 +231,7 @@ def face_area(a, box):
     return keep
 
 
-def cutout_active(a, boxes, sure, keep=(), fine=None):
+def cutout_active(a, boxes, sure, keep=(), fine=None, wisp=None):
     """動きのあるポーズ（個性のある部員）の背景を抜く。上げた腕と首の間も抜き、歯・白いヘアバンド・髪かざりは残す。
     sure は macOS の切り抜きが人物とみた強さ（0〜1、design/people/mask.swift）"""
     h, w = a.shape[:2]
@@ -198,7 +240,7 @@ def cutout_active(a, boxes, sure, keep=(), fine=None):
     warm = a[..., 0] - a[..., 2]
     bottom = np.flatnonzero((far > 60).sum(1) > 4)[-1]
     foot = np.arange(h)[:, None] > bottom - h * .045
-    shade = foot & (np.abs(a - PAPER * k[..., None]).max(2) < 26) & (k > .42) & (a[..., 0] < a[..., 2] * np.where(k > .64, 1.42, 1.17))
+    shade = foot & (np.abs(a - PAPER * k[..., None]).max(2) < 26) & (k > .42) & (a[..., 0] < a[..., 2] * np.where(k > .64, 1.42, np.where(k > .54, 1.36, 1.17)))
     flat = far < 7
     faces = np.logical_or.reduce([face_area(a, box) for box in boxes])
     for y, x, radius in keep:
@@ -245,6 +287,10 @@ def cutout_active(a, boxes, sure, keep=(), fine=None):
         hair, blue = strands(a, fine)
         gap = within((h, w), fine['hair']) & ~within((h, w), fine['keep']) & (far < 14)      # 首や手のそばの、紙の色そのもの
         back = np.where(hair, a.min(2) > 205, (back | gap) & ~blue)
+    if wisp:
+        hair = wisps(a, boxes, np.array(wisp[0], float), wisp[1])
+        back = np.where(hair, back | (a.min(2) > 212), back)
+        fine = dict(tone=wisp[0], area=(hair, np.zeros((h, w), bool)))
     return matte(a, back, back & shade & (k < .985), k, fine)
 
 
@@ -287,9 +333,22 @@ def small(strips):
     return sheet
 
 
+def apart(a, cut, fill, gap=90):
+    y, above, below = cut
+    out = np.empty((a.shape[0], a.shape[1] + gap, *a.shape[2:]), a.dtype)
+    out[:] = fill
+    for rows, x in ((slice(0, y), above), (slice(y, None), below)):
+        out[rows, :x] = a[rows, :x]
+        out[rows, x + gap:] = a[rows, x:]
+    return out
+
+
 def figures(path):
     a = np.asarray(Image.open(path).convert('RGB')).astype(float)
     base = paper(a)
+    cut = APART.get(int(path.parent.name))
+    if cut:
+        a = apart(a, cut, base)
     ink = np.abs(a - base).max(2) > 26
     columns = ink.sum(0) > 2
     # 続いている列をまとめて、3人ぶんの横の範囲を見つける（足もとのうすい影は数えない）
@@ -318,7 +377,11 @@ def figures(path):
     wide = max(b[1] - b[0] for b in boxes)
     scale = min((BODY[1] - 16) / tall, (BODY[0] - 10) / wide) * SIZE.get(int(path.parent.name), 1)
     mask = path.with_name('mask.png')
-    a = cutout_active(toned(a, base), boxes, np.asarray(Image.open(mask).convert('L')) / 255, KEEP.get(int(path.parent.name), ()), FINE.get(int(path.parent.name))) if mask.exists() else cutout(toned(a, base), boxes)
+    if mask.exists():
+        shape = np.asarray(Image.open(mask).convert('L')) / 255
+        a = cutout_active(toned(a, base), boxes, apart(shape, cut, 0) if cut else shape, KEEP.get(int(path.parent.name), ()), FINE.get(int(path.parent.name)), WISP.get(int(path.parent.name)))
+    else:
+        a = cutout(toned(a, base), boxes)
     board = Image.new('RGBA', (BODY[0] * 3, BODY[1]), (0, 0, 0, 0))
     for i, (x0, x1, y0, y1) in enumerate(boxes):
         pad = int(a.shape[1] * .004)
@@ -345,7 +408,7 @@ def save(picture, file, quality, limit):
 def main():
     source = Path(sys.argv[1])
     only = '--body' in sys.argv
-    todo = [int(x) for x in sys.argv[2:] if x != '--body'] or list(range(123))
+    todo = [int(x) for x in sys.argv[2:] if x != '--body'] or list(range(149))
     OUT.mkdir(parents=True, exist_ok=True)
     RECORD.parent.mkdir(parents=True, exist_ok=True)
     record = {x['base']: x for x in json.loads(RECORD.read_text())} if RECORD.exists() else {}
@@ -362,7 +425,15 @@ def main():
         board, heights, wide = figures(folder / 'body.png')
         record[base] = dict(base=base, faces=strips, small=tiny, body=save(board, f'b{base:03d}.webp', 84, 90000), heights=heights, wide=wide)
         print(base, [s['bytes'] for s in strips], tiny['bytes'], record[base]['body']['bytes'], heights, wide, flush=True)
-    RECORD.write_text(json.dumps([record[k] for k in sorted(record)], ensure_ascii=False, indent=1) + '\n')
+    # いくつかに分けて同時に作っても、記録を消し合わない
+    with open(RECORD, 'r+' if RECORD.exists() else 'w+', encoding='utf-8') as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        old = f.read()
+        whole = {x['base']: x for x in json.loads(old)} if old.strip() else {}
+        whole.update({k: record[k] for k in todo})
+        f.seek(0)
+        f.truncate()
+        f.write(json.dumps([whole[k] for k in sorted(whole)], ensure_ascii=False, indent=1) + '\n')
 
 
 if __name__ == '__main__':

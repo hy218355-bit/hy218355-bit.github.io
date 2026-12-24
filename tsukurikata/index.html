@@ -1510,7 +1510,8 @@ html:not([lang="ja"]) .journal-tabs button{font-size:clamp(9px,2.9vw,12px);lette
 .set-list{margin-top:6px;border-top:1px solid var(--rule)}
 .set-list>details,.set-list>.set-row{border-bottom:1px solid var(--rule);font-size:13px;line-height:1.8}
 .set-list>details>summary,.set-list>.set-row{position:relative;display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:10px 24px 10px 0;font:500 14px/1.5 var(--f-body);color:var(--ink);text-align:left;list-style:none;cursor:pointer}
-.set-list>.set-row{border-width:0 0 1px;background:none}
+.set-list>.set-row{border-width:0 0 1px;background:none;text-decoration:none}
+.set-list>.set-row[hidden]{display:none}
 .set-list>details>summary::-webkit-details-marker{display:none}
 .set-list>.legal-info>summary::before{content:none}
 .set-list>details>summary>.ui-icon,.set-list>.set-row>.ui-icon{width:20px;height:20px;flex:none;color:var(--brass)}
@@ -1649,6 +1650,10 @@ html:not([lang="ja"]) .journal-tabs button{font-size:clamp(9px,2.9vw,12px);lette
 @media(max-width:340px){#week .transport{grid-template-columns:repeat(2,minmax(0,1fr))}#week .transport .btn{min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.25;padding-inline:8px}.plan .pm{grid-template-areas:"who who who" ". sta rks" "pick pick pick" "pgrid pgrid pgrid" "pspan pspan pspan"}}
 @media(min-width:961px) and (max-width:1100px){.grid{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}}
 .ens-person b,.cd-member .cm-head b,.consult-person b,.gr-name{overflow-wrap:anywhere}
+/* 長い名前は、姓と名の間で折る（言葉の途中では折らない） */
+.am .who>b,.out-person-text>b,.move-choice b,.move-person-head b,.ens-person b,#rosterTable .roster-person b,.consult-person b,.gr-name,.rchip>b>span,.asg-person b,.cd-member .cm-head b,.mc-portrait .mc-head h3{word-break:keep-all}
+.rchip small{word-break:normal}
+@media(max-width:340px){#rosterTable .roster-person b{font-size:12px;letter-spacing:0}.audition-parts .am .who>b{font-size:11px;letter-spacing:0}}
 /* オーディションは顔と楽器で選び、出る人と控えを同じ札で見比べる。 */
 .aud-intro{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px}
 .aud-intro .help-button{width:44px;height:44px;flex:none}
@@ -2129,6 +2134,8 @@ html:not([lang="ja"]) :is(.asg-actions,.ens-actions,.plan>.transport,.result-act
     <p class="small" id="svMsg" aria-live="polite"></p>
   </div></details>
   <button class="set-row" type="button" data-onboard="open">朝野先生のはじめての案内</button>
+  <a class="set-row" id="rateApp" href="https://apps.apple.com/app/id6830030864?action=write-review" hidden>App Storeで評価する</a>
+  <a class="set-row" id="sendVoice" href="mailto:hy218355@gmail.com?subject=%E5%90%B9%E5%A5%8F%E6%A5%BD%E9%83%A8%E3%81%AE%E3%81%A4%E3%81%8F%E3%82%8A%E3%81%8B%E3%81%9F">ご意見を送る</a>
   <details class="resetbox" id="resetBox"><summary>やり直す・異動する</summary><div class="svin">
     <p>「最初から」は、いまのセーブを消して、最初の年度の4月から。「異動」は、顧問の指導力と実績を持ったまま、次の年度から別の学校で休部明けの部を一から育てる。</p>
     <div class="row"><button class="btn small" type="button" data-reset="new">最初からやり直す</button><button class="btn small" type="button" data-reset="move">別の学校へ異動する</button></div>
@@ -2655,13 +2662,14 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
   <button type="button" data-tabgo="log"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5c-.8 0-1.5-.7-1.5-1.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></svg><span>日誌</span></button>
 </nav>
 
-<script src="js/i18n-en.js?v=characters-3"></script>
+<script src="js/i18n-en.js?v=world-1"></script>
 <script src="js/i18n-names.js?v=english-names-1"></script>
 <script src="js/i18n-names-ko.js?v=langs-1"></script>
-<script src="js/i18n/langs.js?v=characters-3"></script>
-<script src="js/i18n.js?v=v122c"></script>
+<script src="js/i18n-names-world.js?v=world-1"></script>
+<script src="js/i18n/langs.js?v=world-1"></script>
+<script src="js/i18n.js?v=world-1"></script>
 <script src="js/util.js?v=review-1"></script>
-<script src="js/icons.js?v=says-1"></script>
+<script src="js/icons.js?v=world-1"></script>
 <script src="js/instrument-icons.js?v=selection-polish-1"></script>
 <script src="js/face-cast.js?v=cast100-1"></script>
 <script src="js/instruments.js?v=youth-1"></script>
@@ -2689,10 +2697,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/pieces/canon.js?v=phrase-1"></script>
 <script src="js/pieces/menuet.js?v=phrase-1"></script>
 <script src="js/pieces/seirei.js?v=phrase-1"></script>
-<script src="js/band.js?v=characters-3"></script>
-<script src="js/faces.js?v=characters-3"></script>
-<script src="js/member-says.js?v=says-1"></script>
-<script src="js/game.js?v=characters-3"></script>
+<script src="js/band.js?v=world-1"></script>
+<script src="js/faces.js?v=world-1"></script>
+<script src="js/member-says.js?v=world-1"></script>
+<script src="js/game.js?v=world-1"></script>
 <script src="js/engine.js?v=youth-1"></script>
 <script src="js/conduct.js?v=youth-1"></script>
 <script src="js/conduct-pad.js?v=conduct-easy-1"></script>
@@ -2704,7 +2712,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/onboarding.js?v=youth-1"></script>
 <script src="js/stats.js?v=stats-1"></script>
 <script src="js/pass.js?v=stats-1"></script>
-<script src="js/ui.js?v=youth-1"></script>
+<script src="js/ui.js?v=world-1"></script>
 <script src="js/member-peek.js?v=says-1"></script>
 <script src="js/week-growth.js?v=youth-1"></script>
 <script src="js/after-stage.js?v=youth-1"></script>

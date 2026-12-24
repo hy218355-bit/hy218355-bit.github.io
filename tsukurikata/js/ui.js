@@ -1926,7 +1926,7 @@ function planHtml(ev){
   // 部員の行：名前と体力・力の帯・今週の練習のボタン（押すと練習の一覧が開く）
   const rowOf = m => {
     const auto = decideMenu(S, m), own = ownPlan(m), id = own || auto, open = U.pick === m.id;
-    return `<li class="pm${own ? ' own' : ''}${m.out && m.seat ? ' out' : ''}" data-practice-row="${esc(m.id)}"><span class="who">${memberFace(m,30)}<b title="${esc(m.name)}">${esc(m.name)}</b><small>${m.grade}年</small></span>
+    return `<li class="pm${own ? ' own' : ''}${m.out && m.seat ? ' out' : ''}" data-practice-row="${esc(m.id)}"><span class="who">${memberFace(m,30)}<b title="${esc(m.name)}">${esc(rowName(m))}</b><small>${m.grade}年</small></span>
       ${staBar(m)}${rankStrip(m)}
       <button class="pick" type="button" data-pick="${m.id}" aria-expanded="${open}" aria-label="${esc(m.name)}の今週の練習">${practiceIcon(id)}${own ? '' : '<span class="pk">おまかせ</span>'}<b>${MENU_BY[id].name}</b></button>
       ${open ? pickGrid(m.id, own, auto) : ''}${id === 'piece' && S.pieceId ? spanChips(m) : ''}</li>`;
@@ -2124,6 +2124,8 @@ function gcSync(){
 // アプリが、Game Center を開けるかどうかを知らせてくる（サインイン済み、またはサインインの画面がある）
 function onGameCenter(on){ U.gcOn = !!on; const b = $('#gcOpen'); if(b) b.hidden = !U.gcOn; }
 /* 日誌のタブの中：日誌・実績・歴史・設定のどれを見ているか。画面だけのことで、保存しない */
+// 今週のせまい行に出す名前：カタカナの長い名前の子は、呼び名だけ（全部の名前は title とカードにある）
+const rowName = m => characterOf(m)?.name === m.name ? kun(m) : m.name;
 const LOG_ICONS = {diary: 'journal', ach: 'award', hist: 'crest', set: 'sliders'};
 const SET_ICONS = {langBox: 'globe', passBox: 'note', saveBox: 'download', resetBox: 'swap', appInfo: 'info'};
 function setLogView(v){
@@ -2139,7 +2141,12 @@ function setLogView(v){
 function initJournal(){
   for(const b of document.querySelectorAll('[data-logview]')) b.insertAdjacentHTML('afterbegin', uiIcon(LOG_ICONS[b.dataset.logview]));
   for(const [id, icon] of Object.entries(SET_ICONS)) document.querySelector(`#${id}>summary`).insertAdjacentHTML('afterbegin', uiIcon(icon));
-  document.querySelector('.set-row').insertAdjacentHTML('afterbegin', uiIcon('members'));
+  document.querySelector('.set-row[data-onboard]').insertAdjacentHTML('afterbegin', uiIcon('members'));
+  // 評価はアプリだけ（App Storeの、レビューを書く画面が開く）。ご意見は、端末のメールの画面が開く。どちらも自分で押したときだけ
+  $('#rateApp').insertAdjacentHTML('afterbegin', uiIcon('star')); $('#rateApp').hidden = !window.TSUKURIKATA_NATIVE;
+  $('#sendVoice').insertAdjacentHTML('afterbegin', uiIcon('mail'));
+  // メールの件名は、いまの言語のゲームの名前にする
+  $('#sendVoice').addEventListener('click', e => { const a = e.currentTarget; a.href = `${a.href.split('?')[0]}?subject=${encodeURIComponent(window.SuibuLanguage?.text('吹奏楽部のつくりかた') || '吹奏楽部のつくりかた')}`; });
   $('#journalTabs').addEventListener('click', e => {
     const b = e.target.closest('[data-logview]'); if(!b || b.dataset.logview === U.logView) return;
     haptic('tap'); setLogView(b.dataset.logview);

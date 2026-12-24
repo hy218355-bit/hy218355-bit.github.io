@@ -1,0 +1,106 @@
+adaf3925b2 Hay cười
+c94d711020 “Thổi ngoài trời, cứ như tiếng bay tới tận trời ấy nhỉ?”
+5a310288e6 “Làng ông mình có nhiều cừu hơn người.”
+2596dbac94 “Cười nhiều quá nên giờ hơi mình dài lắm.”
+d91f3675da Luôn ngân nga
+f1e9abb206 “Lúc nhận ra thì mình đã hát rồi.”
+5348777d75 “Chủ nhật ở nhà mình, cả nhà hát từ sáng.”
+c2c22c0ef4 “Những câu mọi người ngân nga đều thành bài của mình.”
+60d6e54c15 Sinh ra cùng nhịp
+8146f9646f “Bàn hay cặp, cứ gõ được là nhạc cụ.”
+e960189982 “Lễ hội gần nhà mình, tiếng trống đánh thức mọi người.”
+c59fb96abb “Trong dấu lặng cũng có nhịp, đúng không?”
+ecb98ab715 Hay ngắm mây
+c9f198c637 “Đám mây kia giống kèn tuba nhỉ?”
+f3c48f593d “Mùa hè quê mình, ban đêm trời vẫn sáng.”
+53ac4eee8c “Trời rộng thì tiếng cũng bay được xa.”
+457d787094 Mê câu đố
+f54767c15d “Đố nhé! Cái gì càng thổi càng nhẹ?”
+3e230cabec “Bà mình biết cả trăm câu đố.”
+db635fa862 “Câu đố cuối cùng. Đáp án là ba năm này.”
+627f13f839 Chàng trai đan len
+ed9fcbe414 “Ơ... cổ không lạnh ạ? Để mình đan khăn cho.”
+8e60386826 “Quê mình gió lớn, không thể thiếu len.”
+9efeb58580 “Mình đan xong khăn cho tất cả rồi.”
+b3fd51e752 Mê nhảy
+cd6f9c1eb2 “Ngồi yên mà nghe á? Không thể nào!”
+cffcb28e7a “Sinh nhật ở nhà mình là nhảy tới sáng.”
+a2f79f54a6 “Điệu nhảy của bài này, mình dạy hết cho các em rồi.”
+52801f09bc Rành về sao
+87c30e9064 “Tối nay bầu trời phía nam đẹp lắm.”
+204d5ee761 “Ở đảo quê mình, sao soi bóng xuống biển.”
+1df572dd7e “Mình muốn đặt tên một ngôi sao cho mỗi người.”
+188450078f Toàn nói đùa
+d0b3310a25 “Hôm nay có chuyện quan trọng... đùa đấy!”
+75122284bb “Họ hàng mình đông lắm, lúc nào cũng như hội.”
+1472a97ee3 “Mình bảo sẽ nhớ mọi người, ai cũng tưởng đùa.”
+e85c4fe598 Anh cao kều hiền
+c51691bd03 “Để mình lấy bản nhạc trên kệ cao nhé?”
+3994e3993e “Ở nhà mình, uống đủ ba chén trà mới được về.”
+5a7839fe95 “Có khi giọng trầm lại vang xa hơn.”
+ed35893420 Mê tàu hỏa
+28e5435082 “A, nốt vừa rồi y hệt tiếng cửa tàu đóng!”
+c27bea38be “Đi tàu đêm, mình đã qua ba nước.”
+cab68328d0 “Hóa ra cũng có chuyến đi không cần vội.”
+e2952c37a0 Nhà phát minh
+2fb148b422 “Mình làm máy lật bản nhạc đấy. Xem không ạ?”
+65a8833ac5 “Mình lớn lên giữa đống ốc vít ở xưởng của ông.”
+a16458191a “Một trăm món hỏng, món nào cũng không nỡ vứt.”
+1ab4b939ce Sổ tay xinh xắn
+893c07c266 “Ngày nào tập được là sổ có hình dán bông hoa.”
+495bc9cf80 “Ngày tuyết đầu mùa, ta gọi cho người quan trọng.”
+1a987895eb “Đọc lại sổ ba năm là mình khóc mất.”
+b9db0c5d66 Người đọc gió
+c434b1fbc5 “Gió đẹp quá. Đi thả diều không ạ?”
+d3419a7d2e “Mùa xuân quê mình, trời đầy diều.”
+2de04288c9 “Giữ dây diều và giữ nốt nhạc giống nhau nhỉ.”
+692643a40f Thích ngày mưa
+784cac80d7 “Tiếng mưa giống tiếng vỗ tay nhỉ?”
+b5c9b720de “Quê mình mưa nhiều nên đâu cũng có tiệm bán ô.”
+9460cff9a4 “Giờ mình thích cả ngày nắng nữa.”
+256a82f4c5 Người làm thơ
+bc2c8adcfc “Nếu thành lời, bài này có màu bình minh.”
+30a8a9ddc2 “Bác thợ bánh gần nhà mình hát từ năm giờ sáng.”
+e908fa289f “Bài thơ ba năm chỉ còn thiếu câu cuối.”
+f5b52f65cc Trưởng nhóm cổ vũ
+5a5b6daeda “Cố lên! Ơ, mình hét to quá ạ?”
+32b1d1b628 “Ở quê mình, mười giờ đêm mới ăn tối.”
+45b357f070 “Tưởng mình cổ vũ mọi người, hóa ra được cổ vũ.”
+3a1fabd164 Giả tiếng chim
+483b4c75e7 “Vừa rồi là mình đấy, không phải chim đâu.”
+f4e2f61a0e “Quê mình bằng phẳng, đi đâu cũng bằng xe đạp.”
+f3095ba11b “Có con chim đáp lại mình. Thật đấy!”
+6758fa3bd8 Giỏi thêu
+c459529f4d “Từng mũi một, hình nào cũng thành.”
+1ffef0489c “Với bà mình, mùa đông là mùa thêu.”
+1b7e716330 “Mình đã may túi đựng bản nhạc cho mọi người.”
+8d5a020b27 Cao thủ xúc xắc
+2426b26480 “Lượt tiếp theo, tung xúc xắc nhé?”
+9ba6c68087 “Ở thành phố của mình, qua cầu là sang châu lục khác.”
+e76178046d “Mình may mắn thật, nhưng cũng có tập mà.”
+16397e7af0 Rành về hoa
+151dfbd31a “Hoa ven đường cũng có tên đàng hoàng.”
+1681a50284 “Tết đến, nhà mình trang trí hoa đào.”
+3d6a4ea7af “Chúng ta cũng mất ba năm mới nở hoa nhỉ.”
+8015920c02 Sợ ma
+1e916b4743 “Phòng nhạc ban đêm, có ai đi cùng thì tốt...”
+3ac38b7f04 “Tháng Tư ở quê mình, cả phố té nước vào nhau.”
+4aaee6966c “Sân khấu còn đáng sợ hơn cả ma.”
+98037eda13 Thích tiếng sóng
+0f76ad7403 “Nhắm mắt lại, tiếng hòa tấu nghe như sóng.”
+412db2dcbb “Giáng sinh quê mình là ở bãi biển mùa hè.”
+f77cb4aaf0 “Sóng đẹp chỉ đến với người biết chờ.”
+bb22205786 Người kể chuyện
+87cb6ef183 “Ngày xửa ngày xưa... à, tập trước ạ?”
+55f51d93e5 “Chợ quê mình, đến giọng nói cũng đủ màu.”
+4811921aad “Ba năm này là câu chuyện hay nhất của mình.”
+22b018cd59 Thích tuyết
+c6b33a7f01 “Nếu tuyết rơi thì gọi mình dậy nhé.”
+cb4b99d7db “Mùa đông quê mình, trượt băng qua cả hồ.”
+02b2c36dd8 “Mình muốn có tiếng kèn như đêm tuyết yên tĩnh.”
+70cba258c8 Lớn lên trên núi
+55f345b952 “Hít thở sâu thì mình không thua ai!”
+7e8d8f90e8 “Quê mình ở trên cả mây. Thật đấy.”
+b585d30427 “Giờ tiếng của mình vang tới tận đỉnh núi.”
+a518b4140d Đánh giá trên App Store
+f8cdc6d25c Gửi góp ý

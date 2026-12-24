@@ -25,6 +25,10 @@
 - `people/f100-1.webp`〜`f122-3.webp`・`people/b100.webp`〜`b122.webp`・`people/s100.webp`〜`s122.webp`：形式は上の100人と同じ。Codexの組み込み画像生成で本作品のために新規制作。画風の見本には本作品の部員の顔だけを使い、外部の作品・素材・新しいダウンロードはない。全員が架空の人物。
 - 設定は `design/people/characters.py`、指示の全文は `design/people/generate_new.py`。背景はmacOS標準の切り抜きを手がかりに、自作の `tools/build_people.py` で抜いた。
 
+## いろいろな国の26人の顔と全身（2026年12月24日）
+
+- `people/f123-1.webp`〜`f148-3.webp`・`people/b123.webp`〜`b148.webp`・`people/s123.webp`〜`s148.webp`：形式と作り方は上の23人と同じ。Codexの組み込み画像生成で本作品のために新規制作。画風の見本には本作品の部員の顔だけを使い、外部の作品・素材・新しいダウンロードはない。全員が架空の人物で、名前も実在の人のものではない。
+
 ## 顔の原画（上の絵の見本。ゲームには入れない）
 
 置き場所は `design/people/originals/`。

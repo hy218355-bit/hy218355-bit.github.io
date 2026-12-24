@@ -1,0 +1,106 @@
+adaf3925b2 Hep gülen
+c94d711020 “Dışarıda çalınca ses göğe ulaşıyor gibi, değil mi?”
+5a310288e6 “Dedemin köyünde insandan çok koyun var.”
+2596dbac94 “Güle güle nefesim artık hiç yetmez olmuyor.”
+d91f3675da Hep mırıldanan
+f1e9abb206 “Bir bakıyorum, çoktan şarkı söylüyorum.”
+5348777d75 “Bizim evde pazar günleri sabahtan hep birlikte şarkı söylenir.”
+c2c22c0ef4 “Herkesin mırıldandığı benim şarkım olmuş.”
+60d6e54c15 Ritimle doğmuş
+8146f9646f “Masa, çanta... Vurulabiliyorsa çalgıdır.”
+e960189982 “Mahallemizdeki şenlikte insanı davullar uyandırır.”
+c59fb96abb “Suslarda da ritim vardır, değil mi?”
+ecb98ab715 Bulut izleyen
+c9f198c637 “Şu bulut tubaya benzemiyor mu?”
+f3c48f593d “Memleketimde yazın geceler bile aydınlıktır.”
+53ac4eee8c “Gökyüzü genişse ses de uzağa gider.”
+457d787094 Bilmece sever
+f54767c15d “Bilmece: Çaldıkça hafifleyen şey nedir?”
+3e230cabec “Ninem yüz tane bilmece bilir.”
+db635fa862 “Son bilmece. Cevabı, bu üç yıl.”
+627f13f839 Örgü ören çocuk
+ed9fcbe414 “Şey... boynunuz üşümüyor mu? Atkı örebilirim.”
+8e60386826 “Memleketim o kadar rüzgârlı ki yünsüz olmaz.”
+9efeb58580 “Herkesin atkısını bitirdim.”
+b3fd51e752 Dansa bayılan
+cd6f9c1eb2 “Kıpırdamadan dinlemek mi? İmkânsız!”
+cffcb28e7a “Bizde doğum günlerinde sabaha kadar dans edilir.”
+a2f79f54a6 “Bu eserin bütün adımlarını küçüklere öğrettim.”
+52801f09bc Yıldız bilgini
+87c30e9064 “Bu gece güney göğü çok güzel görünüyor.”
+204d5ee761 “Bizim adada yıldızlar denize yansır.”
+1df572dd7e “Herkese bir yıldız adı vermek istiyorum.”
+188450078f Hep şakacı
+d0b3310a25 “Size önemli bir şey söyleyeceğim... Şaka!”
+75122284bb “O kadar çok akrabam var ki evde hep şenlik olur.”
+1472a97ee3 “Sizi özleyeceğim dedim, şaka sandılar.”
+e85c4fe598 Nazik dev
+c51691bd03 “Üst raftaki notayı alayım mı?”
+3994e3993e “Bizde üç bardak çay içmeden kimse kalkmaz.”
+5a7839fe95 “Bazen en iyi ulaşan, kalın sestir.”
+ed35893420 Tren tutkunu
+28e5435082 “Aa, bu ses kapanan tren kapısının aynısı!”
+c27bea38be “Gece treniyle üç ülke geçtim.”
+cab68328d0 “Demek acele edilmeyen yolculuklar da var.”
+e2952c37a0 Mucit
+2fb148b422 “Nota sayfası çeviren bir makine yaptım. Bakar mısınız?”
+65a8833ac5 “Dedemin atölyesinde vidaların arasında büyüdüm.”
+a16458191a “Yüz başarısız icat... Hiçbirini atamıyorum.”
+1ab4b939ce Defteri çok tatlı
+893c07c266 “Çalıştığım gün defterime çiçek yapıştırıyorum.”
+495bc9cf80 “İlk kar yağdığı gün, sevdiğin birini ararsın.”
+1a987895eb “Üç yıllık defterlerimi okuyunca ağlıyorum.”
+b9db0c5d66 Rüzgârı okuyan
+c434b1fbc5 “Ne güzel rüzgâr. Uçurtma uçurmaya gidelim mi?”
+d3419a7d2e “Memleketimde baharda gökyüzü uçurtmayla dolar.”
+2de04288c9 “İp tutmak da sesi uzatmak da aynı şey.”
+692643a40f Yağmuru seven
+784cac80d7 “Yağmurun sesi alkışa benzemiyor mu?”
+b5c9b720de “Memleketimde o kadar çok yağar ki her yer şemsiyeci.”
+9460cff9a4 “Artık güneşli günleri de seviyorum.”
+256a82f4c5 Şair
+bc2c8adcfc “Bu eseri sözle anlatsam şafak renginde olurdu.”
+30a8a9ddc2 “Evimizin yanındaki fırıncı sabah beşte şarkıya başlar.”
+e908fa289f “Üç yılın şiirinde yalnızca son dize eksik.”
+f5b52f65cc Baş taraftar
+5a5b6daeda “Haydi, haydi! Aa... çok mu bağırdım?”
+32b1d1b628 “Memleketimde akşam yemeği gece onda yenir.”
+45b357f070 “Destek veriyorum sanıyordum, meğer siz bana veriyormuşsunuz.”
+3a1fabd164 Kuş taklitçisi
+483b4c75e7 “Demin öten bendim, kuş değil.”
+f4e2f61a0e “Memleketim o kadar düz ki her yere bisikletle gidilir.”
+f3095ba11b “Bir kuş bana cevap verdi. Gerçekten!”
+6758fa3bd8 Nakış ustası
+c459529f4d “İlmek ilmek her resim yapılır.”
+1ffef0489c “Ninem için kış, nakış mevsimiydi.”
+1b7e716330 “Herkese birer nota çantası diktim.”
+8d5a020b27 Zar ustası
+2426b26480 “Sıradakini zarla belirleyelim mi?”
+9ba6c68087 “Bizim şehirde köprüyü geçince başka kıtadasın.”
+e76178046d “Şansım iyi ama çalıştım da.”
+16397e7af0 Çiçek bilgini
+151dfbd31a “Yol kenarındaki çiçeklerin de adı var.”
+1681a50284 “Yeni yılda evi şeftali çiçekleriyle süsleriz.”
+3d6a4ea7af “Bizim de açmamız üç yıl sürdü, değil mi?”
+8015920c02 Hayaletten korkan
+1e916b4743 “Gece müzik odasında yalnız kalmasam iyi olur...”
+3ac38b7f04 “Nisanda memleketimde bütün şehir birbirine su atar.”
+4aaee6966c “Sahne, hayaletten daha korkutucuydu.”
+98037eda13 Dalgaları seven
+0f76ad7403 “Gözümü kapatınca orkestra dalga gibi geliyor.”
+412db2dcbb “Memleketimde Noel yazın, kumsalda kutlanır.”
+f77cb4aaf0 “İyi dalga yalnızca bekleyene gelir.”
+bb22205786 Masalcı
+87cb6ef183 “Bir varmış, bir yokmuş... Aa, önce prova mı?”
+55f51d93e5 “Memleketimin pazarında sesler bile rengârenktir.”
+4811921aad “Bu üç yıl en güzel hikâyem oldu.”
+22b018cd59 Karı seven
+c6b33a7f01 “Kar yağarsa beni uyandırın lütfen.”
+cb4b99d7db “Memleketimde kışın gölü patenle geçeriz.”
+02b2c36dd8 “Sessiz, karlı bir gece gibi bir ses istiyorum.”
+70cba258c8 Dağda büyümüş
+55f345b952 “Derin nefeste beni kimse geçemez!”
+7e8d8f90e8 “Memleketim bulutların üstünde. Gerçekten.”
+b585d30427 “Artık sesim dağın tepesine ulaşıyor.”
+a518b4140d App Store'da puan ver
+f8cdc6d25c Görüş gönder

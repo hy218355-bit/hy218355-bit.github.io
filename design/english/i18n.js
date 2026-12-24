@@ -38,17 +38,28 @@
  // 名前：英語とヨーロッパなどの言語は英語圏の名前、韓国語は読みのハングル、中国語は元の漢字のまま
  const castOf=l=>l==='ja'||l.startsWith('zh')?null:l==='ko'?window.SUIBU_KO_NAMES:window.SUIBU_EN_NAMES;
  let cast=null,fullNamePattern=null,honorPattern;
+ // いろいろな国の子は、名前が決まっている（i18n-names-world.js）。中国語でも、カタカナの名前だけは替える
+ const WORLD=window.SUIBU_WORLD_NAMES||{},worldFull=Object.keys(WORLD).map(n=>n.replace(' ','[ 　]')).join('|');
+ const joinKeys=o=>Object.keys(o).sort((a,b)=>b.length-a.length).join('|');
  function useCast(){
-  cast=castOf(language)||null;
-  fullNamePattern=cast?new RegExp('('+Object.keys(cast.family).sort((a,b)=>b.length-a.length).join('|')+')[ 　]+('+Object.keys(cast.given).sort((a,b)=>b.length-a.length).join('|')+')','gu'):null;
+  const base=castOf(language);cast=null;fullNamePattern=null;
+  if(language==='ja'||!base&&!worldFull)return;
+  cast={family:{},given:{},...base,full:{},part:{},brief:{}};
+  for(const [name,to]of Object.entries(WORLD)){
+   const [full,first,last]=to[language]||to.en,parts=name.split(' ');
+   cast.full[name]=full;cast.part[parts[0]]=first;cast.part[parts[1]]=last;cast.brief[name]=to.f?last:first;
+  }
+  fullNamePattern=new RegExp([worldFull,base&&'('+joinKeys(cast.family)+')[ 　]+('+joinKeys(cast.given)+')'].filter(Boolean).join('|'),'gu');
  }
  const castFull=(family,given)=>cast.order==='family'?cast.family[family]+' '+cast.given[given]:cast.given[given]+' '+cast.family[family];
  function englishName(value,short=false){
   const text=String(value??''),trim=text.trim();
   if(!cast||customNames.has(trim))return text;
+  const own=trim.replace(/[ 　]+/,' ');
+  if(cast.full[own])return short?cast.brief[own]:cast.full[own];
   const parts=trim.split(/[ 　]+/),family=cast.family[parts[0]],given=cast.given[parts[1]];
   if(parts.length===2&&family&&given)return short?given:castFull(parts[0],parts[1]);
-  return cast.given[trim]||cast.family[trim]||text;
+  return cast.given[trim]||cast.family[trim]||cast.part[trim]||text;
  }
  // 言語ごとの日付・人数・学校名・短い見出し
  const MONTHS={en:['January','February','March','April','May','June','July','August','September','October','November','December'],
@@ -226,14 +237,15 @@
   const text=String(value??'');if(language==='ja')return text;if(!japanese.test(text))return depth?text:tidy(text);
   if(memberNames.has(text.trim()))return englishName(text);
   // 思い出の「高木先輩」「和田さん」は姓だけ。日本語以外では敬称を外し、姓をその言語の名前にする
-  const called=/^([^\s　]{1,4})(?:先輩|さん)$/.exec(text.trim());
+  const called=/^([^\s　]{1,6})(?:先輩|さん)$/.exec(text.trim());
   if(called&&window.SUIBU_EN_NAMES?.family[called[1]])return cast?cast.family[called[1]]||called[1]:called[1];
+  if(called&&cast?.part[called[1]])return cast.part[called[1]];
   // 部員の名前のあとの「さん」は、日本語以外では付けない（名前の候補表にある姓名のときだけ）
-  if(honorPattern===undefined){const n=window.SUIBU_EN_NAMES;honorPattern=n?new RegExp('((?:'+Object.keys(n.family).sort((a,b)=>b.length-a.length).join('|')+')[ 　]+(?:'+Object.keys(n.given).sort((a,b)=>b.length-a.length).join('|')+'))さん','gu'):null;}
+  if(honorPattern===undefined){const n=window.SUIBU_EN_NAMES;honorPattern=n?new RegExp('('+(worldFull?worldFull+'|':'')+'(?:'+joinKeys(n.family)+')[ 　]+(?:'+joinKeys(n.given)+'))さん','gu'):null;}
   const plain=honorPattern?text.replace(honorPattern,'$1'):text;
   if(plain!==text)return translate(plain,depth);
   // 文中の名前を先に置き換え、姓と名の空白を文章の区切りとして分解しない。
-  const named=fullNamePattern?text.replace(fullNamePattern,(whole,family,given)=>customNames.has(whole)?whole:castFull(family,given)):text;
+  const named=fullNamePattern?text.replace(fullNamePattern,(whole,family,given)=>customNames.has(whole)?whole:family?castFull(family,given):cast.full[whole.replace('　',' ')]):text;
   if(named!==text)return translate(named,depth);
   if(cache.has(depth+':'+text))return cache.get(depth+':'+text);
   const trim=text.trim();let result=exact.get(trim);
@@ -306,7 +318,7 @@
   }
   if(result===undefined)result=loose.get(trim);
   // 卒業した先輩など、いまの名簿にいない人の姓や名だけが残ったとき
-  if(result===undefined&&cast)result=cast.family[trim]||cast.given[trim];
+  if(result===undefined&&cast)result=cast.family[trim]||cast.given[trim]||cast.part[trim];
   if(result===undefined)return text;
   if(language==='en')result=result.replace(/\b1 (players|weeks|recordings|seats|characters)\b/g,(_,word)=>'1 '+word.slice(0,-1));
   // 中国語は「。」のあとを空けない

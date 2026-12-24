@@ -787,7 +787,8 @@ const EPISODE_BY = Object.fromEntries(EPISODES.map(e => [e.id, e]));
    練習の週には、毎週だれか1人が相談に来る（大きな出来事がない週）。答え方で、その子の育ち方（伸びやすい力）やスキルが変わる。
    答えずに練習を進めてもよい（その相談は流れる）。同じ相談は6週のあいだ出さず、最近相談に来ていない部員を選びやすくする */
 const ss = s => seated(s);
-const kun = m => m.name.split(' ')[1] || m.name;
+// 名前を先に書く子（メイヴ ケリー）は、はじめのほうが名
+const kun = m => { const p = m.name.split(' '), c = characterOf(m); return c?.name === m.name && !c.familyFirst ? p[0] : p[1] || m.name; };
 
 /* ===== 恋 =====
    部員どうしの片思い（m.crush：相手の id）と、付き合っている相手（m.partner：{id, name, since}）。
@@ -2256,20 +2257,24 @@ function makeRecruits(s, n, opts = {}){
   castCharacters(s,out,used,opts,placement);
   return out;
 }
-// 個性のある20人（band.js の CHARACTERS）を、1年に2人まで新入生にまぜる。並びはセーブごとに変わり、10年でひと回りする。
-// その子の番号をidの後ろに付けるだけで、希望・席・経験は変えない。今いる部員と入部待ちの子には触らない。
+// 個性のある子（band.js の CHARACTERS）を、新入生にまぜる。はじめの23人から1年に2人まで、いろいろな国の26人からも1年に2人まで。
+// 並びはセーブごとに変わり、12〜13年でひと回りする。その子の番号をidの後ろに付けるだけで、希望・席・経験は変えない。今いる部員と入部待ちの子には触らない。
 function castCharacters(s,rs,used,opts,placement){
-  const deck=CHARACTERS.slice().sort((a,b)=>hash('chara',s.recruitSeed,a.base)-hash('chara',s.recruitSeed,b.base)),year=Math.max(0,s.year-(s.startYear??s.history?.[0]?.year??s.year))*2;
+  const year=Math.max(0,s.year-(s.startYear??s.history?.[0]?.year??s.year))*2;
   const here=new Set([...s.members,...(s.recruits||[]),...(s.gradMembers||[])].map(m=>characterOf(m)?.base));
-  const next=[deck[year%deck.length],deck[(year+1)%deck.length]].filter(c=>!here.has(c.base));
-  // 最初の5人には1人。新入生が多い年は2人。途中から入る子は、その年の残りがいればときどき
-  const take=opts.joiners?(hash('chara-join',s.recruitSeed,s.year,s.seq)<.3?1:0):opts.founders||rs.length<5?1:2;
+  // 最初の5人には1人ずつ。新入生が多い年は2人ずつ。途中から入る子は、その年の残りがいればときどき
+  const pick=(key,world)=>{
+    const deck=CHARACTERS.filter(c=>!!c.name===world).sort((a,b)=>hash(key,s.recruitSeed,a.base)-hash(key,s.recruitSeed,b.base));
+    const take=opts.joiners?(hash(key+'-join',s.recruitSeed,s.year,s.seq)<.3?1:0):opts.founders||rs.length<5?1:2;
+    return [deck[year%deck.length],deck[(year+1)%deck.length]].filter(c=>!here.has(c.base)&&!used.has(c.name)).slice(0,take);
+  };
   const flute=r=>r.hope==='fl'||r.hope==='picc'||SEAT[placement[r.id]]?.sec==='fl',free=rs.slice().sort((a,b)=>hash('chara-who',a.id)-hash('chara-who',b.id));
-  for(const c of next.slice(0,take)){
+  for(const c of [...pick('chara',false),...pick('world',true)]){
     const at=free.findIndex(r=>namePresentation(r)===c.style),r=at>=0?free[at]:free.find(r=>c.style==='female'||!flute(r));
     if(!r)continue;
     free.splice(free.indexOf(r),1);
-    if(at<0){used.delete(r.name);r.name=makeNameFromPool(used,c.style==='female'?GIVEN_FEMALE:GIVEN_MALE,'chara-name',r.id);}
+    if(c.name){used.delete(r.name);used.add(c.name);r.name=c.name;}
+    else if(at<0){used.delete(r.name);r.name=makeNameFromPool(used,c.style==='female'?GIVEN_FEMALE:GIVEN_MALE,'chara-name',r.id);}
     r.id+=`-c${c.base}`;
   }
 }

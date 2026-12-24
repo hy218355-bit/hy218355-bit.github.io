@@ -22,7 +22,7 @@ for(const lang of ['en',...langs]){
   CanvasRenderingContext2D:class{},MutationObserver:class{observe(){}disconnect(){}},navigator:{language:lang},localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},
   document:{readyState:'loading',body:{nodeType:1,closest:()=>false,hasAttribute:()=>false,isConnected:true},documentElement:{lang:'ja'},createTreeWalker:()=>({nextNode:()=>null}),querySelectorAll:()=>[],getElementById:()=>null,addEventListener:(t,cb)=>handlers[t]=cb,dispatchEvent:()=>{},write:()=>{}},
   requestAnimationFrame:()=>1});ctx.window=ctx;
- for(const f of ['i18n-en.js','i18n-names.js','i18n-names-ko.js','i18n/langs.js',...(lang==='en'?[]:['i18n/'+lang+'.js']),'i18n.js'])vm.runInContext(JS(f),ctx);
+ for(const f of ['i18n-en.js','i18n-names.js','i18n-names-ko.js','i18n-names-world.js','i18n/langs.js',...(lang==='en'?[]:['i18n/'+lang+'.js']),'i18n.js'])vm.runInContext(JS(f),ctx);
  handlers.DOMContentLoaded&&handlers.DOMContentLoaded();
  ctx.SuibuLanguage.set(lang);ctx.SuibuLanguage.names([...people,...cast]);
  const left=[...texts].map(t=>[t,ctx.SuibuLanguage.text(t)]).filter(([,u])=>(lang.startsWith('zh')?/[ぁ-んァ-ヶ]/:/[ぁ-んァ-ヶ一-龯]/).test(u));

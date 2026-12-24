@@ -1,4 +1,4 @@
-"""個性のある23人（characters.py）の絵を、Codexの画像生成へ1人ずつ頼む。頼み方の仕組みは generate.py と同じ。
+"""個性のある49人（characters.py）の絵を、Codexの画像生成へ1人ずつ頼む。頼み方の仕組みは generate.py と同じ。
 
 使い方: python3 design/people/generate_new.py <元の絵を置くフォルダ> [番号...]
 """
@@ -16,7 +16,7 @@ def style_ref(n):
     for i,b in enumerate(CHARACTERS[n]['ref']):w.paste(Image.open(IMG/f'f{b:03d}-1.webp').convert('RGB').crop((0,0,264,264)),(264*i,0))
     return w.resize((264*6,264*2),Image.LANCZOS)
 def prompt(n):
-    c=CHARACTERS[n];girl=c['style']=='female';who=f'a Japanese high-school {"girl" if girl else "boy"}'
+    c=CHARACTERS[n];girl=c['style']=='female';who=c['who'] or f'a Japanese high-school {"girl" if girl else "boy"}'
     neck='small plain navy ribbon' if girl else 'navy necktie'
     wear='knee-length navy pleated skirt, navy knee socks, dark brown loafers' if girl else 'navy trousers, dark brown loafers'
     h2,h3=c['hair'].split('|');p1,p2,p3=c['pose'].split('|')
@@ -25,7 +25,7 @@ def prompt(n):
 THE NEW CHARACTER: {who}, instantly recognisable and very charming. Personality: {c['mood']}.
 Look in the first year: {c['look']}.
 Trademark kept in all three years, clearly visible: {c['keep']}.
-Cuteness comes first: soft, appealing, lovable face with natural teenage charm, as attractive as the most attractive of the three reference faces. Individuality comes from the hair silhouette, the trademark, the expression and the gesture, never from odd or harsh facial features. Fully original, not resembling any existing anime, manga or game character. No makeup.
+Cuteness comes first: soft, appealing, lovable face with natural teenage charm, as attractive as the most attractive of the three reference faces. Individuality comes from the hair silhouette, the trademark, the expression and the gesture, never from odd or harsh facial features. Fully original, not resembling any existing anime, manga or game character. No makeup.{'' if not c['who'] else ' Draw the skin tone, hair texture and features naturally and respectfully, true to a real teenager of that background and just as attractive as everyone else: no caricature, no costume, no national symbols. Keep the same skin tone in all pictures.'}
 
 === IMAGE 1: faces.png ===
 Expression sheet. Square canvas, perfectly regular grid of 3 columns by 3 rows, nine equal square cells, no borders, no gutters, no text, no numbers. Every cell: the same person, frontal head and upper chest, same head size and same position in the cell, the whole hair and trademark inside the cell with a little empty space above the head. No hands, no props held up, nothing in front of the face or chest. Navy school blazer, white shirt, {neck}.
