@@ -1,0 +1,427 @@
+5f0d9cbb47 “Nghe tiếng đóng cửa là mọi người biết ngay mình.”
+dbca0d0985 “Không ngồi nhẹ là ghế kêu cót két.”
+f56207d1d8 “Có em lớp dưới gọi tên mình. Vui quá!”
+c222e68e22 “Nói chào buổi sáng xong mới thấy ngày bắt đầu.”
+d7f8763449 “Mình hiểu lắm cảm giác của các em nhút nhát.”
+81009ee254 “Giờ mình nói chuyện với thầy cô không còn run nữa.”
+cef328594d “Mình để trống chỗ bên cạnh rồi. Mời ngồi ạ.”
+08b83c0ebe “Mình biết tối nay sẽ viết gì vào nhật ký rồi.”
+86dea62860 “Những gì thuộc năm ngoái, mình vẫn nhớ hết.”
+158865b25e “Không vội, làm lần lượt hợp với mình hơn.”
+2e6254e438 “Số ngôi sao ít hơn năm ngoái rồi.”
+336e0b2436 “Trông mình giống người chưa làm được thì chưa về ạ?”
+aaf54e7265 “Năm nay mình chưa đi muộn lần nào.”
+aceac80813 “Cầu thang thì cứ hai bậc một mà bước.”
+7d09baf8ab “Từ tiết năm là mình đã ngồi không yên.”
+306c7076b7 “Ơ, đến giờ về rồi ạ?”
+829ddcdc2d “Tết tóc giờ chỉ mất năm phút thôi.”
+ab2d1239bf “Buổi sáng chỉ tóc với cơm hộp là hết giờ.”
+cbce06f213 “Hồi hộp ạ? So với năm ngoái... còn chừng một nửa.”
+7b2c38b708 “Ai cũng bảo trông mình bình tĩnh. Không phải đâu ạ.”
+890df895a1 “Mình giữ lời hứa rồi. Bà vui lắm.”
+89ca1cb646 “Bánh bà mình làm, cả ban nhạc đều thích.”
+3647c331a3 “Dạo này ít ai bắt mình nói lại hơn rồi.”
+5863307ea3 “Nếu không nghe rõ thì cứ bảo mình nhé.”
+c771218bf1 “Năm nay mình mang theo ba cục tẩy.”
+48e0ca451a “Muốn xem vở ghi ôn thi của mình không ạ?”
+c636a7a3a2 “Mình bắt đầu thấy thích cảm giác tim đập nhanh.”
+60010d92f5 “Mình thích lúc mở khóa phòng nhạc.”
+00f4ddd642 “Ảnh năm nay mình mở mắt được một nửa. Tiếc quá.”
+b7d6c1f573 “Khi chụp thì đếm đến ba giúp mình nhé.”
+725c8a3af9 “Mình có thêm bạn ở mọi khối lớp!”
+a8b89419dc “Sinh nhật thầy cô là ngày nào ạ? Để mình ghi lại.”
+25dae9dc74 “Mình được mua cho cuốn từ điển âm nhạc thứ hai.”
+55b706e485 “Có điều chưa biết cũng thấy hơi háo hức.”
+ac69566bf7 “Sáng nào mình cũng lau mắt kính.”
+ef45f8d2d7 “Đang đọc sách mà tai vẫn hướng về phòng nhạc.”
+230eebb90a “Bạn bên câu lạc bộ thể thao cũng đến nghe.”
+2e962243f5 “Khởi động thì mình luôn làm cẩn thận.”
+79aaaaffdb “Các em lớp dưới nhìn tóc mình để đoán thời tiết.”
+fdc60036ef “Lược lại gãy rồi.”
+d2856fbb71 “Giờ mình chỉ lạc trong trường mỗi tháng một lần.”
+656c935dba “Càng vội thì mình lại càng chậm.”
+365a55ea1f “Mình đang dạy em gái đọc bản nhạc.”
+156c3cfbd4 “Chân mình lại nhịp rồi ạ?”
+4814bbacb6 “Năm nay mình trồng khoai lang. Chờ nhé.”
+2d9be193a7 “Trời mưa là mình lại nhớ ruộng ở nhà.”
+bd3c62a42d “Năm nay mình lại lo đóng cửa sổ. Đúng như mình đoán.”
+b76925f962 “Mình ra gì đầu tiên, ai cũng biết rồi.”
+9718fc9a54 “Giờ tàu thay đổi nên mình học thuộc lại rồi.”
+2d4fde43e6 “Đi sớm một chuyến là có chỗ ngồi.”
+7fcea69ad5 “Có hôm mình làm cơm hộp cho cả các em lớp dưới.”
+ea68124249 “Cơm hộp hôm nay hơi hỏng một chút.”
+23cabbeaf0 “Mình được giao viết bảng tên cho các em mới.”
+c47b6a1a19 “Viết nắn nót thì lòng cũng yên lại.”
+5bd009da24 “Mình bắt đầu thấy các em lớp dưới giống em trai mình.”
+1ecaa9a0c8 “Nhà mình ăn tối là ai nhanh thì được.”
+cba16fb6d8 “Mình mới biết đi sớm thì vừa kịp giờ.”
+93b03dce46 “Đi chậm thì thấy được nhiều thứ lắm.”
+98ded4d7e0 “Cuối cùng mình cũng mua được kính thiên văn.”
+bda866ad53 “Mong là tối nay trời quang.”
+9523cc3ca0 “Đọc lại vở năm ngoái, mình lại thấy điều mới.”
+001afcfd93 “Nói lại một lần nữa được không ạ? Mình ghi.”
+aa5651c41b “Nghe nói tiếng cười của mình vang sang tòa bên.”
+a28b873f9d “Xin lỗi, mình chợt nhớ ra chuyện buồn cười.”
+312182911f “Hơi vòng nhưng mình vẫn về cùng mọi người.”
+836057b6de “Vừa đi vừa nói chuyện là đến ga ngay.”
+285fcd9bc1 “Một con hạc giấy, giờ mình gấp chín giây.”
+15b7d82159 “Thấy giấy thừa là mình lại gấp.”
+f40c42aa27 “Năm nay mình mang tận ba chiếc khăn tay.”
+7b3b4b4d9b “Mình không khóc đâu. Mình ngáp thôi.”
+cde761a237 “Lần này mình được nhờ lo cả ánh sáng nữa.”
+ac46b29e44 “Cứ làm thử đã rồi nghĩ sau.”
+bf68b31acd “Mochi cứ nằm trên bản nhạc, không chịu đi.”
+8bfc381d63 “Đồng phục mình có dính lông mèo không ạ?”
+736fb26409 “Đơm cúc thì mình chỉ cần ba phút.”
+1ca03c7312 “Tay áo bung chỉ rồi kìa. Để mình khâu cho nhé?”
+302ed140ec “Giờ mình hát được trước mặt mọi người rồi.”
+70277c410e “Nhạc không lời mình cũng đặt lời vào.”
+84cc4c8c96 “Một em lớp dưới nhờ mình vẽ chân dung.”
+358e49118b “À, hình vẽ bậy trên bản nhạc đó là của mình.”
+2da9bbf4ee “Mình đưa cơm nắm cho một em chưa ăn sáng.”
+dd141066ba “Sáng nay mình ăn thêm một bát nữa.”
+0dbd94abb2 “Vừa đi vừa đếm nhịp thì thấy nhanh đến hơn.”
+fe8a36a5cf “Bản nhạc càng nhiều dấu lặng thì đếm càng thích.”
+bf07cdec58 “Mình thôi không chạy theo mốt nữa rồi.”
+b1e497ebf8 “Cái đó giờ đang mốt ạ?”
+ca5271c536 “Rút quẻ đầu năm, năm nay mình lại được ‘đại cát’.”
+871d263bbc “Bốc thăm chỗ ngồi, mình lại được cạnh cửa sổ.”
+4d7e0cdcbc “Mình với một em lớp dưới thi xem ai đến trước.”
+f360c4e673 “Chờ thì được. Để người khác chờ thì mình không chịu.”
+b6cb5cb05e “Mình chạy ra tận biển rồi đến trường luôn.”
+60f67613b2 “Sáng nay biển lặng lắm.”
+ca5734ec16 “Năm nay mình mới ngã có ba lần.”
+0661fe92d1 “Đừng để ý miếng băng này nhé.”
+63eb1f08b6 “Hăng quá nên mình khản cả giọng.”
+7e58ed2b85 “Có ạ! Ơ, chưa gọi đến mình ạ?”
+41582297ab “Giờ mình không chỉ nghe mà còn nói nữa.”
+153b8a7d93 “Khi mình gật đầu là mình đang nghe thật đấy.”
+a317c08e66 “Ba ngày là bỏ, chuyện đó của năm ngoái rồi.”
+e33a4bd975 “Hôm nay mình khoanh tròn được chưa ạ?”
+d0492cb3f9 “Không buồn thì mình vẫn ăn bánh khoai chiên.”
+6389bfbcc9 “Chỗ hôm qua chưa được, hôm nay mình làm được rồi.”
+9cbdacb67a “Tay áo đồng phục bắt đầu vừa rồi.”
+6ea73f6b6f “Mình cao lên đúng không ạ? Đo giúp mình nhé?”
+40941fd9e7 “Mình quyết định ghi chú bản nhạc theo màu.”
+6ae77f888e “Gãy ruột bút chì là mình hơi buồn.”
+cc3a3d41c1 “Định bỏ giọng quê mà thôi, mình để vậy.”
+d96d778c37 “Mình không biết câu vừa rồi là tiếng quê mình.”
+a1c5669820 “Trước mặt các em lớp dưới, mình cố không trèo cây.”
+c53f80deda “Làm sao lên được sân thượng ạ?”
+2ec0c6d6ce “Mình tìm được loại kẹo tốt cho cổ họng.”
+6467ba143c “Vị nào ạ? Vị dâu được thích nhất.”
+97dcf485ca “Đồng hồ báo thức của mình lên ba cái rồi.”
+011de043ac “Giờ mình tỉnh được khoảng một nửa.”
+c0c6915223 “Thư của mình lại được đọc. Mình kể về ban nhạc mình.”
+34bf963665 “Hôm qua có nghe radio không ạ?”
+21cb076078 “Trên cây trước phòng nhạc có chim non mới nở.”
+7c1a21780e “Trong cặp mình lúc nào cũng có sách về chim.”
+3d1f132b3f “Kem chống nắng năm nay là tuýp thứ hai rồi.”
+d5f6ecb1e4 “Mình nhường chỗ có nắng cho nhé?”
+0299177ab8 “Mình vẽ luôn bản đồ các tiệm bánh ngọt.”
+99f73b712a “Hôm nào cố gắng là mình ăn bánh flan.”
+521dc31fe6 “Mình đã cứu một em hay quên đồ ba lần rồi.”
+7eaf9b9672 “Đồ cho ngày mai mình chuẩn bị xong rồi.”
+0b36ccbbce “Ảnh hoàng hôn của mình đã hơn một trăm tấm.”
+2162d73623 “A, màu trời lúc này đẹp quá.”
+afdc0ea256 “Giờ mình có nghĩ một chút về cách nói rồi.”
+0b6af2fc5b “Chỗ nào hay mình cũng sẽ nói thẳng.”
+45778d1fcd “Cây xương rồng cao hơn năm ngoái một chút.”
+5fffdbb75a “Cây bên cửa sổ thì chưa cần tưới đâu ạ.”
+e6fda7ecd9 “Video mình nhảy với bạn, đừng xem nhé.”
+993d3fbdc5 “Xin lỗi, chân mình đã nhảy mất rồi.”
+2b94335d01 “Phim ma thì mình chịu được mười phút.”
+74a2b2c520 “Đường về tối là mình đi nhanh hơn một chút.”
+2ae4e26185 “Lần đầu mình thắng một chị lớp trên ở cờ shogi.”
+b52b910fa7 “Không được đi lại đâu nhé.”
+fe02959f63 “Giờ mình tự lau xe đạp của mình.”
+ea12f3f2d8 “Hôm nay gió xuôi nên mình đến sớm.”
+f30f8fd911 “Mình lại được nhờ chạy tiếp sức.”
+38d6107517 “Cứ chạy là mái của mình dựng hết lên.”
+c77a126240 “Sáng nào mình cũng xem bói cho mọi người.”
+a0c33012e2 “Màu may mắn hôm nay là màu xanh.”
+20ef502e35 “Mình ít do dự hơn trước rồi.”
+cb81f26301 “Việc đó ạ? Mình làm xong rồi.”
+8c38bd6abb “Mình bắt đầu kỹ tính với món ca cao.”
+6776fb3bbd “Hôm nay là cốc ca cao thứ hai rồi.”
+8d363df83f “Cầm chổi lên mình vẫn thấy hơi hồi hộp.”
+1d948381a7 “Gặp mèo đen là mình lại bắt chuyện.”
+527294d924 “Dậy sớm năm phút là mình kịp chải tóc.”
+6b8f76a18b “Chỗ này vểnh lên đúng không? Mình biết mà.”
+0eae3cf369 “Hôm nay có ba em lớp dưới chờ tâm sự với mình.”
+bff31c31cf “Rồi sau đó thế nào ạ?”
+e035b0619c “Xem phim mà mình chỉ nghe nhạc thôi.”
+dc61680c2b “Phần chữ cuối phim mình luôn xem đến hết.”
+4dbfa3b231 “Mình được giao chụp ảnh cho ban nhạc.”
+c93327fdf6 “Nào, nhìn vào đây. ...Xong rồi.”
+fffa724f56 “Mình mới biết tiếng nhỏ cũng có nhiều loại.”
+acbaba3e74 “Có nhận ra lúc mọi người cùng nín thở không ạ?”
+ecc26d534c “Giờ mình làm cá nhanh hơn trước rồi.”
+17ddef08b9 “Hôm nay mình gợi ý cá nục.”
+1152657db1 “Mình giảng lý thuyết thì em lớp dưới ngủ mất.”
+5ebe7d6aed “Mình thích nghĩ xem vì sao lại thế.”
+3bde43f4a0 “Mình dẫn các em lớp dưới đến quán quen.”
+e591b480be “Suất lớn thì mình chỉ ăn tuần một lần.”
+d604d1f4c9 “Mình tự cắt mái. Hỏng mất rồi.”
+9fe74ea079 “Từ sáng mình cứ lo cắt ngắn quá.”
+1203da7bb3 “Riêng bóng chày giờ thể dục thì mình vẫn chơi hết sức.”
+10e52e40f4 “Cần hô to thì lúc nào mình cũng sẵn sàng.”
+77f920a6e7 “Nhạc trong game mình cũng nghe theo được rồi.”
+2940a41c46 “Tập hôm nay xong hình như mình lên cấp.”
+b3a60043c8 “Giờ có hai em lớp dưới đến sớm năm phút rồi.”
+f5cd5ec675 “Năm phút mà làm được khối việc đấy ạ.”
+2e42fc40d3 “Mình thử cười, thế là em lớp dưới giật mình.”
+f3c8b9ef41 “Trông vậy thôi chứ giờ mình vui lắm.”
+caecfb35b4 “Nghe tiếng là mình sắp đoán được máy bay nào.”
+49f43bedb9 “A, vệt máy bay. Mai có khi mưa.”
+307dd5a54b “Cuối cùng chị mình cũng khen tiếng mình tập.”
+aae24ecdd0 “Các chị mình đi mua sắm lúc nào cũng lâu.”
+0c3ec01b38 “Hôm nọ mình để sổng một con to lắm. Thật đấy ạ.”
+f99c5e0dc8 “Nhờ đi câu mà mình dậy sớm dễ dàng.”
+5a8368ef14 “Mình lau sạch cả phía sau tủ nhạc cụ rồi.”
+d2e0c4a611 “Bụi ở góc phòng không làm khó chịu ạ?”
+38f06bc133 “Bản ghi âm ngày mưa của mình cứ nhiều lên mãi.”
+1bc13a3ca4 “Tiếng ống máng nghe cũng hay lắm.”
+32c7f516e1 “Mình định nói dối mà ba giây đã lộ.”
+fe73b3579c “Giỏi thì mình nói là giỏi thôi.”
+72bac147ff “Vừa rồi gần thành công. Gần thôi.”
+773aaecdac “Đừng hỏi bí quyết nhé.”
+4f94864261 “Các em lớp dưới chào hỏi hay lắm.”
+6a44525395 “Cảm ơn vì tất cả ạ!”
+10c23e00c5 “Bỏ kính ra là mình bị hỏi là ai.”
+ee32a45c38 “Mình lại quên khăn lau kính rồi.”
+e418cc3429 “Mình có ngủ đâu. Mình chỉ nhắm mắt thôi.”
+571ed579e2 “Tiết sau giờ ăn trưa là kẻ thù lớn nhất của mình.”
+843ddffa4b “Năm nay mình thuộc tên các em lớp dưới trong một tuần.”
+c313af5c3b “Ừm... biệt danh thì mình nhớ ra rồi.”
+8ba36cbede “Giờ ai cũng biết đây là màu tóc thật của mình.”
+2b3dcd5b05 “Ra nắng thì trông còn sáng hơn.”
+469dcc0b92 “Cà vạt thì ba lần mình thắt đẹp được một.”
+51b8b62f16 “Cúc áo mình cũng cài lệch một cái.”
+2e59df7729 “Mọi người bảo mới sáng mình đã khỏe thế!”
+2de3c225ac “Ai còn ngái ngủ thì mình chào to hơn!”
+05bca9274e “Năm nay mình chưa ngủ quên lần nào. ...Ý mình là tuần này.”
+f03cb7adef “Mình tìm được chỗ ngủ trưa tốt nhất rồi.”
+7c3b16b739 “Mình vặn nhỏ âm lượng một chút rồi.”
+d078dc7a5a “Hết pin là thế giới yên ắng quá.”
+f6e37ac30a “Đi bộ về nhà cũng thú vị thật.”
+295be339ac “Đây là chiếc bánh căng tin nổi tiếng đó ạ?”
+da1abe26a7 “Mình đọc hết kệ sách nhạc ở thư viện rồi.”
+8ad7e4681d “Một trang nữa thôi... Ơ, đến giờ tập rồi ạ?”
+3e01479740 “Cô bán căng tin nhớ tên mình rồi.”
+a838f74cfa “Này, có mùi gì thơm không ạ?”
+81af058f3c “Có em lớp dưới viết thư cho mình. Làm sao đây?”
+db4546b3f9 “Thật ra mình cũng thích đồ dễ thương.”
+8a8bbb57d5 “Mình nhìn vào mắt em lớp dưới mà nói. Ba giây ạ.”
+2851a71f19 “A-à... ch-chào buổi sáng ạ.”
+e23af11030 “Mình chọn nơ giúp một em lớp dưới.”
+73d3a8bdb5 “Màu áo hôm nay đẹp quá ạ.”
+e727dc0ac7 “Sáng nào mình cũng chạy gấp đôi năm ngoái!”
+6efad52997 “Có giày mới là mình muốn chạy ngay.”
+2ebf08b4c7 “Hình như em lớp dưới cũng nhìn thấy âm thanh đó.”
+df045d3f3b “Gió hôm nay hơi xanh nhỉ?”
+1a48535106 “Lịch của các em lớp dưới mình cũng quản luôn.”
+ae950a7bae “Không quên cuộc họp ngày mai chứ ạ?”
+1c6f422b2b “Đây là em lớp dưới của mình! Nhìn này, giỏi lắm!”
+85e91f0d53 “Đi đâu thế ạ? Mình đi theo với!”
+24f29fb638 “Cậu này nặng lên rồi. ...Lớn quá mức.”
+e8b8d084ed “Tên ạ? ...Mình vẫn đang nghĩ.”
+1a955047c3 “Các em lớp dưới hay ngủ trưa cạnh mình.”
+a7351738ab “Hôm nay có nhân mơ với cá ngừ. Chọn cái nào ạ?”
+4c09323995 “Các em lớp dưới cười là mình lại hăng lên.”
+02caa17c65 “Vừa rồi có cười một chút đúng không ạ?”
+7ff6facff0 “Mình cao thêm một phân! So với tháng trước!”
+ab378868d9 “Mình không thua. Mình vẫn đang trên đường thôi.”
+040ebecfc2 “Vở mình đến quyển thứ ba rồi. Hình cũng nhiều hơn.”
+897f507266 “Mình đo thử cao độ được không ạ?”
+b3b64f6991 “Các em lớp dưới bắt chước dáng đi của mình.”
+4587cb3884 “Mình còn một chiếc ô nữa đấy ạ.”
+a4793fc2c2 “Các em lớp dưới giờ pha trà ngon lắm rồi ạ.”
+1b7f573ce8 “Cọng trà dựng đứng. Hôm nay sẽ là ngày tốt lành.”
+8d799aa355 “Hoa hôm nay do một em lớp dưới chọn đấy ạ.”
+218039748f “Cứ từ từ thôi ạ. Em chờ được.”
+31927d0480 “Em lớp dưới xoa đầu em...”
+b7f3f2abef “Xếp theo chiều cao thì em luôn đứng đầu! Tiện lắm!”
+7afe1d2db5 “Cuối cùng các em lớp dưới cũng bắt chuyện với em.”
+c59ca95848 “Em muốn ăn trưa cùng ai đó mà...”
+ee8b4d4c31 “Mình cười to quá nên bị lớp bên nhắc.”
+a5b5f6e195 “Có muốn nghe mình giả tiếng cừu không ạ?”
+5ab2331aca “Mình ngân nga thì một em lớp dưới bè theo.”
+86b031fc15 “Bài vừa rồi là mình tự nghĩ ra đấy.”
+98e98505a7 “Mình gõ nhiều quá nên bàn bị dán giấy nhắc.”
+4b99759eb2 “Chờ đèn đỏ mà chân mình vẫn nhảy.”
+627f3f18c9 “Tên các loại mây, giờ em lớp dưới rành hơn mình rồi.”
+6fb233420f “Mây hôm nay giống ổ bánh mì. Trông ngon ghê.”
+b2fb7de1b5 “Câu trả lời của các em lớp dưới còn vui hơn của mình.”
+b737bc872c “Gợi ý ạ? Đắt lắm đấy.”
+732301360f “Năm nay mình thử đan áo len.”
+0456d8bbab “Tay không có việc là mình bồn chồn.”
+52dacddfe2 “Giờ nghỉ trưa mình nhảy với các em lớp dưới!”
+87d97d166b “Nhảy cùng mình không ạ?”
+76fa20b785 “Năm nay mình thấy ba ngôi sao băng rồi.”
+5f0085f0a0 “Trời nhiều mây thì sao vẫn ở đó mà.”
+26c9da69c4 “Các em lớp dưới bắt đầu quen với trò đùa của mình.”
+a50193f346 “Vừa rồi là thật đấy. ...Chắc vậy.”
+a9e8a954ff “Các em lớp dưới lấy mình làm mốc để tập trung.”
+fca7cc5209 “Qua cửa là mình luôn để ý cái đầu.”
+a6a4be9959 “Bản đồ tàu giờ mình vẽ được mà không cần nhìn.”
+5967969750 “Xin lỗi, vừa rồi mình nói nhanh gấp ba ạ?”
+a14c5455bc “Máy lật bản nhạc của mình lên đời thứ ba rồi.”
+bbe3d71266 “Con ốc này là ở đâu ra nhỉ...”
+fadd7d305c “Sổ tay hết chỗ nên mình dán thêm giấy.”
+b16e28245b “Hình dán dễ thương đây, lấy một cái nhé.”
+b95a66e093 “Diều của em lớp dưới bay cao hơn diều của mình.”
+2d41a2e1a7 “Hình như hôm nay sẽ có gió đẹp.”
+967275d072 “Mình về cùng một em lớp dưới quên mang ô.”
+9c6f25634d “Có ô mới là mình lại mong trời mưa.”
+6796555b25 “Mình cho xem bài thơ, thế là em lớp dưới phổ nhạc.”
+bdb5a38bb3 “Câu vừa rồi hay quá. Mình ghi lại nhé.”
+0ff952fdb2 “Mình gom những câu cổ vũ vào một quyển vở!”
+497469a93a “Cố lên nữa nhé!”
+592359648d “Mình giả được mười tiếng chim rồi.”
+9442c57907 “Vừa rồi là chim thật đấy ạ.”
+5156052226 “Giờ mình đang thêu ba chú chim.”
+7f9dc66624 “Chọn màu chỉ là mình quên cả giờ.”
+5570d947bb “Mình thua em lớp dưới ở trò xúc xắc.”
+24adddec18 “Ra hai lần cùng số là có chuyện vui đấy ạ.”
+a399a59d22 “Giờ mình kể được khoảng hai trăm tên hoa.”
+bb87cb20e5 “Mình để hoa trong phòng nhạc được không ạ?”
+4c42c80ee5 “Có em lớp dưới nên mình làm như không sợ.”
+350361194a “Vừa rồi phía sau có ai không ạ?”
+93cf300908 “Mình dạy các em lớp dưới cách nhìn sóng.”
+a92e57fbe3 “Một ngày nào đó mình muốn mời mọi người về biển quê mình.”
+02b756f026 “Các em lớp dưới đang chờ đoạn sau câu chuyện của mình.”
+acd9749898 “Đoạn sau để mai nhé.”
+af73fda380 “Tuyết đầu mùa năm nay mình thấy đầu tiên.”
+61dae7ed3b “Đến hè là mình chỉ nghĩ đến tuyết.”
+8523f5dc5f “Cầu thang trường thì mình chẳng thấy mệt.”
+84fecdd04c “Đường bằng dễ đi thật đấy.”
+d3a839d839 “Hôm qua vừa về đến nhà là mình ngủ luôn.”
+00a58327be “Người nhà bảo tiếng của mình khác trước rồi.”
+398b5847d9 “Nốt dài của mình giữ được lâu hơn trước.”
+8fd40cea0d “Có lúc mọi thứ khớp với nhau hoàn toàn.”
+3537453535 “Tiếng máy đếm nhịp vào cả trong mơ.”
+4d2efe8359 “Nghĩ xem nên hát câu này thế nào cũng vui lắm.”
+b23911c047 “Cuối cùng mình cũng qua được ô nhịp khó đó.”
+f1ef643916 “Buổi hòa tấu tuần trước làm mình nổi da gà.”
+9e1790b8dc “Trong nhà hát, tiếng vang xa thật.”
+ef67c0aaa5 “Nghỉ ngơi đủ nên người nhẹ hẳn.”
+c47129e1b3 “Cứ say sưa là cao độ của mình lên dần.”
+45932a56eb “Nếu mình bắt đầu bị thấp thì ra hiệu nhé.”
+7cfc91bd0c “Mình lại bị bảo là chạy nhịp.”
+6d75fbe1cd “Lúc vào nốt, mình luôn chần chừ một chút.”
+bb385b2d8c “Chơi nhỏ khó hơn nhiều thật.”
+89995359d8 “Hôm nay mình sẽ chơi to hơn mọi khi.”
+fd1d6bebde “Đêm trước buổi diễn, mình nằm mở mắt thao láo.”
+078c916dfa “Càng đông khán giả mình càng vui.”
+fcd7a510a4 “Chơi như mọi ngày là sở trường của mình.”
+351baa3573 “Piccolo nhỏ nhưng tiếng vang xa lắm.”
+11eff8bcad “Piccolo bỏ vừa cặp, thích nhất là thế.”
+d951a8452d “Sáo tốn hơi hơn vẻ ngoài nhiều.”
+320252d96d “Đổi góc thổi là màu âm cũng đổi.”
+45f44219fa “Dăm hôm nay là loại tốt.”
+89b694bed7 “Cứ ngồi làm dăm là hết đêm.”
+d030c04172 “Tiếng trầm của bassoon như ông cụ. Mình thích lắm.”
+b5333d1dc8 “Trước hết, mong mọi người nhớ tên ‘bassoon’.”
+ae472d228d “Clarinet nhỏ nhưng tính cách mạnh lắm.”
+e374f4eb1d “Trúng được nốt cao thì sướng lắm.”
+66c412e2d3 “Hôm nay dăm có vẻ vui.”
+3c83a53d8e “Tiếng trầm của clarinet như trong thân cây. Mình thích lắm.”
+b8d614d618 “Clarinet trầm đỡ mọi người từ phía dưới.”
+d74661d353 “Kéo dài nốt trầm là sàn nhà rung lên.”
+c3b9909c4f “Đến đoạn saxophone tỏa sáng là mình cười.”
+a3baaf6af0 “Độ dài dây đeo thì mình kỹ tính lắm.”
+fe6d6f1eca “Với tenor, mình thích cả hát lẫn đỡ.”
+74a8d25128 “Mình thích lúc tiếng mình hòa vào mọi người.”
+3efe8462dd “Ôm saxophone baritone là mình thấy yên tâm.”
+e50cb35c66 “Nó to nên mình cẩn thận ở góc hành lang.”
+0846c74765 “Nổi bật nên sai cũng nổi bật.”
+187150b2b0 “Môi cũng mỏi, nên nghỉ cũng là tập.”
+d89e1e2254 “Thổi horn mà không nghe xung quanh là trượt ngay.”
+39ad74f865 “Phách yếu mình cũng muốn chơi thật ngầu.”
+2ac45f8eab “Cần trượt thì chỉnh bằng tai, không phải bằng mắt.”
+8f8e3dde99 “Mình cẩn thận để không chạm người phía trước.”
+5efa69ab84 “Nốt thấp nhất rung đến tận bụng.”
+17d56ab868 “Một nốt là hết sạch hơi.”
+08612075ce “Mọi người bảo tiếng euphonium rất dịu.”
+a567d0f739 “Euphonium làm chính hay đệm đều được.”
+bfcd3fb76c “Ôm tuba là không thấy phía trước.”
+3df3259535 “Mình đỡ tiếng của mọi người ở tận dưới cùng.”
+65d0a302a2 “Đàn dây chỉ có ở đây. Hơi đặc biệt một chút.”
+d09ea4e750 “Ngón tay gảy dây của mình cứng dần lên.”
+2d9402bc3b “Mình đếm mãi chỉ vì một tiếng gõ.”
+179e58853d “Thứ tự đổi nhạc cụ mình đánh dấu trên sàn rồi.”
+7908c1ebf9 “Dùi lúc nào cũng có trong cặp mình.”
+d34f91ccd1 “Tết mình ăn hơi nhiều.”
+92f5e8ec25 “Nghỉ ba ngày là tiếng chạy mất.”
+bc25c89d96 “Sắp đến mùa xuân rồi nhỉ.”
+9448122278 “Không biết sắp tới sẽ có ai vào.”
+471eda7b3e “Mùi bản nhạc mới thơm thật.”
+0eeee9aa60 “Có cánh hoa anh đào kẹp trong bản nhạc.”
+7faa583557 “Mình vẫn chưa quen lớp học mới.”
+426d7a2351 “Bài tập kỳ nghỉ mình vẫn còn...”
+edb5976e96 “Mở cửa sổ ra gió mát thật.”
+d7a482fb5a “Ngày mưa nhạc cụ cũng hơi khó ở.”
+974c899a2a “Tóc với bản nhạc đều ẩm hết rồi.”
+5620ec9c83 “Cứ như hòa tấu với ve sầu ấy nhỉ.”
+399e401785 “Nghỉ hè mình cũng đến đây mỗi ngày.”
+1cfc3ee968 “Trà lạnh của mình là chai thứ ba rồi.”
+20cf0a4432 “Bài tập để sau hẵng nghĩ.”
+e7d9d59d46 “Nghỉ hè mà ngày nào cũng gặp mọi người nhỉ.”
+ac4c1ae794 “Gió chiều mát rồi nhỉ.”
+06790427f7 “Ngày ngắn lại thì thấy hơi buồn.”
+0b0e3621fc “Ngoài kia thoảng hương hoa mùa thu.”
+b0337578bc “Sắp đến mùa khoai nướng rồi nhỉ.”
+d5025c06ab “Trời lạnh thì nhạc cụ lâu ấm lắm.”
+c4bb60a55d “Mình lấy găng tay ra rồi.”
+4df271aa56 “Tuần sau là biểu diễn rồi nhỉ.”
+4c684c4741 “Đồ diễn mình chuẩn bị sẵn rồi.”
+76d712766a “Chỗ đó mình muốn ghép thêm một lần nữa.”
+36d8ee0500 “Giày cho hôm nay mình đánh bóng rồi.”
+1742dc7944 “Mẹ mình bảo sẽ đến nghe.”
+c10b67b982 “Đến lúc rồi. ...Hít sâu, hít sâu.”
+d43cdfde88 “Buổi diễn tuần trước vẫn còn vang trong tai mình.”
+18581aac80 “Bạn mình bảo ban mình ngầu lắm.”
+6d45205b4a “Tuần sau là cuộc thi. Ngày nào mình cũng xem lịch.”
+fc6913578b “Đến được đây rồi, giờ chỉ việc tận hưởng thôi.”
+4e9bcadf32 “Từ sáng ngón tay mình cứ động đậy.”
+117f56e257 “Cứ nhìn giấy khen là mình lại cười.”
+b4141459f3 “Vẫn cứ như đang mơ.”
+7a81e109b7 “Kết quả là kết quả. Mình đi tiếp thôi.”
+5638d9e02f “Tiếc thật, nhưng mình không cúi đầu.”
+d6c010a344 “So với thi cử, mình muốn mau được tập hơn.”
+c338cc36da “Từ tiếng Anh nhìn bắt đầu giống nốt nhạc.”
+43ec2870ae “Đêm ở trại tập khó ngủ thật.”
+17a58434e3 “Sáng nay mình ăn ba bát cơm.”
+f043abd6f5 “Một năm trôi nhanh thật.”
+3937bbb2d6 “Mình liên hoan ở đâu ạ?”
+a989c0a388 “Chìa khóa phòng nhạc để đâu ấy nhỉ?”
+398ea89a30 “Có ban nhạc nên mình thích đến trường.”
+e48e4f0fc2 “Được gọi là tiền bối mình vẫn thấy ngại.”
+8dcc783edd “Giờ này năm ngoái, thổi ra tiếng thôi đã vất vả.”
+e70e3a92e5 “Mình chưa muốn nói từ ‘lần cuối’.”
+8f4998a43a “Ảnh hồi năm nhất mình không cho xem đâu.”
+2f672bf179 “Được gọi là trưởng ban, mình vẫn chưa quen.”
+3807a6b3d1 “Mình tập chỉ huy trước gương.”
+c31c228835 “Dạo này nhóm mình ai cũng tươi tỉnh.”
+9dc6b5b615 “Giờ mình dự bị nhưng chưa bỏ cuộc đâu.”
+073e75cb60 “Nghe từ bên ngoài học được nhiều lắm.”
+b9cbe5fbbe “Mình chỉ muốn ghi hết tên nốt vào thôi.”
+f67b54d491 “Nhắm mắt mình vẫn thấy bản nhạc.”
+3e15bf2905 “Mình luôn lấy tiếng của {0} làm mẫu.”
+4554b5edd0 “Mình học được mẹo tập từ {0}.”
+4aba797fae “Dạy {0} mà mình cũng học được nhiều.”
+3de0d6ab80 “Sáng nào mình cũng tập cùng {0}.”
+8875e643e5 “Có {0} bên cạnh là mình yên tâm.”
+d66118add0 “Mình không muốn thua {0} đâu.”
+aaab72fe15 “Dạo này tiếng của {0} hay hẳn lên nhỉ.”
+ccb52c36da “Hôm nay mình bắt đầu từ đâu ạ?”
+7a4f951763 “Thêm một tiếng nữa mình vẫn tập được.”
+22604d02e1 “Mình thích phòng nhạc vào giờ này.”
+a4e6d41141 “Hôm nay thầy cô khỏe không ạ?”
+72e52eb3c0 “Sân khấu sáng hơn mình tưởng.”
+cccacc1ef1 “Mình nhìn thấy mặt khán giả rồi.”
+9a49a9d279 “Mình không muốn quên âm thanh hôm nay.”
+18eb2986a7 “Vừa rồi mình chạm mắt với người bên cạnh.”
+39c253758c “Tay mình hết run rồi.”
+309bf8f70f “Tiếc là sắp hết rồi.”

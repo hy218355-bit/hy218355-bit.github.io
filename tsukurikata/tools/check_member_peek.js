@@ -13,7 +13,7 @@ const ctx=vm.createContext({console,Math,JSON,URL,Map,Set,Object,Array,Number,St
   window:{addEventListener:(k,f,capture)=>{win[k]={f,capture};}},
   $:q=>q==='#memberPeek'?dialog:q==='#conduct'?conduct:q.startsWith('#memberPeek ')?dialog.querySelector(q.slice(12)):null,
   hideTip(){},haptic(){},fxCalm:()=>!full,pauseGradRoll:()=>{paused++;},uiIcon:n=>`<i ${n}>`,instrumentIcon:n=>`<i ${n}>`,
-  memberLines:()=>['「一つめ」','「二つめ」','「三つめ」'],memberSays:()=>'「二つめ」',farewellLine:()=>'「ありがとう」',characterTag:m=>m.id.endsWith('-c105')?'<span class="tag persona">食いしん坊</span>':'',levelAt:p=>({lv:p.lv})});
+  memberLines:()=>['「一つめ」','「二つめ」','「三つめ」'],memberSays:()=>'「二つめ」',farewellLine:()=>'「ありがとう」',characterTag:m=>m.id.endsWith('-c105')?'<span class="tag persona">食いしん坊</span>':'',levelAt:p=>({lv:p.lv}),talkMonth:()=>7});
 for(const f of ['util.js','instruments.js','band.js','face-cast.js','faces.js','member-says.js'])vm.runInContext(fs.readFileSync(path.join(root,'js',f),'utf8'),ctx);
 vm.runInContext(`
   const person=(id,name,grade,seat)=>({id,name,grade,seat});
@@ -50,11 +50,11 @@ paused=0;click(face('g',3,el(['#gradRoll'])));assert.equal(paused,1);assert.equa
 // 入部前の子は、自己紹介をひとつだけ。もういない子も、その子の言葉で話す
 click(face('n',1));assert.deepEqual(JSON.parse(run('JSON.stringify(PEEK.lines)')),JSON.parse(run('JSON.stringify(ownSays(S.recruits[0]).slice(0,1))')));run('closeMemberPeek(true)');
 click(face('o',3));assert.equal(say(),JSON.parse(run('JSON.stringify(ownSays(S.recs[0].snap.members[0]))'))[0]);run('closeMemberPeek(true)');
-// 話すのは、カードと同じひと言から。押すたびに次へ進み、ひと回りして戻る
+// 話すのは、カードと同じひと言から。その子だけのひと言と、いまの様子の言葉をかわるがわる話し、ひと回りして戻る
 click(face('a',2));assert.equal(say(),'「二つめ」');
-const own=JSON.parse(run('JSON.stringify(ownSays(S.members[0]))'));assert.equal(own.length,2);
-const figure=el(['.peek-figure']),heard=[say()];for(let i=0;i<7;i++){click(figure);assert.ok(dialog.open);heard.push(say());}
-assert.deepEqual(heard,['「二つめ」','「三つめ」','「今日もよろしくお願いします」','「合奏、楽しいです」',...own,'「一つめ」','「二つめ」']);run('closeMemberPeek(true)');
+const own=JSON.parse(run('JSON.stringify(ownSays(S.members[0]))'));assert.equal(own.length,3);const any=run("TALK.any[Math.floor(hash('a',S.year,S.week,'any')*TALK.any.length)]");
+const figure=el(['.peek-figure']),heard=[say()];for(let i=0;i<8;i++){click(figure);assert.ok(dialog.open);heard.push(say());}
+assert.deepEqual(heard,['「二つめ」',own[2],'「三つめ」',any,own[0],'「一つめ」',own[1],'「二つめ」',own[2]]);run('closeMemberPeek(true)');
 // 開いた直後の二度押しでは閉じず、そのあとはほかの所を押すと閉じる
 click(face('a',2));now+=100;on.click({target:plain});assert.ok(dialog.open);now+=300;on.click({target:plain});assert.ok(!dialog.open);
 // キーは裏へ渡さず、Escapeは部員だけを帰す（長押しでは帰さない）

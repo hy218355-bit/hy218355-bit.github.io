@@ -232,14 +232,14 @@ ecff004aab “De dagen tot het afscheid lijken wel een film.”
 04d4d59cb5 “Ik maak graag foto's. Ook van gekke gezichten.”
 122fde951a “Tijdens het oefenen is iedereen mooi van opzij.”
 434d77a8c5 “Drie jaar foto's, en ik kan er geen één wissen.”
-8b046acecc “Ik hou het meest van de zachte stukken.”
+3aaa3ff722 “Ik hou het meest van de zachte stukken.”
 637f028d88 “Hoe stiller het is, hoe beter je moet luisteren.”
 4396ae000e “Ik hou van de lucht als een klank wegsterft.”
 3a0d70d2c6 “Ik help in de winkel. We verkopen vis.”
 2f89ae0041 “De ochtendrepetitie is rustiger dan de vismarkt.”
 92a27d4630 “Bij ons in de winkel draait dit stuk ook.”
 981e711ba0 “Als ik de logica snap, lukt het ineens.”
-6ecdc8628e “Het leuke van muziek is wat je niet kunt uitleggen.”
+b51ada6ffa “Het leuke van muziek is wat je niet kunt uitleggen.”
 c0250f846d “Genoeg logica. Ik ga lekker spelen.”
 f848045cb5 “Mijn hobby is ramenzaakjes proberen.”
 178fab0dfd “Ramen na de repetitie is het allerbeste.”

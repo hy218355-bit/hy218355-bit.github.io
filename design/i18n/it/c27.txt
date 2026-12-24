@@ -232,14 +232,14 @@ ecff004aab «Questi giorni prima del diploma sembrano un film.»
 04d4d59cb5 «Mi piace fare foto. Anche alle facce buffe.»
 122fde951a «Mentre provano, di profilo sono tutti bellissimi.»
 434d77a8c5 «Tre anni di foto e non riesco a cancellarne una.»
-8b046acecc «Mi piacciono soprattutto i passaggi piano.»
+3aaa3ff722 «Mi piacciono soprattutto i passaggi piano.»
 637f028d88 «Più c'è silenzio, più bisogna tendere l'orecchio.»
 4396ae000e «Amo l'aria nell'istante in cui il suono svanisce.»
 3a0d70d2c6 «Do una mano in negozio. Abbiamo una pescheria.»
 2f89ae0041 «Le prove del mattino sono più calme del mercato.»
 92a27d4630 «Anche nel nostro negozio si sente questo brano.»
 981e711ba0 «Quando capisco la logica, di colpo ci riesco.»
-6ecdc8628e «Il bello della musica è ciò che non si spiega.»
+b51ada6ffa «Il bello della musica è ciò che non si spiega.»
 c0250f846d «Basta logica. Suono e mi diverto.»
 f848045cb5 «Il mio hobby è provare i locali di ramen.»
 178fab0dfd «Il ramen dopo le prove è il massimo.»

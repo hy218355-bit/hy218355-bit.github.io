@@ -232,14 +232,14 @@ ecff004aab “Estes dias até a formatura parecem um filme.”
 04d4d59cb5 “Gosto de tirar fotos. Até de careta.”
 122fde951a “Ensaiando, todo mundo fica lindo de perfil.”
 434d77a8c5 “Fotos de três anos e não consigo apagar nenhuma.”
-8b046acecc “Gosto mais das partes bem suaves.”
+3aaa3ff722 “Gosto mais das partes bem suaves.”
 637f028d88 “Quanto mais silêncio, mais é preciso ouvir.”
 4396ae000e “Gosto do ar no instante em que o som some.”
 3a0d70d2c6 “Ajudo na loja. Minha família tem uma peixaria.”
 2f89ae0041 “O ensaio da manhã é mais calmo que o mercado.”
 92a27d4630 “Lá na nossa loja também toca esta música.”
 981e711ba0 “Quando entendo a lógica, de repente consigo.”
-6ecdc8628e “O gostoso da música é o que a lógica não explica.”
+b51ada6ffa “O gostoso da música é o que a lógica não explica.”
 c0250f846d “Chega de lógica. Vou tocar e me divertir.”
 f848045cb5 “Meu hobby é conhecer casas de lámen.”
 178fab0dfd “Lámen depois do ensaio é o melhor que há.”

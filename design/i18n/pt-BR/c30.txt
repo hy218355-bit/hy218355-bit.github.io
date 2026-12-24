@@ -1,0 +1,427 @@
+5f0d9cbb47 “Me reconhecem pelo jeito de fechar a porta.”
+dbca0d0985 “Se eu não sentar devagar, a cadeira range.”
+f56207d1d8 “Uma novata me chamou pelo nome. Fiquei feliz!”
+c222e68e22 “Quando dou bom-dia, parece que a manhã começa.”
+d7f8763449 “Entendo muito bem os novatos tímidos.”
+81009ee254 “Já consigo falar com você sem ficar nervosa.”
+cef328594d “Guardei o lugar aqui do lado. Pode sentar.”
+08b83c0ebe “Já sei o que vou escrever no diário hoje.”
+86dea62860 “Ainda sei de cor tudo o que aprendi no ano passado.”
+158865b25e “Combina mais comigo ir com calma, um passo de cada vez.”
+2e6254e438 “Tem menos estrelinhas que no ano passado.”
+336e0b2436 “Dá pra ver que só vou embora quando conseguir?”
+aaf54e7265 “Este ano ainda não me atrasei nenhuma vez.”
+aceac80813 “Escada, só de dois em dois degraus.”
+7d09baf8ab “Lá pela quinta aula, já não consigo ficar quieta.”
+306c7076b7 “Ué, já é hora de ir embora?”
+829ddcdc2d “Agora faço as tranças em cinco minutos.”
+ab2d1239bf “Entre o cabelo e a marmita, não sobra manhã.”
+cbce06f213 “Nervoso? Menos que no ano passado... metade, digamos.”
+7b2c38b708 “Dizem que pareço calmo. Não estou, não.”
+890df895a1 “Cumpri a promessa. A vovó ficou tão feliz.”
+89ca1cb646 “O pessoal da banda adora os doces da minha avó.”
+3647c331a3 “Já não me pedem tanto pra repetir.”
+5863307ea3 “Se não der pra ouvir, pode falar.”
+c771218bf1 “Este ano eu trouxe três borrachas.”
+48e0ca451a “Quer ver minhas anotações pra prova?”
+c636a7a3a2 “Estou começando a curtir o friozinho na barriga.”
+60010d92f5 “Adoro a hora de destrancar a sala de música.”
+00f4ddd642 “Na foto deste ano saí com os olhos meio fechados. Quase.”
+b7d6c1f573 “Conte até três antes de tirar a foto, por favor.”
+725c8a3af9 “Fiz amigos em todos os anos!”
+a8b89419dc “Quando é seu aniversário? Vou anotar.”
+25dae9dc74 “Ganhei meu segundo dicionário de música.”
+55b706e485 “Não saber alguma coisa até me anima.”
+ac69566bf7 “Limpo as lentes dos óculos toda manhã.”
+ef45f8d2d7 “Mesmo lendo, fico de ouvido na sala de música.”
+230eebb90a “Meus amigos dos esportes também vieram ouvir.”
+2e962243f5 “Aquecimento eu nunca pulo.”
+79aaaaffdb “Os novatos olham meu cabelo pra saber o tempo.”
+fdc60036ef “Quebrei mais um pente.”
+d2856fbb71 “Agora só me perco na escola uma vez por mês.”
+656c935dba “Quanto mais corro, mais devagar eu fico.”
+365a55ea1f “Estou ensinando minha irmãzinha a ler partitura.”
+156c3cfbd4 “Meu pé estava mexendo de novo?”
+4814bbacb6 “Este ano plantei batata-doce. Aguarde.”
+2d9be193a7 “Quando chove, eu penso na nossa horta.”
+bd3c62a42d “Este ano fecho as janelas de novo. Já esperava.”
+b76925f962 “Todo mundo já sabe o que eu vou jogar primeiro.”
+9718fc9a54 “Os horários mudaram, então decorei tudo de novo.”
+2d4fde43e6 “Pegando um trem mais cedo, dá pra ir sentado.”
+7fcea69ad5 “Tem dia que faço a marmita dos novatos também.”
+ea68124249 “A marmita de hoje não deu muito certo.”
+23cabbeaf0 “Deixaram que eu escrevesse os crachás dos novatos.”
+c47b6a1a19 “Escrever com capricho me acalma.”
+5bd009da24 “Os novatos já estão parecendo meus irmãos.”
+1ecaa9a0c8 “Lá em casa, no jantar, quem chega primeiro come mais.”
+cba16fb6d8 “Descobri que saindo cedo eu chego bem na hora.”
+93b03dce46 “Andando devagar, a gente acha um monte de coisas.”
+98ded4d7e0 “Finalmente comprei um telescópio.”
+bda866ad53 “Tomara que o céu fique limpo hoje à noite.”
+9523cc3ca0 “Releio as anotações do ano passado e descubro coisas.”
+001afcfd93 “Pode repetir? Quero anotar.”
+aa5651c41b “Dizem que ouvem minha risada lá no outro prédio.”
+a28b873f9d “Desculpa, lembrei de uma coisa engraçada.”
+312182911f “É mais longe, mas volto pra casa com todo mundo.”
+836057b6de “Conversando, a estação chega rapidinho.”
+285fcd9bc1 “Um tsuru em nove segundos agora.”
+15b7d82159 “Se vejo papel sobrando, acabo dobrando.”
+f40c42aa27 “Este ano estou com três lenços.”
+7b3b4b4d9b “Não estou chorando. Foi um bocejo.”
+cde761a237 “Agora me pediram pra cuidar da luz também.”
+ac46b29e44 “Primeiro eu tento, depois eu penso.”
+bf68b31acd “O Mochi não sai de cima da partitura.”
+8bfc381d63 “Tem pelo de gato no meu uniforme?”
+736fb26409 “Prego um botão em três minutos.”
+1ca03c7312 “Sua manga está descosturando. Quer que eu arrume?”
+302ed140ec “Já consigo cantar na frente de todo mundo.”
+70277c410e “Até em música sem letra eu invento uma letra.”
+84cc4c8c96 “Uma novata pediu pra eu fazer o retrato dela.”
+358e49118b “Ah, esse rabisco na partitura é meu.”
+2da9bbf4ee “Dei um bolinho de arroz pra quem não tomou café da manhã.”
+dd141066ba “Hoje repeti o café da manhã.”
+0dbd94abb2 “Contando os tempos enquanto ando, chego mais rápido.”
+fe8a36a5cf “Quanto mais pausas, mais gostoso é contar.”
+bf07cdec58 “Desisti de correr atrás da moda.”
+b1e497ebf8 “Ah, isso está na moda agora?”
+ca5271c536 “Na sorte de Ano-Novo, tirei ‘muita sorte’ de novo.”
+871d263bbc “Trocaram os lugares e caí na janela outra vez.”
+4d7e0cdcbc “Eu e uma novata apostamos quem chega primeiro.”
+f360c4e673 “Esperar tudo bem. Fazer esperar é que não dá.”
+b6cb5cb05e “Corri até o mar e vim direto pra escola.”
+60f67613b2 “Hoje de manhã o mar estava tão calmo.”
+ca5734ec16 “Este ano só caí três vezes até agora.”
+0661fe92d1 “Não ligue pra este curativo.”
+63eb1f08b6 “Com tanta animação, fiquei sem voz.”
+7e58ed2b85 “Presente! Ah, você ainda não tinha chamado?”
+41582297ab “Agora não só escuto, também converso.”
+153b8a7d93 “Quando balanço a cabeça, estou ouvindo de verdade.”
+a317c08e66 “Desistir em três dias ficou no ano passado.”
+e33a4bd975 “Já posso marcar o dia de hoje?”
+d0492cb3f9 “Mesmo sem estar chateada, eu como croquete.”
+6389bfbcc9 “O que não saía ontem, hoje saiu.”
+9cbdacb67a “As mangas do uniforme estão quase no tamanho certo.”
+6ea73f6b6f “Eu não cresci? Pode me medir?”
+40941fd9e7 “Resolvi separar minhas anotações por cor.”
+6ae77f888e “Quando o grafite quebra, fico meio pra baixo.”
+cc3a3d41c1 “Pensei em perder o sotaque, mas desisti.”
+d96d778c37 “Nem percebi que isso era coisa do meu sotaque.”
+a1c5669820 “Na frente dos novatos, evito subir em árvore.”
+c53f80deda “Como é que faz pra ir ao terraço?”
+2ec0c6d6ce “Achei uma bala boa pra garganta.”
+6467ba143c “Qual sabor? O de morango faz sucesso.”
+97dcf485ca “Já estou com três despertadores.”
+011de043ac “Agora estou mais ou menos meio acordada.”
+c0c6915223 “Leram minha carta de novo. Era sobre a banda.”
+34bf963665 “Ouviu o rádio ontem?”
+21cb076078 “Nasceram filhotes na árvore da sala de música.”
+7c1a21780e “Sempre tem um livro de pássaros na minha mochila.”
+3d1f132b3f “Já estou no segundo protetor solar do ano.”
+d5f6ecb1e4 “Quer meu lugar no sol?”
+0299177ab8 “Fiz um mapa das confeitarias.”
+99f73b712a “Depois de um dia puxado, é pudim na certa.”
+521dc31fe6 “Já salvei três vezes quem esqueceu alguma coisa.”
+7eaf9b9672 “Já deixei tudo pronto pra amanhã.”
+0b36ccbbce “Já passei de cem fotos do pôr do sol.”
+2162d73623 “Ah, olha que cor linda o céu está agora.”
+afdc0ea256 “Passei a pensar um pouquinho em como falo as coisas.”
+0b6af2fc5b “O que foi bom eu também digo com todas as letras.”
+45778d1fcd “Meu cacto cresceu um pouco desde o ano passado.”
+5fffdbb75a “O da janela ainda não precisa de água.”
+e6fda7ecd9 “O vídeo em que danço com as amigas, não veja, viu?”
+993d3fbdc5 “Desculpa, meus pés já estavam dançando.”
+2b94335d01 “Aguentei dez minutos de um filme de terror.”
+74a2b2c520 “Quando o caminho está escuro, ando mais rápido.”
+2ae4e26185 “Ganhei de uma veterana no shogi pela primeira vez.”
+b52b910fa7 “Não vale voltar a jogada.”
+fe02959f63 “Agora eu mesma limpo minha bicicleta.”
+ea12f3f2d8 “Hoje o vento ajudou e cheguei cedo.”
+f30f8fd911 “Me chamaram pro revezamento de novo.”
+38d6107517 “Quando corro, minha franja levanta toda.”
+c77a126240 “Toda manhã vejo a sorte de todo mundo.”
+a0c33012e2 “A cor da sorte de hoje era azul.”
+20ef502e35 “Demoro menos pra decidir do que antes.”
+cb81f26301 “Isso? Já fiz.”
+8c38bd6abb “Fiquei exigente com chocolate quente.”
+6776fb3bbd “Este já é meu segundo chocolate quente hoje.”
+8d363df83f “Segurar uma vassoura ainda me anima um pouco.”
+1d948381a7 “Quando vejo um gato preto, puxo conversa.”
+527294d924 “Acordei cinco minutos antes e arrumei o cabelo.”
+6b8f76a18b “Está arrepiado aqui, né? Eu sei.”
+0eae3cf369 “Hoje tem três novatos querendo conversar comigo.”
+bff31c31cf “E aí, o que aconteceu?”
+e035b0619c “No cinema, só presto atenção na música.”
+dc61680c2b “Eu fico até o fim dos créditos.”
+4dbfa3b231 “Virei a fotógrafa da banda.”
+c93327fdf6 “Pronto, olhem pra cá. ...Saiu.”
+fffa724f56 “Descobri que existem vários jeitos de tocar baixinho.”
+acbaba3e74 “Você percebe quando todo mundo prende a respiração?”
+ecc26d534c “Já limpo peixe mais rápido que antes.”
+17ddef08b9 “Hoje eu recomendo a cavalinha.”
+1152657db1 “Expliquei minha teoria e o novato dormiu.”
+5ebe7d6aed “Gosto de ficar pensando no porquê.”
+3bde43f4a0 “Levei os novatos ao meu lugar de sempre.”
+e591b480be “Prato grande, só uma vez por semana.”
+d604d1f4c9 “Cortei minha franja sozinho. Deu errado.”
+9fe74ea079 “Desde cedo acho que cortei demais.”
+1203da7bb3 “Na educação física, ainda levo o beisebol a sério.”
+10e52e40f4 “Se for pra gritar, pode contar comigo.”
+77f920a6e7 “Agora acompanho de ouvido até a música dos jogos.”
+2940a41c46 “Acho que subi de nível no treino de hoje.”
+b3a60043c8 “Dois novatos já chegam cinco minutos antes.”
+f5cd5ec675 “Dá pra fazer muita coisa em cinco minutos.”
+2e42fc40d3 “Tentei sorrir. O novato levou um susto.”
+f3c8b9ef41 “Não parece, mas estou me divertindo muito.”
+caecfb35b4 “Pelo som, quase já sei qual avião é.”
+49f43bedb9 “Olha, um rastro de avião. Amanhã pode chover.”
+307dd5a54b “Minha irmã finalmente elogiou meu treino.”
+aae24ecdd0 “Minhas irmãs demoram demais nas compras.”
+0c3ec01b38 “Outro dia um grandão escapou. É sério.”
+f99c5e0dc8 “Por causa da pesca, acordar cedo é tranquilo.”
+5a8368ef14 “Limpei até atrás do armário dos instrumentos.”
+d2e0c4a611 “A poeira dos cantos não incomoda você?”
+38f06bc133 “Tenho cada vez mais gravações de dias de chuva.”
+1bc13a3ca4 “O som da calha estava bem bom.”
+32c7f516e1 “Tentei mentir. Durou três segundos.”
+fe73b3579c “Quando é incrível, eu digo que é incrível.”
+72bac147ff “Essa quase deu certo. Quase.”
+773aaecdac “Não pergunte o truque.”
+4f94864261 “Os novatos cumprimentam muito bem.”
+6a44525395 “Obrigado por tudo, sempre!”
+10c23e00c5 “Sem óculos, perguntam quem eu sou.”
+ee32a45c38 “Esqueci a flanelinha dos óculos de novo.”
+e418cc3429 “Eu não dormi. Só estava de olhos fechados.”
+571ed579e2 “Aula depois do almoço é minha pior inimiga.”
+843ddffa4b “Este ano decorei os nomes em uma semana.”
+c313af5c3b “Hã... o apelido eu lembro.”
+8ba36cbede “Todo mundo já sabe que é minha cor natural.”
+2b3dcd5b05 “No sol parece ainda mais claro.”
+469dcc0b92 “Acerto o nó da gravata uma vez em cada três.”
+51b8b62f16 “Um botão também estava na casa errada.”
+2e59df7729 “Uma novata disse que já acordo animada!”
+2de3c225ac “Pra quem está com sono, dou um bom-dia maior!”
+05bca9274e “Este ano não perdi a hora. ...Esta semana, quer dizer.”
+f03cb7adef “Achei o melhor lugar pra cochilar.”
+7c3b16b739 “Abaixei só um pouquinho o volume.”
+d078dc7a5a “Quando a bateria acaba, o mundo fica quieto demais.”
+f6e37ac30a “Voltar a pé também é muito agradável.”
+295be339ac “Este é o famoso pão da cantina?”
+da1abe26a7 “Li a estante de música inteira da biblioteca.”
+8ad7e4681d “Só mais uma página... Ah, já é hora do ensaio?”
+3e01479740 “A moça da cantina já sabe meu nome.”
+a838f74cfa “Escuta, não está um cheirinho bom?”
+81af058f3c “Recebi uma carta de uma novata. O que eu faço?”
+db4546b3f9 “Na verdade, também gosto de coisas fofas.”
+8a8bbb57d5 “Falei com uma novata olhando nos olhos. Três segundos.”
+2851a71f19 “É-é... b-bom dia.”
+e23af11030 “Escolhi o laço de uma novata.”
+73d3a8bdb5 “Que cor bonita a sua roupa de hoje.”
+e727dc0ac7 “Toda manhã corro o dobro do ano passado!”
+6efad52997 “Tênis novo dá vontade de correr logo.”
+2ebf08b4c7 “Acho que uma novata também viu aquele som.”
+df045d3f3b “O vento de hoje estava meio azul, né?”
+1a48535106 “Também cuido da agenda dos novatos.”
+ae950a7bae “Você não esqueceu a reunião de amanhã, né?”
+1c6f422b2b “É o meu novato! Olha só, ele é demais!”
+85e91f0d53 “Aonde você vai? Vou junto!”
+24f29fb638 “Ele ficou pesado. ...Cresceu demais.”
+e8b8d084ed “O nome? ...Ainda estou pensando.”
+1a955047c3 “Os novatos vivem cochilando do meu lado.”
+a7351738ab “Hoje tem de ameixa e de atum. Qual você quer?”
+4c09323995 “Quando os novatos riem, eu me empolgo.”
+02caa17c65 “Você riu um pouquinho agora, né?”
+7ff6facff0 “Cresci um centímetro! Desde o mês passado!”
+ab378868d9 “Não perdi. Ainda estou no meio do caminho.”
+040ebecfc2 “Já estou no terceiro caderno. Com mais desenhos.”
+897f507266 “Posso medir a altura desse som?”
+b3b64f6991 “Os novatos imitam meu jeito de andar.”
+4587cb3884 “Tenho mais um guarda-chuva, se precisar.”
+a4793fc2c2 “Os novatos já preparam um chá muito bom.”
+1b7f573ce8 “Um talinho de chá boiou em pé. Hoje vai ser bom.”
+8d799aa355 “As flores de hoje foi uma novata que escolheu.”
+218039748f “Sem pressa. Eu espero.”
+31927d0480 “Uma novata fez carinho na minha cabeça...”
+b7f3f2abef “Por altura, sou sempre a primeira! É muito prático!”
+7afe1d2db5 “Os novatos finalmente vieram falar comigo.”
+c59ca95848 “Queria almoçar com alguém, mas...”
+ee8b4d4c31 “Ri tanto que a sala ao lado reclamou.”
+a5b5f6e195 “Quer ouvir minha imitação de ovelha?”
+5ab2331aca “Eu cantarolava e uma novata fez a segunda voz.”
+86b031fc15 “Essa fui eu que inventei.”
+98e98505a7 “De tanto batucar, colaram um aviso na minha mesa.”
+4b99759eb2 “Até no sinal vermelho meus pés dançam.”
+627f3f18c9 “Os novatos já sabem mais nomes de nuvem que eu.”
+6fb233420f “A nuvem de hoje parece um pão. Que delícia.”
+b2fb7de1b5 “As respostas dos novatos são mais engraçadas que as minhas.”
+b737bc872c “Uma dica? Vai sair caro.”
+732301360f “Este ano estou tentando fazer um suéter.”
+0456d8bbab “De mãos vazias, não sossego.”
+52dacddfe2 “No almoço, danço com os novatos!”
+87d97d166b “Vamos dançar também?”
+76fa20b785 “Este ano já vi três estrelas cadentes.”
+5f0085f0a0 “Mesmo nublado, as estrelas continuam lá.”
+26c9da69c4 “Os novatos já se acostumaram com minhas piadas.”
+a50193f346 “Essa era verdade. ...Eu acho.”
+a9e8a954ff “Os novatos me usam como ponto de encontro.”
+fca7cc5209 “Nas portas, sempre cuido da cabeça.”
+a6a4be9959 “Já desenho o mapa dos trens sem olhar.”
+5967969750 “Desculpa, falei em velocidade tripla?”
+a14c5455bc “Meu virador de páginas já está na versão três.”
+bbe3d71266 “De onde era mesmo este parafuso...?”
+fadd7d305c “A agenda lotou e eu colei mais folhas.”
+b16e28245b “Toma, um adesivo fofo.”
+b95a66e093 “A pipa de um novato subiu mais que a minha.”
+2d41a2e1a7 “Acho que hoje vem um vento bom.”
+967275d072 “Voltei com uma novata que estava sem guarda-chuva.”
+9c6f25634d “Com guarda-chuva novo, eu torço pra chover.”
+6796555b25 “Mostrei meu poema e uma novata pôs música.”
+bdb5a38bb3 “Bonito isso que você disse. Vou anotar.”
+0ff952fdb2 “Tenho um caderno cheio de frases de torcida!”
+497469a93a “Força pra você também!”
+592359648d “Já imito dez pássaros.”
+9442c57907 “Esse era um pássaro de verdade.”
+5156052226 “Agora estou bordando três passarinhos.”
+7f9dc66624 “Escolhendo as linhas, esqueço da hora.”
+5570d947bb “Perdi pra um novato nos dados.”
+24adddec18 “Se sair o mesmo número duas vezes, dá sorte.”
+a399a59d22 “Já sei uns duzentos nomes de flores.”
+bb87cb20e5 “Posso pôr flores na sala de música?”
+4c42c80ee5 “Na frente dos novatos, finjo que não tenho medo.”
+350361194a “Não tinha alguém atrás de nós agora?”
+93cf300908 “Ensinei os novatos a ler as ondas.”
+a92e57fbe3 “Um dia quero levar todo mundo ao mar da minha terra.”
+02b756f026 “Os novatos estão esperando o resto da história.”
+acd9749898 “Continua amanhã.”
+af73fda380 “Fui o primeiro a ver a neve este ano.”
+61dae7ed3b “No verão, só penso em neve.”
+8523f5dc5f “A escada da escola nem me cansa.”
+84fecdd04c “Caminho plano é fácil de andar, né?”
+d3a839d839 “Ontem dormi assim que cheguei em casa.”
+00a58327be “Em casa disseram que meu som mudou.”
+398b5847d9 “Minhas notas longas duram mais que antes.”
+8fd40cea0d “Tem uma hora em que tudo se encaixa direitinho.”
+3537453535 “Até sonhei com o metrônomo.”
+4d2efe8359 “Pensar em como cantar cada frase é divertido.”
+b23911c047 “Finalmente passei daquele compasso difícil.”
+f1ef643916 “No ensaio da semana passada, fiquei com arrepios.”
+9e1790b8dc “Num teatro, o som vai longe.”
+ef67c0aaa5 “Descansei bem e sinto o corpo leve.”
+c47129e1b3 “Quando me empolgo, a afinação vai subindo.”
+45932a56eb “Se eu começar a baixar, me dê um sinal.”
+7cfc91bd0c “Disseram de novo que estou correndo.”
+6d75fbe1cd “Na entrada, sempre hesito um instante.”
+bb385b2d8c “Tocar baixinho é bem mais difícil.”
+89995359d8 “Hoje vou tocar mais forte que de costume.”
+fd1d6bebde “Na véspera da apresentação, não prego o olho.”
+078c916dfa “Quanto mais plateia, mais eu me divirto.”
+fcd7a510a4 “Tocar como sempre é o meu forte.”
+351baa3573 “O flautim é pequeno, mas o som vai longe.”
+11eff8bcad “O bom do flautim é que cabe na mochila.”
+d951a8452d “A flauta gasta mais ar do que parece.”
+320252d96d “Mudando o ângulo do ar, muda a cor do som.”
+45f44219fa “A palheta de hoje é das boas.”
+89b694bed7 “Começo a fazer palhetas e a noite acaba.”
+d030c04172 “O grave do fagote parece um vovô. Adoro.”
+b5333d1dc8 “Primeiro, quero que decorem o nome ‘fagote’.”
+ae472d228d “É um clarinete pequeno, mas de gênio forte.”
+e374f4eb1d “Acertar um agudo dá um prazer enorme.”
+66c412e2d3 “Hoje a palheta está de bom humor.”
+3c83a53d8e “O grave do clarinete soa como dentro de uma árvore.”
+b8d614d618 “O clarone segura todo mundo lá embaixo.”
+d74661d353 “Quando seguro um grave, o chão treme.”
+c3b9909c4f “Na hora do sax brilhar, eu abro um sorriso.”
+a3baaf6af0 “Sou exigente com o tamanho da correia.”
+fe6d6f1eca “No tenor, gosto de cantar e de apoiar.”
+74a8d25128 “Adoro quando meu som se mistura aos outros.”
+3efe8462dd “Abraçar o sax barítono me dá segurança.”
+e50cb35c66 “Ele é grande, então tomo cuidado nas esquinas.”
+0846c74765 “A gente aparece muito, e os erros também.”
+187150b2b0 “Os lábios cansam, então descansar também é treino.”
+d89e1e2254 “Na trompa, quem não ouve os outros erra.”
+39ad74f865 “Até o contratempo eu quero fazer bonito.”
+2ac45f8eab “A vara se acerta pelo ouvido, não pelo olho.”
+8f8e3dde99 “Tomo cuidado pra não acertar quem está na frente.”
+5efa69ab84 “As notas mais graves ressoam na barriga.”
+17d56ab868 “Uma nota só leva o ar todo.”
+08612075ce “Dizem que o eufônio tem um som macio.”
+a567d0f739 “O eufônio pode brilhar ou acompanhar.”
+bfcd3fb76c “Abraçando a tuba, não vejo nada na frente.”
+3df3259535 “Eu seguro o som de todos lá embaixo.”
+65d0a302a2 “Corda, só tem aqui. É meio especial.”
+d09ea4e750 “Meus dedos estão engrossando de tanto dedilhar.”
+2d9402bc3b “Fico contando sem parar por causa de uma batida.”
+179e58853d “Marco no chão a ordem dos instrumentos.”
+7908c1ebf9 “Minhas baquetas estão sempre na mochila.”
+d34f91ccd1 “Comi demais no Ano-Novo.”
+92f5e8ec25 “Três dias sem tocar e o som foge.”
+bc25c89d96 “A primavera está quase aí.”
+9448122278 “Como será quem vai entrar agora?”
+471eda7b3e “Adoro cheiro de partitura nova.”
+0eeee9aa60 “Tinha pétalas de cerejeira na minha partitura.”
+7faa583557 “Ainda estranho a sala de aula nova.”
+426d7a2351 “Ainda tenho lição do feriado...”
+edb5976e96 “Com a janela aberta, o vento é uma delícia.”
+d7a482fb5a “Em dia de chuva, os instrumentos ficam meio emburrados.”
+974c899a2a “Meu cabelo e a partitura estão úmidos.”
+5620ec9c83 “Parece ensaio junto com as cigarras.”
+399e401785 “Nas férias também venho aqui todo dia.”
+1cfc3ee968 “Já é minha terceira garrafa de chá gelado.”
+20cf0a4432 “Na lição eu penso depois.”
+e7d9d59d46 “São férias e mesmo assim vejo todo mundo todo dia.”
+ac4c1ae794 “O vento da tarde já refrescou.”
+06790427f7 “Quando os dias encurtam, dá uma tristezinha.”
+0b0e3621fc “Dá pra sentir o cheiro das flores de outono.”
+b0337578bc “Está chegando a época da batata-doce assada.”
+d5025c06ab “No frio, os instrumentos demoram a esquentar.”
+c4bb60a55d “Já tirei as luvas do armário.”
+4df271aa56 “A apresentação já é semana que vem.”
+4c684c4741 “A roupa da apresentação já está separada.”
+76d712766a “Aquele trecho eu queria passar mais uma vez.”
+36d8ee0500 “Limpei bem os sapatos pra hoje.”
+1742dc7944 “Minha mãe disse que vem ouvir.”
+c10b67b982 “Chegou a hora. ...Respira fundo, respira fundo.”
+d43cdfde88 “A apresentação da semana passada ainda está no meu ouvido.”
+18581aac80 “Meus amigos disseram que a gente arrasou.”
+6d45205b4a “O concurso é semana que vem. Olho o calendário todo dia.”
+fc6913578b “Chegamos até aqui. Agora é só curtir.”
+4e9bcadf32 “Meus dedos não param desde cedo.”
+117f56e257 “Toda vez que vejo o certificado, eu sorrio.”
+b4141459f3 “Ainda parece um sonho.”
+7a81e109b7 “Resultado é resultado. Vamos pro próximo.”
+5638d9e02f “Dói, mas estou de cabeça erguida.”
+d6c010a344 “Quero voltar logo pro ensaio. Prova, não.”
+c338cc36da “As palavras em inglês já parecem notas.”
+43ec2870ae “À noite, no acampamento, ninguém dorme, né?”
+17a58434e3 “Comi três tigelas de arroz no café da manhã.”
+f043abd6f5 “Este ano passou voando.”
+3937bbb2d6 “Onde vai ser a comemoração?”
+a989c0a388 “Onde ficava mesmo a chave da sala de música?”
+398ea89a30 “Por causa da banda, gosto de vir pra escola.”
+e48e4f0fc2 “Ainda acho estranho ser da turma mais velha.”
+8dcc783edd “Um ano atrás, só tirar um som já era difícil.”
+e70e3a92e5 “Ainda não quero dizer ‘a última vez’.”
+8f4998a43a “Minhas fotos do primeiro ano eu não mostro.”
+2f672bf179 “Ainda não me acostumei a liderar a banda.”
+3807a6b3d1 “Treino regência na frente do espelho.”
+c31c228835 “No meu naipe, todo mundo anda sorrindo.”
+9dc6b5b615 “Estou na reserva, mas não desisti.”
+073e75cb60 “Ouvindo de fora, a gente aprende muito.”
+b9cbe5fbbe “Dá vontade de escrever o nome de cada nota.”
+f67b54d491 “Vejo a partitura até de olhos fechados.”
+3e15bf2905 “O som de {0} é sempre meu modelo.”
+4554b5edd0 “{0} me ensinou um jeito bom de treinar.”
+4aba797fae “Ensinando {0}, eu também aprendi muito.”
+3de0d6ab80 “Treino com {0} toda manhã.”
+8875e643e5 “Com {0} do lado, sinto mais calma.”
+d66118add0 “Não queria perder pra {0}, não.”
+aaab72fe15 “{0} anda tocando muito melhor, né?”
+ccb52c36da “Por onde a gente começa hoje?”
+7a4f951763 “Mais uma hora eu aguento bem.”
+22604d02e1 “Gosto da sala de música nesse horário.”
+a4e6d41141 “Tudo bem com você hoje?”
+72e52eb3c0 “O palco é mais claro do que eu pensava.”
+cccacc1ef1 “Deu pra ver o rosto da plateia.”
+9a49a9d279 “Não quero esquecer o som de hoje.”
+18eb2986a7 “Agora há pouco troquei um olhar com quem está do lado.”
+39c253758c “Minhas mãos pararam de tremer.”
+309bf8f70f “Que pena que vai acabar.”

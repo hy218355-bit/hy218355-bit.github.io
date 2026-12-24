@@ -232,14 +232,14 @@ ecff004aab « Ces jours avant la fin du lycée, on dirait un film. »
 04d4d59cb5 « J'aime prendre des photos. Les grimaces aussi. »
 122fde951a « En répétition, tout le monde a un beau profil. »
 434d77a8c5 « Trois ans de photos, et je ne peux en effacer aucune. »
-8b046acecc « Ce que je préfère, ce sont les passages doux. »
+3aaa3ff722 « Ce que je préfère, ce sont les passages doux. »
 637f028d88 « Plus c'est calme, plus il faut tendre l'oreille. »
 4396ae000e « J'aime l'air à l'instant où le son disparaît. »
 3a0d70d2c6 « J'aide à la boutique. Mes parents sont poissonniers. »
 2f89ae0041 « La répétition du matin est plus calme que le marché. »
 92a27d4630 « On passe ce morceau dans notre boutique aussi. »
 981e711ba0 « Quand je comprends la logique, j'y arrive d'un coup. »
-6ecdc8628e « La musique est belle là où la logique s'arrête. »
+b51ada6ffa « La musique est belle là où la logique s'arrête. »
 c0250f846d « Assez de logique. Je vais jouer et m'amuser. »
 f848045cb5 « Mon passe-temps, c'est de tester des ramens. »
 178fab0dfd « Les ramens après la répétition, c'est le top. »

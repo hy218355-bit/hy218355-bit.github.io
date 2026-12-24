@@ -2287,7 +2287,7 @@ function showCdMember(id){
   const plays = CD.sounding?.has(m.id), solo = U.solo === `member:${m.id}`;
   el.innerHTML = `${memberBody(m,196)}<div class="cm-main"><div class="cm-head"><span><b id="cdMemberName">${esc(m.name)}</b><small>${m.grade}年・${esc(PART_LABEL[SEAT[m.seat].part])}${m.title ? '・' + esc(m.title) : ''}</small></span><button class="help-button cm-close" type="button" data-cdm="close" aria-label="閉じる">${uiIcon('close')}</button></div>
     ${plays ? `<div class="row"><button class="btn small" type="button" data-cdm="solo" aria-pressed="${solo}">${solo ? '全員の音にもどす' : 'この子の音だけ聴く'}</button></div>` : ''}
-    <p class="cm-say">${esc(plays?memberSays(m,CD.perf.pieceId):'「みんなの音を、よく聴いています」')}</p>
+    <p class="cm-say">${esc(plays?memberSays(m,CD.perf.pieceId,true):'「みんなの音を、よく聴いています」')}</p>
     <div class="cm-stats">${STAT_KEYS.map(k => `<span class="cm-st">${STAT_LABEL[k]}<span class="track"><span class="fill" style="width:${clamp(m.stats[k], 0, 100)}%;background:${skillColor(C, m.stats[k])}"></span></span>${rankBadge(m.stats[k])}</span>`).join('')}</div>
     <p class="cm-note">本番の強さ ${rankBadge(m.mental ?? 40)}${mood === 'zone' ? '・今日は、いつも以上の音が出ている' : mood === 'freeze' ? '・今日は、緊張で頭が真っ白になっている' : ''}${plays ? '' : '・この曲は休み'}${skillChips(m)}</p></div>`;
   el.hidden = false;
@@ -2303,34 +2303,71 @@ function toggleCdMemberSolo(){
   // ボタンを作り直さず、操作先と読んでいるカードの位置を保つ。
   button.setAttribute('aria-pressed',String(solo));button.textContent=solo?'全員の音にもどす':'この子の音だけ聴く';
 }
-// いまの様子に合う言葉のすべて。カードには週ごとに1つ、飛び出した本人は押すたびに順に話す
-function memberLines(m,pieceId=S.pieceId){
-  const lines = [], wk = STAT_LABEL[weakest(m)], up = m.last?.d ? Math.max(0, ...STAT_KEYS.map(k => m.last.d[k] || 0)) : 0;
-  if((m.sta ?? 100) < 30) lines.push('「ちょっと、疲れがたまってるかもしれません……」', '「体が重くて、思うように息が入らないです」');
-  if(up >= 4) lines.push('「最近、音がよく出るようになってきました！」', '「先週の練習、手ごたえがありました」');
-  if(m.stats[weakest(m)] < 50) lines.push(`「${wk}がどうしても苦手で……」`, `「${wk}、もう少しなんとかしたいです」`);
-  if(m.trait === 'nervous') lines.push('「本番のことを考えると、今から緊張します」');
-  if(m.trait === 'clutch') lines.push('「本番、早く来ないかなあ」');
-  if(m.trait === 'loud') lines.push('「気づくと、自分の音だけ大きくなってるんです」');
-  if(m.trait === 'shy') lines.push('「もっと自信を持って吹けたらいいんですけど」');
-  if(m.grade === 3 && S.week >= 8) lines.push('「最後の年だから、悔いのないように吹きたいです」');
-  if(m.grade === 1 && S.week < 10) lines.push('「早く先輩たちみたいに吹けるようになりたいです」');
-  if(m.title === '部長') lines.push('「みんなが同じ方を向けるように、がんばります」');
-  if(m.title === '学生指揮') lines.push('「合奏の前に、スコアをもう一回見ておきます」');
-  if(m.title === 'パートリーダー') lines.push('「パートの音が、少しずつそろってきました」');
-  const pc=PIECES[pieceId],song=pieceId===S.pieceId?'自由曲':'この曲';
-  const reading=!pc?0:m.pfams?pc.spans.reduce((sum,sp,i)=>sum+(m.pfams[i]??0)*(sp.to-sp.from),0)/pc.spans.reduce((sum,sp)=>sum+sp.to-sp.from,0):m.pfam??readMean(m,pieceId);
-  if(pieceId && reading < 40) lines.push(`「${song}、まだ楽譜を追うので精一杯です」`);
-  if(pieceId && reading >= 90) lines.push(`「${song}、だいぶ歌えるようになってきました」`);
-  if(!lines.length) lines.push('「今日もよろしくお願いします」', '「合奏、楽しいです」');
-  return lines;
+// 同じ週に同じ言葉を何人もが言わないよう、言える部員へ1つずつ配る。配りきったら、残りの部員には渡さない。言う人も言葉も週ごとに変わる
+function dealLine(lines, m, key, who = () => true){
+  const turn = x => hash(x.id, S.year, S.week, key), mine = turn(m), at = S.members.filter(x => x.id !== m.id && who(x) && turn(x) < mine).length;
+  return at < lines.length ? lines[(at + S.week) % lines.length] : null;
+}
+const talkMonth = () => S.phase === 'winter' ? monthOfW(100 + (S.winter?.step || 0)) : wkMonth(S.week);
+const talkInst = m => { const seat = SEAT[m.seat]; return seat ? seat.sec === 'perc' ? 'perc' : seat.inst : null; };
+const talkGrow = m => m.last?.d ? Math.max(0, ...STAT_KEYS.map(k => m.last.d[k] || 0)) : 0;
+// 話の中での呼び方。ふつうの名前は姓、はじめから名前の決まっている子は呼び名、改名した子は付けた名前のまま
+const talkName = (m, x) => { const c = characterOf(x), family = x.name.split(/[ 　]/)[0]; return (c?.name === x.name ? kun(x) : SURNAMES.includes(family) ? family : x.name) + (x.grade > m.grade ? '先輩' : 'さん'); };
+function talkReading(m, pieceId){
+  const pc = PIECES[pieceId]; if(!pc) return null;
+  return m.pfams ? pc.spans.reduce((sum, sp, i) => sum + (m.pfams[i] ?? 0) * (sp.to - sp.from), 0) / pc.spans.reduce((sum, sp) => sum + sp.to - sp.from, 0) : m.pfam ?? readMean(m, pieceId);
+}
+// いまの様子に合う言葉。カードには週ごとに1つ、飛び出した本人は押すたびに、その子だけのひと言とまぜて話す。stage は本番の舞台の上
+function memberLines(m, pieceId = S.pieceId, stage = false){
+  const out = [], T = TALK, say = (lines, key, who) => { const t = lines && dealLine(lines, m, key, who); if(t && !out.includes(t)) out.push(t); };
+  const pick = (lines, key) => lines[Math.floor(hash(m.id, S.year, S.week, key) * lines.length)];
+  if((m.sta ?? 100) < 30){ const at = T.tired.indexOf(pick(T.tired, 'tired')); return [...T.tired.slice(at), ...T.tired.slice(0, at)]; }
+  const inst = talkInst(m), song = pieceId === S.pieceId ? '自由曲' : 'この曲', reading = talkReading(m, pieceId);
+  const read = () => {
+    if(reading !== null && reading < 40) say([`「${song}、まだ楽譜を追うので精一杯です」`, ...T.reading], 'reading', x => talkReading(x, pieceId) < 40);
+    if(reading >= 90) say([`「${song}、だいぶ歌えるようになってきました」`, ...T.read], 'read', x => talkReading(x, pieceId) >= 90);
+  };
+  if(stage){ out.push(pick(T.stage, 'stage')); read(); say(T.inst[inst], 'inst', x => talkInst(x) === inst); return out; }
+  const week = S.phase === 'week', now = week ? eventAt(S, S.week) : null, next = week ? eventAt(S, S.week + 1) : null, past = week && S.week ? eventAt(S, S.week - 1) : null, seated = x => !!x.seat;
+  if(m.seat){
+    if(now?.kind === 'concert' || now?.kind === 'contest') say(T[now.kind], 'now', seated);
+    else if(next?.kind === 'concert' || next?.kind === 'contest') say(T[next.kind + 'Soon'], 'next', seated);
+    if(past?.kind === 'concert') say(T.concertDone, 'past', seated);
+    if(past?.kind === 'contest' && S.season?.length) say(S.season[S.season.length - 1].award === 'gold' ? T.gold : T.award, 'past', seated);
+  } else say(T.bench, 'bench', x => !x.seat);
+  if(now?.kind === 'forced') say(T.test, 'now');
+  if(now?.venue === 'camp') say(T.camp, 'camp');
+  if(S.phase === 'end') say(T.end, 'end');
+  const grow = talkGrow(m), weak = weakest(m), menu = m.last?.menu;
+  if(grow >= 4) say(T.grow, 'grow', x => talkGrow(x) >= 4);
+  // 打楽器の子は、息を使う練習の話をしない。休んだ話は、体力が戻ったときだけ
+  if(!(inst === 'perc' && /^(long|tune)$/.test(menu)) && (menu !== 'rest' || (m.sta ?? 100) >= 50)) say(T.menu[menu], 'menu', x => x.last?.menu === menu);
+  // 同じパートの仲間の話は、毎週ではなくときどき
+  const mates = m.seat ? S.members.filter(x => x.id !== m.id && secOf(x) === secOf(m)) : [];
+  if(mates.length && hash(m.id, S.year, S.week, 'mate') < .5){
+    const x = pick(mates, 'who'), lines = talkGrow(x) >= 4 && x.grade <= m.grade ? T.mateGrow : x.grade > m.grade ? T.older : x.grade < m.grade ? T.younger : T.mate;
+    out.push(pick(lines, 'matesay').replace('{0}', talkName(m, x)));
+  }
+  say(T.inst[inst], 'inst', x => talkInst(x) === inst);
+  say(T.trait[m.trait], 'trait', x => x.trait === m.trait);
+  if(m.stats[weak] < 50) say([`「${STAT_LABEL[weak]}がどうしても苦手で……」`, `「${STAT_LABEL[weak]}、もう少しなんとかしたいです」`], 'weak', x => weakest(x) === weak && x.stats[weak] < 50);
+  read();
+  const here = m.joined === undefined || m.joined < S.year;
+  if(m.grade === 1 && S.week < 10) say(S.members.some(x => x.grade > 1) ? T.freshman : T.freshman.slice(1), 'grade', x => x.grade === 1);
+  if(m.grade === 1 && S.week >= 10) say(T.settled, 'grade', x => x.grade === 1);
+  if(m.grade === 2 && here) say(S.members.some(x => x.grade === 1) ? T.second : T.second.slice(1), 'grade', x => x.grade === 2);
+  if(m.grade === 3) say(S.week >= 8 ? T.senior : here ? T.seniorSpring : null, 'grade', x => x.grade === 3);
+  if(m.title) say(T.title[m.title], 'title', x => x.title === m.title);
+  if(week || S.phase === 'winter') say(T.season[talkMonth()], 'season');
+  if(!out.length) out.push(pick(T.any, 'any'));
+  return out;
 }
 // 個性のある子の、ひと言で言うと
 const characterTag = m => { const c = characterOf(m); return c ? `<span class="tag persona">${c.tag}</span>` : ''; };
-function memberSays(m,pieceId=S.pieceId){
-  // その子だけのひと言が先に出やすい。疲れているときは、そちらを優先する
-  const own=ownSays(m),lines=own.length&&(m.sta??100)>=30&&hash(m.id,S.year,S.week,'own')<.65?own:memberLines(m,pieceId);
-  return lines[Math.floor(hash(m.id, S.year, S.week, 'say') * lines.length)];
+function memberSays(m, pieceId = S.pieceId, stage = false){
+  // その子だけのひと言と、いまの様子の言葉を半分ずつ。週ごとに順に変わるので、同じ言葉が続かない。疲れているときは、疲れの言葉だけ
+  const own = ownSays(m, talkMonth()), lines = own.length && (m.sta ?? 100) >= 30 && hash(m.id, S.year, S.week, 'own') < (stage ? .3 : .5) ? own : memberLines(m, pieceId, stage);
+  return lines[(Math.floor(hash(m.id, S.year, 'say') * lines.length) + S.week) % lines.length];
 }
 function closeMemberNameForm(){
   const form = $('#memberNameForm'); if(!form) return;

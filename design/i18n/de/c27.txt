@@ -232,14 +232,14 @@ ecff004aab „Die Tage bis zum Abschluss sind wie ein Film.“
 04d4d59cb5 „Ich fotografiere gern. Auch Grimassen.“
 122fde951a „Beim Üben sehen alle im Profil toll aus.“
 434d77a8c5 „Fotos aus drei Jahren. Keins kann ich löschen.“
-8b046acecc „Die leisen Stellen mag ich am liebsten.“
+3aaa3ff722 „Die leisen Stellen mag ich am liebsten.“
 637f028d88 „Je leiser es wird, desto genauer hinhören.“
 4396ae000e „Ich mag die Luft, wenn ein Ton verklingt.“
 3a0d70d2c6 „Ich helfe im Laden. Wir verkaufen Fisch.“
 2f89ae0041 „Die Morgenprobe ist ruhiger als der Fischmarkt.“
 92a27d4630 „Bei uns im Laden läuft das Stück auch.“
 981e711ba0 „Wenn ich die Logik verstehe, kann ich es plötzlich.“
-6ecdc8628e „Das Schöne an Musik ist, was man nicht erklären kann.“
+b51ada6ffa „Das Schöne an Musik ist, was man nicht erklären kann.“
 c0250f846d „Genug Logik. Ich spiele jetzt mit Freude.“
 f848045cb5 „Mein Hobby ist, Ramen-Läden zu testen.“
 178fab0dfd „Ramen nach der Probe ist das Beste.“

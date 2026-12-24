@@ -232,14 +232,14 @@ ecff004aab “Những ngày trước khi tốt nghiệp cũng như phim.”
 04d4d59cb5 “Mình thích chụp ảnh. Cả mặt xấu nữa.”
 122fde951a “Lúc tập, ai nhìn nghiêng cũng ngầu.”
 434d77a8c5 “Ảnh ba năm, tấm nào mình cũng không nỡ xóa.”
-8b046acecc “Mình thích nhất những chỗ thật nhẹ.”
+3aaa3ff722 “Mình thích nhất những chỗ thật nhẹ.”
 637f028d88 “Càng yên lặng càng phải lắng tai nghe nhé.”
 4396ae000e “Mình thích bầu không khí lúc tiếng vừa tắt.”
 3a0d70d2c6 “Mình phụ bán hàng. Nhà mình bán cá.”
 2f89ae0041 “Buổi tập sáng còn yên hơn chợ cá.”
 92a27d4630 “Cửa hàng nhà mình cũng mở bài này.”
 981e711ba0 “Hiểu nguyên lý là mình làm được ngay.”
-6ecdc8628e “Cái hay của âm nhạc là lý lẽ không giải thích nổi.”
+b51ada6ffa “Cái hay của âm nhạc là lý lẽ không giải thích nổi.”
 c0250f846d “Thôi lý lẽ. Mình sẽ thổi cho vui.”
 f848045cb5 “Sở thích của mình là đi ăn mì ramen.”
 178fab0dfd “Ramen sau giờ hợp tấu là nhất.”

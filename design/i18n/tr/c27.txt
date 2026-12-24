@@ -232,14 +232,14 @@ ecff004aab “Mezuniyete kadarki günler film gibi.”
 04d4d59cb5 “Fotoğraf çekmeyi severim. Komik yüzleri de.”
 122fde951a “Çalışırken herkes yandan çok havalı.”
 434d77a8c5 “Üç yıllık fotoğraf var, birini bile silemem.”
-8b046acecc “En çok sesin hafiflediği yerleri severim.”
+3aaa3ff722 “En çok sesin hafiflediği yerleri severim.”
 637f028d88 “Sessizleştikçe daha dikkatli dinleyin.”
 4396ae000e “Sesin söndüğü andaki havayı severim.”
 3a0d70d2c6 “Dükkâna yardım ederim. Balıkçıyız.”
 2f89ae0041 “Sabah provası balık halinden daha sessiz.”
 92a27d4630 “Bizim dükkânda da bu parça çalıyor.”
 981e711ba0 “Mantığını anlayınca birden yapabiliyorum.”
-6ecdc8628e “Müziğin güzelliği mantıkla açıklanamayan yanı.”
+b51ada6ffa “Müziğin güzelliği mantıkla açıklanamayan yanı.”
 c0250f846d “Mantık yeter. Artık keyfimce çalacağım.”
 f848045cb5 “Hobim ramen dükkânlarını gezmek.”
 178fab0dfd “Provadan sonra ramen gibisi yok.”

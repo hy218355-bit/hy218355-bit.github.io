@@ -232,14 +232,14 @@ ecff004aab “Hari-hari menuju kelulusan juga seperti film.”
 04d4d59cb5 “Aku suka memotret. Muka lucu juga.”
 122fde951a “Waktu latihan, semua keren dari samping.”
 434d77a8c5 “Foto tiga tahun, tak satu pun bisa kuhapus.”
-8b046acecc “Aku paling suka bagian yang lembut.”
+3aaa3ff722 “Aku paling suka bagian yang lembut.”
 637f028d88 “Makin sunyi, makin pasang telinga, ya.”
 4396ae000e “Aku suka udara saat suara menghilang.”
 3a0d70d2c6 “Aku bantu jaga toko. Keluargaku jual ikan.”
 2f89ae0041 “Latihan pagi lebih tenang daripada pasar ikan.”
 92a27d4630 “Lagu ini juga diputar di toko kami.”
 981e711ba0 “Kalau paham logikanya, aku langsung bisa.”
-6ecdc8628e “Serunya musik ada di luar logika.”
+b51ada6ffa “Serunya musik ada di luar logika.”
 c0250f846d “Cukup logikanya. Aku mau main dengan gembira.”
 f848045cb5 “Hobiku mencoba kedai ramen.”
 178fab0dfd “Ramen sehabis latihan itu paling enak.”

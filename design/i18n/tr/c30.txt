@@ -1,0 +1,427 @@
+5f0d9cbb47 “Kapıyı kapatışımdan ben olduğumu anlıyorlar.”
+dbca0d0985 “Yavaşça oturmazsam sandalye gıcırdıyor.”
+f56207d1d8 “Küçüklerden biri adımı söyledi. Çok sevindim.”
+c222e68e22 “Günaydın deyince sabah başlıyor gibi geliyor.”
+d7f8763449 “Çekingen küçükleri çok iyi anlıyorum.”
+81009ee254 “Artık sizinle heyecanlanmadan konuşabiliyorum.”
+cef328594d “Yanımdaki yeri size ayırdım. Buyurun.”
+08b83c0ebe “Bugün günlüğe ne yazacağım belli.”
+86dea62860 “Geçen yıl ezberlediklerimin hepsi hâlâ aklımda.”
+158865b25e “Acele etmeden, sırayla yapmak bana daha uygun.”
+2e6254e438 “Yıldızlar geçen yıldan daha az.”
+336e0b2436 “Olana kadar gitmeyeceğim yüzümden belli mi?”
+aaf54e7265 “Bu yıl daha hiç geç kalmadım.”
+aceac80813 “Merdivenleri hep ikişer ikişer çıkarım.”
+7d09baf8ab “Beşinci derste artık yerimde duramıyorum.”
+306c7076b7 “Ne, eve gitme vakti mi geldi?”
+829ddcdc2d “Örgülerim artık beş dakikada tamam.”
+ab2d1239bf “Saç ve yemek derken sabah bitiyor.”
+cbce06f213 “Heyecan mı? Geçen yıldan az... yarısı kadar.”
+7b2c38b708 “Sakin görünüyormuşum. Değilim.”
+890df895a1 “Sözümü tuttum. Ninem çok sevindi.”
+89ca1cb646 “Ninemin tatlılarını orkestra da çok seviyor.”
+3647c331a3 “Artık daha az ‘bir daha söyle’ diyorlar.”
+5863307ea3 “Sesim duyulmazsa söyleyin lütfen.”
+c771218bf1 “Bu yıl üç silgi getirdim.”
+48e0ca451a “Sınav notlarımı görmek ister misiniz?”
+c636a7a3a2 “Kalbimin çarpması artık hoşuma gidiyor.”
+60010d92f5 “Müzik odasının kilidini açtığım anı seviyorum.”
+00f4ddd642 “Bu yılki fotoğrafta gözlerim yarı kapalı. Az kalsın.”
+b7d6c1f573 “Çekerken üçe kadar sayın lütfen.”
+725c8a3af9 “Her sınıftan yeni arkadaşlarım oldu!”
+a8b89419dc “Doğum gününüz ne zaman? Not edeyim.”
+25dae9dc74 “İkinci müzik sözlüğümü aldılar.”
+55b706e485 “Bilmediğim bir şey olunca biraz heyecanlanıyorum.”
+ac69566bf7 “Gözlük camlarımı her sabah silerim.”
+ef45f8d2d7 “Kitap okurken bile kulağım müzik odasında.”
+230eebb90a “Sporcu arkadaşlarım da dinlemeye geldi.”
+2e962243f5 “Isınma hareketlerini hiç atlamam.”
+79aaaaffdb “Küçükler havayı saçıma bakıp soruyor.”
+fdc60036ef “Tarağım yine kırıldı.”
+d2856fbb71 “Okulda kaybolmam ayda bire indi.”
+656c935dba “Acele ettikçe daha çok yavaşlıyorum.”
+365a55ea1f “Kız kardeşime nota okumayı öğretiyorum.”
+156c3cfbd4 “Ayağım yine mi oynuyordu?”
+4814bbacb6 “Bu yıl tatlı patates ektim. Bekleyin.”
+2d9be193a7 “Yağmur yağınca tarlamız aklıma geliyor.”
+bd3c62a42d “Bu yıl da pencereler bende. Tahmin ettiğim gibi.”
+b76925f962 “İlk ne çıkaracağımı artık herkes biliyor.”
+9718fc9a54 “Tarife değişti, ben de yeniden ezberledim.”
+2d4fde43e6 “Bir önceki trene binince oturacak yer oluyor.”
+7fcea69ad5 “Bazen küçüklerin yemeğini de hazırlıyorum.”
+ea68124249 “Bugünkü yemeğim pek olmadı.”
+23cabbeaf0 “Yeni gelenlerin isimliklerini bana yazdırdılar.”
+c47b6a1a19 “Özenle yazınca içim sakinleşiyor.”
+5bd009da24 “Küçükler bana kardeşlerim gibi gelmeye başladı.”
+1ecaa9a0c8 “Bizim evde akşam yemeği önce gelenindir.”
+cba16fb6d8 “Erken çıkınca tam vaktinde varıyormuşum.”
+93b03dce46 “Yavaş yürüyünce insan çok şey buluyor.”
+98ded4d7e0 “Sonunda bir teleskop aldım.”
+bda866ad53 “Umarım bu gece hava açık olur.”
+9523cc3ca0 “Geçen yılki notlarıma bakınca yeni şeyler buluyorum.”
+001afcfd93 “Bir daha söyler misiniz? Yazayım.”
+aa5651c41b “Kahkaham yan binadan duyuluyormuş.”
+a28b873f9d “Özür dilerim, aklıma komik bir şey geldi.”
+312182911f “Yolum uzuyor ama eve hep birlikte dönüyoruz.”
+836057b6de “Sohbet ederken istasyon hemen geliyor.”
+285fcd9bc1 “Bir turna artık dokuz saniye.”
+15b7d82159 “Boş kâğıt görünce katlamadan duramıyorum.”
+f40c42aa27 “Bu yıl üç mendilim var.”
+7b3b4b4d9b “Ağlamıyorum. Esnedim.”
+cde761a237 “Şimdi ışıkları da benden istediler.”
+ac46b29e44 “Önce denerim, sonra düşünürüm.”
+bf68b31acd “Mochi notalarımın üstünden kalkmıyor.”
+8bfc381d63 “Formamda kedi tüyü var mı?”
+736fb26409 “Bir düğmeyi üç dakikada dikerim.”
+1ca03c7312 “Kolunuz sökülmüş. Dikeyim mi?”
+302ed140ec “Artık herkesin önünde şarkı söyleyebiliyorum.”
+70277c410e “Sözsüz parçalara bile söz uyduruyorum.”
+84cc4c8c96 “Küçüklerden biri portresini çizmemi istedi.”
+358e49118b “Ah, notadaki o karalama benim.”
+2da9bbf4ee “Kahvaltı etmeyen birine pirinç topu verdim.”
+dd141066ba “Bu sabah kahvaltıda ikinci tabağı yedim.”
+0dbd94abb2 “Vuruş sayarak yürüyünce daha çabuk varıyorum.”
+fe8a36a5cf “Es ne kadar çoksa saymak o kadar zevkli.”
+bf07cdec58 “Modayı takip etmekten vazgeçtim.”
+b1e497ebf8 “Şimdi o mu moda?”
+ca5271c536 “Yılbaşı falında bu yıl da ‘büyük şans’ çıktı.”
+871d263bbc “Yerler değişti, bana yine pencere kenarı çıktı.”
+4d7e0cdcbc “Küçüklerden biriyle kim önce gelecek diye yarışıyoruz.”
+f360c4e673 “Beklemek sorun değil. Bekletmek kötü.”
+b6cb5cb05e “Denize kadar koştum, oradan okula geldim.”
+60f67613b2 “Bu sabah deniz çok sakindi.”
+ca5734ec16 “Bu yıl daha sadece üç kere düştüm.”
+0661fe92d1 “Bu yara bandına aldırmayın.”
+63eb1f08b6 “O kadar enerjiktim ki sesim kısıldı.”
+7e58ed2b85 “Burada! Ah, daha adımı okumadınız mı?”
+41582297ab “Artık sadece dinlemiyorum, konuşuyorum da.”
+153b8a7d93 “Başımı sallıyorsam gerçekten dinliyorumdur.”
+a317c08e66 “Üç günde bırakma huyum geçen yılda kaldı.”
+e33a4bd975 “Bugünü artık işaretleyebilir miyim?”
+d0492cb3f9 “Üzgün olmasam da kroket yerim.”
+6389bfbcc9 “Dün yapamadığım yeri bugün yaptım.”
+9cbdacb67a “Formamın kolları artık neredeyse tam.”
+6ea73f6b6f “Boyum uzamadı mı? Ölçer misiniz?”
+40941fd9e7 “Nota yazılarımı renk renk yapmaya karar verdim.”
+6ae77f888e “Kalemimin ucu kırılınca biraz üzülüyorum.”
+cc3a3d41c1 “Şivemi düzeltecektim, vazgeçtim.”
+d96d778c37 “Şive olduğunun farkında bile değildim.”
+a1c5669820 “Küçüklerin yanında ağaca çıkmamaya çalışıyorum.”
+c53f80deda “Çatıya nasıl çıkılıyor?”
+2ec0c6d6ce “Boğaza iyi gelen bir şeker buldum.”
+6467ba143c “Hangisinden? En çok çilekli seviliyor.”
+97dcf485ca “Çalar saatlerim üç oldu.”
+011de043ac “Şu an yarı uyanığım.”
+c0c6915223 “Mektubum yine okundu. Orkestrayı anlatmıştım.”
+34bf963665 “Dün radyoyu dinlediniz mi?”
+21cb076078 “Müzik odasının önündeki ağaçta yavrular çıktı.”
+7c1a21780e “Çantamda hep bir kuş kitabı var.”
+3d1f132b3f “Bu yıl ikinci güneş kremimdeyim.”
+d5f6ecb1e4 “Güneşli yerimi size vereyim mi?”
+0299177ab8 “Pastanelerin haritasını çıkardım.”
+99f73b712a “Çok çalıştığım gün puding yerim.”
+521dc31fe6 “Unutkan bir küçüğü üç kez kurtardım.”
+7eaf9b9672 “Yarının hazırlığı çoktan tamam.”
+0b36ccbbce “Gün batımı fotoğraflarım yüzü geçti.”
+2162d73623 “Ah, gökyüzünün rengi şimdi çok güzel.”
+afdc0ea256 “Nasıl söylediğimi biraz düşünür oldum.”
+0b6af2fc5b “İyi olanı da açıkça söylerim.”
+45778d1fcd “Kaktüsüm geçen yıldan beri biraz uzadı.”
+5fffdbb75a “Pencere kenarındakine su vermek için erken.”
+e6fda7ecd9 “Arkadaşlarımla dans ettiğim videoya bakmayın.”
+993d3fbdc5 “Özür dilerim, ayaklarım dansa başlamıştı.”
+2b94335d01 “Korku filmine on dakika dayandım.”
+74a2b2c520 “Yol karanlıksa eve biraz hızlı yürüyorum.”
+2ae4e26185 “Şogide ilk kez bir büyüğümü yendim.”
+b52b910fa7 “Hamleyi geri almak yok.”
+fe02959f63 “Bisikletimi artık kendim temizliyorum.”
+ea12f3f2d8 “Bugün rüzgâr arkamdandı, erken geldim.”
+f30f8fd911 “Bayrak yarışı için yine beni istediler.”
+38d6107517 “Koşunca kâkülüm tamamen havaya kalkıyor.”
+c77a126240 “Her sabah herkesin falına da bakıyorum.”
+a0c33012e2 “Bugünün uğurlu rengi maviydi.”
+20ef502e35 “Eskisinden daha az kararsız kalıyorum.”
+cb81f26301 “O mu? Onu yaptım bile.”
+8c38bd6abb “Kakao konusunda titiz oldum.”
+6776fb3bbd “Bu bugünkü ikinci kakaom.”
+8d363df83f “Elime süpürge alınca hâlâ biraz heyecanlanıyorum.”
+1d948381a7 “Kara kedi görünce konuşmadan duramıyorum.”
+527294d924 “Beş dakika erken kalkınca saçıma vakit kaldı.”
+6b8f76a18b “Burası dikilmiş, değil mi? Biliyorum.”
+0eae3cf369 “Bugün üç küçük benimle konuşmak için bekliyor.”
+bff31c31cf “Peki sonra ne oldu?”
+e035b0619c “Filmde hep müziği dinliyorum.”
+dc61680c2b “Film bitince yazıları sonuna kadar izlerim.”
+4dbfa3b231 “Orkestranın fotoğrafçısı ben oldum.”
+c93327fdf6 “Hadi, buraya bakın. ...Çektim.”
+fffa724f56 “Hafif sesin de pek çok çeşidi varmış.”
+acbaba3e74 “Herkesin nefesini tuttuğu anı fark ediyor musunuz?”
+ecc26d534c “Artık balığı daha hızlı ayıklıyorum.”
+17ddef08b9 “Bugün istavrit öneririm.”
+1152657db1 “Teorimi anlattım, küçük uyuyakaldı.”
+5ebe7d6aed “Neden diye düşünmeyi seviyorum.”
+3bde43f4a0 “Küçükleri her zamanki yerime götürdüm.”
+e591b480be “Büyük porsiyon haftada sadece bir kez.”
+d604d1f4c9 “Kâkülümü kendim kestim. Olmadı.”
+9fe74ea079 “Sabahtan beri çok mu kısa kestim diye düşünüyorum.”
+1203da7bb3 “Beden dersinde beyzbolu hâlâ ciddiye alırım.”
+10e52e40f4 “Tezahürat gerekiyorsa her zaman hazırım.”
+77f920a6e7 “Artık oyun müziklerini bile kulağımla takip ediyorum.”
+2940a41c46 “Bugünkü çalışmayla seviye atladım galiba.”
+b3a60043c8 “Beş dakika erken gelen küçükler iki kişi oldu.”
+f5cd5ec675 “Beş dakikada epey iş yapılır.”
+2e42fc40d3 “Gülümsemeyi denedim, küçük irkildi.”
+f3c8b9ef41 “Belli olmuyor ama şu an çok eğleniyorum.”
+caecfb35b4 “Sesinden hangi uçak olduğunu anlamak üzereyim.”
+49f43bedb9 “Ah, uçak izi. Yarın yağmur yağabilir.”
+307dd5a54b “Ablam sonunda çalışmamı övdü.”
+aae24ecdd0 “Ablalarımın alışverişi hep uzun sürer.”
+0c3ec01b38 “Geçen gün kocaman bir balık kaçırdım. Gerçekten.”
+f99c5e0dc8 “Balığa çıktığım için erken kalkmak kolay.”
+5a8368ef14 “Çalgı dolabının arkasını bile temizledim.”
+d2e0c4a611 “Köşelerdeki toz sizi rahatsız etmiyor mu?”
+38f06bc133 “Yağmurlu gün kayıtlarım durmadan artıyor.”
+1bc13a3ca4 “Oluğun sesi oldukça güzeldi.”
+32c7f516e1 “Yalan söyleyecektim, üç saniyede anlaşıldı.”
+fe73b3579c “Bir şey harikaysa harika derim.”
+72bac147ff “Az önceki neredeyse oldu. Neredeyse.”
+773aaecdac “Sırrını sormayın.”
+4f94864261 “Küçüklerin selamı gerçekten çok güzel.”
+6a44525395 “Her şey için teşekkür ederim!”
+10c23e00c5 “Gözlüğümü çıkarınca kim olduğumu soruyorlar.”
+ee32a45c38 “Gözlük bezimi yine unuttum.”
+e418cc3429 “Uyumuyordum. Sadece gözlerim kapalıydı.”
+571ed579e2 “Yemekten sonraki ders en büyük düşmanım.”
+843ddffa4b “Bu yıl adları bir haftada öğrendim.”
+c313af5c3b “Şey... lakabı aklıma geliyor.”
+8ba36cbede “Bunun doğal rengim olduğunu artık herkes biliyor.”
+2b3dcd5b05 “Güneşte daha da açık görünüyor.”
+469dcc0b92 “Kravatı üç seferde bir düzgün bağlıyorum.”
+51b8b62f16 “Bir düğmeyi de yanlış iliklemişim.”
+2e59df7729 “Sabahtan enerjiksin dediler!”
+2de3c225ac “Uykulu olanlara daha yüksek sesle günaydın derim!”
+05bca9274e “Bu yıl hiç uyuyakalmadım. ...Bu hafta yani.”
+f03cb7adef “Şekerleme için en iyi yeri buldum.”
+7c3b16b739 “Sesi birazcık kıstım.”
+d078dc7a5a “Pil bitince dünya fazla sessiz oluyor.”
+f6e37ac30a “Eve yürüyerek dönmek de pek hoş oluyor.”
+295be339ac “Kantinin meşhur ekmeği bu mu?”
+da1abe26a7 “Kütüphanedeki müzik rafının hepsini okudum.”
+8ad7e4681d “Bir sayfa daha... Ah, prova vakti mi geldi?”
+3e01479740 “Kantindeki teyze adımı öğrendi.”
+a838f74cfa “Baksanıza, güzel bir koku yok mu?”
+81af058f3c “Küçüklerden biri bana mektup verdi. Ne yapsam?”
+db4546b3f9 “Aslında sevimli şeyleri de severim.”
+8a8bbb57d5 “Bir küçükle göz göze konuştum. Üç saniye kadar.”
+2851a71f19 “Ş-şey... g-günaydın.”
+e23af11030 “Küçüklerden birine kurdele seçtim.”
+73d3a8bdb5 “Bugün giydiğinizin rengi çok güzel.”
+e727dc0ac7 “Her sabah geçen yılın iki katı koşuyorum!”
+6efad52997 “Yeni ayakkabıyla hemen koşmak istiyorum.”
+2ebf08b4c7 “O sesi küçüklerden biri de gördü galiba.”
+df045d3f3b “Bugün rüzgâr biraz maviydi, değil mi?”
+1a48535106 “Küçüklerin programını da ben tutuyorum.”
+ae950a7bae “Yarınki toplantıyı unutmadınız, değil mi?”
+1c6f422b2b “Bu benim küçüğüm! Bakın, harika biri!”
+85e91f0d53 “Nereye gidiyorsunuz? Ben de geleyim!”
+24f29fb638 “Bu ağırlaştı. ...Fazla büyüdü.”
+e8b8d084ed “Adı mı? ...Hâlâ düşünüyorum.”
+1a955047c3 “Küçükler sık sık yanımda şekerleme yapıyor.”
+a7351738ab “Bugün erikli ve ton balıklı var. Hangisi?”
+4c09323995 “Küçükler gülünce ben de coşuyorum.”
+02caa17c65 “Az önce biraz güldünüz, değil mi?”
+7ff6facff0 “Bir santim uzadım! Geçen aydan beri!”
+ab378868d9 “Yenilmedim. Daha yolun ortasındayım.”
+040ebecfc2 “Üçüncü defterdeyim. Çizimler de arttı.”
+897f507266 “Sesin yüksekliğini ölçebilir miyim?”
+b3b64f6991 “Küçükler yürüyüşümü taklit ediyor.”
+4587cb3884 “Bir şemsiyem daha var.”
+a4793fc2c2 “Küçükler artık çok güzel çay demliyor.”
+1b7f573ce8 “Çay çöpü dik durdu. Bugün güzel bir gün olacak.”
+8d799aa355 “Bugünkü çiçekleri küçüklerden biri seçti.”
+218039748f “Acele etmeyin. Beklerim.”
+31927d0480 “Küçüklerden biri başımı okşadı...”
+b7f3f2abef “Boy sırasında hep en öndeyim! Çok rahat!”
+7afe1d2db5 “Küçükler sonunda benimle konuşmaya başladı.”
+c59ca95848 “Öğle yemeğini biriyle yemek isterdim ama...”
+ee8b4d4c31 “O kadar güldüm ki yan sınıf kızdı.”
+a5b5f6e195 “Koyun taklidimi dinler misiniz?”
+5ab2331aca “Ben mırıldanırken bir küçük ikinci sesi yaptı.”
+86b031fc15 “Az önceki şarkıyı ben uydurdum.”
+98e98505a7 “Çok vurduğum için masama uyarı yapıştırdılar.”
+4b99759eb2 “Kırmızı ışıkta bile ayaklarım dans ediyor.”
+627f3f18c9 “Bulut adlarını artık küçükler benden iyi biliyor.”
+6fb233420f “Bugünkü bulut ekmeğe benziyor. Nefis.”
+b2fb7de1b5 “Küçüklerin cevapları benimkilerden komik.”
+b737bc872c “İpucu mu? Pahalıya patlar.”
+732301360f “Bu yıl kazak örmeyi deniyorum.”
+0456d8bbab “Elim boş kalınca huzursuz oluyorum.”
+52dacddfe2 “Öğle arasında küçüklerle dans ediyorum!”
+87d97d166b “Siz de dans eder misiniz?”
+76fa20b785 “Bu yıl üç kayan yıldız gördüm bile.”
+5f0085f0a0 “Hava bulutlu olsa da yıldızlar orada.”
+26c9da69c4 “Küçükler şakalarıma alışmaya başladı.”
+a50193f346 “Bu doğruydu. ...Galiba.”
+a9e8a954ff “Küçükler benim olduğum yerde toplanıyor.”
+fca7cc5209 “Kapılarda hep başıma dikkat ederim.”
+a6a4be9959 “Tren haritasını artık bakmadan çiziyorum.”
+5967969750 “Özür dilerim, üç kat hızlı mıydı?”
+a14c5455bc “Nota çevirme makinem üçüncü sürüme geldi.”
+bbe3d71266 “Bu vida neredendi acaba...”
+fadd7d305c “Defterim doldu, ben de kâğıt ekledim.”
+b16e28245b “Buyurun, sevimli bir çıkartma.”
+b95a66e093 “Bir küçüğün uçurtması benimkinden yükseğe çıktı.”
+2d41a2e1a7 “Bugün güzel bir rüzgâr gelecek gibi.”
+967275d072 “Şemsiyesiz bir küçükle eve birlikte döndük.”
+9c6f25634d “Yeni şemsiye alınca yağmuru bekliyorum.”
+6796555b25 “Şiirimi gösterdim, bir küçük besteledi.”
+bdb5a38bb3 “Az önceki sözünüz çok güzel. Yazayım.”
+0ff952fdb2 “Bir defter dolusu destek sözüm var!”
+497469a93a “Size de kolay gelsin!”
+592359648d “Artık on kuşun sesini yapabiliyorum.”
+9442c57907 “Az önceki gerçek kuştu.”
+5156052226 “Şimdi üç küçük kuş işliyorum.”
+7f9dc66624 “İplik seçerken zamanı unutuyorum.”
+5570d947bb “Küçüklerden birine zarda yenildim.”
+24adddec18 “Arka arkaya aynı sayı gelirse uğur getirir.”
+a399a59d22 “Artık iki yüz kadar çiçek adı biliyorum.”
+bb87cb20e5 “Müzik odasına çiçek koyabilir miyim?”
+4c42c80ee5 “Küçüklerin yanında korkmuyormuş gibi yapıyorum.”
+350361194a “Az önce arkamızda biri yok muydu?”
+93cf300908 “Küçüklere dalgaları okumayı öğrettim.”
+a92e57fbe3 “Bir gün herkesi memleketimin denizine götüreceğim.”
+02b756f026 “Küçükler hikâyemin devamını bekliyor.”
+acd9749898 “Devamı yarın.”
+af73fda380 “Bu yıl ilk karı ben gördüm.”
+61dae7ed3b “Yazın hep karı düşünüyorum.”
+8523f5dc5f “Okulun merdiveninde nefesim bile kesilmiyor.”
+84fecdd04c “Düz yolda yürümek ne kolay.”
+d3a839d839 “Dün eve gider gitmez uyuyakaldım.”
+00a58327be “Evdekiler sesimin değiştiğini söylüyor.”
+398b5847d9 “Uzun seslerim eskisinden daha uzun sürüyor.”
+8fd40cea0d “Her şeyin tam oturduğu bir an var.”
+3537453535 “Metronomun sesi rüyama bile girdi.”
+4d2efe8359 “Nasıl söyleteceğimi düşünmek epey keyifli.”
+b23911c047 “O zor ölçüyü sonunda geçtim.”
+f1ef643916 “Geçen haftaki provada tüylerim diken diken oldu.”
+9e1790b8dc “Salonda ses çok uzağa gidiyor.”
+ef67c0aaa5 “İyi dinlendim, vücudum hafif.”
+c47129e1b3 “Kendimi kaptırınca sesim tizleşiyor.”
+45932a56eb “Sesim pesleşirse bana işaret verin.”
+7cfc91bd0c “Yine hızlandığımı söylediler.”
+6d75fbe1cd “Girişte hep bir an duraksıyorum.”
+bb385b2d8c “Hafif çalmak çok daha zor.”
+89995359d8 “Bugün her zamankinden güçlü çalacağım.”
+fd1d6bebde “Gösteriden önceki gece gözüme uyku girmiyor.”
+078c916dfa “Seyirci ne kadar çoksa o kadar eğleniyorum.”
+fcd7a510a4 “En iyi yaptığım şey her zamanki gibi çalmak.”
+351baa3573 “Pikolo küçük ama sesi uzağa gider.”
+11eff8bcad “Pikolonun güzel yanı çantaya sığması.”
+d951a8452d “Flüt göründüğünden çok nefes ister.”
+320252d96d “Nefesin açısı değişince sesin rengi de değişir.”
+45f44219fa “Bugünkü kamış iyi çıktı.”
+89b694bed7 “Kamış yapmaya dalınca gece bitiveriyor.”
+d030c04172 “Fagotun pes sesi dede gibi. Çok seviyorum.”
+b5333d1dc8 “Önce herkes ‘fagot’ adını öğrensin isterim.”
+ae472d228d “Küçük bir klarnet ama karakteri güçlü.”
+e374f4eb1d “Tiz sesi tam tutturmak harika bir duygu.”
+66c412e2d3 “Bugün kamışımın keyfi yerinde.”
+3c83a53d8e “Klarnetin pes sesi ağacın içi gibi. Çok seviyorum.”
+b8d614d618 “Bas klarnet herkesi alttan destekler.”
+d74661d353 “Pes sesi uzatınca yer titriyor.”
+c3b9909c4f “Saksafonun parladığı yerde gülümsüyorum.”
+a3baaf6af0 “Askımın boyu konusunda titizim.”
+fe6d6f1eca “Tenorda hem söylemeyi hem desteklemeyi seviyorum.”
+74a8d25128 “Sesimin diğerlerine karıştığı anı seviyorum.”
+3efe8462dd “Bariton saksafona sarılınca içim rahatlıyor.”
+e50cb35c66 “Büyük olduğu için köşelerde dikkat ediyorum.”
+0846c74765 “Çok duyuluyoruz, hatalarımız da öyle.”
+187150b2b0 “Dudaklar yorulur, dinlenmek de çalışmaktır.”
+d89e1e2254 “Kornoda diğerlerini dinlemezsen kaçırırsın.”
+39ad74f865 “Zayıf vuruşları bile havalı çalmak istiyorum.”
+2ac45f8eab “Sürgü gözle değil, kulakla ayarlanır.”
+8f8e3dde99 “Önümdekine çarpmamaya dikkat ediyorum.”
+5efa69ab84 “En pes sesler karnıma kadar titriyor.”
+17d56ab868 “Tek notada bütün nefesim bitiyor.”
+08612075ce “Eufonyumun sesi yumuşak diyorlar.”
+a567d0f739 “Eufonyum hem öne çıkar hem eşlik eder.”
+bfcd3fb76c “Tubaya sarılınca önümü göremiyorum.”
+3df3259535 “Herkesin sesini en alttan taşıyorum.”
+65d0a302a2 “Tek yaylı çalgı biziz. Biraz özel.”
+d09ea4e750 “Tel çeken parmaklarım gitgide sertleşiyor.”
+2d9402bc3b “Tek bir vuruş için durmadan sayıyorum.”
+179e58853d “Çalgı değiştirme sıramı yere işaretledim.”
+7908c1ebf9 “Bagetlerim hep çantamda.”
+d34f91ccd1 “Yılbaşında fazla yedim.”
+92f5e8ec25 “Üç gün çalmayınca ses kaçıp gidiyor.”
+bc25c89d96 “Bahar çok yakın.”
+9448122278 “Acaba şimdi kimler gelecek?”
+471eda7b3e “Yeni notaların kokusu çok güzel.”
+0eeee9aa60 “Notalarımın arasında kiraz çiçeği vardı.”
+7faa583557 “Yeni sınıfa daha alışamadım.”
+426d7a2351 “Tatil ödevlerim hâlâ duruyor...”
+edb5976e96 “Pencereyi açınca rüzgâr çok güzel geliyor.”
+d7a482fb5a “Yağmurlu günde çalgılar da biraz keyifsiz.”
+974c899a2a “Saçım da notalarım da nemlendi.”
+5620ec9c83 “Sanki ağustos böcekleriyle prova yapıyoruz.”
+399e401785 “Yaz tatilinde de her gün buradayım.”
+1cfc3ee968 “Bu üçüncü şişe soğuk çayım.”
+20cf0a4432 “Ödevleri sonra düşünürüm.”
+e7d9d59d46 “Tatildeyiz ama herkesi her gün görüyorum.”
+ac4c1ae794 “Akşam rüzgârı serinledi.”
+06790427f7 “Günler kısalınca biraz hüzünleniyorum.”
+0b0e3621fc “Buraya sonbahar çiçeklerinin kokusu geliyor.”
+b0337578bc “Közde tatlı patates mevsimi yaklaştı.”
+d5025c06ab “Soğukta çalgıların ısınması uzun sürüyor.”
+c4bb60a55d “Eldivenlerimi çıkardım.”
+4df271aa56 “Gösteri haftaya, ne çabuk.”
+4c684c4741 “Gösteri kıyafetim çoktan hazır.”
+76d712766a “O yeri bir kez daha denemek istiyorum.”
+36d8ee0500 “Bugünkü ayakkabılarımı güzelce parlattım.”
+1742dc7944 “Annem dinlemeye geleceğini söyledi.”
+c10b67b982 “Vakit geldi. ...Derin nefes, derin nefes.”
+d43cdfde88 “Geçen haftaki gösteri hâlâ kulağımda.”
+18581aac80 “Arkadaşlarım harika olduğumuzu söyledi.”
+6d45205b4a “Yarışma haftaya. Her gün takvime bakıyorum.”
+fc6913578b “Buraya kadar geldik. Artık tadını çıkaralım.”
+4e9bcadf32 “Sabahtan beri parmaklarım oynuyor.”
+117f56e257 “Belgeyi her görüşümde gülümsüyorum.”
+b4141459f3 “Hâlâ rüya gibi.”
+7a81e109b7 “Sonuç sonuçtur. Sıradakine bakalım.”
+5638d9e02f “Üzgünüm ama başım dik.”
+d6c010a344 “Bir an önce provaya dönsem. Sınavdan iyidir.”
+c338cc36da “İngilizce kelimeler nota gibi görünmeye başladı.”
+43ec2870ae “Kampta gece kimse uyuyamıyor.”
+17a58434e3 “Kahvaltıda üç kâse pilav yedim.”
+f043abd6f5 “Bu yıl göz açıp kapayıncaya kadar geçti.”
+3937bbb2d6 “Kutlamayı nerede yapıyoruz?”
+a989c0a388 “Müzik odasının anahtarı neredeydi?”
+398ea89a30 “Orkestra olduğu için okula gelmek güzel.”
+e48e4f0fc2 “Büyüklerden sayılmak hâlâ biraz utandırıyor.”
+8dcc783edd “Geçen yıl bu zamanlar tek bir ses bile zordu.”
+e70e3a92e5 “‘Son kez’ demek istemiyorum henüz.”
+8f4998a43a “Birinci sınıftaki fotoğraflarımı göstermem.”
+2f672bf179 “Başkan denmesine hâlâ alışamadım.”
+3807a6b3d1 “Şefliği aynanın önünde çalışıyorum.”
+c31c228835 “Bizim grupta bu aralar herkesin yüzü gülüyor.”
+9dc6b5b615 “Şimdi yedekteyim ama vazgeçmedim.”
+073e75cb60 “Dışarıdan dinleyince çok şey öğreniliyor.”
+b9cbe5fbbe “Her notanın adını yazasım geliyor.”
+f67b54d491 “Gözümü kapatsam da notaları görüyorum.”
+3e15bf2905 “{0}: bu sesi hep örnek alıyorum.”
+4554b5edd0 “{0} bana çalışmanın püf noktasını öğretti.”
+4aba797fae “{0} ile çalışırken ben de çok şey öğrendim.”
+3de0d6ab80 “Her sabah {0} ile çalışıyorum.”
+8875e643e5 “{0} yanımdayken içim rahat.”
+d66118add0 “{0} beni geçsin istemem doğrusu.”
+aaab72fe15 “{0} son zamanlarda çok daha iyi çalıyor, değil mi?”
+ccb52c36da “Bugün neyle başlıyoruz?”
+7a4f951763 “Bir saat daha rahat çalışırım.”
+22604d02e1 “Müzik odasının bu saatini seviyorum.”
+a4e6d41141 “Bugün nasılsınız?”
+72e52eb3c0 “Sahne sandığımdan daha aydınlıkmış.”
+cccacc1ef1 “Seyircilerin yüzünü gördüm.”
+9a49a9d279 “Bugünkü sesi unutmak istemiyorum.”
+18eb2986a7 “Az önce yanımdakiyle göz göze geldik.”
+39c253758c “Ellerimin titremesi geçti.”
+309bf8f70f “Bitmesini hiç istemiyorum.”

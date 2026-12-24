@@ -1,0 +1,427 @@
+5f0d9cbb47 „Man erkennt mich daran, wie ich die Tür schließe.“
+dbca0d0985 „Wenn ich mich nicht sanft setze, knarrt der Stuhl.“
+f56207d1d8 „Eine Neue hat mich beim Namen genannt. Das hat mich gefreut.“
+c222e68e22 „Wenn ich Guten Morgen sage, fängt der Tag erst richtig an.“
+d7f8763449 „Schüchterne Neue verstehe ich nur zu gut.“
+81009ee254 „Mit Ihnen kann ich jetzt ohne Herzklopfen reden.“
+cef328594d „Der Platz neben mir ist für Sie frei. Bitte.“
+08b83c0ebe „Ich weiß schon, was heute ins Tagebuch kommt.“
+86dea62860 „Was ich letztes Jahr gelernt habe, weiß ich noch alles.“
+158865b25e „Ohne Eile, eins nach dem anderen, das liegt mir mehr.“
+2e6254e438 „Weniger Sternchen als letztes Jahr.“
+336e0b2436 „Sieht man mir an, dass ich erst gehe, wenn es klappt?“
+aaf54e7265 „Dieses Jahr war ich noch kein einziges Mal zu spät.“
+aceac80813 „Treppen nehme ich immer zwei Stufen auf einmal.“
+7d09baf8ab „Ab der fünften Stunde werde ich schon zappelig.“
+306c7076b7 „Was, schon Zeit, nach Hause zu gehen?“
+829ddcdc2d „Die Zöpfe schaffe ich jetzt in fünf Minuten.“
+ab2d1239bf „Haare und Pausenbrot, damit ist mein Morgen voll.“
+cbce06f213 „Nervös? Weniger als letztes Jahr ... etwa halb so sehr.“
+7b2c38b708 „Man sagt, ich wirke ruhig. Bin ich nicht.“
+890df895a1 „Versprechen gehalten. Oma hat sich riesig gefreut.“
+89ca1cb646 „Omas Süßigkeiten kommen in der Band gut an.“
+3647c331a3 „‚Sag das noch mal‘ höre ich immer seltener.“
+5863307ea3 „Wenn Sie mich nicht hören, sagen Sie es ruhig.“
+c771218bf1 „Dieses Jahr habe ich drei Radiergummis dabei.“
+48e0ca451a „Wollen Sie meine Notizen für den Test sehen?“
+c636a7a3a2 „Langsam macht mir das Herzklopfen sogar Spaß.“
+60010d92f5 „Ich liebe den Moment, wenn ich den Musikraum aufschließe.“
+00f4ddd642 „Auf dem Foto sind meine Augen halb zu. Fast geschafft.“
+b7d6c1f573 „Zählen Sie bitte bis drei, bevor Sie abdrücken.“
+725c8a3af9 „Ich habe jetzt Freunde in allen Jahrgängen!“
+a8b89419dc „Wann haben Sie Geburtstag? Ich schreibe es auf.“
+25dae9dc74 „Ich habe ein zweites Musiklexikon bekommen.“
+55b706e485 „Etwas nicht zu wissen finde ich ein bisschen aufregend.“
+ac69566bf7 „Meine Brille putze ich jeden Morgen.“
+ef45f8d2d7 „Selbst beim Lesen lausche ich zum Musikraum hinüber.“
+230eebb90a „Meine Freunde aus dem Sport waren auch zum Zuhören da.“
+2e962243f5 „Aufwärmen gehört für mich fest dazu.“
+79aaaaffdb „Die Neuen lesen an meinen Haaren das Wetter ab.“
+fdc60036ef „Schon wieder ein Kamm kaputt.“
+d2856fbb71 „Ich verlaufe mich in der Schule nur noch einmal im Monat.“
+656c935dba „Je mehr ich mich beeile, desto langsamer werde ich.“
+365a55ea1f „Ich bringe meiner kleinen Schwester das Notenlesen bei.“
+156c3cfbd4 „Hat mein Fuß schon wieder gewippt?“
+4814bbacb6 „Dieses Jahr habe ich Süßkartoffeln gepflanzt. Warten Sie ab.“
+2d9be193a7 „Wenn es regnet, denke ich an unsere Felder.“
+bd3c62a42d „Ich mache auch dieses Jahr die Fenster zu. War ja klar.“
+b76925f962 „Alle wissen schon, was ich zuerst zeige.“
+9718fc9a54 „Der Fahrplan ist neu, also habe ich ihn neu gelernt.“
+2d4fde43e6 „Einen Zug früher, und man bekommt einen Sitzplatz.“
+7fcea69ad5 „Manchmal mache ich das Essen für die Neuen gleich mit.“
+ea68124249 „Mein Essen ist heute nicht so gut gelungen.“
+23cabbeaf0 „Ich durfte die Namensschilder der Neuen schreiben.“
+c47b6a1a19 „Sorgfältig zu schreiben macht mich ruhig.“
+5bd009da24 „Die Neuen kommen mir langsam vor wie meine Brüder.“
+1ecaa9a0c8 „Bei uns gilt beim Abendessen: Wer zuerst kommt, isst zuerst.“
+cba16fb6d8 „Wenn ich früh losgehe, passt es genau. Das weiß ich jetzt.“
+93b03dce46 „Wer langsam geht, entdeckt so einiges.“
+98ded4d7e0 „Ich habe mir endlich ein Teleskop gekauft.“
+bda866ad53 „Hoffentlich ist es heute Nacht klar.“
+9523cc3ca0 „In den Notizen vom letzten Jahr entdecke ich viel Neues.“
+001afcfd93 „Können Sie das noch mal sagen? Ich schreibe mit.“
+aa5651c41b „Mein Lachen hört man angeblich bis ins Nachbargebäude.“
+a28b873f9d „Entschuldigung, mir ist etwas Lustiges eingefallen.“
+312182911f „Es ist ein Umweg, aber ich gehe mit allen zusammen heim.“
+836057b6de „Beim Reden ist man im Nu am Bahnhof.“
+285fcd9bc1 „Ein Kranich in neun Sekunden, inzwischen.“
+15b7d82159 „Sehe ich Papier, muss ich es falten.“
+f40c42aa27 „Dieses Jahr habe ich drei Taschentücher dabei.“
+7b3b4b4d9b „Ich weine nicht. Ich habe nur gegähnt.“
+cde761a237 „Jetzt soll ich auch noch das Licht machen.“
+ac46b29e44 „Erst mal ausprobieren, dann nachdenken.“
+bf68b31acd „Mochi geht einfach nicht von meinen Noten runter.“
+8bfc381d63 „Sind Katzenhaare an meiner Uniform?“
+736fb26409 „Einen Knopf nähe ich in drei Minuten an.“
+1ca03c7312 „Ihr Ärmel geht auf. Soll ich ihn flicken?“
+302ed140ec „Ich kann jetzt sogar vor allen singen.“
+70277c410e „Auch zu Stücken ohne Text denke ich mir einen Text aus.“
+84cc4c8c96 „Eine Neue wollte von mir gezeichnet werden.“
+358e49118b „Oh, die Kritzelei in den Noten ist von mir.“
+2da9bbf4ee „Ich habe jemandem ohne Frühstück ein Reisbällchen gegeben.“
+dd141066ba „Heute früh habe ich Nachschlag genommen.“
+0dbd94abb2 „Wenn ich beim Gehen Takte zähle, bin ich schneller da.“
+fe8a36a5cf „Je mehr Pausen, desto mehr Spaß macht das Zählen.“
+bf07cdec58 „Trends hinterherlaufen? Habe ich aufgegeben.“
+b1e497ebf8 „Ach, ist das gerade in?“
+ca5271c536 „Beim Neujahrslos hatte ich wieder ‚großes Glück‘.“
+871d263bbc „Neue Sitzordnung, und wieder ein Fensterplatz.“
+4d7e0cdcbc „Eine Neue und ich wetten, wer zuerst da ist.“
+f360c4e673 „Warten macht mir nichts. Warten lassen schon.“
+b6cb5cb05e „Ich bin zum Meer gelaufen und dann direkt zur Schule.“
+60f67613b2 „Heute früh war das Meer ganz still.“
+ca5734ec16 „Dieses Jahr bin ich erst dreimal hingefallen.“
+0661fe92d1 „Achten Sie nicht auf das Pflaster.“
+63eb1f08b6 „Ich war so munter, dass meine Stimme weg ist.“
+7e58ed2b85 „Hier! Oh, ich war noch gar nicht dran?“
+41582297ab „Ich höre nicht nur zu, ich rede jetzt auch mit.“
+153b8a7d93 „Wenn ich nicke, höre ich wirklich zu.“
+a317c08e66 „Nach drei Tagen aufgeben? Das war letztes Jahr.“
+e33a4bd975 „Darf ich den Kreis für heute schon machen?“
+d0492cb3f9 „Kroketten esse ich auch, wenn ich nicht traurig bin.“
+6389bfbcc9 „Was gestern nicht ging, ging heute.“
+9cbdacb67a „Die Ärmel passen langsam genau.“
+6ea73f6b6f „Bin ich nicht gewachsen? Können Sie mal messen?“
+40941fd9e7 „Meine Notizen mache ich jetzt in Farben.“
+6ae77f888e „Wenn die Mine bricht, bin ich kurz geknickt.“
+cc3a3d41c1 „Ich wollte mir den Dialekt abgewöhnen. Dann doch nicht.“
+d96d778c37 „Dass das Dialekt war, habe ich gar nicht gemerkt.“
+a1c5669820 „Vor den Neuen klettere ich lieber nicht auf Bäume.“
+c53f80deda „Wie kommt man eigentlich aufs Dach?“
+2ec0c6d6ce „Ich habe Bonbons gefunden, die dem Hals guttun.“
+6467ba143c „Welche Sorte? Erdbeere ist am beliebtesten.“
+97dcf485ca „Ich habe jetzt drei Wecker.“
+011de043ac „Im Moment bin ich etwa halb wach.“
+c0c6915223 „Mein Brief kam wieder im Radio. Es ging um die Band.“
+34bf963665 „Haben Sie gestern Radio gehört?“
+21cb076078 „Im Baum vor dem Musikraum sind Küken geschlüpft.“
+7c1a21780e „In meiner Tasche ist immer ein Vogelbuch.“
+3d1f132b3f „Das ist schon meine zweite Sonnencreme dieses Jahr.“
+d5f6ecb1e4 „Möchten Sie meinen Platz in der Sonne?“
+0299177ab8 „Ich habe eine Karte aller Konditoreien gezeichnet.“
+99f73b712a „Nach einem harten Tag gibt es Pudding. Immer.“
+521dc31fe6 „Dreimal habe ich schon einer Vergesslichen ausgeholfen.“
+7eaf9b9672 „Für morgen ist schon alles gepackt.“
+0b36ccbbce „Ich habe schon über hundert Fotos vom Abendrot.“
+2162d73623 „Oh, der Himmel hat gerade eine schöne Farbe.“
+afdc0ea256 „Ich überlege jetzt ein bisschen, wie ich etwas sage.“
+0b6af2fc5b „Was gut war, sage ich genauso deutlich.“
+45778d1fcd „Mein Kaktus ist seit letztem Jahr etwas gewachsen.“
+5fffdbb75a „Der am Fenster braucht noch kein Wasser.“
+e6fda7ecd9 „Das Tanzvideo mit meinen Freundinnen sehen Sie bitte nicht an.“
+993d3fbdc5 „Entschuldigung, meine Füße haben schon getanzt.“
+2b94335d01 „Zehn Minuten Gruselfilm habe ich ausgehalten.“
+74a2b2c520 „Wenn der Heimweg dunkel ist, gehe ich etwas schneller.“
+2ae4e26185 „Im Shogi habe ich zum ersten Mal eine Ältere geschlagen.“
+b52b910fa7 „Zurücknehmen gilt nicht.“
+fe02959f63 „Mein Fahrrad putze ich jetzt selbst.“
+ea12f3f2d8 „Heute hatte ich Rückenwind und war früh da.“
+f30f8fd911 „Ich soll wieder bei der Staffel mitlaufen.“
+38d6107517 „Beim Laufen steht mein Pony senkrecht.“
+c77a126240 „Jeden Morgen lese ich allen ihr Horoskop vor.“
+a0c33012e2 „Die Glücksfarbe heute war Blau.“
+20ef502e35 „Ich zögere nicht mehr so lange wie früher.“
+cb81f26301 „Das? Das habe ich schon erledigt.“
+8c38bd6abb „Bei Kakao bin ich richtig wählerisch geworden.“
+6776fb3bbd „Das ist heute schon mein zweiter Kakao.“
+8d363df83f „Mit einem Besen in der Hand werde ich noch immer kribbelig.“
+1d948381a7 „Schwarze Katzen muss ich einfach ansprechen.“
+527294d924 „Fünf Minuten früher auf, und die Haare sitzen.“
+6b8f76a18b „Hier steht was ab, oder? Ich weiß.“
+0eae3cf369 „Heute wollen gleich drei Neue mit mir reden.“
+bff31c31cf „Und dann? Wie ging es aus?“
+e035b0619c „Im Kino höre ich nur auf die Musik.“
+dc61680c2b „Den Abspann sehe ich immer bis zum Schluss.“
+4dbfa3b231 „Ich bin jetzt die Fotografin der Band.“
+c93327fdf6 „So, hierher schauen. ... Im Kasten.“
+fffa724f56 „Ich weiß jetzt, dass es viele Arten von leise gibt.“
+acbaba3e74 „Merken Sie, wenn alle den Atem anhalten?“
+ecc26d534c „Fische ausnehmen geht schneller als früher.“
+17ddef08b9 „Heute empfehle ich die Makrele.“
+1152657db1 „Ich habe meine Theorie erklärt, und der Neue schlief ein.“
+5ebe7d6aed „Ich frage mich gern, warum etwas so ist.“
+3bde43f4a0 „Ich war mit den Neuen in meinem Stammlokal.“
+e591b480be „Die große Portion gibt es nur einmal pro Woche.“
+d604d1f4c9 „Ich habe meinen Pony selbst geschnitten. Ging schief.“
+9fe74ea079 „Seit heute früh denke ich, er ist zu kurz geworden.“
+1203da7bb3 „Nur Baseball im Sport nehme ich immer noch ernst.“
+10e52e40f4 „Wenn jemand rufen soll, bin ich bereit.“
+77f920a6e7 „Auch bei Spielen verfolge ich jetzt die Musik.“
+2940a41c46 „Heute bin ich bestimmt ein Level aufgestiegen.“
+b3a60043c8 „Zwei Neue kommen jetzt schon fünf Minuten früher.“
+f5cd5ec675 „In fünf Minuten schafft man erstaunlich viel.“
+2e42fc40d3 „Ich habe gelächelt. Der Neue ist erschrocken.“
+f3c8b9ef41 „Man sieht es nicht, aber ich habe gerade richtig Spaß.“
+caecfb35b4 „Am Klang erkenne ich fast schon, welches Flugzeug es ist.“
+49f43bedb9 „Oh, ein Kondensstreifen. Morgen regnet es vielleicht.“
+307dd5a54b „Meine Schwester hat endlich mein Üben gelobt.“
+aae24ecdd0 „Meine Schwestern brauchen beim Einkaufen ewig.“
+0c3ec01b38 „Neulich ist mir ein Großer entwischt. Ehrlich.“
+f99c5e0dc8 „Dank dem Angeln macht mir frühes Aufstehen nichts aus.“
+5a8368ef14 „Ich habe sogar hinter dem Instrumentenregal geputzt.“
+d2e0c4a611 „Stört Sie der Staub in den Ecken nicht?“
+38f06bc133 „Ich habe immer mehr Aufnahmen von Regentagen.“
+1bc13a3ca4 „Die Regenrinne klang richtig gut.“
+32c7f516e1 „Ich wollte lügen. Nach drei Sekunden war ich ertappt.“
+fe73b3579c „Wenn etwas toll ist, sage ich, dass es toll ist.“
+72bac147ff „Das hat fast geklappt. Fast.“
+773aaecdac „Fragen Sie nicht nach dem Trick.“
+4f94864261 „Die Neuen grüßen wirklich toll.“
+6a44525395 „Vielen Dank für alles, immer!“
+10c23e00c5 „Ohne Brille fragt man mich, wer ich bin.“
+ee32a45c38 „Brillentuch schon wieder vergessen.“
+e418cc3429 „Ich habe nicht geschlafen. Nur die Augen zugemacht.“
+571ed579e2 „Unterricht nach dem Mittagessen ist mein größter Feind.“
+843ddffa4b „Dieses Jahr kannte ich alle Namen nach einer Woche.“
+c313af5c3b „Äh ... der Spitzname fällt mir ein.“
+8ba36cbede „Dass das meine Naturfarbe ist, wissen inzwischen alle.“
+2b3dcd5b05 „In der Sonne wirken sie noch heller.“
+469dcc0b92 „Jeder dritte Krawattenknoten gelingt mir.“
+51b8b62f16 „Ein Knopf war auch verrutscht.“
+2e59df7729 „Eine Neue meinte, ich bin schon morgens so munter!“
+2de3c225ac „Wer müde aussieht, bekommt ein extra lautes Hallo!“
+05bca9274e „Dieses Jahr nie verschlafen. ... Also, diese Woche.“
+f03cb7adef „Ich habe den besten Platz für ein Nickerchen gefunden.“
+7c3b16b739 „Ich habe es ein klein wenig leiser gestellt.“
+d078dc7a5a „Ist der Akku leer, ist die Welt viel zu still.“
+f6e37ac30a „Zu Fuß nach Hause zu gehen ist auch sehr schön.“
+295be339ac „Ist das das berühmte Brot vom Schulkiosk?“
+da1abe26a7 „Ich habe das ganze Musikregal der Bibliothek gelesen.“
+8ad7e4681d „Noch eine Seite ... Oh, ist schon Probe?“
+3e01479740 „Die Frau vom Schulkiosk kennt jetzt meinen Namen.“
+a838f74cfa „Sagen Sie, riecht es hier nicht gut?“
+81af058f3c „Eine Neue hat mir einen Brief gegeben. Was mache ich jetzt?“
+db4546b3f9 „Eigentlich mag ich auch niedliche Sachen.“
+8a8bbb57d5 „Ich habe einer Neuen in die Augen gesehen. Drei Sekunden.“
+2851a71f19 „Ä-ähm ... g-guten Morgen.“
+e23af11030 „Ich habe für eine Neue das Haarband ausgesucht.“
+73d3a8bdb5 „Die Farbe, die Sie heute tragen, ist schön.“
+e727dc0ac7 „Ich laufe jeden Morgen doppelt so weit wie letztes Jahr!“
+6efad52997 „Mit neuen Schuhen will ich sofort loslaufen.“
+2ebf08b4c7 „Ich glaube, eine Neue hat den Klang auch gesehen.“
+df045d3f3b „Der Wind war heute ein bisschen blau, oder?“
+1a48535106 „Ich behalte auch die Termine der Neuen im Blick.“
+ae950a7bae „Sie haben die Besprechung morgen nicht vergessen, oder?“
+1c6f422b2b „Das ist mein Neuer! Sehen Sie mal, der ist super!“
+85e91f0d53 „Wohin gehen Sie? Ich komme mit!“
+24f29fb638 „Er ist schwer geworden. ... Zu viel gewachsen.“
+e8b8d084ed „Sein Name? ... Ich überlege noch.“
+1a955047c3 „Die Neuen halten oft neben mir ein Nickerchen.“
+a7351738ab „Heute gibt es Pflaume oder Thunfisch. Was möchten Sie?“
+4c09323995 „Wenn die Neuen lachen, werde ich übermütig.“
+02caa17c65 „Sie haben gerade ein bisschen gelacht, oder?“
+7ff6facff0 „Einen Zentimeter gewachsen! Seit letztem Monat!“
+ab378868d9 „Ich habe nicht verloren. Ich bin noch nicht fertig.“
+040ebecfc2 „Ich bin beim dritten Heft. Mit mehr Skizzen.“
+897f507266 „Darf ich kurz die Tonhöhe messen?“
+b3b64f6991 „Die Neuen machen meinen Gang nach.“
+4587cb3884 „Ich hätte noch einen zweiten Schirm.“
+a4793fc2c2 „Die Neuen kochen inzwischen einen feinen Tee.“
+1b7f573ce8 „Ein Teestängel schwimmt aufrecht. Das wird ein guter Tag.“
+8d799aa355 „Die Blumen heute hat eine Neue ausgesucht.“
+218039748f „Lassen Sie sich Zeit. Ich warte.“
+31927d0480 „Eine Neue hat mir den Kopf getätschelt ...“
+b7f3f2abef „Nach Größe bin ich immer ganz vorn! Sehr praktisch!“
+7afe1d2db5 „Die Neuen sprechen mich endlich an.“
+c59ca95848 „Ich würde mittags gern mit jemandem essen, aber ...“
+ee8b4d4c31 „Ich habe so gelacht, dass sich die Nachbarklasse beschwert hat.“
+a5b5f6e195 „Wollen Sie mein Schaf hören?“
+5ab2331aca „Zu meinem Summen hat eine Neue die zweite Stimme gesungen.“
+86b031fc15 „Das Lied gerade habe ich mir ausgedacht.“
+98e98505a7 „Vor lauter Klopfen klebt jetzt ein Zettel auf meinem Tisch.“
+4b99759eb2 „Sogar an der Ampel tanzen meine Füße.“
+627f3f18c9 „Die Neuen kennen mehr Wolkennamen als ich.“
+6fb233420f „Die Wolke heute sieht aus wie Brot. Lecker.“
+b2fb7de1b5 „Die Antworten der Neuen sind lustiger als meine.“
+b737bc872c „Ein Tipp? Der ist teuer.“
+732301360f „Dieses Jahr wage ich mich an einen Pullover.“
+0456d8bbab „Mit leeren Händen werde ich unruhig.“
+52dacddfe2 „In der Pause tanze ich mit den Neuen!“
+87d97d166b „Tanzen Sie mit?“
+76fa20b785 „Dieses Jahr habe ich schon drei Sternschnuppen gesehen.“
+5f0085f0a0 „Auch wenn es bewölkt ist, sind die Sterne da.“
+26c9da69c4 „Die Neuen gewöhnen sich an meine Witze.“
+a50193f346 „Das eben war wahr. ... Glaube ich.“
+a9e8a954ff „Die Neuen treffen sich immer da, wo ich stehe.“
+fca7cc5209 „An Türen passe ich immer auf meinen Kopf auf.“
+a6a4be9959 „Den Streckenplan zeichne ich jetzt aus dem Kopf.“
+5967969750 „Entschuldigung, war das gerade dreifaches Tempo?“
+a14c5455bc „Mein Notenwender ist schon bei Version drei.“
+bbe3d71266 „Wo gehörte diese Schraube noch mal hin ...?“
+fadd7d305c „Mein Kalender war voll, also habe ich Seiten eingeklebt.“
+b16e28245b „Hier, ein süßer Sticker für Sie.“
+b95a66e093 „Der Drachen eines Neuen flog höher als meiner.“
+2d41a2e1a7 „Heute kommt bestimmt guter Wind.“
+967275d072 „Ich habe meinen Schirm mit einer Neuen geteilt.“
+9c6f25634d „Mit einem neuen Schirm freue ich mich auf Regen.“
+6796555b25 „Eine Neue hat mein Gedicht vertont.“
+bdb5a38bb3 „Das haben Sie schön gesagt. Ich schreibe es auf.“
+0ff952fdb2 „Ich habe ein ganzes Heft voller Anfeuerungen!“
+497469a93a „Sie schaffen das auch!“
+592359648d „Ich kann jetzt zehn Vogelstimmen.“
+9442c57907 „Das eben war ein echter Vogel.“
+5156052226 „Diesmal sticke ich drei Vögel.“
+7f9dc66624 „Beim Garnaussuchen vergesse ich die Zeit.“
+5570d947bb „Ich habe beim Würfeln gegen einen Neuen verloren.“
+24adddec18 „Zweimal die gleiche Zahl bringt Glück.“
+a399a59d22 „Ich kenne schon gut zweihundert Blumennamen.“
+bb87cb20e5 „Darf ich Blumen in den Musikraum stellen?“
+4c42c80ee5 „Vor den Neuen tue ich so, als hätte ich keine Angst.“
+350361194a „War da gerade jemand hinter uns?“
+93cf300908 „Ich habe den Neuen gezeigt, wie man Wellen liest.“
+a92e57fbe3 „Irgendwann will ich allen das Meer meiner Heimat zeigen.“
+02b756f026 „Die Neuen warten auf den Rest meiner Geschichte.“
+acd9749898 „Fortsetzung folgt morgen.“
+af73fda380 „Den ersten Schnee dieses Jahr habe ich zuerst entdeckt.“
+61dae7ed3b „Im Sommer denke ich nur an Schnee.“
+8523f5dc5f „Bei der Schultreppe komme ich nicht mal außer Atem.“
+84fecdd04c „Auf ebenen Wegen läuft es sich leicht.“
+d3a839d839 „Gestern bin ich zu Hause sofort eingeschlafen.“
+00a58327be „Daheim sagen sie, ich klinge anders als früher.“
+398b5847d9 „Meine langen Töne halten länger als früher.“
+8fd40cea0d „Es gibt einen Moment, da passt alles genau zusammen.“
+3537453535 „Das Metronom höre ich schon im Traum.“
+4d2efe8359 „Zu überlegen, wie man es singen lässt, macht Spaß.“
+b23911c047 „Den schweren Takt habe ich endlich geschafft.“
+f1ef643916 „Bei der Probe letzte Woche hatte ich Gänsehaut.“
+9e1790b8dc „Im Saal trägt der Klang richtig weit.“
+ef67c0aaa5 „Ich habe mich gut ausgeruht und fühle mich leicht.“
+c47129e1b3 „Wenn ich im Eifer bin, werde ich immer höher.“
+45932a56eb „Wenn ich zu tief werde, geben Sie mir ein Zeichen.“
+7cfc91bd0c „Schon wieder hieß es, ich eile.“
+6d75fbe1cd „Beim Einsatz zögere ich immer kurz.“
+bb385b2d8c „Leise spielen ist viel schwerer.“
+89995359d8 „Heute spiele ich lauter als sonst.“
+fd1d6bebde „In der Nacht vor dem Auftritt liege ich hellwach im Bett.“
+078c916dfa „Je mehr Publikum, desto mehr Spaß habe ich.“
+fcd7a510a4 „So spielen wie immer kann ich am besten.“
+351baa3573 „Das Piccolo ist klein, aber es trägt weit.“
+11eff8bcad „Das Piccolo passt in die Tasche. Das ist das Schöne.“
+d951a8452d „Die Querflöte braucht mehr Luft, als man denkt.“
+320252d96d „Ein anderer Luftwinkel gibt eine andere Klangfarbe.“
+45f44219fa „Das Blatt heute ist ein gutes.“
+89b694bed7 „Kaum baue ich Rohrblätter, ist die Nacht vorbei.“
+d030c04172 „Die Tiefe des Fagotts klingt wie ein Opa. Ich mag das.“
+b5333d1dc8 „Erst mal sollen sich alle das Wort ‚Fagott‘ merken.“
+ae472d228d „Es ist eine kleine Klarinette, aber mit starkem Willen.“
+e374f4eb1d „Einen hohen Ton genau zu treffen ist herrlich.“
+66c412e2d3 „Mein Blatt hat heute gute Laune.“
+3c83a53d8e „Die Klarinette klingt tief unten wie in einem Baum.“
+b8d614d618 „Die Bassklarinette stützt alle von unten.“
+d74661d353 „Halte ich einen tiefen Ton, bebt der Boden.“
+c3b9909c4f „Kommt die große Saxofonstelle, muss ich grinsen.“
+a3baaf6af0 „Bei der Länge vom Gurt bin ich genau.“
+fe6d6f1eca „Am Tenor mag ich beides: singen und stützen.“
+74a8d25128 „Ich liebe es, wenn mein Klang in den anderen aufgeht.“
+3efe8462dd „Mit dem Baritonsax im Arm fühle ich mich sicher.“
+e50cb35c66 „Es ist groß, also passe ich an Ecken auf.“
+0846c74765 „Uns hört man gut, unsere Fehler leider auch.“
+187150b2b0 „Die Lippen werden müde, also gehört Pause zum Üben.“
+d89e1e2254 „Am Horn trifft man nur, wenn man den anderen zuhört.“
+39ad74f865 „Auch Nachschläge sollen lässig klingen.“
+2ac45f8eab „Den Zug stellt man mit den Ohren ein, nicht mit den Augen.“
+8f8e3dde99 „Ich passe auf, dass ich vorne niemanden treffe.“
+5efa69ab84 „Die tiefsten Töne spürt man im Bauch.“
+17d56ab868 „Ein Ton, und die ganze Luft ist weg.“
+08612075ce „Man sagt, das Euphonium klingt sanft.“
+a567d0f739 „Das Euphonium kann Hauptrolle und Begleitung.“
+bfcd3fb76c „Mit der Tuba im Arm sehe ich nichts mehr.“
+3df3259535 „Ich trage den Klang von allen, ganz unten.“
+65d0a302a2 „Streicher gibt es nur hier. Das ist etwas Besonderes.“
+d09ea4e750 „Meine Zupffinger werden immer härter.“
+2d9402bc3b „Für den einen Schlag zähle ich die ganze Zeit.“
+179e58853d „Die Reihenfolge meiner Instrumente klebt am Boden.“
+7908c1ebf9 „Meine Schlägel sind immer in der Tasche.“
+d34f91ccd1 „An Neujahr habe ich zu viel gegessen.“
+92f5e8ec25 „Drei Tage Pause, und der Klang läuft einem davon.“
+bc25c89d96 „Bald ist Frühling.“
+9448122278 „Wer wohl als Nächstes zu uns kommt?“
+471eda7b3e „Ich mag den Geruch neuer Noten.“
+0eeee9aa60 „In meinen Noten lagen Kirschblütenblätter.“
+7faa583557 „Ans neue Klassenzimmer bin ich noch nicht gewöhnt.“
+426d7a2351 „Ich habe noch Hausaufgaben von den Feiertagen ...“
+edb5976e96 „Bei offenem Fenster ist die Luft herrlich.“
+d7a482fb5a „An Regentagen sind auch die Instrumente schlecht gelaunt.“
+974c899a2a „Meine Haare und meine Noten sind ganz klamm.“
+5620ec9c83 „Als ob man mit den Zikaden probt.“
+399e401785 „Auch in den Ferien komme ich jeden Tag her.“
+1cfc3ee968 „Das ist schon meine dritte Flasche Eistee.“
+20cf0a4432 „Über die Hausaufgaben denke ich später nach.“
+e7d9d59d46 „Es sind Ferien, und ich sehe trotzdem alle jeden Tag.“
+ac4c1ae794 „Der Abendwind ist kühler geworden.“
+06790427f7 „Kürzere Tage machen mich ein bisschen wehmütig.“
+0b0e3621fc „Man riecht die Herbstblüten bis hierher.“
+b0337578bc „Bald ist Zeit für heiße Süßkartoffeln.“
+d5025c06ab „An kalten Tagen brauchen Instrumente lange zum Aufwärmen.“
+c4bb60a55d „Ich habe die Handschuhe rausgeholt.“
+4df271aa56 „Der Auftritt ist ja schon nächste Woche.“
+4c684c4741 „Meine Auftrittskleidung liegt schon bereit.“
+76d712766a „Die eine Stelle würde ich gern noch einmal proben.“
+36d8ee0500 „Ich habe meine Schuhe für heute geputzt.“
+1742dc7944 „Meine Mutter kommt zum Zuhören, hat sie gesagt.“
+c10b67b982 „Jetzt gilt es. ... Tief durchatmen, tief durchatmen.“
+d43cdfde88 „Der Auftritt letzte Woche klingt mir noch in den Ohren.“
+18581aac80 „Meine Freunde fanden uns cool.“
+6d45205b4a „Nächste Woche ist der Wettbewerb. Ich schaue täglich auf den Kalender.“
+fc6913578b „Wir sind so weit gekommen. Jetzt wird genossen.“
+4e9bcadf32 „Seit heute früh bewegen sich meine Finger.“
+117f56e257 „Jedes Mal, wenn ich die Urkunde sehe, muss ich grinsen.“
+b4141459f3 „Es fühlt sich noch an wie ein Traum.“
+7a81e109b7 „Ein Ergebnis ist ein Ergebnis. Auf zum Nächsten.“
+5638d9e02f „Es tut weh, aber ich halte den Kopf oben.“
+d6c010a344 „Ich will zur Probe. Lieber als Tests schreiben.“
+c338cc36da „Die Englischvokabeln sehen schon aus wie Noten.“
+43ec2870ae „In den Nächten im Probenlager schläft doch keiner.“
+17a58434e3 „Ich hatte drei Schüsseln Reis zum Frühstück.“
+f043abd6f5 „Dieses Jahr ging so schnell vorbei.“
+3937bbb2d6 „Wo feiern wir denn?“
+a989c0a388 „Wo war noch mal der Schlüssel vom Musikraum?“
+398ea89a30 „Wegen der Band freue ich mich auf die Schule.“
+e48e4f0fc2 „Jetzt zu den Älteren zu gehören, ist noch ungewohnt.“
+8dcc783edd „Vor einem Jahr war schon ein einziger Ton schwer.“
+e70e3a92e5 „‚Das letzte Mal‘ will ich noch nicht sagen.“
+8f4998a43a „Meine Fotos aus dem ersten Jahr zeige ich nicht.“
+2f672bf179 „Die Band zu leiten ist für mich noch ungewohnt.“
+3807a6b3d1 „Dirigieren übe ich vor dem Spiegel.“
+c31c228835 „In meinem Register strahlen zurzeit alle.“
+9dc6b5b615 „Ich bin gerade Ersatz, aber ich gebe nicht auf.“
+073e75cb60 „Von außen zuzuhören bringt einem viel.“
+b9cbe5fbbe „Am liebsten würde ich die Notennamen dazuschreiben.“
+f67b54d491 „Ich sehe die Noten sogar mit geschlossenen Augen.“
+3e15bf2905 „Der Klang von {0} ist immer mein Vorbild.“
+4554b5edd0 „{0} hat mir gezeigt, wie man gut übt.“
+4aba797fae „Ich habe {0} geholfen und selbst viel gelernt.“
+3de0d6ab80 „Jeden Morgen übe ich mit {0}.“
+8875e643e5 „Mit {0} neben mir bin ich ruhiger.“
+d66118add0 „Gegen {0} möchte ich ungern verlieren.“
+aaab72fe15 „{0} klingt in letzter Zeit viel besser, oder?“
+ccb52c36da „Womit fangen wir heute an?“
+7a4f951763 „Eine Stunde geht noch, locker.“
+22604d02e1 „Ich mag den Musikraum um diese Zeit.“
+a4e6d41141 „Wie geht es Ihnen heute?“
+72e52eb3c0 „Auf der Bühne ist es heller, als ich dachte.“
+cccacc1ef1 „Ich konnte die Gesichter im Publikum sehen.“
+9a49a9d279 „Den Klang von heute will ich nicht vergessen.“
+18eb2986a7 „Eben habe ich jemandem neben mir zugezwinkert.“
+39c253758c „Meine Hände zittern nicht mehr.“
+309bf8f70f „Schade, dass es gleich vorbei ist.“

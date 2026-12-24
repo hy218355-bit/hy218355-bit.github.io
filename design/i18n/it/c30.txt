@@ -1,0 +1,427 @@
+5f0d9cbb47 «Mi riconoscono da come chiudo la porta.»
+dbca0d0985 «Se non mi siedo piano, la sedia scricchiola.»
+f56207d1d8 «Una delle nuove mi ha chiamata per nome. Che bello!»
+c222e68e22 «Quando dico buongiorno, mi sembra che inizi la mattina.»
+d7f8763449 «I nuovi timidi li capisco benissimo.»
+81009ee254 «Ormai con Lei parlo senza agitarmi.»
+cef328594d «Le ho tenuto il posto qui accanto. Prego.»
+08b83c0ebe «So già cosa scriverò oggi sul diario.»
+86dea62860 «So ancora a memoria tutto quello dell'anno scorso.»
+158865b25e «Fare con calma, una cosa alla volta, è più da me.»
+2e6254e438 «Ci sono meno stelline dell'anno scorso.»
+336e0b2436 «Si vede che non me ne vado finché non mi riesce?»
+aaf54e7265 «Quest'anno non sono ancora mai arrivata in ritardo.»
+aceac80813 «Le scale, sempre due gradini alla volta.»
+7d09baf8ab «Dalla quinta ora non sto più ferma.»
+306c7076b7 «Eh? È già ora di andare a casa?»
+829ddcdc2d «Adesso le trecce le faccio in cinque minuti.»
+ab2d1239bf «Tra capelli e pranzo, la mattina vola via.»
+cbce06f213 «Agitato? Meno dell'anno scorso... diciamo la metà.»
+7b2c38b708 «Dicono che sembro calmo. Non lo sono.»
+890df895a1 «Promessa mantenuta. La nonna era felicissima.»
+89ca1cb646 «I dolci di mia nonna piacciono a tutta la banda.»
+3647c331a3 «Mi chiedono sempre meno di ripetere.»
+5863307ea3 «Se non mi sente, me lo dica pure.»
+c771218bf1 «Quest'anno ho portato tre gomme.»
+48e0ca451a «Vuole vedere i miei appunti per la verifica?»
+c636a7a3a2 «Il batticuore comincia a piacermi.»
+60010d92f5 «Adoro il momento in cui apro l'aula di musica.»
+00f4ddd642 «Nella foto di quest'anno ho gli occhi mezzi chiusi. Peccato.»
+b7d6c1f573 «Prima di scattare conti fino a tre, per favore.»
+725c8a3af9 «Ho nuovi amici in tutte le classi!»
+a8b89419dc «Quand'è il Suo compleanno? Me lo segno.»
+25dae9dc74 «Mi hanno regalato un secondo dizionario di musica.»
+55b706e485 «Non sapere una cosa mi emoziona un po'.»
+ac69566bf7 «Pulisco le lenti ogni mattina.»
+ef45f8d2d7 «Anche mentre leggo, tendo l'orecchio all'aula di musica.»
+230eebb90a «Sono venuti a sentirci anche i miei amici sportivi.»
+2e962243f5 «Il riscaldamento lo faccio sempre per bene.»
+79aaaaffdb «I nuovi guardano i miei capelli per sapere che tempo fa.»
+fdc60036ef «Ho rotto un altro pettine.»
+d2856fbb71 «A scuola ormai mi perdo solo una volta al mese.»
+656c935dba «Più ho fretta, più vado piano.»
+365a55ea1f «Sto insegnando a mia sorella a leggere la musica.»
+156c3cfbd4 «Il mio piede si muoveva di nuovo?»
+4814bbacb6 «Quest'anno ho piantato le patate dolci. Vedrà.»
+2d9be193a7 «Quando piove, penso ai nostri campi.»
+bd3c62a42d «Anche quest'anno chiudo io le finestre. Lo sapevo.»
+b76925f962 «Ormai tutti sanno cosa butto per primo.»
+9718fc9a54 «Gli orari sono cambiati, così li ho imparati da capo.»
+2d4fde43e6 «Con un treno prima si trova posto a sedere.»
+7fcea69ad5 «A volte preparo il pranzo anche per i nuovi.»
+ea68124249 «Il pranzo di oggi non mi è venuto un granché.»
+23cabbeaf0 «Mi hanno fatto scrivere le targhette dei nuovi.»
+c47b6a1a19 «Scrivere con cura mi calma.»
+5bd009da24 «I nuovi cominciano a sembrarmi i miei fratelli.»
+1ecaa9a0c8 «A casa mia, a cena, chi arriva prima mangia.»
+cba16fb6d8 «Ho capito che se esco prima arrivo giusto in tempo.»
+93b03dce46 «Se si cammina piano, si scoprono tante cose.»
+98ded4d7e0 «Finalmente mi sono comprata un telescopio.»
+bda866ad53 «Speriamo che stasera sia sereno.»
+9523cc3ca0 «Rileggo gli appunti dell'anno scorso e scopro cose nuove.»
+001afcfd93 «Può ripeterlo? Me lo scrivo.»
+aa5651c41b «Dicono che la mia risata si sente nell'altro edificio.»
+a28b873f9d «Scusi, mi è venuta in mente una cosa buffa.»
+312182911f «Allungo la strada, ma torno a casa con tutti.»
+836057b6de «Chiacchierando, la stazione è subito lì.»
+285fcd9bc1 «Una gru, ormai in nove secondi.»
+15b7d82159 «Se vedo un foglio che avanza, lo piego.»
+f40c42aa27 «Quest'anno ho tre fazzoletti.»
+7b3b4b4d9b «Non sto piangendo. È uno sbadiglio.»
+cde761a237 «Adesso mi hanno chiesto di fare anche le luci.»
+ac46b29e44 «Prima provo, poi ci penso.»
+bf68b31acd «Mochi non si sposta dallo spartito.»
+8bfc381d63 «Ho peli di gatto sulla divisa?»
+736fb26409 «Un bottone lo attacco in tre minuti.»
+1ca03c7312 «Le si sta scucendo la manica. Gliela sistemo?»
+302ed140ec «Ora riesco a cantare davanti a tutti.»
+70277c410e «Anche ai brani senza parole ci metto le parole.»
+84cc4c8c96 «Una delle nuove mi ha chiesto un ritratto.»
+358e49118b «Ah, quello scarabocchio sullo spartito è mio.»
+2da9bbf4ee «Ho dato una polpetta di riso a chi non aveva fatto colazione.»
+dd141066ba «Stamattina ho fatto il bis a colazione.»
+0dbd94abb2 «Se conto i tempi mentre cammino, arrivo prima.»
+fe8a36a5cf «Più pause ci sono, più è bello contarle.»
+bf07cdec58 «Ho rinunciato a inseguire le mode.»
+b1e497ebf8 «Ah, adesso va di moda quello?»
+ca5271c536 «Anche quest'anno mi è uscito “grande fortuna”.»
+871d263bbc «Hanno cambiato i posti e sono di nuovo alla finestra.»
+4d7e0cdcbc «Con una delle nuove gareggio a chi arriva prima.»
+f360c4e673 «Aspettare va bene. Far aspettare no.»
+b6cb5cb05e «Ho corso fino al mare e poi dritta a scuola.»
+60f67613b2 «Stamattina il mare era calmissimo.»
+ca5734ec16 «Quest'anno sono caduta solo tre volte.»
+0661fe92d1 «Non faccia caso a questo cerotto.»
+63eb1f08b6 «Con tutta questa energia ho perso la voce.»
+7e58ed2b85 «Presente! Ah, non mi aveva ancora chiamata?»
+41582297ab «Ora non ascolto soltanto, parlo anche.»
+153b8a7d93 «Quando annuisco, sto ascoltando davvero.»
+a317c08e66 «Mollare dopo tre giorni? Roba dell'anno scorso.»
+e33a4bd975 «Posso già segnare la giornata di oggi?»
+d0492cb3f9 «La crocchetta la mangio anche quando non sono triste.»
+6389bfbcc9 «Quello che ieri non mi veniva, oggi mi è venuto.»
+9cbdacb67a «Le maniche della divisa ormai sono quasi giuste.»
+6ea73f6b6f «Non sono cresciuta? Mi misura?»
+40941fd9e7 «Ho deciso di usare i colori per i miei appunti.»
+6ae77f888e «Quando si spezza la mina, ci resto un po' male.»
+cc3a3d41c1 «Volevo togliermi l'accento, poi ho lasciato stare.»
+d96d778c37 «Non mi ero nemmeno accorta che fosse dialetto.»
+a1c5669820 «Davanti ai nuovi cerco di non salire sugli alberi.»
+c53f80deda «Come si fa ad andare sul tetto?»
+2ec0c6d6ce «Ho trovato delle caramelle che fanno bene alla gola.»
+6467ba143c «Che gusto? La fragola va per la maggiore.»
+97dcf485ca «Sono arrivata a tre sveglie.»
+011de043ac «In questo momento sono sveglia a metà.»
+c0c6915223 «Hanno letto di nuovo la mia lettera. Parlava della banda.»
+34bf963665 «Ieri ha ascoltato la radio?»
+21cb076078 «Sull'albero davanti all'aula di musica sono nati i piccoli.»
+7c1a21780e «Ho sempre un libro sugli uccelli nella borsa.»
+3d1f132b3f «Sono già alla seconda crema solare dell'anno.»
+d5f6ecb1e4 «Vuole il mio posto al sole?»
+0299177ab8 «Ho disegnato una mappa delle pasticcerie.»
+99f73b712a «Dopo una giornata faticosa ci vuole il budino.»
+521dc31fe6 «Ho già aiutato tre volte una che dimentica tutto.»
+7eaf9b9672 «Per domani ho già preparato tutto.»
+0b36ccbbce «Ho superato le cento foto di tramonti.»
+2162d73623 «Oh, adesso il cielo ha un colore bellissimo.»
+afdc0ea256 «Ora penso un po' a come dico le cose.»
+0b6af2fc5b «Anche le cose belle le dico chiaramente.»
+45778d1fcd «Il mio cactus è cresciuto un po' dall'anno scorso.»
+5fffdbb75a «Quello alla finestra non ha ancora bisogno d'acqua.»
+e6fda7ecd9 «Il video in cui ballo con le amiche non lo guardi.»
+993d3fbdc5 «Scusi, i miei piedi stavano già ballando.»
+2b94335d01 «Ho resistito dieci minuti a un film dell'orrore.»
+74a2b2c520 «Se la strada è buia, accelero un po'.»
+2ae4e26185 «Ho battuto per la prima volta una più grande a shogi.»
+b52b910fa7 «Non vale tornare indietro.»
+fe02959f63 «Ora la bici la pulisco da sola.»
+ea12f3f2d8 «Oggi avevo il vento a favore e sono arrivata presto.»
+f30f8fd911 «Mi hanno chiesto di nuovo di correre la staffetta.»
+38d6107517 «Quando corro, mi si alza tutta la frangia.»
+c77a126240 «Ogni mattina leggo l'oroscopo di tutti.»
+a0c33012e2 «Il colore fortunato di oggi era il blu.»
+20ef502e35 «Ora ci metto meno a decidere.»
+cb81f26301 «Quello? Già fatto.»
+8c38bd6abb «Sulla cioccolata calda sono diventata esigente.»
+6776fb3bbd «Questa è già la seconda cioccolata calda di oggi.»
+8d363df83f «Una scopa in mano mi emoziona ancora un po'.»
+1d948381a7 «Se vedo un gatto nero, gli parlo.»
+527294d924 «Mi sono alzata cinque minuti prima e mi sono pettinata.»
+6b8f76a18b «Qui ho un ciuffo ribelle, vero? Lo so.»
+0eae3cf369 «Oggi ci sono tre nuovi che vogliono parlarmi.»
+bff31c31cf «E poi? Com'è andata a finire?»
+e035b0619c «Al cinema ascolto solo la musica.»
+dc61680c2b «I titoli di coda li guardo fino in fondo.»
+4dbfa3b231 «Sono diventata la fotografa della banda.»
+c93327fdf6 «Allora, guardate qui. ...Fatto.»
+fffa724f56 «Ho scoperto che ci sono tanti modi di suonare piano.»
+acbaba3e74 «Se ne accorge, quando tutti trattengono il respiro?»
+ecc26d534c «Ora pulisco il pesce più in fretta di prima.»
+17ddef08b9 «Oggi Le consiglio il sugarello.»
+1152657db1 «Spiegavo la mia teoria e uno dei nuovi si è addormentato.»
+5ebe7d6aed «Mi piace chiedermi il perché.»
+3bde43f4a0 «Ho portato i nuovi nel mio solito locale.»
+e591b480be «La porzione grande, solo una volta a settimana.»
+d604d1f4c9 «Mi sono tagliato la frangia da solo. Un disastro.»
+9fe74ea079 «Da stamattina penso di aver tagliato troppo.»
+1203da7bb3 «A ginnastica, il baseball lo prendo ancora sul serio.»
+10e52e40f4 «Se c'è da gridare, io ci sono sempre.»
+77f920a6e7 «Ormai seguo a orecchio anche la musica dei videogiochi.»
+2940a41c46 «Con le prove di oggi sono salito di livello.»
+b3a60043c8 «Sono già due i nuovi che arrivano cinque minuti prima.»
+f5cd5ec675 «In cinque minuti si possono fare tante cose.»
+2e42fc40d3 «Ho provato a sorridere e uno dei nuovi si è spaventato.»
+f3c8b9ef41 «Non sembra, ma mi sto divertendo un sacco.»
+caecfb35b4 «Dal rumore riconosco quasi che aereo è.»
+49f43bedb9 «Oh, una scia. Forse domani piove.»
+307dd5a54b «Mia sorella finalmente ha lodato come mi esercito.»
+aae24ecdd0 «Le mie sorelle ci mettono sempre ore a fare spese.»
+0c3ec01b38 «L'altro giorno me n'è scappato uno enorme. Davvero.»
+f99c5e0dc8 «Grazie alla pesca, alzarmi presto non mi pesa.»
+5a8368ef14 «Ho pulito anche dietro lo scaffale degli strumenti.»
+d2e0c4a611 «La polvere negli angoli non Le dà fastidio?»
+38f06bc133 «Ho sempre più registrazioni di giorni di pioggia.»
+1bc13a3ca4 «Il suono della grondaia non era niente male.»
+32c7f516e1 «Ho provato a mentire. È durata tre secondi.»
+fe73b3579c «Se una cosa è fantastica, lo dico.»
+72bac147ff «Quello mi è quasi riuscito. Quasi.»
+773aaecdac «Non mi chieda il trucco.»
+4f94864261 «I nuovi salutano davvero bene.»
+6a44525395 «Grazie di tutto, sempre!»
+10c23e00c5 «Senza occhiali mi chiedono chi sono.»
+ee32a45c38 «Ho dimenticato di nuovo il panno per gli occhiali.»
+e418cc3429 «Non dormivo. Avevo solo gli occhi chiusi.»
+571ed579e2 «La lezione dopo pranzo è il mio peggior nemico.»
+843ddffa4b «Quest'anno ho imparato i nomi in una settimana.»
+c313af5c3b «Ehm... il soprannome me lo ricordo.»
+8ba36cbede «Ormai lo sanno tutti che è il mio colore naturale.»
+2b3dcd5b05 «Al sole sembrano ancora più chiari.»
+469dcc0b92 «Il nodo alla cravatta mi viene una volta su tre.»
+51b8b62f16 «Avevo sbagliato anche un bottone.»
+2e59df7729 «Dicono che sono pieno di energia fin dal mattino!»
+2de3c225ac «A chi ha sonno do un buongiorno ancora più forte!»
+05bca9274e «Quest'anno mai in ritardo. ...Questa settimana, dico.»
+f03cb7adef «Ho trovato il posto migliore per il pisolino.»
+7c3b16b739 «Ho abbassato un pochino il volume.»
+d078dc7a5a «Quando si scarica la batteria, c'è troppo silenzio.»
+f6e37ac30a «Anche tornare a casa a piedi è un piacere.»
+295be339ac «È questo il famoso panino del bar della scuola?»
+da1abe26a7 «Ho letto tutto lo scaffale di musica della biblioteca.»
+8ad7e4681d «Ancora una pagina... Ah, è già ora delle prove?»
+3e01479740 «La signora del bar della scuola sa come mi chiamo.»
+a838f74cfa «Senta, non c'è un buon profumo?»
+81af058f3c «Una delle nuove mi ha scritto una lettera. Che faccio?»
+db4546b3f9 «In realtà mi piacciono anche le cose carine.»
+8a8bbb57d5 «Ho parlato a una delle nuove guardandola. Tre secondi.»
+2851a71f19 «E-ehm... b-buongiorno.»
+e23af11030 «Ho scelto il fiocco per una delle nuove.»
+73d3a8bdb5 «Che bel colore porta oggi.»
+e727dc0ac7 «Ogni mattina corro il doppio dell'anno scorso!»
+6efad52997 «Con le scarpe nuove viene voglia di correre.»
+2ebf08b4c7 «Credo che quel suono l'abbia visto anche una delle nuove.»
+df045d3f3b «Il vento di oggi era un po' azzurro, vero?»
+1a48535106 «Tengo d'occhio anche gli impegni dei nuovi.»
+ae950a7bae «Non avrà dimenticato la riunione di domani, vero?»
+1c6f422b2b «È il mio nuovo compagno! Guardi quanto è bravo!»
+85e91f0d53 «Dove va? Vengo anch'io!»
+24f29fb638 «È diventato pesante. ...È cresciuto troppo.»
+e8b8d084ed «Il nome? ...Ci sto ancora pensando.»
+1a955047c3 «I nuovi fanno spesso il pisolino accanto a me.»
+a7351738ab «Oggi c'è prugna o tonno. Quale preferisce?»
+4c09323995 «Se i nuovi ridono, mi lascio prendere la mano.»
+02caa17c65 «Adesso ha sorriso un po', vero?»
+7ff6facff0 «Sono cresciuta di un centimetro! Dal mese scorso!»
+ab378868d9 «Non ho perso. Sono ancora a metà strada.»
+040ebecfc2 «Sono al terzo quaderno. Con più disegni.»
+897f507266 «Posso misurare l'altezza di quel suono?»
+b3b64f6991 «I nuovi imitano il mio modo di camminare.»
+4587cb3884 «Ho un altro ombrello, se Le serve.»
+a4793fc2c2 «I nuovi ormai preparano un ottimo tè.»
+1b7f573ce8 «Un gambo di tè galleggia dritto. Oggi andrà bene.»
+8d799aa355 «I fiori di oggi li ha scelti una delle nuove.»
+218039748f «Con calma. La aspetto.»
+31927d0480 «Una delle nuove mi ha accarezzato la testa...»
+b7f3f2abef «In ordine di altezza sono sempre la prima! Comodo!»
+7afe1d2db5 «I nuovi finalmente mi parlano.»
+c59ca95848 «Vorrei pranzare con qualcuno, ma...»
+ee8b4d4c31 «Ho riso tanto che la classe accanto ha protestato.»
+a5b5f6e195 «Vuole sentire come imito la pecora?»
+5ab2331aca «Canticchiavo e una delle nuove ha fatto la seconda voce.»
+86b031fc15 «Quella di prima l'ho inventata io.»
+98e98505a7 «A forza di battere mi hanno messo un avviso sul banco.»
+4b99759eb2 «Anche al semaforo i miei piedi ballano.»
+627f3f18c9 «I nuovi conoscono più nomi di nuvole di me.»
+6fb233420f «La nuvola di oggi sembra un panino. Che fame.»
+b2fb7de1b5 «Le risposte dei nuovi fanno più ridere delle mie.»
+b737bc872c «Un indizio? Le costerà caro.»
+732301360f «Quest'anno mi butto su un maglione.»
+0456d8bbab «A mani vuote non sto tranquillo.»
+52dacddfe2 «A pranzo ballo con i nuovi!»
+87d97d166b «Balla anche Lei?»
+76fa20b785 «Quest'anno ho già visto tre stelle cadenti.»
+5f0085f0a0 «Anche quando è nuvoloso, le stelle sono lì.»
+26c9da69c4 «I nuovi si stanno abituando alle mie battute.»
+a50193f346 «Questa era vera. ...Credo.»
+a9e8a954ff «I nuovi mi usano come punto di ritrovo.»
+fca7cc5209 «Alle porte sto sempre attento alla testa.»
+a6a4be9959 «La mappa dei treni ormai la disegno a memoria.»
+5967969750 «Scusi, andavo a velocità tripla?»
+a14c5455bc «Il mio voltapagine è alla versione tre.»
+bbe3d71266 «Vediamo, questa vite da dove veniva...?»
+fadd7d305c «L'agenda era piena, così ho aggiunto dei fogli.»
+b16e28245b «Tenga, un adesivo carino.»
+b95a66e093 «L'aquilone di uno dei nuovi è salito più del mio.»
+2d41a2e1a7 «Oggi secondo me arriva un buon vento.»
+967275d072 «Ho accompagnato a casa una senza ombrello.»
+9c6f25634d «Con l'ombrello nuovo non vedo l'ora che piova.»
+6796555b25 «Ho mostrato una poesia e una delle nuove l'ha musicata.»
+bdb5a38bb3 «Bello quello che ha detto. Me lo segno.»
+0ff952fdb2 «Ho un quaderno pieno di frasi d'incoraggiamento!»
+497469a93a «Forza anche a Lei!»
+592359648d «Ormai imito dieci uccelli.»
+9442c57907 «Quello era un uccello vero.»
+5156052226 «Adesso sto ricamando tre uccellini.»
+7f9dc66624 «A scegliere i fili perdo la nozione del tempo.»
+5570d947bb «Ho perso ai dadi contro uno dei nuovi.»
+24adddec18 «Se esce due volte lo stesso numero, porta bene.»
+a399a59d22 «Conosco già circa duecento nomi di fiori.»
+bb87cb20e5 «Posso mettere dei fiori nell'aula di musica?»
+4c42c80ee5 «Davanti ai nuovi fingo di non aver paura.»
+350361194a «Non c'era qualcuno dietro di noi?»
+93cf300908 «Ho insegnato ai nuovi a leggere le onde.»
+a92e57fbe3 «Un giorno porterò tutti al mare della mia terra.»
+02b756f026 «I nuovi aspettano il seguito della mia storia.»
+acd9749898 «Il seguito, domani.»
+af73fda380 «Quest'anno la prima neve l'ho vista io.»
+61dae7ed3b «D'estate penso solo alla neve.»
+8523f5dc5f «Le scale della scuola non mi fanno nemmeno il fiatone.»
+84fecdd04c «Com'è comodo camminare in piano.»
+d3a839d839 «Ieri, appena a casa, ho preso subito sonno.»
+00a58327be «A casa dicono che il mio suono è cambiato.»
+398b5847d9 «Le note lunghe mi durano più di prima.»
+8fd40cea0d «C'è un attimo in cui tutto combacia alla perfezione.»
+3537453535 «Sento il metronomo perfino nei sogni.»
+4d2efe8359 «Pensare a come far cantare una frase è divertente.»
+b23911c047 «Finalmente mi è venuta quella battuta difficile.»
+f1ef643916 «Alle prove della settimana scorsa ho avuto i brividi.»
+9e1790b8dc «In una vera sala il suono arriva lontano.»
+ef67c0aaa5 «Dopo un bel riposo mi sento in gran forma.»
+c47129e1b3 «Quando mi lascio prendere, l'intonazione sale.»
+45932a56eb «Se comincio a calare, mi faccia un segno.»
+7cfc91bd0c «Mi hanno detto di nuovo che corro.»
+6d75fbe1cd «All'attacco esito sempre un istante.»
+bb385b2d8c «Suonare piano è molto più difficile.»
+89995359d8 «Oggi suono più forte del solito.»
+fd1d6bebde «La notte prima di suonare non chiudo occhio.»
+078c916dfa «Più pubblico c'è, più mi diverto.»
+fcd7a510a4 «Suonare come sempre è il mio punto forte.»
+351baa3573 «L'ottavino è piccolo, ma arriva lontano.»
+11eff8bcad «Il bello dell'ottavino è che sta nella borsa.»
+d951a8452d «Il flauto chiede più fiato di quanto sembri.»
+320252d96d «Se cambia l'angolo del fiato, cambia il colore.»
+45f44219fa «L'ancia di oggi è di quelle buone.»
+89b694bed7 «Mi metto a fare le ance e la notte è già finita.»
+d030c04172 «Il grave del fagotto sembra un nonno. Lo adoro.»
+b5333d1dc8 «Per prima cosa vorrei che tutti imparassero il nome “fagotto”.»
+ae472d228d «È un clarinetto piccolo, ma ha un bel caratterino.»
+e374f4eb1d «Centrare un acuto è una gran soddisfazione.»
+66c412e2d3 «Oggi l'ancia è di buon umore.»
+3c83a53d8e «Il grave del clarinetto suona come dentro un albero.»
+b8d614d618 «Il clarinetto basso sostiene tutti da sotto.»
+d74661d353 «Se tengo una nota grave, trema il pavimento.»
+c3b9909c4f «Quando tocca al sax, mi scappa un sorriso.»
+a3baaf6af0 «Sulla lunghezza della tracolla non transigo.»
+fe6d6f1eca «Con il tenore mi piace sia cantare sia sostenere.»
+74a8d25128 «Adoro quando il mio suono si fonde con gli altri.»
+3efe8462dd «Abbracciare il sax baritono mi dà sicurezza.»
+e50cb35c66 «È grande, quindi sto attento agli angoli.»
+0846c74765 «Ci si sente bene, e anche i nostri errori.»
+187150b2b0 «Le labbra si stancano, quindi anche riposare è studio.»
+d89e1e2254 «Al corno, se non si ascoltano gli altri, si sbaglia.»
+39ad74f865 «Anche i contrattempi li voglio suonare con stile.»
+2ac45f8eab «La coulisse si regola con l'orecchio, non con gli occhi.»
+8f8e3dde99 «Sto attento a non colpire chi ho davanti.»
+5efa69ab84 «Le note più gravi risuonano nella pancia.»
+17d56ab868 «Una nota sola, e il fiato è finito.»
+08612075ce «Dicono che l'eufonio abbia un suono dolce.»
+a567d0f739 «L'eufonio può fare il solista o accompagnare.»
+bfcd3fb76c «Con la tuba in braccio non vedo davanti.»
+3df3259535 «Io reggo il suono di tutti, giù in fondo.»
+65d0a302a2 «Gli unici archi siamo noi. È un po' speciale.»
+d09ea4e750 «Le dita del pizzicato si stanno indurendo.»
+2d9402bc3b «Conto senza sosta per un colpo solo.»
+179e58853d «Segno per terra l'ordine degli strumenti.»
+7908c1ebf9 «Ho sempre le bacchette nella borsa.»
+d34f91ccd1 «A Capodanno ho mangiato troppo.»
+92f5e8ec25 «Tre giorni senza suonare e il suono scappa.»
+bc25c89d96 «Manca poco alla primavera.»
+9448122278 «Chissà chi arriverà adesso.»
+471eda7b3e «Che buon profumo hanno gli spartiti nuovi.»
+0eeee9aa60 «C'erano petali di ciliegio nel mio spartito.»
+7faa583557 «Non mi abituo ancora alla nuova aula.»
+426d7a2351 «Ho ancora i compiti del ponte...»
+edb5976e96 «Con la finestra aperta c'è un'aria bellissima.»
+d7a482fb5a «Quando piove, anche gli strumenti sono di malumore.»
+974c899a2a «Ho i capelli e lo spartito umidi.»
+5620ec9c83 «Sembra di provare insieme alle cicale.»
+399e401785 «Anche d'estate verrò qui tutti i giorni.»
+1cfc3ee968 «Sono già alla terza bottiglia di tè freddo.»
+20cf0a4432 «Ai compiti penserò più tardi.»
+e7d9d59d46 «È vacanza, eppure ci vediamo tutti i giorni.»
+ac4c1ae794 «L'aria della sera si è rinfrescata.»
+06790427f7 «Quando le giornate si accorciano, mi viene un po' di malinconia.»
+0b0e3621fc «Da qui si sente il profumo dei fiori d'autunno.»
+b0337578bc «È quasi stagione di patate dolci arrosto.»
+d5025c06ab «Con il freddo gli strumenti ci mettono tanto a scaldarsi.»
+c4bb60a55d «Ho tirato fuori i guanti.»
+4df271aa56 «L'esibizione è già la settimana prossima.»
+4c684c4741 «Ho già preparato i vestiti per l'esibizione.»
+76d712766a «Quel punto vorrei riprovarlo ancora una volta.»
+36d8ee0500 «Ho lucidato per bene le scarpe per oggi.»
+1742dc7944 «Mia madre ha detto che viene a sentirci.»
+c10b67b982 «Ci siamo. ...Respiro profondo, respiro profondo.»
+d43cdfde88 «Ho ancora nelle orecchie l'esibizione della settimana scorsa.»
+18581aac80 «I miei amici hanno detto che siamo stati forti.»
+6d45205b4a «Il concorso è la settimana prossima. Guardo il calendario ogni giorno.»
+fc6913578b «Siamo arrivati fin qui. Ora godiamocela.»
+4e9bcadf32 «È da stamattina che muovo le dita.»
+117f56e257 «Ogni volta che vedo il diploma, sorrido.»
+b4141459f3 «Mi sembra ancora un sogno.»
+7a81e109b7 «Il risultato è quello che è. Avanti con il prossimo.»
+5638d9e02f «Fa male, ma tengo la testa alta.»
+d6c010a344 «Voglio tornare alle prove. Altro che verifiche.»
+c338cc36da «Le parole d'inglese ormai mi sembrano note.»
+43ec2870ae «La notte, al ritiro, non si dorme mai.»
+17a58434e3 «Ho mangiato tre ciotole di riso a colazione.»
+f043abd6f5 «Quest'anno è volato.»
+3937bbb2d6 «Dove andiamo a festeggiare?»
+a989c0a388 «Dov'era la chiave dell'aula di musica?»
+398ea89a30 «Grazie alla banda vengo volentieri a scuola.»
+e48e4f0fc2 «Mi fa ancora effetto essere tra i grandi.»
+8dcc783edd «Un anno fa era già dura tirare fuori un suono.»
+e70e3a92e5 «“L'ultima volta” non voglio ancora dirlo.»
+8f4998a43a «Le mie foto del primo anno non gliele mostro.»
+2f672bf179 «Non mi abituo ancora a guidare la banda.»
+3807a6b3d1 «Mi esercito a dirigere davanti allo specchio.»
+c31c228835 «Nella mia sezione ultimamente sorridono tutti.»
+9dc6b5b615 «Adesso faccio la riserva, ma non mollo.»
+073e75cb60 «Ascoltando da fuori si impara molto.»
+b9cbe5fbbe «Mi viene voglia di scrivere il nome di ogni nota.»
+f67b54d491 «Vedo lo spartito anche a occhi chiusi.»
+3e15bf2905 «Il suono di {0} è sempre il mio modello.»
+4554b5edd0 «{0} mi ha insegnato un trucco per studiare.»
+4aba797fae «Aiutando {0} ho imparato molto anch'io.»
+3de0d6ab80 «Mi esercito con {0} ogni mattina.»
+8875e643e5 «Con {0} accanto sento più calma.»
+d66118add0 «Non vorrei perdere contro {0}.»
+aaab72fe15 «{0} suona molto meglio ultimamente, vero?»
+ccb52c36da «Da dove cominciamo oggi?»
+7a4f951763 «Un'altra ora la reggo benissimo.»
+22604d02e1 «Mi piace l'aula di musica a quest'ora.»
+a4e6d41141 «Come sta oggi?»
+72e52eb3c0 «Sul palco c'è più luce di quanto pensassi.»
+cccacc1ef1 «Ho visto le facce del pubblico.»
+9a49a9d279 «Non voglio dimenticare il suono di oggi.»
+18eb2986a7 «Ho appena incrociato lo sguardo di chi ho accanto.»
+39c253758c «Le mani non mi tremano più.»
+309bf8f70f «Peccato che stia per finire.»

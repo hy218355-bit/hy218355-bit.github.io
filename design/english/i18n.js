@@ -240,6 +240,8 @@
   const called=/^([^\s　]{1,6})(?:先輩|さん)$/.exec(text.trim());
   if(called&&window.SUIBU_EN_NAMES?.family[called[1]])return cast?cast.family[called[1]]||called[1]:called[1];
   if(called&&cast?.part[called[1]])return cast.part[called[1]];
+  // 自分で付けた名前も、うしろの敬称だけを外す
+  const own=/^(.+)(?:先輩|さん)$/.exec(text.trim());if(own&&customNames.has(own[1]))return own[1];
   // 部員の名前のあとの「さん」は、日本語以外では付けない（名前の候補表にある姓名のときだけ）
   if(honorPattern===undefined){const n=window.SUIBU_EN_NAMES;honorPattern=n?new RegExp('('+(worldFull?worldFull+'|':'')+'(?:'+joinKeys(n.family)+')[ 　]+(?:'+joinKeys(n.given)+'))さん','gu'):null;}
   const plain=honorPattern?text.replace(honorPattern,'$1'):text;

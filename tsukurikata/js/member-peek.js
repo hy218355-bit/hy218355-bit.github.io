@@ -19,7 +19,9 @@ function peekLines(m, grade, inStage){
   if(grade !== Faces.gradeOf(m)) return [];
   if(inStage && !CD.sounding?.has(m.id)) return ['「みんなの音を、よく聴いています」'];
   if(!inStage && !S.members.includes(m)) return (S.gradMembers || []).includes(m) ? [farewellLine(m), ...ownSays(m)] : (S.recruits || []).includes(m) ? introSays(m) : ownSays(m);
-  const piece = inStage ? CD.perf.pieceId : S.pieceId, lines = [...new Set([...ownSays(m), ...memberLines(m, piece), '「今日もよろしくお願いします」', '「合奏、楽しいです」'])], first = lines.indexOf(memberSays(m, piece));
+  // その子だけのひと言と、いまの様子の言葉をかわるがわる
+  const piece = inStage ? CD.perf.pieceId : S.pieceId, own = ownSays(m, talkMonth()), now = memberLines(m, piece, inStage), any = TALK.any[Math.floor(hash(m.id, S.year, S.week, 'any') * TALK.any.length)];
+  const lines = [...new Set([...Array(Math.max(own.length, now.length)).keys()].flatMap(i => [own[i], now[i]]).concat(inStage ? [] : any).filter(Boolean))], first = Math.max(0, lines.indexOf(memberSays(m, piece, inStage)));
   return [...lines.slice(first), ...lines.slice(0, first)];
 }
 function peekSay(){
