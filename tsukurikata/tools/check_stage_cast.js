@@ -1,9 +1,9 @@
 'use strict';
 /* 出場者と鳴る部員を分け、当日の記録と音を変えずに舞台へ表示する。 */
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
-const root=path.join(__dirname,'..'),ctx=vm.createContext({assert,console});
+const root=path.join(__dirname,'..'),ctx=vm.createContext({assert,console,URL,document:{currentScript:{src:'http://local/js/faces.js'}}});
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8'),pieces=[...html.matchAll(/src="js\/(pieces\/[^"?]+)\.js/g)].map(m=>m[1]);
-for(const file of ['util','instruments','venues','scores',...pieces,'band','game'])vm.runInContext(fs.readFileSync(path.join(root,'js',file+'.js'),'utf8'),ctx,{filename:file+'.js'});
+for(const file of ['util','instruments','venues','scores',...pieces,'band','game','face-cast','faces','member-says'])vm.runInContext(fs.readFileSync(path.join(root,'js',file+'.js'),'utf8'),ctx,{filename:file+'.js'});
 const ui=fs.readFileSync(path.join(root,'js/ui.js'),'utf8'),conduct=fs.readFileSync(path.join(root,'js/conduct.js'),'utf8');
 vm.runInContext('let S;const CD={};',ctx);
 vm.runInContext(ui.slice(ui.indexOf('const STAGE_PERFORMERS ='),ui.indexOf('function levelAt(')),ctx);
@@ -38,7 +38,7 @@ S=runEnsemble(S,S.members.slice(0,5).map(m=>m.id));const e=S.winter.ens,r=S.recs
 assert.ok(cdMemberById(e.ids[0]).stats.pitch<S.members[0].stats.pitch);assert.equal(cdMemberById(e.ids[0]).mental,39);assert.equal(S.members[0].mental,44);assert.equal(JSON.stringify(S),s);
 // 当日の譜読みを使い、課題曲の話を自由曲と呼ばない。選曲前にも落ちない。
 S.week=0;S.pieceId='galop';const m={id:'say',grade:2,stats:{pitch:90,rhythm:90,tone:90,expr:90},pfams:PIECES.largo.spans.map(()=>100)};
-assert.ok(memberSays(m,'largo').includes('この曲、だいぶ'));m.pfams=m.pfams.map(()=>0);assert.ok(memberSays(m,'largo').includes('この曲、まだ楽譜'));delete m.pfams;assert.equal(typeof memberSays(m,null),'string');
+assert.ok(memberLines(m,'largo').some(t=>t.includes('この曲、だいぶ')));m.pfams=m.pfams.map(()=>0);assert.ok(memberLines(m,'largo').some(t=>t.includes('この曲、まだ楽譜')));delete m.pfams;assert.equal(typeof memberSays(m,null),'string');
 console.log('全'+checked+'曲の音と記録の不変／音符のない延べ'+silent+'人を含む全出場者／少人数の人選／改名・席替え・卒業後も当時の本人／アンサンブルで育つ前の力／当日の曲と譜読みのひとこと：確認済み');
 `,ctx);
 

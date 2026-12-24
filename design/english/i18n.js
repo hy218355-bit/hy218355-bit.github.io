@@ -359,6 +359,7 @@
   const pref=document.getElementById?.('prefLanguage');
   if(pref&&pref.dataset.langs!==LANGS.join()){pref.dataset.langs=LANGS.join();pref.innerHTML=LANGS.map(l=>'<button type="button" data-language="'+l+'" lang="'+l+'">'+NAMES[l]+'</button>').join('');}
   for(const button of document.querySelectorAll('[data-language]'))button.setAttribute('aria-pressed',String(button.dataset.language===language));
+  const now=document.getElementById?.('langNow');if(now)now.textContent=NAMES[language];
  }
  // 辞書を作り直す。英語のあとに選んだ言語を重ね、訳のない文は英語のまま残す
  function rebuild(){

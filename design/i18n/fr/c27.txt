@@ -1,0 +1,305 @@
+b9a0aba507 « J'essaie de fermer les portes doucement. »
+67080a85ac « Laissez-moi porter ça. La force, j'en ai. »
+fc019448fa « J'aime bien quand les plus jeunes comptent sur moi. »
+1b54282118 « Je serais contente que vous reteniez mon nom. »
+8b2dc15009 « Sur le chemin du retour, je fredonne le morceau du jour. »
+be04c07f98 « Je voudrais que la moi de première année m'entende. »
+2ff1093ffc « Je suis timide, mais une fois à l'aise je parle beaucoup. »
+63f3365c8a « C'est moi qui écris le planning au tableau. »
+273c8717c1 « Ces temps-ci, on me dit que je parle trop. »
+c6b90138cc « Je peux m'asseoir à côté de vous ? »
+4cd8d52c81 « Les jours de compliments, je dessine une fleur dans mon journal. »
+02f7c9a0ef « Je ne compte plus les fleurs de mon journal. »
+cec4ca142b « J'apprends lentement, mais je n'oublie pas. »
+1e94e86c34 « Mon pupitre est toujours à la même hauteur. »
+fb91effbb2 « À force de continuer, ça finit par prendre forme. »
+040e569bad « J'ai l'air calme, mais je déteste perdre. »
+37094384d2 « Là où je me trompe, je dessine une petite étoile. »
+6a14385ad1 « Ma partition pleine d'étoiles est mon trésor. »
+707e914443 « J'ai couru ! Je suis encore à l'heure, non ? »
+f6981ee1fd « Je ne tiens en place que pendant les silences. »
+9ade1f971e « Maintenant, j'arrive la première et j'attends les autres. »
+0aa77e2485 « J'ai hâte que les cours finissent, je fixe l'horloge. »
+1fe42e2447 « Dans ma gourde, c'est du thé d'orge tous les jours. »
+d316717544 « Je ne regarde plus l'heure. Le temps file trop vite. »
+eaa2bf5683 « Ma tresse, je la fais moi-même chaque matin. »
+8329be6ea0 « Si mes doigts sont agiles, c'est grâce aux tresses. »
+35083c0550 « Les cheveux attachés haut, ça me motive. »
+69d81d7ee7 « Je n'ai pas le trac. ...Bon, juste un peu. »
+ce5f4ce051 « Je ne suis pas décoiffé. Je boucle, c'est tout. »
+3dc543f456 « Ces boucles me donnent l'air d'un ancien, non ? »
+2a44c3d3d7 « J'ai promis à ma grand-mère qu'elle m'entendrait jouer. »
+bac98cf14a « J'écris à ma grand-mère toutes les semaines. »
+8dd352d9c0 « Ma grand-mère est toujours au premier rang. »
+4483b83890 « On dit que je parle bas. Pourtant je suis à fond. »
+9ca897038c « Je ne parle pas beaucoup, mais je suis de bonne humeur. »
+d3be83d366 « Mon bonjour est devenu le plus fort de tous. »
+5199019817 « Moi, je finis mes devoirs avant la répétition. »
+1609dff6ac « Ma gomme est toujours prêtée à quelqu'un. »
+287cca8536 « Ma gomme prêtée est revenue au bout de trois ans. »
+ed5ceddd76 « Mon cœur bat encore fort avant la première note. »
+8b7260402a « Les jours de pluie, le son me paraît plus doux. »
+0b236540da « Mon cœur bat toujours aussi fort, même maintenant. »
+1ed6d34541 « Les photos, ce n'est pas mon fort. Je ferme les yeux. »
+26fa2ce50f « Pour la photo de groupe, on recommence trois fois. »
+bcce6d8d67 « Enfin une photo où j'ai les yeux ouverts ! »
+7957a572e1 « Mon plus grand but, c'est de me faire des amis ! »
+566c1429db « Je n'oublie aucun anniversaire. Tout est dans mon agenda. »
+4fc5ab85d1 « J'ai aussi noté ceux de tous les plus jeunes. »
+6aeebfbcff « Un mot inconnu, je le cherche le jour même. »
+339d4ac1fc « Mon dictionnaire de musique déborde de papillons. »
+18607f386b « Certains jours, écouter va plus vite que chercher. »
+2151f658e9 « Sans lunettes, le visage du prof est flou. »
+f536b14dc0 « De la bibliothèque, on voit la salle de musique. »
+7c1a0d91b8 « J'ai trouvé plus passionnant que les livres. »
+a9d0853299 « J'ai hésité avec un club de sport. »
+b1bb00c098 « Un duel de souffle ? Je relève le défi. »
+c44f013708 « J'ai bien fait de venir ici. »
+a469830719 « Ces cheveux gonflent encore plus quand il pleut. »
+342290598a « Mes cheveux sont plus fiables que la météo. »
+862738eebb « Il fera beau aujourd'hui. Mes cheveux le disent. »
+2189ea6533 « Je me suis perdue et j'ai failli être en retard. »
+9cad7d02be « On me dit souvent que je prends mon temps. »
+48307be8a6 « Quand je guide les plus jeunes, je ne me perds plus. »
+3157302251 « Ma petite sœur m'imite, même quand je chante. »
+2f40637364 « Quand je suis contente, je bats la mesure du pied. »
+20993b307b « Ma sœur veut entrer dans l'orchestre l'an prochain. »
+5293b219a7 « Me lever tôt, facile. Mes parents ont une ferme. »
+6ee0a03660 « J'ai apporté des tomates de notre champ. »
+64b8f0ce11 « Nos légumes ont fait grandir tout le monde, hein ? »
+e229cd52df « Je suis nulle à pierre-feuille-ciseaux. Vraiment. »
+22b528070e « Je perds toujours, alors c'est moi qui ferme les fenêtres. »
+5d073f1aba « Tout à la fin, j'ai gagné à pierre-feuille-ciseaux ! »
+1fbf9f5362 « Je connais tous les horaires de train par cœur. »
+e3fc4ae3ba « Même la sonnerie du passage à niveau, je l'entends en notes. »
+2c4a44f311 « Maintenant, même les trains sonnent comme un orchestre. »
+78a7ff6e11 « Mon déjeuner, je le prépare moi-même. »
+30f7f2052d « L'omelette, je l'aime sucrée. Pas de discussion. »
+91bdf8695c « Après ma retraite, je veux cuisiner pour tout le monde. »
+74d88f2b4f « J'ai une belle écriture. Ça, j'en suis sûre. »
+7946ed2307 « L'enseigne de l'orchestre, c'est moi qui l'ai écrite. »
+96b8834dc7 « Tout le monde utilise encore les badges que j'ai écrits. »
+71ed1e2ebb « J'ai trois petits frères, le bruit ne me gêne pas. »
+ec0db3fd24 « Une réconciliation ? Laissez-moi faire. »
+81c36836d5 « Ici aussi, j'ai plein de petits frères et sœurs. »
+cff67501d1 « Je marche lentement, on me laisse souvent derrière. »
+db481539ff « Même derrière, je serai en rythme avec vous. »
+66b31d63c6 « Je sais bien que tout le monde m'attend. »
+66fa2adcf0 « J'aime regarder les étoiles. Veiller tard, c'est mal, je sais. »
+86f2843c19 « Le lycée la nuit, c'est un peu excitant, non ? »
+cd41afeb1a « Je n'oublierai jamais les étoiles vues tous ensemble. »
+fa69f2e60f « Sans mes notes, je ne suis pas tranquille. »
+9e14bd7afa « Tout ce que vous dites est dans mon cahier. »
+4c6e583768 « J'en suis déjà à mon septième cahier. »
+d5c0ed810d « On me gronde souvent parce que je ris trop fort. »
+8d5bfd99cc « Après un fou rire, le son est meilleur. »
+ad78e91920 « Il paraît qu'on me reconnaît à mon rire. »
+0dc7785429 « Rentrer seule, je n'aime pas trop ça. »
+7f1908a7a0 « Je cherche toujours quelqu'un avec qui rentrer. »
+c04ca4bcad « Sans qu'on s'en rende compte, on rentre à toute une bande. »
+d2db2ca477 « Je suis douée en origami. Une grue, dix secondes. »
+4929724f73 « Les grands jours, je glisse une petite grue dans ma poche. »
+aec9f95029 « J'ai déjà plié une grue pour chacun. »
+f7489fd037 « Je pleure vite, même de joie. »
+404aa7080c « J'ai toujours deux mouchoirs. »
+9ee7462c63 « Je reste une pleureuse. Et ça me va très bien. »
+4355e52274 « J'essaie tout une fois avant de dire non. »
+b4c79c789d « Je cherche comment faire, pas pourquoi ne pas faire. »
+7a43bc42b9 « Les plus jeunes m'ont grondé : j'en accepte trop. »
+30a2ac4cea « J'ai un chat. Il s'appelle Mochi. »
+df695cd9a9 « Quand je joue à la maison, le chat dort à côté. »
+d503b691e0 « Je crois que Mochi connaît ce morceau maintenant. »
+f34ddd1d4f « Si vous perdez un bouton, dites-le-moi. »
+1fc108cf9c « J'ai toujours une trousse de couture dans mon sac. »
+fe63b7e36c « J'ai recousu tous les accrocs des costumes. »
+2d8e060dec « C'était un secret, mais j'aime aussi chanter. »
+04d95c7de7 « Dans le bain, on chante toujours bien, non ? »
+245bed5ea5 « Jouer comme on chante, ce serait l'idéal. »
+e843e45893 « J'aime dessiner, même dans les coins de ma partition. »
+229ac1e20d « Je dessine en cachette le portrait de tout le monde. »
+c2e810bc6d « Ça y est, j'ai le portrait de tout le monde ! »
+60628ee070 « Le petit déjeuner, je ne le saute jamais. »
+d58b397ad6 « Plutôt riz que pain. Ça donne des forces. »
+6e65e18344 « Les grands jours, c'est soupe miso le matin. »
+bdea1cfbb5 « Je suis bonne en calcul. Et pour compter les temps. »
+b55f9cd31b « Pendant les silences, je compte les mesures en moi. »
+392e8a5974 « Plus besoin de compter : mon corps sait quand entrer. »
+a40258eb87 « J'ai toujours six mois de retard sur la mode. »
+8fe34e7aa7 « Tout le monde chante un air que je ne connais pas. Encore. »
+8b64768d37 « Mais ce morceau, personne ne le connaît mieux que moi. »
+2d436c01ec « Je n'ai de chance qu'aux tirages au sort. »
+22f74bfee9 « C'est mon troisième bâtonnet de glace gagnant. »
+7966c59e92 « Être tombée sur cette promo, c'est ma plus grande chance. »
+358eefc580 « J'aime arriver dix minutes en avance. »
+93da4ec2da « Pile à l'heure, ça m'inquiète un peu. »
+29c99ad572 « Je crois que plus de gens arrivent en avance maintenant. »
+269b3c3cf4 « J'habite près de la mer. J'aime le bruit du vent. »
+5e47945039 « Je travaille mon tempo avec les vagues. »
+61a7a7c5d8 « Jouer face à la mer, c'est un vrai bonheur. »
+f11fb96c1f « Je tombe souvent. Là où il n'y a rien. »
+a3d04c1848 « Même en tombant, je protège mon instrument. »
+3bbbe9fd82 « Je ne tombe plus. ...Enfin, jusqu'à ce matin. »
+be1933d199 « Mon atout, c'est l'énergie. Le reste viendra. »
+df67f975c8 « Pour répondre fort, je ne crains personne ! »
+eb3777e111 « Je me suis trouvé d'autres atouts que l'énergie. »
+8def680f03 « Parler, c'est dur. Écouter, je sais faire. »
+51a86d20ef « Je sais quand entrer au souffle de ma voisine. »
+e5804243a7 « Je reconnais le son de chacun les yeux fermés. »
+5f39a3fe87 « J'abandonne au bout de trois jours. Tout se joue le quatrième. »
+044d837223 « Un cercle sur le calendrier, et je continue. »
+5037bbdb99 « Bientôt mille cercles sur mon calendrier. »
+db980b7f80 « Celle que je veux battre, c'est moi hier. »
+311beba957 « Quand je suis déçue, je mange une croquette en rentrant. »
+aff9ef10c1 « Le marchand de croquettes me connaît, maintenant. »
+4313727c5f « J'ai pris l'uniforme en grand. Je compte grandir. »
+9cf347177b « Je bois deux verres de lait chaque matin. »
+230ba1a5b0 « L'uniforme me va parfaitement maintenant. »
+4680c30d1a « J'apporte toujours trois crayons bien taillés. »
+5675f41617 « J'écris si petit que je n'arrive pas à me relire. »
+139459b0b8 « Dans cette partition, je ne pourrai rien effacer. »
+166fa27d9a « Si mon accent ressort, vous pouvez rire. »
+64bc20cf2c « Quand je suis surprise, mon accent revient. »
+cd6d69c320 « Mon accent est un peu à la mode dans l'orchestre. »
+add4d34f0a « Pour grimper aux arbres, je reste imbattable. »
+a9382b04b8 « Les jours de grand vent, ça ne vous excite pas ? »
+07f3b3fea5 « On me dit plus posée. C'est juste l'apparence. »
+0d9023696e « J'ai les poches pleines de bonbons. »
+e704656c68 « Pour ceux qui sont fatigués, un bonbon. »
+26f5a9d755 « Ce sont les plus jeunes qui distribuent les bonbons. »
+fc1147941e « Je ne suis pas du matin. Parlez-moi après neuf heures. »
+564b9252e5 « Plus le soir approche, plus je suis en forme. »
+55a600e8b8 « J'arrive enfin à me réveiller pour la répétition du matin. »
+d6660a417e « J'aime m'endormir en écoutant la radio. »
+884e06f443 « Ma lettre a été lue à la radio ! »
+21b9b6e70e « Un jour, je veux entendre notre orchestre à la radio. »
+8041249bbe « C'est le chant des oiseaux qui me réveille. »
+698ac63bd4 « Vous savez quel oiseau chante, là ? »
+f41965a217 « En trois ans, les oiseaux et moi sommes devenus amis. »
+33eb01df24 « J'aime l'été. La sueur, un peu moins. »
+39d3fbd16e « Vous avez mis de la crème solaire ? »
+90d07c50c9 « C'est donc mon dernier été dans cet uniforme. »
+7975d9de96 « Je peux parler de desserts pendant des heures. »
+91f89d94e9 « Vous connaissez la nouvelle pâtisserie ? »
+d2829f38e2 « J'ai déjà commandé le gâteau de la fête. »
+f5d16799fd « Je n'oublie jamais mes affaires, et j'en suis fière. »
+3ff9177098 « Vous voulez un crayon de rechange ? »
+5110e8a0a2 « Troisième année sans rien oublier. »
+1cb99e59dd « La salle de musique au couchant, c'est beau, non ? »
+d34042b673 « Quand le ciel est beau, je prends une photo. »
+ad3614ea20 « Je garderai en tête le couchant vu de cette fenêtre. »
+4dbe006365 « Pardon si je suis trop directe. »
+bb8f3c52e6 « J'essaie de dire ce que je pense. »
+71e2539cd5 « Plus c'est dur à dire, plus je souris. »
+3c74c632bd « Je fais pousser des plantes. Un cactus, en ce moment. »
+8d52d86a82 « J'en ai mis un à la fenêtre de la salle de musique. »
+5ce016c86b « Mon cactus a enfin fleuri cette année. »
+c4f2cedf1b « J'adore danser. Mon corps bouge tout seul. »
+fe8da9e271 « Ce morceau ne vous donne pas envie de danser ? »
+e3be1f81ee « Même assise, je danse dans ma tête. »
+7dfa87eaad « J'aime les vieux contes. Ceux qui ne font pas peur. »
+00fe20fe20 « Pour les histoires qui font peur, je me bouche les oreilles. »
+c88fdc442d « Me voilà en troisième année, toujours aussi peureuse. »
+b92803f56c « Au shogi, je me défends plutôt bien. »
+8494509c87 « Lire trois mesures à l'avance, c'est comme au shogi. »
+698470852c « Plus que le prochain coup, c'est la prochaine note. »
+a1b7e4b011 « Je viens avec le vieux vélo de mon grand frère. »
+63af2a22c2 « Monter les côtes, ça entraîne le souffle. »
+f49cf25bb4 « Cette côte, je la monte assise maintenant. »
+bcb57f4eb8 « Je cours vite, alors on m'envoie faire les courses. »
+6c951518cf « Un oubli ? J'y cours. »
+ebb121bca5 « Je ne cours plus dans les couloirs. Je suis une ancienne. »
+caecb95192 « Dans l'horoscope, je ne crois que les bonnes choses. »
+f09f90eb35 « Mon signe est premier aujourd'hui. »
+759a440c77 « Plus qu'à l'horoscope, je crois au son de chacun. »
+d0361d1b27 « Une fois décidée, je vais vite. »
+a56bc32ebb « Quand j'hésite, je choisis le plus amusant. »
+99edd24bc2 « Tous les chemins que j'ai choisis étaient amusants. »
+8adb6d037c « Avec un chocolat chaud, ça repart presque toujours. »
+d7f470687f « Quand il fait froid, réchauffez-vous d'abord les mains. »
+0e37d4f1fb « Moi, offrir un chocolat aux plus jeunes... qui l'eût cru ? »
+4828849584 « Petite, je rêvais d'être une sorcière. »
+6b4f5e3519 « Un beau son, c'est plus dur que de voler. »
+286922151e « La musique, c'est un peu de la magie, non ? »
+a15eae3203 « Le matin, je manque de temps devant le miroir. »
+cb872ba20e « J'ai un épi ? N'y faites pas attention. »
+d1f1855114 « Maintenant, je soigne mon son avant mes cheveux. »
+ea5cffe2e4 « On m'a dit un jour que je savais écouter. »
+9c3cfcc9c0 « Si vous voulez parler, je vous écoute. »
+3c420fa0e5 « Chaque jour, quelqu'un vient me demander conseil. »
+09cf89da22 « Tout a commencé par la musique de film. »
+a6b32a0a51 « Quelle scène irait avec ce morceau, d'après vous ? »
+ecff004aab « Ces jours avant la fin du lycée, on dirait un film. »
+04d4d59cb5 « J'aime prendre des photos. Les grimaces aussi. »
+122fde951a « En répétition, tout le monde a un beau profil. »
+434d77a8c5 « Trois ans de photos, et je ne peux en effacer aucune. »
+8b046acecc « Ce que je préfère, ce sont les passages doux. »
+637f028d88 « Plus c'est calme, plus il faut tendre l'oreille. »
+4396ae000e « J'aime l'air à l'instant où le son disparaît. »
+3a0d70d2c6 « J'aide à la boutique. Mes parents sont poissonniers. »
+2f89ae0041 « La répétition du matin est plus calme que le marché. »
+92a27d4630 « On passe ce morceau dans notre boutique aussi. »
+981e711ba0 « Quand je comprends la logique, j'y arrive d'un coup. »
+6ecdc8628e « La musique est belle là où la logique s'arrête. »
+c0250f846d « Assez de logique. Je vais jouer et m'amuser. »
+f848045cb5 « Mon passe-temps, c'est de tester des ramens. »
+178fab0dfd « Les ramens après la répétition, c'est le top. »
+e20dcfa29e « Avant mon diplôme, je vous dirai la meilleure adresse. »
+cc91552b42 « C'est ma mère qui me coupe la frange. »
+aa89e46e10 « Ça me va ? Dites-moi franchement. »
+bff9e56a76 « Ma frange, je sais la couper moi-même maintenant. »
+9781b9efc0 « Avant, je faisais du baseball. J'ai de la voix. »
+a87dca36fd « Au lieu de la batte, je travaille le souffle. »
+0a8accd06b « La scène, c'est plus fort que le baseball. »
+a4e4d1f6e4 « J'aime les jeux, mais l'orchestre passe avant tout. »
+f24ec3b907 « Plus l'adversaire est fort, plus ça me motive. »
+161e66bde3 « Avant mon diplôme, cet orchestre sera le meilleur. »
+78513bc264 « Ma montre avance de cinq minutes. »
+fcf4f67977 « En cinq minutes, on peut le rejouer une fois. »
+79dee18224 « “Encore cinq minutes”, c'est devenu ma phrase. »
+112fbf7662 « J'ai la voix grave, alors on me croit fâché. »
+936d716b92 « Je ne suis pas fâché. Je réfléchis, c'est tout. »
+5bacd9adb5 « Les plus jeunes me parlent normalement. Ça me touche. »
+3491fe94a2 « J'aime regarder les avions. »
+6a5b239e5f « Quand le ciel est grand, je respire plus profond. »
+f4e3f6562a « Un jour, je veux qu'on joue tous sur une scène lointaine. »
+da067b1d18 « J'ai deux grandes sœurs. Porter les sacs, je connais. »
+f038680027 « Quand je joue à la maison, ma sœur trouve ça bruyant. »
+be205ce49a « Ma sœur a pleuré en nous écoutant. Une première. »
+4422941a6d « J'aime la pêche. Je sais attendre. »
+50790aca74 « Les longs silences ne me font pas peur. »
+b845274f07 « Si on attend, le beau son finit toujours par venir. »
+066366b4a2 « J'aime la corvée de ménage. Ça fait du bien. »
+75c1b7e46b « Quand le sol brille, le son résonne mieux. »
+dff0a2ccb5 « J'ai fait briller le sol de cette salle pendant trois ans. »
+bcce04dc77 « Je collectionne les sons bizarres. »
+133e1c0e7f « Le bruit de cette porte était joli, non ? »
+6ecb30d464 « De toute ma collection, le meilleur son, c'est le nôtre. »
+c4e678910e « On me dit souvent que je suis trop franc. »
+5957eb6e4b « Je ne sais pas mentir. Ça se voit sur mon visage. »
+3a6315a8aa « Je suis content d'être resté franc. »
+5279a833e1 « J'apprends la magie. Je rate encore. »
+562cfcae79 « Regardez bien. ...Bon, celui-là est raté. »
+2479dbae86 « Mon tour a enfin marché. Je le refais ? »
+5b9d0ef03b « Mon grand-père m'a appris à saluer avec entrain. »
+1ff2cdee9d « Bonjour ! Merci pour votre travail ! »
+dfc57dd889 « Un bonjour change l'ambiance de tout l'orchestre. »
+fef5c5c337 « Dès qu'il fait chaud, mes lunettes s'embuent. »
+4ae1790e23 « Même sans rien voir, mes doigts se souviennent. »
+275d85d9cd « J'ai de nouvelles lunettes. Vous aviez remarqué ? »
+7a3a4b9545 « Avec une sieste, je tiens le coup. »
+4a338add57 « Je dors cinq minutes. Réveillez-moi. »
+6e6ed6e64e « De plus en plus, je préfère répéter que dormir. »
+8d4de150cd « J'ai du mal à retenir les noms... pardon. »
+494fad4b6d « Les instruments et les visages, je les retiens vite. »
+445da353aa « Je sais dire le nom de tout le monde maintenant. »
+4a3fd7f34f « Je ne teins pas mes cheveux. C'est ma couleur. »
+80cc3b7daf « Si on me gronde, vous pourrez leur expliquer ? »
+119e429619 « Cette année, personne ne parle plus de mes cheveux. »
+1965905943 « Je n'arrive pas bien à nouer ma cravate. »
+bbad6df278 « Si elle est de travers, dites-le-moi. »
+ff1382a80c « Maintenant, c'est moi qui arrange celles des plus jeunes. »
+64494d92b8 Histoire
+6329f21c41 Réglages
+f038707772 Voir les pages précédentes
+b07659c92f Prochains objectifs
+fd8b856192 « Court » raccourcit les scènes spéciales et les transitions de mois, et saute le rideau et l'entrée en scène. « Aucun » remplace les scènes spéciales par de petites notifications et saute les effets de scène. Ce réglage ne s'applique qu'à cet appareil.

@@ -47,7 +47,7 @@ def generate():
     index = app.read_text()
     project = (ROOT / 'tsukurikata-ios/Tsukurikata.xcodeproj/project.pbxproj').read_text()
     version = re.search(r'MARKETING_VERSION = ([^;]+);', project)[1].strip('"')
-    contents = [START, '<details class="foot legal-info" id="appInfo" data-tab="log"><summary>このアプリについて</summary>', f'<p class="legal-meta">吹奏楽部のつくりかた · バージョン {html.escape(version)} · © Yu Studio</p>']
+    contents = [START, '<details class="legal-info" id="appInfo"><summary>このアプリについて</summary>', f'<p class="legal-meta">吹奏楽部のつくりかた · バージョン {html.escape(version)} · © Yu Studio</p>']
     for doc in docs:
         contents.append(f'<details class="legal-document" id="legal-{doc["id"]}"><summary>{doc["title"]}</summary><div class="legal-body">{body(doc, data["updated"])}</div></details>')
     contents += ['</details>', END]
@@ -59,10 +59,10 @@ def generate():
         index, n = re.subn(pattern, '', index, count=1, flags=re.S)
         if n != 1:
             raise ValueError('アプリの案内を置く場所が見つかりません')
-    # 長い日誌の末尾までスクロールせずに開ける場所へ置く。
-    anchor = '      <section class="panel" data-tab="log" aria-labelledby="h-log">'
+    # 日誌の「設定」の、いちばん下の行に置く。
+    anchor = '          </div><!-- 設定の一覧ここまで -->'
     if index.count(anchor) != 1:
-        raise ValueError('日誌の入口が見つかりません')
+        raise ValueError('設定の一覧が見つかりません')
     index = index.replace(anchor, block + '\n' + anchor, 1)
     style = CSS_START + '\n' + LEGAL_CSS + CSS_END
     if CSS_START in index:

@@ -14,12 +14,12 @@ function peekMember(id, el){
   for(const r of (S.recs || []).slice().reverse()){ const m = r.snap?.members?.find(x => x.id === id); if(m) return m; }
   return null;
 }
-// 話すこと。いまの部員と本番の出場者は、カードと同じひと言から始めて順に。昔の姿と、もういない部員は話さない
+// 話すこと。いまの部員と本番の出場者は、カードと同じひと言から始めて順に。入部前の子は自己紹介だけ。小さいころの姿は話さない
 function peekLines(m, grade, inStage){
   if(grade !== Faces.gradeOf(m)) return [];
   if(inStage && !CD.sounding?.has(m.id)) return ['「みんなの音を、よく聴いています」'];
-  if(!inStage && !S.members.includes(m)) return (S.gradMembers || []).includes(m) ? [farewellLine(m), ...characterSays(m)] : characterSays(m);
-  const piece = inStage ? CD.perf.pieceId : S.pieceId, lines = [...new Set([...characterSays(m), ...memberLines(m, piece), '「今日もよろしくお願いします」', '「合奏、楽しいです」'])], first = lines.indexOf(memberSays(m, piece));
+  if(!inStage && !S.members.includes(m)) return (S.gradMembers || []).includes(m) ? [farewellLine(m), ...ownSays(m)] : (S.recruits || []).includes(m) ? introSays(m) : ownSays(m);
+  const piece = inStage ? CD.perf.pieceId : S.pieceId, lines = [...new Set([...ownSays(m), ...memberLines(m, piece), '「今日もよろしくお願いします」', '「合奏、楽しいです」'])], first = lines.indexOf(memberSays(m, piece));
   return [...lines.slice(first), ...lines.slice(0, first)];
 }
 function peekSay(){

@@ -763,9 +763,6 @@ th.num{text-align:center}
 .grade{font-family:var(--f-display);font-size:22px;line-height:1.3;text-align:center}
 .cmt{font-family:var(--f-hand);font-size:15px;line-height:1.7}
 .cmt small{display:block;font-family:var(--f-body);font-size:12px;color:var(--ink-soft);line-height:1.4}
-.log{list-style:none;padding:0;display:grid;max-height:340px;overflow:auto;font-family:var(--f-hand);font-size:15px;line-height:1.7}
-.log li{padding:7px 0;border-bottom:1px dashed var(--rule);display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:8px}
-.log time{font-family:var(--f-lcd);font-size:12px;color:var(--ink-soft);padding-top:3px}
 .reset-row{display:flex;justify-content:flex-end}
 .link{font-size:12px;color:var(--ink-soft);background:none;border:none;padding:4px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .link.armed{color:var(--bad);font-weight:700}
@@ -773,7 +770,7 @@ th.num{text-align:center}
 /* 名簿 */
 .roster{display:grid;gap:16px;border-top:2px solid var(--ink);padding-top:16px}
 .roster-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px}
-.roster-head h2,.history h2{font-family:var(--f-display);font-weight:400;font-size:22px}
+.roster-head h2{font-family:var(--f-display);font-weight:400;font-size:22px}
 .table-wrap{overflow:auto;border:1px solid var(--rule);border-radius:6px;background:var(--sheet)}
 table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
 th,td{padding:7px 10px;text-align:left;white-space:nowrap;border-bottom:1px solid var(--rule)}
@@ -797,22 +794,16 @@ tr.empty td{color:var(--ink-soft)}
 .sec-tile small{font-size:11px;color:var(--ink-soft);line-height:1.4}
 
 /* 歴史 */
-.history{display:grid;gap:10px;border-top:2px solid var(--ink);padding-top:16px}
 .hist-best{font-weight:700;font-size:14px;color:var(--brass);margin-bottom:4px}
 .savebox .svin,.prefbox .svin{display:grid;gap:8px}
 .prefbox .prow{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--ink)}
 .prefbox .prow > span{min-width:4em}
-/* 「利」「良」がゲーム用のフォントにないので、この2行は案内と同じ端末の標準フォントで出す（次にフォントを作り直したら外せる） */
-.prefbox .prow[data-stats-pref]>span,.prefbox p[data-stats-pref]{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",system-ui,sans-serif}
 .savebox .row{display:flex;flex-wrap:wrap;gap:8px}
 .savebox textarea{width:100%;font:12px/1.4 var(--f-lcd);padding:6px 8px;border:1.5px solid var(--rule);border-radius:6px;background:var(--sheet);color:var(--ink);resize:vertical;word-break:break-all}
 .savebox input[type=file]{font-size:12px;color:var(--ink-soft)}
 .rtag{display:inline-block;font-size:10.5px;font-weight:700;color:var(--bad);border:1px solid var(--bad);border-radius:3px;padding:0 4px;margin-left:6px;vertical-align:middle;line-height:1.5}
 .rivalline{color:var(--ink)}
-#h-ach small{font-family:var(--f-body);font-size:13px;color:var(--ink-soft);margin-left:10px}
-.achlist{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
-.achlist li{display:grid;gap:2px;padding:8px 10px;border:1.5px dashed var(--rule);border-radius:8px;opacity:.55}
-.gc-open{margin-top:12px}
+#achCount{margin-left:8px;font-weight:400}
 .btn.lock{display:inline-flex;align-items:center;gap:4px;border-color:var(--brass);color:var(--brass)}
 .pass-offer{display:grid;gap:10px;padding:12px 14px;border:1.5px solid var(--brass);border-radius:12px;background:var(--brass-soft)}
 .pass-offer h3{display:flex;align-items:center;gap:6px;font-family:var(--f-display);font-weight:400;font-size:17px;line-height:1.35}
@@ -830,10 +821,6 @@ tr.empty td{color:var(--ink-soft)}
 .pass-own{display:flex;align-items:center;gap:6px;color:var(--ink)}
 .pass-note{color:var(--ink-soft)}
 .pass-panel a.btn,.passbox a.btn{display:inline-block;text-decoration:none}
-.achlist li.got{border-style:solid;border-color:var(--brass);background:var(--sheet);opacity:1}
-.achlist li b{font-size:13.5px}
-.achlist li.got b{color:var(--brass)}
-.achlist li small{font-size:11.5px;color:var(--ink-soft);line-height:1.45}
 .history ol{list-style:none;padding:0;display:grid;gap:6px;font-family:var(--f-hand);font-size:15px}
 .foot{font-size:12px;color:var(--ink-soft);max-width:64em;line-height:1.8}
 .foot summary{cursor:pointer;font-size:13px;padding:6px 0}
@@ -1073,9 +1060,7 @@ button.wr-person:focus-visible{outline:2px solid var(--brass);outline-offset:2px
   .tabbed [data-tab]:not(.tab-on){display:none!important}
   .tabbed .app{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}
   .tabbed .member-card{scroll-margin-top:calc(14px + env(safe-area-inset-top,0px))}
-  /* タブの先頭に来る区切り線と、日誌の中だけのスクロールはいらない */
   .tabbed .roster{border-top:0;padding-top:0}
-  .tabbed .log{max-height:none;overflow:visible}
 }
 .native,.native body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .native select,.native input{-webkit-user-select:auto;user-select:auto}
@@ -1103,7 +1088,7 @@ button.wr-person:focus-visible{outline:2px solid var(--brass);outline-offset:2px
 .banner{writing-mode:horizontal-tb;font-family:var(--f-body);font-size:22px;font-weight:700;line-height:1.5;letter-spacing:.01em;color:inherit;background:none;padding:0;clip-path:none;cursor:help}
 .banner br{display:none}.banner::after{content:'?';display:inline-grid;place-items:center;font-family:var(--f-body);font-size:10px;line-height:1;width:19px;height:19px;border:1px solid currentColor;border-radius:50%;margin-left:9px;vertical-align:4px;opacity:.7}
 .top-main{gap:9px}.school{font-size:11px;color:var(--room-soft);letter-spacing:.04em}.lede{display:none}.cal-wrap{margin-top:7px;gap:21px}.cal-head,.cal-head b,.cal .mo{color:var(--room-ink)}.cal-head b{font-family:var(--f-lcd),var(--f-body);font-size:20px}.cal-head>span{font-size:11px;color:var(--room-soft)}.cal li{height:16px;border-radius:3px;background:color-mix(in srgb,var(--room-ink) 10%,transparent);border-color:color-mix(in srgb,var(--room-ink) 20%,transparent)}.cal li.done{background:color-mix(in srgb,var(--room-soft) 45%,transparent)}.cal li.now{border-color:var(--room-ink)}.cal li.contest{background:var(--brass);border-color:var(--brass);font-size:9px}.cal li.later{opacity:.55}.cal-key{font-size:10px;color:var(--room-soft)}
-.grid{gap:20px}.stand,.member-card,.senior,.episode,.pcard,.sec-tile,.svin,.achv,.history{border-radius:12px;box-shadow:0 8px 22px -16px var(--shadow)}
+.grid{gap:20px}.stand,.member-card,.senior,.episode,.pcard,.sec-tile,.svin{border-radius:12px;box-shadow:0 8px 22px -16px var(--shadow)}
 .stand{padding:16px;gap:12px}.piece h2,.gr-name,.fx-title,.epilogue h3,.seniors h3,.announce h2{font-weight:700}.piece h2{font-size:22px}.panel{padding:16px;border:1px solid var(--rule);border-radius:12px;background:var(--sheet);box-shadow:0 8px 22px -16px var(--shadow)}.panel>h2{border-bottom:1px solid var(--rule);padding-bottom:10px;font-size:15px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--rule);border-radius:8px;min-height:44px;padding:10px 14px;background:var(--sheet);font-size:13px}.btn.primary{background:var(--navy);border-color:var(--navy);color:var(--on-navy)}.btn.brass{background:var(--brass);color:var(--on-brass);border-color:var(--brass)}.btn.small{min-height:36px;font-size:12px;padding:8px 10px}.btn:active{transform:translateY(1px)}.btn:disabled:active{transform:none}.chip{border-radius:7px;min-height:34px}.seg{border-radius:9px}.seg button{border-radius:6px;min-height:33px}.pick{border-radius:8px;min-height:44px}.link{min-height:32px}.rk{font-family:var(--f-body);font-weight:700;border-radius:5px}.rk-s{box-shadow:inset 0 0 0 1px var(--rk-s2)}.track{border-radius:4px}.rkscale .rk{font-size:9px}
 .focus{padding:12px;border:1px solid var(--rule);border-radius:9px;background:var(--paper)}.psecs{padding:0 10px;background:var(--sheet);border:1px solid var(--rule);border-radius:10px}.rkhead{background:var(--sheet)}.episode.consult{position:relative;border-radius:4px 12px 12px 12px;border-color:var(--rule);background:var(--sheet)}.episode.consult .txt{font-family:var(--f-hand);font-size:15px}.mc-head h3{font-size:22px;font-weight:700}.mc-say{border-top:1px solid var(--rule);padding-top:12px}.member-card{padding:18px}.tabbar button{border-radius:8px}.tabbar button[aria-current="page"]{background:color-mix(in srgb,var(--brass) 9%,var(--sheet))}.tip{border-radius:12px;box-shadow:0 12px 35px var(--shadow)}
@@ -1417,21 +1402,77 @@ details>summary::after{transition:transform .22s ease}
 .announce .an-body:focus-visible{outline-offset:-2px;border-radius:4px}
 .announce[data-motion="off"] *{animation:none!important;transition:none!important}
 .announce[data-motion="short"] .aw.stamp-in{animation-duration:.2s}
-#log{gap:12px;font-size:14px;line-height:1.85}
-#log>.log-week{display:block;padding:0;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--sheet)}
-.log-week>details>summary{position:relative;display:grid;gap:8px;padding:13px 32px 13px 12px;min-height:64px;cursor:pointer;list-style:none}
+/* 日誌のタブ：日誌・実績・歴史・設定を、上の4つのボタンで切り替える。箱を重ねず、線だけで分ける。 */
+.journal{align-content:start}
+.journal-tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(min-content,1fr);gap:4px;padding:4px;border-radius:12px;background:var(--paper)}
+.journal-tabs button{display:grid;justify-items:center;align-content:center;gap:2px;min-width:0;min-height:52px;padding:5px 2px;border:0;border-radius:9px;background:none;color:var(--ink-soft);font:500 12px/1.3 var(--f-body);cursor:pointer}
+.journal-tabs button[hidden]{display:none}
+.journal-tabs button>span{max-width:100%;overflow-wrap:break-word;text-align:center}
+.journal-tabs .ui-icon{width:20px;height:20px}
+.journal-tabs button[aria-pressed="true"]{background:var(--sheet);color:var(--brass);font-weight:700;box-shadow:0 1px 4px var(--shadow)}
+.journal h3{font-family:var(--f-body);font-size:13px;font-weight:700;line-height:1.5;color:var(--ink-soft);margin:18px 0 4px}
+.journal [data-logpane]>h3:first-child{margin-top:4px}
+.journal .log{list-style:none;margin:0;padding:0;font:14px/1.75 var(--f-hand)}
+.journal .log>li{display:block;padding:0;border:0;border-bottom:1px solid var(--rule)}
+.journal .log>.log-year{padding:16px 0 5px;font:700 13px/1.5 var(--f-body);color:var(--ink-soft)}
+.journal .log>.log-year:first-child{padding-top:4px}
+.log-week>details>summary{position:relative;display:grid;grid-template-columns:48px 28px minmax(0,1fr);gap:8px;align-items:center;min-height:48px;padding:9px 20px 9px 0;cursor:pointer;list-style:none}
 .log-week summary::-webkit-details-marker{display:none}
-.log-week summary::after{content:'';position:absolute;right:14px;top:20px;width:7px;height:7px;border-right:1.5px solid var(--ink-soft);border-bottom:1.5px solid var(--ink-soft);transform:rotate(45deg)}
+.log-week summary::after{content:'';position:absolute;right:4px;top:20px;width:6px;height:6px;border-right:1.5px solid var(--ink-soft);border-bottom:1.5px solid var(--ink-soft);transform:rotate(45deg)}
+.log-week details[open]>summary{align-items:start}
 .log-week details[open]>summary::after{transform:rotate(225deg);top:24px}
-.log-week details[open]>summary{background:var(--paper)}
-#log time{font:12px var(--f-lcd);padding:0;white-space:nowrap;color:var(--brass)}
-.log-item{display:grid;grid-template-columns:32px minmax(0,1fr);gap:9px;align-items:start}
-.log-mark{display:grid;place-items:center;width:32px;min-height:32px;color:var(--brass)}
-.log-mark>.ui-icon{width:21px;height:21px}
-.log-mark .member-face{border-radius:7px}
+.journal .log time{font:12px/1.4 var(--f-lcd);padding:0;color:var(--brass);overflow-wrap:anywhere}
+.log-week details[open]>summary time{padding-top:6px}
+.log-mark{display:grid;place-items:center;width:28px;min-height:28px;color:var(--brass)}
+.log-mark>.ui-icon{width:19px;height:19px}
+.log-mark .member-face{border-radius:50%}
 .log-week details:not([open]) .log-preview{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-#log .log-notes{list-style:none;margin:0;padding:0 12px 4px}
-#log .log-notes>li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:9px;padding:12px 0;border:0;border-top:1px solid var(--rule)}
+.journal .log-notes{list-style:none;margin:0;padding:0 20px 8px 56px}
+.journal .log-notes>li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px 10px;padding:6px 0;border:0}
+/* 日本語以外は日付が長いので、文の上に置く */
+html:not([lang="ja"]) .log-week summary{grid-template-columns:28px minmax(0,1fr);gap:2px 10px}
+html:not([lang="ja"]) .log-week summary time{grid-column:2;grid-row:1;padding-top:0}
+html:not([lang="ja"]) .log-week .log-mark{grid-column:1;grid-row:1/3}
+html:not([lang="ja"]) .log-week .log-preview{grid-column:2}
+html:not([lang="ja"]) .log-week .log-notes{padding-left:0}
+html:not([lang="ja"]) .log-notes .log-mark{grid-row:1}
+html:not([lang="ja"]) .journal-tabs button{font-size:clamp(9px,2.9vw,12px);letter-spacing:-.01em}
+.log-more{width:100%;margin-top:12px}
+/* 実績：とったものは印つき、まだのものは名前だけ。押すと、どうすればとれるかが出る */
+.achlist{list-style:none;padding:0;display:grid}
+.achlist li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--rule)}
+.ach-mark{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--brass-soft);color:var(--brass)}
+.ach-mark .ui-icon{width:20px;height:20px}
+.achlist li b{display:block;font-size:14px;line-height:1.5}
+.achlist li small{display:block;font-size:12px;color:var(--ink-soft);line-height:1.5}
+.ach-todo{display:flex;flex-wrap:wrap;gap:8px}
+.ach-todo button{min-height:44px;max-width:100%;padding:8px 14px;border:0;border-radius:99px;background:var(--paper);color:var(--ink-soft);font:500 13px/1.4 var(--f-body);text-align:left;overflow-wrap:anywhere;cursor:pointer}
+.gc-open{width:100%;margin-top:16px}
+/* 歴史：年度ごとの行。押すと、その年のくわしい記録が開く */
+.journal .hist{gap:0}
+.journal .hist-best{margin:4px 0 6px;line-height:1.6}
+.journal .hyear{border:0;border-bottom:1px solid var(--rule);border-radius:0;background:none}
+.journal .hyear summary{align-items:center;min-height:50px;padding:9px 0}
+.journal .hyear .body{padding:0 0 14px}
+/* 設定：よく使うものは初めから見せ、ほかは同じ形の行を押して開く */
+.prefbox{display:grid;gap:4px}
+.prefbox .prow{justify-content:space-between;min-height:48px}
+.prefbox>p{margin:0 0 8px;font-size:12px;line-height:1.7;color:var(--ink-soft)}
+.prefbox .prow>span[data-tip]{text-decoration:underline dotted;text-underline-offset:5px;cursor:pointer}
+.set-list{margin-top:6px;border-top:1px solid var(--rule)}
+.set-list>details,.set-list>.set-row{border-bottom:1px solid var(--rule);font-size:13px;line-height:1.8}
+.set-list>details>summary,.set-list>.set-row{position:relative;display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:10px 24px 10px 0;font:500 14px/1.5 var(--f-body);color:var(--ink);text-align:left;list-style:none;cursor:pointer}
+.set-list>.set-row{border-width:0 0 1px;background:none}
+.set-list>details>summary::-webkit-details-marker{display:none}
+.set-list>.legal-info>summary::before{content:none}
+.set-list>details>summary>.ui-icon,.set-list>.set-row>.ui-icon{width:20px;height:20px;flex:none;color:var(--brass)}
+.set-list>details>summary>small{margin-left:auto;font-size:13px;font-weight:400;color:var(--ink-soft)}
+.set-list>details>summary::after,.set-list>.set-row::after{content:'';position:absolute;right:6px;top:50%;width:7px;height:7px;margin-top:-6px;border-right:1.5px solid var(--ink-soft);border-bottom:1.5px solid var(--ink-soft);transform:rotate(45deg)}
+.set-list>.set-row::after{margin-top:-4px;transform:rotate(-45deg)}
+.set-list>details[open]>summary::after{margin-top:-2px;transform:rotate(225deg)}
+.set-list .svin{padding:2px 0 16px;box-shadow:none;border-radius:0;color:var(--ink-soft)}
+.set-list .svin p{margin:0}
+.langbox .seg{border-radius:16px}
 /* 練習はアイコンと読める名前で選び、選んだ人の行へ戻る。 */
 .plan .focus .chip{min-height:44px}
 .plan .focus .chip:hover{border-color:var(--rule)}
@@ -1996,16 +2037,41 @@ html:not([lang="ja"]) :is(.asg-actions,.ens-actions,.plan>.transport,.result-act
         <p class="diag-note" id="diagNote"></p>
         <details class="diag-practice" id="diagPractice" hidden></details>
       </section>
-  <details class="foot prefbox" id="prefBox" data-tab="log"><summary>設定（言語・効果音・演出）</summary><div class="svin">
-    <div class="prow"><span>言語</span><div class="seg" id="prefLanguage" data-no-i18n><button type="button" data-language="ja" aria-pressed="true" lang="ja">日本語</button><button type="button" data-language="en" aria-pressed="false" lang="en">English</button></div></div>
-    <div class="prow"><span>効果音</span><div class="seg" id="prefSfx"></div></div>
-    <div class="prow"><span>演出</span><div class="seg" id="prefFx"></div></div>
-    <p>演出：「短く」は、カットインや月の扉を短く出し、本番の幕と入場をはぶく。「なし」は、カットインを小さな知らせにして、場面の演出をすべてはぶく。この端末だけの設定。</p>
-    <div class="prow" data-stats-pref hidden><span>利用状況を送る</span><div class="seg" id="prefStats"></div></div>
-    <p data-stats-pref hidden>遊びを良くするために、どこまで進んだかなどを、名前なしで送る。部員の名前やセーブの中身は送らない。</p>
-  </div></details>
-  <details class="foot passbox" id="passBox" data-tab="log"><summary>全曲パック</summary><div class="svin" id="passBody"></div></details>
-  <details class="foot savebox" id="saveBox" data-tab="log"><summary>セーブの書き出し・読み込み</summary><div class="svin">
+      <!-- 日誌のタブ：上の4つのボタンで、日誌・実績・歴史・設定を切り替える -->
+      <section class="panel journal" id="journal" data-tab="log" aria-labelledby="h-log">
+        <h2 id="h-log" class="sr-only">部活日誌</h2>
+        <div class="journal-tabs" id="journalTabs" role="group" aria-labelledby="h-log">
+          <button type="button" data-logview="diary" aria-pressed="true"><span>日誌</span></button>
+          <button type="button" data-logview="ach" aria-pressed="false"><span>実績</span></button>
+          <button type="button" data-logview="hist" aria-pressed="false" hidden><span>歴史</span></button>
+          <button type="button" data-logview="set" aria-pressed="false"><span>設定</span></button>
+        </div>
+        <div data-logpane="diary">
+          <ol class="log" id="log"></ol>
+          <button class="btn small log-more" id="logMore" type="button" hidden>前の日誌も見る</button>
+        </div>
+        <div class="achv" data-logpane="ach" hidden>
+          <h3>実績<small id="achCount"></small></h3>
+          <ol class="achlist" id="achList"></ol>
+          <h3 id="achTodoHead">これからの目標</h3>
+          <div class="ach-todo" id="achTodo"></div>
+          <button class="btn small gc-open" id="gcOpen" type="button" hidden>Game Centerで見る</button>
+        </div>
+        <div class="history" id="history" data-logpane="hist" hidden>
+          <h3 class="sr-only">部の歴史</h3>
+          <div class="hist" id="hist"></div>
+        </div>
+        <div class="settings" data-logpane="set" hidden>
+          <div class="prefbox" id="prefBox">
+            <div class="prow"><span>効果音</span><div class="seg" id="prefSfx"></div></div>
+            <div class="prow"><span data-tipname="演出" data-tip="「短く」は、カットインや月の扉を短く出し、本番の幕と入場をはぶく。「なし」は、カットインを小さな知らせにして、場面の演出をすべてはぶく。この端末だけの設定。" role="button" tabindex="0">演出</span><div class="seg" id="prefFx"></div></div>
+            <div class="prow" data-stats-pref hidden><span>利用状況を送る</span><div class="seg" id="prefStats"></div></div>
+            <p data-stats-pref hidden>遊びを良くするために、どこまで進んだかなどを、名前なしで送る。部員の名前やセーブの中身は送らない。</p>
+          </div>
+          <div class="set-list">
+  <details class="langbox" id="langBox"><summary>言語<small id="langNow" data-no-i18n>日本語</small></summary><div class="svin"><div class="seg" id="prefLanguage" data-no-i18n><button type="button" data-language="ja" aria-pressed="true" lang="ja">日本語</button><button type="button" data-language="en" aria-pressed="false" lang="en">English</button></div></div></details>
+  <details class="passbox" id="passBox"><summary>全曲パック</summary><div class="svin" id="passBody"></div></details>
+  <details class="savebox" id="saveBox"><summary>セーブの書き出し・読み込み</summary><div class="svin">
     <p>アプリを消す前や、ほかの端末で続けたいときに。いまのセーブをファイルに保存（またはコードをコピー）しておけば、あとで読み込んで続きから遊べる。</p>
     <div class="row"><button class="btn small" type="button" data-sv="file">ファイルに保存</button><button class="btn small" type="button" data-sv="copy">コードをコピー</button></div>
     <p>読み込む：保存したファイルを選ぶか、コードを貼りつける。いまのセーブは上書きされる。</p>
@@ -2014,13 +2080,14 @@ html:not([lang="ja"]) :is(.asg-actions,.ens-actions,.plan>.transport,.result-act
     <div class="row"><button class="btn small primary" type="button" data-sv="load">このセーブで続ける</button></div>
     <p class="small" id="svMsg" aria-live="polite"></p>
   </div></details>
-  <details class="foot resetbox" id="resetBox" data-tab="log"><summary>やり直す・異動する</summary><div class="svin">
+  <button class="set-row" type="button" data-onboard="open">朝野先生のはじめての案内</button>
+  <details class="resetbox" id="resetBox"><summary>やり直す・異動する</summary><div class="svin">
     <p>「最初から」は、いまのセーブを消して、最初の年度の4月から。「異動」は、顧問の指導力と実績を持ったまま、次の年度から別の学校で休部明けの部を一から育てる。</p>
     <div class="row"><button class="btn small" type="button" data-reset="new">最初からやり直す</button><button class="btn small" type="button" data-reset="move">別の学校へ異動する</button></div>
     <p class="small" id="resetMsg" aria-live="polite"></p>
   </div></details>
 <!-- アプリの案内：build_legal.py で生成 -->
-<details class="foot legal-info" id="appInfo" data-tab="log"><summary>このアプリについて</summary>
+<details class="legal-info" id="appInfo"><summary>このアプリについて</summary>
 <p class="legal-meta">吹奏楽部のつくりかた · バージョン 1.3.1 · © Yu Studio</p>
 <details class="legal-document" id="legal-privacy"><summary>プライバシーポリシー</summary><div class="legal-body"><p class="legal-meta">更新日：2026-12-17 · 運営者：Yu Studio</p>
 <p>遊んだ記録は端末に保存します。広告・追跡・アカウント登録はありません。アプリ版だけ、名前のつかない利用状況を送ります（設定で止められます）。</p>
@@ -2436,10 +2503,8 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 </details>
 <!-- アプリの案内ここまで -->
-      <section class="panel" data-tab="log" aria-labelledby="h-log">
-        <h2 id="h-log">部活日誌</h2>
-        <ol class="log" id="log"></ol>
-        <button class="link onboarding-reopen" type="button" data-onboard="open">朝野先生のはじめての案内</button>
+          </div><!-- 設定の一覧ここまで -->
+        </div>
       </section>
     </div>
   </main>
@@ -2459,16 +2524,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
     </div>
     <details class="roster-parts" id="rosterParts"><summary>パートのようす</summary><div class="sec-grid" id="secGrid"></div></details>
     <div class="table-wrap"><table id="rosterTable"></table></div>
-  </section>
-
-  <section class="achv" data-tab="log" aria-labelledby="h-ach">
-    <h2 id="h-ach">実績<small id="achCount"></small></h2>
-    <ol class="achlist" id="achList"></ol>
-    <button class="btn small gc-open" id="gcOpen" type="button" hidden>Game Centerで見る</button>
-  </section>
-  <section class="history" id="history" data-tab="log" hidden aria-labelledby="h-hist">
-    <h2 id="h-hist">部の歴史</h2>
-    <div class="hist" id="hist"></div>
   </section>
 
 </div>
@@ -2558,7 +2613,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/i18n/langs.js?v=characters-3"></script>
 <script src="js/i18n.js?v=v122c"></script>
 <script src="js/util.js?v=review-1"></script>
-<script src="js/icons.js?v=pass-1"></script>
+<script src="js/icons.js?v=says-1"></script>
 <script src="js/instrument-icons.js?v=selection-polish-1"></script>
 <script src="js/face-cast.js?v=cast100-1"></script>
 <script src="js/instruments.js"></script>
@@ -2588,6 +2643,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/pieces/seirei.js?v=phrase-1"></script>
 <script src="js/band.js?v=characters-3"></script>
 <script src="js/faces.js?v=characters-3"></script>
+<script src="js/member-says.js?v=says-1"></script>
 <script src="js/game.js?v=characters-3"></script>
 <script src="js/engine.js?v=conduct-easy-1"></script>
 <script src="js/conduct.js?v=conduct-easy-1"></script>
@@ -2600,8 +2656,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/onboarding.js?v=story-4"></script>
 <script src="js/stats.js?v=stats-1"></script>
 <script src="js/pass.js?v=stats-1"></script>
-<script src="js/ui.js?v=characters-3"></script>
-<script src="js/member-peek.js?v=characters-3"></script>
+<script src="js/ui.js?v=says-1"></script>
+<script src="js/member-peek.js?v=says-1"></script>
 <script src="js/motion.js?v=motion-1"></script>
 <div class="tip" id="tip" role="tooltip" hidden></div>
 <dialog class="member-peek" id="memberPeek" aria-labelledby="memberPeekName"></dialog>

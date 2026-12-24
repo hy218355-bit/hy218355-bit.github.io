@@ -1,0 +1,305 @@
+b9a0aba507 „Ich mache Türen immer leise zu.“
+67080a85ac „Das Tragen übernehme ich. Kraft habe ich ja.“
+fc019448fa „Dass die Jüngeren auf mich zählen, freut mich sehr.“
+1b54282118 „Ich würde mich freuen, wenn Sie sich meinen Namen merken.“
+8b2dc15009 „Auf dem Heimweg summe ich immer das Stück des Tages.“
+be04c07f98 „Mein Ich aus dem ersten Jahr sollte mich jetzt hören.“
+2ff1093ffc „Ich bin schüchtern, aber später rede ich viel.“
+63f3365c8a „Den Plan an die Tafel zu schreiben ist mein Job.“
+273c8717c1 „Neuerdings heißt es, ich rede zu viel.“
+c6b90138cc „Darf ich mich neben Sie setzen?“
+4cd8d52c81 „Werde ich gelobt, male ich eine Blume ins Tagebuch.“
+02f7c9a0ef „Die Blumen im Tagebuch kann ich nicht mehr zählen.“
+cec4ca142b „Ich lerne langsam, aber ich vergesse nichts.“
+1e94e86c34 „Mein Notenständer ist immer gleich hoch.“
+fb91effbb2 „Wenn man dranbleibt, wird wirklich etwas daraus.“
+040e569bad „Ich wirke ruhig, aber ich verliere ungern.“
+37094384d2 „Wo ich mich verspiele, male ich einen kleinen Stern.“
+6a14385ad1 „Meine Noten voller Sterne sind mein Schatz.“
+707e914443 „Ich bin gerannt! Noch pünktlich, oder?“
+f6981ee1fd „Still sitze ich nur in den Pausentakten.“
+9ade1f971e „Jetzt bin ich als Erste da und warte auf alle.“
+0aa77e2485 „Ich warte auf den Schulschluss und schaue nur zur Uhr.“
+1fe42e2447 „In meiner Flasche ist jeden Tag Gerstentee.“
+d316717544 „Ich schaue nicht mehr zur Uhr. Die Zeit verfliegt.“
+eaa2bf5683 „Den Zopf flechte ich mir jeden Morgen selbst.“
+8329be6ea0 „Flinke Finger habe ich vom Flechten.“
+35083c0550 „Haare hoch gebunden, und ich bin voll da.“
+69d81d7ee7 „Ich bin nicht nervös. ... Na ja, ein bisschen.“
+ce5f4ce051 „Das ist kein Bettkopf. Das sind Locken.“
+3dc543f456 „Wirke ich mit den Locken nicht wie ein alter Hase?“
+2a44c3d3d7 „Ich habe Oma versprochen, dass sie mich hört.“
+bac98cf14a „Ich schreibe meiner Oma jede Woche einen Brief.“
+8dd352d9c0 „Meine Oma sitzt immer in der ersten Reihe.“
+4483b83890 „Ich sei zu leise, heißt es. Dabei gebe ich alles.“
+9ca897038c „Ich sage wenig, aber ich habe gute Laune.“
+d3be83d366 „Beim Grüßen bin ich jetzt der Lauteste.“
+5199019817 „Hausaufgaben mache ich immer vor der Probe.“
+1609dff6ac „Meinen Radiergummi hat immer jemand anderes.“
+287cca8536 „Nach drei Jahren kam mein Radiergummi zurück.“
+ed5ceddd76 „Vor dem ersten Ton klopft mein Herz immer noch.“
+8b7260402a „Ich finde, bei Regen klingt alles weicher.“
+0b236540da „Das Herzklopfen ist bis heute geblieben.“
+1ed6d34541 „Fotos liegen mir nicht. Ich mache die Augen zu.“
+26fa2ce50f „Fürs Gruppenfoto brauchen wir immer drei Versuche.“
+bcce6d8d67 „Endlich ein Foto mit offenen Augen!“
+7957a572e1 „Freunde finden ist mein größtes Ziel!“
+566c1429db „Geburtstage vergesse ich nie. Sie stehen im Kalender.“
+4fc5ab85d1 „Auch die Geburtstage der Jüngeren stehen alle drin.“
+6aeebfbcff „Unbekannte Wörter schlage ich am selben Tag nach.“
+339d4ac1fc „Mein Musiklexikon ist voller Klebezettel.“
+18607f386b „An manchen Tagen geht Hören schneller als Nachschlagen.“
+2151f658e9 „Ohne Brille ist Ihr Gesicht ganz verschwommen.“
+f536b14dc0 „Vom Bibliotheksfenster sieht man den Musikraum.“
+7c1a0d91b8 „Ich habe etwas Schöneres als Bücher gefunden.“
+a9d0853299 „Fast wäre ich in einen Sportclub gegangen.“
+b1bb00c098 „Ein Lungen-Duell? Ich bin dabei.“
+c44f013708 „Hierherzukommen war genau richtig.“
+a469830719 „Bei Regen werden diese Haare noch größer.“
+342290598a „Meine Haare sind genauer als der Wetterbericht.“
+862738eebb „Heute wird es sonnig. Das sagen meine Haare.“
+2189ea6533 „Ich habe mich verlaufen und kam fast zu spät.“
+9cad7d02be „Man sagt mir oft, ich sei gemütlich.“
+48307be8a6 „Wenn ich die Neuen führe, verlaufe ich mich nicht mehr.“
+3157302251 „Meine kleine Schwester macht mir alles nach, auch das Singen.“
+2f40637364 „Wenn ich mich freue, wippt mein Fuß im Takt.“
+20993b307b „Meine Schwester will nächstes Jahr auch hierher.“
+5293b219a7 „Früh aufstehen kann ich. Wir haben einen Bauernhof.“
+6ee0a03660 „Ich habe Tomaten von unserem Feld mitgebracht.“
+64b8f0ce11 „Mit unserem Gemüse sind alle groß geworden.“
+e229cd52df „Bei Schere, Stein, Papier bin ich schlecht. Echt.“
+22b528070e „Ich verliere immer, also mache ich die Fenster zu.“
+5d073f1aba „Ganz am Ende habe ich bei Schere, Stein, Papier gewonnen!“
+1fbf9f5362 „Ich kenne den ganzen Zugfahrplan auswendig.“
+e3fc4ae3ba „Selbst die Bahnschranke höre ich in Tönen.“
+2c4a44f311 „Jetzt klingen sogar Züge für mich wie ein Orchester.“
+78a7ff6e11 „Mein Mittagessen mache ich selbst.“
+30f7f2052d „Omelett muss süß sein. Da gebe ich nicht nach.“
+91bdf8695c „Nach dem Abschied will ich für alle kochen.“
+74d88f2b4f „Eine schöne Schrift habe ich. Da bin ich sicher.“
+7946ed2307 „Das Schild vom Orchester habe ich geschrieben.“
+96b8834dc7 „Alle benutzen noch die Namensschilder von mir.“
+71ed1e2ebb „Ich habe drei kleine Brüder. Lärm stört mich nicht.“
+ec0db3fd24 „Streit schlichten? Überlassen Sie das mir.“
+81c36836d5 „Hier habe ich auch viele kleine Geschwister bekommen.“
+cff67501d1 „Ich gehe langsam und bleibe oft zurück.“
+db481539ff „Auch wenn ich zurückbleibe: Im Takt bin ich dabei.“
+66b31d63c6 „Ich weiß doch, dass alle auf mich warten.“
+66fa2adcf0 „Ich schaue gern Sterne. Lange aufbleiben soll ich nicht.“
+86f2843c19 „Ist die Schule bei Nacht nicht aufregend?“
+cd41afeb1a „Unsere Sterne damals vergesse ich nie.“
+fa69f2e60f „Ohne Notizen werde ich unruhig.“
+9e14bd7afa „Ich schreibe alles auf, was Sie sagen.“
+4c6e583768 „Ich bin schon beim siebten Heft.“
+d5c0ed810d „Ich bekomme oft Ärger, weil ich so laut lache.“
+8d5bfd99cc „Nach dem Lachen klingt es besser.“
+ad78e91920 „Man erkennt mich wohl an meinem Lachen.“
+0dc7785429 „Allein nach Hause gehen mag ich nicht so.“
+7f1908a7a0 „Ich suche immer jemanden für den Heimweg.“
+c04ca4bcad „Auf dem Heimweg sind wir jetzt eine ganze Gruppe.“
+d2db2ca477 „Ich kann gut Origami. Ein Kranich dauert zehn Sekunden.“
+4929724f73 „An großen Tagen habe ich einen Kranich in der Tasche.“
+aec9f95029 „Für alle ist schon ein Kranich gefaltet.“
+f7489fd037 „Ich weine schnell, auch vor Freude.“
+404aa7080c „Ich habe immer zwei Taschentücher dabei.“
+9ee7462c63 „Ich bleibe eine Heulsuse. Und das ist gut so.“
+4355e52274 „Ich probiere alles einmal, bevor ich Nein sage.“
+b4c79c789d „Ich suche Wege, keine Ausreden.“
+7a43bc42b9 „Die Jüngeren schimpfen, ich übernähme zu viel.“
+30a2ac4cea „Ich habe eine Katze. Sie heißt Mochi.“
+df695cd9a9 „Wenn ich zu Hause übe, schläft die Katze neben mir.“
+d503b691e0 „Mochi kennt das Stück wohl auch schon.“
+f34ddd1d4f „Wenn ein Knopf abgeht, sagen Sie Bescheid.“
+1fc108cf9c „Nähzeug habe ich immer in der Tasche.“
+fe63b7e36c „Die Kostüme sind alle geflickt.“
+2d8e060dec „Es war geheim, aber ich singe auch gern.“
+04d95c7de7 „In der Badewanne singen alle gut, oder?“
+245bed5ea5 „Spielen wie Singen, das wäre das Größte.“
+e843e45893 „Ich zeichne gern, sogar an den Rand der Noten.“
+229ac1e20d „Ich zeichne heimlich alle hier.“
+c2e810bc6d „Endlich habe ich alle gezeichnet!“
+60628ee070 „Ohne Frühstück geht bei mir nichts.“
+d58b397ad6 „Lieber Reis als Brot. Das gibt Kraft.“
+6e65e18344 „An großen Tagen gibt es morgens Misosuppe.“
+bdea1cfbb5 „Rechnen kann ich gut. Schläge zählen auch.“
+b55f9cd31b „Pausentakte zähle ich leise in mir.“
+392e8a5974 „Ich muss nicht mehr zählen. Ich spüre den Einsatz.“
+a40258eb87 „Bei Trends bin ich immer ein halbes Jahr zu spät.“
+8fe34e7aa7 „Alle singen ein Lied, und ich kenne es wieder nicht.“
+8b64768d37 „Aber dieses Stück kennt keiner besser als ich.“
+2d436c01ec „Nur beim Losen habe ich Glück.“
+22f74bfee9 „Schon mein drittes Gewinner-Eis.“
+7966c59e92 „Dieser Jahrgang war mein größtes Glück.“
+358eefc580 „Ich bin gern zehn Minuten früher da.“
+93da4ec2da „Genau pünktlich macht mich etwas unruhig.“
+29c99ad572 „Ich glaube, mehr Leute kommen jetzt früher.“
+269b3c3cf4 „Ich wohne am Meer. Ich mag das Geräusch vom Wind.“
+5e47945039 „Mit den Wellen übe ich das Tempo.“
+61a7a7c5d8 „Zum Meer hin zu spielen ist herrlich.“
+f11fb96c1f „Ich falle oft hin. Einfach so.“
+a3d04c1848 „Selbst beim Fallen schütze ich mein Instrument.“
+3bbbe9fd82 „Ich falle nicht mehr. ... Bis heute Morgen.“
+be1933d199 „Meine Stärke ist Energie. Der Rest kommt noch.“
+df67f975c8 „Beim lauten Ja schlägt mich keiner!“
+eb3777e111 „Ich habe noch andere Stärken gefunden.“
+8def680f03 „Reden fällt mir schwer, aber zuhören kann ich.“
+51a86d20ef „Am Atem neben mir höre ich meinen Einsatz.“
+e5804243a7 „Ich erkenne alle mit geschlossenen Augen am Klang.“
+5f39a3fe87 „Ich halte nur drei Tage durch. Der vierte zählt.“
+044d837223 „Mit Kreisen im Kalender bleibe ich dran.“
+5037bbdb99 „Bald sind es tausend Kreise im Kalender.“
+db980b7f80 „Schlagen will ich nur mein Ich von gestern.“
+311beba957 „Wenn ich mich ärgere, gibt es eine Krokette.“
+aff9ef10c1 „Im Krokettenladen kennt man mich schon.“
+4313727c5f „Die Uniform ist extra groß. Ich wachse noch.“
+9cf347177b „Jeden Morgen trinke ich zwei Gläser Milch.“
+230ba1a5b0 „Jetzt passt mir die Uniform genau.“
+4680c30d1a „Ich bringe immer drei gespitzte Bleistifte mit.“
+5675f41617 „Meine Notizen sind so klein, ich kann sie selbst nicht lesen.“
+139459b0b8 „In diesen Noten kann ich nichts mehr ausradieren.“
+166fa27d9a „Wenn mein Dialekt kommt, dürfen Sie lachen.“
+64bc20cf2c „Wenn ich erschrecke, rutscht mir der Dialekt raus.“
+cd6d69c320 „Mein Dialekt ist hier gerade etwas in Mode.“
+add4d34f0a „Auf Bäume klettere ich immer noch am besten.“
+a9382b04b8 „Sind windige Tage nicht aufregend?“
+07f3b3fea5 „Ich sei ruhiger geworden. Nur äußerlich.“
+0d9023696e „Meine Taschen sind voller Bonbons.“
+e704656c68 „Für alle, die müde sind: ein Bonbon.“
+26f5a9d755 „Die Bonbons verteilen jetzt die Jüngeren.“
+fc1147941e „Morgens geht nichts. Reden Sie ab neun mit mir.“
+564b9252e5 „Je später der Tag, desto besser bin ich.“
+55a600e8b8 „Endlich werde ich auch zur Morgenprobe wach.“
+d6660a417e „Ich schlafe gern beim Radiohören ein.“
+884e06f443 „Mein Brief wurde im Radio vorgelesen!“
+21b9b6e70e „Irgendwann soll unser Klang im Radio laufen.“
+8041249bbe „Mich wecken die Vögel.“
+698ac63bd4 „Wissen Sie, welcher Vogel da singt?“
+f41965a217 „Nach drei Jahren kennen die Vögel und ich uns gut.“
+33eb01df24 „Ich mag den Sommer. Schwitzen nicht so.“
+39d3fbd16e „Haben Sie sich schon eingecremt?“
+90d07c50c9 „Mein letzter Sommer in dieser Uniform also.“
+7975d9de96 „Über Süßes kann ich stundenlang reden.“
+91f89d94e9 „Waren Sie schon in der neuen Konditorei?“
+d2829f38e2 „Die Torte für die Feier ist schon bestellt.“
+f5d16799fd „Ich vergesse nie etwas. Darauf bin ich stolz.“
+3ff9177098 „Brauchen Sie einen Ersatzbleistift?“
+5110e8a0a2 „Das dritte Jahr, ohne etwas zu vergessen.“
+1cb99e59dd „Der Musikraum im Abendrot ist schön, oder?“
+d34042b673 „Schöne Himmel muss ich einfach fotografieren.“
+ad3614ea20 „Das Abendrot aus diesem Fenster merke ich mir.“
+4dbe006365 „Entschuldigung, falls ich zu direkt bin.“
+bb8f3c52e6 „Ich versuche zu sagen, was ich denke.“
+71e2539cd5 „Je schwerer es zu sagen ist, desto mehr lächle ich.“
+3c74c632bd „Ich ziehe Pflanzen. Gerade einen Kaktus.“
+8d52d86a82 „Am Fenster im Musikraum steht auch einer.“
+5ce016c86b „Mein Kaktus hat dieses Jahr endlich geblüht.“
+c4f2cedf1b „Ich tanze gern. Mein Körper macht das von selbst.“
+fe8da9e271 „Bekommt man bei dem Stück nicht Lust zu tanzen?“
+e3be1f81ee „Auch im Sitzen tanze ich innerlich.“
+7dfa87eaad „Ich mag alte Märchen. Nur keine gruseligen.“
+00fe20fe20 „Bei Gruselgeschichten halte ich mir die Ohren zu.“
+c88fdc442d „Ich bin im dritten Jahr und immer noch ein Angsthase.“
+b92803f56c „Shogi kann ich ganz gut.“
+8494509c87 „Drei Takte vorauslesen ist wie Shogi.“
+698470852c „Wichtiger als der nächste Zug ist mir der nächste Ton.“
+a1b7e4b011 „Ich fahre mit dem alten Rad meines Bruders.“
+63af2a22c2 „Bergauf fahren trainiert den Atem.“
+f49cf25bb4 „Den Berg schaffe ich jetzt im Sitzen.“
+bcb57f4eb8 „Ich bin schnell, also schickt man mich oft los.“
+6c951518cf „Etwas vergessen? Ich renne und hole es.“
+ebb121bca5 „Im Flur renne ich nicht mehr. Ich bin ja eine Ältere.“
+caecb95192 „Beim Horoskop glaube ich nur das Gute.“
+f09f90eb35 „Heute ist mein Sternzeichen auf Platz eins.“
+759a440c77 „Mehr als dem Horoskop traue ich unserem Klang.“
+d0361d1b27 „Wenn ich mich entschieden habe, geht es schnell.“
+a56bc32ebb „Im Zweifel nehme ich, was mehr Spaß macht.“
+99edd24bc2 „Alle Wege, die ich gewählt habe, waren schön.“
+8adb6d037c „Mit Kakao geht es mir meistens gleich besser.“
+d7f470687f „Bei Kälte wärmen Sie erst die Hände auf.“
+0e37d4f1fb „Dass ich mal den Jüngeren Kakao ausgebe ...“
+4828849584 „Als Kind wollte ich Hexe werden.“
+6b4f5e3519 „Ein guter Ton ist schwerer als Fliegen.“
+286922151e „Musik ist ein bisschen wie Zauberei, oder?“
+a15eae3203 „Morgens fehlt mir die Zeit vorm Spiegel.“
+cb872ba20e „Stehen meine Haare ab? Achten Sie nicht drauf.“
+d1f1855114 „Heute kümmere ich mich erst um den Klang, dann ums Haar.“
+ea5cffe2e4 „Man hat mir mal gesagt, ich könne gut zuhören.“
+9c3cfcc9c0 „Wenn Sie reden möchten, ich höre zu.“
+3c420fa0e5 „Jeden Tag fragt mich jemand um Rat.“
+09cf89da22 „Über Filmmusik bin ich dazu gekommen.“
+a6b32a0a51 „Welche Szene passt wohl zu diesem Stück?“
+ecff004aab „Die Tage bis zum Abschluss sind wie ein Film.“
+04d4d59cb5 „Ich fotografiere gern. Auch Grimassen.“
+122fde951a „Beim Üben sehen alle im Profil toll aus.“
+434d77a8c5 „Fotos aus drei Jahren. Keins kann ich löschen.“
+8b046acecc „Die leisen Stellen mag ich am liebsten.“
+637f028d88 „Je leiser es wird, desto genauer hinhören.“
+4396ae000e „Ich mag die Luft, wenn ein Ton verklingt.“
+3a0d70d2c6 „Ich helfe im Laden. Wir verkaufen Fisch.“
+2f89ae0041 „Die Morgenprobe ist ruhiger als der Fischmarkt.“
+92a27d4630 „Bei uns im Laden läuft das Stück auch.“
+981e711ba0 „Wenn ich die Logik verstehe, kann ich es plötzlich.“
+6ecdc8628e „Das Schöne an Musik ist, was man nicht erklären kann.“
+c0250f846d „Genug Logik. Ich spiele jetzt mit Freude.“
+f848045cb5 „Mein Hobby ist, Ramen-Läden zu testen.“
+178fab0dfd „Ramen nach der Probe ist das Beste.“
+e20dcfa29e „Vor dem Abschluss verrate ich Ihnen den besten Laden.“
+cc91552b42 „Meinen Pony schneidet meine Mutter.“
+aa89e46e10 „Steht mir das? Seien Sie ehrlich.“
+bff9e56a76 „Den Pony schneide ich jetzt selbst.“
+9781b9efc0 „Früher habe ich Baseball gespielt. Laut kann ich.“
+a87dca36fd „Statt Schlagtraining mache ich Atemübungen.“
+0a8accd06b „Die Bühne ist heißer als jedes Baseballfeld.“
+a4e4d1f6e4 „Ich mag Spiele, aber jetzt kommt das Orchester zuerst.“
+f24ec3b907 „Je stärker der Gegner, desto mehr brenne ich.“
+161e66bde3 „Bis zum Abschluss mache ich uns zu den Besten.“
+78513bc264 „Meine Uhr geht fünf Minuten vor.“
+fcf4f67977 „Fünf Minuten reichen für einen Durchgang.“
+79dee18224 „‚Nur noch fünf Minuten‘ sage ich jetzt ständig.“
+112fbf7662 „Meine Stimme ist tief. Man denkt, ich sei sauer.“
+936d716b92 „Ich bin nicht sauer. Ich denke nur nach.“
+5bacd9adb5 „Die Jüngeren reden ganz normal mit mir. Wie schön.“
+3491fe94a2 „Ich schaue gern Flugzeugen zu.“
+6a5b239e5f „Bei weitem Himmel atme ich irgendwie tiefer.“
+f4e3f6562a „Irgendwann spielen wir alle auf einer fernen Bühne.“
+da067b1d18 „Ich habe zwei große Schwestern. Taschen tragen kenne ich.“
+f038680027 „Wenn ich zu Hause spiele, findet meine Schwester es laut.“
+be205ce49a „Meine Schwester hat beim Konzert geweint. Zum ersten Mal.“
+4422941a6d „Ich angle gern. Warten kann ich gut.“
+50790aca74 „Auch lange Pausen warte ich locker ab.“
+b845274f07 „Wer wartet, bekommt immer einen guten Ton.“
+066366b4a2 „Ich mag den Putzdienst. Das macht den Kopf frei.“
+75c1b7e46b „Wenn der Boden glänzt, klingt es auch schöner.“
+dff0a2ccb5 „Drei Jahre habe ich diesen Boden poliert.“
+bcce04dc77 „Ich sammle seltsame Geräusche.“
+133e1c0e7f „Die Tür eben klang schön, oder?“
+6ecb30d464 „Das Beste in meiner Sammlung ist unser Klang.“
+c4e678910e „Man sagt mir oft, ich sei zu geradeheraus.“
+5957eb6e4b „Lügen kann ich nicht. Man sieht es mir an.“
+3a6315a8aa „Gut, dass ich geradeheraus geblieben bin.“
+5279a833e1 „Ich übe Zaubertricks. Noch gehen sie schief.“
+562cfcae79 „Schauen Sie. ... Gut, der ging daneben.“
+2479dbae86 „Der Trick hat endlich geklappt. Noch mal?“
+5b9d0ef03b „Mein Opa sagt: Grüße immer kräftig.“
+1ff2cdee9d „Guten Morgen! Danke für Ihre Mühe!“
+dfc57dd889 „Ein guter Gruß verändert die ganze Stimmung.“
+fef5c5c337 „Im Warmen beschlägt sofort meine Brille.“
+4ae1790e23 „Auch wenn ich nichts sehe, wissen es die Finger.“
+275d85d9cd „Ich habe eine neue Brille. Schon bemerkt?“
+7a3a4b9545 „Mit einem Mittagsschlaf schaffe ich alles.“
+4a338add57 „Ich schlafe nur fünf Minuten. Wecken Sie mich.“
+6e6ed6e64e „Immer öfter will ich lieber üben als schlafen.“
+8d4de150cd „Namen merke ich mir schlecht ... Entschuldigung.“
+494fad4b6d „Instrumente und Gesichter merke ich mir sofort.“
+445da353aa „Jetzt kann ich alle beim Namen nennen.“
+4a3fd7f34f „Meine Haare sind nicht gefärbt. Die sind so.“
+80cc3b7daf „Wenn ich Ärger bekomme, erklären Sie es dann?“
+119e429619 „Dieses Jahr sagt keiner mehr was zu meinen Haaren.“
+1965905943 „Krawatte binden kann ich nicht so gut.“
+bbad6df278 „Wenn sie schief sitzt, sagen Sie es bitte.“
+ff1382a80c „Jetzt richte ich den Jüngeren die Krawatte.“
+64494d92b8 Chronik
+6329f21c41 Optionen
+f038707772 Ältere Einträge zeigen
+b07659c92f Nächste Ziele
+fd8b856192 „Kurz“ verkürzt Sonderszenen und Monatsübergänge und überspringt Vorhang und Bühneneinzug. „Keine“ ersetzt Sonderszenen durch kleine Hinweise und überspringt Szeneneffekte. Diese Einstellung gilt nur für dieses Gerät.

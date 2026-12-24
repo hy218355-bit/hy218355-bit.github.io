@@ -1,0 +1,305 @@
+b9a0aba507 “Kapıları yavaşça kapatmaya çalışırım.”
+67080a85ac “Taşıma işini bana bırakın. Gücüm var.”
+fc019448fa “Küçüklerin bana güvenmesi hoşuma gidiyor.”
+1b54282118 “Adımı hatırlarsanız sevinirim.”
+8b2dc15009 “Eve dönerken günün parçasını mırıldanırım.”
+be04c07f98 “Birinci sınıftaki ben şimdiki sesimi duysun isterdim.”
+2ff1093ffc “Çekingenim ama alışınca çok konuşurum.”
+63f3365c8a “Programı tahtaya yazmak benim işim.”
+273c8717c1 “Son zamanlarda çok konuştuğumu söylüyorlar.”
+c6b90138cc “Yanınıza oturabilir miyim?”
+4cd8d52c81 “Övüldüğüm gün günlüğüme bir çiçek çizerim.”
+02f7c9a0ef “Günlüğümdeki çiçekleri artık sayamıyorum.”
+cec4ca142b “Geç öğrenirim ama unutmam.”
+1e94e86c34 “Nota sehpam hep aynı yükseklikte durur.”
+fb91effbb2 “Devam edince gerçekten bir şeye benziyormuş.”
+040e569bad “Sakin görünürüm ama kaybetmeyi hiç sevmem.”
+37094384d2 “Yanıldığım yere küçük bir yıldız çizerim.”
+6a14385ad1 “Yıldızlarla dolu notalarım benim hazinem.”
+707e914443 “Koşarak geldim! Yetiştim, değil mi?”
+f6981ee1fd “Ancak sus ölçülerinde rahat dururum.”
+9ade1f971e “Artık ilk ben gelip herkesi bekliyorum.”
+0aa77e2485 “Okul bitsin diye hep saate bakıyorum.”
+1fe42e2447 “Matarama her gün arpa çayı koyarım.”
+d316717544 “Artık saate bakmıyorum. Zaman uçup gidiyor.”
+eaa2bf5683 “Saçımı her sabah kendim örerim.”
+8329be6ea0 “Parmaklarımın çevikliği saç örmekten.”
+35083c0550 “Saçımı tepeden bağlayınca havaya giriyorum.”
+69d81d7ee7 “Heyecanlı değilim. ...Belki biraz.”
+ce5f4ce051 “Yataktan kalkmış gibi değil, saçım kıvırcık.”
+3dc543f456 “Bu kıvırcık saçlar bana ağırlık katmıyor mu?”
+2a44c3d3d7 “Babaanneme çaldığımı dinleteceğime söz verdim.”
+bac98cf14a “Babaanneme her hafta mektup yazarım.”
+8dd352d9c0 “Babaannem hep en ön sırada oturur.”
+4483b83890 “Sesin az çıkıyor diyorlar. Oysa var gücümle konuşuyorum.”
+9ca897038c “Az konuşurum ama keyfim yerinde.”
+d3be83d366 “Artık en gür selamı ben veriyorum.”
+5199019817 “Ödevimi provadan önce bitiririm.”
+1609dff6ac “Silgim hep birinde kalır.”
+287cca8536 “Silgim üç yıl sonra bana geri döndü.”
+ed5ceddd76 “İlk notada kalbim hâlâ küt küt atıyor.”
+8b7260402a “Yağmurlu günlerde ses yumuşuyor gibi.”
+0b236540da “Kalbim bugün de aynı şekilde atıyor.”
+1ed6d34541 “Fotoğrafta iyi değilim. Hemen gözümü kapatırım.”
+26fa2ce50f “Toplu fotoğrafı benim için hep üç kez çekerler.”
+bcce6d8d67 “Sonunda gözlerim açık bir fotoğrafım oldu!”
+7957a572e1 “En büyük hedefim arkadaş edinmek!”
+566c1429db “Doğum günlerini unutmam. Ajandamda yazılı.”
+4fc5ab85d1 “Küçüklerin doğum günlerini de yazdım.”
+6aeebfbcff “Bilmediğim sözcüğe o gün bakarım.”
+339d4ac1fc “Müzik sözlüğüm notlardan şişti.”
+18607f386b “Bazen dinlemek, aramaktan daha hızlı oluyor.”
+2151f658e9 “Gözlüğümü çıkarınca yüzünüz bulanıklaşıyor.”
+f536b14dc0 “Kütüphanenin penceresinden müzik odası görünüyor.”
+7c1a0d91b8 “Kitaplardan daha sürükleyici bir şey buldum.”
+a9d0853299 “Spor kulübüyle burası arasında kalmıştım.”
+b1bb00c098 “Nefes yarışı mı? Ben varım.”
+c44f013708 “Buraya gelmek doğru karardı.”
+a469830719 “Bu saç yağmurlu günde daha da kabarır.”
+342290598a “Saçım hava durumundan daha isabetli.”
+862738eebb “Bugün hava açık olacak. Saçım öyle diyor.”
+2189ea6533 “Yolumu kaybettim, az kalsın geç kalıyordum.”
+9cad7d02be “Bana sık sık ağırkanlı derler.”
+48307be8a6 “Küçüklere yol gösterirken artık kaybolmuyorum.”
+3157302251 “Kız kardeşim beni taklit eder, şarkı söyleyişimi bile.”
+2f40637364 “Sevinince ayağım kendiliğinden tempo tutar.”
+20993b307b “Kardeşim de seneye bu bandoya girmek istiyormuş.”
+5293b219a7 “Erken kalkmak kolay. Ailem çiftçi.”
+6ee0a03660 “Tarlamızdan domates getirdim.”
+64b8f0ce11 “Bizim sebzelerle herkes büyüdü, değil mi?”
+e229cd52df “Taş, kağıt, makasta çok kötüyüm. Gerçekten.”
+22b528070e “Hep yenilirim, o yüzden pencereleri ben kapatırım.”
+5d073f1aba “En sonunda taş, kağıt, makasta kazandım!”
+1fbf9f5362 “Tren saatlerinin hepsini ezbere bilirim.”
+e3fc4ae3ba “Hemzemin geçidin zilini bile nota olarak duyarım.”
+2c4a44f311 “Artık trenler bile bana bando gibi geliyor.”
+78a7ff6e11 “Öğle yemeğimi kendim hazırlarım.”
+30f7f2052d “Omlet tatlı olacak. Bu konuda taviz yok.”
+91bdf8695c “Ayrılınca herkese yemek yapmak istiyorum.”
+74d88f2b4f “Yazım güzeldir. Bir tek buna güvenirim.”
+7946ed2307 “Bandonun tabelasını ben yazdım.”
+96b8834dc7 “Yazdığım isimlikleri herkes hâlâ kullanıyor.”
+71ed1e2ebb “Üç erkek kardeşim var, gürültü beni rahatsız etmez.”
+ec0db3fd24 “Küsleri barıştırmak mı? Bana bırakın.”
+81c36836d5 “Burada da bir sürü kardeşim oldu.”
+cff67501d1 “Yavaş yürürüm, hep geride kalırım.”
+db481539ff “Geride kalsam da sesim sizinle olur.”
+66b31d63c6 “Herkesin beni beklediğini biliyorum.”
+66fa2adcf0 “Yıldızlara bakmayı severim. Geç yatmak yok ama.”
+86f2843c19 “Gece okul biraz heyecanlı değil mi?”
+cd41afeb1a “Birlikte gördüğümüz yıldızları hiç unutmam.”
+fa69f2e60f “Notlarım olmadan rahat edemem.”
+9e14bd7afa “Söylediğiniz her şey defterimde.”
+4c6e583768 “Yedinci defterime geçtim bile.”
+d5c0ed810d “Çok yüksek sesle güldüğüm için azar işitirim.”
+8d5bfd99cc “Güldükten sonra sesim daha iyi çıkıyor.”
+ad78e91920 “Beni gülüşümden tanıyorlarmış.”
+0dc7785429 “Eve yalnız dönmeyi pek sevmem.”
+7f1908a7a0 “Eve birlikte döneceğim birini hep ararım.”
+c04ca4bcad “Bir baktım, eve kalabalık dönüyoruz.”
+d2db2ca477 “Origamide iyiyim. Turna on saniyemi alır.”
+4929724f73 “Önemli günlerde cebime küçük bir turna koyarım.”
+aec9f95029 “Herkesin turnasını çoktan katladım.”
+f7489fd037 “Hemen ağlarım. Sevinçten bile.”
+404aa7080c “Yanımda iki mendil taşırım.”
+9ee7462c63 “Hâlâ sulu gözüm. Olsun, böyle iyiyim.”
+4355e52274 “Her şeyi bir kez denerim, hemen hayır demem.”
+b4c79c789d “Bahane değil, yol ararım.”
+7a43bc42b9 “Küçükler bana kızdı: Çok iş üstleniyormuşum.”
+30a2ac4cea “Kedim var. Adı Mochi.”
+df695cd9a9 “Evde çalışırken kedim yanımda uyur.”
+d503b691e0 “Galiba Mochi de bu parçayı ezberledi.”
+f34ddd1d4f “Düğmeniz koparsa bana söyleyin.”
+1fc108cf9c “Çantamda hep dikiş kutusu var.”
+fe63b7e36c “Kostümlerin söküklerini hep diktim.”
+2d8e060dec “Sır olarak saklıyordum ama şarkıyı da severim.”
+04d95c7de7 “Banyoda herkesin sesi güzel gelir, değil mi?”
+245bed5ea5 “Şarkı söyler gibi çalabilsem harika olur.”
+e843e45893 “Resim çizmeyi severim, notaların kenarına bile.”
+229ac1e20d “Gizlice herkesin portresini çiziyorum.”
+c2e810bc6d “Sonunda herkesin portresi tamam!”
+60628ee070 “Kahvaltıyı asla atlamam.”
+d58b397ad6 “Ekmek değil, pilav. Güç veriyor.”
+6e65e18344 “Önemli günlerin sabahı miso çorbası içerim.”
+bdea1cfbb5 “Hesapta iyiyim. Vuruş saymakta da.”
+b55f9cd31b “Suslarda ölçüleri içimden sayarım.”
+392e8a5974 “Artık saymıyorum, gireceğim yeri bedenim biliyor.”
+a40258eb87 “Modayı hep altı ay geriden izlerim.”
+8fe34e7aa7 “Herkesin söylediği şarkıyı yine bilmiyorum.”
+8b64768d37 “Ama bu parçayı en iyi ben bilirim.”
+2d436c01ec “Bir tek çekilişlerde şanslıyım.”
+22f74bfee9 “Bu, kazandığım üçüncü dondurma çubuğu.”
+7966c59e92 “En büyük şansım bu döneme denk gelmek.”
+358eefc580 “Buluşmaya on dakika erken gelmeyi severim.”
+93da4ec2da “Tam vaktinde gelince içim rahat etmez.”
+29c99ad572 “Sanki artık daha çok kişi erken geliyor.”
+269b3c3cf4 “Deniz kenarında oturuyorum. Rüzgârın sesini severim.”
+5e47945039 “Tempoyu dalgalarla çalışırım.”
+61a7a7c5d8 “Denize doğru çalmak çok güzel.”
+f11fb96c1f “Çok düşerim. Hem de düz yolda.”
+a3d04c1848 “Düşsem bile çalgımı korurum.”
+3bbbe9fd82 “Artık düşmüyorum. ...Bu sabaha kadar.”
+be1933d199 “Güçlü yanım enerjim. Gerisi yakında.”
+df67f975c8 “Gür cevap vermede kimse beni geçemez!”
+eb3777e111 “Enerjimden başka güçlü yanlarım da varmış.”
+8def680f03 “Konuşmakta değil ama dinlemekte iyiyim.”
+51a86d20ef “Yanımdakinin nefesinden nerede gireceğimi anlarım.”
+e5804243a7 “Herkesin sesini gözüm kapalı tanırım.”
+5f39a3fe87 “Üç günde bırakırım, asıl savaş dördüncü gün.”
+044d837223 “Takvimi işaretleyince sürdürebiliyorum.”
+5037bbdb99 “Takvimde neredeyse bin yuvarlak oldu.”
+db980b7f80 “Yenmek istediğim kişi dünkü ben.”
+311beba957 “Üzüldüğüm gün dönüşte bir kroket yerim.”
+aff9ef10c1 “Kroketçi artık yüzümü tanıyor.”
+4313727c5f “Formayı büyük aldım. Uzayacağım çünkü.”
+9cf347177b “Her sabah iki bardak süt içerim.”
+230ba1a5b0 “Forma artık tam üstüme göre.”
+4680c30d1a “Hep üç kalem açıp getiririm.”
+5675f41617 “O kadar küçük yazıyorum ki ben bile okuyamıyorum.”
+139459b0b8 “Bu notalarda silemeyeceğim yazılar var.”
+166fa27d9a “Şivem çıkarsa gülebilirsiniz.”
+64bc20cf2c “Şaşırınca şivem ortaya çıkıyor.”
+cd6d69c320 “Şivem bandoda biraz moda oldu.”
+add4d34f0a “Ağaca tırmanmakta hâlâ kimse beni geçemez.”
+a9382b04b8 “Rüzgârlı günler heyecanlı değil mi?”
+07f3b3fea5 “Durulmuşum, öyle diyorlar. Sadece dıştan.”
+0d9023696e “Ceplerim şeker dolu.”
+e704656c68 “Yorulanlara bir şeker benden.”
+26f5a9d755 “Şeker dağıtma işini küçüklere bıraktım.”
+fc1147941e “Sabahları kendimde değilim. Dokuzdan sonra konuşalım.”
+564b9252e5 “Akşam yaklaştıkça açılırım.”
+55a600e8b8 “Sonunda sabah provasına da uyanabiliyorum.”
+d6660a417e “Radyo dinleyerek uyumayı severim.”
+884e06f443 “Mektubum radyoda okundu!”
+21b9b6e70e “Bir gün sesimiz radyoda çalsın istiyorum.”
+8041249bbe “Beni kuş sesleri uyandırır.”
+698ac63bd4 “Şu an öten kuşun adını biliyor musunuz?”
+f41965a217 “Üç yılda kuşlarla ahbap olduk.”
+33eb01df24 “Yazı severim. Terlemeyi pek değil.”
+39d3fbd16e “Güneş kremi sürdünüz mü?”
+90d07c50c9 “Demek bu formayla son yazım.”
+7975d9de96 “Tatlılardan saatlerce konuşabilirim.”
+91f89d94e9 “Yeni pastaneye gittiniz mi?”
+d2829f38e2 “Kutlama pastasını çoktan sipariş ettim.”
+f5d16799fd “Hiçbir şeyi unutmam, bununla övünürüm.”
+3ff9177098 “Yedek kalem ister misiniz?”
+5110e8a0a2 “Hiçbir şey unutmadan üçüncü yılım.”
+1cb99e59dd “Gün batımında müzik odası güzel, değil mi?”
+d34042b673 “Güzel bir gök görünce hemen fotoğrafını çekerim.”
+ad3614ea20 “Bu pencereden gün batımını hep hatırlayacağım.”
+4dbe006365 “Fazla açık konuşursam kusura bakmayın.”
+bb8f3c52e6 “Düşündüğümü söylemeye çalışırım.”
+71e2539cd5 “Söylemesi zor olanı daha çok gülümseyerek söylerim.”
+3c74c632bd “Bitki yetiştiriyorum. Şimdilik bir kaktüs.”
+8d52d86a82 “Müzik odasının penceresine de bir tane koydum.”
+5ce016c86b “Kaktüsüm bu yıl sonunda çiçek açtı.”
+c4f2cedf1b “Dansı severim, bedenim kendiliğinden oynar.”
+fe8da9e271 “Bu parça insanda dans isteği uyandırmıyor mu?”
+e3be1f81ee “Otururken bile içimden dans ediyorum.”
+7dfa87eaad “Eski masalları severim. Korkunç olmayanları.”
+00fe20fe20 “Korku hikâyelerinde kulaklarımı kapatırım.”
+c88fdc442d “Üçüncü sınıf oldum, hâlâ korkağım.”
+b92803f56c “Şogide biraz iddialıyım.”
+8494509c87 “Üç ölçü ileriyi okumak şogi gibi.”
+698470852c “Sonraki hamleden çok sonraki notaya kapıldım.”
+a1b7e4b011 “Okula ağabeyimin eski bisikletiyle geliyorum.”
+63af2a22c2 “Yokuş çıkmak nefesi güçlendiriyor.”
+f49cf25bb4 “O yokuşu artık oturarak çıkıyorum.”
+bcb57f4eb8 “Hızlı koştuğum için hep bana iş verirler.”
+6c951518cf “Bir şey mi unuttunuz? Koşup getiririm.”
+ebb121bca5 “Artık koridorda koşmuyorum. Ne de olsa büyüğüm.”
+caecb95192 “Falın yalnızca iyi kısmına inanırım.”
+f09f90eb35 “Bugün burcum birinci sırada.”
+759a440c77 “Faldan çok herkesin sesine inanıyorum.”
+d0361d1b27 “Karar verince hızlıyımdır.”
+a56bc32ebb “Kararsız kalınca eğlenceli olanı seçerim.”
+99edd24bc2 “Seçtiğim bütün yollar keyifliydi.”
+8adb6d037c “Sıcak kakao olsun, keyfim yerine gelir.”
+d7f470687f “Soğuk günde önce ellerinizi ısıtın.”
+0e37d4f1fb “Küçüklere kakao ısmarlayacağım kimin aklına gelirdi.”
+4828849584 “Küçükken cadı olmak isterdim.”
+6b4f5e3519 “Güzel ses çıkarmak uçmaktan zor.”
+286922151e “Müzik biraz sihre benzemiyor mu?”
+a15eae3203 “Sabahları aynaya bakacak vaktim olmuyor.”
+cb872ba20e “Saçım mı dikilmiş? Aldırmayın.”
+d1f1855114 “Artık saçımdan önce sesimi düzeltiyorum.”
+ea5cffe2e4 “Bir keresinde iyi dinlediğimi söylemişlerdi.”
+9c3cfcc9c0 “Konuşmak isterseniz dinlerim.”
+3c420fa0e5 “Her gün biri bana akıl danışmaya geliyor.”
+09cf89da22 “Her şey film müzikleriyle başladı.”
+a6b32a0a51 “Sizce bu parçaya hangi sahne yakışır?”
+ecff004aab “Mezuniyete kadarki günler film gibi.”
+04d4d59cb5 “Fotoğraf çekmeyi severim. Komik yüzleri de.”
+122fde951a “Çalışırken herkes yandan çok havalı.”
+434d77a8c5 “Üç yıllık fotoğraf var, birini bile silemem.”
+8b046acecc “En çok sesin hafiflediği yerleri severim.”
+637f028d88 “Sessizleştikçe daha dikkatli dinleyin.”
+4396ae000e “Sesin söndüğü andaki havayı severim.”
+3a0d70d2c6 “Dükkâna yardım ederim. Balıkçıyız.”
+2f89ae0041 “Sabah provası balık halinden daha sessiz.”
+92a27d4630 “Bizim dükkânda da bu parça çalıyor.”
+981e711ba0 “Mantığını anlayınca birden yapabiliyorum.”
+6ecdc8628e “Müziğin güzelliği mantıkla açıklanamayan yanı.”
+c0250f846d “Mantık yeter. Artık keyfimce çalacağım.”
+f848045cb5 “Hobim ramen dükkânlarını gezmek.”
+178fab0dfd “Provadan sonra ramen gibisi yok.”
+e20dcfa29e “En iyi dükkânı mezun olmadan söylerim.”
+cc91552b42 “Kâkülümü annem keser.”
+aa89e46e10 “Yakışmış mı? Açık konuşun.”
+bff9e56a76 “Artık kâkülümü kendim kesebiliyorum.”
+9781b9efc0 “Eskiden beyzbol oynardım. Sesim gürdür.”
+a87dca36fd “Vuruş yerine nefes çalışıyorum.”
+0a8accd06b “Sahne beyzboldan daha heyecanlı.”
+a4e4d1f6e4 “Oyunları severim ama şimdi önce bando.”
+f24ec3b907 “Rakip güçlendikçe hırslanıyorum.”
+161e66bde3 “Mezun olmadan bu bandoyu en iyisi yapacağım.”
+78513bc264 “Saatim beş dakika ileri.”
+fcf4f67977 “Beş dakikada bir kez daha çalışılır.”
+79dee18224 “‘Beş dakika daha’ dilime dolandı.”
+112fbf7662 “Sesim kalın diye kızgın sanıyorlar.”
+936d716b92 “Kızgın değilim. Sadece düşünüyorum.”
+5bacd9adb5 “Küçükler benimle rahatça konuşuyor. Duygulandım.”
+3491fe94a2 “Uçakları izlemeyi severim.”
+6a5b239e5f “Gök genişse nefesim de derinleşiyor gibi.”
+f4e3f6562a “Bir gün hep birlikte uzak bir sahnede çalalım.”
+da067b1d18 “İki ablam var, çanta taşımaya alışığım.”
+f038680027 “Evde çalınca ablam gürültü diyor.”
+be205ce49a “Ablam bizi dinlerken ağladı. İlk kez.”
+4422941a6d “Balık tutmayı severim. Beklemeyi bilirim.”
+50790aca74 “Uzun susları da rahatça beklerim.”
+b845274f07 “Beklersen güzel ses mutlaka gelir.”
+066366b4a2 “Temizlik nöbetini severim. İçim açılıyor.”
+75c1b7e46b “Yer parlayınca ses de güzel çınlıyor.”
+dff0a2ccb5 “Bu odanın yerini üç yıldır parlatıyorum.”
+bcce04dc77 “Garip sesler biriktiririm.”
+133e1c0e7f “Kapının sesi güzeldi, değil mi?”
+6ecb30d464 “Biriktirdiklerimin en güzeli bizim sesimiz.”
+c4e678910e “Bana sık sık fazla dobrasın derler.”
+5957eb6e4b “Yalan söyleyemem, yüzümden belli olur.”
+3a6315a8aa “İyi ki dobra kalmışım.”
+5279a833e1 “Sihirbazlık çalışıyorum. Henüz beceremiyorum.”
+562cfcae79 “İzleyin. ...Tamam, bu olmadı.”
+2479dbae86 “Numaram sonunda tuttu. Bir daha yapayım mı?”
+5b9d0ef03b “Dedem bana gür sesle selam vermeyi öğretti.”
+1ff2cdee9d “Günaydın! Kolay gelsin!”
+dfc57dd889 “Bir selam bandonun havasını değiştirir.”
+fef5c5c337 “Sıcak yere girince gözlüğüm buğulanıyor.”
+4ae1790e23 “Görmesem de parmaklarım hatırlıyor.”
+275d85d9cd “Gözlüğümü yeniledim. Fark ettiniz mi?”
+7a3a4b9545 “Biraz kestirebilirsem her şeyi yaparım.”
+4a338add57 “Beş dakika uyuyacağım. Beni uyandırın.”
+6e6ed6e64e “Artık uyumaktan çok çalışmak istiyorum.”
+8d4de150cd “İsimleri aklımda tutamıyorum... özür dilerim.”
+494fad4b6d “Çalgıları ve yüzleri hemen öğrenirim.”
+445da353aa “Artık herkesin adını doğru söylüyorum.”
+4a3fd7f34f “Saçımı boyamıyorum. Kendi rengi bu.”
+80cc3b7daf “Bana kızarlarsa siz anlatır mısınız?”
+119e429619 “Bu yıl kimse saçıma laf etmedi.”
+1965905943 “Kravatımı düzgün bağlayamıyorum.”
+bbad6df278 “Yamuk durursa söyleyin.”
+ff1382a80c “Artık küçüklerin kravatını ben düzeltiyorum.”
+64494d92b8 Geçmiş
+6329f21c41 Ayarlar
+f038707772 Önceki kayıtları göster
+b07659c92f Sıradaki hedefler
+fd8b856192 “Kısa”, ara sahneleri ve ay geçişlerini kısaltır; perdeyi ve sahneye girişi atlar. “Yok”, ara sahnelerin yerine küçük bildirimler gösterir ve sahne efektlerini atlar. Bu ayar yalnızca bu cihazda geçerlidir.

@@ -22,6 +22,10 @@ crest:'<path d="M4 3h16v16l-8 3-8-3ZM7 9h10M7 12h10M7 15h10M11 17V7l6-1v9"/><ell
 up:'<path d="m5 15 7-7 7 7"/>',
 chevron:'<path d="m6 9 6 6 6-6"/>',
 event:'<rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 3v5m8-5v5M4 11h16m-10 5h4"/>',
+sliders:'<path d="M4 7h9m5 0h2M4 17h2m5 0h9"/><circle cx="15.5" cy="7" r="2.5"/><circle cx="8.5" cy="17" r="2.5"/>',
+globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18-5-5-5-13 0-18Z"/>',
+swap:'<path d="M4 9h15l-4-4M20 15H5l4 4"/>',
+info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.1"/>',
 award:'<circle cx="12" cy="9" r="6"/><path d="m8 14-2 8 6-3 6 3-2-8"/>',
 lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
 };

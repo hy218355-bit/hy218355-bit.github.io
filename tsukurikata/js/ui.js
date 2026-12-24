@@ -7,7 +7,7 @@ let S = null;
 const U = {
   venue: 'room', pos: 'center', range: 'all', view: 'mel', sel: null, piece: null, solo: 'all',
   shown: null, shownLabel: '', perfNow: null, diag: null, ptr: null, raf: 0, onEnd: null, playing: false, refreshT: 0,
-  tab: 'week', tabScroll: {}, miniMarkup: '',
+  tab: 'week', logView: 'diary', logAll: false, tabScroll: {}, miniMarkup: '',
   recordMember: null, recordPerf: null, memberCardMember: null, moveUndo: null,
   lineup: false, draft: null, audListen: null, ensListen: null, pieceListen: null, pred: null, predKey: '', predT: 0, outKey: '', outPick: new Set(),
   sfx: true, fxMode: 'full',
@@ -2108,18 +2108,46 @@ function gcSync(){
 }
 // アプリが、Game Center を開けるかどうかを知らせてくる（サインイン済み、またはサインインの画面がある）
 function onGameCenter(on){ U.gcOn = !!on; const b = $('#gcOpen'); if(b) b.hidden = !U.gcOn; }
-// 実績の一覧（達成したものは年度つき、まだのものは目標として薄く）
+/* 日誌のタブの中：日誌・実績・歴史・設定のどれを見ているか。画面だけのことで、保存しない */
+const LOG_ICONS = {diary: 'journal', ach: 'award', hist: 'crest', set: 'sliders'};
+const SET_ICONS = {langBox: 'globe', passBox: 'note', saveBox: 'download', resetBox: 'swap', appInfo: 'info'};
+function setLogView(v){
+  // 部の歴史は、1年目を終えるか、異動してきたときから
+  const past = !!((S.history || []).length || (S.career || []).length);
+  U.logView = v === 'hist' && !past || !LOG_ICONS[v] ? 'diary' : v;
+  for(const b of document.querySelectorAll('[data-logview]')){
+    b.hidden = b.dataset.logview === 'hist' && !past;
+    b.setAttribute('aria-pressed', String(b.dataset.logview === U.logView));
+  }
+  for(const p of document.querySelectorAll('[data-logpane]')) p.hidden = p.dataset.logpane !== U.logView;
+}
+function initJournal(){
+  for(const b of document.querySelectorAll('[data-logview]')) b.insertAdjacentHTML('afterbegin', uiIcon(LOG_ICONS[b.dataset.logview]));
+  for(const [id, icon] of Object.entries(SET_ICONS)) document.querySelector(`#${id}>summary`).insertAdjacentHTML('afterbegin', uiIcon(icon));
+  document.querySelector('.set-row').insertAdjacentHTML('afterbegin', uiIcon('members'));
+  $('#journalTabs').addEventListener('click', e => {
+    const b = e.target.closest('[data-logview]'); if(!b || b.dataset.logview === U.logView) return;
+    haptic('tap'); setLogView(b.dataset.logview);
+    if(narrow.matches) scrollTo(0, 0);
+  });
+  $('#logMore').addEventListener('click', () => { haptic('tap'); U.logAll = true; const n = document.querySelectorAll('.log-week').length; renderLog(); document.querySelectorAll('.log-week summary')[n]?.focus({preventScroll: true}); });
+}
+// 実績：とったものは新しい順に、まだのものは名前だけ（押すと、どうすればとれるかが出る）
 function renderAch(){
   const el = $('#achList'); if(!el) return;
   const ach = S.ach || {}, n = ACHIEVEMENTS.filter(a => ach[a.id]).length;
   $('#achCount').textContent = `${n}／${ACHIEVEMENTS.length}`;
-  el.innerHTML = ACHIEVEMENTS.map(a => { const g = ach[a.id];
-    return `<li class="${g ? 'got' : ''}"><b>${a.name}</b><small>${g ? (g.old ? 'それまでに達成' : `${g.y}年度 ${g.w >= 100 ? WINTER_STEPS[g.w - 100]?.m ?? 3 : wkMonth(g.w)}月`) : 'まだ'}・${a.desc}</small></li>`; }).join('');
+  const when = a => { const g = ach[a.id]; return g.old ? -1 : g.y * 1000 + g.w; };
+  el.innerHTML = ACHIEVEMENTS.filter(a => ach[a.id]).sort((a, b) => when(b) - when(a)).map(a => { const g = ach[a.id];
+    return `<li><span class="ach-mark" aria-hidden="true">${uiIcon('award')}</span><span><b>${a.name}</b><small>${g.old ? '' : `${g.y}年度 ${g.w >= 100 ? WINTER_STEPS[g.w - 100]?.m ?? 3 : wkMonth(g.w)}月・`}${a.desc}</small></span></li>`; }).join('');
+  const todo = ACHIEVEMENTS.filter(a => !ach[a.id]);
+  $('#achTodoHead').hidden = !todo.length;
+  $('#achTodo').innerHTML = todo.map(a => `<button type="button" data-tipname="${esc(a.name)}" data-tip="${esc(a.desc)}">${a.name}</button>`).join('');
 }
 function renderHistory(){
   renderAch(); renderPrefs(); passRefresh();
   const years = (S.history || []).slice().reverse();
-  $('#history').hidden = !years.length && !(S.career || []).length;
+  setLogView(U.logView);
   // 経歴：異動する前の学校（学校名と年度）
   const careerLine = (S.career || []).length ? `<p class="hist-career">経歴：${S.career.map(c => `${esc(c.school)}（${c.from}〜${c.from + c.years - 1}年度）`).join(' → ')} → ${esc(schoolName(S))}（${S.startYear ?? S.year}年度〜）</p>` : '';
   const recBtns = y => S.recs.filter(r => r.year === y && r.keep).map(r => `<button class="btn small" type="button" data-act="playrec" data-id="${r.id}">▶ ${esc(r.label.replace(/^\d+年?\s*/, ''))}</button>`).join('');
@@ -2143,7 +2171,7 @@ function renderHistory(){
 }
 function renderLog(){
   const root=$('#log'),stateKey=`${S.recruitSeed||0}:${S.year}`;
-  if(root.dataset.stateKey!==stateKey){root.dataset.stateKey=stateKey;U.journalOpen=new Map();}
+  if(root.dataset.stateKey!==stateKey){root.dataset.stateKey=stateKey;U.journalOpen=new Map();U.logAll=false;}
   // 昔の録音の本人も含める。同じ名前の別人がいる場合は、顔を決めつけない。
   const people=new Map();
   for(const r of S.recs||[])for(const m of r.snap?.members||[])people.set(m.id,m);
@@ -2158,13 +2186,19 @@ function renderLog(){
     }
     return found;
   };
-  const mark=e=>{const m=speaker(e);return m?memberFace(m,32):uiIcon(/コンクール|大会|演奏会|金賞|銀賞|銅賞/.test(e.text)?'award':/今週の練習|合奏/.test(e.text)?'note':'journal');};
+  const mark=e=>{const m=speaker(e);return m?memberFace(m,28):uiIcon(/コンクール|大会|演奏会|金賞|銀賞|銅賞/.test(e.text)?'award':/今週の練習|合奏/.test(e.text)?'note':'journal');};
   const groups=new Map();
   for(const e of S.log.slice().reverse().slice(0,80)){const key=`${e.y}:${e.w}`;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(e);}
-  root.innerHTML=[...groups].map(([key,entries],i)=>{
-    const pick=entries.findIndex(e=>speaker(e)||/【相談】|の夢「|コンクール.*[金銀銅]賞/.test(e.text)),head=entries[pick<0?0:pick];
+  // 新しい8週だけを出し、前の分はボタンで開く。年度が変わる所に見出しを置く
+  const weeks=[...groups],shown=U.logAll?weeks:weeks.slice(0,8);let year=null;
+  $('#logMore').hidden=shown.length===weeks.length;
+  root.innerHTML=shown.map(([key,entries],i)=>{
+    // 見出しは、大会の結果・本番・できごとや相談・夢の順に。答えの続き（→）や練習の記録は、ほかに何もないときだけ
+    const weight=e=>e.text.startsWith('→')?0:e.text.startsWith('今週の練習')?1:/の結果は|コンテストに、|^卒業式|年度がはじまった/.test(e.text)?6:/^[^【：]{2,24}：/.test(e.text)?5:e.text.startsWith('【')||e.text.includes('新しい部')?4:/の夢「/.test(e.text)?3:2;
+    const head=entries.reduce((a,e)=>weight(e)>weight(a)?e:a);
+    const top=head.y===year?'':`<li class="log-year">${year=head.y}年度</li>`;
     const rest=entries.filter(e=>e!==head),open=U.journalOpen.has(key)?U.journalOpen.get(key):i===0;
-    return `<li class="log-week"><details data-logweek="${key}"${open?' open':''}><summary><time>${head.y!==S.year?head.y+' ':''}${head.w>=100?monthOfW(head.w)+'月':wkShort(head.w)}</time><span class="log-item"><span class="log-mark" aria-hidden="true">${mark(head)}</span><span class="log-preview">${esc(head.text)}</span></span></summary>${rest.length?`<ul class="log-notes">${rest.map(e=>`<li><span class="log-mark" aria-hidden="true">${mark(e)}</span><span>${esc(e.text)}</span></li>`).join('')}</ul>`:''}</details></li>`;
+    return `${top}<li class="log-week"><details data-logweek="${key}"${open?' open':''}><summary><time>${head.w>=100?monthOfW(head.w)+'月':wkShort(head.w)}</time><span class="log-mark" aria-hidden="true">${mark(head)}</span><span class="log-preview">${esc(head.text)}</span></summary>${rest.length?`<ul class="log-notes">${rest.map(e=>`<li><span class="log-mark" aria-hidden="true">${mark(e)}</span><span>${esc(e.text)}</span></li>`).join('')}</ul>`:''}</details></li>`;
   }).join('');
 }
 
@@ -2272,8 +2306,8 @@ function memberLines(m,pieceId=S.pieceId){
 // 個性のある子の、ひと言で言うと
 const characterTag = m => { const c = characterOf(m); return c ? `<span class="tag persona">${c.tag}</span>` : ''; };
 function memberSays(m,pieceId=S.pieceId){
-  // 個性のある子は、その子だけのひと言が先に出やすい。疲れているときは、そちらを優先する
-  const own=characterSays(m),lines=own.length&&(m.sta??100)>=30&&hash(m.id,S.year,S.week,'own')<.65?own:memberLines(m,pieceId);
+  // その子だけのひと言が先に出やすい。疲れているときは、そちらを優先する
+  const own=ownSays(m),lines=own.length&&(m.sta??100)>=30&&hash(m.id,S.year,S.week,'own')<.65?own:memberLines(m,pieceId);
   return lines[Math.floor(hash(m.id, S.year, S.week, 'say') * lines.length)];
 }
 function closeMemberNameForm(){
@@ -2807,6 +2841,7 @@ function bind(){
   $('#grSkip').addEventListener('click', e => { e.stopPropagation(); closeGradRoll(false); });
   $('#grPrev').addEventListener('click',e=>{e.stopPropagation();grPrev();});
   for(const name of ['pointerdown','keydown','scroll','toggle'])$('#grCard').addEventListener(name,pauseGradRoll,{passive:true,capture:true});
+  initJournal();
   $('#prefBox').addEventListener('click', e => {
     const b = e.target.closest('[data-pref]'); if(!b) return;
     const [k, v] = b.dataset.pref.split(':');

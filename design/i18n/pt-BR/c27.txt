@@ -1,0 +1,305 @@
+b9a0aba507 “Eu tento fechar as portas com cuidado.”
+67080a85ac “Deixa que eu carrego. Força eu tenho.”
+fc019448fa “Gosto bastante quando os mais novos contam comigo.”
+1b54282118 “Eu ficaria feliz se lembrasse do meu nome.”
+8b2dc15009 “Volto para casa cantarolando a música do dia.”
+be04c07f98 “Queria que eu do primeiro ano ouvisse meu som de hoje.”
+2ff1093ffc “Sou tímida, mas depois que me acostumo falo muito.”
+63f3365c8a “Escrever a agenda na lousa é tarefa minha.”
+273c8717c1 “Ultimamente dizem que eu falo demais.”
+c6b90138cc “Posso me sentar do seu lado?”
+4cd8d52c81 “Quando me elogiam, desenho uma florzinha no diário.”
+02f7c9a0ef “Já perdi a conta das florzinhas do meu diário.”
+cec4ca142b “Demoro para aprender, mas não esqueço.”
+1e94e86c34 “Minha estante fica sempre na mesma altura.”
+fb91effbb2 “Quando a gente continua, uma hora toma forma mesmo.”
+040e569bad “Pareço quietinha, mas odeio perder.”
+37094384d2 “Onde eu erro, desenho uma estrelinha.”
+6a14385ad1 “Minha partitura cheia de estrelas é meu tesouro.”
+707e914443 “Vim correndo! Ainda dá tempo, né?”
+f6981ee1fd “Só fico parada nos compassos de pausa.”
+9ade1f971e “Agora chego primeiro e espero todo mundo.”
+0aa77e2485 “Fico olhando o relógio esperando a aula acabar.”
+1fe42e2447 “Na minha garrafa tem chá de cevada todo dia.”
+d316717544 “Não olho mais o relógio. O tempo voa aqui.”
+eaa2bf5683 “Eu mesma faço minha trança toda manhã.”
+8329be6ea0 “Meus dedos são ágeis graças às tranças.”
+35083c0550 “Cabelo preso no alto me enche de energia.”
+69d81d7ee7 “Não estou nervoso. ...Tá, só um pouquinho.”
+ce5f4ce051 “Não é cabelo de quem acordou agora. É ondulado.”
+3dc543f456 “Esses cachos não me dão um ar de veterano?”
+2a44c3d3d7 “Prometi para minha avó que ela ia me ouvir tocar.”
+bac98cf14a “Escrevo uma carta para minha avó toda semana.”
+8dd352d9c0 “Minha avó está sempre na primeira fila.”
+4483b83890 “Dizem que eu falo baixo. Mas esse é o meu máximo.”
+9ca897038c “Eu falo pouco, mas estou de bom humor.”
+d3be83d366 “Meu bom-dia agora é o mais alto de todos.”
+5199019817 “Eu termino a lição antes do ensaio.”
+1609dff6ac “Minha borracha vive emprestada para alguém.”
+287cca8536 “Três anos depois, minha borracha voltou.”
+ed5ceddd76 “Meu coração ainda dispara antes da primeira nota.”
+8b7260402a “Acho que em dia de chuva o som fica mais macio.”
+0b236540da “O coração continua disparando, até hoje.”
+1ed6d34541 “Sou ruim de foto. Sempre fecho os olhos.”
+26fa2ce50f “A foto do grupo eles sempre tiram três vezes por mim.”
+bcce6d8d67 “Finalmente uma foto de olhos abertos!”
+7957a572e1 “Minha maior meta é fazer amigos!”
+566c1429db “Não esqueço aniversário. Anoto tudo na agenda.”
+4fc5ab85d1 “Anotei também o aniversário dos mais novos.”
+6aeebfbcff “Palavra que não conheço, procuro no mesmo dia.”
+339d4ac1fc “Meu dicionário de música está cheio de papeizinhos.”
+18607f386b “Tem dia que ouvir é mais rápido que procurar.”
+2151f658e9 “Sem óculos, seu rosto fica todo embaçado.”
+f536b14dc0 “Da janela da biblioteca dá para ver a sala de música.”
+7c1a0d91b8 “Achei uma coisa que me prende mais que os livros.”
+a9d0853299 “Quase entrei para um clube de esporte.”
+b1bb00c098 “Disputa de fôlego? Eu topo.”
+c44f013708 “Vir para cá foi a escolha certa.”
+a469830719 “Este cabelo fica ainda maior quando chove.”
+342290598a “Meu cabelo acerta mais que a previsão do tempo.”
+862738eebb “Hoje vai dar sol. Meu cabelo que disse.”
+2189ea6533 “Eu me perdi e quase cheguei atrasada.”
+9cad7d02be “Vivem dizendo que eu sou devagar.”
+48307be8a6 “Quando guio os mais novos, não me perco mais.”
+3157302251 “Minha irmãzinha me imita até no jeito de cantar.”
+2f40637364 “Quando fico feliz, meu pé marca o ritmo sozinho.”
+20993b307b “Minha irmã quer entrar na banda no ano que vem.”
+5293b219a7 “Acordar cedo é fácil. Minha família tem uma roça.”
+6ee0a03660 “Trouxe tomates da nossa horta.”
+64b8f0ce11 “Todo mundo cresceu com as nossas verduras, né?”
+e229cd52df “Sou péssima no jokenpô. De verdade.”
+22b528070e “Sempre perco, então sou eu que fecho as janelas.”
+5d073f1aba “No finalzinho, ganhei no jokenpô!”
+1fbf9f5362 “Sei todos os horários do trem de cor.”
+e3fc4ae3ba “Até o sinal do trem eu escuto como notas.”
+2c4a44f311 “Agora até os trens parecem uma banda para mim.”
+78a7ff6e11 “Eu mesma faço minha marmita.”
+30f7f2052d “Omelete, só doce. Não abro mão.”
+91bdf8695c “Quando eu me aposentar daqui, quero cozinhar para todos.”
+74d88f2b4f “Letra bonita: disso eu tenho certeza.”
+7946ed2307 “A placa da banda fui eu que escrevi.”
+96b8834dc7 “Todo mundo ainda usa os crachás que escrevi.”
+71ed1e2ebb “Tenho três irmãos mais novos. Barulho não me incomoda.”
+ec0db3fd24 “Fazer as pazes depois da briga? Deixa comigo.”
+81c36836d5 “Aqui também ganhei um monte de irmãozinhos.”
+cff67501d1 “Ando devagar e sempre fico para trás.”
+db481539ff “Mesmo ficando para trás, meu som vai junto.”
+66b31d63c6 “Eu sei que todo mundo me espera.”
+66fa2adcf0 “Adoro ver estrelas. Dormir tarde não pode, eu sei.”
+86f2843c19 “A escola à noite não é meio emocionante?”
+cd41afeb1a “Nunca vou esquecer as estrelas que vimos juntos.”
+fa69f2e60f “Sem minhas anotações eu não sossego.”
+9e14bd7afa “Anoto no caderno tudo o que você fala.”
+4c6e583768 “Já estou no sétimo caderno.”
+d5c0ed810d “Vivem brigando comigo porque rio alto demais.”
+8d5bfd99cc “Depois de rir, o som sai melhor.”
+ad78e91920 “Dizem que me reconhecem pela risada.”
+0dc7785429 “Não gosto muito de voltar para casa sozinha.”
+7f1908a7a0 “Estou sempre procurando companhia para voltar.”
+c04ca4bcad “Quando vi, já voltávamos em turma.”
+d2db2ca477 “Sou boa de origami. Um tsuru, dez segundos.”
+4929724f73 “Em dia importante, levo um tsuru no bolso.”
+aec9f95029 “Já dobrei um tsuru para cada um.”
+f7489fd037 “Choro fácil, até de alegria.”
+404aa7080c “Sempre trago dois lenços.”
+9ee7462c63 “Continuo chorona. E tudo bem.”
+4355e52274 “Tento tudo uma vez antes de dizer não.”
+b4c79c789d “Procuro um jeito de fazer, não uma desculpa.”
+7a43bc42b9 “Os mais novos brigaram comigo: eu aceito coisa demais.”
+30a2ac4cea “Tenho um gato. O nome dele é Mochi.”
+df695cd9a9 “Quando treino em casa, o gato dorme do meu lado.”
+d503b691e0 “Acho que o Mochi já decorou esta música.”
+f34ddd1d4f “Se cair um botão, me avisa.”
+1fc108cf9c “Tem sempre um kit de costura na minha bolsa.”
+fe63b7e36c “Já consertei todos os furinhos dos figurinos.”
+2d8e060dec “Era segredo, mas eu também adoro cantar.”
+04d95c7de7 “No banho todo mundo canta bem, né?”
+245bed5ea5 “Tocar como quem canta, isso seria perfeito.”
+e843e45893 “Gosto de desenhar, até no cantinho da partitura.”
+229ac1e20d “Estou desenhando todo mundo escondido.”
+c2e810bc6d “Finalmente desenhei o retrato de todos!”
+60628ee070 “Café da manhã eu nunca pulo.”
+d58b397ad6 “Prefiro arroz a pão. Dá mais força.”
+6e65e18344 “Em dia importante, tem sopa de missô de manhã.”
+bdea1cfbb5 “Sou boa de conta. E de contar os tempos.”
+b55f9cd31b “Nas pausas, conto os compassos por dentro.”
+392e8a5974 “Nem preciso contar: o corpo sabe a hora de entrar.”
+a40258eb87 “Estou sempre meio ano atrasada na moda.”
+8fe34e7aa7 “Todo mundo canta uma música que eu não conheço. De novo.”
+8b64768d37 “Mas esta música ninguém conhece melhor que eu.”
+2d436c01ec “Só em sorteio é que eu tenho sorte.”
+22f74bfee9 “É meu terceiro palito de sorvete premiado.”
+7966c59e92 “Cair nesta turma foi minha maior sorte.”
+358eefc580 “Gosto de chegar dez minutos antes.”
+93da4ec2da “Chegar em cima da hora me deixa inquieta.”
+29c99ad572 “Acho que agora mais gente chega dez minutos antes.”
+269b3c3cf4 “Moro perto do mar. Gosto do som do vento.”
+5e47945039 “Treino o andamento com o som das ondas.”
+61a7a7c5d8 “Tocar de frente para o mar é uma delícia.”
+f11fb96c1f “Eu tropeço muito. Até onde não tem nada.”
+a3d04c1848 “Posso cair, mas o instrumento eu protejo.”
+3bbbe9fd82 “Não tropeço mais. ...Quer dizer, até hoje cedo.”
+be1933d199 “Meu forte é a energia. O resto vem depois.”
+df67f975c8 “Para responder alto, ninguém me ganha!”
+eb3777e111 “Descobri que tenho outras qualidades também.”
+8def680f03 “Falar é difícil, mas ouvir eu sei.”
+51a86d20ef “Pela respiração do lado, sei a hora de entrar.”
+e5804243a7 “Reconheço o som de cada um de olhos fechados.”
+5f39a3fe87 “Desisto no terceiro dia. O quarto é a batalha.”
+044d837223 “Marcando o calendário, eu consigo continuar.”
+5037bbdb99 “O calendário está quase com mil bolinhas.”
+db980b7f80 “Quem eu quero vencer sou eu de ontem.”
+311beba957 “Quando fico chateada, como um croquete na volta.”
+aff9ef10c1 “Na loja de croquetes já me conhecem.”
+4313727c5f “Comprei o uniforme grande. Pretendo crescer.”
+9cf347177b “Tomo dois copos de leite toda manhã.”
+230ba1a5b0 “O uniforme ficou certinho em mim.”
+4680c30d1a “Trago sempre três lápis apontados.”
+5675f41617 “Minha letra é tão miúda que nem eu consigo ler.”
+139459b0b8 “Esta partitura é cheia de anotações que não apago.”
+166fa27d9a “Se meu sotaque escapar, pode rir.”
+64bc20cf2c “Quando levo susto, o sotaque escapa.”
+cd6d69c320 “Meu sotaque virou moda aqui na banda.”
+add4d34f0a “Subir em árvore? Ainda ganho de qualquer um.”
+a9382b04b8 “Dia de vento forte não dá uma empolgação?”
+07f3b3fea5 “Dizem que eu sosseguei. É só por fora.”
+0d9023696e “Meus bolsos vivem cheios de balas.”
+e704656c68 “Para quem está cansado, uma balinha.”
+26f5a9d755 “Passei a tarefa das balas para os mais novos.”
+fc1147941e “De manhã eu não funciono. Fale comigo depois das nove.”
+564b9252e5 “Quanto mais tarde, melhor eu fico.”
+55a600e8b8 “Até para o ensaio da manhã eu já acordo.”
+d6660a417e “Gosto de dormir ouvindo rádio.”
+884e06f443 “Leram minha carta no rádio!”
+21b9b6e70e “Um dia quero ouvir o som da nossa banda no rádio.”
+8041249bbe “Acordo com o canto dos passarinhos.”
+698ac63bd4 “Sabe que passarinho está cantando agora?”
+f41965a217 “Em três anos, eu e os passarinhos viramos amigos.”
+33eb01df24 “Adoro o verão. Do suor, nem tanto.”
+39d3fbd16e “Já passou protetor solar?”
+90d07c50c9 “É meu último verão com este uniforme, né?”
+7975d9de96 “Falo de doces por horas, se deixar.”
+91f89d94e9 “Já foi na confeitaria nova?”
+d2829f38e2 “O bolo da nossa festa já está encomendado.”
+f5d16799fd “Meu orgulho é nunca esquecer nada.”
+3ff9177098 “Quer um lápis reserva?”
+5110e8a0a2 “Terceiro ano seguido sem esquecer nada.”
+1cb99e59dd “A sala de música no pôr do sol é linda, né?”
+d34042b673 “Céu bonito eu sempre acabo fotografando.”
+ad3614ea20 “Vou guardar o pôr do sol desta janela.”
+4dbe006365 “Desculpe se eu for direta demais.”
+bb8f3c52e6 “Eu procuro dizer o que penso.”
+71e2539cd5 “Quanto mais difícil de dizer, mais eu sorrio.”
+3c74c632bd “Eu cultivo plantas. Agora é um cacto.”
+8d52d86a82 “Pus um na janela da sala de música também.”
+5ce016c86b “Este ano meu cacto finalmente deu flor.”
+c4f2cedf1b “Adoro dançar. Meu corpo se mexe sozinho.”
+fe8da9e271 “Esta música não dá vontade de dançar?”
+e3be1f81ee “Mesmo sentada, por dentro estou dançando.”
+7dfa87eaad “Gosto de histórias antigas. Só as sem susto.”
+00fe20fe20 “Em história de terror, eu tapo os ouvidos.”
+c88fdc442d “Cheguei ao terceiro ano e continuo medrosa.”
+b92803f56c “No shogi eu até que jogo bem.”
+8494509c87 “Ler três compassos à frente é igual ao shogi.”
+698470852c “Mais que o próximo lance, quero a próxima nota.”
+a1b7e4b011 “Venho com a bicicleta que era do meu irmão.”
+63af2a22c2 “Subir ladeira treina o fôlego.”
+f49cf25bb4 “Aquela ladeira eu já subo sentada.”
+bcb57f4eb8 “Corro rápido, então vivem me pedindo favores.”
+6c951518cf “Esqueceu algo? Vou correndo buscar.”
+ebb121bca5 “Não corro mais no corredor. Sou veterana.”
+caecb95192 “No horóscopo, só acredito na parte boa.”
+f09f90eb35 “Hoje meu signo está em primeiro lugar.”
+759a440c77 “Mais que no horóscopo, confio no som de todos.”
+d0361d1b27 “Quando decido, sou rápida.”
+a56bc32ebb “Na dúvida, escolho o mais divertido.”
+99edd24bc2 “Todos os caminhos que escolhi foram divertidos.”
+8adb6d037c “Com um chocolate quente eu quase sempre me animo.”
+d7f470687f “No frio, aqueça primeiro as mãos.”
+0e37d4f1fb “Quem diria, eu pagando chocolate para os mais novos.”
+4828849584 “Quando pequena, eu queria ser bruxa.”
+6b4f5e3519 “Um som bonito é mais difícil que voar.”
+286922151e “A música parece um pouco com magia, né?”
+a15eae3203 “De manhã me falta tempo para o espelho.”
+cb872ba20e “Meu cabelo está em pé? Nem liga.”
+d1f1855114 “Hoje eu arrumo o som antes do cabelo.”
+ea5cffe2e4 “Já me disseram que eu sei ouvir.”
+9c3cfcc9c0 “Se quiser conversar, eu escuto.”
+3c420fa0e5 “Todo dia alguém vem me pedir conselho.”
+09cf89da22 “Comecei a gostar por causa da música de cinema.”
+a6b32a0a51 “Que cena combina com esta música?”
+ecff004aab “Estes dias até a formatura parecem um filme.”
+04d4d59cb5 “Gosto de tirar fotos. Até de careta.”
+122fde951a “Ensaiando, todo mundo fica lindo de perfil.”
+434d77a8c5 “Fotos de três anos e não consigo apagar nenhuma.”
+8b046acecc “Gosto mais das partes bem suaves.”
+637f028d88 “Quanto mais silêncio, mais é preciso ouvir.”
+4396ae000e “Gosto do ar no instante em que o som some.”
+3a0d70d2c6 “Ajudo na loja. Minha família tem uma peixaria.”
+2f89ae0041 “O ensaio da manhã é mais calmo que o mercado.”
+92a27d4630 “Lá na nossa loja também toca esta música.”
+981e711ba0 “Quando entendo a lógica, de repente consigo.”
+6ecdc8628e “O gostoso da música é o que a lógica não explica.”
+c0250f846d “Chega de lógica. Vou tocar e me divertir.”
+f848045cb5 “Meu hobby é conhecer casas de lámen.”
+178fab0dfd “Lámen depois do ensaio é o melhor que há.”
+e20dcfa29e “Antes de me formar, conto qual é a melhor casa.”
+cc91552b42 “Quem corta minha franja é minha mãe.”
+aa89e46e10 “Ficou bom? Pode falar a verdade.”
+bff9e56a76 “Agora eu mesmo corto minha franja.”
+9781b9efc0 “Eu jogava beisebol. Voz eu tenho.”
+a87dca36fd “Em vez de treinar tacadas, treino a respiração.”
+0a8accd06b “O palco é mais emocionante que o beisebol.”
+a4e4d1f6e4 “Gosto de jogos, mas agora a banda vem primeiro.”
+f24ec3b907 “Quanto mais forte o rival, mais eu me animo.”
+161e66bde3 “Vou deixar esta banda no topo antes de me formar.”
+78513bc264 “Meu relógio está cinco minutos adiantado.”
+fcf4f67977 “Em cinco minutos dá para treinar mais uma vez.”
+79dee18224 “‘Só mais cinco minutos’ virou meu bordão.”
+112fbf7662 “Minha voz é grossa e acham que estou bravo.”
+936d716b92 “Não estou bravo. Só estou pensando.”
+5bacd9adb5 “Os mais novos já falam comigo numa boa. Que emoção.”
+3491fe94a2 “Gosto de ver aviões.”
+6a5b239e5f “Com o céu aberto, acho que respiro mais fundo.”
+f4e3f6562a “Um dia quero tocar com todos num palco distante.”
+da067b1d18 “Tenho duas irmãs mais velhas. Sei carregar sacolas.”
+f038680027 “Quando toco em casa, minha irmã reclama do barulho.”
+be205ce49a “Minha irmã chorou ouvindo a gente. Primeira vez.”
+4422941a6d “Gosto de pescar. Sou bom em esperar.”
+50790aca74 “Pausa longa? Espero numa boa.”
+b845274f07 “Quem espera sempre ganha um som bonito.”
+066366b4a2 “Gosto do dia da limpeza. Fico leve.”
+75c1b7e46b “Quando o chão brilha, o som também fica bonito.”
+dff0a2ccb5 “Faz três anos que dou brilho neste chão.”
+bcce04dc77 “Meu hobby é colecionar sons estranhos.”
+133e1c0e7f “O som daquela porta foi bonito, né?”
+6ecb30d464 “De toda a coleção, o melhor é o som desta banda.”
+c4e678910e “Dizem que sou direto demais.”
+5957eb6e4b “Não sei mentir. Aparece na minha cara.”
+3a6315a8aa “Ainda bem que eu sempre fui assim.”
+5279a833e1 “Estou aprendendo mágica. Ainda erro.”
+562cfcae79 “Olha só. ...Bom, essa deu errado.”
+2479dbae86 “Minha mágica finalmente deu certo. Quer ver de novo?”
+5b9d0ef03b “Meu avô me ensinou a cumprimentar com energia.”
+1ff2cdee9d “Bom dia! Obrigado pelo esforço!”
+dfc57dd889 “Um bom cumprimento muda o clima da banda.”
+fef5c5c337 “Em lugar quente, meus óculos embaçam.”
+4ae1790e23 “Mesmo sem enxergar, os dedos lembram.”
+275d85d9cd “Estou de óculos novos. Percebeu?”
+7a3a4b9545 “Com uma sonequinha eu aguento tudo.”
+4a338add57 “Vou dormir só cinco minutos. Me acorda, por favor.”
+6e6ed6e64e “Cada vez mais, prefiro treinar a dormir.”
+8d4de150cd “Sou ruim para guardar nomes... desculpe.”
+494fad4b6d “Instrumento e rosto eu guardo na hora.”
+445da353aa “Agora sei falar direitinho o nome de todos.”
+4a3fd7f34f “Não pinto o cabelo. É a cor natural.”
+80cc3b7daf “Se brigarem comigo, você explica para eles?”
+119e429619 “Este ano ninguém falou nada do meu cabelo.”
+1965905943 “Não sei dar nó na gravata direito.”
+bbad6df278 “Se estiver torta, me avisa.”
+ff1382a80c “Agora sou eu quem arruma a gravata dos mais novos.”
+64494d92b8 História
+6329f21c41 Ajustes
+f038707772 Ver registros anteriores
+b07659c92f Próximas metas
+fd8b856192 “Curto” encurta as cenas especiais e as transições de mês, e pula a cortina e a entrada no palco. “Nenhum” troca as cenas especiais por avisos pequenos e pula os efeitos de cena. Vale só para este aparelho.

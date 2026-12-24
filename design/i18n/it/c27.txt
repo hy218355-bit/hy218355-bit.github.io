@@ -1,0 +1,305 @@
+b9a0aba507 «Cerco di chiudere le porte piano.»
+67080a85ac «Lasci portare a me. La forza ce l'ho.»
+fc019448fa «Mi piace quando i più giovani contano su di me.»
+1b54282118 «Sarei contenta se ricordasse il mio nome.»
+8b2dc15009 «Tornando a casa canticchio il brano del giorno.»
+be04c07f98 «Vorrei che la me del primo anno sentisse come suono ora.»
+2ff1093ffc «Sono timida, ma poi parlo tantissimo.»
+63f3365c8a «Scrivere gli impegni alla lavagna è compito mio.»
+273c8717c1 «Ultimamente mi dicono che parlo troppo.»
+c6b90138cc «Posso sedermi accanto a lei?»
+4cd8d52c81 «Quando mi lodano, disegno un fiore sul diario.»
+02f7c9a0ef «I fiori sul mio diario non li conto più.»
+cec4ca142b «Sono lento a imparare, ma non dimentico.»
+1e94e86c34 «Il mio leggio è sempre alla stessa altezza.»
+fb91effbb2 «Se si continua, prima o poi prende forma davvero.»
+040e569bad «Sembro tranquilla, ma odio perdere.»
+37094384d2 «Dove sbaglio disegno una stellina.»
+6a14385ad1 «Lo spartito pieno di stelle è il mio tesoro.»
+707e914443 «Sono venuta di corsa! Sono in tempo, vero?»
+f6981ee1fd «Sto ferma solo nelle battute di pausa.»
+9ade1f971e «Ora arrivo per prima e aspetto tutti.»
+0aa77e2485 «Guardo l'orologio aspettando la fine delle lezioni.»
+1fe42e2447 «Nella borraccia ho tè d'orzo tutti i giorni.»
+d316717544 «Non guardo più l'orologio. Il tempo vola.»
+eaa2bf5683 «La treccia me la faccio da sola ogni mattina.»
+8329be6ea0 «Ho le dita agili grazie alle trecce.»
+35083c0550 «Con i capelli legati in alto mi carico.»
+69d81d7ee7 «Non sono nervoso. ...Va bene, solo un po'.»
+ce5f4ce051 «Non sono spettinato. Sono ricci naturali.»
+3dc543f456 «Questi ricci non mi danno un'aria da veterano?»
+2a44c3d3d7 «Ho promesso alla nonna che mi avrebbe sentito suonare.»
+bac98cf14a «Scrivo alla nonna una lettera a settimana.»
+8dd352d9c0 «La nonna è sempre in prima fila.»
+4483b83890 «Dicono che parlo piano. Ma questo è il massimo.»
+9ca897038c «Parlo poco, ma sono di buon umore.»
+d3be83d366 «Nel saluto ormai sono il più rumoroso di tutti.»
+5199019817 «I compiti li finisco prima delle prove.»
+1609dff6ac «La mia gomma è sempre in prestito a qualcuno.»
+287cca8536 «Dopo tre anni la mia gomma è tornata.»
+ed5ceddd76 «Il cuore mi batte ancora forte alla prima nota.»
+8b7260402a «Nei giorni di pioggia il suono mi sembra più morbido.»
+0b236540da «Il cuore batte ancora forte, anche adesso.»
+1ed6d34541 «Le foto non fanno per me. Chiudo sempre gli occhi.»
+26fa2ce50f «La foto di gruppo per me la rifanno sempre tre volte.»
+bcce6d8d67 «Finalmente una foto con gli occhi aperti!»
+7957a572e1 «Il mio obiettivo numero uno è farmi degli amici!»
+566c1429db «Non dimentico i compleanni. Li segno in agenda.»
+4fc5ab85d1 «Ho segnato anche quelli dei più giovani.»
+6aeebfbcff «Se non so una parola, la cerco il giorno stesso.»
+339d4ac1fc «Il mio dizionario musicale è gonfio di foglietti.»
+18607f386b «Certi giorni si fa prima ad ascoltare che a cercare.»
+2151f658e9 «Senza occhiali il suo viso è tutto sfocato.»
+f536b14dc0 «Dalla finestra della biblioteca si vede l'aula di musica.»
+7c1a0d91b8 «Ho trovato qualcosa di più bello dei libri.»
+a9d0853299 «Ero indecisa tra uno sport e questo.»
+b1bb00c098 «Una gara di fiato? Ci sto.»
+c44f013708 «Venire qui è stata la scelta giusta.»
+a469830719 «Quando piove questi capelli si gonfiano ancora di più.»
+342290598a «I miei capelli battono le previsioni del tempo.»
+862738eebb «Oggi c'è il sole. Lo dicono i miei capelli.»
+2189ea6533 «Mi sono persa e ho quasi fatto tardi.»
+9cad7d02be «Mi dicono spesso che me la prendo comoda.»
+48307be8a6 «Quando accompagno i più giovani non mi perdo più.»
+3157302251 «La mia sorellina mi imita, anche quando canto.»
+2f40637364 «Se sono contenta, batto il tempo con il piede.»
+20993b307b «Mia sorella vuole entrare nella banda l'anno prossimo.»
+5293b219a7 «Alzarmi presto è facile. I miei sono contadini.»
+6ee0a03660 «Ho portato i pomodori del nostro campo.»
+64b8f0ce11 «Con le nostre verdure siete cresciuti tutti, eh?»
+e229cd52df «A sasso, carta, forbici sono negata. Davvero.»
+22b528070e «Perdo sempre, così le finestre le chiudo io.»
+5d073f1aba «Proprio alla fine ho vinto a sasso, carta, forbici!»
+1fbf9f5362 «So a memoria tutti gli orari dei treni.»
+e3fc4ae3ba «Anche il segnale del passaggio a livello lo sento in note.»
+2c4a44f311 «Ormai anche i treni mi sembrano un'orchestra.»
+78a7ff6e11 «Il pranzo me lo preparo da sola.»
+30f7f2052d «La frittata la voglio dolce. Su questo non cedo.»
+91bdf8695c «Quando mi ritiro voglio cucinare per tutti.»
+74d88f2b4f «Ho una bella scrittura. Di questo sono sicura.»
+7946ed2307 «L'insegna della banda l'ho scritta io.»
+96b8834dc7 «Tutti usano ancora le targhette che ho scritto.»
+71ed1e2ebb «Ho tre fratellini, il chiasso non mi disturba.»
+ec0db3fd24 «C'è da fare pace? Lasci fare a me.»
+81c36836d5 «Anche qui ho trovato tanti fratellini e sorelline.»
+cff67501d1 «Cammino piano e resto spesso indietro.»
+db481539ff «Anche se resto indietro, il suono sarà a tempo.»
+66b31d63c6 «Lo so che mi aspettate tutti.»
+66fa2adcf0 «Mi piace guardare le stelle. Fare tardi no, lo so.»
+86f2843c19 «La scuola di notte non è un po' emozionante?»
+cd41afeb1a «Le stelle viste insieme non le scorderò mai.»
+fa69f2e60f «Senza appunti non sto tranquilla.»
+9e14bd7afa «Scrivo sul quaderno tutto quello che ci dice.»
+4c6e583768 «Sono già al settimo quaderno.»
+d5c0ed810d «Mi sgridano spesso perché rido troppo forte.»
+8d5bfd99cc «Dopo una risata il suono viene meglio.»
+ad78e91920 «Dicono che mi riconoscono dalla risata.»
+0dc7785429 «Tornare a casa da sola non mi piace tanto.»
+7f1908a7a0 «Cerco sempre qualcuno con cui tornare a casa.»
+c04ca4bcad «Senza accorgercene, ora torniamo in tantissimi.»
+d2db2ca477 «Sono brava con gli origami. Una gru in dieci secondi.»
+4929724f73 «Nei giorni importanti ho una piccola gru in tasca.»
+aec9f95029 «Ho già piegato una gru per ognuno.»
+f7489fd037 «Piango subito, anche di gioia.»
+404aa7080c «Porto sempre due fazzoletti.»
+9ee7462c63 «Resto una piagnona. E va bene così.»
+4355e52274 «Provo tutto una volta prima di dire di no.»
+b4c79c789d «Cerco un modo per farlo, non una scusa.»
+7a43bc42b9 «I più giovani mi sgridano: accetto troppe cose.»
+30a2ac4cea «Ho un gatto. Si chiama Mochi.»
+df695cd9a9 «Quando mi esercito a casa, il gatto mi dorme accanto.»
+d503b691e0 «Credo che anche Mochi abbia imparato questo brano.»
+f34ddd1d4f «Se si stacca un bottone, me lo dica.»
+1fc108cf9c «In borsa ho sempre il necessario per cucire.»
+fe63b7e36c «Ho rammendato tutti gli strappi dei costumi.»
+2d8e060dec «Era un segreto, ma mi piace anche cantare.»
+04d95c7de7 «Nella vasca da bagno cantiamo tutti bene, no?»
+245bed5ea5 «Suonare come se cantassi, sarebbe il massimo.»
+e843e45893 «Mi piace disegnare, anche negli angoli dello spartito.»
+229ac1e20d «Di nascosto sto facendo il ritratto a tutti.»
+c2e810bc6d «Finalmente ho il ritratto di tutti quanti!»
+60628ee070 «La colazione non la salto mai.»
+d58b397ad6 «Meglio il riso del pane. Dà più forza.»
+6e65e18344 «Nei giorni importanti la mattina c'è zuppa di miso.»
+bdea1cfbb5 «Sono brava nei calcoli. E a contare i tempi.»
+b55f9cd31b «Nelle pause conto le battute dentro di me.»
+392e8a5974 «Non devo più contare: il corpo sa quando entrare.»
+a40258eb87 «Con le mode sono sempre in ritardo di sei mesi.»
+8fe34e7aa7 «Cantano tutti una canzone che non conosco. Di nuovo.»
+8b64768d37 «Ma questo brano nessuno lo conosce meglio di me.»
+2d436c01ec «Ho fortuna solo nelle estrazioni.»
+22f74bfee9 «È il mio terzo bastoncino di gelato vincente.»
+7966c59e92 «Capitare in quest'annata è stata la fortuna più grande.»
+358eefc580 «Mi piace arrivare dieci minuti prima.»
+93da4ec2da «Arrivare in punto mi mette un po' d'ansia.»
+29c99ad572 «Mi sa che ora in tanti arrivano dieci minuti prima.»
+269b3c3cf4 «Abito vicino al mare. Mi piace il suono del vento.»
+5e47945039 «Mi esercito sul tempo con le onde.»
+61a7a7c5d8 «Suonare verso il mare è bellissimo.»
+f11fb96c1f «Inciampo spesso. Anche dove non c'è niente.»
+a3d04c1848 «Anche se cado, lo strumento lo proteggo.»
+3bbbe9fd82 «Non inciampo più. ...Fino a stamattina.»
+be1933d199 «Il mio forte è l'energia. Il resto arriverà.»
+df67f975c8 «A rispondere forte non mi batte nessuno!»
+eb3777e111 «Ho scoperto di avere anche altri pregi.»
+8def680f03 «Parlare mi riesce male, ascoltare invece sì.»
+51a86d20ef «Dal respiro accanto a me capisco quando entrare.»
+e5804243a7 «Riconosco il suono di tutti a occhi chiusi.»
+5f39a3fe87 «Mollo al terzo giorno, quindi il quarto è decisivo.»
+044d837223 «Se segno il calendario, riesco a continuare.»
+5037bbdb99 «Sul calendario ci sono quasi mille cerchi.»
+db980b7f80 «Voglio battere solo la me di ieri.»
+311beba957 «Se sono delusa, tornando mi mangio una crocchetta.»
+aff9ef10c1 «Al negozio di crocchette ormai mi conoscono.»
+4313727c5f «Ho preso la divisa grande. Conto di crescere.»
+9cf347177b «Ogni mattina bevo due bicchieri di latte.»
+230ba1a5b0 «Ora la divisa mi sta alla perfezione.»
+4680c30d1a «Porto sempre tre matite ben appuntite.»
+5675f41617 «Scrivo così piccolo che non mi rileggo neanch'io.»
+139459b0b8 «Su questo spartito non cancellerò mai niente.»
+166fa27d9a «Se mi scappa il dialetto, rida pure.»
+64bc20cf2c «Quando mi spavento mi esce il dialetto.»
+cd6d69c320 «Il mio dialetto va un po' di moda nella banda.»
+add4d34f0a «Ad arrampicarmi sugli alberi vinco ancora io.»
+a9382b04b8 «I giorni di vento non sono emozionanti?»
+07f3b3fea5 «Dicono che mi sono calmata. Solo all'apparenza.»
+0d9023696e «Ho le tasche piene di caramelle.»
+e704656c68 «Per chi è stanco, ecco una caramella.»
+26f5a9d755 «Le caramelle ora le distribuiscono i più giovani.»
+fc1147941e «La mattina non connetto. Mi parli dopo le nove.»
+564b9252e5 «Più si avvicina la sera, meglio sto.»
+55a600e8b8 «Finalmente mi sveglio anche per le prove del mattino.»
+d6660a417e «Mi piace addormentarmi con la radio.»
+884e06f443 «Hanno letto la mia lettera alla radio!»
+21b9b6e70e «Un giorno vorrei sentire la nostra banda alla radio.»
+8041249bbe «Mi svegliano gli uccellini.»
+698ac63bd4 «Sa che uccello è quello che canta?»
+f41965a217 «In tre anni io e gli uccellini siamo diventati amici.»
+33eb01df24 «Mi piace l'estate. Il sudore un po' meno.»
+39d3fbd16e «Ha già messo la crema solare?»
+90d07c50c9 «È la mia ultima estate con questa divisa.»
+7975d9de96 «Di dolci posso parlare per ore.»
+91f89d94e9 «Conosce già la nuova pasticceria?»
+d2829f38e2 «La torta per la festa l'ho già ordinata.»
+f5d16799fd «Non dimentico mai niente, e ne vado fiera.»
+3ff9177098 «Le serve una matita di riserva?»
+5110e8a0a2 «Terzo anno di fila senza dimenticare niente.»
+1cb99e59dd «L'aula di musica al tramonto è bella, vero?»
+d34042b673 «Se il cielo è bello, finisco sempre per fotografarlo.»
+ad3614ea20 «Ricorderò il tramonto da questa finestra.»
+4dbe006365 «Mi scusi se sono troppo diretta.»
+bb8f3c52e6 «Cerco di dire quello che penso.»
+71e2539cd5 «Più è difficile da dire, più sorrido.»
+3c74c632bd «Coltivo piante. Adesso un cactus.»
+8d52d86a82 «Ne ho messo uno anche alla finestra dell'aula di musica.»
+5ce016c86b «Quest'anno il mio cactus è finalmente fiorito.»
+c4f2cedf1b «Adoro ballare. Il corpo si muove da solo.»
+fe8da9e271 «Questo brano non fa venire voglia di ballare?»
+e3be1f81ee «Anche da seduta, dentro sto ballando.»
+7dfa87eaad «Mi piacciono le vecchie fiabe. Non quelle paurose.»
+00fe20fe20 «Con le storie di paura mi tappo le orecchie.»
+c88fdc442d «Sono al terzo anno e ho ancora paura di tutto.»
+b92803f56c «A shogi me la cavo abbastanza.»
+8494509c87 «Leggere tre battute avanti è come lo shogi.»
+698470852c «Più della prossima mossa conta la prossima nota.»
+a1b7e4b011 «Vengo con la vecchia bici di mio fratello.»
+63af2a22c2 «Le salite allenano il fiato.»
+f49cf25bb4 «Quella salita ora la faccio restando seduta.»
+bcb57f4eb8 «Corro veloce, così mi mandano sempre in giro.»
+6c951518cf «Ha dimenticato qualcosa? Corro a prenderlo.»
+ebb121bca5 «Nei corridoi non corro più. Ormai sono grande.»
+caecb95192 «Dell'oroscopo credo solo alle cose belle.»
+f09f90eb35 «Oggi il mio segno è al primo posto.»
+759a440c77 «Più che all'oroscopo credo al suono di tutti.»
+d0361d1b27 «Quando decido, vado veloce.»
+a56bc32ebb «Se ho dubbi, scelgo la cosa più divertente.»
+99edd24bc2 «Tutte le strade che ho scelto erano divertenti.»
+8adb6d037c «Con una cioccolata calda di solito mi riprendo.»
+d7f470687f «Se fa freddo, prima si scaldi le mani.»
+0e37d4f1fb «Chi l'avrebbe detto, io che offro la cioccolata.»
+4828849584 «Da piccola volevo fare la strega.»
+6b4f5e3519 «Un bel suono è più difficile che volare.»
+286922151e «La musica è un po' come la magia, vero?»
+a15eae3203 «La mattina non ho mai tempo per lo specchio.»
+cb872ba20e «Ho i capelli dritti? Non ci faccia caso.»
+d1f1855114 «Adesso sistemo prima il suono e poi i capelli.»
+ea5cffe2e4 «Una volta mi hanno detto che so ascoltare.»
+9c3cfcc9c0 «Se ha voglia di parlare, l'ascolto.»
+3c420fa0e5 «Ogni giorno qualcuno mi chiede un consiglio.»
+09cf89da22 «Tutto è iniziato dalla musica dei film.»
+a6b32a0a51 «Che scena vedrebbe con questo brano?»
+ecff004aab «Questi giorni prima del diploma sembrano un film.»
+04d4d59cb5 «Mi piace fare foto. Anche alle facce buffe.»
+122fde951a «Mentre provano, di profilo sono tutti bellissimi.»
+434d77a8c5 «Tre anni di foto e non riesco a cancellarne una.»
+8b046acecc «Mi piacciono soprattutto i passaggi piano.»
+637f028d88 «Più c'è silenzio, più bisogna tendere l'orecchio.»
+4396ae000e «Amo l'aria nell'istante in cui il suono svanisce.»
+3a0d70d2c6 «Do una mano in negozio. Abbiamo una pescheria.»
+2f89ae0041 «Le prove del mattino sono più calme del mercato.»
+92a27d4630 «Anche nel nostro negozio si sente questo brano.»
+981e711ba0 «Quando capisco la logica, di colpo ci riesco.»
+6ecdc8628e «Il bello della musica è ciò che non si spiega.»
+c0250f846d «Basta logica. Suono e mi diverto.»
+f848045cb5 «Il mio hobby è provare i locali di ramen.»
+178fab0dfd «Il ramen dopo le prove è il massimo.»
+e20dcfa29e «Prima del diploma le dirò qual è il migliore.»
+cc91552b42 «La frangia me la taglia mia madre.»
+aa89e46e10 «Mi sta bene? Mi dica la verità.»
+bff9e56a76 «Ora la frangia me la taglio da solo.»
+9781b9efc0 «Prima giocavo a baseball. La voce non mi manca.»
+a87dca36fd «Invece della mazza, alleno il respiro.»
+0a8accd06b «Il palco è più emozionante del baseball.»
+a4e4d1f6e4 «Mi piacciono i giochi, ma ora la banda viene prima.»
+f24ec3b907 «Più il rivale è forte, più mi carico.»
+161e66bde3 «Prima del diploma renderò questa banda la migliore.»
+78513bc264 «Il mio orologio va avanti di cinque minuti.»
+fcf4f67977 «In cinque minuti si ripassa ancora una volta.»
+79dee18224 «“Altri cinque minuti” ormai è la mia frase.»
+112fbf7662 «Ho la voce bassa e pensano che sia arrabbiato.»
+936d716b92 «Non sono arrabbiato. Sto solo pensando.»
+5bacd9adb5 «I più giovani mi parlano tranquilli. Che emozione.»
+3491fe94a2 «Mi piace guardare gli aerei.»
+6a5b239e5f «Con il cielo aperto mi sembra di respirare più a fondo.»
+f4e3f6562a «Un giorno voglio suonare con tutti su un palco lontano.»
+da067b1d18 «Ho due sorelle maggiori: a portare borse sono abituato.»
+f038680027 «Se suono a casa, mia sorella dice che faccio chiasso.»
+be205ce49a «Mia sorella ha pianto sentendoci. È la prima volta.»
+4422941a6d «Mi piace pescare. Sono bravo ad aspettare.»
+50790aca74 «Le pause lunghe le aspetto senza problemi.»
+b845274f07 «Chi aspetta, alla fine trova sempre un bel suono.»
+066366b4a2 «Mi piace il turno di pulizie. Mi libera la testa.»
+75c1b7e46b «Se il pavimento brilla, anche il suono è più bello.»
+dff0a2ccb5 «Sono tre anni che lucido questo pavimento.»
+bcce04dc77 «Colleziono suoni strani.»
+133e1c0e7f «Il rumore di quella porta era bello, vero?»
+6ecb30d464 «Di tutta la collezione, il migliore è il nostro suono.»
+c4e678910e «Mi dicono spesso che sono troppo schietto.»
+5957eb6e4b «Non so mentire. Mi si legge in faccia.»
+3a6315a8aa «Sono contento di essere rimasto schietto.»
+5279a833e1 «Mi esercito con la magia. Sbaglio ancora.»
+562cfcae79 «Guardi bene. ...Ecco, questa è fallita.»
+2479dbae86 «Il trucco è riuscito, finalmente. Lo rifaccio?»
+5b9d0ef03b «Mio nonno mi ha insegnato a salutare con energia.»
+1ff2cdee9d «Buongiorno! Grazie per l'impegno!»
+dfc57dd889 «Un bel saluto cambia l'aria di tutta la banda.»
+fef5c5c337 «Appena entro al caldo mi si appannano gli occhiali.»
+4ae1790e23 «Anche se non vedo, le dita ricordano.»
+275d85d9cd «Ho gli occhiali nuovi. Si nota?»
+7a3a4b9545 «Con un pisolino posso fare tutto.»
+4a338add57 «Dormo solo cinque minuti. Mi svegli, per favore.»
+6e6ed6e64e «Sempre più spesso preferisco provare che dormire.»
+8d4de150cd «Faccio fatica con i nomi... mi scusi.»
+494fad4b6d «Strumenti e facce invece li ricordo subito.»
+445da353aa «Ora so dire bene il nome di tutti.»
+4a3fd7f34f «Non mi tingo i capelli. È il mio colore.»
+80cc3b7daf «Se mi sgridano, può spiegarlo lei?»
+119e429619 «Quest'anno nessuno dice niente dei miei capelli.»
+1965905943 «Non so fare bene il nodo alla cravatta.»
+bbad6df278 «Se è storta, me lo dica.»
+ff1382a80c «Ora sono io che sistemo la cravatta ai più giovani.»
+64494d92b8 Storia
+6329f21c41 Opzioni
+f038707772 Mostra le pagine precedenti
+b07659c92f Prossimi traguardi
+fd8b856192 «Breve» accorcia gli stacchi e le scene del mese e salta sipario e ingresso sul palco. «Nessuno» sostituisce gli stacchi con piccole notifiche e salta gli effetti di scena. Questa impostazione vale solo per questo dispositivo.

@@ -1,0 +1,305 @@
+b9a0aba507 “Mình luôn cố đóng cửa thật nhẹ.”
+67080a85ac “Cứ để mình khiêng cho. Mình khỏe mà.”
+fc019448fa “Được các em lớp dưới tin cậy, mình vui lắm.”
+1b54282118 “Nhớ được tên mình thì mình vui lắm.”
+8b2dc15009 “Trên đường về, mình cứ ngân nga bản nhạc hôm nay.”
+be04c07f98 “Muốn cho mình hồi năm nhất nghe tiếng của mình bây giờ.”
+2ff1093ffc “Mình hay ngại, nhưng quen rồi thì nói nhiều lắm.”
+63f3365c8a “Viết lịch lên bảng là việc của mình.”
+273c8717c1 “Dạo này ai cũng bảo mình nói nhiều quá.”
+c6b90138cc “Mình ngồi cạnh được không ạ?”
+4cd8d52c81 “Hôm nào được khen, mình vẽ bông hoa vào nhật ký.”
+02f7c9a0ef “Hoa trong nhật ký giờ đếm không xuể nữa.”
+cec4ca142b “Mình học chậm, nhưng không quên.”
+1e94e86c34 “Giá nhạc của mình lúc nào cũng cao như nhau.”
+fb91effbb2 “Cứ làm mãi thì đúng là thành hình thật.”
+040e569bad “Trông hiền vậy thôi, mình ghét thua lắm.”
+37094384d2 “Chỗ nào sai, mình vẽ một ngôi sao nhỏ.”
+6a14385ad1 “Bản nhạc đầy sao là báu vật của mình.”
+707e914443 “Mình chạy tới đây! Vẫn kịp chứ ạ?”
+f6981ee1fd “Mình chỉ ngồi yên ở những ô nhịp nghỉ thôi.”
+9ade1f971e “Giờ mình đến sớm nhất và chờ mọi người.”
+0aa77e2485 “Mong tan học quá, mình cứ nhìn đồng hồ suốt.”
+1fe42e2447 “Bình nước của mình ngày nào cũng là trà lúa mạch.”
+d316717544 “Mình không nhìn đồng hồ nữa. Thời gian trôi nhanh quá.”
+eaa2bf5683 “Bím tóc này sáng nào mình cũng tự tết.”
+8329be6ea0 “Ngón tay nhanh nhẹn là nhờ tết tóc đấy.”
+35083c0550 “Buộc tóc cao lên là mình thấy hăng hái.”
+69d81d7ee7 “Mình không hồi hộp đâu. ...Chỉ một chút thôi.”
+ce5f4ce051 “Không phải tóc mới ngủ dậy. Tóc mình xoăn mà.”
+3dc543f456 “Tóc xoăn này trông ra dáng đàn anh chứ?”
+2a44c3d3d7 “Mình hứa cho bà nghe mình biểu diễn.”
+bac98cf14a “Tuần nào mình cũng viết thư cho bà.”
+8dd352d9c0 “Lúc nào bà cũng ngồi hàng đầu tiên.”
+4483b83890 “Ai cũng bảo mình nói nhỏ. Thế này là hết sức rồi.”
+9ca897038c “Mình ít nói, nhưng đang vui đấy.”
+d3be83d366 “Riêng chào hỏi, giờ mình to tiếng nhất.”
+5199019817 “Mình luôn làm xong bài tập trước giờ tập.”
+1609dff6ac “Cục tẩy của mình lúc nào cũng có người mượn.”
+287cca8536 “Sau ba năm, cục tẩy đã về lại với mình.”
+ed5ceddd76 “Lúc thổi nốt đầu tiên, tim mình vẫn đập mạnh.”
+8b7260402a “Ngày mưa, mình thấy âm thanh mềm hơn.”
+0b236540da “Tim đập mạnh như thế, đến giờ vẫn vậy.”
+1ed6d34541 “Mình chụp ảnh kém lắm. Toàn nhắm mắt.”
+26fa2ce50f “Ảnh tập thể lúc nào cũng phải chụp ba lần vì mình.”
+bcce6d8d67 “Cuối cùng cũng có tấm ảnh mình mở mắt!”
+7957a572e1 “Mục tiêu lớn nhất của mình là kết bạn!”
+566c1429db “Mình không quên sinh nhật ai. Ghi hết trong sổ rồi.”
+4fc5ab85d1 “Sinh nhật các em lớp dưới mình cũng ghi đủ cả.”
+6aeebfbcff “Từ nào không hiểu, mình tra ngay hôm đó.”
+339d4ac1fc “Từ điển âm nhạc của mình phồng lên vì giấy nhớ.”
+18607f386b “Có hôm nghe còn nhanh hơn tra.”
+2151f658e9 “Bỏ kính ra là mặt thầy cô nhòe hết.”
+f536b14dc0 “Từ cửa sổ thư viện nhìn thấy phòng nhạc đấy.”
+7c1a0d91b8 “Mình đã tìm được thứ mê hơn cả sách.”
+a9d0853299 “Mình từng phân vân giữa câu lạc bộ thể thao và đây.”
+b1bb00c098 “Thi xem ai dài hơi hơn? Mình nhận lời.”
+c44f013708 “Đến đây đúng là lựa chọn chính xác.”
+a469830719 “Tóc này ngày mưa còn phồng hơn nữa.”
+342290598a “Tóc mình đoán đúng hơn cả dự báo thời tiết.”
+862738eebb “Hôm nay trời nắng. Tóc mình bảo thế.”
+2189ea6533 “Mình bị lạc, suýt nữa thì đến muộn.”
+9cad7d02be “Mọi người hay bảo mình thong thả quá.”
+48307be8a6 “Lúc dẫn đường cho các em, mình không lạc nữa.”
+3157302251 “Em gái hay bắt chước mình, cả cách hát.”
+2f40637364 “Hễ vui là chân mình tự gõ nhịp.”
+20993b307b “Em mình bảo sang năm cũng muốn vào đây.”
+5293b219a7 “Mình dậy sớm giỏi lắm. Nhà mình làm nông.”
+6ee0a03660 “Mình mang cà chua vườn nhà đến đây.”
+64b8f0ce11 “Nhờ rau nhà mình mà ai cũng lớn nhỉ.”
+e229cd52df “Mình chơi oẳn tù tì kém lắm. Thật đấy.”
+22b528070e “Toàn thua oẳn tù tì nên mình luôn phải đóng cửa sổ.”
+5d073f1aba “Đến phút cuối, mình đã thắng oẳn tù tì!”
+1fbf9f5362 “Giờ tàu chạy, mình thuộc hết.”
+e3fc4ae3ba “Tiếng chuông chắn tàu mình cũng nghe ra nốt nhạc.”
+2c4a44f311 “Giờ cả tiếng tàu cũng nghe như hợp tấu.”
+78a7ff6e11 “Cơm hộp là mình tự làm.”
+30f7f2052d “Trứng cuộn phải ngọt. Không nhượng bộ đâu.”
+91bdf8695c “Khi nào nghỉ, mình muốn làm cơm hộp cho cả nhóm.”
+74d88f2b4f “Chữ đẹp, riêng cái đó thì mình tự tin.”
+7946ed2307 “Chữ trên bảng tên câu lạc bộ là mình viết.”
+96b8834dc7 “Bảng tên mình viết, mọi người vẫn dùng đấy.”
+71ed1e2ebb “Mình có ba em trai nên ồn mấy cũng quen.”
+ec0db3fd24 “Làm hòa sau khi cãi nhau thì cứ để mình.”
+81c36836d5 “Ở đây mình cũng có thêm bao nhiêu là em.”
+cff67501d1 “Mình đi chậm nên hay bị bỏ lại phía sau.”
+db481539ff “Có bị bỏ lại, tiếng của mình vẫn đúng nhịp.”
+66b31d63c6 “Mình biết mà, mọi người luôn chờ mình.”
+66fa2adcf0 “Mình thích ngắm sao. Dù không được thức khuya.”
+86f2843c19 “Trường học ban đêm hơi hồi hộp nhỉ?”
+cd41afeb1a “Bầu trời sao cả nhóm cùng ngắm, mình không quên đâu.”
+fa69f2e60f “Không có sổ ghi là mình không yên tâm.”
+9e14bd7afa “Lời thầy cô dạy, mình ghi lại hết.”
+4c6e583768 “Cuốn sổ thứ bảy rồi đấy.”
+d5c0ed810d “Mình hay bị mắng vì cười to quá.”
+8d5bfd99cc “Cười xong là tiếng nghe hay hơn.”
+ad78e91920 “Nghe tiếng cười là mọi người biết ngay là mình.”
+0dc7785429 “Mình không thích đi về một mình lắm.”
+7f1908a7a0 “Mình luôn tìm người đi về cùng.”
+c04ca4bcad “Đường về, chẳng biết từ lúc nào đã đông vui.”
+d2db2ca477 “Mình gấp giấy giỏi lắm. Hạc giấy chỉ mười giây.”
+4929724f73 “Ngày quan trọng, mình bỏ một con hạc nhỏ vào túi.”
+aec9f95029 “Hạc cho mọi người mình gấp xong cả rồi.”
+f7489fd037 “Mình dễ khóc lắm. Vui cũng khóc.”
+404aa7080c “Khăn tay thì mình mang hai cái.”
+9ee7462c63 “Mình vẫn mít ướt thế thôi. Không sao cả.”
+4355e52274 “Việc gì mình cũng thử một lần, không từ chối.”
+b4c79c789d “Mình tìm cách làm, không tìm lý do.”
+7a43bc42b9 “Các em mắng mình ôm nhiều việc quá.”
+30a2ac4cea “Mình nuôi mèo. Tên nó là Mochi.”
+df695cd9a9 “Mình tập ở nhà thì mèo ngủ ngay bên cạnh.”
+d503b691e0 “Hình như Mochi cũng thuộc bài này rồi.”
+f34ddd1d4f “Có ai đứt cúc áo thì bảo mình nhé.”
+1fc108cf9c “Trong cặp mình lúc nào cũng có hộp kim chỉ.”
+fe63b7e36c “Trang phục sút chỉ chỗ nào, mình khâu lại hết rồi.”
+2d8e060dec “Mình giấu mãi, thật ra mình cũng thích hát.”
+04d95c7de7 “Hát trong phòng tắm nghe hay hẳn nhỉ?”
+245bed5ea5 “Thổi được như hát thì tuyệt nhất.”
+e843e45893 “Mình thích vẽ, vẽ cả vào góc bản nhạc.”
+229ac1e20d “Mình đang lén vẽ chân dung mọi người.”
+c2e810bc6d “Cuối cùng cũng vẽ đủ chân dung cả nhóm!”
+60628ee070 “Bữa sáng thì mình nhất định phải ăn.”
+d58b397ad6 “Mình thích cơm hơn bánh mì. Ăn mới có sức.”
+6e65e18344 “Sáng những ngày quan trọng phải có canh miso.”
+bdea1cfbb5 “Mình tính toán giỏi. Đếm phách cũng vậy.”
+b55f9cd31b “Những ô nhịp nghỉ, mình đếm thầm trong lòng.”
+392e8a5974 “Không đếm, người mình cũng biết lúc nào vào.”
+a40258eb87 “Trào lưu gì mình cũng chậm nửa năm.”
+8fe34e7aa7 “Bài ai cũng hát, mình lại không biết.”
+8b64768d37 “Còn bài này thì mình rành nhất đấy.”
+2d436c01ec “Riêng bốc thăm là mình may mắn.”
+22f74bfee9 “Que kem trúng thưởng thứ ba của mình đấy.”
+7966c59e92 “Được vào đúng khóa này là may mắn lớn nhất.”
+358eefc580 “Hẹn ai mình cũng muốn đến sớm mười phút.”
+93da4ec2da “Đến vừa đúng giờ là mình hơi bồn chồn.”
+29c99ad572 “Hình như giờ nhiều bạn đến sớm mười phút hơn.”
+269b3c3cf4 “Nhà mình gần biển. Mình thích tiếng gió.”
+5e47945039 “Mình tập nhịp độ theo tiếng sóng.”
+61a7a7c5d8 “Thổi hướng ra biển thích lắm đấy.”
+f11fb96c1f “Mình hay ngã lắm. Ở chỗ chẳng có gì.”
+a3d04c1848 “Có ngã mình cũng bảo vệ nhạc cụ.”
+3bbbe9fd82 “Mình hết ngã rồi. ...Cho đến sáng nay.”
+be1933d199 “Ưu điểm của mình là năng nổ. Còn lại từ từ.”
+df67f975c8 “Trả lời to thì mình không thua ai!”
+eb3777e111 “Ngoài năng nổ, mình còn tìm ra ưu điểm khác.”
+8def680f03 “Mình nói kém, nhưng nghe thì giỏi.”
+51a86d20ef “Nghe hơi thở bên cạnh là biết lúc nào vào.”
+e5804243a7 “Nhắm mắt mình cũng nhận ra tiếng từng người.”
+5f39a3fe87 “Mình hay bỏ dở sau ba ngày, nên ngày thứ tư là quyết định.”
+044d837223 “Khoanh tròn lên lịch là mình làm tiếp được.”
+5037bbdb99 “Vòng tròn trên lịch sắp đủ một nghìn rồi.”
+db980b7f80 “Người mình không muốn thua là mình hôm qua.”
+311beba957 “Hôm nào ấm ức, mình ăn bánh croquette lúc về.”
+aff9ef10c1 “Cô bán croquette nhớ mặt mình rồi.”
+4313727c5f “Đồng phục mình mua rộng. Vì sẽ còn cao thêm.”
+9cf347177b “Sáng nào mình cũng uống hai cốc sữa.”
+230ba1a5b0 “Đồng phục giờ vừa khít rồi.”
+4680c30d1a “Bút chì mình luôn gọt sẵn ba cây.”
+5675f41617 “Chữ ghi chú nhỏ quá, chính mình cũng không đọc được.”
+139459b0b8 “Bản nhạc này toàn ghi chú không nỡ xóa.”
+166fa27d9a “Nếu lỡ nói giọng quê thì cứ cười nhé.”
+64bc20cf2c “Hễ giật mình là giọng quê bật ra.”
+cd6d69c320 “Giọng quê mình đang hơi thịnh hành ở đây đấy.”
+add4d34f0a “Trèo cây thì giờ mình vẫn không thua ai.”
+a9382b04b8 “Ngày gió to thấy háo hức nhỉ?”
+07f3b3fea5 “Ai cũng bảo mình chín chắn hơn. Bề ngoài thôi.”
+0d9023696e “Túi mình đầy kẹo.”
+e704656c68 “Ai mệt thì ăn một viên kẹo nhé.”
+26f5a9d755 “Việc phát kẹo mình giao lại cho các em rồi.”
+fc1147941e “Buổi sáng mình kém lắm. Sau chín giờ hãy bắt chuyện nhé.”
+564b9252e5 “Càng về chiều mình càng khỏe.”
+55a600e8b8 “Cuối cùng mình cũng dậy nổi cho buổi tập sáng.”
+d6660a417e “Mình thích vừa nghe đài vừa ngủ.”
+884e06f443 “Thư mình gửi đã được đọc trên đài!”
+21b9b6e70e “Mong một ngày tiếng của nhóm lên đài phát thanh.”
+8041249bbe “Mình thức dậy nhờ tiếng chim.”
+698ac63bd4 “Có biết con chim đang hót tên gì không ạ?”
+f41965a217 “Sau ba năm, mình với chim thành quen thân rồi.”
+33eb01df24 “Mình thích mùa hè. Trừ mồ hôi ra.”
+39d3fbd16e “Đã bôi kem chống nắng chưa ạ?”
+90d07c50c9 “Mùa hè cuối cùng mặc đồng phục này rồi nhỉ.”
+7975d9de96 “Chuyện đồ ngọt thì mình nói mấy tiếng cũng được.”
+91f89d94e9 “Tiệm bánh mới mở, đã ghé chưa ạ?”
+d2829f38e2 “Bánh cho tiệc liên hoan, mình đặt xong rồi.”
+f5d16799fd “Mình tự hào là không bao giờ quên đồ.”
+3ff9177098 “Có cần bút chì dự phòng không ạ?”
+5110e8a0a2 “Kỷ lục không quên đồ đã sang năm thứ ba.”
+1cb99e59dd “Phòng nhạc lúc hoàng hôn đẹp nhỉ?”
+d34042b673 “Trời đẹp là mình lại chụp ảnh.”
+ad3614ea20 “Mình sẽ nhớ hoàng hôn từ ô cửa sổ này.”
+4dbe006365 “Nếu mình nói thẳng quá thì xin lỗi nhé.”
+bb8f3c52e6 “Nghĩ gì mình cố nói ra cái đó.”
+71e2539cd5 “Chuyện càng khó nói, mình càng cười khi nói.”
+3c74c632bd “Mình trồng cây. Giờ là xương rồng.”
+8d52d86a82 “Bên cửa sổ phòng nhạc mình cũng đặt một chậu.”
+5ce016c86b “Năm nay xương rồng của mình nở hoa rồi.”
+c4f2cedf1b “Mình thích nhảy, người cứ tự chuyển động.”
+fe8da9e271 “Nghe bài này có muốn nhảy không?”
+e3be1f81ee “Dù ngồi, trong lòng mình vẫn đang nhảy.”
+7dfa87eaad “Mình thích chuyện cổ tích. Loại không đáng sợ thôi.”
+00fe20fe20 “Đến chuyện ma là mình bịt tai.”
+c88fdc442d “Lên năm ba rồi mà mình vẫn nhát.”
+b92803f56c “Cờ shogi thì mình khá tự tin.”
+8494509c87 “Đọc trước ba ô nhịp cũng giống chơi shogi.”
+698470852c “Mình mê nốt nhạc tiếp theo hơn nước cờ tiếp theo.”
+a1b7e4b011 “Mình đi xe đạp cũ của anh trai.”
+63af2a22c2 “Đạp xe lên dốc luyện được hơi đấy.”
+f49cf25bb4 “Con dốc ấy giờ mình ngồi đạp cũng lên được.”
+bcb57f4eb8 “Mình chạy nhanh nên hay được nhờ việc.”
+6c951518cf “Quên đồ à? Để mình chạy đi lấy.”
+ebb121bca5 “Mình không chạy ở hành lang nữa. Là đàn chị rồi mà.”
+caecb95192 “Bói toán thì mình chỉ tin điều tốt.”
+f09f90eb35 “Vận may hôm nay của mình đứng nhất đấy.”
+759a440c77 “Hơn cả bói toán, mình tin tiếng của mọi người.”
+d0361d1b27 “Đã quyết là mình làm nhanh lắm.”
+a56bc32ebb “Phân vân thì mình chọn cái vui hơn.”
+99edd24bc2 “Đường nào mình chọn cũng đều vui cả.”
+8adb6d037c “Có ca cao nóng là mình thường khỏe lại.”
+d7f470687f “Ngày lạnh thì làm ấm tay trước đã nhé.”
+0e37d4f1fb “Không ngờ có ngày mình mời các em ca cao.”
+4828849584 “Hồi nhỏ mình mơ làm phù thủy.”
+6b4f5e3519 “Thổi cho hay còn khó hơn bay.”
+286922151e “Âm nhạc hơi giống phép thuật nhỉ?”
+a15eae3203 “Buổi sáng mình không đủ giờ soi gương.”
+cb872ba20e “Tóc mình vểnh à? Đừng để ý nhé.”
+d1f1855114 “Giờ mình chỉnh tiếng trước rồi mới đến tóc.”
+ea5cffe2e4 “Có người từng bảo mình biết lắng nghe.”
+9c3cfcc9c0 “Có chuyện muốn nói thì mình nghe nhé.”
+3c420fa0e5 “Ngày nào cũng có bạn đến tâm sự.”
+09cf89da22 “Mình thích từ hồi nghe nhạc phim.”
+a6b32a0a51 “Bài này hợp với cảnh nào nhỉ?”
+ecff004aab “Những ngày trước khi tốt nghiệp cũng như phim.”
+04d4d59cb5 “Mình thích chụp ảnh. Cả mặt xấu nữa.”
+122fde951a “Lúc tập, ai nhìn nghiêng cũng ngầu.”
+434d77a8c5 “Ảnh ba năm, tấm nào mình cũng không nỡ xóa.”
+8b046acecc “Mình thích nhất những chỗ thật nhẹ.”
+637f028d88 “Càng yên lặng càng phải lắng tai nghe nhé.”
+4396ae000e “Mình thích bầu không khí lúc tiếng vừa tắt.”
+3a0d70d2c6 “Mình phụ bán hàng. Nhà mình bán cá.”
+2f89ae0041 “Buổi tập sáng còn yên hơn chợ cá.”
+92a27d4630 “Cửa hàng nhà mình cũng mở bài này.”
+981e711ba0 “Hiểu nguyên lý là mình làm được ngay.”
+6ecdc8628e “Cái hay của âm nhạc là lý lẽ không giải thích nổi.”
+c0250f846d “Thôi lý lẽ. Mình sẽ thổi cho vui.”
+f848045cb5 “Sở thích của mình là đi ăn mì ramen.”
+178fab0dfd “Ramen sau giờ hợp tấu là nhất.”
+e20dcfa29e “Quán ngon nhất, mình sẽ mách trước khi tốt nghiệp.”
+cc91552b42 “Tóc mái là mẹ cắt cho mình.”
+aa89e46e10 “Có hợp không? Cứ nói thật nhé.”
+bff9e56a76 “Giờ mình tự cắt được tóc mái rồi.”
+9781b9efc0 “Trước mình chơi bóng chày. Giọng to lắm.”
+a87dca36fd “Thay vì tập vung gậy, mình tập lấy hơi.”
+0a8accd06b “Sân khấu còn nóng hơn sân bóng chày.”
+a4e4d1f6e4 “Mình thích chơi game, nhưng giờ câu lạc bộ là số một.”
+f24ec3b907 “Đối thủ càng mạnh mình càng hăng.”
+161e66bde3 “Mình sẽ đưa nhóm lên mạnh nhất rồi mới tốt nghiệp.”
+78513bc264 “Đồng hồ của mình chạy nhanh năm phút.”
+fcf4f67977 “Có năm phút là tập được thêm một lần.”
+79dee18224 “‘Năm phút nữa thôi’ thành câu cửa miệng của mình.”
+112fbf7662 “Giọng mình trầm nên ai cũng tưởng mình giận.”
+936d716b92 “Mình không giận. Đang nghĩ thôi.”
+5bacd9adb5 “Các em bắt chuyện tự nhiên với mình rồi. Cảm động quá.”
+3491fe94a2 “Mình thích ngắm máy bay.”
+6a5b239e5f “Hôm trời rộng, mình thấy hơi thở cũng sâu hơn.”
+f4e3f6562a “Một ngày nào đó, muốn cùng cả nhóm diễn ở nơi xa.”
+da067b1d18 “Mình có hai chị gái nên quen xách đồ rồi.”
+f038680027 “Thổi ở nhà là chị mình kêu ồn.”
+be205ce49a “Chị mình nghe rồi khóc. Lần đầu tiên đấy.”
+4422941a6d “Mình thích câu cá. Mình giỏi chờ đợi.”
+50790aca74 “Nghỉ mấy ô nhịp dài mình cũng chờ được.”
+b845274f07 “Cứ chờ thì tiếng hay nhất định sẽ đến.”
+066366b4a2 “Mình thích trực nhật. Thấy nhẹ cả người.”
+75c1b7e46b “Sàn sáng bóng thì tiếng cũng vang đẹp hơn.”
+dff0a2ccb5 “Ba năm nay mình lau bóng sàn phòng nhạc này.”
+bcce04dc77 “Mình thích sưu tầm âm thanh lạ.”
+133e1c0e7f “Tiếng cửa vừa rồi hay nhỉ?”
+6ecb30d464 “Trong bộ sưu tập, hay nhất là tiếng của nhóm mình.”
+c4e678910e “Mọi người hay bảo mình thẳng quá.”
+5957eb6e4b “Mình không biết nói dối, lộ hết trên mặt.”
+3a6315a8aa “Mình thấy thẳng thắn vậy mà hay.”
+5279a833e1 “Mình đang tập ảo thuật. Vẫn còn hỏng.”
+562cfcae79 “Nhìn nhé. ...Lần này hỏng rồi.”
+2479dbae86 “Ảo thuật thành công rồi. Xem lại lần nữa không?”
+5b9d0ef03b “Ông dạy mình chào hỏi phải thật to rõ.”
+1ff2cdee9d “Chào buổi sáng! Mọi người vất vả rồi!”
+dfc57dd889 “Một lời chào đổi cả không khí câu lạc bộ.”
+fef5c5c337 “Vào chỗ ấm là kính mình mờ hết.”
+4ae1790e23 “Không nhìn thấy, ngón tay vẫn nhớ.”
+275d85d9cd “Mình thay kính mới. Có nhận ra không ạ?”
+7a3a4b9545 “Chỉ cần được ngủ trưa là mình cố được.”
+4a338add57 “Mình ngủ năm phút thôi. Gọi mình dậy nhé.”
+6e6ed6e64e “Giờ nhiều hôm mình muốn tập hơn là ngủ.”
+8d4de150cd “Mình kém nhớ tên người... xin lỗi ạ.”
+494fad4b6d “Nhạc cụ với khuôn mặt thì nhớ ngay.”
+445da353aa “Giờ mình gọi đúng tên mọi người rồi.”
+4a3fd7f34f “Tóc mình không nhuộm. Tự nhiên đấy ạ.”
+80cc3b7daf “Nếu mình bị mắng, nói giúp mình được không ạ?”
+119e429619 “Năm nay không ai nói gì về tóc mình nữa.”
+1965905943 “Mình thắt cà vạt chưa khéo.”
+bbad6df278 “Có lệch thì bảo mình nhé.”
+ff1382a80c “Giờ mình là người chỉnh cà vạt cho các em.”
+64494d92b8 Lịch sử
+6329f21c41 Cài đặt
+f038707772 Xem nhật ký trước đó
+b07659c92f Mục tiêu tiếp theo
+fd8b856192 “Ngắn” rút gọn cảnh chen và cảnh chuyển tháng, bỏ qua màn sân khấu và lúc ra sân khấu. “Không” thay cảnh chen bằng thông báo nhỏ và bỏ mọi hiệu ứng cảnh. Cài đặt này chỉ áp dụng cho thiết bị này.

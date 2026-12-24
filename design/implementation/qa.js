@@ -240,6 +240,7 @@ function record(){
  report.graduates=graduates.map(m=>({id:m.id,name:m.name,face:Faces.fingerprint(m),ranks:Object.fromEntries(STAT_KEYS.map(k=>[k,rankOf(m.stats[k])])),first:m.first?Object.fromEntries(STAT_KEYS.map(k=>[k,rankOf(m.first.stats[k])])):null}));
  report.gradShown=$('#grCard .gr-person [data-face]')?.dataset.face;
  report.seniorOpen=Array.from(document.querySelectorAll('.senior-list>.senior[open]')).map(el=>el.dataset.senior);
+ U.logAll=true;renderLog();
  const source=S.log.slice().reverse().slice(0,80).map(e=>e.text).sort(),shown=Array.from(document.querySelectorAll('.log-preview,.log-notes>li>span:last-child')).map(e=>e.textContent).sort();
  report.logSourceCount=source.length;report.logRenderedCount=shown.length;report.logPreserved=JSON.stringify(source)===JSON.stringify(shown);
  report.planOwn={...(S.plan||{})};report.policy=S.policy;report.week=S.week;report.statsFingerprint=hash(JSON.stringify(S.members.map(m=>m.stats)));
