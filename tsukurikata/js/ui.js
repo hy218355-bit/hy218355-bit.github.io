@@ -186,7 +186,6 @@ function playPerf(perf, label, onEnd, opts = {}, onWaitCancel = null){
   const pb = E.play(perf, null, opts);
   if(!pb){ renderPlayButtons(); updateMini(); $('#nowPlaying').textContent = 'このブラウザでは音を鳴らせません。'; return; }
   U.shown = perf; U.shownLabel = label; U.playing = true; U.onEnd = onEnd || null;
-  onboardingPlayed(perf);
   U.lastT = 0;
   if(window.TSUKURIKATA_NATIVE) nativePost({type: 'log', msg: `play start "${label}" ${perf.notes.length} notes, ${perf.total.toFixed(1)}s, audio ${E.ac.state}`});
   nativePost({type: 'playing', on: true});
@@ -195,6 +194,11 @@ function playPerf(perf, label, onEnd, opts = {}, onWaitCancel = null){
   renderPiece();
   $('#btnStop').hidden = false; $('#btnNow').hidden = true;
   setNowPlaying();
+  followPlayback();
+}
+// 鳴っている位置を追って、舞台と図を描く。続きから鳴らしたとき（audio-return.js）も、ここから
+function followPlayback(){
+  audioWatch(E.pb);
   cancelAnimationFrame(U.raf);
   const tick = () => {
     if(!E.pb) return;
@@ -940,11 +944,11 @@ function renderWeek(){
 function renderGuide(){
   const w = $('#week');
   document.querySelectorAll('.btn.guide').forEach(b => b.classList.remove('guide'));
-  const lead = onboardingLead(), growth = onboardingGrowth(), next = $('#onboarding [data-onboard="next"]');
-  document.documentElement.classList.toggle('onboarding-lead', lead || !!growth);
+  const lead = onboardingLead(), next = $('#onboarding [data-onboard="next"]');
+  document.documentElement.classList.toggle('onboarding-lead', lead);
   next?.classList.toggle('primary', lead);
   next?.classList.toggle('quiet', !lead);
-  if(lead || growth){ (growth || next)?.classList.add('guide'); return; }
+  if(lead){ next?.classList.add('guide'); return; }
   if(!foundingYear(S) || S.week > GUIDE_WEEKS || onboardingTarget()) return;
   const b = GUIDE_ACTS.map(a => w.querySelector(`[data-act="${a}"]:not([disabled])`)).find(Boolean)
     || (onboardingActive() ? U.onboardingPiece && !pieceLocked(U.onboardingPiece) && w.querySelector(`[data-piece-card="${U.onboardingPiece}"] [data-act="choose"]`) : w.querySelector('.tag.fit ~ .row [data-act="choose"]')) || w.querySelector('[data-act="choose"]');
@@ -954,6 +958,8 @@ function renderGuide(){
 function renderAdvisor(){
   if(onboardingActive() && !S.pending) return;
   const w = $('#week'), h = advisorHint(S, U.lineup);
+  // 本番のあとは、先生が会話の中で話す（after-stage.js）。同じ人のひと言を重ねない
+  if(w.querySelector('.after-talk')) return;
   const key = `${S.recruitSeed}:${S.year}:${S.week}:${S.phase}:${h.key}`;
   // 部員の話と本番の結果があるときは、その下に置く（いちばん見たいものを先頭に残す）
   const html = `<details class="advisor" data-advisor="${esc(h.key)}"${U.advisorOpen === key ? ' open' : ''}><summary><img src="img/advisor-asano.webp" width="56" height="56" alt="" decoding="async"><span><small>副顧問・朝野先生</small><b>${esc(h.line)}</b></span>${uiIcon('chevron')}</summary><div class="advisor-message"><p>${esc(h.text)}</p></div></details>`, story = w.querySelector(':scope>.week-story,:scope>.result');
@@ -1275,12 +1281,15 @@ function revealChange(){
 function weekResHtml(){
   const r = U.weekRes;
   if(!r || r.key !== `${S.year}:${S.week}` || S.phase !== 'week') return '';
+  // 進めた直後に大きく見せた週（week-growth.js）は、たたんでおく
+  if(r.seen) r.done = true;
   const b = r.b, start = !r.done;
   const rows = [...STAT_KEYS.map(k => [STAT_LABEL[k], b[k], bandAvg(S, k)]), ['まとまり', b.coh, S.cohesion],
     ...(b.read != null && b.pid === S.pieceId ? [['譜読み', b.read, readAvg(S, S.pieceId)]] : [])];
   const top = S.members.filter(m => b.ms[m.id] != null).map(m => ({m, d: avgStat(m) - b.ms[m.id]})).filter(x => x.d >= 0.5).sort((x, y) => y.d - x.d).slice(0, 3);
   const canPlan = !episodeView(S);
-  return `<div class="weekres"><b>${r.n > 1 ? `この${r.n}週の練習の成果` : '先週の練習の成果'}</b>
+  const title = `<b>${r.n > 1 ? `この${r.n}週の練習の成果` : '先週の練習の成果'}</b>`;
+  return `${r.seen ? `<details class="weekres"><summary>${title}${uiIcon('chevron')}</summary>` : `<div class="weekres">${title}`}
     <div class="wr-grid">${rows.map(([nm, a, v]) => `<div class="wr"><span class="nm">${nm}</span><span class="track"><span class="fill" style="width:${clamp(start ? a : v, 0, 100)}%;${rankFill(v)}" data-to="${clamp(v, 0, 100)}"></span></span>${rankBadge(v, v > a && rankOf(a) !== rankOf(v))}</div>`).join('')}</div>
     ${top.length ? `<div class="wr-members"><small>よく伸びた</small><div class="wr-people">${top.map(({m}) => {
       // 上がったランクがあれば優先し、同じランクの中で伸びた週は今のランクだけを見せる。
@@ -1289,7 +1298,7 @@ function weekResHtml(){
       const best = gains[0], up = best && rankOf(best.before) !== rankOf(best.now);
       const changeLabel = best ? `${STAT_LABEL[best.k]} ${up ? rankOf(best.before)+'から' : ''}${rankOf(best.now)}` : '';
       return `<${canPlan?'button type="button"':'div'} class="wr-person"${canPlan?` data-practice-member="${esc(m.id)}" data-practice-source="growth" aria-label="${esc(m.name)} ${changeLabel}、今週の練習を見る"`:''}>${memberFace(m,30)}<b>${esc(m.name)}</b>${best ? `<small>${STAT_LABEL[best.k]}</small><span class="wr-ranks" aria-label="${changeLabel}">${up ? rankBadge(best.before)+'<span aria-hidden="true">→</span>' : ''}${rankBadge(best.now,up)}</span>` : ''}</${canPlan?'button':'div'}>`;
-    }).join('')}</div></div>` : ''}</div>`;
+    }).join('')}</div></div>` : ''}</${r.seen ? 'details' : 'div'}>`;
 }
 // 同じ受け持ちに席がいくつかあるときは、2つ目からの席に「2人目」「3人目」をつける（トランペット 1st は2人、クラリネット 1st は3人で吹く）
 const seatNth = id => { const p = SEAT[id].part, k = SEATS.filter(x => x.part === p).findIndex(x => x.id === id); return k > 0 ? `（${k + 1}人目）` : ''; };
@@ -1493,8 +1502,10 @@ function renderWinter(w){
       <div class="result-stamps"><span class="stamp">${AWARD_NM[e.award]}</span>${e.rep ? '<span class="stamp rep">代表</span>' : ''}</div>
       <h3>${e.rep ? '県の代表に選ばれた！' : {gold: '少人数で、ぴったり息が合った。', silver: '少人数でもよく合っていた。', bronze: '少人数のむずかしさを知った。'}[e.award]}</h3>${crewHtml(stageCrew(e), awardMood(e.award))}
       <p class="small">${e.names.map(esc).join('・')}（${e.names.length}人）・${e.score}点</p></div>
+      ${afterTalkHtml(e, stageCrew(e))}
       <div class="transport result-listen">${playRecButton(e.recId, '聴く')}</div></div>
       <div class="transport result-actions"><button class="btn primary" type="button" data-act="wnext">3月へ</button></div>`;
+    animateAfterTalk(w);
     return;
   }
   const grads = S.gradMembers || [];
@@ -2013,13 +2024,15 @@ function renderStageResult(w, ev){
     w.innerHTML = `<div class="result"><div class="result-hero"><h3>${ev.title}</h3>
       <p class="result-q"><small>演奏の出来</small><span><b class="countup" data-key="q:${p.recId}" data-to="${Math.round(p.q)}" data-ms="1200">${done ? Math.round(p.q) : 0}</b><small>点</small></span></p>
       ${crewHtml(crew, p.q >= 60 ? 'joy' : 'smile')}</div>
-      <p class="txt">${esc(p.text)}</p>${foundingYear(S) && p.q < 10 ? '<p class="small">できたばかりの部の、最初の音。ここから練習を重ねていく。年度の終わりに、4月の録音と最後の本番を聴き比べられる。</p>' : ''}
+      ${afterTalkHtml(p, crew, {first: foundingYear(S) && ev.id === 'shinkan', senior: !!ev.final && hasSeniors(S)})}
+      <p class="txt">${esc(p.text)}</p>
       ${momentsHtml(p, crew)}
       <div class="transport result-listen">${p.setRecId ? playRecButton(p.setRecId, partLabel(ev, true)) : ''}${playRecButton(p.recId, p.setRecId ? partLabel(ev, false) : 'もう一度聴く')}${saveRecButton(p.recId)}</div>
       <p class="small result-note"><span>${stageSize(p.nerves)}</span>${conductNote(p)}</p></div>
       <div class="transport result-actions"><button class="btn primary" type="button" data-act="next">${ev.final ? (hasSeniors(S) ? '3年生の引退へ' : '冬へ') : '次の週へ'}</button></div>`;
     // コンクールは結果発表の読み上げがあるので、数え上げは演奏会だけ
     requestAnimationFrame(() => fxCountUps(w));
+    animateAfterTalk(w);
     return;
   }
   const j = p.judge, L = LEVELS[j.level], marks = judgeMarks(j), marked = marks.good.length + marks.next.length > 0;
@@ -2030,6 +2043,7 @@ function renderStageResult(w, ev){
     <div class="result-hero"><p class="result-place"><span>${L.name}</span>${p.division ? `<span>${p.division}部門</span>` : ''}</p>
       <div class="result-stamps"><span class="stamp">${AWARD_NM[j.award]}</span>${j.rep ? '<span class="stamp rep">代表</span>' : ''}</div>
       <h3>${headTxt}</h3>${crewHtml(crew, awardMood(j.award, p.division !== 'B' && !!L.rep && !j.rep))}</div>
+    ${afterTalkHtml(p, crew, {canRep: p.division !== 'B' && !!L.rep})}
     ${marked ? `<dl class="result-marks">${markRow('good', 'よかった所', 'check')}${markRow('next', '次の課題', 'up')}</dl>` : ''}
     <details class="judge-more"${U.judgeOpen === p.recId || !marked ? ' open' : ''}><summary><b>審査員の講評</b><span class="judge-sum">${j.judges.map(x => `<span class="grade">${x.grade}</span>`).join('')}<span>${j.avg.toFixed(1)}点</span></span>${uiIcon('chevron')}</summary>
       <ol class="judges">${j.judges.map(x => `<li><span class="grade">${x.grade}</span><p class="cmt"><small>${esc(x.name)}・${x.score}点</small>${esc(x.comment)}</p></li>`).join('')}</ol>
@@ -2037,6 +2051,7 @@ function renderStageResult(w, ev){
     ${momentsHtml(p, crew)}
     <div class="transport result-listen">${p.setRecId ? playRecButton(p.setRecId, partLabel(ev, true)) : ''}${playRecButton(p.recId, p.setRecId ? partLabel(ev, false) : '本番の録音')}${saveRecButton(p.recId)}</div></div>
     <div class="transport result-actions"><button class="btn primary" type="button" data-act="next">${j.rep ? '次の大会に向けて練習を続ける' : 'シーズンを終える'}</button></div>`;
+  animateAfterTalk(w);
   // 録音を聴くなどで描き直しても、開いた講評は閉じない
   w.querySelector('.judge-more').addEventListener('toggle', e => { if(e.target.isConnected) U.judgeOpen = e.target.open ? p.recId : null; });
 }
@@ -3129,7 +3144,7 @@ function bind(){
     else if(act === 'calm'){ haptic('tap'); commit(calmMember(S, b.dataset.mid)); renderWeek(); }
     else if(act === 'huddle'){ haptic('tap'); commit(huddle(S)); renderWeek(); }
     else if(act === 'test'){ commit(practiceWeek(S, 'test')); renderAll(); refreshNow(); revealWeek(); }
-    else if(act === 'practice'){ if(busy()) return; haptic('tap'); const b0 = weekSnap(S); commit(practiceWeek(S)); U.weekRes = {key: `${S.year}:${S.week}`, b: b0, n: 1}; renderAll(); refreshNow(); revealWeek(); }
+    else if(act === 'practice'){ if(busy()) return; haptic('tap'); const b0 = weekSnap(S); commit(practiceWeek(S)); U.weekRes = {key: `${S.year}:${S.week}`, b: b0, n: 1}; U.weekRes.seen = openWeekGrowth(b0); renderAll(); refreshNow(); revealWeek(); }
     else if(act === 'practicemany'){
       // 今週はいまの指示で、2週目からは部の方針どおりに、何か決めることがある週まで進める
       if(busy()) return; haptic('tap');
@@ -3139,8 +3154,8 @@ function bind(){
       U.weekRes = {key: `${S.year}:${S.week}`, b: b0, n};
       const ev = eventAt(S, S.week);
       const why = episodeView(S) ? '部員のできごとが起きた' : outingView(S) ? `行事のおさそいが来た（${outingView(S).o.title}）` : recruitsDue(S) ? '新しい部員が来た' : ev && ev.kind !== 'mod' ? ev.title : '';
+      U.weekRes.seen = openWeekGrowth(b0, n, () => toast(`${n}週すすめた${why ? `。${why}` : ''}`, 3500));
       renderAll(); refreshNow(); setTab('week'); revealWeek();
-      toast(`${n}週すすめた${why ? `。${why}` : ''}`, 3500);
     }
     else if(act === 'lineupopen'){ if(!S.audition || S.audition.y !== S.year) commit(startAudition(S)); U.lineup = true; U.draft = null; renderWeek(); $('#week').scrollIntoView({block: 'start'}); }
     else if(act === 'lineup'){

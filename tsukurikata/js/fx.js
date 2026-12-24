@@ -2,7 +2,8 @@
 /* 演出：身についた瞬間（スキル・顧問の指導力・部の節目）のカットイン、月が変わるときの扉、年度のはじまりとおわり、
    練習の結果の数字の数え上げ、本番の入場と幕。どれも画面をたたけばとばせる。
    動きを減らす設定の端末では、動かさずに出すだけにする。効果音は録音を使わず、その場で合成する */
-const FX = {q: [], on: false, timer: 0, raf: 0, done: new Set()};
+// hold：練習の成果（week-growth.js）を見せている間は、次の演出を始めずに待つ
+const FX = {q: [], hold: false, on: false, timer: 0, raf: 0, done: new Set()};
 const fxCalm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ----- 効果音 ----- */
@@ -45,7 +46,7 @@ function fxShow(it){
     return;
   }
   if(U.fxMode === 'short') it = {...it, ms: Math.min(it.ms || 2400, 1300), season: null};
-  FX.q.push(it); if(!FX.on) fxNext();
+  FX.q.push(it); if(!FX.on && !FX.hold) fxNext();
 }
 function fxNext(){
   clearTimeout(FX.timer); cancelAnimationFrame(FX.raf);

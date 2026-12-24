@@ -46,7 +46,7 @@ vm.runInContext(`const U={tab:'week'};let S={recruitSeed:1,pending:null};let ste
 vm.runInContext(guide.replace(/function onboardingStep\(/, 'function realStep('), g);
 vm.runInContext(`
 var onboardingStep=()=>step,renderGuide=()=>{drawn++;};
-U.onboarding={club:onboardingClub(S),active:true,heard:false};
+U.onboarding={club:onboardingClub(S),active:true};
 step=0;assert.equal(onboardingLead(),true);
 U.onboardingGo=onboardingGoKey();assert.equal(onboardingLead(),false);
 // 次の段階では、また先生のボタンから
@@ -56,14 +56,14 @@ U.onboardingGo=onboardingGoKey();assert.equal(onboardingLead(),false);assert.equ
 onboardingListened('pomp');assert.equal(onboardingTarget(),false);assert.equal(U.onboardingPiece,'pomp');assert.equal(drawn,1);
 // 練習の段階は、スマホでは進めるボタンだけ。広い画面では先生のボタンから
 step=2;assert.equal(onboardingLead(),false);narrow.matches=false;assert.equal(onboardingLead(),true);narrow.matches=true;
-step=3;assert.equal(onboardingLead(),true);
-step=4;assert.equal(onboardingLead(),false);U.tab='play';assert.equal(onboardingLead(),true);
+// 最初の本番も同じ。合奏を見ているときは、今週へ戻る先生のボタンから
+step=3;assert.equal(onboardingLead(),false);U.tab='play';assert.equal(onboardingLead(),true);
 U.tab='members';assert.equal(onboardingLead(),false);U.tab='week';
 step='overview';assert.equal(onboardingLead(),false);
 step=0;S.pending={};assert.equal(onboardingLead(),false);S.pending=null;
 // 新しい部では、前の部で押したことを引きつがない
 S={recruitSeed:2,pending:null};initOnboarding(S,true);assert.equal(U.onboardingPiece,null);assert.equal(onboardingLead(),true);
-U.onboarding.active=false;assert.equal(onboardingLead(),false);assert.equal(onboardingTarget(),false);assert.equal(onboardingGrowth(),null);
+U.onboarding.active=false;assert.equal(onboardingLead(),false);assert.equal(onboardingTarget(),false);
 `, g);
 assert.match(html, /\.onboarding-lead :is\([^)]*\.asg-actions[^)]*\.stage-actions[^)]*\.rehearsal-actions/);
 // 案内の文は、実際のボタンの名前を指す

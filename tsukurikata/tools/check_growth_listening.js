@@ -41,6 +41,13 @@ const changed=growthContexts(s,rec,'galop','room','all');
 assert.notEqual(changed.before.members.find(m=>m.id===id).name,changed.now.members.find(m=>m.id===id).name);
 assert.notEqual(changed.before.members.find(m=>m.id===id).seat,changed.now.members.find(m=>m.id===id).seat);
 assert.equal(JSON.stringify(rec),original);
+// 4月の音は、違いがはっきり聞こえるほど育ってから。最初の週には出さず、夏までには出る
+let young=freshState(2026),from=null;young=choosePiece(assignRecruits(young,autoAssign(young)),'galop');
+assert.equal(growthApril(young,'galop'),undefined);
+for(let i=0;i<12&&from===null;i++){young=practiceWeek({...young,episode:null,consult:null,outing:null});if(young.week<3)assert.equal(growthApril(young,'galop'),undefined);if(growthApril(young,'galop'))from=young.week;}
+assert.ok(from>=4&&from<=10,'出始めた週 '+from);
+{const g=growthContexts(young,growthReference(young,'galop'),'galop','room','all'),up=quality(analyze(perform(g.now)))-quality(analyze(perform(g.before)));assert.ok(up>=9,'出したときの差 '+up);report.firstHeard={week:from,gain:+up.toFixed(1)};}
+assert.equal(growthApril({...young,recs:[]},'galop'),undefined);
 report.compatibility=['記録なし','去年の記録','違う曲','古い記録の揺れ条件','改名後も当時の名前','席替え後も当時の担当','保存内容を保持'];
 `,ctx);
 // 会場を変えると比較だけを止め、通常の録音再生の切り替え方は保つ。

@@ -3,6 +3,16 @@
 function growthReference(s, pid){
   return s.recs.find(r=>r.year===s.year && r.week===0 && r.pieceId===pid && !r.conduct && !r.result && r.snap?.members?.length);
 }
+// 4月の音は、違いがはっきり聞こえるほど育ってから出す（2026年12月24日、オーナーの「最初と比べるやってもほぼ下手くそなままだから出さなくていい」）。
+// 最初の部では5週目ごろから。いまもいる部員の力がランク1つぶん、譜読みが半分進んだら1と数え、合わせて1.8を目安にする（測った記録は design/first-play-growth/）
+const GROWTH_HEARD=1.8;
+function growthApril(s, pid){
+  const rec=growthReference(s,pid);if(!rec)return undefined;
+  const old=new Map(rec.snap.members.map(m=>[m.id,m])),ms=seated(s).filter(m=>old.has(m.id));if(!ms.length)return undefined;
+  const mean=f=>ms.reduce((a,m)=>a+f(m),0)/ms.length,read=m=>Number(m.pfam??(m.pfams?m.pfams.reduce((a,b)=>a+b,0)/m.pfams.length:0))||0;
+  const power=mean(m=>avgStat(m)-avgStat(old.get(m.id))),reading=mean(m=>readMean(m,pid)-read(old.get(m.id)));
+  return power/20+reading/50>=GROWTH_HEARD?rec:undefined;
+}
 // 去年の最後のコンクールの記録（年をまたいで育った音を聴く）。録音の整理（game.js の pruneRecs）でも、年ごとに1つ残る
 function growthLastYear(s){
   return s.recs.filter(r=>r.year===s.year-1 && r.keep && r.result && !/アンサンブル|課題曲/.test(r.label) && r.snap?.members?.length).sort((a,b)=>a.week-b.week).pop();
@@ -36,7 +46,7 @@ function growthChanges(s, rec){
   }).sort((a,b)=>b.gain-a.gain).slice(0,3);
 }
 function growthAvailable(){
-  return !!(S.pieceId && S.phase!=='choose' && S.phase!=='chooseSet' && !(foundingYear(S)&&S.week===0) && seated(S).length && (growthReference(S,playPiece()) || growthLastYear(S)));
+  return !!(S.pieceId && S.phase!=='choose' && S.phase!=='chooseSet' && !(foundingYear(S)&&S.week===0) && seated(S).length && (growthApril(S,playPiece()) || growthLastYear(S)));
 }
 function growthListening(){
   const x=U.growthListen,active=U.waitPlay?.perf || (U.playing?U.shown:null);
@@ -45,7 +55,7 @@ function growthListening(){
 function renderGrowthListening(){
   const box=document.querySelector('#growthListen');if(!box)return;
   box.hidden=!growthAvailable();if(box.hidden)return;
-  const pid=playPiece(),rec=growthReference(S,pid),last=growthLastYear(S),listening=growthListening();
+  const pid=playPiece(),rec=growthApril(S,pid),last=growthLastYear(S),listening=growthListening();
   const key=`${S.recruitSeed}:${S.year}:${S.week}:${pid}:${rec?.id}:${last?.id}`;
   if(box.dataset.content!==key || U.growthCardState!==S){
     U.growthCardState=S;box.dataset.content=key;
@@ -73,7 +83,7 @@ function openGrowthListening(){
 }
 function listenGrowth(side){
   if(!GROWTH_SIDE[side] || !growthAvailable() || libraryBlocked())return;
-  const pid=playPiece(),rec=growthReference(S,pid),last=growthLastYear(S),range=U.range,venue=U.venue;
+  const pid=playPiece(),rec=growthApril(S,pid),last=growthLastYear(S),range=U.range,venue=U.venue;
   if(side==='before'&&!rec || side==='last'&&!last)return;
   const listening=growthListening();
   if(listening?.side===side){stopPlay();return;}
