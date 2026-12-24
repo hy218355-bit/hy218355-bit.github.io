@@ -50,6 +50,7 @@ function passRestore(from){
 function passLand(pid){
   const card = pid && document.querySelector(`[data-piece-card="${pid}"]`); if(!card) return;
   const b = card.querySelector('[data-act="choose"]'); if(!b) return;
+  if(typeof openPiece === 'function') openPiece(pid);
   const calm = typeof fxCalm === 'function' && (fxCalm() || U.fxMode !== 'full');
   card.scrollIntoView({block: 'center', behavior: calm ? 'auto' : 'smooth'});
   b.classList.add('guide'); b.focus({preventScroll: true});
@@ -86,7 +87,8 @@ function passRefresh(){
   for(const el of document.querySelectorAll('[data-pass-offer]')) el.innerHTML = passOffer();
   // 選曲の画面なら、鍵の有無が変わったカードを描き直す
   if(typeof S !== 'undefined' && S && S.phase === 'choose' && typeof renderWeek === 'function' && document.querySelector('[data-piece-card]')){
-    const lockedNow = PIECE_IDS.filter(pieceLocked).join(','), shown = [...document.querySelectorAll('[data-act="passopen"]')].map(b => b.dataset.pid).join(',');
+    // 並べ方によって順は変わるので、顔ぶれだけをくらべる
+    const lockedNow = PIECE_IDS.filter(pieceLocked).sort().join(','), shown = [...document.querySelectorAll('[data-act="passopen"]')].map(b => b.dataset.pid).sort().join(',');
     // 描き直したカードにも、聴いている曲の印（止めるボタンとカードのふち）をそろえる
     if(lockedNow !== shown){ renderWeek(); if(typeof renderPieceListening === 'function') renderPieceListening(); }
   }
@@ -100,7 +102,7 @@ function passToggle(pid){
   if(open) return;
   const box = document.createElement('div');
   box.className = 'pass-panel'; box.dataset.passPanel = pid; box.innerHTML = passPanel();
-  card.appendChild(box);
+  (card.querySelector('.piece-body') || card).appendChild(box);
   card.querySelector('[data-act="passopen"]')?.setAttribute('aria-expanded', 'true');
   statPassSeen('card');
 }

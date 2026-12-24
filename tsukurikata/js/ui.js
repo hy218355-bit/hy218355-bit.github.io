@@ -951,7 +951,7 @@ function renderGuide(){
   if(lead){ next?.classList.add('guide'); return; }
   if(!foundingYear(S) || S.week > GUIDE_WEEKS || onboardingTarget()) return;
   const b = GUIDE_ACTS.map(a => w.querySelector(`[data-act="${a}"]:not([disabled])`)).find(Boolean)
-    || (onboardingActive() ? U.onboardingPiece && !pieceLocked(U.onboardingPiece) && w.querySelector(`[data-piece-card="${U.onboardingPiece}"] [data-act="choose"]`) : w.querySelector('.tag.fit ~ .row [data-act="choose"]')) || w.querySelector('[data-act="choose"]');
+    || (onboardingActive() ? U.onboardingPiece && !pieceLocked(U.onboardingPiece) && w.querySelector(`[data-piece-card="${U.onboardingPiece}"] [data-act="choose"]`) : w.querySelector('.pcard[data-open] [data-act="choose"]')) || (S.phase === 'choose' && !onboardingActive() ? w.querySelector('.piece-play') : null);
   b?.classList.add('guide');
 }
 // 案内は短いひと言だけを見せ、説明は顔を押して開く。ゲームを止める表示にはしない。
@@ -978,13 +978,14 @@ function renderWeekBody(){
   if(S.phase === 'winter'){ head.textContent = `${winterStep(S).m}月・${winterStep(S).title}`; return renderWinter(w); }
   if(S.phase === 'choose'){
     head.textContent = '選曲会議';
-    const fit = pieceFit();
     const A = divisionFor(S) === 'A';
-    w.innerHTML = `<div class="event"><span class="tag">${A ? 'A部門' : 'B部門'}</span><span>${A ? `部員が${A_MIN}人以上いるので、今年はA部門。自由曲のあと、課題曲も選ぶ。2曲で、支部大会・全国大会を目指せる。` : `部員が${A_MIN}人より少ないので、今年はB部門。自由曲だけで、県大会まで。年度のはじめに${A_MIN}人以上いれば、A部門で全国大会を目指せる。`}</span></div>
-      <p class="small">コンクールの自由曲を決めよう。「お手本」はうまい部の演奏、「いまの部で」はいまの部員の音。「部の得意に合う」曲は、部員の得意な力が採点で重く見られる。</p>`
-      // 全曲パックがなければ、選べる3曲を先に並べる（鍵のある曲もお手本は聴ける）
-      // 鍵のある曲の前に、全曲パックの案内カードを置く（何が増えて・いくらかが、押さなくても見える）
-      + [PIECE_IDS.filter(id => !pieceLocked(id)), PIECE_IDS.filter(pieceLocked)].map((ids, locked) => (locked && ids.length ? passOfferCard() : '') + ids.map(id => pieceCard(id, {tag: fit[id] ? `部の得意に合う（${fit[id]}）` : '', act: 'choose', label: '決める'})).join('')).join('');
+    // 説明は顧問の最初の年だけ文で見せ、2年目からは「今年はA部門」の札を押すと出る
+    const rule = A ? `部員が${A_MIN}人以上いるので、今年はA部門。自由曲のあと、課題曲も選ぶ。2曲で、支部大会・全国大会を目指せる。` : `部員が${A_MIN}人より少ないので、今年はB部門。自由曲だけで、県大会まで。年度のはじめに${A_MIN}人以上いれば、A部門で全国大会を目指せる。`;
+    const guide = 'コンクールの自由曲を決めよう。「お手本」はうまい部の演奏、「いまの部で」はいまの部員の音。「部の得意に合う」曲は、部員の得意な力が採点で重く見られる。';
+    w.innerHTML = `${yearSoFar(S)}${coachYears(S) >= 2 ? `<div class="year-rule"><span class="tag">${A ? 'A部門' : 'B部門'}</span><b>自由曲を1曲えらぶ</b><button class="help-button" type="button" aria-label="選曲の説明" data-tipname="選曲" data-tip="${rule}">?</button></div>`
+      : `<div class="event"><span class="tag">${A ? 'A部門' : 'B部門'}</span><span>${rule}</span></div>
+      <p class="small">${guide}</p>`}
+      <div class="piece-list" id="pieceList" data-sort="${pieceSortNow()}">${pieceListHtml()}</div>`;
     return;
   }
   // A部門：その年に発表された3曲から、課題曲を選ぶ
@@ -1030,7 +1031,7 @@ function renderWeekBody(){
     return;
   }
   if(ev?.kind === 'forced'){
-    w.innerHTML = `<div class="event"><span class="tag">${ev.title}</span><span>${ev.text}</span></div><div class="menu"><button class="mbtn wide" type="button" data-act="test"><b>テスト勉強に集中する</b><span>1週すすむ・体力が回復</span></button></div>`;
+    w.innerHTML = `<div class="event"><span class="tag">${ev.title}</span><span>${ev.text}</span></div><div class="menu"><button class="mbtn wide" type="button" data-act="test"><b>テスト勉強に集中する</b><span>1週すすむ・体力が回復</span></button></div>${deputyOpen(S) ? `<div class="deputy-row">${deputyButton()}</div>` : ''}`;
     return;
   }
   // 部員の話（できごと・相談・行事）は、選ぶところなので先頭に置く。先週の成果と今週の予定はそのあと
@@ -1964,8 +1965,21 @@ function planHtml(ev){
     ${S.pieceId && !S.finalWeek && S.week >= 8 && nextContest(S).w > S.week && !prep?.contest ? lineupLine() : ''}
     </details>
     ${foundingYear(S) && S.week < 4 ? '' : focusLine()}
-    <div class="transport"><button class="btn primary" type="button" data-act="practice">この内容で1週間すすめる</button><button class="btn" type="button" data-act="practicemany">次の予定まで進める</button></div>
+    <div class="transport"><button class="btn primary" type="button" data-act="practice">この内容で1週間すすめる</button>${deputyOpen(S) ? deputyButton() : '<button class="btn" type="button" data-act="practicemany">次の予定まで進める</button>'}</div>
   </div>`;
+}
+/* 次の本番まで、朝野先生にまかせて進めるボタン。はじめて押したときだけ、何をまかせるかを吹き出しで見せ、もう一度押したら進む。
+   知らせた印は端末だけに残し、セーブには足さない */
+const DEPUTY_KEY = 'suibu-deputy-v1';
+const deputyKnown = () => { try{ return !!localStorage.getItem(DEPUTY_KEY); }catch(e){ return true; } };
+const deputyButton = () => `<button class="btn deputy" type="button" data-act="deputy"${deputyKnown() ? '' : ` data-tipname="朝野先生にまかせる" data-tip="次の本番まで、まとめて進める。そのあいだの、できごと・相談・行事の答えは、朝野先生が決める。練習は、部の方針どおり。もう一度押すと進む。"`}><img src="img/advisor-asano.webp" width="24" height="24" alt=""><span>次の本番まで</span></button>`;
+function deputyReady(b){
+  if(deputyKnown()) return true;
+  if(U.deputyArm !== b){ U.deputyArm = b; b.dataset.armed = '1'; return false; }
+  U.deputyArm = null;
+  try{ localStorage.setItem(DEPUTY_KEY, '1'); }catch(e){}
+  hideTip();
+  return true;
 }
 // 顧問になって最初に入部してきた代が卒業するとき：3年間をふり返る
 function firstClassEpilogue(seniors){
@@ -2167,17 +2181,15 @@ function renderAch(){
   $('#achTodo').innerHTML = todo.map(a => `<button type="button" data-tipname="${esc(a.name)}" data-tip="${esc(a.desc)}">${a.name}</button>`).join('');
 }
 function renderHistory(){
-  renderAch(); renderPrefs(); passRefresh();
+  renderAch(); renderPieceBook(); renderPrefs(); passRefresh();
   const years = (S.history || []).slice().reverse();
   setLogView(U.logView);
   // 経歴：異動する前の学校（学校名と年度）
   const careerLine = (S.career || []).length ? `<p class="hist-career">経歴：${S.career.map(c => `${esc(c.school)}（${c.from}〜${c.from + c.years - 1}年度）`).join(' → ')} → ${esc(schoolName(S))}（${S.startYear ?? S.year}年度〜）</p>` : '';
   const recBtns = y => S.recs.filter(r => r.year === y && r.keep).map(r => `<button class="btn small" type="button" data-act="playrec" data-id="${r.id}">▶ ${esc(r.label.replace(/^\d+年?\s*/, ''))}</button>`).join('');
   // これまでの最高：いちばん先まで進んだ大会と、そのときの賞・点（同じ大会なら点の高いほう）
-  const all = [...(S.history || []).flatMap(h => (h.results || []).map(r => ({...r, year: h.year}))), ...(S.season || []).map(r => ({...r, year: S.year}))];
-  const rank = r => ['pref', 'block', 'national'].indexOf(r.level) * 1000 + ({gold: 300, silver: 200, bronze: 100}[r.award] || 0) + (r.avg || 0);
-  const best = all.slice().sort((a, b) => rank(b) - rank(a))[0];
-  const bestLine = best ? `<p class="hist-best">これまでの最高：${best.year}年度 ${LEVELS[best.level].name}${AWARD_NM[best.award]}${best.rep ? '（代表）' : ''}・審査員平均 ${(+best.avg).toFixed(1)}点</p>` : '';
+  const best = allResults(S).sort((a, b) => resultRank(b) - resultRank(a))[0];
+  const bestLine = best ? `<p class="hist-best">これまでの最高：${best.y}年度 ${LEVELS[best.level].name}${AWARD_NM[best.award]}${best.rep ? '（代表）' : ''}・審査員平均 ${(+best.avg).toFixed(1)}点</p>` : '';
   $('#hist').innerHTML = careerLine + bestLine + (years.length ? years.map(h => {
     const best = h.results[h.results.length - 1];
     return `<details class="hyear"><summary><b>${h.year}</b><span class="pc">${esc(h.piece || '—')}</span><span class="aw ${best?.award || ''}">${best ? resultText([best]) : ''}</span></summary>
@@ -2644,7 +2656,7 @@ function renderPieceListening(){
     const on=active?.pid===pid&&active.kind===kind,waiting=on&&!!U.waitPlay;
     if(b.getAttribute('aria-pressed')!==String(on)||b.dataset.waiting!==String(waiting)){
       const label=waiting?'読み込み中':on?'止める':kind==='model'?'お手本':'いまの部で';
-      b.setAttribute('aria-pressed',String(on));b.dataset.waiting=String(waiting);b.innerHTML=uiIcon(on?'stop':'play')+label;
+      b.setAttribute('aria-pressed',String(on));b.dataset.waiting=String(waiting);b.innerHTML=uiIcon(on?'stop':'play')+('mini' in b.dataset?'':label);
       b.setAttribute('aria-label',`${PIECES[pid].title}を${kind==='model'?'お手本で':'いまの部で'}${waiting?'読み込み中。押すと中止':on?'再生中。押すと止める':'聴く'}`);
     }
   }
@@ -2680,13 +2692,17 @@ function armPiece(b){
   b.textContent = 'この曲で決定'; b.dataset.armed = '1';
   return false;
 }
-function pieceCard(id, {tag = '', note = '', act, label}){
+function pieceCard(id, {note = '', act, label}){
+  return `<div class="pcard" data-piece-card="${id}"><div class="piece-heading"><h3>${PIECES[id].title}</h3></div>${pieceBody(id, {note, act, label, rec: pieceRecords(S)[id]})}</div>`;
+}
+// カードと、選曲の一覧で開いた行（piece-list.js）の中身
+function pieceBody(id, {tag = '', note = '', act, label, rec = null}){
   const pc = PIECES[id];
   // 作曲者と曲の説明は「どんな曲？」の中に置く。
-  return `<div class="pcard" data-piece-card="${id}">${tag ? `<span class="tag fit">${tag}</span>` : ''}<div class="piece-heading"><h3>${pc.title}</h3>${difficultyBadge(id)}</div>${note ? `<p>${note}</p>` : ''}
-    <p class="asks">問われる力：<b>${pc.asks}</b></p>
+  return `${tag ? `<span class="tag fit">${tag}</span>` : ''}${note ? `<p>${note}</p>` : ''}
+    <div class="piece-facts"><p class="asks">問われる力：<b>${pc.asks}</b></p>${difficultyBadge(id)}</div>${pieceRecordHtml(rec)}
     <details class="pdesc"><summary>どんな曲？</summary><p>${pc.composer}。${pc.full}。${pc.desc}</p></details>
-    <div class="row"><button class="btn small" type="button" data-act="model" data-pid="${id}" aria-pressed="false">${uiIcon('play')}お手本</button><button class="btn small" type="button" data-act="preview" data-pid="${id}" aria-pressed="false">${uiIcon('play')}いまの部で</button>${act === 'choose' && pieceLocked(id) ? `<button class="btn small lock" type="button" data-act="passopen" data-pid="${id}" aria-expanded="false">${uiIcon('lock')}全曲パック</button>` : `<button class="btn small primary" type="button" data-act="${act}" data-pid="${id}">${label}</button>`}</div></div>`;
+    <div class="row"><button class="btn small" type="button" data-act="model" data-pid="${id}" aria-pressed="false">${uiIcon('play')}お手本</button><button class="btn small" type="button" data-act="preview" data-pid="${id}" aria-pressed="false">${uiIcon('play')}いまの部で</button>${act === 'choose' && pieceLocked(id) ? `<button class="btn small lock" type="button" data-act="passopen" data-pid="${id}" aria-expanded="false">${uiIcon('lock')}全曲パック</button>` : `<button class="btn small primary" type="button" data-act="${act}" data-pid="${id}">${label}</button>`}</div>`;
 }
 const listenBtns = id => `<button class="btn small" type="button" data-act="model" data-pid="${id}">▶ お手本を聴く</button><button class="btn small" type="button" data-act="preview" data-pid="${id}">▶ いまの部で聴く</button>`;
 
@@ -3179,10 +3195,11 @@ function bind(){
       // 鍵のある曲を聴きはじめたら、そのカードに全曲パックの案内を開いておく（選曲のときだけ。止めるときは開かない）
       const starting = b.getAttribute('aria-pressed') !== 'true';
       listenPiece(b.dataset.pid,act);
+      if(starting && S.phase === 'choose') openPiece(b.dataset.pid);
       if(starting && S.phase === 'choose' && pieceLocked(b.dataset.pid)) passOpen(b.dataset.pid);
       if(starting) onboardingListened(b.dataset.pid);
     }
-    else if(act === 'choose'){ stopPlay(); commit(choosePiece(S, b.dataset.pid)); U.piece = null; renderAll(); refreshNow(); scrollTo(0, 0); }
+    else if(act === 'choose'){ stopPlay(); commit(choosePiece(S, b.dataset.pid)); U.piece = null; U.pieceOpen = undefined; renderAll(); refreshNow(); scrollTo(0, 0); }
     else if(act === 'chooseset'){ stopPlay(); commit(chooseSetPiece(S, b.dataset.pid)); U.piece = null; renderAll(); refreshNow(); scrollTo(0, 0); }
     else if(act === 'tunegame') openTuneGame();
     else if(act === 'calm'){ haptic('tap'); commit(calmMember(S, b.dataset.mid)); renderWeek(); }
@@ -3199,6 +3216,17 @@ function bind(){
       const ev = eventAt(S, S.week);
       const why = episodeView(S) ? '部員のできごとが起きた' : outingView(S) ? `行事のおさそいが来た（${outingView(S).o.title}）` : recruitsDue(S) ? '新しい部員が来た' : ev && ev.kind !== 'mod' ? ev.title : '';
       U.weekRes.seen = openWeekGrowth(b0, n, () => toast(`${n}週すすめた${why ? `。${why}` : ''}`, 3500));
+      renderAll(); refreshNow(); setTab('week'); revealWeek();
+    }
+    else if(act === 'deputy'){
+      // 次の本番まで：できごと・相談・行事の答えは朝野先生が決め、2週目からは部の方針どおりに練習する（game.js の deputyWeek）
+      if(busy() || !deputyReady(b)) return; haptic('tap');
+      let n = 0;
+      const b0 = weekSnap(S), done = [];
+      do { const r = deputyWeek(S); commit(r.s); done.push(...r.done); n++; } while(n < 16 && !deputyStops(S));
+      U.weekRes = {key: `${S.year}:${S.week}`, b: b0, n, deputy: done};
+      const ev = eventAt(S, S.week), why = recruitsDue(S) ? '新しい部員が来た' : ev && ev.kind !== 'mod' ? ev.title : '';
+      U.weekRes.seen = openWeekGrowth(b0, n, () => toast(`${n}週すすめた${why ? `。${why}` : ''}`, 3500), done);
       renderAll(); refreshNow(); setTab('week'); revealWeek();
     }
     else if(act === 'lineupopen'){ if(!S.audition || S.audition.y !== S.year) commit(startAudition(S)); U.lineup = true; U.draft = null; renderWeek(); $('#week').scrollIntoView({block: 'start'}); }

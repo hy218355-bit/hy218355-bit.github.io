@@ -28,6 +28,13 @@ swap:'<path d="M4 9h15l-4-4M20 15H5l4 4"/>',
 info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.1"/>',
 award:'<circle cx="12" cy="9" r="6"/><path d="m8 14-2 8 6-3 6 3-2-8"/>',
 lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+/* 曲の種類（選曲の一覧）：太鼓・五線・お面・踊る人・歌う顔・鍵盤 */
+'k-march':'<ellipse cx="12" cy="8" rx="8" ry="3"/><path d="M4 8v8c0 1.7 3.6 3 8 3s8-1.3 8-3V8M8 10.6v8M16 10.6v8M12 11v8"/>',
+'k-symphony':'<path d="M3 6h18M3 10.5h18M3 15h18"/><path d="M10 17.5V8l6-1.5V16"/><ellipse cx="8" cy="18" rx="2.2" ry="1.6"/><ellipse cx="14" cy="16.5" rx="2.2" ry="1.6"/>',
+'k-opera':'<path d="M5 4.5c4 1.6 10 1.6 14 0V12c0 4.6-3 7.6-7 8.5C8 19.6 5 16.6 5 12Z"/><path d="M8.3 10.2h2.2m3 0h2.2M8.8 14c1.9 2 4.5 2 6.400 0"/>',
+'k-dance':'<circle cx="12" cy="4.5" r="2"/><path d="M12 7v6M5 7.5c2 2.3 4.3 3 7 3s5-.7 7-3M12 13c-1.5 3.2-3.5 5.5-6 7.5M12 13c3 1.3 5.2 3.8 6 7.5"/>',
+'k-chorus':'<circle cx="10" cy="12.5" r="7"/><ellipse cx="10" cy="15" rx="1.8" ry="2.2"/><path d="M7.2 10.5h.1m5.400 0h.1M20 12V4.5l1.5 1.5"/><ellipse cx="18.6" cy="12.5" rx="1.5" ry="1.1"/>',
+'k-chamber':'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 13v6m6-6v6M7.5 5v8h3V5m3 0v8h3V5"/>',
 };
 function uiIcon(name,extra=''){
 return `<svg class="ui-icon ${extra}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI_ICON_PATHS[name]||UI_ICON_PATHS.note}</svg>`;

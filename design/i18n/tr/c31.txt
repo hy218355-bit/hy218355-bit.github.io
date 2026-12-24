@@ -1,0 +1,114 @@
+f8597dde86 Gymnopédie No. 1
+899b5a9d5d Satie · Gymnopédie No. 1
+4caaf22774 E. Satie · 1888
+a31e281548 Kafelerde ve televizyonda sık duyulan, sessiz bir piyano klasiği. Ağır ağır sallanan kalın sesler ve akorların üzerinde yalnız bir melodi yürür gibi ilerler. Nota sayısı azdır; bu yüzden her sesin güzelliği ve akorların uyumu açıkça duyulur.
+c38326d1d2 Sessizce ilk adım
+1e9408ded2 İlk adım
+1bf47c9e4e Azar azar yükseğe
+8070ea7e88 Bitiş · re minöre
+9ee0b5f3ac Acele edildi ve bu eserin ağır salınımı kayboldu.
+313da9637f Cümle sonlarında biraz daha beklenirse yalnızlık duygusu geçer.
+e4babff8b5 Fazla güçlendi ve sessiz eserin rengi değişti.
+05789ea416 Hallelujah
+d0eabe0e63 Händel · Messiah'tan Hallelujah
+6ff7f3e39f G. F. Händel · 1741
+500f40d7a3 Japonya'da yıl sonu konserlerinde sık duyulan sevilen bir koro eseri. İnce ve kalın sesli çalgılar kısa “Hallelujah” çağrılarını karşılıklı söyler, ortada herkes aynı melodiyi güçle seslendirir. Sonra “Kralların Kralı” derken uzayan sesler basamak basamak yükselir ve bir anlık sessizliğin ardından görkemle biter.
+3842160c2c Denge · entonasyon · ritim
+f334132ca8 Karşılıklı “Hallelujah”
+23fc4f647d Karşılıklı
+58cae46a42 “Kralların Kralı” · gittikçe yükseğe
+71fdb17dd3 “Kralların Kralı”
+eff3a035fa Son “Hallelujah”
+d017782d6f Biraz ağırdı; “Hallelujah” çağrıları sekmedi.
+cad921fa7f “Kralların Kralı” basamak basamak yükseliyor ama ses düzeyi değişmiyor. Her basamakta biraz daha açın.
+ae8e3af92b “Kralların Kralı” büyürken harika bir genişlik vardı.
+2a01e09ab8 Eine kleine Nachtmusik
+1372ae5186 Mozart · Eine kleine Nachtmusik, 1. bölümden
+90686ccc3c W. A. Mozart · 1787
+7d50ec39cb Adı “küçük bir gece müziği” demektir. Herkesin bildiği neşeli bir çağrıyla başlar, sonra zıplayan ve yumuşak melodiler sırayla gelir. Ses hafif, notalar eşit olmalı. Güçlü ile hafif arasındaki ani geçişler en keyifli yeridir.
+e36c5931ff Ritim · entonasyon · denge
+cc6ba72de6 Neşeli bir çağrı
+acf13eb452 Yumuşak bir melodi
+b4a808a351 Bitiş · coşkuyla
+ade7a05848 Neşeli olması gereken çağrı biraz uykulu duyuldu.
+6edcfa48f0 Tempo fazla sallandı ve Mozart'ın hafifliği kayboldu.
+7b9fd17cde Bu eser güçlü ile hafif arasında daha belirgin bir fark istiyor.
+1fbf0faf1b Türk Marşı
+b060ab3323 Mozart · 11. Piyano Sonatı'ndan Türk Marşı
+39378ace0d W. A. Mozart · 1783
+3557dee501 Piyano dinletilerinin gözdesi. Fır fır dönen küçük notalı bir melodi ile mehter takımını andıran gürültülü bir marş sırayla gelir. Tahta üflemelilerin çevik parmaklarına ve davul, zil ve üçgenin uyumlu ritmine dikkat edin.
+3f183c8c6a Ritim · entonasyon · ton
+aaf0773901 Dönen melodi ve marş
+7ec63df997 Dönen melodi
+a1ec9d7cd6 Koşan tahta üflemeliler
+20403a086e Gürültülü marş ve bitiş
+5fe0ac09a3 Fazla hızlıydı; küçük notalar birbirine karıştı.
+5912339d75 Bu bir marş; vuruş dümdüz ilerlemeli.
+b5261bf584 Marşta ortalık birden aydınlandı, sanki karşımızda bir mehter takımı belirdi.
+b5e50d9925 Dies irae
+6bc4eaa0d0 Mozart · Requiem'den Dies irae
+92934f8b52 W. A. Mozart · 1791
+866558c480 Mozart'ın yazdığı son eser olan Requiem'in en öfkeli müziği. Koronun haykırışa benzeyen akorlarının çevresinde küçük notalar girdap gibi döner. İkinci yarıda kalın çalgıların “titremesi” ile ince çalgıların yanıtları çarpışır ve sona kadar soluksuz koşar.
+aaf69d1166 Haykıran bir koro
+eb79305d49 Haykıran koro
+1a98b37fd6 Kalın “titreme” ve yanıtlar
+daa309ed9e Titreme ve yanıtlar
+7924e011e8 Sona kadar soluksuz
+ac42ec0edd Baştaki hız zayıfladı ve “öfke” zor hissedildi.
+31f2a896b9 Kalın “titreme” ile ince yanıtlar arasında daha çok güç farkı gerek.
+07b3bd6ae0 Tempo sallandı ve sona kadar süren gerilim koptu.
+6faa388d7f Beethoven'ın Beşincisi
+de3e11ba23 Beethoven · 5. Senfoni, 1. bölümden
+6b5651091f L. van Beethoven · 1808
+164a83dce8 Dört notayla, ta-ta-ta-taaa diye başlayan, dünyanın en ünlü senfonisi. Yalnızca dört nota çalgıdan çalgıya geçer, üst üste biner ve büyür. Tek bir kişi bile yanlış sayarsa her şey durur. Bir dikkat sınavı.
+23c388636a Ta-ta-ta-taaa
+d50c1f869e Başlangıç
+bc520c1c8d Korno çağrısı ve yumuşak melodi
+adcc18a403 Bitiş · yine dört nota
+7b08f19673 Dört notanın ardından ileri giden hız yetersizdi.
+f9b61bd994 Birden hafif, birden güçlü geçişleri belirgin olmazsa bu eserin gerilimi çıkmaz.
+3492996dec Uzun notaların çevresinde fazla sallandı ve vuruşu izlemek zorlaştı.
+d170797343 Barok
+af0459eb5b Klasik
+757c7dd868 Romantik
+d2767a8118 Modern
+998de29dd5 Yaklaşık 1750'ye kadar
+7bbae902da 1750–1820
+ad42e37777 1820–1890
+63b41e9884 Yaklaşık 1890'dan sonra
+2e50f2b58f Marşlar
+8a80bdba8f Senfoniler ve süitler
+99672cd618 Opera ve tiyatro
+6ef545fbda Bale ve dans
+4a9ffde46c Koro müziği
+61db402c66 Piyano ve yaylılar
+a3a61975e1 Dönem
+1655876924 Tür
+e6e13f69af Yeni
+ffe26b910f Ters sıra
+963f71bec6 Eserleri sırala
+4a89676c3e Henüz çalmadığımız eserler
+b5b2956f0b Çaldığımız eserler
+381323cc78 Bandoya uygun eserler
+6712dfc4b6 Diğer eserler
+be034a5798 Bandoya uygun
+2cbab64d9b Daha önce çalındı
+99f0752dc0 Şimdiye kadarki en iyi: {0} ({1})
+50310aa8c0 Zorluk {0}
+d3184dc641 Zorluk {0}/5
+3ce8ba4a6d Şimdiye kadar
+7f75fd8d1f Çalınan
+e6cc2d0c95 Bu yılın hedefi:
+a6850806e2 İl yarışmasında altın
+00dc9b93e9 İl yarışmasını geçmek
+031d9acd70 {0} üyeyle A kategorisi
+cd4fd496cf Bölgede altın
+d6af0057e4 Ulusala
+44f1df927a Yeni bir eserle altın
+fe5bed6a59 Bir serbest eser seç
+49fc74fe3d Eser seçimi hakkında
+313d9a0826 Sonraki konsere
+5ef74bf65c Asano Hoca'ya bırak
+d913da82a4 Bir sonraki konsere kadar tek seferde ilerler. O zamana kadar olaylara, görüşmelere ve gezilere Asano Hoca yanıt verir. Çalışma bandonun planına göre sürer. İlerlemek için yeniden bas.
+1c4727b942 Asano Hoca'nın kararları
+225550ae64 Devam

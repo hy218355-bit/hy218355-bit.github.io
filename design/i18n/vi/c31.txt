@@ -1,0 +1,114 @@
+f8597dde86 Gymnopédie số 1
+899b5a9d5d Satie · Gymnopédie số 1
+4caaf22774 E. Satie · 1888
+a31e281548 Một bản piano yên tĩnh nổi tiếng, thường vang lên trong quán cà phê và trên TV. Trên nền nốt trầm và hợp âm đung đưa chậm rãi, giai điệu cô đơn bước đi thong thả. Ít nốt, nên vẻ đẹp của từng nốt và sự hòa hợp của hợp âm nghe rất rõ.
+c38326d1d2 Bước đi lặng lẽ
+1e9408ded2 Bước đầu
+1bf47c9e4e Cao dần từng chút
+8070ea7e88 Kết · sang Rê thứ
+9ee0b5f3ac Vì vội, sự đung đưa thong thả của bài đã biến mất.
+313da9637f Nếu nán lại thêm một chút ở cuối câu, nỗi cô đơn sẽ được cảm nhận rõ hơn.
+e4babff8b5 Mạnh quá, nên màu sắc yên tĩnh của bài đã thay đổi.
+05789ea416 Hallelujah
+d0eabe0e63 Händel · Hallelujah trong Messiah
+6ff7f3e39f G. F. Händel · 1741
+500f40d7a3 Bản hợp xướng quen thuộc trong các buổi hòa nhạc cuối năm ở Nhật. Nhạc cụ cao và trầm đối đáp những tiếng “Hallelujah” ngắn, rồi tất cả cùng hát vang một giai điệu. Về sau, những nốt dài của “Vua của các vua” cao dần từng bậc, và sau một thoáng lặng im, bài kết thúc thật hùng tráng.
+3842160c2c Cân bằng · cao độ · nhịp
+f334132ca8 Đối đáp “Hallelujah”
+23fc4f647d Đối đáp
+58cae46a42 “Vua của các vua” · cao dần
+71fdb17dd3 “Vua của các vua”
+eff3a035fa “Hallelujah” cuối cùng
+d017782d6f Hơi nặng nề, nên tiếng gọi “Hallelujah” chưa nảy.
+cad921fa7f “Vua của các vua” cao dần từng bậc mà âm lượng không đổi. Hãy mở rộng hơn ở mỗi bậc.
+ae8e3af92b Đoạn “Vua của các vua” dâng lên thật rộng lớn.
+2a01e09ab8 Eine kleine Nachtmusik
+1372ae5186 Mozart · Eine kleine Nachtmusik, trích chương I
+90686ccc3c W. A. Mozart · 1787
+7d50ec39cb Tựa đề nghĩa là “một chút nhạc đêm”. Mở đầu bằng tiếng gọi tươi vui ai cũng từng nghe, rồi giai điệu nhảy nhót và giai điệu dịu dàng thay nhau. Âm thanh nhẹ, các nốt đều nhau. Những lần chuyển đột ngột giữa to và nhỏ là chỗ đáng nghe nhất.
+e36c5931ff Nhịp · cao độ · cân bằng
+cc6ba72de6 Tiếng gọi tươi vui
+acf13eb452 Giai điệu dịu dàng
+b4a808a351 Kết · rộn ràng
+ade7a05848 Đáng lẽ là tiếng gọi tươi vui, nhưng nghe hơi buồn ngủ.
+6edcfa48f0 Nhịp độ dao động quá nhiều, mất đi sự nhẹ nhàng của Mozart.
+7b9fd17cde Bài này cần khác biệt to nhỏ rõ ràng hơn.
+1fbf0faf1b Hành khúc Thổ Nhĩ Kỳ
+b060ab3323 Mozart · Hành khúc Thổ Nhĩ Kỳ trong Sonata piano số 11
+39378ace0d W. A. Mozart · 1783
+3557dee501 Bản nhạc quen thuộc ở các buổi biểu diễn piano. Giai điệu nốt nhỏ xoay tít thay phiên với đoạn diễu hành rộn ràng bắt chước quân nhạc Thổ Nhĩ Kỳ. Hãy chú ý những ngón tay nhanh nhẹn của kèn gỗ và nhịp ăn ý của trống lớn, chũm chọe và kẻng tam giác.
+3f183c8c6a Nhịp · cao độ · âm sắc
+aaf0773901 Giai điệu xoay tròn và diễu hành
+7ec63df997 Giai điệu xoay tròn
+a1ec9d7cd6 Kèn gỗ chạy đua
+20403a086e Diễu hành rộn ràng và kết
+5fe0ac09a3 Nhanh quá, nên các nốt nhỏ dính vào nhau.
+5912339d75 Đây là hành khúc, nên phách cần tiến thẳng.
+b5261bf584 Đến đoạn diễu hành, mọi thứ bừng sáng như thể đội quân nhạc hiện ra trước mắt.
+b5e50d9925 Dies irae
+6bc4eaa0d0 Mozart · Dies irae trong Requiem
+92934f8b52 W. A. Mozart · 1791
+866558c480 Đoạn nhạc dữ dội nhất trong Requiem, tác phẩm cuối cùng của Mozart. Những nốt nhỏ cuộn xoáy quanh các hợp âm như tiếng thét của dàn hợp xướng. Nửa sau, tiếng “run rẩy” của nhạc cụ trầm va chạm với lời đáp của nhạc cụ cao, rồi tất cả lao một mạch đến cuối.
+aaf69d1166 Dàn hợp xướng gào thét
+eb79305d49 Hợp xướng gào thét
+1a98b37fd6 Tiếng “run rẩy” trầm và lời đáp
+daa309ed9e Run rẩy và lời đáp
+7924e011e8 Một mạch đến cuối
+ac42ec0edd Khí thế ban đầu yếu đi, nên khó cảm nhận được “cơn thịnh nộ”.
+31f2a896b9 Cần khác biệt mạnh nhẹ lớn hơn giữa tiếng “run rẩy” trầm và lời đáp cao.
+07b3bd6ae0 Nhịp độ chao đảo, làm đứt sự căng thẳng đến cuối bài.
+6faa388d7f Giao hưởng Định mệnh
+de3e11ba23 Beethoven · Giao hưởng số 5 “Định mệnh”, trích chương I
+6b5651091f L. van Beethoven · 1808
+164a83dce8 Bản giao hưởng nổi tiếng nhất thế giới, mở đầu bằng bốn nốt: tà-tà-tà-tàaa. Chỉ bốn nốt được chuyền từ nhạc cụ này sang nhạc cụ khác, chồng lên nhau và lớn dần. Chỉ cần một người đếm sai là tất cả dừng lại. Một bài thử sức tập trung.
+23c388636a Tà-tà-tà-tàaa
+d50c1f869e Mở đầu
+bc520c1c8d Tiếng gọi của horn và giai điệu dịu dàng
+adcc18a403 Kết · bốn nốt ấy lần nữa
+7b08f19673 Sau bốn nốt, đà tiến về trước còn thiếu.
+f9b61bd994 Nếu không chuyển rõ giữa nhỏ đột ngột và to đột ngột, bài sẽ thiếu căng thẳng.
+3492996dec Dao động quá nhiều quanh các nốt dài, nên khó theo phách.
+d170797343 Baroque
+af0459eb5b Cổ điển
+757c7dd868 Lãng mạn
+d2767a8118 Cận đại
+998de29dd5 Đến khoảng 1750
+7bbae902da 1750–1820
+ad42e37777 1820–1890
+63b41e9884 Từ khoảng 1890
+2e50f2b58f Hành khúc
+8a80bdba8f Giao hưởng và tổ khúc
+99672cd618 Opera và sân khấu
+6ef545fbda Ba lê và vũ khúc
+4a9ffde46c Hợp xướng
+61db402c66 Piano và đàn dây
+a3a61975e1 Thời kỳ
+1655876924 Loại
+e6e13f69af Chưa chơi
+ffe26b910f Thứ tự ngược lại
+963f71bec6 Sắp xếp bài
+4a89676c3e Những bài chưa chơi
+b5b2956f0b Những bài đã chơi
+381323cc78 Những bài hợp với ban nhạc
+6712dfc4b6 Những bài khác
+be034a5798 Hợp với ban nhạc
+2cbab64d9b Đã từng chơi
+99f0752dc0 Tốt nhất đến nay: {0} ({1})
+50310aa8c0 Độ khó {0}
+d3184dc641 Độ khó {0}/5
+3ce8ba4a6d Đến nay
+7f75fd8d1f Đã chơi
+e6cc2d0c95 Mục tiêu năm nay:
+a6850806e2 Giải vàng vòng tỉnh
+00dc9b93e9 Vượt qua vòng tỉnh
+031d9acd70 Bảng A với {0} thành viên
+cd4fd496cf Giải vàng vòng khu vực
+d6af0057e4 Tiến vào vòng toàn quốc
+44f1df927a Giải vàng với bài chưa chơi
+fe5bed6a59 Chọn một bài tự chọn
+49fc74fe3d Về việc chọn bài
+313d9a0826 Tới buổi diễn
+5ef74bf65c Giao cho cô Asano
+d913da82a4 Tiến một mạch đến buổi diễn tiếp theo. Trong lúc đó, cô Asano sẽ trả lời các sự kiện, buổi tâm sự và chuyến đi. Việc luyện tập theo phương châm của ban nhạc. Nhấn lần nữa để tiến.
+1c4727b942 Những điều cô Asano đã quyết định
+225550ae64 Tiếp tục

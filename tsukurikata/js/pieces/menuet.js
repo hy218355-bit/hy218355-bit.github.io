@@ -121,7 +121,7 @@
   const quiet = (ln, sc) => [cm(ln, A, C, sc), cm(ln, E, END, sc)];
 
   addPiece({
-    id: 'menuet', readDifficulty: 3,
+    id: 'menuet', readDifficulty: 3, year: 1879, era: 'romantic', kind: 'opera',
     title: '「メヌエット」',
     full: 'ビゼー《アルルの女》第2組曲より「メヌエット」',
     composer: 'G.ビゼー／E.ギロー編（1879年）',

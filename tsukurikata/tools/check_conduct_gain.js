@@ -22,5 +22,5 @@ for(const id of PIECE_IDS){
  assert.ok(usual>0&&usual<=best+.6,id+'：ふつうに振ったときの差 '+usual.toFixed(1)+'（ぴったり '+best.toFixed(1)+'）');
  lo=Math.min(lo,usual);hi=Math.max(hi,best);
 }
-console.log('全21曲：ふつうに振って +'+lo.toFixed(1)+'点から、ぴったりで +'+hi.toFixed(1)+'点まで：確認済み');
+console.log('全曲：ふつうに振って +'+lo.toFixed(1)+'点から、ぴったりで +'+hi.toFixed(1)+'点まで：確認済み');
 `,ctx);

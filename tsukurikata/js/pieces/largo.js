@@ -30,7 +30,7 @@
   };
 
   addPiece({
-    id: 'largo', readDifficulty: 1,
+    id: 'largo', readDifficulty: 1, year: 1893, era: 'romantic', kind: 'symphony',
     title: '《新世界より》第2楽章',
     full: 'ドヴォルザーク 交響曲第9番「新世界より」第2楽章 Largo',
     composer: 'A.ドヴォルザーク（1893年）',

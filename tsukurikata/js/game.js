@@ -108,7 +108,8 @@ function freshState(year = 2026, carry = null){
 }
 // 異動：いまの学校での年数を経歴に残し、次の年度から別の学校で新しく始める（指導力・実績はそのまま。部員と評判は一から）
 function transferState(s0){
-  const from = s0.startYear ?? s0.year, prev = {school: schoolName(s0), from, years: s0.year - from + 1};
+  // 曲ごとの記録も、経歴に入れて持っていく
+  const from = s0.startYear ?? s0.year, prev = {school: schoolName(s0), from, years: s0.year - from + 1, pieces: pieceRecords({...s0, career: []})};
   const used = new Set([...(s0.career || []).map(c => c.school), prev.school]);
   const next = SCHOOLS.find(n => !used.has(n)) || SCHOOLS[((s0.career?.length || 0) + 1) % SCHOOLS.length];
   return freshState(s0.year + 1, {school: next, coach: s0.coach, ach: s0.ach, career: [...(s0.career || []), prev]});
@@ -318,6 +319,41 @@ const PRACTICE_SKILL = {long: 'breath', tune: 'ear', metro: 'groove', phrase: 's
 // 本番・オーディション・テスト・入部・できごと・行事のおさそいがある週は止まる。GW や合宿などの週と、相談だけの週は進める
 const quietWeek = s => s.phase === 'week' && !s.pending && !recruitsDue(s) && !episodeView(s) && !s.outing
   && (!eventAt(s, s.week) || eventAt(s, s.week).kind === 'mod');
+/* 次の本番まで、朝野先生にまかせて進める（2026年12月25日、オーナーの「遊びやすく周回しやすいように」）。
+   1年に約50回あった立ち止まりを減らすため、顧問の2年目から選べる。できごと・相談・行事の答えだけを先生が決め、練習は1週目がいまの指示、
+   そのあとは部の方針どおり。先生はふつうの顧問と同じように選び、結果をのぞいて得な答えを選ぶことはしない（早送りの sim.js と同じ力になる）。
+   本番・オーディション・入部の週で止まる。人選・楽器・曲・方針は決めない。 */
+const deputyOpen = s => coachYears(s) >= 2;
+const deputyPick = (s, list, key) => list[Math.floor(hash(s.recruitSeed ?? 0, s.year, s.week, 'deputy', key) * list.length)];
+function deputyStops(s){
+  if(s.phase !== 'week' || s.pending || recruitsDue(s)) return true;
+  const ev = eventAt(s, s.week);
+  return !!ev && (ev.kind === 'concert' || ev.kind === 'contest' || ev.kind === 'assign' || (ev.kind === 'audition' && !(s.audition?.y === s.year && s.audition.decided)));
+}
+// 今週の話に答えて、1週間進める。done は、先生が決めたこと（顔と、ひと言）
+function deputyWeek(s0){
+  let s = s0;
+  const done = [], ep = episodeView(s);
+  if(ep){
+    const c = deputyPick(s, ep.choices, 'episode');
+    done.push({kind: 'episode', ids: [ep.m.id, ep.o?.id].filter(Boolean), label: c.label});
+    s = resolveEpisode(s, c.k);
+  }
+  const out = outingView(s);
+  if(out){
+    // 行くと特に伸びる子から。同じならまだ育っていない子を先に
+    const ids = ss(s).slice().sort((a, b) => out.fit.has(b.id) - out.fit.has(a.id) || avgStat(a) - avgStat(b) || (a.id < b.id ? -1 : 1)).slice(0, out.n).map(m => m.id);
+    done.push({kind: 'outing', ids, label: out.o.title});
+    s = resolveOuting(s, ids);
+  }
+  const con = consultView(s);
+  if(con){
+    const c = deputyPick(s, con.choices, 'consult');
+    done.push({kind: 'consult', ids: [con.m.id, con.o?.id].filter(Boolean), label: c.label});
+    s = resolveConsult(s, c.k);
+  }
+  return {s: practiceWeek(s, eventAt(s, s.week)?.kind === 'forced' ? 'test' : undefined), done};
+}
 // 今週の指示：顧問が個別に出した指示（s.plan）が優先、なければ方針どおり
 const planFor = (s, m) => (s.plan && MENU_BY[s.plan[m.id]] && menuOpen(s, s.plan[m.id])) ? s.plan[m.id] : decideMenu(s, m);
 function setPlan(s0, mid, menu){
@@ -2113,6 +2149,24 @@ function rivalResult(s, y, level){
 /* ===== 実績 =====
    部を続けていくうちの節目。達成した年度と週を s.ach に残す（日誌に一覧、達成した瞬間はカットイン） */
 const allResults = s => [...(s.history || []).flatMap(h => (h.results || []).map(r => ({...r, y: h.year}))), ...(s.season || []).map(r => ({...r, y: s.year}))];
+// 大会の結果のよさ：先まで進んだ大会ほど上、同じ大会なら賞・点の高いほう
+const resultRank = r => ['pref', 'block', 'national'].indexOf(r.level) * 1000 + ({gold: 300, silver: 200, bronze: 100}[r.award] || 0) + (r.avg || 0);
+/* 曲ごとの記録：{曲: {years: 吹いた年の数, best: いちばんよい大会の結果（年 y つき。大会に出ていなければ null）}}。
+   これまでの年（s.history は曲名で残っている）・前の学校（career の pieces）・今年の結果から出す。A部門の課題曲も数える */
+function pieceRecords(s){
+  const idOf = Object.fromEntries(PIECE_IDS.map(id => [PIECES[id].title, id])), out = {};
+  const add = (id, years, best) => {
+    if(!PIECES[id]) return;
+    const r = out[id] ||= {years: 0, best: null};
+    r.years += years;
+    if(best && (!r.best || resultRank(best) > resultRank(r.best))) r.best = best;
+  };
+  const top = (results, y) => (results || []).map(({level, award, avg, rep}) => ({level, award, avg, rep: !!rep, y})).sort((a, b) => resultRank(b) - resultRank(a))[0] || null;
+  for(const c of s.career || []) for(const [id, r] of Object.entries(c.pieces || {})) add(id, r.years, r.best);
+  for(const h of s.history || []) for(const t of new Set([h.piece, h.set])) add(idOf[t], 1, top(h.results, h.year));
+  if(s.season?.length || s.finalResult) for(const id of new Set([s.contestPiece || s.pieceId, s.setPiece])) add(id, 1, top(s.season, s.year));
+  return out;
+}
 const ACHIEVEMENTS = [
   {id: 'gold',       name: 'はじめての金賞',       desc: 'コンクールで金賞をとる',                         test: s => allResults(s).some(r => r.award === 'gold')},
   {id: 'rep',        name: 'はじめての代表',       desc: '県大会で、支部大会への代表に選ばれる',           test: s => allResults(s).some(r => r.rep)},

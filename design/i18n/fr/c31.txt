@@ -1,0 +1,114 @@
+f8597dde86 Gymnopédie n° 1
+899b5a9d5d Satie · Gymnopédie n° 1
+4caaf22774 E. Satie · 1888
+a31e281548 Un classique du piano, tout en calme, qu'on entend souvent dans les cafés et à la télé. Sur des basses et des accords qui se balancent lentement, une mélodie solitaire avance comme on marche. Il y a peu de notes : la beauté de chacune et la justesse des accords s'entendent d'autant mieux.
+c38326d1d2 Un premier pas tout doux
+1e9408ded2 Premier pas
+1bf47c9e4e De plus en plus haut
+8070ea7e88 Fin · vers ré mineur
+9ee0b5f3ac Vous avez pressé, et le lent balancement du morceau a disparu.
+313da9637f Un peu plus d'attente en fin de phrase ferait sentir la solitude.
+e4babff8b5 C'était trop fort, et la couleur paisible du morceau a changé.
+05789ea416 Alléluia
+d0eabe0e63 Haendel · Alléluia du Messie
+6ff7f3e39f G. F. Haendel · 1741
+500f40d7a3 Un chœur très aimé, souvent joué aux concerts de fin d'année au Japon. Instruments aigus et graves se renvoient de brefs « Alléluia », puis tous chantent la même mélodie avec force. Ensuite, les longues notes de « Roi des rois » montent marche après marche et, après un instant de silence, tout finit avec majesté.
+3842160c2c Équilibre · justesse · rythme
+f334132ca8 Dialogue d'« Alléluia »
+23fc4f647d Dialogue
+58cae46a42 « Roi des rois » · de plus en plus haut
+71fdb17dd3 « Roi des rois »
+eff3a035fa Le dernier « Alléluia »
+d017782d6f C'était un peu lourd, et les appels d'« Alléluia » ne rebondissaient pas.
+cad921fa7f « Roi des rois » monte marche après marche, mais le volume ne change pas. Ouvrez un peu plus à chaque fois.
+ae8e3af92b La montée de « Roi des rois » s'est ouverte avec beaucoup d'ampleur.
+2a01e09ab8 Petite musique de nuit
+1372ae5186 Mozart · Petite musique de nuit, extrait du premier mouvement
+90686ccc3c W. A. Mozart · 1787
+7d50ec39cb Tout commence par un appel plein d'entrain que tout le monde connaît, puis des mélodies bondissantes et tendres se relaient. Un son léger, des notes bien égales. Les passages soudains du fort au doux sont le grand moment du morceau.
+e36c5931ff Rythme · justesse · équilibre
+cc6ba72de6 Un appel plein d'entrain
+acf13eb452 Une mélodie tendre
+b4a808a351 Fin · avec entrain
+ade7a05848 L'appel devait être plein d'entrain, mais il semblait un peu endormi.
+6edcfa48f0 Le tempo a trop fluctué, et la légèreté de Mozart s'est perdue.
+7b9fd17cde Ce morceau demande un contraste plus net entre le fort et le doux.
+1fbf0faf1b Marche turque
+b060ab3323 Mozart · Marche turque de la Sonate pour piano n° 11
+39378ace0d W. A. Mozart · 1783
+3557dee501 Un favori des auditions de piano. Une mélodie de petites notes qui tourbillonnent alterne avec une marche bruyante qui imite une fanfare militaire turque. À suivre : les doigts agiles des bois et le rythme bien soudé de la grosse caisse, des cymbales et du triangle.
+3f183c8c6a Rythme · justesse · timbre
+aaf0773901 Mélodie tournoyante et marche
+7ec63df997 Mélodie tournoyante
+a1ec9d7cd6 Les bois en course
+20403a086e Marche bruyante et fin
+5fe0ac09a3 C'était trop rapide, et les petites notes se sont écrasées.
+5912339d75 C'est une marche : la pulsation devrait avancer tout droit.
+b5261bf584 La marche s'est illuminée d'un coup, comme si une fanfare surgissait devant nous.
+b5e50d9925 Dies irae
+6bc4eaa0d0 Mozart · Dies irae du Requiem
+92934f8b52 W. A. Mozart · 1791
+866558c480 La musique la plus violente du Requiem, la dernière œuvre de Mozart. De petites notes tourbillonnent autour des accords du chœur, pareils à des cris. Dans la seconde partie, le « tremblement » des graves se heurte aux réponses des aigus, et tout file d'un trait jusqu'au bout.
+aaf69d1166 Un chœur qui crie
+eb79305d49 Chœur qui crie
+1a98b37fd6 « Tremblement » grave et réponses
+daa309ed9e Tremblement et réponses
+7924e011e8 D'un trait jusqu'au bout
+ac42ec0edd L'élan du début a faibli, et la « colère » se sentait mal.
+31f2a896b9 Il faut plus de contraste entre le « tremblement » grave et les réponses aiguës.
+07b3bd6ae0 Le tempo a vacillé, et la tension de la course finale s'est rompue.
+6faa388d7f Cinquième de Beethoven
+de3e11ba23 Beethoven · Symphonie n° 5, extrait du premier mouvement
+6b5651091f L. van Beethoven · 1808
+164a83dce8 La symphonie la plus célèbre du monde, qui s'ouvre sur quatre notes : pom-pom-pom-pooom. Ces quatre notes passent d'un instrument à l'autre, s'empilent et grandissent. Si une seule personne compte mal, tout s'arrête. Une épreuve de concentration.
+23c388636a Pom-pom-pom-pooom
+d50c1f869e Début
+bc520c1c8d Appel du cor et mélodie tendre
+adcc18a403 Fin · encore les quatre notes
+7b08f19673 Après les quatre notes, l'élan vers l'avant manquait.
+f9b61bd994 Si les passages soudains du doux au fort ne sont pas nets, la tension du morceau ne vient pas.
+3492996dec Trop de flottement autour des notes tenues : la pulsation devenait difficile à suivre.
+d170797343 Baroque
+af0459eb5b Classique
+757c7dd868 Romantique
+d2767a8118 Moderne
+998de29dd5 Jusque vers 1750
+7bbae902da 1750–1820
+ad42e37777 1820–1890
+63b41e9884 À partir de 1890 environ
+2e50f2b58f Marches
+8a80bdba8f Symphonies et suites
+99672cd618 Opéra et théâtre
+6ef545fbda Ballet et danse
+4a9ffde46c Musique chorale
+61db402c66 Piano et cordes
+a3a61975e1 Époque
+1655876924 Genre
+e6e13f69af Inédits
+ffe26b910f Ordre inverse
+963f71bec6 Trier les morceaux
+4a89676c3e Morceaux pas encore joués
+b5b2956f0b Morceaux déjà joués
+381323cc78 Morceaux adaptés à l'orchestre
+6712dfc4b6 Autres morceaux
+be034a5798 Adapté à l'orchestre
+2cbab64d9b Déjà joué
+99f0752dc0 Meilleur résultat : {0} ({1})
+50310aa8c0 Difficulté {0}
+d3184dc641 Difficulté {0}/5
+3ce8ba4a6d Jusqu'ici
+7f75fd8d1f Joués
+e6cc2d0c95 Objectif de l'année :
+a6850806e2 L'or au départemental
+00dc9b93e9 Se qualifier au départemental
+031d9acd70 Division A avec {0} musiciens
+cd4fd496cf L'or au régional
+d6af0057e4 Aller au national
+44f1df927a L'or avec un nouveau morceau
+fe5bed6a59 Choisissez un morceau libre
+49fc74fe3d À propos du choix du morceau
+313d9a0826 Au prochain concert
+5ef74bf65c Confier à Mme Asano
+d913da82a4 Avance d'un coup jusqu'au prochain concert. D'ici là, Mme Asano répond à votre place aux événements, discussions et sorties. L'entraînement suit le plan de l'orchestre. Appuyez encore pour avancer.
+1c4727b942 Ce que Mme Asano a décidé
+225550ae64 Continuer

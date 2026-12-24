@@ -47,7 +47,7 @@
   const solo = (f, t, sc) => ({f, t, r: 'mel', sh: 0, sc, solo: true, fb: FB});
 
   addPiece({
-    id: 'seirei', readDifficulty: 3,
+    id: 'seirei', readDifficulty: 3, year: 1774, era: 'classic', kind: 'opera',
     title: '「精霊の踊り」',
     full: 'グルック 歌劇《オルフェとユリディス》より「精霊の踊り」',
     composer: 'C.W.グルック（1774年）',

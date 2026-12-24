@@ -7,8 +7,8 @@ const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const pieces=[...html.matchAll(/src="js\/(pieces\/[^"?]+)\.js/g)].map(m=>m[1]);
 for(const f of ['util','instruments','venues','scores',...pieces,'band','game'])vm.runInContext(fs.readFileSync(path.join(root,'js',f+'.js'),'utf8'),ctx,{filename:f+'.js'});
 vm.runInContext(`
-const before={largo:1,ode:.96,galop:.99,pomp:.98,aida:.96,hero:1,holst:.97,hungarian:.96,flowers:.96,tell:.96,carmen:.96,valkyrie:.96,swan:.97,spring:.97,canon:.98,menuet:.96,seirei:.98,stars:.97,suite1:.955,polovtsian:.93,mountainking:.95};
-assert.equal(PIECE_IDS.length,21);
+const before={largo:1,ode:.96,galop:.99,pomp:.98,aida:.96,hero:1,holst:.97,hungarian:.96,flowers:.96,tell:.96,carmen:.96,valkyrie:.96,swan:.97,spring:.97,canon:.98,menuet:.96,seirei:.98,stars:.97,suite1:.955,polovtsian:.93,mountainking:.95,gymnopedie:.95,hallelujah:.95,nachtmusik:.95,turkish:.95,diesirae:.95,fate:.95};
+assert.equal(PIECE_IDS.length,27);
 for(const id of PIECE_IDS){
  const pc=PIECES[id],after=pc.ceiling,level=pc.readDifficulty,load=readingLoad(id);
  assert.ok(after>0&&after<=before[id]);
@@ -42,5 +42,5 @@ s.pending={kind:'contest',recId:rec.id,judge:{award:'gold',rep:true,avg:81.2,jud
 const results=x=>JSON.stringify({recs:x.recs,history:x.history,season:x.season,pending:x.pending});
 const saved=results(s);save(s);const loaded=load();assert.ok(loaded);assert.equal(results(loaded),saved);
 `,ctx);
-console.log('全15曲：演奏の音・分析・演奏会・練習・譜読みを保持。大会の採点係数・旧セーブの結果保持を確認。');
+console.log('全27曲：演奏の音・分析・演奏会・練習・譜読みを保持。大会の採点係数・旧セーブの結果保持を確認。');
 console.log(JSON.stringify(report));

@@ -224,7 +224,7 @@
     pad('hhF', 112, 114, i), pad('hhH', 114, 122, i), pad('hhE', 122, 128, i), pad('hhF', 128, 130, i)];
 
   addPiece({
-    id: 'mountainking', readDifficulty: 3,
+    id: 'mountainking', readDifficulty: 3, year: 1876, era: 'romantic', kind: 'opera',
     title: '「山の魔王の宮殿にて」',
     full: 'グリーグ 劇音楽《ペール・ギュント》第1組曲より「山の魔王の宮殿にて」',
     composer: 'E.グリーグ（1876年）',

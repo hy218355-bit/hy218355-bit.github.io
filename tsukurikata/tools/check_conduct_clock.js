@@ -56,5 +56,5 @@ for(const id of PIECE_IDS){
  const old=BeatClock.fromSaved([{b:0,t:0,P:.5,jolt:0},{b:1,t:.5,P:.52,jolt:.04}],10,[[0,.01],[1,.2]]);
  assert.equal(old.timeOf(1),10.5);assert.equal(old.leadAt(0),1);assert.ok(old.leadAt(1)<.6);assert.equal(old.leadAt(4),LEAD_AUTO);
  assert.equal(leadAtTaps([{k:0,off:0},{k:3,off:0}],5.9,3),1,'1小節に1回の振りは、次の小節まで効く');}
-console.log('くせ・ぶれ・叩き忘れ・余分な1打で速さが流れない／続けて変えた速さについてくる／全21曲のテンポの変化／1小節に1回の振り／保存した録音：確認済み');
+console.log('くせ・ぶれ・叩き忘れ・余分な1打で速さが流れない／続けて変えた速さについてくる／全曲のテンポの変化／1小節に1回の振り／保存した録音：確認済み');
 `,ctx);

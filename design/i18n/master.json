@@ -10063,9 +10063,9 @@
 "同じ足どりで少しずつ速くなる曲なのに、テンポを揺らしすぎました。",
 "This piece speeds up little by little at the same step, but the tempo wavered too much."
 ],
-"3e65edf97a": [
-"原曲は、ドヴォルザーク《新世界より》第2楽章、ベートーヴェン「歓喜の歌」、オッフェンバック「天国と地獄」、エルガー「威風堂々」、ヴェルディ「凱旋行進曲」、ヘンデル「見よ、勇者は帰る」、ホルスト「木星」、ブラームス「ハンガリー舞曲第5番」、チャイコフスキー「花のワルツ」・《白鳥の湖》より「情景」、ロッシーニ「ウィリアム・テル」序曲、ビゼー《カルメン》前奏曲、ワーグナー「ワルキューレの騎行」、ヴィヴァルディ「春」、パッヘルベル「カノン」、ビゼー《アルルの女》第2組曲より「メヌエット」、グルック「精霊の踊り」、スーザ「星条旗よ永遠なれ」、ホルスト「吹奏楽のための第1組曲」より「シャコンヌ」、ボロディン「ダッタン人の踊り」、グリーグ「山の魔王の宮殿にて」。パブリックドメインの総譜をもとに本作品用の吹奏楽へ編曲し、一部はPDMX（CC0）も参照しています。演奏は部員の力に応じて端末内で組み立てます。",
-"Original works: Dvořák's New World Symphony, second movement; Beethoven's Ode to Joy; Offenbach's Orpheus in the Underworld; Elgar's Pomp and Circumstance; Verdi's Triumphal March; Handel's See, the Conqu'ring Hero Comes; Holst's Jupiter; Brahms's Hungarian Dance No. 5; Tchaikovsky's Waltz of the Flowers and Swan Lake Scene; Rossini's William Tell Overture; Bizet's Carmen Prelude; Wagner's Ride of the Valkyries; Vivaldi's Spring; Pachelbel's Canon; the Menuet from Bizet's L'Arlésienne Suite No. 2; Gluck's Dance of the Blessed Spirits; Sousa's The Stars and Stripes Forever; the Chaconne from Holst's First Suite for Military Band; Borodin's Polovtsian Dances; and Grieg's In the Hall of the Mountain King. They were arranged for this game's wind band from public-domain full scores, with some reference to PDMX (CC0). Performances are generated on the device according to the members' abilities."
+"129f08432e": [
+"原曲は、ドヴォルザーク《新世界より》第2楽章、ベートーヴェン「歓喜の歌」、オッフェンバック「天国と地獄」、エルガー「威風堂々」、ヴェルディ「凱旋行進曲」、ヘンデル「見よ、勇者は帰る」、ホルスト「木星」、ブラームス「ハンガリー舞曲第5番」、チャイコフスキー「花のワルツ」・《白鳥の湖》より「情景」、ロッシーニ「ウィリアム・テル」序曲、ビゼー《カルメン》前奏曲、ワーグナー「ワルキューレの騎行」、ヴィヴァルディ「春」、パッヘルベル「カノン」、ビゼー《アルルの女》第2組曲より「メヌエット」、グルック「精霊の踊り」、スーザ「星条旗よ永遠なれ」、ホルスト「吹奏楽のための第1組曲」より「シャコンヌ」、ボロディン「ダッタン人の踊り」、グリーグ「山の魔王の宮殿にて」、サティ「ジムノペディ」第1番、ヘンデル「ハレルヤ」、モーツァルト「アイネ・クライネ・ナハトムジーク」・「トルコ行進曲」・「怒りの日」、ベートーヴェン「運命」。パブリックドメインの総譜をもとに本作品用の吹奏楽へ編曲し、一部はPDMX（CC0）も参照しています。演奏は部員の力に応じて端末内で組み立てます。",
+"Original works: Dvořák's New World Symphony, second movement; Beethoven's Ode to Joy; Offenbach's Orpheus in the Underworld; Elgar's Pomp and Circumstance; Verdi's Triumphal March; Handel's See, the Conqu'ring Hero Comes; Holst's Jupiter; Brahms's Hungarian Dance No. 5; Tchaikovsky's Waltz of the Flowers and Swan Lake Scene; Rossini's William Tell Overture; Bizet's Carmen Prelude; Wagner's Ride of the Valkyries; Vivaldi's Spring; Pachelbel's Canon; the Menuet from Bizet's L'Arlésienne Suite No. 2; Gluck's Dance of the Blessed Spirits; Sousa's The Stars and Stripes Forever; the Chaconne from Holst's First Suite for Military Band; Borodin's Polovtsian Dances; Grieg's In the Hall of the Mountain King; Satie's Gymnopédie No. 1; Handel's Hallelujah; Mozart's Eine kleine Nachtmusik, Turkish March and Dies irae; and Beethoven's Symphony No. 5. They were arranged for this game's wind band from public-domain full scores, with some reference to PDMX (CC0). Performances are generated on the device according to the members' abilities."
 ],
 "cd09c1b2b2": [
 "顔が流れてきたら、その子の出番。合うと笑顔になる",
@@ -14234,6 +14234,462 @@
 "309bf8f70f": [
 "「終わるのが、もったいないです」",
 "“I don't want this to end.”"
+],
+"f8597dde86": [
+"「ジムノペディ」第1番",
+"Gymnopédie No. 1"
+],
+"899b5a9d5d": [
+"サティ 「ジムノペディ」第1番",
+"Satie · Gymnopédie No. 1"
+],
+"4caaf22774": [
+"E.サティ（1888年）",
+"E. Satie · 1888"
+],
+"a31e281548": [
+"カフェやテレビでもよく流れる、静かなピアノの名曲。低い音と和音がゆっくりゆれる上を、さみしげな旋律が歩くように進む。音の数は少ないけれど、そのぶん一つひとつの音の美しさと、そろった和音がはっきり聞こえる。",
+"A quiet piano classic you often hear in cafés and on TV. Over gently swaying low notes and chords, a lonely melody walks slowly forward. There are few notes, so the beauty of each one, and how well the chords line up, can be heard clearly."
+],
+"c38326d1d2": [
+"静かに歩き出す",
+"A quiet first step"
+],
+"1e9408ded2": [
+"歩き出し",
+"First step"
+],
+"1bf47c9e4e": [
+"少しずつ高く",
+"Climbing little by little"
+],
+"8070ea7e88": [
+"終わり（ニ短調へ）",
+"Ending · into D minor"
+],
+"9ee0b5f3ac": [
+"急いでしまい、この曲のゆったりしたゆれが消えています。",
+"It rushed, and the slow sway of this piece was lost."
+],
+"313da9637f": [
+"フレーズの終わりに、もう少しためがあると、さみしさが伝わります。",
+"A little more time at the ends of phrases would bring out the loneliness."
+],
+"e4babff8b5": [
+"強くなりすぎて、静かな曲の色が変わってしまいました。",
+"It grew too loud, and the quiet color of the piece changed."
+],
+"05789ea416": [
+"「ハレルヤ」",
+"Hallelujah"
+],
+"d0eabe0e63": [
+"ヘンデル オラトリオ《メサイア》より「ハレルヤ」",
+"Handel · Hallelujah from Messiah"
+],
+"6ff7f3e39f": [
+"G.F.ヘンデル（1741年）",
+"G. F. Handel · 1741"
+],
+"500f40d7a3": [
+"年末の演奏会でもおなじみの合唱曲。「ハーレルヤ」の短い呼びかけを、高い楽器と低い楽器がかけ合い、途中で全員が同じ旋律を力強く歌う。後半は「王の王」と長くのばす音が一段ずつ高くなり、一瞬の静けさのあと、堂々と終わる。",
+"A choral favorite, often heard at year-end concerts in Japan. High and low instruments trade short cries of “Hallelujah,” then everyone sings one melody in full voice. Later the long notes of “King of Kings” climb step by step, and after a moment of silence it ends in triumph."
+],
+"3842160c2c": [
+"バランス・音程・リズム",
+"Balance · pitch · rhythm"
+],
+"f334132ca8": [
+"「ハレルヤ」のかけ合い",
+"Trading “Hallelujah”"
+],
+"23fc4f647d": [
+"かけ合い",
+"Trading calls"
+],
+"58cae46a42": [
+"「王の王」（だんだん高く）",
+"“King of Kings” · climbing higher"
+],
+"71fdb17dd3": [
+"「王の王」",
+"“King of Kings”"
+],
+"eff3a035fa": [
+"終わりの「ハレルヤ」",
+"The final “Hallelujah”"
+],
+"d017782d6f": [
+"少し重たく、「ハレルヤ」の呼びかけがはずみません。",
+"It was a little heavy, and the calls of “Hallelujah” did not bounce."
+],
+"cad921fa7f": [
+"「王の王」が一段ずつ高くなるのに、大きさが変わりません。上がるたびに広げましょう。",
+"“King of Kings” climbs step by step, but the volume stayed the same. Open up a little more each time."
+],
+"ae8e3af92b": [
+"「王の王」のふくらみに、大きな広がりがありました。",
+"“King of Kings” swelled and opened out wonderfully."
+],
+"2a01e09ab8": [
+"「アイネ・クライネ・ナハトムジーク」",
+"Eine kleine Nachtmusik"
+],
+"1372ae5186": [
+"モーツァルト 「アイネ・クライネ・ナハトムジーク」第1楽章より",
+"Mozart · Eine kleine Nachtmusik, from movement I"
+],
+"90686ccc3c": [
+"W.A.モーツァルト（1787年）",
+"W. A. Mozart · 1787"
+],
+"7d50ec39cb": [
+"題名は「小さな夜の音楽」という意味。だれもが聞いたことのある元気な呼びかけで始まり、はずむ旋律とやさしい旋律が入れかわる。音は軽く、つぶはそろえて。大きい所と小さい所を、ぱっと切りかえるのが聞かせどころ。",
+"The title means “a little night music.” It opens with a lively call everyone knows, then bouncing and gentle melodies take turns. Keep the sound light and the notes even. The quick switches between loud and soft are the highlight."
+],
+"e36c5931ff": [
+"リズム・音程・バランス",
+"Rhythm · pitch · balance"
+],
+"cc6ba72de6": [
+"元気な呼びかけ",
+"A lively call"
+],
+"acf13eb452": [
+"やさしい旋律",
+"A gentle melody"
+],
+"b4a808a351": [
+"終わり（にぎやかに）",
+"Ending · bright and busy"
+],
+"ade7a05848": [
+"元気な呼びかけのはずなのに、少し眠たく聞こえます。",
+"The lively call sounded a little sleepy."
+],
+"6edcfa48f0": [
+"テンポがゆれすぎて、モーツァルトの軽さがなくなっています。",
+"The tempo swayed too much, and Mozart's lightness was lost."
+],
+"7b9fd17cde": [
+"大きい所と小さい所の差が、もっとはっきりほしい曲です。",
+"This piece needs a clearer difference between loud and soft."
+],
+"1fbf0faf1b": [
+"「トルコ行進曲」",
+"Turkish March"
+],
+"b060ab3323": [
+"モーツァルト ピアノソナタ第11番より「トルコ行進曲」",
+"Mozart · Turkish March from Piano Sonata No. 11"
+],
+"39378ace0d": [
+"W.A.モーツァルト（1783年）",
+"W. A. Mozart · 1783"
+],
+"3557dee501": [
+"ピアノの発表会でおなじみの名曲。くるくる回る細かい旋律と、トルコの軍楽隊をまねた、にぎやかな行進がかわるがわる出てくる。木管の指さばきと、大太鼓・シンバル・トライアングルの息の合ったリズムが見せどころ。",
+"A favorite at piano recitals. A whirling melody of tiny notes takes turns with a noisy march that imitates a Turkish military band. Watch for the woodwinds' quick fingers and the tight rhythm of bass drum, cymbals and triangle."
+],
+"3f183c8c6a": [
+"リズム・音程・音色",
+"Rhythm · pitch · tone"
+],
+"aaf0773901": [
+"くるくる回る旋律と行進",
+"Whirling melody and march"
+],
+"7ec63df997": [
+"回る旋律",
+"Whirling melody"
+],
+"a1ec9d7cd6": [
+"走る木管",
+"Racing woodwinds"
+],
+"20403a086e": [
+"にぎやかな行進と終わり",
+"Noisy march and ending"
+],
+"5fe0ac09a3": [
+"急ぎすぎて、細かい音のつぶがつぶれています。",
+"It was too fast, and the tiny notes ran together."
+],
+"5912339d75": [
+"行進曲なので、拍はまっすぐ進めたいところです。",
+"This is a march, so the beat should walk straight ahead."
+],
+"b5261bf584": [
+"行進の所でぱっと明るくなり、軍楽隊が目の前に現れたようでした。",
+"The march burst into light, as if a military band had appeared before us."
+],
+"b5e50d9925": [
+"「怒りの日」",
+"Dies irae"
+],
+"6bc4eaa0d0": [
+"モーツァルト 《レクイエム》より「怒りの日」",
+"Mozart · Dies irae from the Requiem"
+],
+"92934f8b52": [
+"W.A.モーツァルト（1791年）",
+"W. A. Mozart · 1791"
+],
+"866558c480": [
+"モーツァルトが最後に書いた曲《レクイエム》の中で、いちばん激しい音楽。合唱のさけぶような和音のまわりを、細かい音がうずをまくようにかけめぐる。後半は、低い楽器の「ふるえ」と高い楽器の答えがぶつかり合い、最後まで一気に走りぬける。",
+"The fiercest music in the Requiem, the last work Mozart wrote. Tiny notes swirl around the shouting chords of the choir. In the second half, the “trembling” of the low instruments clashes with answers from the high ones, and it races to the end without a break."
+],
+"aaf69d1166": [
+"さけぶような合唱",
+"A shouting choir"
+],
+"eb79305d49": [
+"さけぶ合唱",
+"Shouting choir"
+],
+"1a98b37fd6": [
+"低い「ふるえ」と答え",
+"Low “trembling” and answers"
+],
+"daa309ed9e": [
+"ふるえと答え",
+"Trembling and answers"
+],
+"7924e011e8": [
+"終わりまで一気に",
+"Racing to the end"
+],
+"ac42ec0edd": [
+"はじめの勢いが弱まって、「怒り」が伝わりにくくなっています。",
+"The opening energy faded, so the “wrath” was hard to feel."
+],
+"31f2a896b9": [
+"低い「ふるえ」と高い答えの、強さの差がもっとほしいところです。",
+"The low “trembling” and the high answers need a bigger difference in strength."
+],
+"07b3bd6ae0": [
+"テンポがゆれて、最後まで走りぬける緊張がとぎれました。",
+"The tempo wavered, and the tension of the race to the end broke."
+],
+"6faa388d7f": [
+"「運命」",
+"Beethoven's Fifth"
+],
+"de3e11ba23": [
+"ベートーヴェン 交響曲第5番「運命」第1楽章より",
+"Beethoven · Symphony No. 5, from movement I"
+],
+"6b5651091f": [
+"L.v.ベートーヴェン（1808年）",
+"L. van Beethoven · 1808"
+],
+"164a83dce8": [
+"「ジャジャジャジャーン」の4つの音で始まる、世界でいちばん有名な交響曲。たった4つの音が、いろいろな楽器に次々と受け渡され、積み重なって大きくなっていく。だれか一人でも数えまちがえると止まってしまう、集中力の曲。",
+"The most famous symphony in the world, opening with four notes: da-da-da-DUM. Those four notes pass from instrument to instrument, pile up and grow. If even one player miscounts, it all falls apart. A test of concentration."
+],
+"23c388636a": [
+"「ジャジャジャジャーン」",
+"Da-da-da-DUM"
+],
+"d50c1f869e": [
+"始まり",
+"Opening"
+],
+"bc520c1c8d": [
+"ホルンの呼びかけと、やさしい旋律",
+"Horn call and gentle melody"
+],
+"adcc18a403": [
+"終わり（もう一度4つの音）",
+"Ending · the four notes again"
+],
+"7b08f19673": [
+"4つの音のあとの、前へ進む勢いが足りません。",
+"After the four notes, it needed more drive."
+],
+"f9b61bd994": [
+"急に小さく、急に大きく、という切りかえがはっきりしないと、この曲の緊張感が出ません。",
+"Without clear switches between sudden soft and sudden loud, the tension of this piece is lost."
+],
+"3492996dec": [
+"のばす音の前後でゆれすぎて、拍がわかりにくくなっています。",
+"It swayed too much around the held notes, and the beat became hard to follow."
+],
+"d170797343": [
+"バロック",
+"Baroque"
+],
+"af0459eb5b": [
+"古典派",
+"Classical"
+],
+"757c7dd868": [
+"ロマン派",
+"Romantic"
+],
+"d2767a8118": [
+"近代",
+"Modern"
+],
+"998de29dd5": [
+"1750年ごろまで",
+"Until about 1750"
+],
+"7bbae902da": [
+"1750〜1820年代",
+"1750s–1820s"
+],
+"ad42e37777": [
+"1820〜1890年代",
+"1820s–1890s"
+],
+"63b41e9884": [
+"1890年ごろから",
+"From about 1890"
+],
+"2e50f2b58f": [
+"行進曲",
+"Marches"
+],
+"8a80bdba8f": [
+"交響曲・組曲",
+"Symphonies and suites"
+],
+"99672cd618": [
+"オペラ・劇の音楽",
+"Opera and theater"
+],
+"6ef545fbda": [
+"バレエ・踊り",
+"Ballet and dance"
+],
+"4a9ffde46c": [
+"合唱の曲",
+"Choral music"
+],
+"61db402c66": [
+"ピアノ・弦楽の曲",
+"Piano and strings"
+],
+"a3a61975e1": [
+"時代",
+"Era"
+],
+"1655876924": [
+"種類",
+"Type"
+],
+"e6e13f69af": [
+"まだの曲",
+"New to us"
+],
+"ffe26b910f": [
+"反対の順",
+"Reverse order"
+],
+"963f71bec6": [
+"曲の並べ方",
+"Sort pieces"
+],
+"4a89676c3e": [
+"まだ吹いていない曲",
+"Pieces we haven't played yet"
+],
+"b5b2956f0b": [
+"吹いたことがある曲",
+"Pieces we've played"
+],
+"381323cc78": [
+"部の得意に合う曲",
+"Pieces that fit the band"
+],
+"6712dfc4b6": [
+"ほかの曲",
+"Other pieces"
+],
+"be034a5798": [
+"部の得意に合う",
+"Fits the band"
+],
+"2cbab64d9b": [
+"吹いたことがある",
+"Played before"
+],
+"99f0752dc0": [
+"これまでの最高：{0}（{1}年度）",
+"Best so far: {0} ({1})"
+],
+"50310aa8c0": [
+"難しさ {0}",
+"Difficulty {0}"
+],
+"d3184dc641": [
+"難しさ {0}/5",
+"Difficulty {0}/5"
+],
+"3ce8ba4a6d": [
+"これまで",
+"So far"
+],
+"7f75fd8d1f": [
+"吹いた曲",
+"Played"
+],
+"e6cc2d0c95": [
+"今年の目標：",
+"This year's goal:"
+],
+"a6850806e2": [
+"県大会で金賞",
+"Gold at prefecturals"
+],
+"00dc9b93e9": [
+"県の代表",
+"Advance from prefecturals"
+],
+"031d9acd70": [
+"部員{0}人でA部門へ",
+"Division A with {0} players"
+],
+"cd4fd496cf": [
+"支部大会で金賞",
+"Gold at regionals"
+],
+"d6af0057e4": [
+"全国大会へ",
+"On to nationals"
+],
+"44f1df927a": [
+"まだ吹いていない曲で金賞",
+"Gold with a new piece"
+],
+"fe5bed6a59": [
+"自由曲を1曲えらぶ",
+"Choose one free piece"
+],
+"49fc74fe3d": [
+"選曲の説明",
+"About choosing music"
+],
+"313d9a0826": [
+"次の本番まで",
+"To next stage"
+],
+"5ef74bf65c": [
+"朝野先生にまかせる",
+"Leave it to Ms. Asano"
+],
+"d913da82a4": [
+"次の本番まで、まとめて進める。そのあいだの、できごと・相談・行事の答えは、朝野先生が決める。練習は、部の方針どおり。もう一度押すと進む。",
+"Advance straight to the next performance. Until then, Ms. Asano answers events, chats and outings for you. Practice follows the band's plan. Press again to go."
+],
+"1c4727b942": [
+"朝野先生が決めたこと",
+"What Ms. Asano decided"
+],
+"225550ae64": [
+"進む",
+"Continue"
 ],
 "23d72c974d": [
 "フルートやダブルリード",

@@ -59,6 +59,9 @@ const d=adv('consult'),v=consultView(d);states.done=resolveConsult(d,v.choices[0
    const found={};U.lineup=false;
    for(const k in states){commit(structuredClone(states[k]));U.onboarding={club:onboardingClub(S),active:k==='fresh',heard:true};renderAll();refreshNow();
     for(const tab of (k==='week'?['week','play','members','log']:['week'])){setTab(tab);if(k==='aud'){document.querySelector('[data-act="lineupopen"]')?.click();await wait(500);}await wait(250);
+     // 選曲の一覧は、たたんだままと、全部開いたところ（並べ方5通り）の両方を見る
+     if(k==='choose')for(const m of ['level','era','kind','fresh','fit']){pieceSort.mode=m;renderPieceList();await wait(160);for(const x of scan())(found[x]=found[x]||[]).push('choose/'+m);for(const c of document.querySelectorAll('.pcard.fold')){c.toggleAttribute('data-open',true);c.querySelector('.piece-body').hidden=false;}}
+     if(tab==='log'){document.querySelector('[data-logview="ach"]').click();await wait(200);for(const x of scan())(found[x]=found[x]||[]).push('week/ach');document.querySelector('[data-logview="diary"]').click();await wait(100);}
      document.querySelectorAll('.app details').forEach(d=>{if(d.checkVisibility())d.open=true;});await wait(350);
      if(tab==='members'){const m=S.members.find(m=>m.grade===3&&m.seat);if(m){U.sel=m.id;placeCard('roster');renderSelectors();renderMemberCard();renderRoster();await wait(300);document.querySelectorAll('#memberCard details').forEach(d=>d.open=true);await wait(200);}}
      for(const x of scan()){(found[x]=found[x]||[]).push(k+'/'+tab);}

@@ -150,7 +150,7 @@
   const horn = (i, ln) => [...plan('hn', i, 31, 'T T T H T T T T'), cm(ln, 117, 123), ...plan('hn', i, 41, HN_C)];
 
   addPiece({
-    id: 'suite1', readDifficulty: 3,
+    id: 'suite1', readDifficulty: 3, year: 1909, era: 'modern', kind: 'symphony',
     title: '第1組曲「シャコンヌ」',
     full: 'ホルスト 吹奏楽のための第1組曲 変ホ長調 より「シャコンヌ」',
     composer: 'G.ホルスト（1909年）',

@@ -164,7 +164,7 @@
   const bars = (from, to, fn) => each(from, to, 2, (b, k) => fn(b, k));
 
   addPiece({
-    id: 'stars', readDifficulty: 3,
+    id: 'stars', readDifficulty: 3, year: 1896, era: 'modern', kind: 'march',
     title: '「星条旗よ永遠なれ」',
     full: 'スーザ 行進曲「星条旗よ永遠なれ」',
     composer: 'J.P.スーザ（1896年）',

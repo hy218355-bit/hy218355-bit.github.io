@@ -48,5 +48,5 @@ now=1200;click();assert.ok(sheet.open,'続けて押した指では閉じない')
 // Escape で閉じても同じ
 run('FX.on=false');now=3000;run(`openWeekGrowth(b,1,()=>toasts.push('d'))`);assert.match(sheet.innerHTML,/今週の練習の成果/);sheet.close();assert.equal(run('FX.hold'),false);assert.equal(run('toasts.length'),3);
 // つなぎ：進めるボタンの両方から開き、演出は hold を見て待つ。開いた週は、今週の画面の成果をたたむ
-assert.equal((ui.match(/U\.weekRes\.seen = openWeekGrowth\(b0/g)||[]).length,2);assert.match(fx,/if\(!FX\.on && !FX\.hold\) fxNext\(\)/);assert.match(ui,/r\.seen \? `<details class="weekres">/);assert.match(html,/<dialog class="week-growth" id="weekGrowth"/);
+assert.equal((ui.match(/U\.weekRes\.seen = openWeekGrowth\(b0/g)||[]).length,3);assert.match(fx,/if\(!FX\.on && !FX\.hold\) fxNext\(\)/);assert.match(ui,/r\.seen \? `<details class="weekres">/);assert.match(html,/<dialog class="week-growth" id="weekGrowth"/);
 console.log('1週間のあとの育ったところ：本当の伸びと同じ／ランクの中の位置／伸びなければ出さない／演出は閉じるまで待つ／数字なし：確認済み');

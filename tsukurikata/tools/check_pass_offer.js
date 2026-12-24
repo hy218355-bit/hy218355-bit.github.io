@@ -53,8 +53,9 @@ PASS.owned=false;log.length=0;passBuy();onPiecePass({owned:true,result:'ok'});as
 `,ctx);
 // 画面側：案内カードは選曲の、鍵のついた曲の前だけ。聴きはじめに開くのも選曲のときだけ
 const ui=read('js/ui.js');
-assert.equal(ui.split('passOfferCard(').length-1,1,'案内カードを置くのは選曲の1か所だけ');
-assert.ok(/locked && ids\.length \? passOfferCard\(\)/.test(ui));
+assert.equal(ui.split('passOfferCard(').length-1,0,'案内カードを置くのは選曲の一覧だけ');
+const list=read('js/piece-list.js'),listHtml=list.slice(list.indexOf('function pieceListHtml'),list.indexOf('function renderPieceList'));
+assert.equal(list.split('passOfferCard(').length-1,2);assert.equal(listHtml.split('offered = true, passOfferCard()').length-1,2,'一覧の中に1枚だけ');
 assert.ok(ui.includes("if(starting && S.phase === 'choose' && pieceLocked(b.dataset.pid)) passOpen(b.dataset.pid);"));
 assert.equal(ui.split('passOpen(').length-1,1);
 // 16言語に訳がある

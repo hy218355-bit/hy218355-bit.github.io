@@ -158,7 +158,7 @@
   const hits = (fam, i) => [pad(fam + 'H', 74, 76, i), pad(fam + 'H', 90, 92, i)];
 
   addPiece({
-    id: 'polovtsian', readDifficulty: 4,
+    id: 'polovtsian', readDifficulty: 4, year: 1890, era: 'romantic', kind: 'dance',
     title: '「ダッタン人の踊り」',
     full: 'ボロディン 歌劇《イーゴリ公》より「ダッタン人の踊り」',
     composer: 'A.ボロディン（1890年）',

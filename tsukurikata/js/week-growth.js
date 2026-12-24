@@ -28,15 +28,22 @@ function growBar(x){
   const to = rankPlace(x.v) * 100, from = x.up ? 0 : Math.min(rankPlace(x.a) * 100, to), gap = x.n ? Math.max(to - from, 7) : 0, left = Math.max(0, Math.min(from, 100 - gap));
   return `<span class="gw-bar" data-was="${(rankPlace(x.a) * 100).toFixed(1)}"${x.up ? ' data-up' : ''}><i class="base" style="width:${left.toFixed(1)}%"></i><i class="gain" style="left:${left.toFixed(1)}%;width:${gap.toFixed(1)}%"></i></span>`;
 }
-function weekGrowthHtml(g, n){
+// 朝野先生にまかせて進めたとき（ui.js の deputy）：先生が決めたことを、本人の顔とひと言で
+const DEPUTY_KIND = {episode: 'できごと', consult: '相談', outing: '行事'};
+function deputyDone(done){
+  const row = x => { const ms = x.ids.map(id => S.members.find(m => m.id === id)).filter(Boolean);
+    return ms.length ? `<li><span class="gw-faces">${ms.slice(0, 3).map(m => memberFace(m, 36)).join('')}</span><span><small>${DEPUTY_KIND[x.kind]}</small><b>${esc(x.label)}</b></span></li>` : ''; };
+  return done.length ? `<h3>朝野先生が決めたこと</h3><ul class="gw-done">${done.map(row).join('')}</ul>` : '';
+}
+function weekGrowthHtml(g, n, done = []){
   // 低い画面では1段だけにして、送らなくても見えるようにする
-  const most = narrow.matches ? innerHeight < 740 ? 3 : 6 : innerHeight < 860 ? 5 : 10, shown = g.people.slice(0, most), more = g.people.length - shown.length;
+  const most = narrow.matches ? innerHeight < 740 ? 3 : 6 : innerHeight < 860 ? 5 : 10, shown = g.people.slice(0, done.length ? Math.min(most, 3) : most), more = g.people.length - shown.length;
   return `<div class="gw-sheet"><h2 id="weekGrowthTitle">${n > 1 ? `この${n}週の練習の成果` : '今週の練習の成果'}</h2><div class="gw-body">
     <div class="gw-band">${g.rows.map(x => `<div class="gw-row${x.up ? ' up' : ''}"><span class="nm">${x.l}</span>${growMarks(x.n)}${rankBadge(x.v)}${growBar(x)}</div>`).join('')}</div>
     ${shown.length ? `<h3>よく伸びた</h3><div class="gw-people">${shown.map(x => `<div class="gw-person${x.up ? ' up' : ''}">${memberFace(x.m, 56, {mood: x.up ? 'joy' : 'normal'})}<b>${esc(x.m.name)}</b><small>${x.l}${growMarks(x.n)}</small>
       <span class="gw-ranks">${x.up ? `${rankBadge(x.a)}<i class="chg-to" aria-hidden="true"></i>` : ''}${rankBadge(x.v)}</span>${growBar(x)}</div>`).join('')}</div>` : ''}
-    ${more > 0 ? `<p class="gw-more">ほか${more}人も</p>` : ''}</div>
-    <div class="gw-foot"><button class="btn primary" type="button" data-gw="next">次の週へ</button></div></div>`;
+    ${more > 0 ? `<p class="gw-more">ほか${more}人も</p>` : ''}${deputyDone(done)}</div>
+    <div class="gw-foot"><button class="btn primary" type="button" data-gw="next">${n > 1 ? '進む' : '次の週へ'}</button></div></div>`;
 }
 // 棒を前の位置から伸ばす。ランクが上がった棒は、いちど端まで行ってから次のランクへ
 function weekGrowthMove(d){
@@ -51,11 +58,11 @@ function weekGrowthMove(d){
   });
 }
 // 見せたら true。月の扉やカットインは、閉じてから始める（fx.js の FX.hold）
-function openWeekGrowth(b, n = 1, after = null){
+function openWeekGrowth(b, n = 1, after = null, done = []){
   const d = document.querySelector('#weekGrowth'), g = U.fxMode === 'off' ? null : weekGrowth(b, S);
   if(!g || !d){ after && setTimeout(after); return false; }
   GROW.after = after; GROW.openedAt = performance.now(); FX.hold = true;
-  d.innerHTML = weekGrowthHtml(g, n);
+  d.innerHTML = weekGrowthHtml(g, n, done);
   hideTip(); if(!d.open) d.showModal();
   d.querySelector('.gw-body').scrollTop = 0;
   d.querySelector('[data-gw]').focus({preventScroll: true});
