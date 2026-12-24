@@ -12,6 +12,8 @@ final class GameViewController: UIViewController {
     private let tapFeedback = UIImpactFeedbackGenerator(style: .light)
     private let resultFeedback = UINotificationFeedbackGenerator()
     private var audioPlaying = false
+    /// ほかのアプリやホーム画面へ移ったか。戻ったときに音の準備をやり直す
+    private var wentAway = false
     private var audioObservers: [NSObjectProtocol] = []
     /// 録音の保存：ページから少しずつ届く WAV をためておく
     private var incoming: (id: String, url: URL, handle: FileHandle)?
@@ -151,7 +153,7 @@ final class GameViewController: UIViewController {
         for observer in audioObservers { NotificationCenter.default.removeObserver(observer) }
     }
 
-    /// 再生中のsetCategory・setActiveはWebKitを中断させるため、ページを開く前だけ行う。
+    /// 再生中のsetCategory・setActiveはWebKitを中断させるため、ページの音がないとき（開く前と、renewAudioで閉じたあと）だけ行う。
     private func prepareAudioSession() {
         let session = AVAudioSession.sharedInstance()
         do {
@@ -178,25 +180,44 @@ final class GameViewController: UIViewController {
         webView.evaluateJavaScript("if(typeof E!=='undefined' && E.ac && E.pb && !E.pb.ended && E.ac.state!=='running'){E.ac.resume().catch(function(e){nativePost({type:'log',msg:'audio resume: '+e.message});});}", completionHandler: nil)
     }
 
+    /// 離れて戻ったときや電話のあと：ページの音を閉じる → 音の準備をやり直す → ページが新しく作る（続きから鳴らす）。
+    /// この順番なら、鳴っている音を準備のやり直しで切ることがない。
+    private func renewAudio(reason: String, play: Bool) {
+        webView.evaluateJavaScript("typeof audioLeave==='function' && audioLeave()") { [weak self] _, _ in
+            guard let self, UIApplication.shared.applicationState != .background else { return }
+            self.prepareAudioSession()
+            self.logAudioState(reason: reason)
+            self.webView.evaluateJavaScript("typeof audioBack==='function' && audioBack(\(play))", completionHandler: nil)
+        }
+    }
+
     private func observeAudioSession() {
         let center = NotificationCenter.default
         audioObservers.append(center.addObserver(forName: UIApplication.didBecomeActiveNotification, object: nil, queue: .main) { [weak self] _ in
-            guard let self, self.audioPlaying else { return }
-            self.resumeWebAudio(reason: "foreground")
+            guard let self else { return }
+            if self.wentAway {
+                self.wentAway = false
+                self.renewAudio(reason: "return", play: true)
+            } else if self.audioPlaying {
+                self.resumeWebAudio(reason: "foreground")
+            }
+        })
+        audioObservers.append(center.addObserver(forName: UIApplication.didEnterBackgroundNotification, object: nil, queue: .main) { [weak self] _ in
+            self?.wentAway = true
         })
         audioObservers.append(center.addObserver(forName: AVAudioSession.interruptionNotification, object: nil, queue: .main) { [weak self] notice in
-            guard let self, self.audioPlaying,
+            guard let self, UIApplication.shared.applicationState == .active, !self.wentAway,
                   let kind = notice.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt,
                   kind == AVAudioSession.InterruptionType.ended.rawValue else { return }
             let options = AVAudioSession.InterruptionOptions(rawValue: notice.userInfo?[AVAudioSessionInterruptionOptionKey] as? UInt ?? 0)
-            // 電話などが終わり、システムから再開を許された場合だけ戻す。
-            if options.contains(.shouldResume), UIApplication.shared.applicationState == .active {
-                self.resumeWebAudio(reason: "interruption")
+            // 電話などが終わったとき、ページの音が止められていたら作り直す。続きを鳴らすのは、システムから再開を許された場合だけ。
+            self.webView.evaluateJavaScript("typeof audioBroken==='function' && audioBroken()") { [weak self] broken, _ in
+                if (broken as? Bool) == true { self?.renewAudio(reason: "interruption", play: options.contains(.shouldResume)) }
             }
         })
         audioObservers.append(center.addObserver(forName: AVAudioSession.mediaServicesWereResetNotification, object: nil, queue: .main) { [weak self] _ in
-            guard let self, self.audioPlaying, UIApplication.shared.applicationState == .active else { return }
-            self.resumeWebAudio(reason: "media-reset")
+            guard let self, UIApplication.shared.applicationState == .active else { return }
+            self.renewAudio(reason: "media-reset", play: true)
         })
     }
 

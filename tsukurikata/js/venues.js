@@ -42,10 +42,11 @@ const POSITIONS = [
 ];
 const POSITION = Object.fromEntries(POSITIONS.map(p => [p.id, p]));
 
-const IR_CACHE = new WeakMap();
+// 作った響きは、サンプリング周波数ごとに覚える。音のしくみを作り直しても（audio-return.js）、同じものを使い回せる
+const IR_CACHE = new Map();
 function makeIR(ac, v){
-  let cache = IR_CACHE.get(ac);
-  if(!cache){ cache = {}; IR_CACHE.set(ac, cache); }
+  let cache = IR_CACHE.get(ac.sampleRate);
+  if(!cache){ cache = {}; IR_CACHE.set(ac.sampleRate, cache); }
   if(cache[v.id]) return cache[v.id];
   const sr = ac.sampleRate;
   const len = Math.ceil(sr * Math.min(4.5, v.rt * 1.25 + v.pre + 0.1));
@@ -119,15 +120,16 @@ function loadVenueIRs(base){
   })().catch(e => { VIR.error = e; });
   return VIR.loading;
 }
-const VIR_CACHE = new WeakMap();
+const VIR_CACHE = new Map();
 // その会場・位置の響きを、再生環境のサンプリング周波数でデコードして返す。まだなら null を返し、できたら onReady を呼ぶ
 function venueIR(ac, vid, pos, onReady){
   const key = vid + '_' + pos;
-  let c = VIR_CACHE.get(ac);
-  if(!c){ c = {}; VIR_CACHE.set(ac, c); }
+  let c = VIR_CACHE.get(ac.sampleRate);
+  if(!c){ c = {}; VIR_CACHE.set(ac.sampleRate, c); }
   if(c[key] && c[key].buf) return c[key].buf;
-  if(!c[key] && VIR.man && VIR.raw[key]){
-    c[key] = {};
+  // 開いている途中で音のしくみを閉じた分は、新しいほうで開き直す
+  if((!c[key] || c[key].ac !== ac) && VIR.man && VIR.raw[key]){
+    c[key] = {ac};
     decodeBuf(ac, VIR.raw[key].slice(0)).then(buf => {
       const sr = buf.sampleRate, info = VIR.man.venues[vid][pos];
       // MP3の頭の無音は環境で違うので、書き出し時に入れた目印のクリックから位置を合わせる
@@ -138,7 +140,7 @@ function venueIR(ac, vid, pos, onReady){
       const n = Math.max(1, Math.min(Math.round(info.len * sr), buf.length - start));
       const out = ac.createBuffer(2, n, sr);
       for(let ch = 0; ch < 2; ch++) out.copyToChannel(buf.getChannelData(Math.min(ch, buf.numberOfChannels - 1)).subarray(start, start + n), ch);
-      c[key].buf = out;
+      c[key] = {ac, buf: out};
       if(onReady) onReady();
     }, () => { c[key].error = true; });
   }

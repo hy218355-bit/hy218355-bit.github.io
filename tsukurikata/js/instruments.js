@@ -113,15 +113,15 @@ function periodicWave(ac, name, midi){
   }
   return c[key];
 }
-const NOISE_CACHE = new WeakMap();
+const NOISE_CACHE = new Map();
 function noiseBuf(ac){
-  let b = NOISE_CACHE.get(ac);
+  let b = NOISE_CACHE.get(ac.sampleRate);
   if(!b){
     b = ac.createBuffer(1, ac.sampleRate * 2, ac.sampleRate);
     const d = b.getChannelData(0);
     let s = 12345;
     for(let i = 0; i < d.length; i++){ s = (s * 1103515245 + 12345) & 0x7fffffff; d[i] = s / 0x3fffffff - 1; }
-    NOISE_CACHE.set(ac, b);
+    NOISE_CACHE.set(ac.sampleRate, b);
   }
   return b;
 }

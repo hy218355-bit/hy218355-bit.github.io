@@ -257,7 +257,7 @@ function cdLevelAt(y, height){
 }
 const cdBig = text => { $('#cdBig').textContent = text; };
 function cdTap(e){
-  if(CD.phase !== 'count' && CD.phase !== 'play') return;
+  if(CD.phase !== 'count' && CD.phase !== 'play' || !E.ac) return;
   if(e.isPrimary===false||(e.pointerType==='mouse'&&e.button!==0))return;
   e.preventDefault();
   const now = E.ac.currentTime, tapped = cdInputTime(e,now);
@@ -455,7 +455,7 @@ function playRecording(rec, label, onEnd = null, onWaitCancel = null){
   stopPlay();
   setVenue(rec.venue);
   const perf = recPerf(rec);
-  const opts = rec.conduct ? {clock: BeatClock.fromSaved(rec.conduct.ev, E.ac.currentTime + 0.3, rec.conduct.taps, rec.conduct.step), lv: rec.conduct.lv} : {};
+  const opts = rec.conduct ? {clock: BeatClock.fromSaved(rec.conduct.ev, E.ac.currentTime + 0.3, rec.conduct.taps, rec.conduct.step), lv: rec.conduct.lv, saved: rec.conduct} : {};
   playPerf(perf, label, onEnd, opts, onWaitCancel);
 }
 // 録音の中の、ひとりの部員の音だけを聴く（鳴り終わったら全員に戻す）

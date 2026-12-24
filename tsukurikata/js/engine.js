@@ -46,10 +46,8 @@ class Engine {
     this.ac = null; this.chain = null; this.pb = null;
     this.venueId = 'room'; this.posId = 'center';
     this.solo = {type: 'all'};
-    // iPhoneで別のアプリから戻ったときや電話のあと、止められた音を再開する
-    const wake = () => { if(this.ac && this.ac.state !== 'running' && this.pb && !this.pb.ended) this.ac.resume(); };
-    document.addEventListener('visibilitychange', () => { if(!document.hidden) wake(); });
-    document.addEventListener('touchend', wake, {passive: true});
+    // 電話などに止められた印。このしくみは起こし直しても無音のことがあるので、次に鳴らす前に作り直す（audio-return.js）
+    this.broken = false;
   }
   ensure(){
     if(this.ac) return true;
@@ -59,7 +57,11 @@ class Engine {
     try{ if(navigator.audioSession) navigator.audioSession.type = 'playback'; }catch(e){}
     this.ac = new AC({latencyHint: 'playback'});
     // アプリでは、音のしくみが止まった・動いたをログに出す（実機で音が止まる原因を調べるため。画面には出さない）
-    if(window.TSUKURIKATA_NATIVE) this.ac.onstatechange = () => nativePost({type: 'log', msg: `audio ${this.ac.state} t=${this.ac.currentTime.toFixed(2)}`});
+    const ac = this.ac;
+    ac.onstatechange = () => {
+      if(ac.state === 'interrupted') this.broken = true;
+      if(window.TSUKURIKATA_NATIVE) nativePost({type: 'log', msg: `audio ${ac.state} t=${ac.currentTime.toFixed(2)}`});
+    };
     this.chain = new VenueChain(this.ac);
     this.chain.set(this.venueId, this.posId, 0);
     return true;
@@ -68,6 +70,7 @@ class Engine {
   // 音のしくみ（AudioContext）は、指を離したとき・タップしたときに作る（触れた瞬間（pointerdown）はまだ操作と見なされず、
   // そこで作ると、止まったままになって音が出なかった）
   unlock(){
+    if(this.broken && !(this.pb && !this.pb.ended)) this.drop();
     if(!this.ensure()) return;
     if(this.ac.state !== 'running') this.ac.resume();
     if(this.unlocked) return;
@@ -75,6 +78,16 @@ class Engine {
     const src = this.ac.createBufferSource(); src.buffer = this.ac.createBuffer(1, 1, this.ac.sampleRate);
     src.connect(this.ac.destination); src.start(0);
   }
+  // 音のしくみを閉じて捨てる。次に鳴らすときに、新しく作られる
+  drop(){
+    const ac = this.ac; if(!ac) return;
+    if(this.pb){ this.pb.abandon(); this.pb = null; }
+    this.ac = this.chain = this.clap = null; this.unlocked = this.broken = false;
+    ac.onstatechange = null;
+    try{ ac.close()?.catch?.(() => {}); }catch(e){}
+  }
+  // 鳴らし始めてからの、実際の秒
+  elapsed(){ return this.pb && this.ac ? this.ac.currentTime - this.pb.T0 : 0; }
   setVenue(id){ this.venueId = id; if(this.chain) this.chain.set(id, this.posId); }
   setPosition(id){
     this.posId = id;
@@ -315,8 +328,10 @@ class Playback {
   constructor(engine, perf, onEnd, opts = {}){
     const ac = this.ac = engine.ac;
     this.engine = engine; this.perf = perf; this.onEnd = onEnd;
+    this.opts = opts;
     this.conducted = !!opts.clock;
-    this.T0 = this.conducted ? opts.clock.t0 : ac.currentTime + 0.25;
+    // opts.at：続きから鳴らすときの、はじめからの秒。はじまりの時刻を、そのぶん前に置く
+    this.T0 = this.conducted ? opts.clock.t0 : ac.currentTime + 0.25 - (opts.at || 0);
     this.clock = opts.clock || PhraseClock.of(perf, this.T0);
     // 聴くときの音量（採点には関わらない）：曲ごとの大きさをそろえる倍率（outGain）と、人数の少ない部の上乗せ。
     // 5人の部は39人の部より 9dB ほど小さいが、録音のマイクを近づけるように、差を 4dB ほどにして聴かせる（部が大きくなると音も大きくなるのは残す）
@@ -343,6 +358,7 @@ class Playback {
     for(const ids of Object.values(byPart)) ids.sort().forEach((id, i) => { this.rank[id] = i; });
     this.hits = perf.hits;
     this.hi = 0;
+    if(opts.at) this.skipTo(ac.currentTime + 0.05);
     // 部員ごとの出口：ソロ用の音量 → 座席の左右
     const seatOf = {};
     for(const n of perf.notes) seatOf[n.mid] = n.seat;
@@ -367,7 +383,7 @@ class Playback {
     }
     this.applySolo(engine.solo, true);
     // 指揮した録音：振りの大きさ（全体の音量）の変化
-    if(opts.lv) for(const [t, g] of opts.lv) this.setLevel(g, this.T0 + t);
+    if(opts.lv) for(const [t, g] of opts.lv) this.setLevel(g, Math.max(0, this.T0 + t));
     this.pump();
     this.timer = setInterval(() => this.pump(), 60);
     this.ended = false;
@@ -380,8 +396,8 @@ class Playback {
     input.connect(node);node.connect(dest);this.listenOutputs.push(node);
     if(!this.listenLive){
       const points=[...curve.filter(([b])=>b>pf.from&&b<pf.to),[pf.to,interp(curve,pf.to)]];
-      node.gain.setValueAtTime(this.listenValue,this.T0);
-      for(const [b,v]of points)node.gain.linearRampToValueAtTime(v,this.clock?this.clock.timeOf(b):this.T0+pf.b2t(b));
+      node.gain.setValueAtTime(this.listenValue,Math.max(0,this.T0));
+      for(const [b,v]of points)node.gain.linearRampToValueAtTime(v,Math.max(0,this.clock?this.clock.timeOf(b):this.T0+pf.b2t(b)));
     }
   }
   updateListeningGain(){
@@ -393,6 +409,14 @@ class Playback {
     }
     if(b>=this.listenCurve[this.listenCurve.length-1][0])this.listenDone=true;
   }
+  // 時刻 t より前に始まる音は、もう鳴らし終えたことにする
+  skipTo(t){
+    const past = n => this.T0 + this.warp(n).t < t;
+    for(const q of this.queues) while(q.i < q.list.length && past(q.list[q.i])) q.i++;
+    while(this.hi < this.hits.length && past(this.hits[this.hi])) this.hi++;
+  }
+  // 音のしくみごと捨てるとき：予約を止めるだけで、音量などには触らない
+  abandon(){ this.ended = true; clearInterval(this.timer); }
   warp(n){ return n && this.clock ? warpNote(n, this.clock, this.perf, this.T0) : n; }
   // 指揮の振りの大きさ（全体の音量）
   setLevel(g, at = this.ac.currentTime){
