@@ -1,28 +1,28 @@
-346b3fa998 Diriger est plus facile et plus amusant
-03d7c5660b 6 nouvelles œuvres, avec un tri pour bien choisir
-7ec3233480 49 nouveaux personnages peuvent rejoindre l'orchestre
-3617e9233d Touchez un membre : il surgit et vous dit un mot
-902e2000ee Après un concert, écoutez les membres et la professeure discuter
-7d574c0398 Voyez qui a progressé, et en quoi, après chaque semaine
-debceecbbf Dès la 2e année, avancez d'un coup jusqu'au prochain concert
-419412f9dc Corrigé : le son disparaissait en revenant dans l'app
-ac2bbfd1ce 4 nouvelles œuvres, dont The Stars and Stripes Forever
-f762df9adc Corrigé : certains caractères japonais avaient une autre police
-8042f6ac60 Avec respirations et vibrato, l'orchestre chante enfin
-afe434240b Corrigé : problèmes de texte dans les langues autres que le japonais
-b515f9c4c6 L'app envoie des données d'utilisation sans nom (désactivable dans les réglages)
-1970945b5f Les 100 membres redessinés : ils grandissent en trois ans
-6e0c2dc86f Les résultats montrent d'abord le prix et tous les visages
-23c0626b1e Les histoires des membres passent en tête de la semaine
-0af5b6164c Corrigé : des noms de membres étaient coupés
-17985e1b82 Le Pack toutes les œuvres est plus facile à comprendre
-0e71ada56e Corrigé : l'écran de choix des musiques débordait sur le côté
-fcaa536413 Jouable en 16 langues
-bdd8348b80 2 nouvelles œuvres où la flûte a la vedette
-5ab6217f23 Ajout du Pack toutes les œuvres
-53760724d3 Succès Game Center
-c66acce9f9 Choisissez la « Priorité de la semaine » à chaque répétition
-bbabb9ee77 Comparez votre son avec celui de l'an dernier
-090c9e764b Première version
+268caa450b Diriger est plus facile et plus amusant
+653778270d 6 nouvelles œuvres, avec un tri pour bien choisir
+ac9de6f294 49 nouveaux personnages peuvent rejoindre l'orchestre
+5f160c728b Touchez un membre : il vous dira un petit mot
+33e479a276 Après un concert, écoutez les membres et la professeure discuter
+2c6b1e3227 Voyez qui a progressé, et en quoi, après chaque semaine
+5c533dc44d Dès la 2e année, avancez d'un coup jusqu'au prochain concert
+e13bb9b25a Corrigé : le son disparaissait en revenant dans l'app
+7608459d61 4 nouvelles œuvres, dont The Stars and Stripes Forever
+7ce4f37fb5 Corrigé : certains caractères japonais avaient une autre police
+4b808bb605 Avec respirations et vibrato, l'orchestre chante enfin
+8d79920b55 Corrigé : problèmes de texte dans les langues autres que le japonais
+318852d215 L'app envoie des données d'utilisation sans nom (désactivable dans les réglages)
+597bb5445a Les 100 membres redessinés : ils grandissent en trois ans
+e567e905a9 Les résultats montrent d'abord le prix et tous les visages
+02339e0f6b Les histoires des membres passent en tête de la semaine
+1e804a4b17 Corrigé : des noms de membres étaient coupés
+00c1a29db5 Le Pack toutes les œuvres est plus facile à comprendre
+807009c419 Corrigé : l'écran de choix des musiques débordait sur le côté
+45673ceace Jouable en 16 langues
+1133be9129 2 nouvelles œuvres où la flûte a la vedette
+a83167c23e Ajout du Pack toutes les œuvres
+d802f33789 Succès Game Center
+337669f8e2 Choisissez la « Priorité de la semaine » à chaque répétition
+598d199f36 Comparez votre son avec celui de l'an dernier
+88aa869c28 Première version
 17c57b18d5 Historique des mises à jour
-2aec43d074 Version actuelle
+eb3374f1b2 Version actuelle

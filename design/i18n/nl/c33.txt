@@ -1,28 +1,28 @@
-346b3fa998 Dirigeren is makkelijker en leuker
-03d7c5660b 6 nieuwe stukken, nu met sortering om te kiezen
-7ec3233480 49 nieuwe personages kunnen bij het orkest komen
-3617e9233d Tik op een lid: het springt tevoorschijn en zegt iets
-902e2000ee Hoor na het optreden de leden en de docent praten
-7d574c0398 Zie na elke oefenweek wie er beter is geworden, en waarin
-debceecbbf Vanaf jaar 2 ga je in één keer naar het volgende optreden
-419412f9dc Opgelost: het geluid viel weg na terugkeer in de app
-ac2bbfd1ce 4 nieuwe stukken, waaronder The Stars and Stripes Forever
-f762df9adc Opgelost: sommige Japanse tekens hadden een ander lettertype
-8042f6ac60 Met adempauzes en vibrato zingt het orkest nu echt
-afe434240b Tekstfouten in andere talen dan Japans opgelost
-b515f9c4c6 De app stuurt gebruiksgegevens zonder namen (uit te zetten in Opties)
-1970945b5f Alle 100 leden opnieuw getekend. In drie jaar groeien ze op
-6e0c2dc86f Resultaten tonen eerst de prijs en ieders gezicht
-23c0626b1e Verhalen van leden staan nu bovenaan de week
-0af5b6164c Opgelost: namen van leden werden afgekapt
-17985e1b82 Het Alle-stukkenpakket is duidelijker uitgelegd
-0e71ada56e Opgelost: het muziekkeuzescherm liep buiten beeld
-fcaa536413 Nu speelbaar in 16 talen
-bdd8348b80 2 nieuwe stukken met de fluit in de hoofdrol
-5ab6217f23 Nieuw: Alle-stukkenpakket
-53760724d3 Game Center-prestaties
-c66acce9f9 Kies de ‘Weekfocus’ voor elke oefenweek
-bbabb9ee77 Vergelijk jullie klank met die van vorig jaar
-090c9e764b Eerste uitgave
+268caa450b Dirigeren is makkelijker en leuker
+653778270d 6 nieuwe stukken, nu met sortering om te kiezen
+ac9de6f294 49 nieuwe personages kunnen bij het orkest komen
+5f160c728b Tik op een lid en je krijgt een paar woorden te horen
+33e479a276 Hoor na het optreden de leden en de docent praten
+2c6b1e3227 Zie na elke oefenweek wie er beter is geworden, en waarin
+5c533dc44d Vanaf jaar 2 ga je in één keer naar het volgende optreden
+e13bb9b25a Opgelost: het geluid viel weg na terugkeer in de app
+7608459d61 4 nieuwe stukken, waaronder The Stars and Stripes Forever
+7ce4f37fb5 Opgelost: sommige Japanse tekens hadden een ander lettertype
+4b808bb605 Met adempauzes en vibrato zingt het orkest nu echt
+8d79920b55 Tekstfouten in andere talen dan Japans opgelost
+318852d215 De app stuurt gebruiksgegevens zonder namen (uit te zetten in Opties)
+597bb5445a Alle 100 leden opnieuw getekend. In drie jaar groeien ze op
+e567e905a9 Resultaten tonen eerst de prijs en ieders gezicht
+02339e0f6b Verhalen van leden staan nu bovenaan de week
+1e804a4b17 Opgelost: namen van leden werden afgekapt
+00c1a29db5 Het Alle-stukkenpakket is duidelijker uitgelegd
+807009c419 Opgelost: het muziekkeuzescherm liep buiten beeld
+45673ceace Nu speelbaar in 16 talen
+1133be9129 2 nieuwe stukken met de fluit in de hoofdrol
+a83167c23e Nieuw: Alle-stukkenpakket
+d802f33789 Game Center-prestaties
+337669f8e2 Kies de ‘Weekfocus’ voor elke oefenweek
+598d199f36 Vergelijk jullie klank met die van vorig jaar
+88aa869c28 Eerste uitgave
 17c57b18d5 Updategeschiedenis
-2aec43d074 Huidige versie
+eb3374f1b2 Huidige versie

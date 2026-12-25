@@ -1,28 +1,28 @@
-346b3fa998 Reger ficou mais fácil e divertido
-03d7c5660b 6 músicas novas, e agora dá para ordenar e escolher
-7ec3233480 49 novos personagens podem entrar na banda
-3617e9233d Toque em um integrante e ele aparece para dizer algo
-902e2000ee Depois de tocar, ouça a conversa dos integrantes e da professora
-7d574c0398 Veja quem melhorou, e em quê, após cada semana de ensaio
-debceecbbf A partir do 2º ano, avance de uma vez até a próxima apresentação
-419412f9dc Corrigido: o som sumia ao voltar para o app
-ac2bbfd1ce 4 músicas novas, como The Stars and Stripes Forever
-f762df9adc Corrigidos alguns caracteres japoneses com outra fonte
-8042f6ac60 Com respirações e vibrato, a banda agora canta ao tocar
-afe434240b Corrigidos problemas de texto em idiomas que não o japonês
-b515f9c4c6 O app envia dados de uso sem nomes (dá para desligar em Ajustes)
-1970945b5f Os 100 integrantes redesenhados. Eles crescem ao longo de três anos
-6e0c2dc86f O resultado mostra primeiro o prêmio e o rosto de todos
-23c0626b1e As histórias dos integrantes vêm primeiro na semana
-0af5b6164c Corrigidos nomes de integrantes que apareciam cortados
-17985e1b82 O Pacote com todas as músicas ficou mais fácil de entender
-0e71ada56e Corrigida a tela de escolher música, que passava da borda
-fcaa536413 Agora em 16 idiomas
-bdd8348b80 2 músicas novas com a flauta em destaque
-5ab6217f23 Novo: Pacote com todas as músicas
-53760724d3 Conquistas do Game Center
-c66acce9f9 Escolha o “Foco da semana” em cada semana de ensaio
-bbabb9ee77 Compare o som com o da banda do ano passado
-090c9e764b Primeira versão
+268caa450b Reger ficou mais fácil e divertido
+653778270d 6 músicas novas, e agora dá para ordenar e escolher
+ac9de6f294 49 novos personagens podem entrar na banda
+5f160c728b Toque em um integrante e ele dirá algumas palavras
+33e479a276 Depois de tocar, ouça a conversa dos integrantes e da professora
+2c6b1e3227 Veja quem melhorou, e em quê, após cada semana de ensaio
+5c533dc44d A partir do 2º ano, avance de uma vez até a próxima apresentação
+e13bb9b25a Corrigido: o som sumia ao voltar para o app
+7608459d61 4 músicas novas, como The Stars and Stripes Forever
+7ce4f37fb5 Corrigidos alguns caracteres japoneses com outra fonte
+4b808bb605 Com respirações e vibrato, a banda agora canta ao tocar
+8d79920b55 Corrigidos problemas de texto em idiomas que não o japonês
+318852d215 O app envia dados de uso sem nomes (dá para desligar em Ajustes)
+597bb5445a Os 100 integrantes redesenhados. Eles crescem ao longo de três anos
+e567e905a9 O resultado mostra primeiro o prêmio e o rosto de todos
+02339e0f6b As histórias dos integrantes vêm primeiro na semana
+1e804a4b17 Corrigidos nomes de integrantes que apareciam cortados
+00c1a29db5 O Pacote com todas as músicas ficou mais fácil de entender
+807009c419 Corrigida a tela de escolher música, que passava da borda
+45673ceace Agora em 16 idiomas
+1133be9129 2 músicas novas com a flauta em destaque
+a83167c23e Novo: Pacote com todas as músicas
+d802f33789 Conquistas do Game Center
+337669f8e2 Escolha o “Foco da semana” em cada semana de ensaio
+598d199f36 Compare o som com o da banda do ano passado
+88aa869c28 Primeira versão
 17c57b18d5 Histórico de atualizações
-2aec43d074 Versão atual
+eb3374f1b2 Versão atual

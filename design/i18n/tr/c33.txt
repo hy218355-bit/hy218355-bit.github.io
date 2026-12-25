@@ -1,28 +1,28 @@
-346b3fa998 Şeflik artık daha kolay ve eğlenceli
-03d7c5660b 6 yeni eser; artık sıralayarak seçebilirsin
-7ec3233480 Bandoya katılabilecek 49 yeni karakter
-3617e9233d Bir üyeye dokun, öne çıkıp bir şey söylesin
-902e2000ee Konserden sonra üyelerle hocanın konuşmasını dinle
-7d574c0398 Her çalışma haftasından sonra kim ne kadar gelişti, gör
-debceecbbf 2. yıldan itibaren tek seferde sonraki konsere geç
-419412f9dc Düzeltildi: uygulamaya dönünce ses kesiliyordu
-ac2bbfd1ce The Stars and Stripes Forever dahil 4 yeni eser
-f762df9adc Bazı Japonca karakterlerin farklı yazı tipi düzeltildi
-8042f6ac60 Nefesler ve vibratoyla bando artık şarkı gibi çalıyor
-afe434240b Japonca dışındaki dillerde metin hataları düzeltildi
-b515f9c4c6 Uygulama isimsiz kullanım verisi gönderiyor (Ayarlar'dan kapatılabilir)
-1970945b5f 100 üyenin hepsi yeniden çizildi; üç yılda büyüyorlar
-6e0c2dc86f Sonuçlarda önce ödül ve herkesin yüzü görünüyor
-23c0626b1e Üyelerin hikâyeleri artık haftanın en üstünde
-0af5b6164c Düzeltildi: üye adları yarıda kesiliyordu
-17985e1b82 Tüm Eserler Paketi'nin içeriği daha anlaşılır
-0e71ada56e Düzeltildi: müzik seçme ekranı yana taşıyordu
-fcaa536413 Artık 16 dilde oynanabiliyor
-bdd8348b80 Flütün başrolde olduğu 2 yeni eser
-5ab6217f23 Tüm Eserler Paketi eklendi
-53760724d3 Game Center başarıları
-c66acce9f9 Her çalışma haftası için “Haftanın odağı”nı seç
-bbabb9ee77 Sesini geçen yılın bandosuyla karşılaştır
-090c9e764b İlk sürüm
+268caa450b Şeflik artık daha kolay ve eğlenceli
+653778270d 6 yeni eser; artık sıralayarak seçebilirsin
+ac9de6f294 Bandoya katılabilecek 49 yeni karakter
+5f160c728b Bir üyeye dokun, sana birkaç söz söylesin
+33e479a276 Konserden sonra üyelerle hocanın konuşmasını dinle
+2c6b1e3227 Her çalışma haftasından sonra kim ne kadar gelişti, gör
+5c533dc44d 2. yıldan itibaren tek seferde sonraki konsere geç
+e13bb9b25a Düzeltildi: uygulamaya dönünce ses kesiliyordu
+7608459d61 The Stars and Stripes Forever dahil 4 yeni eser
+7ce4f37fb5 Bazı Japonca karakterlerin farklı yazı tipi düzeltildi
+4b808bb605 Nefesler ve vibratoyla bando artık şarkı gibi çalıyor
+8d79920b55 Japonca dışındaki dillerde metin hataları düzeltildi
+318852d215 Uygulama isimsiz kullanım verisi gönderiyor (Ayarlar'dan kapatılabilir)
+597bb5445a 100 üyenin hepsi yeniden çizildi; üç yılda büyüyorlar
+e567e905a9 Sonuçlarda önce ödül ve herkesin yüzü görünüyor
+02339e0f6b Üyelerin hikâyeleri artık haftanın en üstünde
+1e804a4b17 Düzeltildi: üye adları yarıda kesiliyordu
+00c1a29db5 Tüm Eserler Paketi'nin içeriği daha anlaşılır
+807009c419 Düzeltildi: müzik seçme ekranı yana taşıyordu
+45673ceace Artık 16 dilde oynanabiliyor
+1133be9129 Flütün başrolde olduğu 2 yeni eser
+a83167c23e Tüm Eserler Paketi eklendi
+d802f33789 Game Center başarıları
+337669f8e2 Her çalışma haftası için “Haftanın odağı”nı seç
+598d199f36 Sesini geçen yılın bandosuyla karşılaştır
+88aa869c28 İlk sürüm
 17c57b18d5 Güncelleme geçmişi
-2aec43d074 Şu anki sürüm
+eb3374f1b2 Şu anki sürüm

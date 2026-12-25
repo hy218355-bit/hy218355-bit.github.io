@@ -14771,116 +14771,116 @@
 "iCloudを使わないときは、日誌の「セーブの書き出し・読み込み」でファイルを保存し、新しい端末で読み込みます。読み込みは今のセーブを上書きするため、先に控えを残してください。",
 "If you do not use iCloud, export a save file from the journal and import it on the new device. Import replaces the current save, so keep a copy first."
 ],
-"346b3fa998": [
-"指揮が、やりやすく楽しくなった",
+"268caa450b": [
+"指揮が、やりやすく楽しくなりました",
 "Conducting is easier and more fun"
 ],
-"03d7c5660b": [
-"新しい曲を6つ追加。並べ替えて選べる",
+"653778270d": [
+"新しい曲を6つ追加しました。並べ替えもできます",
 "6 new pieces, plus sorting to find the one you want"
 ],
-"7ec3233480": [
-"入部してくる仲間が49人増えた",
+"ac9de6f294": [
+"入部してくる仲間が49人増えました",
 "49 new characters can now join your band"
 ],
-"3617e9233d": [
-"部員を押すと、飛び出してひと言話す",
-"Tap a member and they pop out to say something"
+"5f160c728b": [
+"部員を押すと、ひと言話してくれます",
+"Tap a member and they'll say a few words to you"
 ],
-"902e2000ee": [
-"本番のあと、部員と先生が話す",
+"33e479a276": [
+"本番のあと、部員と先生が話します",
 "After a performance, hear the members and Ms. Asano talk"
 ],
-"7d574c0398": [
-"だれがどう伸びたか、毎週見える",
+"2c6b1e3227": [
+"だれがどう伸びたか、毎週見られます",
 "See who improved, and how, after each week of practice"
 ],
-"debceecbbf": [
-"2年目から、次の本番まで一気に進む",
+"5c533dc44d": [
+"2年目から、本番まで一気に進めます",
 "From year two, skip ahead to the next stage in one go"
 ],
-"419412f9dc": [
-"アプリへ戻ると音が消えるのを直した",
+"e13bb9b25a": [
+"アプリに戻ると、音が消える不具合を直しました",
 "Fixed sound going silent after returning to the app"
 ],
-"ac2bbfd1ce": [
-"「星条旗よ永遠なれ」など、新しい曲を4つ追加",
+"7608459d61": [
+"「星条旗よ永遠なれ」など、新しい曲を4つ追加しました",
 "4 new pieces, including The Stars and Stripes Forever"
 ],
-"f762df9adc": [
-"一部の文字の形が、そろっていないのを直した",
+"7ce4f37fb5": [
+"一部の文字の形が、そろっていないのを直しました",
 "Fixed some Japanese characters shown in a different typeface"
 ],
-"8042f6ac60": [
-"息つぎやビブラートで、演奏が歌うようになった",
+"4b808bb605": [
+"息つぎやビブラートで、演奏が歌うようになりました",
 "Performances now sing, with breaths and vibrato"
 ],
-"afe434240b": [
-"日本語以外の言語で、文字の乱れを直した",
+"8d79920b55": [
+"日本語以外の文字の乱れを直しました",
 "Fixed text problems in languages other than Japanese"
 ],
-"b515f9c4c6": [
-"名前のつかない利用状況を送るようになった（設定で止められる）",
+"318852d215": [
+"名前なしの利用状況を送り始めました（設定で止められます）",
 "The app now sends usage data without names (can be turned off in Settings)"
 ],
-"1970945b5f": [
-"部員100人の絵を新しくした。3年間で顔も姿も育つ",
+"597bb5445a": [
+"部員100人の絵を新しくしました。3年間で顔も姿も育ちます",
 "All 100 members redrawn. They grow up over their three years"
 ],
-"6e0c2dc86f": [
-"本番の結果で、賞とみんなの顔が先に見える",
+"e567e905a9": [
+"本番の結果で、賞とみんなの顔が先に見られます",
 "Results now show the award and everyone's faces first"
 ],
-"23c0626b1e": [
-"今週の画面で、部員の話が先頭に出る",
+"02339e0f6b": [
+"今週の画面で、部員の話が先頭に出ます",
 "Member stories now come first on the week screen"
 ],
-"0af5b6164c": [
-"部員の名前が途中で切れるのを直した",
+"1e804a4b17": [
+"部員の名前が切れるのを直しました",
 "Fixed member names being cut off"
 ],
-"17985e1b82": [
-"「全曲パック」の中身を分かりやすくした",
+"00c1a29db5": [
+"「全曲パック」の中身を、分かりやすくしました",
 "The All Pieces Pack is easier to understand"
 ],
-"0e71ada56e": [
-"選曲の画面が横にはみ出すのを直した",
+"807009c419": [
+"選曲の画面のはみ出しを直しました",
 "Fixed the music selection screen overflowing sideways"
 ],
-"fcaa536413": [
-"16の言語で遊べるようになった",
+"45673ceace": [
+"16の言語で遊べるようになりました",
 "Now playable in 16 languages"
 ],
-"bdd8348b80": [
-"フルートが主役の曲を2つ追加",
+"1133be9129": [
+"フルートが主役の曲を2つ追加しました",
 "2 new pieces starring the flute"
 ],
-"5ab6217f23": [
-"「全曲パック」を追加",
+"a83167c23e": [
+"「全曲パック」を追加しました",
 "Added the All Pieces Pack"
 ],
-"53760724d3": [
-"Game Centerの実績に対応",
+"d802f33789": [
+"Game Centerの実績に対応しました",
 "Game Center achievements"
 ],
-"c66acce9f9": [
-"毎週の練習で「今週の重点」を選べる",
+"337669f8e2": [
+"毎週の練習で「今週の重点」を選べます",
 "Choose \"This week's focus\" for each week's practice"
 ],
-"bbabb9ee77": [
-"去年の部の音と聴き比べられる",
+"598d199f36": [
+"去年の部の音と聴き比べられます",
 "Compare your sound with last year's band"
 ],
-"090c9e764b": [
-"はじめての公開",
+"88aa869c28": [
+"はじめて公開しました",
 "First release"
 ],
 "17c57b18d5": [
 "アップデートの記録",
 "Update history"
 ],
-"2aec43d074": [
-"いまの版",
+"eb3374f1b2": [
+"現在のバージョン",
 "Current version"
 ],
 "23d72c974d": [

@@ -1526,7 +1526,8 @@ html:not([lang="ja"]) .journal-tabs button{font-size:clamp(9px,2.9vw,12px);lette
 .newsbox ul{display:grid;gap:10px;margin:0;padding:0;list-style:none}
 .newsbox li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;align-items:start;font-size:14px;line-height:1.6;color:var(--ink)}
 .newsbox li .ui-icon{width:20px;height:20px;margin-top:1px;color:var(--brass)}
-.newsbox li span{overflow-wrap:anywhere;text-wrap:pretty}
+.newsbox li p{margin:0;word-break:keep-all;overflow-wrap:anywhere}
+.newsbox li p>span{display:inline-block}
 .news-now{padding:14px;border:1px solid var(--brass);border-radius:14px;background:color-mix(in srgb,var(--brass) 8%,var(--sheet))}
 .news-now h4{display:flex;align-items:baseline;gap:10px;margin:0 0 12px;font-size:14px;line-height:1.4;color:var(--ink)}
 .news-now h4 b,.news-past summary b{font:400 18px/1.4 var(--f-display)}

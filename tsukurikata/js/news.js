@@ -1,53 +1,60 @@
 'use strict';
 /* アップデートの記録（2026年12月26日、オーナーの希望）。日誌の「設定」の一覧で開く。
-   ・新しい版を先頭に足す。先頭の版の番号は、アプリの版（MARKETING_VERSION）と同じにする。日付は、公開したあとに書く（先頭は「いまの版」と出る）
-   ・1つは1行。遊ぶ人に見える変化だけを、短く。公開した版の文は、ストアの新機能の欄と食いちがわせない
+   ・新しい版を先頭に足す。先頭の版の番号は、アプリの版（MARKETING_VERSION）と同じにする。日付は、公開したあとに書く（先頭は「現在のバージョン」と出る）
+   ・遊ぶ人へのお知らせなので、文は「です・ます」で書く。1つは短い1文（長いときは、折れてよい所に「、」を入れる）。遊ぶ人に見える変化だけにする。公開した版の文は、ストアの新機能の欄と食いちがわせない
    ・自分から開いたときだけ見せる。勝手に開く窓や、新着の印は出さない。セーブには関係しない */
 const NEWS = [
   {v: '1.3.1', items: [
-    ['conduct', '指揮が、やりやすく楽しくなった'],
-    ['note', '新しい曲を6つ追加。並べ替えて選べる'],
-    ['members', '入部してくる仲間が49人増えた'],
-    ['talk', '部員を押すと、飛び出してひと言話す'],
-    ['stage', '本番のあと、部員と先生が話す'],
-    ['trend', 'だれがどう伸びたか、毎週見える'],
-    ['week', '2年目から、次の本番まで一気に進む'],
-    ['check', 'アプリへ戻ると音が消えるのを直した'],
+    ['conduct', '指揮が、やりやすく楽しくなりました'],
+    ['note', '新しい曲を6つ追加しました。並べ替えもできます'],
+    ['members', '入部してくる仲間が49人増えました'],
+    ['talk', '部員を押すと、ひと言話してくれます'],
+    ['stage', '本番のあと、部員と先生が話します'],
+    ['trend', 'だれがどう伸びたか、毎週見られます'],
+    ['week', '2年目から、本番まで一気に進めます'],
+    ['check', 'アプリに戻ると、音が消える不具合を直しました'],
   ]},
   {v: '1.3', at: '2026.12.21', items: [
-    ['note', '「星条旗よ永遠なれ」など、新しい曲を4つ追加'],
-    ['check', '一部の文字の形が、そろっていないのを直した'],
+    ['note', '「星条旗よ永遠なれ」など、新しい曲を4つ追加しました'],
+    ['check', '一部の文字の形が、そろっていないのを直しました'],
   ]},
   {v: '1.2.3', at: '2026.12.19', items: [
-    ['breath', '息つぎやビブラートで、演奏が歌うようになった'],
-    ['globe', '日本語以外の言語で、文字の乱れを直した'],
-    ['sliders', '名前のつかない利用状況を送るようになった（設定で止められる）'],
+    ['breath', '息つぎやビブラートで、演奏が歌うようになりました'],
+    ['globe', '日本語以外の文字の乱れを直しました'],
+    ['sliders', '名前なしの利用状況を送り始めました（設定で止められます）'],
   ]},
   {v: '1.2.2', at: '2026.12.17', items: [
-    ['members', '部員100人の絵を新しくした。3年間で顔も姿も育つ'],
-    ['award', '本番の結果で、賞とみんなの顔が先に見える'],
-    ['week', '今週の画面で、部員の話が先頭に出る'],
-    ['check', '部員の名前が途中で切れるのを直した'],
+    ['members', '部員100人の絵を新しくしました。3年間で顔も姿も育ちます'],
+    ['award', '本番の結果で、賞とみんなの顔が先に見られます'],
+    ['week', '今週の画面で、部員の話が先頭に出ます'],
+    ['check', '部員の名前が切れるのを直しました'],
   ]},
   {v: '1.2.1', at: '2026.12.10', items: [
-    ['lock', '「全曲パック」の中身を分かりやすくした'],
-    ['check', '選曲の画面が横にはみ出すのを直した'],
+    ['lock', '「全曲パック」の中身を、分かりやすくしました'],
+    ['check', '選曲の画面のはみ出しを直しました'],
   ]},
   {v: '1.2', at: '2026.12.03', items: [
-    ['globe', '16の言語で遊べるようになった'],
-    ['note', 'フルートが主役の曲を2つ追加'],
-    ['lock', '「全曲パック」を追加'],
-    ['award', 'Game Centerの実績に対応'],
-    ['star', '毎週の練習で「今週の重点」を選べる'],
-    ['play', '去年の部の音と聴き比べられる'],
+    ['globe', '16の言語で遊べるようになりました'],
+    ['note', 'フルートが主役の曲を2つ追加しました'],
+    ['lock', '「全曲パック」を追加しました'],
+    ['award', 'Game Centerの実績に対応しました'],
+    ['star', '毎週の練習で「今週の重点」を選べます'],
+    ['play', '去年の部の音と聴き比べられます'],
   ]},
-  {v: '1.0', at: '2026.11.20', items: [['crest', 'はじめての公開']]},
+  {v: '1.0', at: '2026.11.20', items: [['crest', 'はじめて公開しました']]},
 ];
-const newsItems = n => `<ul>${n.items.map(([icon, text]) => `<li>${uiIcon(icon)}<span>${esc(text)}</span></li>`).join('')}</ul>`;
+// 日本語と中国語は、「、」「。」と（ ）の切れ目で折る。iPhoneのWebViewは言葉の途中で折るので、切れ目ごとに分けて置く
+function newsLine(text){
+  const t = window.SuibuLanguage?.text(text) ?? text, lang = window.SuibuLanguage?.get() ?? 'ja';
+  if(lang !== 'ja' && !lang.startsWith('zh')) return esc(t);
+  return t.match(/（[^）]*）|[^、。，（]*[、。，]|[^、。，（]+/g).map(x => `<span>${esc(x)}</span>`).join('');
+}
+const newsItems = n => `<ul>${n.items.map(([icon, text]) => `<li>${uiIcon(icon)}<p data-news="${esc(text)}" data-no-i18n>${newsLine(text)}</p></li>`).join('')}</ul>`;
 // 先頭（いまの版）は開いておき、前の版は1行ずつ。押すと開く
 function renderNews(){
   const [now, ...past] = NEWS;
   $('#newsNow').textContent = now.v;
-  $('#newsBody').innerHTML = `<div class="news-now"><h4><b data-no-i18n>${now.v}</b><small>いまの版</small></h4>${newsItems(now)}</div>`
+  $('#newsBody').innerHTML = `<div class="news-now"><h4><b data-no-i18n>${now.v}</b><small>現在のバージョン</small></h4>${newsItems(now)}</div>`
     + past.map(n => `<details class="news-past"><summary data-no-i18n><b>${n.v}</b><time datetime="${n.at.replace(/\./g, '-')}">${n.at}</time></summary>${newsItems(n)}</details>`).join('');
 }
+document.addEventListener('languagechange', () => { for(const p of document.querySelectorAll('[data-news]')) p.innerHTML = newsLine(p.dataset.news); });
