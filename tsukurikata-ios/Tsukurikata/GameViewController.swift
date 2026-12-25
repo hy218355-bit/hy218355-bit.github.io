@@ -23,6 +23,8 @@ final class GameViewController: UIViewController {
     private var pass: PiecePass!
     /// 利用状況の記録（ページを読み込む前に作る。セルフテストでは使わない）
     private var stats: Stats!
+    /// iCloudのセーブ（ページが頼むまで動かない。セルフテストでは使わない）
+    private lazy var cloud = CloudSave { [weak self] js in self?.webView.evaluateJavaScript(js, completionHandler: nil) }
 
     override func loadView() {
         // WebKitが音を作り始める前に準備し、再生開始後に出力を切り替えない。
@@ -102,6 +104,8 @@ final class GameViewController: UIViewController {
             // 日誌の設定「利用状況を送る」：on があれば変え、いまの状態をページへ知らせる
             if let on = msg["on"] as? Bool { stats.setOn(on) }
             webView.evaluateJavaScript("if(typeof onStats==='function')onStats(\(stats.isOn))", completionHandler: nil)
+        case "cloud":
+            if !selfTest { cloud.handle(msg) }
         case "gcshow":
             if !selfTest { gameCenter.show() }
         case "review":

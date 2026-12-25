@@ -11,7 +11,7 @@ const ensembleListening=()=>null,pieceListening=()=>null;
 const timers=new Map(),setTimeout=run=>{timers.set(++nextTimer,run);return nextTimer;},clearTimeout=id=>timers.delete(id);
 const U={piece:null,range:'all',venue:'room',playing:false,moveUndo:null,perfNow:null,shown:null};
 const nodes={};const $=s=>nodes[s]||=( {remove(){},addEventListener(_,fn){this.click=fn;}} );
-save=s=>{saved=JSON.stringify(s);};var statProgress=()=>{};
+save=s=>{saved=JSON.stringify(s);};var statProgress=()=>{};var cloudDirty=()=>{};
 const rememberStageMembers=perf=>perf,setNowPlaying=()=>{},renderDiag=()=>{},drawIdle=()=>{};
 const renderSelectors=()=>{},renderCurrentMemberListening=()=>{};
 const playPiece=()=>U.piece||S.pieceId||'largo';

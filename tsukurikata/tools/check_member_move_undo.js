@@ -14,7 +14,7 @@ const $=()=>({remove(){},focus(){},scrollIntoView(){}});
 const busy=()=>!!(S.pending&&!S.pending.revealed);
 const renderAll=()=>{},refreshNow=()=>{},applySolo=()=>{},toast=()=>{};
 const stopPlay=()=>{const run=stopAction;stopAction=null;run?.();};
-const realSave=save;save=s=>{saves++;realSave(s);};var statProgress=()=>{};
+const realSave=save;save=s=>{saves++;realSave(s);};var statProgress=()=>{};var cloudDirty=()=>{};
 `,ctx);
 const ui=fs.readFileSync(path.join(root,'js/ui.js'),'utf8');
 vm.runInContext(ui.slice(ui.indexOf('function commit(next)'),ui.indexOf('/* ===== いまの演奏')),ctx);

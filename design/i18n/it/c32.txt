@@ -1,0 +1,20 @@
+ec91f424f3 Salvataggio iCloud
+7567b4b651 Conserva in iCloud
+b0b6ac56f7 Si salva da solo nel tuo iCloud, così puoi continuare su un altro iPhone o iPad.
+6fcb90fc8b Se non compare sull'altro dispositivo, controlla nelle sue Impostazioni che iCloud sia attivo.
+fce006561c Con quale banda vuoi continuare?
+e8203a3548 Continua con questa banda
+48b5969a79 Questo dispositivo
+83bd435af4 Prima del cambio
+12bff369d8 Più avanti
+00a2483af5 Anno {0} da responsabile
+45c83a75e6 Puoi ritrovare l'altra banda nelle Opzioni del diario.
+4c65aea822 Salvata con una versione più recente. Aggiorna l'app per continuare.
+b905a65261 Si riprende da dove eri rimasto
+47b8b9024a Impossibile caricare. Riprova.
+014e563d95 I tuoi progressi vengono salvati sul tuo dispositivo e nel tuo iCloud. Non arrivano mai allo sviluppatore. Niente pubblicità, tracciamento o account. Solo l'app invia dati di utilizzo senza nomi (puoi disattivarlo nelle Impostazioni).
+46051695cf L'app salva i progressi nello spazio di archiviazione web e in una copia interna all'app. Sui dispositivi con iCloud, il salvataggio (con i nomi dei membri) viene conservato automaticamente anche nel tuo iCloud, così puoi continuare sui dispositivi con lo stesso Account Apple. Lo sviluppatore non può vedere i salvataggi iCloud. Se disattivi la funzione nelle Opzioni del diario, il salvataggio di questo dispositivo viene eliminato da iCloud. A seconda delle impostazioni del dispositivo, i progressi possono essere inclusi nel backup del sistema operativo. La versione web salva nel browser.
+df62f85670 I salvataggi iCloud restano anche se elimini l'app. Per cancellarli, disattiva prima la funzione nelle Opzioni del diario oppure eliminali dalla schermata iCloud nelle Impostazioni di iOS.
+975639f0d5 Quando usi il salvataggio iCloud, l'app si collega a iCloud di Apple.
+070f670a05 Aprendo l'app su un dispositivo con lo stesso Account Apple, puoi continuare dal salvataggio iCloud. Le versioni web e app non si sincronizzano automaticamente.
+ac82a45c68 Se non usi iCloud, esporta un file di salvataggio dal diario e importalo sul nuovo dispositivo. L'importazione sostituisce il salvataggio attuale, quindi fai prima una copia.

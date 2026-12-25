@@ -1,0 +1,20 @@
+ec91f424f3 iCloud-opslag
+7567b4b651 Bewaren in iCloud
+b0b6ac56f7 Wordt vanzelf in je eigen iCloud bewaard, zodat je op een andere iPhone of iPad verder kunt spelen.
+6fcb90fc8b Verschijnt het niet op je andere apparaat? Controleer dan bij Instellingen of iCloud aanstaat.
+fce006561c Met welke band ga je verder?
+e8203a3548 Verder met deze band
+48b5969a79 Dit apparaat
+83bd435af4 Voor de wissel
+12bff369d8 Verder gevorderd
+00a2483af5 Jaar {0} als begeleider
+45c83a75e6 De andere band vind je later terug bij de Opties in het dagboek.
+4c65aea822 Bewaard met een nieuwere versie. Werk de app bij om verder te gaan.
+b905a65261 We gaan verder waar je was gebleven
+47b8b9024a Laden mislukt. Probeer het nog eens.
+014e563d95 Je voortgang wordt op je apparaat en in je eigen iCloud bewaard. De ontwikkelaar krijgt die nooit te zien. Geen advertenties, tracking of accounts. Alleen de app stuurt gebruiksgegevens zonder namen (uit te zetten bij Instellingen).
+46051695cf De app bewaart de voortgang in de webopslag en in een kopie binnen de app. Op apparaten met iCloud wordt je opslag (met de namen van de leden) ook vanzelf in je eigen iCloud bewaard, zodat je verder kunt spelen op apparaten met hetzelfde Apple Account. De ontwikkelaar kan iCloud-opslag niet zien. Als je dit uitzet bij de Opties in het dagboek, wordt de opslag van dit apparaat uit iCloud verwijderd. Afhankelijk van je apparaatinstellingen kan de voortgang in een back-up van het besturingssysteem terechtkomen. De webversie slaat op in je browser.
+df62f85670 iCloud-opslag blijft bestaan, ook als je de app verwijdert. Wil je die wissen, zet de functie dan eerst uit bij de Opties in het dagboek of verwijder de gegevens in het iCloud-scherm van de iOS-instellingen.
+975639f0d5 Als je iCloud-opslag gebruikt, maakt de app verbinding met iCloud van Apple.
+070f670a05 Open je de app op een apparaat met hetzelfde Apple Account, dan kun je verder vanaf je iCloud-opslag. De web- en appversie synchroniseren niet automatisch.
+ac82a45c68 Gebruik je geen iCloud, exporteer dan een opslagbestand via het dagboek en importeer het op het nieuwe apparaat. Importeren vervangt de huidige opslag, dus maak eerst een kopie.

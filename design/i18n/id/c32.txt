@@ -1,0 +1,20 @@
+ec91f424f3 Simpanan iCloud
+7567b4b651 Simpan di iCloud
+b0b6ac56f7 Tersimpan otomatis di iCloud-mu, jadi kamu bisa lanjut di iPhone atau iPad lain.
+6fcb90fc8b Kalau tidak muncul di perangkat lain, periksa di Pengaturan perangkat apakah iCloud aktif.
+fce006561c Lanjut dengan band yang mana?
+e8203a3548 Lanjut dengan band ini
+48b5969a79 Perangkat ini
+83bd435af4 Sebelum ditukar
+12bff369d8 Lebih jauh
+00a2483af5 Tahun ke-{0} sebagai pembina
+45c83a75e6 Band yang tidak dipilih bisa dikembalikan dari Setelan di jurnal.
+4c65aea822 Disimpan dengan versi yang lebih baru. Perbarui aplikasi untuk melanjutkan.
+b905a65261 Lanjut dari yang terakhir
+47b8b9024a Gagal memuat. Coba sekali lagi.
+014e563d95 Progresmu tersimpan di perangkat dan di iCloud milikmu sendiri. Data ini tidak pernah sampai ke pengembang. Tanpa iklan, pelacakan, atau akun. Hanya aplikasi yang mengirim data penggunaan tanpa nama (bisa dimatikan di Pengaturan).
+46051695cf Aplikasi menyimpan progres di penyimpanan web dan salinan di dalam aplikasi. Di perangkat dengan iCloud, simpanan (termasuk nama anggota) juga disimpan otomatis di iCloud milikmu, sehingga kamu bisa lanjut di perangkat dengan Akun Apple yang sama. Pengembang tidak dapat melihat simpanan iCloud. Jika dimatikan di Setelan pada jurnal, simpanan perangkat ini dihapus dari iCloud. Tergantung pengaturan perangkat, progres dapat ikut dalam cadangan sistem operasi. Versi web menyimpan di browsermu.
+df62f85670 Simpanan iCloud tetap ada meski aplikasi dihapus. Untuk menghapusnya, matikan dulu di Setelan pada jurnal, atau hapus dari layar iCloud di Pengaturan iOS.
+975639f0d5 Saat simpanan iCloud digunakan, aplikasi terhubung ke iCloud milik Apple.
+070f670a05 Jika kamu membuka aplikasi di perangkat dengan Akun Apple yang sama, kamu bisa lanjut dari simpanan iCloud. Versi web dan aplikasi tidak tersinkron otomatis.
+ac82a45c68 Jika tidak memakai iCloud, ekspor file simpanan dari jurnal lalu impor di perangkat baru. Impor menggantikan simpanan saat ini, jadi buat salinan dulu.

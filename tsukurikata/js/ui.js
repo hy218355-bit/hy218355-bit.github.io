@@ -88,7 +88,7 @@ function commit(next){
   U.moveUndo = null;
   $('#memberCard .mc-undo')?.remove();
   S = next; save(S);
-  statProgress();
+  statProgress(); cloudDirty();
   // 次の再生では、保存後の部員と編成から音を作る。再生中の演奏は保つ。
   U.perfNow = null;
 }
@@ -2115,7 +2115,7 @@ async function saveAction(kind){
     // アプリでは確認の窓が出せないので、ボタンを2回押して上書きする
     const b = document.querySelector('[data-sv="load"]');
     if(b.dataset.armed !== '1'){ b.dataset.armed = '1'; b.textContent = 'もう一度押すと、いまのセーブを上書きする'; msg(`${s.year}年度・部員${s.members.length}人のセーブ。`); return; }
-    save(s); location.reload();
+    save(s); cloudImported(); location.reload();
   }
 }
 // 設定（効果音・演出）
@@ -3334,7 +3334,7 @@ function start(data){
   renderAll();
   bind();
   setTab(window.TSUKURIKATA_LAUNCH?.tab || 'week');
-  statStart();
+  statStart(); cloudInit();
   renderSnd();
   loadSamples('snd/', renderSnd).then(renderSnd, renderSnd);
   // 響きの読み込みが再生より後になったら、読み込めた時点で計算した響きに切り替える

@@ -1,0 +1,20 @@
+ec91f424f3 Jogo salvo no iCloud
+7567b4b651 Guardar no iCloud
+b0b6ac56f7 Fica salvo sozinho no seu iCloud, para você continuar em outro iPhone ou iPad.
+6fcb90fc8b Se não aparecer no outro aparelho, confira nos Ajustes dele se o iCloud está ativado.
+fce006561c Com qual banda continuar?
+e8203a3548 Continuar com esta banda
+48b5969a79 Este aparelho
+83bd435af4 Antes da troca
+12bff369d8 Mais avançada
+00a2483af5 Ano {0} à frente
+45c83a75e6 Você pode recuperar a outra banda nos Ajustes do diário.
+4c65aea822 Salva em uma versão mais nova. Atualize o app para continuar.
+b905a65261 Continuando de onde você parou
+47b8b9024a Não foi possível carregar. Tente de novo.
+014e563d95 Seu progresso fica salvo no seu aparelho e no seu próprio iCloud. Ele nunca chega ao desenvolvedor. Sem anúncios, rastreamento ou contas. Só o app envia dados de uso sem nomes (dá para desativar nas Configurações).
+46051695cf O app salva o progresso no armazenamento web e numa cópia interna. Em aparelhos com iCloud, o jogo salvo (com os nomes dos membros) também fica guardado sozinho no seu próprio iCloud, e você pode continuar em aparelhos com a mesma Conta Apple. O desenvolvedor não consegue ver os jogos salvos no iCloud. Se você desativar nos Ajustes do diário, o jogo deste aparelho é apagado do iCloud. Dependendo das configurações, o progresso pode entrar no backup do sistema. A versão web salva no seu navegador.
+df62f85670 Os jogos salvos no iCloud continuam lá mesmo se você apagar o app. Para apagar, desative antes nos Ajustes do diário ou remova na tela do iCloud nos Ajustes do iOS.
+975639f0d5 Quando o jogo salvo no iCloud está ativado, o app se conecta ao iCloud da Apple.
+070f670a05 Ao abrir o app em um aparelho com a mesma Conta Apple, você pode continuar do jogo salvo no iCloud. A versão web e o app não sincronizam sozinhos.
+ac82a45c68 Se você não usa o iCloud, exporte um arquivo de jogo salvo pelo diário e importe no aparelho novo. Importar substitui o jogo salvo atual, então guarde uma cópia antes.
