@@ -830,8 +830,12 @@ const kun = m => { const p = m.name.split(' '), c = characterOf(m); return c?.na
    部員どうしの片思い（m.crush：相手の id）と、付き合っている相手（m.partner：{id, name, since}）。
    片思いは相談（crush）か、夢が「好きな人に気持ちを伝えたい」の子に自然に生まれ、告白の相談（confess）で気持ちを伝える。
    「コンクールが終わってから」と決めた子（m.crushHold）は、コンクールが終わると自分で伝える。卒業式の日に、卒業する先輩に伝える子もいる。
-   付き合っている子は、いいところを見せたくて練習に身が入る（growMult）。けんか（quarrel）で別れることもある */
+   付き合っている子は、いいところを見せたくて練習に身が入る（growMult）。けんか（quarrel）で別れることもある。
+   相手は異性から（2026年12月25日、オーナー指定）。男女は、名前と顔の配役（namePresentation）と同じ見方。前から付き合っている2人は、そのまま */
 const partnerOf = (s, m) => (m.partner && s.members.find(x => x.id === m.partner.id)) || null;
+const loveFits = (m, o) => !!o && namePresentation(m) !== namePresentation(o);
+// 好きになるかもしれない人：異性で、学年は1つちがいまで、付き合っている人がいない
+const loveOthers = (s, m) => ss(s).filter(x => x.id !== m.id && !x.partner && loveFits(m, x) && Math.abs(x.grade - m.grade) <= 1);
 // 呼び方：名字に「先輩」か「さん」
 const sanOf = (m, o) => `${o.name.split(' ')[0]}${o.grade > m.grade ? '先輩' : 'さん'}`;
 const weeksSince = (s, at) => (s.year - at.y) * 30 + s.week - at.w;
@@ -871,11 +875,11 @@ function breakUp(s, a, b){
 function loveWeek(s){
   const ms = ss(s);
   for(const m of ms){
-    // 相手が部にいなくなった片思いは、そのまま思い出に
-    if(m.crush && !s.members.some(x => x.id === m.crush)){ delete m.crush; delete m.crushHold; }
+    // 相手が部にいなくなった片思いは、そのまま思い出に（男女を見ていなかった前の版の、同性への片思いも、ここで静かに終わる）
+    if(m.crush && !loveFits(m, s.members.find(x => x.id === m.crush))){ delete m.crush; delete m.crushHold; delete m.crushAt; }
     // ときどき、気になる人ができる（夢が「気持ちを伝えたい」の子は、できやすい）。同じパートの人を好きになりやすい
     if(!m.crush && !m.partner && hash(m.id, s.year, s.week, 'crush') < (m.dream === 'love' ? 0.08 : 0.004)){
-      const os = ms.filter(x => x.id !== m.id && !x.partner && Math.abs(x.grade - m.grade) <= 1);
+      const os = loveOthers(s, m);
       const near = os.filter(x => secOf(x) === secOf(m)), pool = near.length && hash(m.id, s.year, 'near') < 0.5 ? near : os;
       if(pool.length){ m.crush = pool[Math.floor(hash(m.id, s.year, s.week, 'who') * pool.length)].id; m.crushAt = {y: s.year, w: s.week}; }
     }
@@ -908,14 +912,14 @@ function loveWeek(s){
 function gradConfess(s){
   for(const m of s.members){
     const o = (s.gradMembers || []).find(x => x.id === m.crush);
-    if(!o) continue;
+    if(!loveFits(m, o)) continue;
     addLog(s, `卒業式のあと、${m.name}が${o.name}を呼びとめた。`);
     confess(s, m, o, 0.1);
   }
 }
 const CONSULTS = [
-  {id: 'crush', pair: true, who: s => ss(s).filter(m => !m.partner && !m.crush && ss(s).some(x => x.id !== m.id && !x.partner && Math.abs(x.grade - m.grade) <= 1)),
-   other: (s, m) => ss(s).filter(x => x.id !== m.id && !x.partner && Math.abs(x.grade - m.grade) <= 1),
+  {id: 'crush', pair: true, who: s => ss(s).filter(m => !m.partner && !m.crush && loveOthers(s, m).length),
+   other: (s, m) => loveOthers(s, m), fits: loveFits,
    text: (s, m, o) => `${m.name}（${instOf(m)}）が、小さな声で言った。「${o.name}${o.grade > m.grade ? '先輩' : 'さん'}のことが、なんだか気になっちゃって……。合奏のとき、つい目で追っちゃうんです」`,
    choices: [
      {label: 'その気持ち、音にしてみたら', go: (s, m, o) => { m.crush = o.id; m.crushAt = {y: s.year, w: s.week}; bend(m, 'expr', 0.06); addSkill(s, m, 'song', 0.5);
@@ -1024,8 +1028,8 @@ const CONSULTS = [
      {label: 'みんなとカラオケに行っておいで', go: (s, m) => { adj(s, 'morale', 3); adj(s, 'cohesion', 2);
        return `パートのみんなと出かけて、大声で歌ってきたらしい。次の日はすっきりした顔をしていた。`; }},
    ]},
-  {id: 'confess', pair: true, who: s => ss(s).filter(m => m.crush && !m.partner && !m.crushHold && ss(s).some(x => x.id === m.crush && !x.partner)),
-   other: (s, m) => ss(s).filter(x => x.id === m.crush),
+  {id: 'confess', pair: true, who: s => ss(s).filter(m => m.crush && !m.partner && !m.crushHold && ss(s).some(x => x.id === m.crush && !x.partner && loveFits(m, x))),
+   other: (s, m) => ss(s).filter(x => x.id === m.crush), fits: loveFits,
    text: (s, m, o) => `${m.name}（${instOf(m)}）が、まっ赤な顔で来た。「${sanOf(m, o)}に、気持ちを伝えようと思うんです。……先生、どう思いますか」`,
    choices: [
      {label: '思いきって伝えておいで', go: (s, m, o) => confess(s, m, o, 0.05, true)
@@ -1313,7 +1317,7 @@ const consultView = s => {
   const e = s.consult, c = e && CONSULT_BY[e.id];
   if(!c) return null;
   const m = s.members.find(x => x.id === e.mid), o = e.oid ? s.members.find(x => x.id === e.oid) : null;
-  if(!m || (e.oid && !o)) return null;
+  if(!m || (e.oid && !o) || (c.fits && !c.fits(m, o))) return null;
   return {c, m, o, text: c.text(s, m, o), choices: c.choices.map((x, k) => ({k, label: x.label, ok: !x.if || x.if(s, m, o)})).filter(x => x.ok)};
 };
 function resolveConsult(s0, k){
