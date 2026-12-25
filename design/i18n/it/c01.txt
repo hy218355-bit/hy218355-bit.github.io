@@ -110,7 +110,7 @@ b73259e8e3 Più motivazione rende lo studio più efficace. Riposo, prove d'insie
 7b8cade33b Esperienza nel suonare in una sala. Riduce l'agitazione nei luoghi grandi. Le prove in sala la aumentano; cala un po' ogni settimana.
 b1d5e6b79b Concerti e concorsi alzano la reputazione. Più reputazione porta più aspiranti iscritti.
 eec3ab2701 La tua esperienza
-f68354427b La tua esperienza come responsabile. Cresce con studio, esibizioni ed eventi. I livelli alti migliorano lo studio e calmano un po' l'agitazione.
+6b0fe115ae La tua esperienza come responsabile. Cresce con studio, esibizioni ed eventi. Più sale il livello, più lo studio è efficace e più è facile che gli studenti del 3º anno arrivino a S. Cala un po' anche l'agitazione.
 fe1cc826c2 Abilità media
 7594608854 Media di intonazione, ritmo, timbro ed espressione di chi ha un posto. La linea tratteggiata mostra lo stesso periodo dell'anno scorso. In primavera i nuovi possono abbassare la media.
 398df42007 Lettura del brano a scelta

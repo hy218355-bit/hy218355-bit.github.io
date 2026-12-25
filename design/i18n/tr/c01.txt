@@ -110,7 +110,7 @@ b73259e8e3 Yüksek motivasyon çalışmayı verimli kılar. Dinlenme, toplu prov
 7b8cade33b Salonda çalma deneyimi. Büyük mekânlarda heyecanı azaltır. Salon provasıyla artar; her hafta biraz azalır.
 b1d5e6b79b Konserler ve yarışmalar itibarını artırır. Yüksek itibar daha çok aday üye getirir.
 eec3ab2701 Deneyimin
-f68354427b Danışman olarak deneyimin. Çalışma, performans ve olaylarla artar. Yüksek seviyeler çalışmayı güçlendirir ve heyecanı biraz azaltır.
+6b0fe115ae Danışman olarak deneyimin. Çalışma, performans ve olaylarla artar. Seviye yükseldikçe çalışma daha etkili olur ve 3. sınıflar S seviyesine daha kolay ulaşır. Heyecan da biraz azalır.
 fe1cc826c2 Ortalama beceri
 7594608854 Yeri olanların ortalama entonasyon, ritim, ton ve ifadesi. Kesikli çizgi geçen yılın aynı dönemini gösterir. İlkbaharda yeni üyeler ortalamayı düşürebilir.
 398df42007 Serbest eser okuması

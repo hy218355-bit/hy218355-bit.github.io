@@ -110,7 +110,7 @@ b73259e8e3 Quanto mais alta, mais o treino rende. Sobe com descanso, ensaios de 
 7b8cade33b Experiência tocando em auditório. Diminui o nervosismo em lugares grandes. Sobe com ensaios no local e cai um pouco a cada semana.
 b1d5e6b79b Sobe com concertos e concursos. Quanto mais alta, mais alunos querem entrar.
 eec3ab2701 Sua experiência
-f68354427b Sua experiência como professor responsável. Cresce com treinos, apresentações e eventos. Níveis mais altos melhoram o treino e acalmam um pouco o nervosismo.
+6b0fe115ae Sua experiência como professor responsável. Cresce com treinos, apresentações e eventos. Quanto maior o nível, mais o treino rende e mais fácil é os alunos do 3º ano chegarem a S. Também acalma um pouco o nervosismo.
 fe1cc826c2 Habilidade média dos músicos
 7594608854 Média de afinação, ritmo, timbre e expressão dos músicos com lugar. A linha pontilhada mostra a mesma época do ano passado. Na primavera, a chegada dos novatos pode baixar a média.
 398df42007 Leitura da peça livre

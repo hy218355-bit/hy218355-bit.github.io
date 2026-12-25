@@ -110,7 +110,7 @@ b73259e8e3 Je höher, desto mehr bringt das Training. Steigt durch Ruhe, Ensembl
 7b8cade33b Erfahrung mit Auftritten in einem Saal. Senkt das Lampenfieber an großen Orten. Steigt durch Proben am Auftrittsort und sinkt jede Woche ein wenig.
 b1d5e6b79b Steigt durch Konzerte und Wettbewerbe. Je höher, desto mehr Schüler möchten mitmachen.
 eec3ab2701 Deine Erfahrung
-f68354427b Deine Erfahrung als Betreuer. Sie wächst durch Training, Auftritte und Ereignisse. Höhere Stufen machen das Training wirksamer und mildern das Lampenfieber ein wenig.
+6b0fe115ae Deine Erfahrung als Betreuer. Sie wächst durch Training, Auftritte und Ereignisse. Je höher die Stufe, desto wirksamer das Training und desto eher erreichen Drittklässler S. Auch das Lampenfieber wird etwas milder.
 fe1cc826c2 Durchschnittliches Können
 7594608854 Durchschnitt aus Intonation, Rhythmus, Klang und Ausdruck der Spieler mit Platz. Die gestrichelte Linie zeigt dieselbe Zeit im Vorjahr. Im Frühling kann der Durchschnitt durch Neue sinken.
 398df42007 Notenlesen Selbstwahlstück

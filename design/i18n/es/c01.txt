@@ -110,7 +110,7 @@ b73259e8e3 Cuanto más alta, más rinde la práctica. Sube con el descanso, los 
 7b8cade33b Experiencia tocando en un auditorio. Reduce los nervios en lugares grandes. Sube con el ensayo en el escenario y baja un poco cada semana.
 b1d5e6b79b Sube con conciertos y concursos. Cuanto más alta, más alumnos quieren unirse.
 eec3ab2701 Tu experiencia docente
-f68354427b Tu experiencia como responsable. Crece con la práctica, las actuaciones y los sucesos. Los niveles altos mejoran la práctica y calman un poco los nervios en escena.
+6b0fe115ae Tu experiencia como responsable. Crece con la práctica, las actuaciones y los sucesos. Cuanto más alto el nivel, más rinde la práctica y más fácil es que los de 3.º lleguen a S. También calma un poco los nervios en escena.
 fe1cc826c2 Habilidad media de los músicos
 7594608854 Media de afinación, ritmo, timbre y expresión de los músicos con puesto. La línea punteada es la misma época del año pasado. En primavera baja un poco al llegar los nuevos.
 398df42007 Lectura de la obra libre

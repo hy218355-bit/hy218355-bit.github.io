@@ -110,7 +110,7 @@ b73259e8e3 Meer motivatie maakt oefenen effectiever. Rust, samenrepetities en ge
 7b8cade33b Ervaring met spelen in een zaal. Vermindert zenuwen op grote locaties. Zaalrepetities verhogen het; het neemt elke week iets af.
 b1d5e6b79b Concerten en wedstrijden verhogen je reputatie. Een hogere reputatie trekt meer mogelijke nieuwe leden.
 eec3ab2701 Jouw ervaring
-f68354427b Je ervaring als begeleider. Groeit door oefenen, optredens en gebeurtenissen. Hogere niveaus verbeteren het oefenen en verminderen de zenuwen een beetje.
+6b0fe115ae Je ervaring als begeleider. Groeit door oefenen, optredens en gebeurtenissen. Hoe hoger het niveau, hoe beter het oefenen werkt en hoe makkelijker derdejaars S halen. Ook de zenuwen worden iets minder.
 fe1cc826c2 Gemiddeld niveau
 7594608854 Gemiddelde intonatie, ritme, klank en expressie van wie een plaats heeft. De stippellijn toont dezelfde tijd vorig jaar. In het voorjaar kunnen nieuwe leden het gemiddelde drukken.
 398df42007 Lezen eigen keuze

@@ -304,12 +304,17 @@ function addSkill(s, m, id, d, quiet){
 }
 function bend(m, k, d){ (m.bent ||= {})[k] = Math.round(clamp((m.bent[k] || 0) + d, 0, 0.2) * 100) / 100; }
 const READ_SOLO = 70;
-// 練習の伸びの残り：うまくなるほど伸びにくい。60を越えると急に伸びにくくなり、90から上はなかなか上がらない
-// （初心者は1年で50ほど、2年で70ほど、3年の夏で80ほど。いちばんうまい子でも3年の夏で90ほど）
-const GROW_TOP = 38;
-// 入門の基礎は身につきやすく、60から上の伸び方はこれまでどおり。新人を育て直す時間に見返りを持たせる。
-// 88から上はさらに伸びにくい（長く続けた強い部でも全員が100にそろわず、強い代が卒業すると部に「谷」ができるように）
-const growRoom = x => Math.max(0, (1 - x / 125) * clamp((100 - x) / GROW_TOP, 0, 1) * (1 + 0.3 * clamp01((60 - x) / 40)) * (x > 88 ? clamp((100 - x) / 12, 0.15, 1) : 1));
+// 練習の伸びの残り：うまくなるほど伸びにくい。60を越えると急に伸びにくくなり、「届く高さ」（growReach）から上は、少し上がるごとにぐっと伸びにくい
+const GROW_TOP = 38, GROW_SOFT = 4;
+// 入門の基礎は身につきやすく、新人を育て直す時間に見返りを持たせる（上乗せは60までに消える）
+const growRoom = (x, reach = 80) => Math.max(0, (1 - x / 125) * clamp((100 - x) / GROW_TOP, 0, 1) * (1 + 0.3 * clamp01((60 - x) / 40)) * Math.exp(-Math.max(0, x - reach) / GROW_SOFT));
+/* どの高さまで楽に伸びるか（2026年12月26日、オーナーの「3年目に全員Sはやりすぎ。先生の指導力が上がって上手くいけばSが理想」）。
+   学年が上がるほど、顧問の指導力が上がるほど高い。指導力は上級生ほど効く。3年生で、Lv1は78・Lv4は80・Lv10は85。
+   部員ごとに、力の1つずつへ小さな得意・不得意（±3.5）がある。idから決まるので、セーブには足さない。
+   前は指導力が伸びる速さだけに効き、最初の代の3年生の4〜9割、7年目からは全員が、4つともSになっていた。いまある力は下げない */
+const growReach = (s, m, k) => 66 + m.grade * (4 + 0.25 * Math.min(coachLevel(s) - 1, COACH_MULT_CAP)) + 3.5 * (2 * hash(m.id, 'gift', k) - 1);
+// 1週ぶんの伸び x を、少しずつ足す（合宿など伸びの大きい週に、届く高さを一気に飛びこえないように）
+function growBy(v, x, reach){ for(let i = 0; i < 8; i++) v += x / 8 * growRoom(v, reach); return v; }
 // 練習の伸びの倍率：その子の育ち方・スキルと、同じパートの面倒見のいい部員・柱
 // 付き合っている相手が部にいると、いいところを見せたくて少し身が入る
 const growMult = (s, m, k) => 1 + (m.bent?.[k] || 0) + skillsOf(m).reduce((a, x) => a + (x.grow?.[k] || 0) * x.lv, 0) + sectionAura(s.members, m, 'grow') + (partnerOf(s, m) ? 0.04 : 0);
@@ -437,11 +442,11 @@ function practiceWeek(s0, plan){
     if(lift && !(fo.id in mu.gain)) gains.push([fo.id, 0]);
     for(const [k, g0] of gains){
       const g = lift && k === fo.id ? Math.max(g0, FOCUS.floor) : g0;
-      let x = 0.72 * g * eff * growRoom(m.stats[k]) * (0.85 + 0.3 * hash(m.id, s.year, s.week, id, k)) * (m.grade === 1 ? 1.3 : 1) * growMult(s, m, k);
+      let x = 0.78 * g * eff * (0.85 + 0.3 * hash(m.id, s.year, s.week, id, k)) * (m.grade === 1 ? 1.3 : 1) * growMult(s, m, k);
       if(mu.basics || (g > g0 && k === 'expr')) x *= clamp((basics - 0.1) / 0.5, 0.1, 1);
       if(hit && (fo.k === 'sec' || k === fo.id)) x *= FOCUS[fo.k];
       const before = m.stats[k];
-      m.stats[k] = Math.round(clamp(before + x, 0, 100) * 10) / 10;
+      m.stats[k] = Math.round(clamp(growBy(before, x, growReach(s, m, k)), 0, 100) * 10) / 10;
       d[k] = Math.round((m.stats[k] - before) * 10) / 10;
       if(m.seat){ sum[k] = (sum[k] || 0) + (m.stats[k] - before); cnt[k] = (cnt[k] || 0) + 1; }
     }

@@ -110,7 +110,7 @@ b73259e8e3 Semangat tinggi membuat latihan lebih efektif. Istirahat, latihan ber
 7b8cade33b Pengalaman bermain di aula. Mengurangi gugup di tempat besar. Naik dengan latihan di aula; berkurang sedikit tiap minggu.
 b1d5e6b79b Konser dan kompetisi menaikkan reputasi. Reputasi tinggi mendatangkan lebih banyak calon anggota.
 eec3ab2701 Pengalamanmu
-f68354427b Pengalamanmu sebagai pembina. Bertambah lewat latihan, penampilan, dan kejadian. Level tinggi memperkuat latihan dan sedikit meredakan gugup.
+6b0fe115ae Pengalamanmu sebagai pembina. Bertambah lewat latihan, penampilan, dan kejadian. Makin tinggi levelnya, latihan makin efektif dan siswa kelas 3 makin mudah mencapai S. Rasa gugup juga sedikit mereda.
 fe1cc826c2 Rata-rata kemampuan
 7594608854 Rata-rata nada, ritme, warna suara, dan ekspresi pemain yang punya kursi. Garis putus-putus menunjukkan waktu yang sama tahun lalu. Di musim semi anggota baru bisa menurunkan rata-rata.
 398df42007 Baca partitur lagu pilihan

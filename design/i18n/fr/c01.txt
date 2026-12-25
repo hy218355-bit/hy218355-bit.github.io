@@ -110,7 +110,7 @@ b73259e8e3 Plus elle est haute, plus l'entraînement porte ses fruits. Elle mont
 7b8cade33b L'expérience de jouer en salle. Elle réduit le trac dans les grands lieux. Elle monte avec la répétition sur scène et baisse un peu chaque semaine.
 b1d5e6b79b Elle monte avec les concerts et les concours. Plus elle est haute, plus d'élèves veulent rejoindre l'orchestre.
 eec3ab2701 Votre savoir-faire
-f68354427b Votre expérience de professeur responsable. Elle s'accumule avec l'entraînement, les concerts et les événements. Plus le niveau est haut, plus l'entraînement est efficace et le trac un peu moindre.
+6b0fe115ae Votre expérience de professeur responsable. Elle s'accumule avec l'entraînement, les concerts et les événements. Plus le niveau est haut, plus l'entraînement est efficace et plus les élèves de 3e année atteignent facilement le rang S. Le trac diminue aussi un peu.
 fe1cc826c2 Niveau moyen des musiciens
 7594608854 Moyenne de justesse, rythme, timbre et expression des musiciens placés. La ligne pointillée montre la même période l'an dernier. Au printemps, l'arrivée des nouveaux peut faire baisser la moyenne.
 398df42007 Lecture du morceau libre

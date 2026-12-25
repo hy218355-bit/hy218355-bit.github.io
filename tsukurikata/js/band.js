@@ -873,7 +873,7 @@ function interpNotes(perf){
 // 序盤の成長を点に残し、中盤から上の賞には磨き込みを要する。
 // 仕上がった演奏は元の点幅へ戻す。無音は0点、最高の演奏は100点まで届く。
 function contestPoints(x){
-  const finish = clamp01((x - 75) / 20);
+  const finish = clamp01((x - 69) / 16);
   return clamp(0.85 * x + 9 * clamp01(x / 20) + 6 * finish * finish * (3 - 2 * finish), 0, 100);
 }
 function judge(perf, a, levelId){

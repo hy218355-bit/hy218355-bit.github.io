@@ -110,7 +110,7 @@ b73259e8e3 Động lực cao giúp luyện tập hiệu quả hơn. Nghỉ ngơi
 7b8cade33b Kinh nghiệm chơi trong hội trường. Giảm hồi hộp ở nơi lớn. Tăng nhờ tập ở hội trường; giảm dần mỗi tuần.
 b1d5e6b79b Hòa nhạc và cuộc thi tăng danh tiếng. Danh tiếng càng cao, càng nhiều học sinh muốn vào.
 eec3ab2701 Kinh nghiệm của bạn
-f68354427b Kinh nghiệm phụ trách của bạn. Tăng nhờ luyện tập, buổi diễn và sự kiện. Cấp cao giúp luyện tập hiệu quả hơn và bớt hồi hộp đôi chút.
+6b0fe115ae Kinh nghiệm phụ trách của bạn. Tăng nhờ luyện tập, buổi diễn và sự kiện. Cấp càng cao, luyện tập càng hiệu quả và học sinh năm 3 càng dễ đạt hạng S. Cũng bớt hồi hộp đôi chút.
 fe1cc826c2 Năng lực trung bình
 7594608854 Cao độ, nhịp, âm sắc và biểu cảm trung bình của những người có chỗ ngồi. Đường chấm là cùng thời điểm năm ngoái. Mùa xuân, người mới có thể kéo trung bình xuống.
 398df42007 Đọc bài tự chọn
