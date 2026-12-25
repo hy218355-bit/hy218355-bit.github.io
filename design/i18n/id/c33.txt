@@ -1,0 +1,28 @@
+346b3fa998 Memimpin orkestra jadi lebih mudah dan seru
+03d7c5660b 6 lagu baru, kini bisa diurutkan saat memilih
+7ec3233480 49 karakter baru bisa bergabung ke band
+3617e9233d Ketuk anggota, ia akan muncul dan mengatakan sesuatu
+902e2000ee Setelah tampil, dengarkan obrolan anggota dan Bu Guru
+7d574c0398 Lihat siapa yang berkembang setelah latihan seminggu
+debceecbbf Mulai tahun ke-2, bisa langsung maju ke penampilan berikutnya
+419412f9dc Diperbaiki: suara hilang setelah kembali ke aplikasi
+ac2bbfd1ce 4 lagu baru, termasuk The Stars and Stripes Forever
+f762df9adc Diperbaiki: beberapa huruf Jepang tampil dengan font lain
+8042f6ac60 Dengan tarikan napas dan vibrato, permainan kini bernyanyi
+afe434240b Masalah teks dalam bahasa selain Jepang diperbaiki
+b515f9c4c6 Aplikasi mengirim data penggunaan tanpa nama (bisa dimatikan di Setelan)
+1970945b5f Gambar 100 anggota dibuat ulang. Mereka tumbuh selama tiga tahun
+6e0c2dc86f Hasil penampilan menampilkan penghargaan dan wajah semua dulu
+23c0626b1e Cerita anggota kini tampil paling atas tiap minggu
+0af5b6164c Diperbaiki: nama anggota terpotong
+17985e1b82 Isi Paket Semua Lagu lebih mudah dipahami
+0e71ada56e Diperbaiki: layar pilih musik melebar ke samping
+fcaa536413 Kini bisa dimainkan dalam 16 bahasa
+bdd8348b80 2 lagu baru dengan flute sebagai bintangnya
+5ab6217f23 Paket Semua Lagu ditambahkan
+53760724d3 Pencapaian Game Center
+c66acce9f9 Pilih “Fokus minggu ini” untuk latihan tiap minggu
+bbabb9ee77 Bandingkan suara dengan band tahun lalu
+090c9e764b Rilis pertama
+17c57b18d5 Riwayat pembaruan
+2aec43d074 Versi saat ini

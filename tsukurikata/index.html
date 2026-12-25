@@ -1522,6 +1522,24 @@ html:not([lang="ja"]) .journal-tabs button{font-size:clamp(9px,2.9vw,12px);lette
 .set-list .svin{padding:2px 0 16px;box-shadow:none;border-radius:0;color:var(--ink-soft)}
 .set-list .svin p{margin:0}
 .langbox .seg{border-radius:16px}
+/* アップデートの記録（news.js）：いまの版は開いておき、前の版は1行ずつ */
+.newsbox ul{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.newsbox li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;align-items:start;font-size:14px;line-height:1.6;color:var(--ink)}
+.newsbox li .ui-icon{width:20px;height:20px;margin-top:1px;color:var(--brass)}
+.newsbox li span{overflow-wrap:anywhere;text-wrap:pretty}
+.news-now{padding:14px;border:1px solid var(--brass);border-radius:14px;background:color-mix(in srgb,var(--brass) 8%,var(--sheet))}
+.news-now h4{display:flex;align-items:baseline;gap:10px;margin:0 0 12px;font-size:14px;line-height:1.4;color:var(--ink)}
+.news-now h4 b,.news-past summary b{font:400 18px/1.4 var(--f-display)}
+.news-now h4 small{font-size:12px;font-weight:500;color:var(--ink-soft)}
+.news-past{border-bottom:1px solid var(--rule)}
+.news-past:last-child{border-bottom:0}
+.news-past summary{position:relative;display:flex;align-items:center;gap:12px;min-height:48px;padding:6px 28px 6px 14px;color:var(--ink);list-style:none;cursor:pointer}
+.news-past summary::-webkit-details-marker{display:none}
+.news-past summary::after{content:'';position:absolute;right:10px;top:50%;width:6px;height:6px;margin-top:-5px;border-right:1.5px solid var(--ink-soft);border-bottom:1.5px solid var(--ink-soft);transform:rotate(45deg)}
+.news-past[open] summary::after{margin-top:-1px;transform:rotate(225deg)}
+.news-past summary b{font-size:15px}
+.news-past time{margin-left:auto;font-size:13px;color:var(--ink-soft)}
+.news-past ul{padding:4px 14px 16px}
 /* iCloudのセーブ（cloud.js）：2つの部を並べて選ぶ窓と、設定の一覧 */
 .cloud-pair{padding-top:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .cloud-card{position:relative;display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;align-content:start;gap:8px;min-width:0;padding:14px 10px 16px;border:1.5px solid var(--rule);border-radius:16px;background:var(--sheet);color:var(--ink);font:inherit;text-align:center;cursor:pointer}
@@ -2229,6 +2247,7 @@ html:not([lang="ja"]) :is(.asg-actions,.ens-actions,.plan>.transport,.result-act
     <p class="small" id="svMsg" aria-live="polite"></p>
   </div></details>
   <button class="set-row" type="button" data-onboard="open">朝野先生のはじめての案内</button>
+  <details class="newsbox" id="newsBox"><summary>アップデートの記録<small id="newsNow" data-no-i18n></small></summary><div class="svin" id="newsBody"></div></details>
   <a class="set-row" id="rateApp" href="https://apps.apple.com/app/id6830030864?action=write-review" hidden>App Storeで評価する</a>
   <a class="set-row" id="sendVoice" href="mailto:hy218355@gmail.com?subject=%E5%90%B9%E5%A5%8F%E6%A5%BD%E9%83%A8%E3%81%AE%E3%81%A4%E3%81%8F%E3%82%8A%E3%81%8B%E3%81%9F">ご意見を送る</a>
   <details class="resetbox" id="resetBox"><summary>やり直す・異動する</summary><div class="svin">
@@ -2764,7 +2783,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/i18n/langs.js?v=replay-1"></script>
 <script src="js/i18n.js?v=replay-1"></script>
 <script src="js/util.js?v=review-1"></script>
-<script src="js/icons.js?v=replay-1"></script>
+<script src="js/icons.js?v=news-1"></script>
 <script src="js/instrument-icons.js?v=selection-polish-1"></script>
 <script src="js/face-cast.js?v=cast100-1"></script>
 <script src="js/instruments.js?v=youth-1"></script>
@@ -2814,7 +2833,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/stats.js?v=stats-1"></script>
 <script src="js/pass.js?v=replay-1"></script>
 <script src="js/cloud.js?v=cloud-1"></script>
-<script src="js/ui.js?v=cloud-1"></script>
+<script src="js/news.js?v=news-1"></script>
+<script src="js/ui.js?v=news-1"></script>
 <script src="js/member-peek.js?v=talk-1"></script>
 <script src="js/piece-list.js?v=replay-1"></script>
 <script src="js/week-growth.js?v=replay-1"></script>

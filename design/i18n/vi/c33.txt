@@ -1,0 +1,28 @@
+346b3fa998 Chỉ huy dễ hơn và vui hơn
+03d7c5660b Thêm 6 bản nhạc mới, có thể sắp xếp để chọn
+7ec3233480 Thêm 49 bạn mới có thể vào ban nhạc
+3617e9233d Chạm vào thành viên, bạn ấy sẽ hiện ra và nói một câu
+902e2000ee Sau buổi diễn, nghe thành viên và cô giáo trò chuyện
+7d574c0398 Thấy ai tiến bộ và tiến bộ ở đâu sau mỗi tuần tập
+debceecbbf Từ năm thứ 2, có thể tới thẳng buổi diễn tiếp theo
+419412f9dc Đã sửa lỗi mất tiếng khi quay lại ứng dụng
+ac2bbfd1ce Thêm 4 bản nhạc mới, trong đó có The Stars and Stripes Forever
+f762df9adc Đã sửa một số chữ Nhật hiển thị sai phông
+8042f6ac60 Có lấy hơi và vibrato, tiếng nhạc như đang hát
+afe434240b Đã sửa lỗi chữ ở các ngôn ngữ ngoài tiếng Nhật
+b515f9c4c6 Ứng dụng gửi dữ liệu sử dụng không kèm tên (có thể tắt trong Cài đặt)
+1970945b5f Vẽ lại cả 100 thành viên. Các bạn lớn dần qua ba năm
+6e0c2dc86f Kết quả hiện giải thưởng và gương mặt mọi người trước
+23c0626b1e Chuyện của thành viên hiện ở đầu màn hình tuần
+0af5b6164c Đã sửa lỗi tên thành viên bị cắt
+17985e1b82 Gói toàn bộ bản nhạc được trình bày dễ hiểu hơn
+0e71ada56e Đã sửa lỗi màn hình chọn nhạc bị tràn ngang
+fcaa536413 Có thể chơi bằng 16 ngôn ngữ
+bdd8348b80 Thêm 2 bản nhạc với sáo flute làm nhân vật chính
+5ab6217f23 Thêm Gói toàn bộ bản nhạc
+53760724d3 Thành tích Game Center
+c66acce9f9 Chọn “Trọng tâm tuần này” cho mỗi tuần tập
+bbabb9ee77 So sánh âm thanh với ban nhạc năm ngoái
+090c9e764b Phát hành lần đầu
+17c57b18d5 Lịch sử cập nhật
+2aec43d074 Phiên bản hiện tại

@@ -2141,7 +2141,7 @@ function onGameCenter(on){ U.gcOn = !!on; const b = $('#gcOpen'); if(b) b.hidden
 // 今週のせまい行に出す名前：カタカナの長い名前の子は、呼び名だけ（全部の名前は title とカードにある）
 const rowName = m => characterOf(m)?.name === m.name ? kun(m) : m.name;
 const LOG_ICONS = {diary: 'journal', ach: 'award', hist: 'crest', set: 'sliders'};
-const SET_ICONS = {langBox: 'globe', passBox: 'note', saveBox: 'download', resetBox: 'swap', appInfo: 'info'};
+const SET_ICONS = {langBox: 'globe', passBox: 'note', saveBox: 'download', newsBox: 'history', resetBox: 'swap', appInfo: 'info'};
 function setLogView(v){
   // 部の歴史は、1年目を終えるか、異動してきたときから
   const past = !!((S.history || []).length || (S.career || []).length);
@@ -2155,6 +2155,7 @@ function setLogView(v){
 function initJournal(){
   for(const b of document.querySelectorAll('[data-logview]')) b.insertAdjacentHTML('afterbegin', uiIcon(LOG_ICONS[b.dataset.logview]));
   for(const [id, icon] of Object.entries(SET_ICONS)) document.querySelector(`#${id}>summary`).insertAdjacentHTML('afterbegin', uiIcon(icon));
+  renderNews();
   document.querySelector('.set-row[data-onboard]').insertAdjacentHTML('afterbegin', uiIcon('members'));
   // 評価はアプリだけ（App Storeの、レビューを書く画面が開く）。ご意見は、端末のメールの画面が開く。どちらも自分で押したときだけ
   $('#rateApp').insertAdjacentHTML('afterbegin', uiIcon('star')); $('#rateApp').hidden = !window.TSUKURIKATA_NATIVE;

@@ -1,0 +1,28 @@
+346b3fa998 Dirigieren ist leichter und macht mehr Spaß
+03d7c5660b 6 neue Stücke, jetzt mit Sortierung zum Auswählen
+7ec3233480 49 neue Figuren können dem Orchester beitreten
+3617e9233d Tippe auf ein Mitglied: Es springt hervor und sagt etwas
+902e2000ee Nach dem Auftritt sprechen Mitglieder und Lehrerin miteinander
+7d574c0398 Nach jeder Probenwoche siehst du, wer sich wie verbessert hat
+debceecbbf Ab dem 2. Jahr geht es in einem Zug bis zum nächsten Auftritt
+419412f9dc Behoben: Nach der Rückkehr in die App fehlte der Ton
+ac2bbfd1ce 4 neue Stücke, darunter The Stars and Stripes Forever
+f762df9adc Behoben: Einige japanische Zeichen hatten eine andere Schrift
+8042f6ac60 Mit Atempausen und Vibrato klingt das Spiel jetzt gesanglich
+afe434240b Textfehler in anderen Sprachen als Japanisch behoben
+b515f9c4c6 Die App sendet Nutzungsdaten ohne Namen (in den Optionen abschaltbar)
+1970945b5f Alle 100 Mitglieder neu gezeichnet. Sie wachsen in drei Jahren heran
+6e0c2dc86f Ergebnisse zeigen zuerst den Preis und alle Gesichter
+23c0626b1e Geschichten der Mitglieder stehen in der Woche ganz oben
+0af5b6164c Behoben: Namen von Mitgliedern waren abgeschnitten
+17985e1b82 Das Alle-Stücke-Paket ist leichter zu verstehen
+0e71ada56e Behoben: Die Musikauswahl ragte seitlich über den Rand
+fcaa536413 Jetzt in 16 Sprachen spielbar
+bdd8348b80 2 neue Stücke mit der Flöte in der Hauptrolle
+5ab6217f23 Neu: Alle-Stücke-Paket
+53760724d3 Game-Center-Erfolge
+c66acce9f9 Wähle für jede Probenwoche den „Schwerpunkt der Woche“
+bbabb9ee77 Vergleiche euren Klang mit dem vom letzten Jahr
+090c9e764b Erste Veröffentlichung
+17c57b18d5 Update-Verlauf
+2aec43d074 Aktuelle Version

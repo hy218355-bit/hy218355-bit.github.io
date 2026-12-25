@@ -1,0 +1,28 @@
+346b3fa998 Dirigir es más fácil y divertido
+03d7c5660b 6 obras nuevas, y ahora puedes ordenarlas para elegir
+7ec3233480 49 personajes nuevos pueden unirse a tu banda
+3617e9233d Toca a un miembro y saldrá a decirte algo
+902e2000ee Tras actuar, escucha lo que dicen los miembros y la profesora
+7d574c0398 Mira quién ha mejorado y en qué tras cada semana de ensayo
+debceecbbf Desde el segundo año, avanza de una vez hasta la próxima actuación
+419412f9dc Corregido: el sonido desaparecía al volver a la app
+ac2bbfd1ce 4 obras nuevas, como The Stars and Stripes Forever
+f762df9adc Corregidos algunos caracteres japoneses con otra tipografía
+8042f6ac60 La banda ahora canta al tocar, con respiraciones y vibrato
+afe434240b Corregidos errores de texto en idiomas distintos del japonés
+b515f9c4c6 La app envía datos de uso sin nombres (se puede desactivar en Ajustes)
+1970945b5f Los 100 miembros, redibujados. Crecen a lo largo de sus tres años
+6e0c2dc86f Los resultados muestran primero el premio y las caras de todos
+23c0626b1e Las historias de los miembros salen primero en la semana
+0af5b6164c Corregidos los nombres de miembros que salían cortados
+17985e1b82 El Paquete de todas las obras se entiende mejor
+0e71ada56e Corregida la pantalla de elegir música, que se salía por un lado
+fcaa536413 Ya se puede jugar en 16 idiomas
+bdd8348b80 2 obras nuevas con la flauta como protagonista
+5ab6217f23 Nuevo: Paquete de todas las obras
+53760724d3 Logros de Game Center
+c66acce9f9 Elige el «Foco de la semana» en cada ensayo semanal
+bbabb9ee77 Compara tu sonido con el de la banda del año pasado
+090c9e764b Primera versión
+17c57b18d5 Historial de actualizaciones
+2aec43d074 Versión actual

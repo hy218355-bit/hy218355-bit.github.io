@@ -1,0 +1,28 @@
+346b3fa998 Dirigere è più facile e divertente
+03d7c5660b 6 nuovi brani, ora ordinabili per scegliere meglio
+7ec3233480 49 nuovi personaggi possono entrare nella banda
+3617e9233d Tocca un membro: salta fuori e ti dice qualcosa
+902e2000ee Dopo l'esibizione, ascolta i membri e la prof.ssa parlare
+7d574c0398 Scopri chi è migliorato, e in cosa, dopo ogni settimana di prove
+debceecbbf Dal 2º anno, vai in un colpo solo alla prossima esibizione
+419412f9dc Corretto: l'audio spariva tornando nell'app
+ac2bbfd1ce 4 nuovi brani, tra cui The Stars and Stripes Forever
+f762df9adc Corretti alcuni caratteri giapponesi con un altro font
+8042f6ac60 Con respiri e vibrato, ora la banda canta mentre suona
+afe434240b Corretti problemi di testo nelle lingue diverse dal giapponese
+b515f9c4c6 L'app invia dati di utilizzo senza nomi (disattivabile nelle opzioni)
+1970945b5f I 100 membri ridisegnati: crescono nel corso di tre anni
+6e0c2dc86f I risultati mostrano prima il premio e i volti di tutti
+23c0626b1e Le storie dei membri sono in cima alla settimana
+0af5b6164c Corretti i nomi dei membri che apparivano tagliati
+17985e1b82 Il Pacchetto tutti i brani è più facile da capire
+0e71ada56e Corretta la schermata dei brani, che usciva dal bordo
+fcaa536413 Ora giocabile in 16 lingue
+bdd8348b80 2 nuovi brani con il flauto protagonista
+5ab6217f23 Nuovo: Pacchetto tutti i brani
+53760724d3 Obiettivi di Game Center
+c66acce9f9 Scegli il “Focus della settimana” per ogni settimana di prove
+bbabb9ee77 Confronta il suono con quello dell'anno scorso
+090c9e764b Prima versione
+17c57b18d5 Cronologia aggiornamenti
+2aec43d074 Versione attuale
