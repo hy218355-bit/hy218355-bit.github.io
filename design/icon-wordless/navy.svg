@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><title>文字のない案・navy</title><path d="M0 0h1024v1024H0z" fill="#1E3844"/><g transform="translate(530 575) rotate(-30) scale(1.2) translate(-513 -594)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M440 647H313c-43 0-74-31-74-75s31-75 74-75h371" fill="none" stroke="#F1EBDD" stroke-width="26"/>
+<path d="M676 497c87 0 135-32 201-76v174c-66-44-114-78-201-78z" fill="#F1EBDD"/>
+<path d="M854 438v140" fill="none" stroke="#D9A566" stroke-width="16"/>
+<path d="M442 619h-53c-24 0-39 15-39 33s15 33 39 33h53" fill="none" stroke="#F1EBDD" stroke-width="23"/>
+<path d="M550 657H357c-28 0-44 18-44 43s16 43 44 43h193" fill="none" stroke="#F1EBDD" stroke-width="23"/>
+<path d="M207 571h553c40 0 62 25 62 56s-22 58-62 58H551" fill="none" stroke="#F1EBDD" stroke-width="26"/>
+<path d="M159 554h20l25 10v14l-25 10h-20z" fill="#F1EBDD"/>
+<path d="M149 550v42" fill="none" stroke="#F1EBDD" stroke-width="16"/>
+<path d="M431 526h22v179h-22zm55 0h22v179h-22zm55 0h22v179h-22z" fill="#1E3844" stroke="#F1EBDD" stroke-width="17"/>
+<path d="M442 520v-39m55 39v-39m55 39v-39" fill="none" stroke="#F1EBDD" stroke-width="16"/>
+<path d="M426 475h32m23 0h32m23 0h32" fill="none" stroke="#D9A566" stroke-width="18"/>
+<path d="M428 710h28m27 0h28m27 0h28" fill="none" stroke="#F1EBDD" stroke-width="16"/>
+</g></svg>
