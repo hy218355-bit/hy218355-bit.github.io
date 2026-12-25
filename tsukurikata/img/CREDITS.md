@@ -40,5 +40,5 @@
 
 ## アプリアイコン
 
-- `app-icon.svg`：2026年12月25日にオーナーが選んだ、紺の地にトランペットの線画だけを置いた自作SVG。画像生成は使わず、管・ベル・ピストンの線を手で記述した。文字とフォントは使っていない。制作原稿は `design/icon-wordless/build.py`（線画は `design/icon-typeset/build.py` と同じもの）。
+- `app-icon.svg`：2026年12月25日にオーナーが選んだ、紙色の地に紺のトランペットの線画だけを置いた自作SVG。画像生成は使わず、管・ベル・ピストンの線を手で記述した。文字とフォントは使っていない。制作原稿は `design/icon-wordless/build.py`（線画は `design/icon-typeset/build.py` と同じもの）。
 - `../icon-180.png`・`../icon-64.png`・iOSの `icon-1024.png`：同じSVGをmacOS標準のNSImageで1024pxへ描画し、`design/icon-wordless/export.py` で書き出し・縮小した。RGB・透過なし・各200KB未満。外部素材・新しいダウンロードなし。題名入りの前のアイコンは `design/icon-typeset/` に残した。
