@@ -111,7 +111,7 @@ bac72fd0c6 Latihan {0} minggu ini
 049f20c039 Riwayat: {0} → {1} (sejak {2})
 23bb6b6076 {0} selesai. Berikutnya: {1}.
 f31b2d8116 {0} selesai. Berikutnya kamu memimpin {1}.
-ec94e2869f Kamu bisa pindah setelah tahun pertama selesai.
+f5139138d7 Kamu bisa pindah setelah tahun pertama selesai.
 2191c9078b Tekan sekali lagi untuk menghapus simpanan saat ini dan mulai lagi dari April tahun pertama.
 43abf45e7d Tekan sekali lagi untuk mulai di sekolah lain pada {0}. Sekolahmu sekarang tetap tercatat di riwayat.
 ac84c81b97 Dengarkan rekaman April dengan tempo, frasa, gedung, dan potongan pendek yang sama seperti sekarang. Pemain dan alatnya tetap seperti saat itu. Perubahan stamina dan jumlah pemain juga terdengar.

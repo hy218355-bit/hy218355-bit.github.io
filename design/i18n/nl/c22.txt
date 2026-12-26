@@ -7,7 +7,7 @@ f940cb6cbb Je eigen keuze kan dan elk stuk zijn. Het pakket koop je in de app ui
 3dcc92b12e Kopen
 83eb113298 Aankoop herstellen
 3b93ec880a Alle stukken zijn beschikbaar
-c14689aa52 Nu zijn alle stukken beschikbaar
+8f7ccbcc81 Nu zijn alle stukken beschikbaar
 503db9c19f Wacht op toestemming van een ouder. Daarna kun je ze kiezen.
 ba43046ca0 De aankoop is niet gelukt. Probeer het later opnieuw.
 6867b974b6 Geen aankopen gevonden om te herstellen.

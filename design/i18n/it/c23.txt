@@ -1,5 +1,5 @@
 c7728cf494 Invia dati di utilizzo
-e17a7f2668 Invia senza nomi dati come fin dove sei arrivato, per migliorare il gioco. I nomi dei membri e il tuo salvataggio non vengono inviati.
+87528a2bf1 Invia senza nomi dati come fin dove sei arrivato, per migliorare il gioco. I nomi dei membri e il tuo salvataggio non vengono inviati.
 5d6383e0d7 I tuoi progressi restano sul tuo dispositivo. Niente pubblicità, tracciamento o account. Solo l'app invia dati di utilizzo senza nomi (puoi disattivarlo nelle Impostazioni).
 25b27eb220 Nomi dei membri (compresi quelli modificati), esercizi, risultati, registrazioni delle esecuzioni, impostazioni e avanzamento della guida iniziale sono salvati sul tuo dispositivo per permetterti di continuare a giocare. Questi dati non vengono mai inviati a un server dello sviluppatore. Il gioco non ottiene il tuo nome reale, indirizzo, posizione o identificatori pubblicitari e non include SDK di pubblicità o tracciamento.
 20204520ab Dati di utilizzo (versione app)

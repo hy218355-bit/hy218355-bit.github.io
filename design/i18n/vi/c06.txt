@@ -66,7 +66,7 @@ d2624038e2 {0} · thu tại {1}
 5363a89e79 Cho ban nhạc chơi
 81316d2bac Âm thanh hiện tại
 900a8d33c4 Chỉ huy
-d1beddc1a9 Đã tải tệp. Chạm Tiếp tục với bản lưu này.
+b36339f1c3 Đã tải tệp. Chạm Tiếp tục với bản lưu này.
 edbd5381aa Tiếp tục với bản lưu này
 3b32fdf5c2 Đã đổi chỗ.
 f7504fb98d Đã đổi tên.

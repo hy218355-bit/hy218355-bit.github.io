@@ -40,13 +40,13 @@ dfdaa6bf81 Ini tidak tampak seperti simpanan School Band Story.
 14d4d3bd17 School_Band_Story_Save_{0}.txt
 05c0686726 Data simpanan
 d7c33217ff Gagal mengekspor. Coba lagi.
-bff6d7988d Simpanan tahun {0} diekspor ({1}).
-60d29f7dd9 Kode disalin ({0} KB). Tempel ke catatan agar aman.
-8344ef6820 Gagal menyalin. Pilih kode di bawah dan salin sendiri.
-78cc32b0d8 Pilih file atau tempel kode dulu.
-56eecc46e1 Gagal mengimpor.
-d56f5960a0 Ketuk lagi untuk mengganti simpanan saat ini
-dcebbbd08d Simpanan tahun ajaran {0}, dengan {1} anggota.
+cb38a7c32c Simpanan tahun {0} diekspor ({1}).
+aa272e67ee Kode disalin ({0} KB). Tempel ke catatan agar aman.
+36850f9ba8 Gagal menyalin. Pilih kode di bawah dan salin sendiri.
+f45fcc28a7 Pilih file atau tempel kode dulu.
+71e684e8c2 Gagal mengimpor.
+ddc2094e94 Ketuk lagi untuk mengganti simpanan saat ini
+a1d2c500aa Simpanan tahun ajaran {0}, dengan {1} anggota.
 647b72dd91 Aktif
 17b500293e Mati
 3331664a44 Normal

@@ -40,13 +40,13 @@ dfdaa6bf81 Đây có vẻ không phải bản lưu của School Band Story.
 14d4d3bd17 School_Band_Story_Save_{0}.txt
 05c0686726 Dữ liệu lưu
 d7c33217ff Không xuất được. Vui lòng thử lại.
-bff6d7988d Đã xuất bản lưu năm {0} ({1}).
-60d29f7dd9 Đã sao chép mã ({0} KB). Hãy dán vào ghi chú để giữ.
-8344ef6820 Không sao chép được. Hãy chọn mã bên dưới và tự sao chép.
-78cc32b0d8 Hãy chọn tệp hoặc dán mã trước.
-56eecc46e1 Không nhập được.
-d56f5960a0 Chạm lần nữa để thay bản lưu hiện tại
-dcebbbd08d Bản lưu năm học {0}, có {1} thành viên.
+cb38a7c32c Đã xuất bản lưu năm {0} ({1}).
+aa272e67ee Đã sao chép mã ({0} KB). Hãy dán vào ghi chú để giữ.
+36850f9ba8 Không sao chép được. Hãy chọn mã bên dưới và tự sao chép.
+f45fcc28a7 Hãy chọn tệp hoặc dán mã trước.
+71e684e8c2 Không nhập được.
+ddc2094e94 Chạm lần nữa để thay bản lưu hiện tại
+a1d2c500aa Bản lưu năm học {0}, có {1} thành viên.
 647b72dd91 Bật
 17b500293e Tắt
 3331664a44 Bình thường

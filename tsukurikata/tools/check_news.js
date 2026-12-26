@@ -1,5 +1,5 @@
 'use strict';
-/* アップデートの記録（news.js）：先頭の版がアプリの版と同じか、日付の並び、文の長さ、印、全言語の訳、設定の一覧にあること。 */
+/* アップデート情報（news.js）：先頭の版がアプリの版と同じか、日付の並び、文の長さと敬語、印、全言語の訳、3か所から同じ1枚が開くこと。 */
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const root=path.join(__dirname,'..'),read=f=>fs.readFileSync(path.join(root,f),'utf8'),html=read('index.html'),ui=read('js/ui.js');
 const E={},el=()=>({innerHTML:'',textContent:''}),heard=[],shown=[];
@@ -30,13 +30,22 @@ for(const t of texts){assert.equal(plain(ctx.newsLine(t)),t);for(const x of part
 // 言語を変えたら、その言語の文に替わる
 ctx.window.SuibuLanguage={text:t=>'EN '+t,get:()=>'en'};shown.push({dataset:{news:texts[0]},innerHTML:''});heard.find(h=>h[0]==='languagechange')[1]();assert.equal(shown[0].innerHTML,'EN '+texts[0]);delete ctx.window.SuibuLanguage;
 assert.equal((out.match(/<details class="news-past">/g)||[]).length,past.length);assert.ok(out.indexOf('現在のバージョン')<out.indexOf('<details'));assert.ok(!/<details[^>]*open/.test(out));
-// 置き場所：日誌の「設定」の一覧に1つだけ。ui.js より先に読み込む
-const list=html.slice(html.indexOf('<div class="set-list">'),html.indexOf('<!-- 設定の一覧ここまで -->'));
-for(const id of ['newsBox','newsNow','newsBody']){assert.equal(html.split(`id="${id}"`).length,2,id);assert.ok(list.includes(`id="${id}"`),id+' が設定の一覧の外にある');}
-assert.ok(html.indexOf('js/news.js')>0&&html.indexOf('js/news.js')<html.indexOf('js/ui.js'));assert.ok(ui.includes("newsBox: '")&&ui.includes('renderNews();'));
+// 置き場所：中身は1枚（#newsSheet）だけ。入口は、日誌の「設定」・今週の画面の上・タイトル画面の3つ
+const list=html.slice(html.indexOf('<div class="set-list">'),html.indexOf('<!-- 設定の一覧ここまで -->')),sheet=html.match(/<dialog[^>]*id="newsSheet"[\s\S]*?<\/dialog>/)[0],top=html.slice(html.indexOf('<header'),html.indexOf('</header>'));
+for(const id of ['newsBox','newsNow','newsBody','newsSheet'])assert.equal(html.split(`id="${id}"`).length,2,id);
+assert.ok(sheet.includes('id="newsBody"')&&sheet.includes('data-news-close')&&/aria-labelledby="newsTitle"/.test(sheet));
+assert.ok(/<button[^>]*id="newsBox"[^>]*data-news-open/.test(list)&&list.includes('id="newsNow"'),'設定の一覧の入口');
+assert.ok(/<button[^>]*class="top-news"[^>]*data-news-open[^>]*aria-label="アップデート情報"/.test(top),'今週の画面の上の入口');
+assert.ok(read('js/title.js').includes('data-news-open'),'タイトル画面の入口');
+assert.ok(html.indexOf('js/news.js')>0&&html.indexOf('js/news.js')<html.indexOf('js/ui.js'));assert.ok(ui.includes('initNews();'));
+// 勝手に開かない：開くのは、押したときだけ
+assert.equal([html,ui,...['title','news','cloud','week-growth','util'].map(f=>read(`js/${f}.js`))].join('\n').match(/openNews\(\)/g).length,2,'openNews を呼ぶのは、押したときの1か所だけ');
+// 設定の説明も、遊ぶ人への案内なので「です・ます」
+const polite=[...list.split('id="appInfo"')[0].matchAll(/<p(?: class="small")?>([^<]+)<\/p>/g)].map(m=>m[1]).filter(t=>t.includes('。'));assert.ok(polite.length>=3);
+for(const t of polite)for(const x of t.replace(/（[^）]*）/g,'').split('。').filter(Boolean))assert.match(x,/(です|ます|ません|ました|ください)$/,'設定の説明が敬語でない：'+x);
 // 全言語に訳がある
 const w=vm.createContext({window:{}});vm.runInContext(read('js/i18n-en.js'),w);
 const langs=fs.readdirSync(path.join(root,'js/i18n')).filter(f=>f!=='langs.js');for(const f of langs)vm.runInContext(read('js/i18n/'+f),w);
 const dict={en:w.window.TSUKURIKATA_EN,...w.window.TSUKURIKATA_I18N};assert.equal(Object.keys(dict).length,15);
-for(const [l,d] of Object.entries(dict))for(const t of [...texts,'アップデートの記録','現在のバージョン']){assert.ok(d[t],l+' の訳がない：'+t);assert.ok(!/[ぁ-んァ-ヶ]/.test(d[t]),l+' に日本語が残っている：'+d[t]);}
-console.log(`アップデートの記録：${NEWS.length}つの版・${texts.length}行／先頭はいまの版 ${now.v}／日付の順／印／16言語／設定の一覧：確認済み`);
+for(const [l,d] of Object.entries(dict))for(const t of [...texts,'アップデート情報','現在のバージョン','つづきから','はじめる']){assert.ok(d[t],l+' の訳がない：'+t);assert.ok(!/[ぁ-んァ-ヶ]/.test(d[t]),l+' に日本語が残っている：'+d[t]);}
+console.log(`アップデート情報：${NEWS.length}つの版・${texts.length}行／先頭はいまの版 ${now.v}／日付の順／印／敬語／16言語／3か所の入口：確認済み`);

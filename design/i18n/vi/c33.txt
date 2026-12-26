@@ -24,5 +24,6 @@ d802f33789 Thành tích Game Center
 337669f8e2 Chọn “Trọng tâm tuần này” cho mỗi tuần tập
 598d199f36 So sánh âm thanh với ban nhạc năm ngoái
 88aa869c28 Phát hành lần đầu
-17c57b18d5 Lịch sử cập nhật
+64d0c16854 Lịch sử cập nhật
 eb3374f1b2 Phiên bản hiện tại
+e4b44d8d4d Chơi tiếp

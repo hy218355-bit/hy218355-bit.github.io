@@ -7,7 +7,7 @@ f940cb6cbb Wähle dein Selbstwahlstück aus allen Stücken. Das Paket gibt es in
 3dcc92b12e Kaufen
 83eb113298 Kauf wiederherstellen
 3b93ec880a Alle Stücke sind verfügbar
-c14689aa52 Jetzt sind alle Stücke verfügbar
+8f7ccbcc81 Jetzt sind alle Stücke verfügbar
 503db9c19f Warte auf die Zustimmung eines Elternteils. Danach kannst du sie wählen.
 ba43046ca0 Der Kauf konnte nicht abgeschlossen werden. Bitte versuche es später noch einmal.
 6867b974b6 Keine Käufe zum Wiederherstellen gefunden.

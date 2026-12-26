@@ -111,7 +111,7 @@ bac72fd0c6 Esercizi di {0} di questa settimana
 049f20c039 Carriera: {0} → {1} (dal {2})
 23bb6b6076 {0} è finito. Ora: {1}.
 f31b2d8116 {0} è finito. Ora dirigi {1}.
-ec94e2869f Puoi trasferirti dopo aver finito il primo anno.
+f5139138d7 Puoi trasferirti dopo aver finito il primo anno.
 2191c9078b Premi di nuovo per cancellare il salvataggio attuale e ricominciare da aprile del primo anno.
 43abf45e7d Premi di nuovo per iniziare in un'altra scuola nel {0}. La scuola attuale resta nella tua carriera.
 ac84c81b97 Ascolta la registrazione di aprile con lo stesso tempo, fraseggio, sala e breve passaggio di oggi. Musicisti e strumenti restano quelli di allora. Anche i cambiamenti di resistenza e di numero fanno parte del suono.

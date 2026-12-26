@@ -74,10 +74,10 @@ a61e12b61b Configurações · som e efeitos
 7084a5c4b4 Animações
 10b0c69852 “Curto” encurta as cenas especiais e as transições de mês, e pula a cortina e a entrada no palco. “Nenhum” troca as cenas especiais por avisos pequenos e pula os efeitos de cena. Vale só para este aparelho.
 e26fc52bc6 Exportar e importar jogo salvo
-74c53eb880 Antes de apagar o app ou trocar de aparelho, exporte o jogo salvo atual ou copie o código. Depois é só importar e continuar.
+05262f691e Antes de apagar o app ou trocar de aparelho, exporte o jogo salvo atual ou copie o código. Depois é só importar e continuar.
 33d70a1503 Salvar em arquivo
 1bb5a28b31 Copiar código
-39db4ba56b Importar: escolha um arquivo salvo ou cole o código. Isso substitui o jogo salvo atual.
+e147035b27 Importar: escolha um arquivo salvo ou cole o código. Isso substitui o jogo salvo atual.
 21e01382ff Cole um código que comece com SUIBU1:…
 8fb2690dac Fechar
 09eab5614e Anterior

@@ -128,13 +128,13 @@ dfdaa6bf81 No parece una partida de School Band Story.
 14d4d3bd17 School_Band_Story_partida_{0}.txt
 05c0686726 Partida guardada
 d7c33217ff No se pudo exportar. Inténtalo de nuevo.
-bff6d7988d Se exportó la partida de {0} ({1}).
-60d29f7dd9 Código copiado ({0} KB). Pégalo en una nota para guardarlo.
-8344ef6820 No se pudo copiar. Selecciona el código de abajo y cópialo.
-78cc32b0d8 Primero elige un archivo o pega un código.
-56eecc46e1 No se pudo importar.
-d56f5960a0 Toca otra vez para sustituir la partida actual
-dcebbbd08d Partida del curso {0}, con {1} miembros.
+cb38a7c32c Se exportó la partida de {0} ({1}).
+aa272e67ee Código copiado ({0} KB). Pégalo en una nota para guardarlo.
+36850f9ba8 No se pudo copiar. Selecciona el código de abajo y cópialo.
+f45fcc28a7 Primero elige un archivo o pega un código.
+71e684e8c2 No se pudo importar.
+ddc2094e94 Toca otra vez para sustituir la partida actual
+a1d2c500aa Partida del curso {0}, con {1} miembros.
 647b72dd91 Sí
 17b500293e No
 3331664a44 Normal

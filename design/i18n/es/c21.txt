@@ -41,14 +41,14 @@ bac72fd0c6 Práctica de {0} esta semana
 049f20c039 Trayectoria: {0} → {1} (desde {2})
 23bb6b6076 Terminó {0}. Ahora: {1}.
 f31b2d8116 Terminó {0}. Ahora diriges {1}.
-ec94e2869f Podrás trasladarte cuando termine tu primer año.
+f5139138d7 Podrás trasladarte cuando termine tu primer año.
 2191c9078b Pulsa de nuevo para borrar la partida actual y empezar desde abril del primer año.
 43abf45e7d Pulsa de nuevo para empezar en otra escuela en {0}. Tu escuela actual quedará en tu trayectoria.
 ac84c81b97 Escucha la grabación de abril con el mismo tempo, fraseo, sala y fragmento corto que hoy. Los músicos y sus instrumentos son los de entonces. Los cambios de energía y de número también se notan en el sonido.
 be33ec266b «Sonido del año pasado» es la formación del último concurso del año pasado tocando la obra actual con el nivel de lectura de hoy.
 7643939afc Las grabaciones y los datos de los miembros no cambian.
 8eb647ab36 Reiniciar · trasladarse
-3609c10060 «Empezar de nuevo» borra la partida actual y vuelve a abril del primer año. «Trasladarse» conserva tu experiencia docente y tus logros, y te permite reconstruir una banda inactiva en otra escuela desde el curso siguiente.
+75359e7066 «Empezar de nuevo» borra la partida actual y vuelve a abril del primer año. «Trasladarse» conserva tu experiencia docente y tus logros, y te permite reconstruir una banda inactiva en otra escuela desde el curso siguiente.
 244972559b Trasladarse a otra escuela
 2707f26599 School Band Story · Versión 1.3.1 · © Yu Studio
 dffa7b27d4 Grabación de abril

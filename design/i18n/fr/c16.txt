@@ -74,10 +74,10 @@ a61e12b61b Réglages · son et effets
 7084a5c4b4 Animations
 10b0c69852 « Court » raccourcit les scènes spéciales et les transitions de mois, et saute le rideau et l'entrée en scène. « Aucun » remplace les scènes spéciales par de petites notifications et saute les effets de scène. Ce réglage ne s'applique qu'à cet appareil.
 e26fc52bc6 Exporter et importer la sauvegarde
-74c53eb880 Avant de supprimer l'app ou de changer d'appareil, exportez la sauvegarde actuelle ou copiez son code. Vous pourrez l'importer plus tard pour continuer.
+05262f691e Avant de supprimer l'app ou de changer d'appareil, exportez la sauvegarde actuelle ou copiez son code. Vous pourrez l'importer plus tard pour continuer.
 33d70a1503 Enregistrer dans un fichier
 1bb5a28b31 Copier le code
-39db4ba56b Importer : choisissez un fichier enregistré ou collez son code. Cela remplace la sauvegarde actuelle.
+e147035b27 Importer : choisissez un fichier enregistré ou collez son code. Cela remplace la sauvegarde actuelle.
 21e01382ff Collez un code commençant par SUIBU1:…
 8fb2690dac Fermer
 09eab5614e Précédent

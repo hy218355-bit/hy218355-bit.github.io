@@ -7,7 +7,7 @@ f940cb6cbb Serbest eseri tüm eserler arasından seçin. Paket, App Store’daki
 3dcc92b12e Satın al
 83eb113298 Satın almayı geri yükle
 3b93ec880a Tüm eserler seçilebilir
-c14689aa52 Artık tüm eserler seçilebilir
+8f7ccbcc81 Artık tüm eserler seçilebilir
 503db9c19f Ebeveyn onayı bekleniyor. Onaylanınca seçebilirsiniz.
 ba43046ca0 Satın alma tamamlanamadı. Lütfen daha sonra tekrar deneyin.
 6867b974b6 Geri yüklenecek satın alma bulunamadı.

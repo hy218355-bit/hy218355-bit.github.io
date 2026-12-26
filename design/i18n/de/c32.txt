@@ -1,17 +1,17 @@
 ec91f424f3 iCloud-Spielstand
 7567b4b651 In iCloud sichern
-b0b6ac56f7 Wird automatisch in deiner iCloud gesichert, damit du auf einem anderen iPhone oder iPad weiterspielen kannst.
-6fcb90fc8b Falls er auf dem anderen Gerät nicht erscheint, prüfe in dessen Einstellungen, ob iCloud eingeschaltet ist.
+ceb4961369 Wird automatisch in deiner iCloud gesichert, damit du auf einem anderen iPhone oder iPad weiterspielen kannst.
+3ff412c693 Falls er auf dem anderen Gerät nicht erscheint, prüfe in dessen Einstellungen, ob iCloud eingeschaltet ist.
 fce006561c Mit welcher Band weiterspielen?
 e8203a3548 Mit dieser Band weiterspielen
 48b5969a79 Dieses Gerät
 83bd435af4 Vor dem Wechsel
 12bff369d8 Weiter voraus
 00a2483af5 Betreuung: Jahr {0}
-45c83a75e6 Die andere Band findest du später in den Optionen des Journals.
-4c65aea822 Mit einer neueren Version gesichert. Aktualisiere die App, um weiterzuspielen.
+fc825d2c1b Die andere Band findest du später in den Optionen des Journals.
+5ec6f90abd Mit einer neueren Version gesichert. Aktualisiere die App, um weiterzuspielen.
 b905a65261 Weiter geht's, wo du aufgehört hast
-47b8b9024a Laden fehlgeschlagen. Bitte versuche es noch einmal.
+29d36289ff Laden fehlgeschlagen. Bitte versuche es noch einmal.
 014e563d95 Dein Spielstand wird auf deinem Gerät und in deiner eigenen iCloud gespeichert. Der Entwickler erhält ihn nie. Keine Werbung, kein Tracking, kein Konto. Nur die App sendet Nutzungsdaten ohne Namen (in den Einstellungen abschaltbar).
 46051695cf Die App speichert den Fortschritt im Webspeicher und in einer Kopie innerhalb der App. Auf Geräten mit iCloud wird der Spielstand (mit den Namen der Mitglieder) auch automatisch in deiner eigenen iCloud gesichert, damit du auf Geräten mit demselben Apple Account weiterspielen kannst. Der Entwickler kann iCloud-Spielstände nicht sehen. Wenn du die Funktion in den Optionen des Journals ausschaltest, wird der Spielstand dieses Geräts aus iCloud gelöscht. Je nach Geräteeinstellungen kann der Fortschritt in ein Systembackup aufgenommen werden. Die Webversion speichert in deinem Browser.
 df62f85670 iCloud-Spielstände bleiben erhalten, auch wenn du die App löschst. Zum Löschen schalte die Funktion vorher in den Optionen des Journals aus oder lösche sie in den iOS-Einstellungen unter iCloud.

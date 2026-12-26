@@ -302,4 +302,4 @@ ff1382a80c “Agora sou eu quem arruma a gravata dos mais novos.”
 6329f21c41 Ajustes
 f038707772 Ver registros anteriores
 b07659c92f Próximas metas
-fd8b856192 “Curto” encurta as cenas especiais e as transições de mês, e pula a cortina e a entrada no palco. “Nenhum” troca as cenas especiais por avisos pequenos e pula os efeitos de cena. Vale só para este aparelho.
+ae2728353a “Curto” encurta as cenas especiais e as transições de mês, e pula a cortina e a entrada no palco. “Nenhum” troca as cenas especiais por avisos pequenos e pula os efeitos de cena. Vale só para este aparelho.

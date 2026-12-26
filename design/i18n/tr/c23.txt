@@ -1,5 +1,5 @@
 c7728cf494 Kullanım verilerini gönder
-e17a7f2668 Oyunu iyileştirmek için ne kadar ilerlediğin gibi verileri isimsiz gönderir. Üye adları ve kaydın gönderilmez.
+87528a2bf1 Oyunu iyileştirmek için ne kadar ilerlediğin gibi verileri isimsiz gönderir. Üye adları ve kaydın gönderilmez.
 5d6383e0d7 İlerlemen cihazında kalır. Reklam, izleme ya da hesap yok. Yalnızca uygulama, isimsiz kullanım verileri gönderir (Ayarlar'dan kapatabilirsin).
 25b27eb220 Üye adları (değiştirilmiş adlar dâhil), çalışmalar, sonuçlar, icra kayıtları, ayarlar ve başlangıç rehberindeki ilerleme, oynamaya devam edebilmen için cihazında saklanır. Bu kayıtlar geliştiricinin sunucusuna asla gönderilmez. Oyun gerçek adını, adresini, konumunu ya da reklam kimliklerini almaz; reklam veya izleme SDK'sı içermez.
 20204520ab Kullanım verileri (uygulama sürümü)

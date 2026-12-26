@@ -40,13 +40,13 @@ dfdaa6bf81 Dit lijkt geen save van School Band Story.
 14d4d3bd17 School_Band_Story_Save_{0}.txt
 05c0686726 Savegegevens
 d7c33217ff Exporteren mislukt. Probeer het opnieuw.
-bff6d7988d Save van {0} geëxporteerd ({1}).
-60d29f7dd9 Code gekopieerd ({0} kB). Plak hem in een notitie om te bewaren.
-8344ef6820 Kopiëren mislukt. Selecteer de code hieronder en kopieer hem zelf.
-78cc32b0d8 Kies eerst een bestand of plak een code.
-56eecc46e1 Importeren mislukt.
-d56f5960a0 Tik nogmaals om de huidige save te vervangen
-dcebbbd08d Save van schooljaar {0}, met {1} leden.
+cb38a7c32c Save van {0} geëxporteerd ({1}).
+aa272e67ee Code gekopieerd ({0} kB). Plak hem in een notitie om te bewaren.
+36850f9ba8 Kopiëren mislukt. Selecteer de code hieronder en kopieer hem zelf.
+f45fcc28a7 Kies eerst een bestand of plak een code.
+71e684e8c2 Importeren mislukt.
+ddc2094e94 Tik nogmaals om de huidige save te vervangen
+a1d2c500aa Save van schooljaar {0}, met {1} leden.
 647b72dd91 Aan
 17b500293e Uit
 3331664a44 Normaal

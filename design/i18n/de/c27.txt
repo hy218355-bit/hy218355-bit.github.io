@@ -302,4 +302,4 @@ ff1382a80c „Jetzt richte ich den Jüngeren die Krawatte.“
 6329f21c41 Optionen
 f038707772 Ältere Einträge zeigen
 b07659c92f Nächste Ziele
-fd8b856192 „Kurz“ verkürzt Sonderszenen und Monatsübergänge und überspringt Vorhang und Bühneneinzug. „Keine“ ersetzt Sonderszenen durch kleine Hinweise und überspringt Szeneneffekte. Diese Einstellung gilt nur für dieses Gerät.
+ae2728353a „Kurz“ verkürzt Sonderszenen und Monatsübergänge und überspringt Vorhang und Bühneneinzug. „Keine“ ersetzt Sonderszenen durch kleine Hinweise und überspringt Szeneneffekte. Diese Einstellung gilt nur für dieses Gerät.

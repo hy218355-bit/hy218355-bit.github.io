@@ -1,5 +1,5 @@
 c7728cf494 Nutzungsdaten senden
-e17a7f2668 Sendet ohne Namen, zum Beispiel wie weit du gekommen bist, um das Spiel zu verbessern. Mitgliedernamen und Spielstand werden nicht gesendet.
+87528a2bf1 Sendet ohne Namen, zum Beispiel wie weit du gekommen bist, um das Spiel zu verbessern. Mitgliedernamen und Spielstand werden nicht gesendet.
 5d6383e0d7 Dein Spielstand bleibt auf deinem Gerät. Keine Werbung, kein Tracking, kein Konto. Nur die App sendet Nutzungsdaten ohne Namen (in den Einstellungen abschaltbar).
 25b27eb220 Mitgliedernamen (auch geänderte), Übungen, Ergebnisse, Auftrittsaufzeichnungen, Einstellungen und der Fortschritt der Einführung werden auf deinem Gerät gespeichert, damit du weiterspielen kannst. Diese Aufzeichnungen werden nie an einen Server des Entwicklers gesendet. Das Spiel erfasst weder deinen echten Namen noch deine Adresse, deinen Standort oder Werbe-IDs und enthält keine Werbe- oder Tracking-SDKs.
 20204520ab Nutzungsdaten (App-Version)

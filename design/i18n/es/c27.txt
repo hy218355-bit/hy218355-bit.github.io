@@ -302,4 +302,4 @@ ff1382a80c “Ahora soy yo quien arregla la corbata a los nuevos.”
 6329f21c41 Ajustes
 f038707772 Ver entradas anteriores
 b07659c92f Próximas metas
-fd8b856192 «Corto» acorta las escenas especiales y de cambio de mes, y omite el telón y la entrada al escenario. «Ninguno» cambia las escenas especiales por avisos pequeños y omite los efectos de escena. Este ajuste solo se aplica a este dispositivo.
+ae2728353a «Corto» acorta las escenas especiales y de cambio de mes, y omite el telón y la entrada al escenario. «Ninguno» cambia las escenas especiales por avisos pequeños y omite los efectos de escena. Este ajuste solo se aplica a este dispositivo.

@@ -1,5 +1,5 @@
 c7728cf494 Enviar datos de uso
-e17a7f2668 Envía sin nombres datos como hasta dónde has llegado, para mejorar el juego. No se envían los nombres de los miembros ni tu partida.
+87528a2bf1 Envía sin nombres datos como hasta dónde has llegado, para mejorar el juego. No se envían los nombres de los miembros ni tu partida.
 5d6383e0d7 Tu progreso se guarda en tu dispositivo. Sin anuncios, rastreo ni cuentas. Solo la app envía datos de uso sin nombres (puedes desactivarlo en Ajustes).
 25b27eb220 Los nombres de los miembros (también los cambiados), la práctica, los resultados, los registros de interpretaciones, los ajustes y el avance de la guía inicial se guardan en tu dispositivo para que puedas seguir jugando. Estos registros nunca se envían a un servidor del desarrollador. El juego no obtiene tu nombre real, dirección, ubicación ni identificadores publicitarios, y no incluye SDK de publicidad ni de rastreo.
 20204520ab Datos de uso (versión de la app)

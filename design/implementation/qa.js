@@ -103,6 +103,7 @@ if(q.has('judgeAudit'))new MutationObserver(records=>{
  sample();setTimeout(sample,200);
 }).observe($('#conduct'),{subtree:true,childList:true});
 document.documentElement.dataset.theme=q.get('theme')==='dark'?'dark':'light';
+if($('#titleScreen')?.open)$('#titleScreen').close();
 U.sfx=false;U.fxMode='off';FX.q=[];clearTimeout(FX.timer);FX.on=false;$('#fx').hidden=true;
 let report,releaseSamples,performanceMemo,releaseLibraryExport;
 const libraryExpected=new WeakMap();

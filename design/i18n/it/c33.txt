@@ -24,5 +24,6 @@ d802f33789 Obiettivi di Game Center
 337669f8e2 Scegli il “Focus della settimana” per ogni settimana di prove
 598d199f36 Confronta il suono con quello dell'anno scorso
 88aa869c28 Prima versione
-17c57b18d5 Cronologia aggiornamenti
+64d0c16854 Cronologia aggiornamenti
 eb3374f1b2 Versione attuale
+e4b44d8d4d Continua

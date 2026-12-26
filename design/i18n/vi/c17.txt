@@ -97,10 +97,10 @@ a61e12b61b Cài đặt · âm thanh và hiệu ứng
 7084a5c4b4 Hiệu ứng
 10b0c69852 “Ngắn” rút gọn cảnh chen và cảnh chuyển tháng, bỏ qua màn sân khấu và lúc ra sân khấu. “Không” thay cảnh chen bằng thông báo nhỏ và bỏ mọi hiệu ứng cảnh. Cài đặt này chỉ áp dụng cho thiết bị này.
 e26fc52bc6 Xuất và nhập dữ liệu lưu
-74c53eb880 Trước khi xóa ứng dụng hoặc chuyển sang thiết bị khác, hãy xuất dữ liệu lưu hiện tại ra tệp (hoặc sao chép mã). Sau này có thể nhập để chơi tiếp.
+05262f691e Trước khi xóa ứng dụng hoặc chuyển sang thiết bị khác, hãy xuất dữ liệu lưu hiện tại ra tệp (hoặc sao chép mã). Sau này có thể nhập để chơi tiếp.
 33d70a1503 Lưu ra tệp
 1bb5a28b31 Sao chép mã
-39db4ba56b Nhập: chọn tệp đã lưu hoặc dán mã. Dữ liệu lưu hiện tại sẽ bị ghi đè.
+e147035b27 Nhập: chọn tệp đã lưu hoặc dán mã. Dữ liệu lưu hiện tại sẽ bị ghi đè.
 21e01382ff Dán mã bắt đầu bằng SUIBU1:…
 8fb2690dac Đóng
 09eab5614e Trước

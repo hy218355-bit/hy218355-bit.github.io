@@ -74,10 +74,10 @@ a61e12b61b Einstellungen · Ton und Effekte
 7084a5c4b4 Animationen
 10b0c69852 „Kurz“ verkürzt Sonderszenen und Monatsübergänge und überspringt Vorhang und Bühneneinzug. „Keine“ ersetzt Sonderszenen durch kleine Hinweise und überspringt Szeneneffekte. Diese Einstellung gilt nur für dieses Gerät.
 e26fc52bc6 Spielstand exportieren und importieren
-74c53eb880 Bevor du die App löschst oder das Gerät wechselst, exportiere den aktuellen Spielstand oder kopiere seinen Code. Später kannst du ihn importieren und weiterspielen.
+05262f691e Bevor du die App löschst oder das Gerät wechselst, exportiere den aktuellen Spielstand oder kopiere seinen Code. Später kannst du ihn importieren und weiterspielen.
 33d70a1503 In Datei speichern
 1bb5a28b31 Code kopieren
-39db4ba56b Importieren: Wähle eine gespeicherte Datei oder füge den Code ein. Der aktuelle Spielstand wird ersetzt.
+e147035b27 Importieren: Wähle eine gespeicherte Datei oder füge den Code ein. Der aktuelle Spielstand wird ersetzt.
 21e01382ff Code einfügen, der mit SUIBU1:… beginnt
 8fb2690dac Schließen
 09eab5614e Zurück

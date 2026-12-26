@@ -302,4 +302,4 @@ ff1382a80c “Artık küçüklerin kravatını ben düzeltiyorum.”
 6329f21c41 Ayarlar
 f038707772 Önceki kayıtları göster
 b07659c92f Sıradaki hedefler
-fd8b856192 “Kısa”, ara sahneleri ve ay geçişlerini kısaltır; perdeyi ve sahneye girişi atlar. “Yok”, ara sahnelerin yerine küçük bildirimler gösterir ve sahne efektlerini atlar. Bu ayar yalnızca bu cihazda geçerlidir.
+ae2728353a “Kısa”, ara sahneleri ve ay geçişlerini kısaltır; perdeyi ve sahneye girişi atlar. “Yok”, ara sahnelerin yerine küçük bildirimler gösterir ve sahne efektlerini atlar. Bu ayar yalnızca bu cihazda geçerlidir.

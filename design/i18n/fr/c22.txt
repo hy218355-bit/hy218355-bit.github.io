@@ -7,7 +7,7 @@ f940cb6cbb Choisissez votre morceau libre parmi toutes les œuvres. Le pack est 
 3dcc92b12e Acheter
 83eb113298 Restaurer l’achat
 3b93ec880a Toutes les œuvres sont disponibles
-c14689aa52 Toutes les œuvres sont maintenant disponibles
+8f7ccbcc81 Toutes les œuvres sont maintenant disponibles
 503db9c19f En attente de l’accord d’un parent. Vous pourrez les choisir une fois l’achat approuvé.
 ba43046ca0 L’achat n’a pas pu aboutir. Réessayez plus tard.
 6867b974b6 Aucun achat à restaurer.

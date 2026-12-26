@@ -132,7 +132,7 @@ d2624038e2 {0} · aufgenommen in {1}
 5363a89e79 Band spielen lassen
 81316d2bac Aktueller Klang
 900a8d33c4 Dirigieren
-d1beddc1a9 Datei geladen. Tippe auf Mit diesem Spielstand fortfahren.
+b36339f1c3 Datei geladen. Tippe auf Mit diesem Spielstand fortfahren.
 edbd5381aa Mit diesem Spielstand fortfahren
 3b32fdf5c2 Plätze geändert.
 f7504fb98d Name geändert.

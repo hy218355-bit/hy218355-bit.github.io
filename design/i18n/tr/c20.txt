@@ -111,7 +111,7 @@ bac72fd0c6 {0} için bu haftanın çalışmaları
 049f20c039 Kariyer: {0} → {1} (başlangıç: {2})
 23bb6b6076 Bitti: {0}. Sırada: {1}.
 f31b2d8116 Bitti: {0}. Sırada şeflik edeceğin: {1}.
-ec94e2869f Tayin ancak ilk yıl bittikten sonra mümkün.
+f5139138d7 Tayin ancak ilk yıl bittikten sonra mümkün.
 2191c9078b Mevcut kaydı silip ilk yılın nisan ayından yeniden başlamak için tekrar bas.
 43abf45e7d {0} yılında başka bir okulda başlamak için tekrar bas. Şimdiki okulun kariyerinde kalır.
 ac84c81b97 Nisan kaydını bugünküyle aynı tempo, cümleleme, salon ve kısa bölümle dinle. Müzisyenler ve enstrümanlar o zamanki gibi kalır. Dayanıklılık ve kişi sayısındaki değişim de sese yansır.

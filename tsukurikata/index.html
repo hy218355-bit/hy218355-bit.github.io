@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja">
+<html lang="ja" class="boot">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -1515,14 +1515,14 @@ html:not([lang="ja"]) .journal-tabs button{font-size:clamp(9px,2.9vw,12px);lette
 .set-list>details>summary::-webkit-details-marker{display:none}
 .set-list>.legal-info>summary::before{content:none}
 .set-list>details>summary>.ui-icon,.set-list>.set-row>.ui-icon{width:20px;height:20px;flex:none;color:var(--brass)}
-.set-list>details>summary>small{margin-left:auto;font-size:13px;font-weight:400;color:var(--ink-soft)}
+.set-list>:is(details>summary,.set-row)>small{margin-left:auto;font-size:13px;font-weight:400;color:var(--ink-soft)}
 .set-list>details>summary::after,.set-list>.set-row::after{content:'';position:absolute;right:6px;top:50%;width:7px;height:7px;margin-top:-6px;border-right:1.5px solid var(--ink-soft);border-bottom:1.5px solid var(--ink-soft);transform:rotate(45deg)}
 .set-list>.set-row::after{margin-top:-4px;transform:rotate(-45deg)}
 .set-list>details[open]>summary::after{margin-top:-2px;transform:rotate(225deg)}
 .set-list .svin{padding:2px 0 16px;box-shadow:none;border-radius:0;color:var(--ink-soft)}
 .set-list .svin p{margin:0}
 .langbox .seg{border-radius:16px}
-/* アップデートの記録（news.js）：いまの版は開いておき、前の版は1行ずつ */
+/* アップデート情報（news.js）：いまの版は開いておき、前の版は1行ずつ */
 .newsbox ul{display:grid;gap:10px;margin:0;padding:0;list-style:none}
 .newsbox li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;align-items:start;font-size:14px;line-height:1.6;color:var(--ink)}
 .newsbox li .ui-icon{width:20px;height:20px;margin-top:1px;color:var(--brass)}
@@ -2119,6 +2119,40 @@ html:not([lang="ja"]) .chg-row .nm{min-width:0;line-height:1.25;overflow-wrap:an
 html:not([lang="ja"]) .grk{white-space:normal}
 html:not([lang="ja"]) :is(.asg-actions,.ens-actions,.plan>.transport,.result-actions) .btn{min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.25}
 #prefLanguage{flex-wrap:wrap;gap:6px}#prefLanguage button{min-height:44px;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+/* タイトル画面：夕方の音楽室に、いまの部員が並ぶ。ライトもダークも同じ色 */
+html.boot :is(.app,.tabbar,.mini){visibility:hidden}
+.title-screen{--title-body:min(58dvh,126vw,620px);position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:calc(26px + env(safe-area-inset-top,0px)) max(24px,env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) max(24px,env(safe-area-inset-left,0px));overflow:hidden;background:var(--scene);color:var(--scene-ink)}
+.title-screen[open]{display:grid;grid-template:auto minmax(0,1fr) auto/minmax(0,1fr)}
+.title-screen::backdrop{background:var(--scene)}
+.title-room,.title-dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.title-room{inset:9% -8px auto;width:auto;height:66%;background:url(img/music-room.webp) 82% 0/auto 128%;filter:blur(1.6px);-webkit-mask-image:linear-gradient(transparent,#000 34%,#000 74%,transparent);mask-image:linear-gradient(transparent,#000 34%,#000 74%,transparent)}
+.title-screen.empty .title-room{inset:0 0 auto;height:78%;background-position:92% 0;background-size:auto 100%;filter:none;-webkit-mask-image:linear-gradient(color-mix(in srgb,#000 30%,transparent),#000 48%,#000 78%,transparent);mask-image:linear-gradient(color-mix(in srgb,#000 30%,transparent),#000 48%,#000 78%,transparent)}
+.title-name{position:relative;margin:0;font:400 clamp(44px,14.6vw,96px)/1.14 "Dela Gothic One",var(--f-body);letter-spacing:.01em;color:var(--room-ink);text-shadow:0 2px 18px var(--scene);outline:none}
+.title-name>span{display:block}
+html:not([lang="ja"]) .title-name{font:800 clamp(38px,13.6vw,92px)/1.08 var(--f-body);letter-spacing:-.01em;text-wrap:balance;overflow-wrap:anywhere}
+.title-crew{position:absolute;left:50%;top:calc(100% - var(--title-body)*.82 - 150px - env(safe-area-inset-bottom,0px));width:min(100%,calc(var(--front)*var(--title-body)*.268));height:calc(var(--title-body)*1.12);translate:-50% 0;-webkit-mask-image:linear-gradient(#000 54%,transparent 77%);mask-image:linear-gradient(#000 54%,transparent 77%)}
+.title-member{position:absolute;left:calc(var(--x)*100%);bottom:0;margin-left:calc(var(--title-body)*-.2083);z-index:2}
+.title-member.back{z-index:1;bottom:calc(var(--title-body)*.1)}.title-member.back .member-body{filter:brightness(.9) drop-shadow(0 0 9px color-mix(in srgb,var(--spotlight) 60%,transparent))}
+.title-member .member-body{height:var(--title-body);border-radius:0;background-color:transparent;filter:drop-shadow(0 0 8px color-mix(in srgb,var(--spotlight) 45%,transparent))}
+.title-foot{position:relative;z-index:3;grid-row:3;display:grid;justify-items:center;gap:8px;width:min(420px,100%);margin:0 auto;padding-top:16px}
+.title-go{display:grid;justify-items:center;align-content:center;gap:3px;width:100%;min-height:64px;padding:10px 16px;border:0;border-radius:16px;background:var(--scene-brass);color:var(--scene);font-family:var(--f-body);cursor:pointer}
+.title-go b{font-size:18px;line-height:1.4}
+.title-where{display:flex;flex-wrap:wrap;justify-content:center;gap:0 10px;font-size:12px;font-weight:500;line-height:1.45;overflow-wrap:anywhere}
+.title-news{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;max-width:100%;padding:8px 14px;border:0;border-radius:99px;background:none;color:var(--scene-ink);font:500 13px/1.4 var(--f-body);cursor:pointer}
+.title-news .ui-icon{width:18px;height:18px;color:var(--scene-brass)}
+.title-news small{font-size:12px;color:var(--scene-soft)}
+.title-screen button:focus-visible{outline:2px solid var(--room-ink);outline-offset:3px}
+.title-screen{animation:title-in .5s ease-out}.title-name{animation:title-drop .6s .12s ease-out backwards}.title-member{animation:title-step .5s calc(.22s + var(--i)*70ms) cubic-bezier(.2,.8,.3,1.1) backwards}.title-foot{animation:title-rise .5s .5s ease-out backwards}
+:root[data-fx-mode="short"] :is(.title-name,.title-member,.title-foot){animation:none}
+.title-screen.leaving{opacity:0;transition:opacity .26s ease-in}
+@keyframes title-in{from{opacity:0}}@keyframes title-drop{from{opacity:0;translate:0 -10px}}@keyframes title-step{from{opacity:0;translate:0 26px}}@keyframes title-rise{from{opacity:0;translate:0 14px}}
+@media(max-height:620px){.title-screen{padding-top:calc(16px + env(safe-area-inset-top,0px))}.title-name{font-size:clamp(38px,12.6vw,60px)}html:not([lang="ja"]) .title-name{font-size:clamp(32px,12vw,52px)}.title-foot{padding-top:10px;gap:4px}.title-go{min-height:56px}}
+@media(min-width:700px){.title-screen{padding:calc(44px + env(safe-area-inset-top,0px)) 52px calc(26px + env(safe-area-inset-bottom,0px))}.title-go{min-height:72px}.title-go b{font-size:21px}.title-where{font-size:14px}.title-news{font-size:15px}}
+/* 今週の画面の上：アップデート情報 */
+.top-news{position:absolute;z-index:1;top:8px;right:8px;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:var(--room-ink);cursor:pointer}
+.top-news::before{content:'';position:absolute;inset:5px;border-radius:50%;background:color-mix(in srgb,var(--scene) 72%,transparent)}.top-news .ui-icon{position:relative;width:20px;height:20px}.top-news:focus-visible{outline:2px solid var(--room-ink);outline-offset:-2px}
+.top>.banner{padding-right:40px}@media(max-width:350px){html[lang="ja"] .top>.banner{padding-right:30px;font-size:15px}}
+#newsSheet .gw-sheet{padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}#newsSheet .gw-body{align-content:start}#newsTitle{outline:0}
 .lang-picker{position:fixed;inset:0;z-index:500;display:grid;place-items:center;overflow-y:auto;padding:max(24px,env(safe-area-inset-top)) 16px max(24px,env(safe-area-inset-bottom));background:var(--paper)}
 .lang-picker-card{display:grid;justify-items:center;gap:16px;width:min(420px,100%)}
 .lang-picker-card img{border-radius:16px;box-shadow:0 6px 18px var(--shadow)}
@@ -2133,6 +2167,7 @@ html:not([lang="ja"]) :is(.asg-actions,.ens-actions,.plan>.transport,.result-act
 <div class="app">
   <header class="top" data-tab="week">
     <h1 class="banner" role="button" tabindex="0" data-tipname="吹奏楽部のつくりかた" data-tip="あなたは吹奏楽部の顧問。部員はまだ1年生の5人だけ。一人ひとりに毎週の練習を指示すると、その人の音が少しずつ変わっていく。演奏の評判が上がれば、入部したいという生徒も増えていく。同じ演奏でも、音楽室と体育館とホールでは聞こえ方がまるで違う。">吹奏楽部の<br>つくりかた</h1>
+    <button class="top-news" type="button" data-news-open aria-label="アップデート情報"></button>
     <div class="top-main">
       <p class="school" id="school">県立みなと高校 吹奏楽部</p>
       <p class="lede">あなたは吹奏楽部の顧問。部員はまだ1年生の5人だけ。一人ひとりに毎週の練習を指示すると、その人の音が少しずつ変わっていく。演奏の評判が上がれば、入部したいという生徒も増えていく。同じ演奏でも、音楽室と体育館とホールでは聞こえ方がまるで違う。</p>
@@ -2230,29 +2265,29 @@ html:not([lang="ja"]) :is(.asg-actions,.ens-actions,.plan>.transport,.result-act
         <div class="settings" data-logpane="set" hidden>
           <div class="prefbox" id="prefBox">
             <div class="prow"><span>効果音</span><div class="seg" id="prefSfx"></div></div>
-            <div class="prow"><span data-tipname="演出" data-tip="「短く」は、カットインや月の扉を短く出し、本番の幕と入場をはぶく。「なし」は、カットインを小さな知らせにして、場面の演出をすべてはぶく。この端末だけの設定。" role="button" tabindex="0">演出</span><div class="seg" id="prefFx"></div></div>
+            <div class="prow"><span data-tipname="演出" data-tip="「短く」は、カットインや月の扉を短く出し、本番の幕と入場をはぶきます。「なし」は、カットインを小さなお知らせにして、場面の演出をすべてはぶきます。この端末だけの設定です。" role="button" tabindex="0">演出</span><div class="seg" id="prefFx"></div></div>
             <div class="prow" data-stats-pref hidden><span>利用状況を送る</span><div class="seg" id="prefStats"></div></div>
-            <p data-stats-pref hidden>遊びを良くするために、どこまで進んだかなどを、名前なしで送る。部員の名前やセーブの中身は送らない。</p>
+            <p data-stats-pref hidden>遊びを良くするために、どこまで進んだかなどを、名前なしで送ります。部員の名前やセーブの中身は送りません。</p>
           </div>
           <div class="set-list">
   <details class="langbox" id="langBox"><summary>言語<small id="langNow" data-no-i18n>日本語</small></summary><div class="svin"><div class="seg" id="prefLanguage" data-no-i18n><button type="button" data-language="ja" aria-pressed="true" lang="ja">日本語</button><button type="button" data-language="en" aria-pressed="false" lang="en">English</button></div></div></details>
   <details class="passbox" id="passBox"><summary>全曲パック</summary><div class="svin" id="passBody"></div></details>
   <details class="cloudbox" id="cloudBox" hidden><summary>iCloudのセーブ<small id="cloudNow"></small></summary><div class="svin" id="cloudBody"></div></details>
   <details class="savebox" id="saveBox"><summary>セーブの書き出し・読み込み</summary><div class="svin">
-    <p>アプリを消す前や、ほかの端末で続けたいときに。いまのセーブをファイルに保存（またはコードをコピー）しておけば、あとで読み込んで続きから遊べる。</p>
+    <p>アプリを消す前や、ほかの端末で続けたいときにお使いください。いまのセーブをファイルに保存（またはコードをコピー）しておくと、あとで読み込んで続きから遊べます。</p>
     <div class="row"><button class="btn small" type="button" data-sv="file">ファイルに保存</button><button class="btn small" type="button" data-sv="copy">コードをコピー</button></div>
-    <p>読み込む：保存したファイルを選ぶか、コードを貼りつける。いまのセーブは上書きされる。</p>
+    <p>読み込むときは、保存したファイルを選ぶか、コードを貼りつけてください。いまのセーブは上書きされます。</p>
     <input type="file" id="svFile" accept=".txt,text/plain">
     <textarea id="svCode" rows="3" placeholder="SUIBU1:… で始まるコードを貼りつける"></textarea>
     <div class="row"><button class="btn small primary" type="button" data-sv="load">このセーブで続ける</button></div>
     <p class="small" id="svMsg" aria-live="polite"></p>
   </div></details>
   <button class="set-row" type="button" data-onboard="open">朝野先生のはじめての案内</button>
-  <details class="newsbox" id="newsBox"><summary>アップデートの記録<small id="newsNow" data-no-i18n></small></summary><div class="svin" id="newsBody"></div></details>
+  <button class="set-row" type="button" id="newsBox" data-news-open>アップデート情報<small id="newsNow" data-no-i18n></small></button>
   <a class="set-row" id="rateApp" href="https://apps.apple.com/app/id6830030864?action=write-review" hidden>App Storeで評価する</a>
   <a class="set-row" id="sendVoice" href="mailto:hy218355@gmail.com?subject=%E5%90%B9%E5%A5%8F%E6%A5%BD%E9%83%A8%E3%81%AE%E3%81%A4%E3%81%8F%E3%82%8A%E3%81%8B%E3%81%9F">ご意見を送る</a>
   <details class="resetbox" id="resetBox"><summary>やり直す・異動する</summary><div class="svin">
-    <p>「最初から」は、いまのセーブを消して、最初の年度の4月から。「異動」は、顧問の指導力と実績を持ったまま、次の年度から別の学校で休部明けの部を一から育てる。</p>
+    <p>「最初から」は、いまのセーブを消して、最初の年度の4月から始めます。「異動」は、顧問の指導力と実績を持ったまま、次の年度から別の学校で休部明けの部を一から育てます。</p>
     <div class="row"><button class="btn small" type="button" data-reset="new">最初からやり直す</button><button class="btn small" type="button" data-reset="move">別の学校へ異動する</button></div>
     <p class="small" id="resetMsg" aria-live="polite"></p>
   </div></details>
@@ -2832,10 +2867,11 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/growth-listen.js?v=youth-1"></script>
 <script src="js/onboarding.js?v=youth-1"></script>
 <script src="js/stats.js?v=stats-1"></script>
-<script src="js/pass.js?v=replay-1"></script>
-<script src="js/cloud.js?v=cloud-1"></script>
-<script src="js/news.js?v=news-1"></script>
-<script src="js/ui.js?v=news-1"></script>
+<script src="js/pass.js?v=title-1"></script>
+<script src="js/cloud.js?v=title-1"></script>
+<script src="js/news.js?v=title-1"></script>
+<script src="js/title.js?v=title-1"></script>
+<script src="js/ui.js?v=title-1"></script>
 <script src="js/member-peek.js?v=talk-1"></script>
 <script src="js/piece-list.js?v=replay-1"></script>
 <script src="js/week-growth.js?v=replay-1"></script>
@@ -2843,6 +2879,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.</pre></details></div></details>
 <script src="js/audio-return.js?v=return-1"></script>
 <script src="js/motion.js?v=motion-1"></script>
 <div class="tip" id="tip" role="tooltip" hidden></div>
+<dialog class="title-screen" id="titleScreen" aria-labelledby="titleName"></dialog>
+<dialog class="week-growth" id="newsSheet" aria-labelledby="newsTitle"><div class="gw-sheet newsbox"><h2 id="newsTitle" tabindex="-1">アップデート情報</h2><div class="gw-body" id="newsBody"></div><div class="gw-foot"><button class="btn primary" type="button" data-news-close>閉じる</button></div></div></dialog>
 <dialog class="member-peek" id="memberPeek" aria-labelledby="memberPeekName"></dialog>
 <dialog class="week-growth" id="weekGrowth" aria-labelledby="weekGrowthTitle"></dialog>
 <dialog class="week-growth cloud-sheet" id="cloudSheet" aria-labelledby="cloudTitle"></dialog>

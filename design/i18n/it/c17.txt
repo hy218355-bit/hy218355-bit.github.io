@@ -97,10 +97,10 @@ a61e12b61b Impostazioni · suoni ed effetti
 7084a5c4b4 Animazioni
 10b0c69852 «Breve» accorcia gli stacchi e le scene del mese e salta sipario e ingresso sul palco. «Nessuno» sostituisce gli stacchi con piccole notifiche e salta gli effetti di scena. Questa impostazione vale solo per questo dispositivo.
 e26fc52bc6 Esporta e importa salvataggi
-74c53eb880 Prima di eliminare l'app o passare a un altro dispositivo, esporta il salvataggio attuale o copiane il codice. Potrai importarlo in seguito per continuare.
+05262f691e Prima di eliminare l'app o passare a un altro dispositivo, esporta il salvataggio attuale o copiane il codice. Potrai importarlo in seguito per continuare.
 33d70a1503 Salva in un file
 1bb5a28b31 Copia il codice
-39db4ba56b Importa: scegli un file salvato o incolla il suo codice. Sostituisce il salvataggio attuale.
+e147035b27 Importa: scegli un file salvato o incolla il suo codice. Sostituisce il salvataggio attuale.
 21e01382ff Incolla un codice che inizia con SUIBU1:…
 8fb2690dac Chiudi
 09eab5614e Indietro

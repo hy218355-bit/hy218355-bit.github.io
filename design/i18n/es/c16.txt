@@ -74,10 +74,10 @@ a61e12b61b Ajustes · sonido y efectos
 7084a5c4b4 Animaciones
 10b0c69852 «Corto» acorta las escenas especiales y de cambio de mes, y omite el telón y la entrada al escenario. «Ninguno» cambia las escenas especiales por avisos pequeños y omite los efectos de escena. Este ajuste solo se aplica a este dispositivo.
 e26fc52bc6 Exportar e importar partidas
-74c53eb880 Antes de borrar la app o de pasar a otro dispositivo, exporta la partida actual o copia su código. Podrás importarla luego y seguir jugando.
+05262f691e Antes de borrar la app o de pasar a otro dispositivo, exporta la partida actual o copia su código. Podrás importarla luego y seguir jugando.
 33d70a1503 Guardar en archivo
 1bb5a28b31 Copiar código
-39db4ba56b Importar: elige un archivo guardado o pega su código. Sustituye la partida actual.
+e147035b27 Importar: elige un archivo guardado o pega su código. Sustituye la partida actual.
 21e01382ff Pega un código que empiece por SUIBU1:…
 8fb2690dac Cerrar
 09eab5614e Anterior

@@ -97,10 +97,10 @@ a61e12b61b Ayarlar · ses ve efektler
 7084a5c4b4 Animasyon
 10b0c69852 “Kısa”, ara sahneleri ve ay geçişlerini kısaltır; perdeyi ve sahneye girişi atlar. “Yok”, ara sahnelerin yerine küçük bildirimler gösterir ve sahne efektlerini atlar. Bu ayar yalnızca bu cihazda geçerlidir.
 e26fc52bc6 Kaydı dışa/içe aktar
-74c53eb880 Uygulamayı silmeden veya başka bir cihaza geçmeden önce mevcut kaydı dışa aktar ya da kodunu kopyala. Daha sonra içe aktarıp devam edebilirsin.
+05262f691e Uygulamayı silmeden veya başka bir cihaza geçmeden önce mevcut kaydı dışa aktar ya da kodunu kopyala. Daha sonra içe aktarıp devam edebilirsin.
 33d70a1503 Dosyaya kaydet
 1bb5a28b31 Kodu kopyala
-39db4ba56b İçe aktar: kayıtlı bir dosya seç ya da kodunu yapıştır. Mevcut kaydın yerine geçer.
+e147035b27 İçe aktar: kayıtlı bir dosya seç ya da kodunu yapıştır. Mevcut kaydın yerine geçer.
 21e01382ff SUIBU1:… ile başlayan bir kod yapıştır
 8fb2690dac Kapat
 09eab5614e Önceki

@@ -1,5 +1,5 @@
 c7728cf494 Envoyer les données d’utilisation
-e17a7f2668 Envoie sans nom des données comme votre avancement, pour améliorer le jeu. Les noms des membres et votre sauvegarde ne sont pas envoyés.
+87528a2bf1 Envoie sans nom des données comme votre avancement, pour améliorer le jeu. Les noms des membres et votre sauvegarde ne sont pas envoyés.
 5d6383e0d7 Votre progression reste sur votre appareil. Ni publicité, ni pistage, ni compte. Seule l'app envoie des données d'utilisation sans nom (désactivable dans les Réglages).
 25b27eb220 Les noms des membres (y compris modifiés), le travail, les résultats, les enregistrements de concerts, les réglages et l'avancement du guide de départ sont stockés sur votre appareil pour que vous puissiez continuer à jouer. Ces données ne sont jamais envoyées à un serveur du développeur. Le jeu ne recueille ni votre vrai nom, ni votre adresse, ni votre position, ni d'identifiant publicitaire, et n'intègre aucun SDK de publicité ou de pistage.
 20204520ab Données d'utilisation (version app)

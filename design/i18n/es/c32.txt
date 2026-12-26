@@ -1,17 +1,17 @@
 ec91f424f3 Partida en iCloud
 7567b4b651 Guardar en iCloud
-b0b6ac56f7 Se guarda sola en tu iCloud para que puedas seguir en otro iPhone o iPad.
-6fcb90fc8b Si no aparece en tu otro dispositivo, comprueba en sus Ajustes que iCloud esté activado.
+ceb4961369 Se guarda sola en tu iCloud para que puedas seguir en otro iPhone o iPad.
+3ff412c693 Si no aparece en tu otro dispositivo, comprueba en sus Ajustes que iCloud esté activado.
 fce006561c ¿Con qué banda quieres seguir?
 e8203a3548 Seguir con esta banda
 48b5969a79 Este dispositivo
 83bd435af4 Antes del cambio
 12bff369d8 Más avanzada
 00a2483af5 Año {0} al frente
-45c83a75e6 Puedes recuperar la otra banda desde los Ajustes del diario.
-4c65aea822 Guardada con una versión más nueva. Actualiza la app para seguir.
+fc825d2c1b Puedes recuperar la otra banda desde los Ajustes del diario.
+5ec6f90abd Guardada con una versión más nueva. Actualiza la app para seguir.
 b905a65261 Seguimos donde lo dejaste
-47b8b9024a No se pudo cargar. Inténtalo otra vez.
+29d36289ff No se pudo cargar. Inténtalo otra vez.
 014e563d95 Tu progreso se guarda en tu dispositivo y en tu propio iCloud. Nunca llega al desarrollador. Sin anuncios, rastreo ni cuentas. Solo la app envía datos de uso sin nombres (puedes desactivarlo en Ajustes).
 46051695cf La app guarda el progreso en el almacenamiento web y en una copia dentro de la app. En los dispositivos con iCloud, la partida (con los nombres de los miembros) también se guarda sola en tu propio iCloud, y puedes seguir en los dispositivos con la misma cuenta de Apple. El desarrollador no puede ver las partidas de iCloud. Si lo desactivas en los Ajustes del diario, la partida de este dispositivo se borra de iCloud. Según los ajustes del dispositivo, el progreso puede incluirse en la copia de seguridad del sistema. La versión web guarda en tu navegador.
 df62f85670 Las partidas de iCloud se conservan aunque borres la app. Para borrarlas, desactiva antes la función en los Ajustes del diario o elimínalas en la pantalla de iCloud de los Ajustes de iOS.

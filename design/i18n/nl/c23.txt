@@ -1,5 +1,5 @@
 c7728cf494 Gebruiksgegevens sturen
-e17a7f2668 Stuurt zonder namen bijvoorbeeld hoe ver je bent gekomen, om het spel te verbeteren. Namen van leden en je opslag worden niet verstuurd.
+87528a2bf1 Stuurt zonder namen bijvoorbeeld hoe ver je bent gekomen, om het spel te verbeteren. Namen van leden en je opslag worden niet verstuurd.
 5d6383e0d7 Je voortgang blijft op je apparaat. Geen advertenties, tracking of accounts. Alleen de app stuurt gebruiksgegevens zonder namen (uit te zetten bij Instellingen).
 25b27eb220 Namen van leden (ook gewijzigde namen), oefeningen, uitslagen, opnamen van uitvoeringen, instellingen en de voortgang van de introductie worden op je apparaat bewaard zodat je verder kunt spelen. Deze gegevens worden nooit naar een server van de ontwikkelaar gestuurd. Het spel vraagt niet om je echte naam, adres, locatie of advertentie-ID's en bevat geen SDK's voor advertenties of tracking.
 20204520ab Gebruiksgegevens (app-versie)

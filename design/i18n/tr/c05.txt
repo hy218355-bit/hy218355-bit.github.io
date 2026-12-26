@@ -40,13 +40,13 @@ dfdaa6bf81 Bu bir School Band Story kaydına benzemiyor.
 14d4d3bd17 School_Band_Story_Save_{0}.txt
 05c0686726 Kayıt verisi
 d7c33217ff Dışa aktarılamadı. Lütfen tekrar dene.
-bff6d7988d {0} kaydı dışa aktarıldı ({1}).
-60d29f7dd9 Kod kopyalandı ({0} KB). Saklamak için bir nota yapıştır.
-8344ef6820 Kopyalanamadı. Aşağıdaki kodu seçip kendin kopyala.
-78cc32b0d8 Önce bir dosya seç ya da kod yapıştır.
-56eecc46e1 İçe aktarılamadı.
-d56f5960a0 Mevcut kaydı değiştirmek için tekrar dokun
-dcebbbd08d {0} öğretim yılı kaydı, {1} üye.
+cb38a7c32c {0} kaydı dışa aktarıldı ({1}).
+aa272e67ee Kod kopyalandı ({0} KB). Saklamak için bir nota yapıştır.
+36850f9ba8 Kopyalanamadı. Aşağıdaki kodu seçip kendin kopyala.
+f45fcc28a7 Önce bir dosya seç ya da kod yapıştır.
+71e684e8c2 İçe aktarılamadı.
+ddc2094e94 Mevcut kaydı değiştirmek için tekrar dokun
+a1d2c500aa {0} öğretim yılı kaydı, {1} üye.
 647b72dd91 Açık
 17b500293e Kapalı
 3331664a44 Normal

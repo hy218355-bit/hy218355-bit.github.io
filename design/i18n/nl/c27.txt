@@ -302,4 +302,4 @@ ff1382a80c “Nu zet ik de dassen van de jongeren recht.”
 6329f21c41 Opties
 f038707772 Eerdere dagen tonen
 b07659c92f Volgende doelen
-fd8b856192 'Kort' maakt tussenscènes en maandovergangen korter en slaat doek en opkomst over. 'Geen' vervangt tussenscènes door kleine meldingen en slaat scène-effecten over. Deze instelling geldt alleen voor dit apparaat.
+ae2728353a 'Kort' maakt tussenscènes en maandovergangen korter en slaat doek en opkomst over. 'Geen' vervangt tussenscènes door kleine meldingen en slaat scène-effecten over. Deze instelling geldt alleen voor dit apparaat.

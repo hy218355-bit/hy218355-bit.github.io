@@ -7,7 +7,7 @@ f940cb6cbb Lagu pilihan bisa dipilih dari semua lagu. Paket ini tersedia di apli
 3dcc92b12e Beli
 83eb113298 Pulihkan pembelian
 3b93ec880a Semua lagu bisa dipilih
-c14689aa52 Sekarang semua lagu bisa dipilih
+8f7ccbcc81 Sekarang semua lagu bisa dipilih
 503db9c19f Menunggu persetujuan orang tua. Setelah disetujui, lagu bisa dipilih.
 ba43046ca0 Pembelian tidak dapat diselesaikan. Coba lagi nanti.
 6867b974b6 Tidak ada pembelian untuk dipulihkan.

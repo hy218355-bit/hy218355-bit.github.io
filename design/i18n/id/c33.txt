@@ -24,5 +24,6 @@ d802f33789 Pencapaian Game Center
 337669f8e2 Pilih “Fokus minggu ini” untuk latihan tiap minggu
 598d199f36 Bandingkan suara dengan band tahun lalu
 88aa869c28 Rilis pertama
-17c57b18d5 Riwayat pembaruan
+64d0c16854 Riwayat pembaruan
 eb3374f1b2 Versi saat ini
+e4b44d8d4d Lanjutkan

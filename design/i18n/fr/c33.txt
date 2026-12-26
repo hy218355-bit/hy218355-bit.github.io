@@ -24,5 +24,6 @@ d802f33789 Succès Game Center
 337669f8e2 Choisissez la « Priorité de la semaine » à chaque répétition
 598d199f36 Comparez votre son avec celui de l'an dernier
 88aa869c28 Première version
-17c57b18d5 Historique des mises à jour
+64d0c16854 Historique des mises à jour
 eb3374f1b2 Version actuelle
+e4b44d8d4d Continuer

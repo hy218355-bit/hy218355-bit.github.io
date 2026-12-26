@@ -135,7 +135,7 @@ function openCloudSheet(slot, kind){
   d.innerHTML = `<div class="gw-sheet"><h2 id="cloudTitle">どの部で続ける？</h2><div class="gw-body"><div class="cloud-pair">
       ${cloudCard({...cloudMeta(S), kind: CLOUD.kind, at: own?.at || 0}, 'mine', 'この端末', false, far < 0)}
       ${cloudCard(slot, 'other', slot.raw ? '入れかえる前' : `<span data-no-i18n>${esc(slot.kind || 'iPhone')}</span>`, pick === 'other', far > 0)}</div>
-    <p class="cloud-note">選ばなかった部も、日誌の「設定」から戻せる。</p></div>
+    <p class="cloud-note">選ばなかった部も、日誌の「設定」から戻せます。</p></div>
     <div class="gw-foot"><button class="btn primary" type="button" data-cloud="go"${pick ? '' : ' disabled'}>この部で続ける</button></div></div>`;
   hideTip(); if(!d.open) d.showModal();
   d.querySelector(pick ? '[data-cloud="go"]' : '.cloud-card').focus({preventScroll: true});
@@ -153,7 +153,7 @@ async function cloudGo(){
   const go = document.querySelector('#cloudSheet [data-cloud="go"]'); go.disabled = true; go.setAttribute('aria-busy', 'true');
   if(await cloudTake(x.slot)) return;
   if(CLOUD.sheet !== x) return;
-  go.disabled = false; go.removeAttribute('aria-busy'); toast('読み込めなかった。もう一度ためしてね。', 3200);
+  go.disabled = false; go.removeAttribute('aria-busy'); toast('読み込めませんでした。もう一度お試しください。', 3200);
 }
 // この端末の部を選んだ：同じ部なら、ほかの端末の続きも見たことにして残す。別の部なら、その部のことはもうたずねない
 function cloudStay(slot){
@@ -197,10 +197,10 @@ function renderCloud(){
   box.hidden = CLOUD.on === null; if(box.hidden) return;
   document.querySelector('#cloudNow').textContent = CLOUD.on ? 'オン' : 'オフ';
   const others = CLOUD.slots.filter(x => x.id !== CLOUD.me).sort((a, b) => b.at - a.at), prev = cloudPrev();
-  const row = (x, key, from) => `<li>${`<div class="cloud-row"><span class="cc-from">${uiIcon(cloudDevice(x.kind))}${from}</span>${cloudInfo(x)}</div>`}${x.build > CLOUD.build ? '<p>新しい版で残した部。アプリを更新すると続けられる。</p>' : `<button class="btn small" type="button" data-cloud-open="${esc(key)}">この部で続ける</button>`}</li>`;
+  const row = (x, key, from) => `<li>${`<div class="cloud-row"><span class="cc-from">${uiIcon(cloudDevice(x.kind))}${from}</span>${cloudInfo(x)}</div>`}${x.build > CLOUD.build ? '<p>新しい版で残した部です。アプリを更新すると続けられます。</p>' : `<button class="btn small" type="button" data-cloud-open="${esc(key)}">この部で続ける</button>`}</li>`;
   const list = [...(CLOUD.on ? others.map(x => row(x, x.id, `<span data-no-i18n>${esc(x.kind || 'iPhone')}</span>`)) : []), ...(prev ? [row(prev.meta, 'prev', '入れかえる前')] : [])];
   document.querySelector('#cloudBody').innerHTML = `<div class="cloud-switch"><span>iCloudに残す</span><div class="seg">${[['on', 'オン'], ['off', 'オフ']].map(([v, l]) => `<button type="button" data-cloud-on="${v}" aria-pressed="${CLOUD.on === (v === 'on')}">${l}</button>`).join('')}</div></div>
-    <p>自分のiCloudに自動で残し、ほかのiPhoneやiPadでも続きから遊べる。${CLOUD.on && !CLOUD.ok && !others.length ? '<br>ほかの端末に出てこないときは、端末の「設定」でiCloudがオンか確かめよう。' : ''}</p>${list.length ? `<ul class="cloud-list">${list.join('')}</ul>` : ''}`;
+    <p>ご自分のiCloudに自動で残し、ほかのiPhoneやiPadでも続きから遊べます。${CLOUD.on && !CLOUD.ok && !others.length ? '<br>ほかの端末に出てこないときは、端末の「設定」でiCloudがオンか確かめてください。' : ''}</p>${list.length ? `<ul class="cloud-list">${list.join('')}</ul>` : ''}`;
 }
 function cloudInit(){
   const d = document.querySelector('#cloudSheet'), body = document.querySelector('#cloudBody');

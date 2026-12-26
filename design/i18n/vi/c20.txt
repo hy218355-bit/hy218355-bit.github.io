@@ -111,7 +111,7 @@ bac72fd0c6 Bài tập tuần này của {0}
 049f20c039 Quá trình: {0} → {1} (từ {2})
 23bb6b6076 {0} đã kết thúc. Tiếp theo: {1}.
 f31b2d8116 {0} đã kết thúc. Tiếp theo bạn chỉ huy {1}.
-ec94e2869f Chỉ chuyển trường được sau khi hết năm đầu tiên.
+f5139138d7 Chỉ chuyển trường được sau khi hết năm đầu tiên.
 2191c9078b Nhấn lần nữa để xóa dữ liệu lưu hiện tại và bắt đầu lại từ tháng 4 năm đầu tiên.
 43abf45e7d Nhấn lần nữa để bắt đầu ở trường khác vào năm {0}. Trường hiện tại vẫn được ghi trong quá trình.
 ac84c81b97 Nghe bản thu tháng 4 với cùng nhịp độ, cách diễn tả, hội trường và đoạn ngắn như bây giờ. Thành viên và nhạc cụ giữ như lúc đó. Thay đổi về thể lực và số người cũng hiện ra trong âm thanh.

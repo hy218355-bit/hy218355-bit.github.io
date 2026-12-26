@@ -1,5 +1,5 @@
 c7728cf494 Enviar dados de uso
-e17a7f2668 Envia sem nomes dados como até onde você chegou, para melhorar o jogo. Os nomes dos integrantes e o seu jogo salvo não são enviados.
+87528a2bf1 Envia sem nomes dados como até onde você chegou, para melhorar o jogo. Os nomes dos integrantes e o seu jogo salvo não são enviados.
 5d6383e0d7 Seu progresso fica no seu aparelho. Sem anúncios, rastreamento ou contas. Só o app envia dados de uso sem nomes (dá para desativar nas Configurações).
 25b27eb220 Os nomes dos integrantes (inclusive os alterados), o treino, os resultados, os registros de apresentações, as configurações e o andamento do guia inicial ficam salvos no seu aparelho para você continuar jogando. Esses registros nunca são enviados a um servidor do desenvolvedor. O jogo não coleta seu nome real, endereço, localização nem identificadores de publicidade, e não inclui SDKs de publicidade ou rastreamento.
 20204520ab Dados de uso (versão do app)

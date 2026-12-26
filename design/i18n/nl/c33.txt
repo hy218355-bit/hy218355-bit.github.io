@@ -24,5 +24,6 @@ d802f33789 Game Center-prestaties
 337669f8e2 Kies de ‘Weekfocus’ voor elke oefenweek
 598d199f36 Vergelijk jullie klank met die van vorig jaar
 88aa869c28 Eerste uitgave
-17c57b18d5 Updategeschiedenis
+64d0c16854 Updategeschiedenis
 eb3374f1b2 Huidige versie
+e4b44d8d4d Verdergaan

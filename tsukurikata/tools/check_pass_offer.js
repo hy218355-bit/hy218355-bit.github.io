@@ -49,7 +49,7 @@ assert.equal(posts.filter(p=>p.type!=='pass').length,0,'アプリへ送るのは
 // 持っている人には、案内カードも鍵も出さない
 assert.equal(passOfferCard(),'');assert.ok(PIECE_IDS.every(id=>!pieceLocked(id)));
 // 案内カードから買ったとき（曲のカードの外）は、どこへも動かさない
-PASS.owned=false;log.length=0;passBuy();onPiecePass({owned:true,result:'ok'});assert.equal(log.length,0);assert.deepEqual(toasts.at(-1),'すべての曲を選べるようになった');
+PASS.owned=false;log.length=0;passBuy();onPiecePass({owned:true,result:'ok'});assert.equal(log.length,0);assert.deepEqual(toasts.at(-1),'すべての曲を選べるようになりました');
 `,ctx);
 // 画面側：案内カードは選曲の、鍵のついた曲の前だけ。聴きはじめに開くのも選曲のときだけ
 const ui=read('js/ui.js');

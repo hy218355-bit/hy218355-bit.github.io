@@ -302,4 +302,4 @@ ff1382a80c «Ora sono io che sistemo la cravatta ai più giovani.»
 6329f21c41 Opzioni
 f038707772 Mostra le pagine precedenti
 b07659c92f Prossimi traguardi
-fd8b856192 «Breve» accorcia gli stacchi e le scene del mese e salta sipario e ingresso sul palco. «Nessuno» sostituisce gli stacchi con piccole notifiche e salta gli effetti di scena. Questa impostazione vale solo per questo dispositivo.
+ae2728353a «Breve» accorcia gli stacchi e le scene del mese e salta sipario e ingresso sul palco. «Nessuno» sostituisce gli stacchi con piccole notifiche e salta gli effetti di scena. Questa impostazione vale solo per questo dispositivo.

@@ -41,14 +41,14 @@ bac72fd0c6 Travail de {0} cette semaine
 049f20c039 Parcours : {0} → {1} (depuis {2})
 23bb6b6076 {0} est terminé. Ensuite : {1}.
 f31b2d8116 {0} est terminé. Ensuite, vous dirigez {1}.
-ec94e2869f La mutation est possible une fois la première année terminée.
+f5139138d7 La mutation est possible une fois la première année terminée.
 2191c9078b Appuyez encore pour effacer la sauvegarde actuelle et recommencer en avril de la première année.
 43abf45e7d Appuyez encore pour recommencer dans un autre lycée en {0}. Votre lycée actuel restera dans votre parcours.
 ac84c81b97 Écoutez l'enregistrement d'avril au même tempo, avec le même phrasé, la même salle et le même court passage qu'aujourd'hui. Musiciens et instruments restent ceux de l'époque. Les changements d'énergie et d'effectif s'entendent aussi.
 be33ec266b « Le son de l'an dernier » est la formation du dernier concours de l'an dernier jouant le morceau actuel avec le déchiffrage d'aujourd'hui.
 7643939afc Les enregistrements et les fiches des membres ne changent pas.
 8eb647ab36 Recommencer · être muté
-3609c10060 « Recommencer » efface la sauvegarde actuelle et repart d'avril de la première année. « Mutation » conserve votre savoir-faire et vos succès, et vous fait reconstruire un orchestre inactif dans un autre lycée dès l'année suivante.
+75359e7066 « Recommencer » efface la sauvegarde actuelle et repart d'avril de la première année. « Mutation » conserve votre savoir-faire et vos succès, et vous fait reconstruire un orchestre inactif dans un autre lycée dès l'année suivante.
 244972559b Être muté dans un autre lycée
 2707f26599 School Band Story · Version 1.3.1 · © Yu Studio
 dffa7b27d4 Enregistrement d'avril

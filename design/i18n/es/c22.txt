@@ -7,7 +7,7 @@ f940cb6cbb Elige tu obra libre entre todas las obras. El paquete está disponibl
 3dcc92b12e Comprar
 83eb113298 Restaurar compra
 3b93ec880a Todas las obras están disponibles
-c14689aa52 Ya puedes elegir todas las obras
+8f7ccbcc81 Ya puedes elegir todas las obras
 503db9c19f Esperando la aprobación de un padre o tutor. Podrás elegirlas cuando se apruebe.
 ba43046ca0 No se pudo completar la compra. Inténtalo de nuevo más tarde.
 6867b974b6 No hay compras para restaurar.

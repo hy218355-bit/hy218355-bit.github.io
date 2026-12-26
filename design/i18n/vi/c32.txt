@@ -1,17 +1,17 @@
 ec91f424f3 Dữ liệu lưu iCloud
 7567b4b651 Lưu vào iCloud
-b0b6ac56f7 Tự động lưu vào iCloud của bạn để chơi tiếp trên iPhone hoặc iPad khác.
-6fcb90fc8b Nếu không thấy trên thiết bị kia, hãy kiểm tra trong Cài đặt của thiết bị xem iCloud đã bật chưa.
+ceb4961369 Tự động lưu vào iCloud của bạn để chơi tiếp trên iPhone hoặc iPad khác.
+3ff412c693 Nếu không thấy trên thiết bị kia, hãy kiểm tra trong Cài đặt của thiết bị xem iCloud đã bật chưa.
 fce006561c Chơi tiếp với ban nhạc nào?
 e8203a3548 Chơi tiếp với ban nhạc này
 48b5969a79 Thiết bị này
 83bd435af4 Trước khi đổi
 12bff369d8 Tiến xa hơn
 00a2483af5 Năm phụ trách thứ {0}
-45c83a75e6 Bạn có thể lấy lại ban nhạc kia trong Cài đặt của nhật ký.
-4c65aea822 Được lưu bằng phiên bản mới hơn. Hãy cập nhật ứng dụng để chơi tiếp.
+fc825d2c1b Bạn có thể lấy lại ban nhạc kia trong Cài đặt của nhật ký.
+5ec6f90abd Được lưu bằng phiên bản mới hơn. Hãy cập nhật ứng dụng để chơi tiếp.
 b905a65261 Chơi tiếp từ chỗ đã dừng
-47b8b9024a Không tải được. Hãy thử lại.
+29d36289ff Không tải được. Hãy thử lại.
 014e563d95 Tiến trình chơi được lưu trên thiết bị và trong iCloud của chính bạn. Nhà phát triển không nhận được dữ liệu này. Không quảng cáo, không theo dõi, không tài khoản. Chỉ ứng dụng gửi dữ liệu sử dụng không kèm tên (có thể tắt trong Cài đặt).
 46051695cf Ứng dụng lưu tiến trình trong bộ nhớ web và một bản sao trong ứng dụng. Trên thiết bị có iCloud, dữ liệu lưu (gồm cả tên thành viên) cũng được tự động lưu vào iCloud của chính bạn, để bạn chơi tiếp trên các thiết bị dùng cùng Tài khoản Apple. Nhà phát triển không xem được dữ liệu lưu iCloud. Nếu bạn tắt trong Cài đặt của nhật ký, dữ liệu của thiết bị này sẽ bị xóa khỏi iCloud. Tùy cài đặt thiết bị, tiến trình có thể nằm trong bản sao lưu của hệ điều hành. Bản web lưu trong trình duyệt bạn dùng.
 df62f85670 Dữ liệu lưu iCloud vẫn còn dù bạn xóa ứng dụng. Muốn xóa, hãy tắt trước trong Cài đặt của nhật ký hoặc xóa ở màn hình iCloud trong Cài đặt iOS.

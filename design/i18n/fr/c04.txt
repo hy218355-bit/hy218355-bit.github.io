@@ -128,13 +128,13 @@ dfdaa6bf81 Cela ne ressemble pas à une sauvegarde de School Band Story.
 14d4d3bd17 School_Band_Story_sauvegarde_{0}.txt
 05c0686726 Sauvegarde
 d7c33217ff Exportation impossible. Veuillez réessayer.
-bff6d7988d Sauvegarde de {0} ({1}) exportée.
-60d29f7dd9 Code copié ({0} Ko). Collez-le dans une note pour le garder.
-8344ef6820 Copie impossible. Sélectionnez le code ci-dessous et copiez-le.
-78cc32b0d8 Choisissez d'abord un fichier ou collez un code.
-56eecc46e1 Importation impossible.
-d56f5960a0 Touchez encore pour remplacer la sauvegarde actuelle
-dcebbbd08d Sauvegarde de l'année {0}, avec {1} membres.
+cb38a7c32c Sauvegarde de {0} ({1}) exportée.
+aa272e67ee Code copié ({0} Ko). Collez-le dans une note pour le garder.
+36850f9ba8 Copie impossible. Sélectionnez le code ci-dessous et copiez-le.
+f45fcc28a7 Choisissez d'abord un fichier ou collez un code.
+71e684e8c2 Importation impossible.
+ddc2094e94 Touchez encore pour remplacer la sauvegarde actuelle
+a1d2c500aa Sauvegarde de l'année {0}, avec {1} membres.
 647b72dd91 Activé
 17b500293e Désactivé
 3331664a44 Normal

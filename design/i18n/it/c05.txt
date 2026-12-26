@@ -40,13 +40,13 @@ dfdaa6bf81 Non sembra un salvataggio di School Band Story.
 14d4d3bd17 School_Band_Story_Save_{0}.txt
 05c0686726 Dati di salvataggio
 d7c33217ff Impossibile esportare. Riprova.
-bff6d7988d Salvataggio dell'anno {0} esportato ({1}).
-60d29f7dd9 Codice copiato ({0} KB). Incollalo in una nota per conservarlo.
-8344ef6820 Impossibile copiare. Seleziona il codice qui sotto e copialo tu.
-78cc32b0d8 Prima scegli un file o incolla un codice.
-56eecc46e1 Impossibile importare.
-d56f5960a0 Tocca di nuovo per sostituire il salvataggio attuale
-dcebbbd08d Salvataggio dell'anno scolastico {0}, con {1} membri.
+cb38a7c32c Salvataggio dell'anno {0} esportato ({1}).
+aa272e67ee Codice copiato ({0} KB). Incollalo in una nota per conservarlo.
+36850f9ba8 Impossibile copiare. Seleziona il codice qui sotto e copialo tu.
+f45fcc28a7 Prima scegli un file o incolla un codice.
+71e684e8c2 Impossibile importare.
+ddc2094e94 Tocca di nuovo per sostituire il salvataggio attuale
+a1d2c500aa Salvataggio dell'anno scolastico {0}, con {1} membri.
 647b72dd91 Attivo
 17b500293e Disattivo
 3331664a44 Normale

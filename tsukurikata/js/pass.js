@@ -24,7 +24,7 @@ function onPiecePass(st){
     PASS.note = {pending: 'おうちの人の承認を待っています。承認されると選べるようになります。', error: '買えませんでした。時間をおいて、もう一度お試しください。',
       none: '復元できるものはありませんでした。'}[st.result] || '';
   }
-  if(PASS.owned && !was && st.result) toast('すべての曲を選べるようになった', 3500);
+  if(PASS.owned && !was && st.result) toast('すべての曲を選べるようになりました', 3500);
   statPassResult(st.result, PASS.owned && !was);
   // 承認待ちのあいだは、どの曲から買おうとしたかを覚えておく（あとで承認されたら、その曲へ戻る）
   const from = PASS.from;

@@ -66,7 +66,7 @@ d2624038e2 {0} · direkam di {1}
 5363a89e79 Mainkan band
 81316d2bac Suara sekarang
 900a8d33c4 Pimpin
-d1beddc1a9 File dimuat. Ketuk Lanjutkan dengan simpanan ini.
+b36339f1c3 File dimuat. Ketuk Lanjutkan dengan simpanan ini.
 edbd5381aa Lanjutkan dengan simpanan ini
 3b32fdf5c2 Kursi diubah.
 f7504fb98d Nama diubah.

@@ -24,5 +24,6 @@ d802f33789 Logros de Game Center
 337669f8e2 Elige el «Foco de la semana» en cada ensayo semanal
 598d199f36 Compara tu sonido con el de la banda del año pasado
 88aa869c28 Primera versión
-17c57b18d5 Historial de actualizaciones
+64d0c16854 Historial de actualizaciones
 eb3374f1b2 Versión actual
+e4b44d8d4d Continuar

@@ -302,4 +302,4 @@ ff1382a80c « Maintenant, c'est moi qui arrange celles des plus jeunes. »
 6329f21c41 Réglages
 f038707772 Voir les pages précédentes
 b07659c92f Prochains objectifs
-fd8b856192 « Court » raccourcit les scènes spéciales et les transitions de mois, et saute le rideau et l'entrée en scène. « Aucun » remplace les scènes spéciales par de petites notifications et saute les effets de scène. Ce réglage ne s'applique qu'à cet appareil.
+ae2728353a « Court » raccourcit les scènes spéciales et les transitions de mois, et saute le rideau et l'entrée en scène. « Aucun » remplace les scènes spéciales par de petites notifications et saute les effets de scène. Ce réglage ne s'applique qu'à cet appareil.

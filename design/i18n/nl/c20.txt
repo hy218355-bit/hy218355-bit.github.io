@@ -111,7 +111,7 @@ bac72fd0c6 Oefeningen van {0} deze week
 049f20c039 Loopbaan: {0} → {1} (vanaf {2})
 23bb6b6076 {0} is voorbij. Nu: {1}.
 f31b2d8116 {0} is voorbij. Nu dirigeer je {1}.
-ec94e2869f Je kunt pas overgeplaatst worden na je eerste jaar.
+f5139138d7 Je kunt pas overgeplaatst worden na je eerste jaar.
 2191c9078b Druk nog eens om de huidige opslag te wissen en opnieuw te beginnen in april van het eerste jaar.
 43abf45e7d Druk nog eens om in {0} op een andere school te beginnen. Je huidige school blijft in je loopbaan staan.
 ac84c81b97 Luister naar de opname van april met hetzelfde tempo, dezelfde frasering, zaal en korte passage als nu. Spelers en instrumenten blijven zoals toen. Ook veranderingen in uithoudingsvermogen en aantal zijn te horen.

@@ -24,5 +24,6 @@ d802f33789 Game-Center-Erfolge
 337669f8e2 Wähle für jede Probenwoche den „Schwerpunkt der Woche“
 598d199f36 Vergleiche euren Klang mit dem vom letzten Jahr
 88aa869c28 Erste Veröffentlichung
-17c57b18d5 Update-Verlauf
+64d0c16854 Update-Verlauf
 eb3374f1b2 Aktuelle Version
+e4b44d8d4d Fortsetzen

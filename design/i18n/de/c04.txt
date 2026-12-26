@@ -128,13 +128,13 @@ dfdaa6bf81 Das scheint kein Spielstand von School Band Story zu sein.
 14d4d3bd17 School_Band_Story_Spielstand_{0}.txt
 05c0686726 Spielstand
 d7c33217ff Export fehlgeschlagen. Bitte versuche es erneut.
-bff6d7988d Spielstand für {0} ({1}) exportiert.
-60d29f7dd9 Code kopiert ({0} KB). Füge ihn in eine Notiz ein, um ihn aufzubewahren.
-8344ef6820 Kopieren fehlgeschlagen. Markiere den Code unten und kopiere ihn selbst.
-78cc32b0d8 Wähle zuerst eine Datei oder füge einen Code ein.
-56eecc46e1 Import fehlgeschlagen.
-d56f5960a0 Noch einmal tippen, um den aktuellen Spielstand zu ersetzen
-dcebbbd08d Spielstand für Schuljahr {0} mit {1} Mitgliedern.
+cb38a7c32c Spielstand für {0} ({1}) exportiert.
+aa272e67ee Code kopiert ({0} KB). Füge ihn in eine Notiz ein, um ihn aufzubewahren.
+36850f9ba8 Kopieren fehlgeschlagen. Markiere den Code unten und kopiere ihn selbst.
+f45fcc28a7 Wähle zuerst eine Datei oder füge einen Code ein.
+71e684e8c2 Import fehlgeschlagen.
+ddc2094e94 Noch einmal tippen, um den aktuellen Spielstand zu ersetzen
+a1d2c500aa Spielstand für Schuljahr {0} mit {1} Mitgliedern.
 647b72dd91 An
 17b500293e Aus
 3331664a44 Normal

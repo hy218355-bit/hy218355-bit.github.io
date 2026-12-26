@@ -24,5 +24,6 @@ d802f33789 Game Center başarıları
 337669f8e2 Her çalışma haftası için “Haftanın odağı”nı seç
 598d199f36 Sesini geçen yılın bandosuyla karşılaştır
 88aa869c28 İlk sürüm
-17c57b18d5 Güncelleme geçmişi
+64d0c16854 Güncelleme geçmişi
 eb3374f1b2 Şu anki sürüm
+e4b44d8d4d Devam et

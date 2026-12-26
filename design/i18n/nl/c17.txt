@@ -97,10 +97,10 @@ a61e12b61b Instellingen · geluid en effecten
 7084a5c4b4 Animaties
 10b0c69852 'Kort' maakt tussenscènes en maandovergangen korter en slaat doek en opkomst over. 'Geen' vervangt tussenscènes door kleine meldingen en slaat scène-effecten over. Deze instelling geldt alleen voor dit apparaat.
 e26fc52bc6 Opslag exporteren en importeren
-74c53eb880 Exporteer de huidige opslag of kopieer de code voordat je de app verwijdert of naar een ander apparaat gaat. Later kun je hem importeren om verder te spelen.
+05262f691e Exporteer de huidige opslag of kopieer de code voordat je de app verwijdert of naar een ander apparaat gaat. Later kun je hem importeren om verder te spelen.
 33d70a1503 Opslaan als bestand
 1bb5a28b31 Code kopiëren
-39db4ba56b Importeren: kies een opgeslagen bestand of plak de code. Dit vervangt de huidige opslag.
+e147035b27 Importeren: kies een opgeslagen bestand of plak de code. Dit vervangt de huidige opslag.
 21e01382ff Plak een code die begint met SUIBU1:…
 8fb2690dac Sluiten
 09eab5614e Vorige

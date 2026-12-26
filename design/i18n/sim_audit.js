@@ -4,6 +4,7 @@
  const wait=ms=>new Promise(r=>setTimeout(r,ms));
  try{
   while(!S)await wait(50);
+  await wait(300);if(titleScreen.open)titleScreen.close();   // タイトルは別に見る
   const fixture=__FIXTURE__;stopPlay();U.fxMode='off';U.sfx=false;
   const adv=want=>{let state=structuredClone(fixture.state);
    for(let i=0;i<180;i++){

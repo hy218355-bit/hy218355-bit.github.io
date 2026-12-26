@@ -128,13 +128,13 @@ dfdaa6bf81 Isto não parece um jogo salvo de School Band Story.
 14d4d3bd17 School_Band_Story_jogo_salvo_{0}.txt
 05c0686726 Jogo salvo
 d7c33217ff Não foi possível exportar. Tente de novo.
-bff6d7988d Jogo salvo de {0} ({1}) exportado.
-60d29f7dd9 Código copiado ({0} KB). Cole numa nota para guardar.
-8344ef6820 Não foi possível copiar. Selecione o código abaixo e copie.
-78cc32b0d8 Primeiro escolha um arquivo ou cole um código.
-56eecc46e1 Não foi possível importar.
-d56f5960a0 Toque de novo para substituir o jogo salvo atual
-dcebbbd08d Jogo salvo do ano {0}, com {1} integrantes.
+cb38a7c32c Jogo salvo de {0} ({1}) exportado.
+aa272e67ee Código copiado ({0} KB). Cole numa nota para guardar.
+36850f9ba8 Não foi possível copiar. Selecione o código abaixo e copie.
+f45fcc28a7 Primeiro escolha um arquivo ou cole um código.
+71e684e8c2 Não foi possível importar.
+ddc2094e94 Toque de novo para substituir o jogo salvo atual
+a1d2c500aa Jogo salvo do ano {0}, com {1} integrantes.
 647b72dd91 Ligado
 17b500293e Desligado
 3331664a44 Normal

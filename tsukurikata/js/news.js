@@ -1,5 +1,5 @@
 'use strict';
-/* アップデートの記録（2026年12月26日、オーナーの希望）。日誌の「設定」の一覧で開く。
+/* アップデート情報（2026年12月26日、オーナーの希望）。タイトル画面・今週の画面の上・日誌の「設定」から、同じ1枚（#newsSheet）を開く。
    ・新しい版を先頭に足す。先頭の版の番号は、アプリの版（MARKETING_VERSION）と同じにする。日付は、公開したあとに書く（先頭は「現在のバージョン」と出る）
    ・遊ぶ人へのお知らせなので、文は「です・ます」で書く。1つは短い1文（長いときは、折れてよい所に「、」を入れる）。遊ぶ人に見える変化だけにする。公開した版の文は、ストアの新機能の欄と食いちがわせない
    ・自分から開いたときだけ見せる。勝手に開く窓や、新着の印は出さない。セーブには関係しない */
@@ -56,5 +56,18 @@ function renderNews(){
   $('#newsNow').textContent = now.v;
   $('#newsBody').innerHTML = `<div class="news-now"><h4><b data-no-i18n>${now.v}</b><small>現在のバージョン</small></h4>${newsItems(now)}</div>`
     + past.map(n => `<details class="news-past"><summary data-no-i18n><b>${n.v}</b><time datetime="${n.at.replace(/\./g, '-')}">${n.at}</time></summary>${newsItems(n)}</details>`).join('');
+}
+function openNews(){
+  const d = $('#newsSheet'); if(d.open) return;
+  hideTip(); haptic('tap');
+  for(const x of d.querySelectorAll('.news-past[open]')) x.open = false;
+  d.showModal(); d.querySelector('.gw-body').scrollTop = 0; $('#newsTitle').focus({preventScroll: true});   // 閉じるボタンに金の枠を付けない
+}
+function initNews(){
+  renderNews();
+  $('#newsBox').insertAdjacentHTML('afterbegin', uiIcon('history')); document.querySelector('.top-news').innerHTML = uiIcon('history');
+  document.addEventListener('click', e => { if(e.target.closest('[data-news-open]')) openNews(); });
+  // 閉じるボタンか、広い画面では外側を押すと閉じる（Escapeはブラウザが閉じる）
+  $('#newsSheet').addEventListener('click', e => { if(e.target.closest('[data-news-close]') || e.target.id === 'newsSheet') $('#newsSheet').close(); });
 }
 document.addEventListener('languagechange', () => { for(const p of document.querySelectorAll('[data-news]')) p.innerHTML = newsLine(p.dataset.news); });

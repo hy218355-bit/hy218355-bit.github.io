@@ -1,17 +1,17 @@
 ec91f424f3 iCloud kaydı
 7567b4b651 iCloud'da sakla
-b0b6ac56f7 Kendi iCloud'una otomatik kaydedilir; başka bir iPhone ya da iPad'de kaldığın yerden devam edebilirsin.
-6fcb90fc8b Diğer cihazında görünmüyorsa cihazın Ayarlar bölümünde iCloud'un açık olduğunu kontrol et.
+ceb4961369 Kendi iCloud'una otomatik kaydedilir; başka bir iPhone ya da iPad'de kaldığın yerden devam edebilirsin.
+3ff412c693 Diğer cihazında görünmüyorsa cihazın Ayarlar bölümünde iCloud'un açık olduğunu kontrol et.
 fce006561c Hangi bandoyla devam edeceksin?
 e8203a3548 Bu bandoyla devam et
 48b5969a79 Bu cihaz
 83bd435af4 Değiştirmeden önce
 12bff369d8 Daha ileride
 00a2483af5 Danışmanlıkta {0}. yıl
-45c83a75e6 Diğer bandoya günlükteki Ayarlar'dan dönebilirsin.
-4c65aea822 Daha yeni bir sürümle kaydedilmiş. Devam etmek için uygulamayı güncelle.
+fc825d2c1b Diğer bandoya günlükteki Ayarlar'dan dönebilirsin.
+5ec6f90abd Daha yeni bir sürümle kaydedilmiş. Devam etmek için uygulamayı güncelle.
 b905a65261 Kaldığın yerden devam
-47b8b9024a Yüklenemedi. Bir daha dene.
+29d36289ff Yüklenemedi. Bir daha dene.
 014e563d95 İlerlemen cihazında ve kendi iCloud'unda saklanır. Geliştiriciye asla ulaşmaz. Reklam, izleme ya da hesap yok. Yalnızca uygulama, isimsiz kullanım verileri gönderir (Ayarlar'dan kapatabilirsin).
 46051695cf Uygulama ilerlemeyi web depolama alanında ve uygulama içindeki bir yedekte saklar. iCloud kullanılan cihazlarda kaydın (üyelerin adlarıyla birlikte) kendi iCloud'unda da otomatik saklanır ve aynı Apple Hesabı'nı kullanan cihazlarda kaldığın yerden devam edebilirsin. Geliştirici iCloud kayıtlarını göremez. Günlükteki Ayarlar'dan kapatırsan bu cihazın kaydı iCloud'dan silinir. Cihaz ayarlarına bağlı olarak ilerleme işletim sistemi yedeğine dâhil olabilir. Web sürümü tarayıcına kaydeder.
 df62f85670 Uygulamayı silsen de iCloud kayıtları kalır. Silmek için önce günlükteki Ayarlar'dan kapat ya da iOS Ayarları'ndaki iCloud ekranından sil.

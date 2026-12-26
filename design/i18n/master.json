@@ -2087,32 +2087,32 @@
 "書き出せませんでした。もう一度試してください。",
 "Could not export. Please try again."
 ],
-"bff6d7988d": [
-"{0}年度（{1}）のセーブを書き出した。",
+"cb38a7c32c": [
+"{0}年度（{1}）のセーブを書き出しました。",
 "Exported the save for {0} ({1})."
 ],
-"60d29f7dd9": [
-"コードをコピーした（{0}KB）。メモなどに貼りつけて取っておこう。",
+"aa272e67ee": [
+"コードをコピーしました（{0}KB）。メモなどに貼りつけて残しておいてください。",
 "Copied the code ({0}KB). Paste it into a note to keep it safe."
 ],
-"8344ef6820": [
-"コピーできなかった。下の欄のコードを選んでコピーしよう。",
+"36850f9ba8": [
+"コピーできませんでした。下の欄のコードを選んでコピーしてください。",
 "Could not copy. Select the code below and copy it yourself."
 ],
-"78cc32b0d8": [
-"ファイルを選ぶか、コードを貼りつけてから押そう。",
+"f45fcc28a7": [
+"ファイルを選ぶか、コードを貼りつけてから押してください。",
 "Choose a file or paste a code first."
 ],
-"56eecc46e1": [
-"読み込めなかった。",
+"71e684e8c2": [
+"読み込めませんでした。",
 "Could not import."
 ],
-"d56f5960a0": [
-"もう一度押すと、いまのセーブを上書きする",
+"ddc2094e94": [
+"もう一度押すと、いまのセーブを上書きします",
 "Tap again to replace the current save"
 ],
-"dcebbbd08d": [
-"{0}年度・部員{1}人のセーブ。",
+"a1d2c500aa": [
+"{0}年度・部員{1}人のセーブです。",
 "Save for school year {0}, with {1} members."
 ],
 "647b72dd91": [
@@ -2671,8 +2671,8 @@
 "指揮する",
 "Conduct"
 ],
-"d1beddc1a9": [
-"ファイルを読んだ。「このセーブで続ける」を押そう。",
+"b36339f1c3": [
+"ファイルを読み込みました。「このセーブで続ける」を押してください。",
 "File loaded. Tap Continue with this save."
 ],
 "edbd5381aa": [
@@ -8075,8 +8075,8 @@
 "セーブの書き出し・読み込み",
 "Export and import saves"
 ],
-"74c53eb880": [
-"アプリを消す前や、ほかの端末で続けたいときに。いまのセーブをファイルに保存（またはコードをコピー）しておけば、あとで読み込んで続きから遊べる。",
+"05262f691e": [
+"アプリを消す前や、ほかの端末で続けたいときにお使いください。いまのセーブをファイルに保存（またはコードをコピー）しておくと、あとで読み込んで続きから遊べます。",
 "Before deleting the app or moving to another device, export the current save or copy its code. You can import it later to continue."
 ],
 "33d70a1503": [
@@ -8087,8 +8087,8 @@
 "コードをコピー",
 "Copy code"
 ],
-"39db4ba56b": [
-"読み込む：保存したファイルを選ぶか、コードを貼りつける。いまのセーブは上書きされる。",
+"e147035b27": [
+"読み込むときは、保存したファイルを選ぶか、コードを貼りつけてください。いまのセーブは上書きされます。",
 "Import: choose a saved file or paste its code. This replaces the current save."
 ],
 "21e01382ff": [
@@ -9567,8 +9567,8 @@
 "{0}が終わった。続けて、{1}を指揮する。",
 "{0} is over. Next, you conduct {1}."
 ],
-"ec94e2869f": [
-"異動できるのは、1年目が終わってから。",
+"f5139138d7": [
+"異動できるのは、1年目が終わってからです。",
 "You can transfer after finishing your first year."
 ],
 "2191c9078b": [
@@ -9595,8 +9595,8 @@
 "やり直す・異動する",
 "Restart · transfer"
 ],
-"3609c10060": [
-"「最初から」は、いまのセーブを消して、最初の年度の4月から。「異動」は、顧問の指導力と実績を持ったまま、次の年度から別の学校で休部明けの部を一から育てる。",
+"75359e7066": [
+"「最初から」は、いまのセーブを消して、最初の年度の4月から始めます。「異動」は、顧問の指導力と実績を持ったまま、次の年度から別の学校で休部明けの部を一から育てます。",
 "“Start over” erases the current save and begins again from April of the first year. “Transfer” keeps your coaching and achievements and lets you rebuild an inactive band at another school from the next school year."
 ],
 "244972559b": [
@@ -9647,8 +9647,8 @@
 "すべての曲を選べます",
 "Every piece is available"
 ],
-"c14689aa52": [
-"すべての曲を選べるようになった",
+"8f7ccbcc81": [
+"すべての曲を選べるようになりました",
 "Every piece is now available"
 ],
 "503db9c19f": [
@@ -9815,8 +9815,8 @@
 "利用状況を送る",
 "Send usage data"
 ],
-"e17a7f2668": [
-"遊びを良くするために、どこまで進んだかなどを、名前なしで送る。部員の名前やセーブの中身は送らない。",
+"87528a2bf1": [
+"遊びを良くするために、どこまで進んだかなどを、名前なしで送ります。部員の名前やセーブの中身は送りません。",
 "Sends things like how far you have progressed, without names, to help improve the game. Member names and your save data are never sent."
 ],
 "5d6383e0d7": [
@@ -11667,8 +11667,8 @@
 "「後輩のネクタイ、直す側になりました」",
 "“Now I'm the one fixing the younger ones' ties.”"
 ],
-"fd8b856192": [
-"「短く」は、カットインや月の扉を短く出し、本番の幕と入場をはぶく。「なし」は、カットインを小さな知らせにして、場面の演出をすべてはぶく。この端末だけの設定。",
+"ae2728353a": [
+"「短く」は、カットインや月の扉を短く出し、本番の幕と入場をはぶきます。「なし」は、カットインを小さなお知らせにして、場面の演出をすべてはぶきます。この端末だけの設定です。",
 "Short uses briefer cut-ins and month scenes, and skips the curtain and stage entrance. Off replaces cut-ins with small notifications and skips scene effects. This setting applies only to this device."
 ],
 "64494d92b8": [
@@ -14699,12 +14699,12 @@
 "iCloudに残す",
 "Keep in iCloud"
 ],
-"b0b6ac56f7": [
-"自分のiCloudに自動で残し、ほかのiPhoneやiPadでも続きから遊べる。",
+"ceb4961369": [
+"ご自分のiCloudに自動で残し、ほかのiPhoneやiPadでも続きから遊べます。",
 "Saved to your own iCloud automatically, so you can pick up on another iPhone or iPad."
 ],
-"6fcb90fc8b": [
-"ほかの端末に出てこないときは、端末の「設定」でiCloudがオンか確かめよう。",
+"3ff412c693": [
+"ほかの端末に出てこないときは、端末の「設定」でiCloudがオンか確かめてください。",
 "If it doesn't show up on your other device, check that iCloud is turned on in the device's Settings."
 ],
 "fce006561c": [
@@ -14731,20 +14731,20 @@
 "顧問{0}年目",
 "Year {0} as advisor"
 ],
-"45c83a75e6": [
-"選ばなかった部も、日誌の「設定」から戻せる。",
+"fc825d2c1b": [
+"選ばなかった部も、日誌の「設定」から戻せます。",
 "You can go back to the other band from Settings in the journal."
 ],
-"4c65aea822": [
-"新しい版で残した部。アプリを更新すると続けられる。",
+"5ec6f90abd": [
+"新しい版で残した部です。アプリを更新すると続けられます。",
 "Saved with a newer version. Update the app to continue."
 ],
 "b905a65261": [
 "続きから始めます",
 "Picking up where you left off"
 ],
-"47b8b9024a": [
-"読み込めなかった。もう一度ためしてね。",
+"29d36289ff": [
+"読み込めませんでした。もう一度お試しください。",
 "Could not load. Please try again."
 ],
 "014e563d95": [
@@ -14875,13 +14875,17 @@
 "はじめて公開しました",
 "First release"
 ],
-"17c57b18d5": [
-"アップデートの記録",
+"64d0c16854": [
+"アップデート情報",
 "Update history"
 ],
 "eb3374f1b2": [
 "現在のバージョン",
 "Current version"
+],
+"e4b44d8d4d": [
+"つづきから",
+"Continue"
 ],
 "23d72c974d": [
 "フルートやダブルリード",

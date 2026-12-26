@@ -132,7 +132,7 @@ d2624038e2 {0} · enregistré à {1}
 5363a89e79 Faire jouer l'orchestre
 81316d2bac Son actuel
 900a8d33c4 Diriger
-d1beddc1a9 Fichier chargé. Touchez Continuer avec cette sauvegarde.
+b36339f1c3 Fichier chargé. Touchez Continuer avec cette sauvegarde.
 edbd5381aa Continuer avec cette sauvegarde
 3b32fdf5c2 Places modifiées.
 f7504fb98d Nom modifié.

@@ -302,4 +302,4 @@ ff1382a80c “Kini aku yang merapikan dasi adik kelas.”
 6329f21c41 Setelan
 f038707772 Lihat catatan sebelumnya
 b07659c92f Target berikutnya
-fd8b856192 “Singkat” mempersingkat adegan sisipan dan pergantian bulan, serta melewati tirai dan masuknya pemain. “Tidak ada” mengganti adegan sisipan dengan notifikasi kecil dan melewati efek adegan. Pengaturan ini hanya berlaku di perangkat ini.
+ae2728353a “Singkat” mempersingkat adegan sisipan dan pergantian bulan, serta melewati tirai dan masuknya pemain. “Tidak ada” mengganti adegan sisipan dengan notifikasi kecil dan melewati efek adegan. Pengaturan ini hanya berlaku di perangkat ini.

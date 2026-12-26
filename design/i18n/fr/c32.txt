@@ -1,17 +1,17 @@
 ec91f424f3 Sauvegarde iCloud
 7567b4b651 Garder dans iCloud
-b0b6ac56f7 Enregistrée automatiquement dans votre iCloud, pour reprendre sur un autre iPhone ou iPad.
-6fcb90fc8b S'il n'apparaît pas sur votre autre appareil, vérifiez dans les Réglages de l'appareil qu'iCloud est activé.
+ceb4961369 Enregistrée automatiquement dans votre iCloud, pour reprendre sur un autre iPhone ou iPad.
+3ff412c693 S'il n'apparaît pas sur votre autre appareil, vérifiez dans les Réglages de l'appareil qu'iCloud est activé.
 fce006561c Avec quel orchestre continuer ?
 e8203a3548 Continuer avec cet orchestre
 48b5969a79 Cet appareil
 83bd435af4 Avant l'échange
 12bff369d8 Plus avancé
 00a2483af5 Année {0} de direction
-45c83a75e6 Vous pourrez retrouver l'autre orchestre dans les Réglages du journal.
-4c65aea822 Enregistré avec une version plus récente. Mettez l'app à jour pour continuer.
+fc825d2c1b Vous pourrez retrouver l'autre orchestre dans les Réglages du journal.
+5ec6f90abd Enregistré avec une version plus récente. Mettez l'app à jour pour continuer.
 b905a65261 On reprend où vous en étiez
-47b8b9024a Chargement impossible. Réessayez.
+29d36289ff Chargement impossible. Réessayez.
 014e563d95 Votre progression est enregistrée sur votre appareil et dans votre propre iCloud. Elle ne parvient jamais au développeur. Ni publicité, ni pistage, ni compte. Seule l'app envoie des données d'utilisation sans nom (désactivable dans les Réglages).
 46051695cf L'app enregistre la progression dans le stockage web et une copie interne. Sur les appareils avec iCloud, la sauvegarde (avec les noms des membres) est aussi gardée automatiquement dans votre propre iCloud, pour reprendre sur les appareils liés au même compte Apple. Le développeur ne peut pas voir les sauvegardes iCloud. Si vous désactivez la fonction dans les Réglages du journal, la sauvegarde de cet appareil est supprimée d'iCloud. Selon les réglages, la progression peut être incluse dans la sauvegarde du système. La version web enregistre dans votre navigateur.
 df62f85670 Les sauvegardes iCloud restent même si vous supprimez l'app. Pour les effacer, désactivez d'abord la fonction dans les Réglages du journal, ou supprimez-les dans l'écran iCloud des Réglages iOS.

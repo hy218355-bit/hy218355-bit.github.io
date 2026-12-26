@@ -302,4 +302,4 @@ ff1382a80c “Giờ mình là người chỉnh cà vạt cho các em.”
 6329f21c41 Cài đặt
 f038707772 Xem nhật ký trước đó
 b07659c92f Mục tiêu tiếp theo
-fd8b856192 “Ngắn” rút gọn cảnh chen và cảnh chuyển tháng, bỏ qua màn sân khấu và lúc ra sân khấu. “Không” thay cảnh chen bằng thông báo nhỏ và bỏ mọi hiệu ứng cảnh. Cài đặt này chỉ áp dụng cho thiết bị này.
+ae2728353a “Ngắn” rút gọn cảnh chen và cảnh chuyển tháng, bỏ qua màn sân khấu và lúc ra sân khấu. “Không” thay cảnh chen bằng thông báo nhỏ và bỏ mọi hiệu ứng cảnh. Cài đặt này chỉ áp dụng cho thiết bị này.

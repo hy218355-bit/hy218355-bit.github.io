@@ -1,5 +1,5 @@
 c7728cf494 Kirim data penggunaan
-e17a7f2668 Mengirim tanpa nama data seperti sejauh mana kemajuanmu, untuk memperbaiki game. Nama anggota dan simpananmu tidak dikirim.
+87528a2bf1 Mengirim tanpa nama data seperti sejauh mana kemajuanmu, untuk memperbaiki game. Nama anggota dan simpananmu tidak dikirim.
 5d6383e0d7 Progresmu tersimpan di perangkatmu. Tanpa iklan, pelacakan, atau akun. Hanya aplikasi yang mengirim data penggunaan tanpa nama (bisa dimatikan di Pengaturan).
 25b27eb220 Nama anggota (termasuk nama yang diubah), latihan, hasil, catatan penampilan, pengaturan, dan kemajuan panduan awal disimpan di perangkatmu agar kamu bisa terus bermain. Catatan ini tidak pernah dikirim ke server pengembang. Game tidak mengambil nama asli, alamat, lokasi, atau pengenal iklan, dan tidak memuat SDK iklan atau pelacakan.
 20204520ab Data penggunaan (versi aplikasi)

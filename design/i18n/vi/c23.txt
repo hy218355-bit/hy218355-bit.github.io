@@ -1,5 +1,5 @@
 c7728cf494 Gửi dữ liệu sử dụng
-e17a7f2668 Gửi những dữ liệu như bạn đã chơi đến đâu, không kèm tên, để cải thiện trò chơi. Tên thành viên và dữ liệu lưu không được gửi.
+87528a2bf1 Gửi những dữ liệu như bạn đã chơi đến đâu, không kèm tên, để cải thiện trò chơi. Tên thành viên và dữ liệu lưu không được gửi.
 5d6383e0d7 Tiến trình chơi được lưu trên thiết bị của bạn. Không quảng cáo, không theo dõi, không tài khoản. Chỉ ứng dụng gửi dữ liệu sử dụng không kèm tên (có thể tắt trong Cài đặt).
 25b27eb220 Tên thành viên (kể cả tên đã đổi), luyện tập, kết quả, bản ghi biểu diễn, cài đặt và tiến độ hướng dẫn ban đầu được lưu trên thiết bị để bạn chơi tiếp. Những dữ liệu này không bao giờ được gửi đến máy chủ của nhà phát triển. Trò chơi không lấy họ tên thật, địa chỉ, vị trí hay mã định danh quảng cáo, và không dùng SDK quảng cáo hay theo dõi.
 20204520ab Dữ liệu sử dụng (bản ứng dụng)

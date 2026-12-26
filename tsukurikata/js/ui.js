@@ -2100,21 +2100,21 @@ async function saveAction(kind){
   const msg = t => { $('#svMsg').textContent = t; };
   if(kind === 'file' || kind === 'copy'){
     const code = await saveCode();
-    if(kind === 'file'){ if(await deliverFile(new TextEncoder().encode(code + '\n'), `吹奏楽部のつくりかた_セーブ_${S.year}年度.txt`, {title: 'セーブ', type: 'text/plain'})===false){msg('書き出せませんでした。もう一度試してください。');return;} msg(`${S.year}年度（${S.phase === 'winter' ? `${winterStep(S).m}月` : wkLabel(S.week)}）のセーブを書き出した。`); return; }
+    if(kind === 'file'){ if(await deliverFile(new TextEncoder().encode(code + '\n'), `吹奏楽部のつくりかた_セーブ_${S.year}年度.txt`, {title: 'セーブ', type: 'text/plain'})===false){msg('書き出せませんでした。もう一度試してください。');return;} msg(`${S.year}年度（${S.phase === 'winter' ? `${winterStep(S).m}月` : wkLabel(S.week)}）のセーブを書き出しました。`); return; }
     let ok = false;
     try{ await navigator.clipboard.writeText(code); ok = true; }catch(e){}
     if(!ok){ const t = $('#svCode'); t.value = code; t.select(); try{ ok = document.execCommand('copy'); }catch(e){} }
-    msg(ok ? `コードをコピーした（${Math.round(code.length / 1024)}KB）。メモなどに貼りつけて取っておこう。` : 'コピーできなかった。下の欄のコードを選んでコピーしよう。');
+    msg(ok ? `コードをコピーしました（${Math.round(code.length / 1024)}KB）。メモなどに貼りつけて残しておいてください。` : 'コピーできませんでした。下の欄のコードを選んでコピーしてください。');
     return;
   }
   if(kind === 'load'){
     const code = $('#svCode').value.trim();
-    if(!code){ msg('ファイルを選ぶか、コードを貼りつけてから押そう。'); return; }
+    if(!code){ msg('ファイルを選ぶか、コードを貼りつけてから押してください。'); return; }
     let s;
-    try{ s = await readSaveCode(code); }catch(e){ msg(e.message || '読み込めなかった。'); return; }
+    try{ s = await readSaveCode(code); }catch(e){ msg(e.message || '読み込めませんでした。'); return; }
     // アプリでは確認の窓が出せないので、ボタンを2回押して上書きする
     const b = document.querySelector('[data-sv="load"]');
-    if(b.dataset.armed !== '1'){ b.dataset.armed = '1'; b.textContent = 'もう一度押すと、いまのセーブを上書きする'; msg(`${s.year}年度・部員${s.members.length}人のセーブ。`); return; }
+    if(b.dataset.armed !== '1'){ b.dataset.armed = '1'; b.textContent = 'もう一度押すと、いまのセーブを上書きします'; msg(`${s.year}年度・部員${s.members.length}人のセーブです。`); return; }
     save(s); cloudImported(); location.reload();
   }
 }
@@ -2141,7 +2141,7 @@ function onGameCenter(on){ U.gcOn = !!on; const b = $('#gcOpen'); if(b) b.hidden
 // 今週のせまい行に出す名前：カタカナの長い名前の子は、呼び名だけ（全部の名前は title とカードにある）
 const rowName = m => characterOf(m)?.name === m.name ? kun(m) : m.name;
 const LOG_ICONS = {diary: 'journal', ach: 'award', hist: 'crest', set: 'sliders'};
-const SET_ICONS = {langBox: 'globe', passBox: 'note', saveBox: 'download', newsBox: 'history', resetBox: 'swap', appInfo: 'info'};
+const SET_ICONS = {langBox: 'globe', passBox: 'note', saveBox: 'download', resetBox: 'swap', appInfo: 'info'};
 function setLogView(v){
   // 部の歴史は、1年目を終えるか、異動してきたときから
   const past = !!((S.history || []).length || (S.career || []).length);
@@ -2155,7 +2155,7 @@ function setLogView(v){
 function initJournal(){
   for(const b of document.querySelectorAll('[data-logview]')) b.insertAdjacentHTML('afterbegin', uiIcon(LOG_ICONS[b.dataset.logview]));
   for(const [id, icon] of Object.entries(SET_ICONS)) document.querySelector(`#${id}>summary`).insertAdjacentHTML('afterbegin', uiIcon(icon));
-  renderNews();
+  initNews(); initTitle();
   document.querySelector('.set-row[data-onboard]').insertAdjacentHTML('afterbegin', uiIcon('members'));
   // 評価はアプリだけ（App Storeの、レビューを書く画面が開く）。ご意見は、端末のメールの画面が開く。どちらも自分で押したときだけ
   $('#rateApp').insertAdjacentHTML('afterbegin', uiIcon('star')); $('#rateApp').hidden = !window.TSUKURIKATA_NATIVE;
@@ -2927,7 +2927,7 @@ function bind(){
   });
   $('#saveBox').addEventListener('click', e => { const b = e.target.closest('[data-sv]'); if(b){ haptic('tap'); saveAction(b.dataset.sv); } });
   $('#gcOpen')?.addEventListener('click', () => { haptic('tap'); nativePost({type: 'gcshow'}); });
-  $('#svFile').addEventListener('change', async e => { const f = e.target.files?.[0]; if(f){ $('#svCode').value = (await f.text()).trim(); $('#svMsg').textContent = 'ファイルを読んだ。「このセーブで続ける」を押そう。'; } });
+  $('#svFile').addEventListener('change', async e => { const f = e.target.files?.[0]; if(f){ $('#svCode').value = (await f.text()).trim(); $('#svMsg').textContent = 'ファイルを読み込みました。「このセーブで続ける」を押してください。'; } });
   $('#svCode').addEventListener('input', () => { const b = document.querySelector('[data-sv="load"]'); b.dataset.armed = ''; b.textContent = 'このセーブで続ける'; });
   // 画面に触れたら、音を出せる状態にしておく（iPhone は、タップの中でしか鳴らし始められない）
   for(const ev of ['touchend', 'click', 'keydown']) document.addEventListener(ev, () => E.unlock(), {capture: true, passive: true});
@@ -3287,7 +3287,7 @@ function bind(){
     const b = e.target.closest('[data-reset]');
     if(!b) return;
     const kind = b.dataset.reset, msg = $('#resetMsg');
-    if(kind === 'move' && !(S.history || []).length){ msg.textContent = '異動できるのは、1年目が終わってから。'; return; }
+    if(kind === 'move' && !(S.history || []).length){ msg.textContent = '異動できるのは、1年目が終わってからです。'; return; }
     if(U.resetArm !== kind){
       U.resetArm = kind;
       msg.textContent = kind === 'new' ? 'もう一度押すと、いまのセーブを消して、最初の年度の4月から始めます。' : `もう一度押すと、${S.year + 1}年度から別の学校で始めます。いまの学校のことは、経歴に残ります。`;
@@ -3332,9 +3332,13 @@ function start(data){
   loadUI();
   initOnboarding(S,!stored);
   E.venueId = U.venue; E.posId = U.pos;
+  // タイトルを出すときは、年度の始まりなどの場面を閉じるまで待たせる
+  const title = titleWanted(data); if(title) FX.hold = true;
   renderAll();
   bind();
   setTab(window.TSUKURIKATA_LAUNCH?.tab || 'week');
+  if(title) openTitle();
+  document.documentElement.classList.remove('boot');
   statStart(); cloudInit();
   renderSnd();
   loadSamples('snd/', renderSnd).then(renderSnd, renderSnd);

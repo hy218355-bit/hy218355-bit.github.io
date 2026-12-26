@@ -132,7 +132,7 @@ d2624038e2 {0} · gravado em {1}
 5363a89e79 Tocar com a banda
 81316d2bac Som atual
 900a8d33c4 Reger
-d1beddc1a9 Arquivo carregado. Toque em Continuar com este jogo salvo.
+b36339f1c3 Arquivo carregado. Toque em Continuar com este jogo salvo.
 edbd5381aa Continuar com este jogo salvo
 3b32fdf5c2 Lugares trocados.
 f7504fb98d Nome alterado.
