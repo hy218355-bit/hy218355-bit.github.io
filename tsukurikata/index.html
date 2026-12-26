@@ -2125,8 +2125,8 @@ html.boot :is(.app,.tabbar,.mini){visibility:hidden}
 .title-screen[open]{display:grid;grid-template:auto minmax(0,1fr) auto/minmax(0,1fr)}
 .title-screen::backdrop{background:var(--scene)}
 .title-room,.title-dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.title-room{inset:9% -8px auto;width:auto;height:66%;background:url(img/music-room.webp) 82% 0/auto 128%;filter:blur(1.6px);-webkit-mask-image:linear-gradient(transparent,#000 34%,#000 74%,transparent);mask-image:linear-gradient(transparent,#000 34%,#000 74%,transparent)}
-.title-screen.empty .title-room{inset:0 0 auto;height:78%;background-position:92% 0;background-size:auto 100%;filter:none;-webkit-mask-image:linear-gradient(color-mix(in srgb,#000 30%,transparent),#000 48%,#000 78%,transparent);mask-image:linear-gradient(color-mix(in srgb,#000 30%,transparent),#000 48%,#000 78%,transparent)}
+.title-room{inset:9% -8px auto;width:auto;height:66%;background:url(img/music-room.webp) 82% 0/max(100%,150dvh) auto no-repeat;filter:blur(1.6px);-webkit-mask-image:linear-gradient(transparent,#000 34%,#000 74%,transparent);mask-image:linear-gradient(transparent,#000 34%,#000 74%,transparent)}
+.title-screen.empty .title-room{inset:0 0 auto;height:78%;background-position:92% 0;background-size:max(100%,139dvh) auto;filter:none;-webkit-mask-image:linear-gradient(color-mix(in srgb,#000 30%,transparent),#000 48%,#000 78%,transparent);mask-image:linear-gradient(color-mix(in srgb,#000 30%,transparent),#000 48%,#000 78%,transparent)}
 .title-name{position:relative;margin:0;font:400 clamp(44px,14.6vw,96px)/1.14 "Dela Gothic One",var(--f-body);letter-spacing:.01em;color:var(--room-ink);text-shadow:0 2px 18px var(--scene);outline:none}
 .title-name>span{display:block}
 html:not([lang="ja"]) .title-name{font:800 clamp(38px,13.6vw,92px)/1.08 var(--f-body);letter-spacing:-.01em;text-wrap:balance;overflow-wrap:anywhere}
