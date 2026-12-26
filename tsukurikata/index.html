@@ -2121,19 +2121,14 @@ html:not([lang="ja"]) :is(.asg-actions,.ens-actions,.plan>.transport,.result-act
 #prefLanguage{flex-wrap:wrap;gap:6px}#prefLanguage button{min-height:44px;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
 /* タイトル画面：夕方の音楽室に、いまの部員が並ぶ。ライトもダークも同じ色 */
 html.boot :is(.app,.tabbar,.mini){visibility:hidden}
-.title-screen{--title-body:min(58dvh,126vw,620px);position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:calc(26px + env(safe-area-inset-top,0px)) max(24px,env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) max(24px,env(safe-area-inset-left,0px));overflow:hidden;background:var(--scene);color:var(--scene-ink)}
+.title-screen{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:calc(26px + env(safe-area-inset-top,0px)) max(24px,env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) max(24px,env(safe-area-inset-left,0px));overflow:hidden;background:var(--scene);color:var(--scene-ink)}
 .title-screen[open]{display:grid;grid-template:auto minmax(0,1fr) auto/minmax(0,1fr)}
 .title-screen::backdrop{background:var(--scene)}
 .title-room,.title-dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.title-room{inset:9% -8px auto;width:auto;height:66%;background:url(img/music-room.webp) 82% 0/max(100%,150dvh) auto no-repeat;filter:blur(1.6px);-webkit-mask-image:linear-gradient(transparent,#000 34%,#000 74%,transparent);mask-image:linear-gradient(transparent,#000 34%,#000 74%,transparent)}
-.title-screen.empty .title-room{inset:0 0 auto;height:78%;background-position:92% 0;background-size:max(100%,139dvh) auto;filter:none;-webkit-mask-image:linear-gradient(color-mix(in srgb,#000 30%,transparent),#000 48%,#000 78%,transparent);mask-image:linear-gradient(color-mix(in srgb,#000 30%,transparent),#000 48%,#000 78%,transparent)}
+.title-room{inset:0 0 auto;height:78%;background:url(img/music-room.webp) 92% 0/max(100%,139dvh) auto no-repeat;-webkit-mask-image:linear-gradient(color-mix(in srgb,#000 30%,transparent),#000 48%,#000 78%,transparent);mask-image:linear-gradient(color-mix(in srgb,#000 30%,transparent),#000 48%,#000 78%,transparent)}
 .title-name{position:relative;margin:0;font:400 clamp(44px,14.6vw,96px)/1.14 "Dela Gothic One",var(--f-body);letter-spacing:.01em;color:var(--room-ink);text-shadow:0 2px 18px var(--scene);outline:none}
 .title-name>span{display:block}
 html:not([lang="ja"]) .title-name{font:800 clamp(38px,13.6vw,92px)/1.08 var(--f-body);letter-spacing:-.01em;text-wrap:balance;overflow-wrap:anywhere}
-.title-crew{position:absolute;left:50%;top:calc(100% - var(--title-body)*.82 - 150px - env(safe-area-inset-bottom,0px));width:min(100%,calc(var(--front)*var(--title-body)*.268));height:calc(var(--title-body)*1.12);translate:-50% 0;-webkit-mask-image:linear-gradient(#000 54%,transparent 77%);mask-image:linear-gradient(#000 54%,transparent 77%)}
-.title-member{position:absolute;left:calc(var(--x)*100%);bottom:0;margin-left:calc(var(--title-body)*-.2083);z-index:2}
-.title-member.back{z-index:1;bottom:calc(var(--title-body)*.1)}.title-member.back .member-body{filter:brightness(.9) drop-shadow(0 0 9px color-mix(in srgb,var(--spotlight) 60%,transparent))}
-.title-member .member-body{height:var(--title-body);border-radius:0;background-color:transparent;filter:drop-shadow(0 0 8px color-mix(in srgb,var(--spotlight) 45%,transparent))}
 .title-foot{position:relative;z-index:3;grid-row:3;display:grid;justify-items:center;gap:8px;width:min(420px,100%);margin:0 auto;padding-top:16px}
 .title-go{display:grid;justify-items:center;align-content:center;gap:3px;width:100%;min-height:64px;padding:10px 16px;border:0;border-radius:16px;background:var(--scene-brass);color:var(--scene);font-family:var(--f-body);cursor:pointer}
 .title-go b{font-size:18px;line-height:1.4}
@@ -2142,10 +2137,10 @@ html:not([lang="ja"]) .title-name{font:800 clamp(38px,13.6vw,92px)/1.08 var(--f-
 .title-news .ui-icon{width:18px;height:18px;color:var(--scene-brass)}
 .title-news small{font-size:12px;color:var(--scene-soft)}
 .title-screen button:focus-visible{outline:2px solid var(--room-ink);outline-offset:3px}
-.title-screen{animation:title-in .5s ease-out}.title-name{animation:title-drop .6s .12s ease-out backwards}.title-member{animation:title-step .5s calc(.22s + var(--i)*70ms) cubic-bezier(.2,.8,.3,1.1) backwards}.title-foot{animation:title-rise .5s .5s ease-out backwards}
-:root[data-fx-mode="short"] :is(.title-name,.title-member,.title-foot){animation:none}
+.title-screen{animation:title-in .5s ease-out}.title-name{animation:title-drop .6s .12s ease-out backwards}.title-foot{animation:title-rise .5s .3s ease-out backwards}
+:root[data-fx-mode="short"] :is(.title-name,.title-foot){animation:none}
 .title-screen.leaving{opacity:0;transition:opacity .26s ease-in}
-@keyframes title-in{from{opacity:0}}@keyframes title-drop{from{opacity:0;translate:0 -10px}}@keyframes title-step{from{opacity:0;translate:0 26px}}@keyframes title-rise{from{opacity:0;translate:0 14px}}
+@keyframes title-in{from{opacity:0}}@keyframes title-drop{from{opacity:0;translate:0 -10px}}@keyframes title-rise{from{opacity:0;translate:0 14px}}
 @media(max-height:620px){.title-screen{padding-top:calc(16px + env(safe-area-inset-top,0px))}.title-name{font-size:clamp(38px,12.6vw,60px)}html:not([lang="ja"]) .title-name{font-size:clamp(32px,12vw,52px)}.title-foot{padding-top:10px;gap:4px}.title-go{min-height:56px}}
 @media(min-width:700px){.title-screen{padding:calc(44px + env(safe-area-inset-top,0px)) 52px calc(26px + env(safe-area-inset-bottom,0px))}.title-go{min-height:72px}.title-go b{font-size:21px}.title-where{font-size:14px}.title-news{font-size:15px}}
 /* 今週の画面の上：アップデート情報 */
