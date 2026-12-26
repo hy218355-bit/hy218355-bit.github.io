@@ -37,50 +37,20 @@ ce242fbe9e Tanganku gemetar sampai akhir.
 a364293058 Pemandangan ini tak akan kulupakan seumur hidup.
 e0358476f3 Sejak masih payah pun, semuanya menuju ke sini.
 fb8751178d Nada terakhir kutahan terlalu lama. Aku tak ingin selesai.
-93fbc91df6 Besok kita kumpul di ruang musik lagi, kan?
 087d105d2b Suatu hari aku mau tepuk tangan dari gedung yang penuh.
-a43a3b0701 Bu, ayo foto! Semuanya!
-b44a857ba8 Pulangnya makan es krim bareng, yuk?
-fec185effb Pentas berikutnya kapan? Tak sabar!
-1b4ef46ad2 Iya. ...Lain kali aku mau selesai sambil tersenyum.
-900c7a68e6 Bu, boleh latihan sekali lagi?
-a5614312d2 Kalau bersama, rasanya kita bisa lebih baik.
-145da20dee Tidak apa-apa. Lain kali kutemani di sebelahmu.
-889a8ac544 Kakiku juga gemetar tadi. Sama, ya.
-767dbc29a5 Senang sekali bisa mendengar suara Kakak dari sebelah.
 49beb46a6a Kak, jangan menangis. ...Nanti kami ikut menangis.
 cd45be8167 Suara Kakak semua sudah kami terima.
-6fd62b8ad8 Kalian sudah berdiri di panggung pertama. Di sinilah awalnya.
-d8e80382b9 Nada yang gemetar pun jujur. Ibu suka permainan hari ini.
-aef1646ded Sampai akhir tak ada yang berhenti. Pulanglah dengan bangga.
-3c9119d6bb Di hari yang sulit pun kalian tetap maju. Angkat kepala kalian.
 1f89e1d924 Kalau merasa kesal, lain kali pasti berubah.
-976b7bc325 Mari ingat suara hari ini bersama. Suatu saat kita akan tertawa.
-5c7cef5d84 Lihat wajah penonton tadi? Suara kalian sampai.
-eb26f164ef Sedikit lagi akan jauh lebih bagus. Kalian hampir sampai.
-10cd10a693 Ada saat kalian benar-benar menyatu. Mari kita perbanyak.
-038b91f06c Enak sekali didengar. Wajah kalian bagus semua.
-945389a127 Tepuk tangannya lama, ya? Itu semua untuk kalian.
 57b019530f Di panggung kalian sungguh saling mendengarkan. Ibu senang.
-8050755e27 Hati Ibu penuh rasanya. Terima kasih.
-466380b01e Suara tadi adalah suara waktu yang kalian lewati bersama.
-7ec4a4a255 Tak ada yang perlu Ibu katakan. ...Boleh menangis sedikit?
 33e5d1b6ab Tidak apa-apa. Kamu takut, tapi tetap naik panggung. Itu yang paling hebat.
 56cfb3dc59 Gugup itu karena kamu peduli. Lain kali kita tarik napas bersama.
-f84cd1438b Selamat! Kalian masih bisa main bersama.
 f73e6dc97d Wajah kalian saat nama kita dipanggil tak akan Ibu lupakan. Ayo, panggung berikutnya.
 cfdd84a2f0 Selamat atas emasnya! Setiap hari kalian ada di suara itu.
-ca36a08915 Boleh tersenyum. Hari ini rayakan sepuasnya.
 cd809be58d Ini emas. Tapi tetap kesal, ya? Simpan juga perasaan itu.
-3cf92eca40 Kurang satu langkah. Kita titipkan pada diri kalian nanti.
-d44bfb4bb9 Bawa pulang perak itu dengan bangga. Yang kalian rasakan itu nyata.
 5dabf27268 Yang kesal, angkat tangan. ...Ibu juga. Ayo coba lagi.
-4d42c019c8 Hasilnya perunggu, tapi kalian bersinar di panggung.
 f4036f2e87 Boleh menangis. Suara kalian akan makin kuat karenanya.
-3a5165b303 Jadikan perasaan hari ini nada pertama besok.
 8b04f05f6b Tiga tahun kalian berjuang. Ibu bahagia jadi guru kalian.
 6bd06cd42f Tak ada yang bergerak sampai nada terakhir hilang. Ibu tak akan lupa.
-f52aac94b3 Terima kasih, kelas tiga. Suara ini sudah diterima adik kelas.
 5cef6093da Mulai latihan berikutnya dari penalaan. Kalau nadanya pas, gemanya berubah.
 72719a9e65 Dengarkan suara teman di sebelah. Nada yang pas dimulai dari telinga.
 a41e519e19 Bertemanlah dengan metronom. Kalau ketukannya rapi, langsung terdengar bagus.
@@ -102,3 +72,99 @@ fa42253192 Ayo, pentas pertama.
 7fd4dd3df2 Belum kompak pun tak apa. Perdengarkan suara kalian sekarang ke murid baru.
 97061279b7 Setelah pentas
 0402796a10 Bu Asano
+e399099922 Kamu gemetar, tapi suaramu bertahan sampai akhir. Debut yang bagus.
+0cd6e943f8 Lututku juga gemetar. Tapi aku mau lagi!
+80cfa3e5f0 Tepuk tangan itu diraih oleh suara kalian.
+beaadb8695 Kamu langsung main lagi. Tidak berhenti, itu yang paling hebat.
+600be983f7 Aku juga banyak yang harus dibenahi. Besok kumpul lagi di ruang musik, kan?
+301cb87a82 Baru mulai, tahu-tahu sudah selesai.
+cace808431 Cepat sekali, ya. Tandanya kamu larut dalam musik.
+97f362cec3 Lain kali aku mau main sambil mendengarkan yang lain.
+b95ab4f039 Bagaimana kalau besok mulai dari bagian yang tidak kompak?
+699fd84351 Yang sudah bisa saat latihan tidak akan hilang. Kalau terbiasa panggung, pasti keluar.
+133fac7c04 Kalau begitu, aku mau lebih sering tampil.
+ccc378bbc0 Kalau begitu, besok kita dengarkan bersama. Bagian bagusnya juga ada.
+ed3a2dbf43 Kalau bersama semua, tidak takut.
+6fd861eac1 Ada yang bilang ke Ibu, mau datang mendengarkan lagi.
+e7b2d91d84 Sungguh? Kalau begitu, lain kali aku main dengan kepala tegak.
+f89d96bd9c Ada. Ibu sampai terkesima.
+2148caf7f5 Aku ingin rasa itu bisa bertahan sampai akhir.
+ca16bed19b Semangat itu yang membentuk penampilan berikutnya. Apa yang ingin kalian benahi?
+0dfb17836c Bagian yang jadi cepat karena panik. Lain kali main dengan tenang.
+643caf863c Setelah selesai, penonton hening. Tandanya musik kalian sampai.
+76337d7e6d Di saat hening itu aku deg-degan. Lalu tepuk tangannya, senang sekali!
+0460cacf78 Penonton mendengarkan sambil bergoyang.
+b71b02dcf1 Kamu bisa melihatnya karena sudah sempat memperhatikan sekitar.
+20e6f3d9ca Eh, aku cuma lihat partitur. Lain kali aku lihat penonton juga.
+8438c72aa0 Ibu juga merasa begitu. Semua hasil latihan kalian keluar.
+56a536a6f1 Kalau begitu, ayo foto kenang-kenangan! Semuanya!
+2db06ae31c Ibu lihat. Beliau mendengarkan dengan gembira sekali.
+8494eef7d4 Keluargaku juga datang. Nanti di rumah aku tanya kesannya.
+ea5044d097 Kalau suara di sebelah terdengar, mainnya jadi tenang, ya.
+02cebaeafa Tepuk tangannya tidak berhenti-berhenti.
+6955ee40bc Lama, ya. Itu semua untuk kalian.
+56ed967b64 Aku mau dengar tepuk tangan itu lagi. Kapan tampil berikutnya?
+d7dc8b84d2 Itu suara dari waktu yang kalian lewati bersama. Jaga baik-baik, ya.
+e6884e951d Ya. Sepertinya aku akan bersenandung sepanjang jalan pulang.
+6823501e48 Ibu juga. Hati Ibu penuh waktu mendengarkan.
+89bd15a32c Bu, jangan-jangan Ibu menangis?
+521a64720c ...Ketahuan, ya. Terima kasih untuk penampilan yang indah.
+ba6470300d Itu yang paling membuat Ibu senang. Kalian semua yang membangun klub ini.
+4bc63bbb44 Aku masih mau main lama dengan semuanya!
+3bf8594e55 Karena waktu tidak berhenti, hari ini jadi harta berharga.
+6ddda28b97 Kalau begitu, ayo dengar rekamannya sebelum lupa!
+7e8e86d98c Suaranya sampai lurus ke barisan paling belakang.
+917e2c39cc Aku dengar dari dekat, jadi ikut main sepenuh hati.
+6cbaffb9d8 Wajahmu bagus sekali waktu main. Latihan tiap hari jadi rasa percaya diri.
+1e4b012149 Enaknya. Suatu hari aku mau main seperti itu.
+425d78726c Tahu-tahu lagunya sudah selesai. Padahal masih mau main.
+5b5b509c21 Kamu bernyanyi dengan lepas. Enak sekali didengar.
+99ab83eecf Karena suara itu terdengar, kami semua ikut main lepas.
+9eff0dc0b3 Tidak usah minta maaf. Kakiku juga gemetar.
+b6a6d15c3c Jangan minta maaf, Kak. Suara Kakak terdengar jelas, kok.
+cfa8091b3d Saling menopang saat sulit, itulah enaknya main bersama.
+7b0b2a7564 Nanti kalau aku yang kesulitan, bantu aku, ya.
+3e023eec4d Tarik napas dalam itu, aku mau lakukan bersama semuanya.
+842073e93a Dipanggil. Ibu dengar sendiri. Selamat!
+83140146df Jadi bukan mimpi...! Mulai besok latihan lagi!
+0876afd7cb Betul. Kalian semua, menuju panggung yang lebih besar.
+b2d215495b Di gedung berikutnya, ayo main sekuat tenaga juga!
+c5ffd88a6b Tanganku masih sakit. ...Tapi senang sekali!
+9b3a06f731 Latihan pagi yang mengantuk itu ternyata ada artinya, ya.
+ee916273ec Mau menangis atau tertawa, boleh. Hari ini bergembiralah sepuasnya.
+8555231a33 Kalau begitu, ayo foto sambil menangis!
+0a5cfceb09 Boleh pegang piagamnya sebentar?
+443fe67abb Tentu. Ayo kita pegang bergiliran.
+77e507eda1 Lebih ringan dari dugaanku. ...Tapi rasanya berat sekali.
+9ea0d82cb3 Ya. Lain kali kita main bersama lebih lama lagi.
+d48fb46a82 Kalian tahu beratnya satu langkah karena sudah sampai di sini.
+d643d50ebc Tapi emas tetap emas, kan? Boleh senang, kan?
+1ecde800c8 Tentu saja. Tegakkan kepala dan bergembiralah.
+539e1c9904 Selama pengumuman wakil, tanganku terkatup terus.
+fd61aed130 Ibu juga. Walau tidak dipanggil, emas kalian tidak akan hilang.
+f6fc690881 Benar juga. Ayo pajang piagam ini di tempat terbaik di ruang musik.
+ed13abbcc4 Dua-duanya perasaan yang jujur. Bawa pulang piagam perak itu dengan bangga.
+20dc446cf6 Ya. Yang senangnya juga akan kuingat.
+e9ef7dba73 Saya! ...Eh, semua angkat tangan.
+0a947e2550 Bagus. Suara hari ini jadi titik awal tahun depan.
+31b3b357f3 Tahun depan, aku mau bawa pulang piagam emas!
+d2ec7a610a ...Lain kali, aku mau menangis karena senang.
+d3b6640f8a Baik. Ibu buka pintunya dan tunggu kalian.
+102918b6e7 Aku ikut. Kalau berdua, bisa main bersama.
+ed34b9ff2f Kamu bilang begitu saja aku sudah senang. Terima kasih.
+4ab3bbe040 Kalian teman yang baik. Di penampilan tadi juga terdengar.
+4bca5cc6ef Kalian tidak mau ini selesai karena tiga tahun ini indah.
+d4bbf5aacd Kak, datang lagi ke ruang musik, ya. Kami mau main bersama lagi.
+8d2513b0c9 Ibu juga tidak akan lupa. Anak-anak kelas tiga, terima kasih atas semuanya.
+45eaa5420b Senang bisa melihat pemandangan yang sama dengan Kakak semua.
+0e87b49aee Ya. Suara pertama kalian dan suara hari ini, Ibu ingat semuanya.
+62906227da Kakak juga pernah belum bisa? Aku jadi sedikit berani.
+0cd1b0699f Padahal sudah janji tidak akan menangis.
+75022ba9d3 Juri menyebut soal nada. Mari mulai dari penalaan.
+d2cc987564 Juri menyebut soal ritme. Mari latihan dengan metronom.
+6f90729124 Juri menyebut soal warna suara. Mari mainkan nada panjang dengan teliti.
+5f8b5c1924 Juri menyebut soal ekspresi. Mari samakan cara bernyanyi lewat latihan frasa.
+7b46787df6 Juri menyebut soal baca partitur. Mari ulangi birama sulit pelan-pelan.
+12bbaa6d5c Juri menyebut soal keseimbangan. Di latihan bersama, dengarkan baik-baik suara di sekitar.
+91823382b2 Juri menyebut soal melodi. Di latihan bersama, mari belajar menopangnya.
+2117ecad58 Menuju latihan berikutnya

@@ -37,50 +37,20 @@ ce242fbe9e Minhas mãos tremeram até o fim.
 a364293058 Esta vista eu vou lembrar a vida inteira.
 e0358476f3 Desde quando a gente tocava mal, tudo levava até aqui.
 fb8751178d Segurei demais a última nota. Não queria que acabasse.
-93fbc91df6 Amanhã também tem encontro na sala de música, né?
 087d105d2b Um dia quero o aplauso de uma plateia lotada.
-a43a3b0701 Vamos tirar uma foto! Todo mundo!
-b44a857ba8 Bora tomar sorvete juntos na volta?
-fec185effb Quando é a próxima? Mal posso esperar.
-1b4ef46ad2 Tá. ...Da próxima vez quero terminar sorrindo.
-900c7a68e6 Dá para ensaiar só mais uma vez?
-a5614312d2 Com todo mundo junto, acho que dá para ir além.
-145da20dee Tudo bem. Da próxima vez eu fico do seu lado.
-889a8ac544 Minhas pernas também tremeram. Igual a você.
-767dbc29a5 Foi uma alegria ouvir vocês tocando do meu lado.
 49beb46a6a Não chorem, por favor. ...Senão a gente chora também.
 cd45be8167 O som de vocês está bem guardado com a gente.
-6fd62b8ad8 Vocês subiram ao palco pela primeira vez. É aqui que tudo começa.
-d8e80382b9 Até as notas trêmulas eram sinceras. Eu gostei muito de hoje.
-aef1646ded Ninguém parou até o fim. Voltem para casa de cabeça erguida.
-3c9119d6bb Mesmo nos dias ruins a gente avança. Cabeça erguida.
 1f89e1d924 Se deu raiva, da próxima vez vai ser diferente.
-976b7bc325 Vamos guardar juntos o som de hoje. Um dia a gente vai rir disso.
-5c7cef5d84 Viram o rosto do público? Chegou até eles.
-eb26f164ef Falta pouco para melhorar muito. O som de vocês está quase lá.
-10cd10a693 Teve momentos em que vocês foram um só. Vamos buscar mais desses.
-038b91f06c Foi uma delícia de ouvir. O rosto de vocês estava lindo.
-945389a127 Que aplauso longo, né? Era todo para vocês.
 57b019530f No palco, vocês estavam se ouvindo de verdade. Fiquei feliz.
-8050755e27 Fiquei com o coração cheio. Obrigada.
-466380b01e Esse som é o tempo que vocês passaram juntos.
-7ec4a4a255 Não tenho nada a dizer. ...Posso chorar um pouquinho?
 33e5d1b6ab Tudo bem. Mesmo com medo, você subiu ao palco. Isso é o mais corajoso.
 56cfb3dc59 O nervosismo vem porque é importante para você. Na próxima, vamos respirar juntos.
-f84cd1438b Parabéns! Ainda vamos tocar todos juntos.
 f73e6dc97d Nunca vou esquecer o rosto de vocês quando nos chamaram. Rumo ao próximo palco!
 cfdd84a2f0 Parabéns pelo ouro! Cada dia de vocês estava nesse som.
-ca36a08915 Podem sorrir. Hoje é dia de comemorar muito.
 cd809be58d É ouro. Mas dói também, né? Guardem isso como um tesouro.
-3cf92eca40 Faltou um passo. Esse passo fica com quem vocês ainda vão ser.
-d44bfb4bb9 Levem essa prata para casa com orgulho. O que sentiram é de verdade.
 5dabf27268 Quem está com raiva, levanta a mão. ...Eu também. Vamos de novo.
-4d42c019c8 Deu bronze, mas vocês brilharam no palco.
 f4036f2e87 Podem chorar. O som de vocês vai ficar mais forte.
-3a5165b303 Coloquem o que sentem hoje na primeira nota de amanhã.
 8b04f05f6b Foram três anos de muito esforço. Fui feliz sendo professora de vocês.
 6bd06cd42f Ninguém se mexeu até a última nota sumir. Não vou esquecer.
-f52aac94b3 Obrigada, terceiro ano. Os mais novos receberam o som de vocês.
 5cef6093da Comecem o próximo treino afinando. Com a altura certa, tudo soa diferente.
 72719a9e65 Ouçam bem quem está do lado. A afinação começa pelo ouvido.
 a41e519e19 Façam amizade com o metrônomo. No tempo certo, já soa melhor na hora.
@@ -102,3 +72,99 @@ fa42253192 Chegou a primeira apresentação.
 7fd4dd3df2 Tudo bem se ainda não estão juntos. Mostrem aos novatos como vocês soam hoje.
 97061279b7 Depois do palco
 0402796a10 Prof.ª Asano
+e399099922 Você tremia, mas o som foi até o fim. Uma bela estreia.
+0cd6e943f8 Meus joelhos também tremiam. Mas quero fazer de novo!
+80cfa3e5f0 Aqueles aplausos foram conquistados pelo som de vocês.
+beaadb8695 Você voltou a tocar na hora. Não parar foi o que mais me impressionou.
+600be983f7 Também tenho um monte de coisa para arrumar. Amanhã a gente se reúne na sala de música, né?
+301cb87a82 Mal começou e já tinha acabado.
+cace808431 Passou voando, não foi? É sinal de que você estava dentro da música.
+97f362cec3 Da próxima vez, quero tocar ouvindo os outros também.
+b95ab4f039 Que tal começar amanhã pelas partes que não encaixaram?
+699fd84351 O que deu certo no ensaio não some. Com mais palco, vai aparecer.
+133fac7c04 Então quero subir no palco muito mais vezes.
+ccc378bbc0 Então vamos ouvir amanhã, todo mundo junto. Teve coisa boa também.
+ed3a2dbf43 Com todo mundo junto, não dá medo.
+6fd861eac1 Uma pessoa me disse que vem ouvir vocês de novo.
+e7b2d91d84 Sério? Então da próxima vez vou tocar de cabeça erguida.
+f89d96bd9c Teve, sim. Fiquei até arrepiada ouvindo.
+2148caf7f5 Quero conseguir manter aquela sensação até o fim.
+ca16bed19b Essa vontade constrói a próxima apresentação. O que vocês querem arrumar?
+0dfb17836c A parte em que a gente correu de nervoso. Da próxima, com calma.
+643caf863c No fim, a plateia ficou em silêncio. Sinal de que chegou até eles.
+76337d7e6d Naquele silêncio, meu coração disparou. E aí vieram os aplausos, que alegria!
+0460cacf78 A plateia balançava o corpo ouvindo a gente.
+b71b02dcf1 Se você percebeu, é porque já consegue olhar em volta.
+20e6f3d9ca Ué, eu só vi a partitura. Da próxima vez, vou olhar a plateia também.
+8438c72aa0 Também achei. Tudo o que vocês treinaram apareceu.
+56a536a6f1 Então vamos tirar uma foto de lembrança! Todo mundo!
+2db06ae31c Eu vi. Ela ouvia com uma cara tão feliz.
+8494eef7d4 Minha família veio também. Em casa, vou perguntar o que acharam.
+ea5044d097 Ouvir quem está do lado dá tranquilidade para tocar.
+02cebaeafa Os aplausos não acabavam mais.
+6955ee40bc Foram longos, né? E eram todos para vocês.
+56ed967b64 Quero ouvir aqueles aplausos de novo. Quando é a próxima apresentação?
+d7dc8b84d2 É o som do tempo que vocês passaram juntos. Cuidem bem dele.
+e6884e951d Pode deixar. Acho que vou cantarolar o caminho todo para casa.
+6823501e48 Eu também. Ouvindo vocês, fiquei com o coração cheio.
+89bd15a32c Professora, a senhora está chorando?
+521a64720c ...Fui descoberta. Obrigada por uma apresentação tão linda.
+ba6470300d Nada me deixa mais feliz do que ouvir isso. Foram vocês que fizeram esta banda.
+4bc63bbb44 Ainda quero tocar muito com todo mundo aqui!
+3bf8594e55 É porque o tempo não para que hoje vira um tesouro.
+6ddda28b97 Então vamos ouvir a gravação antes de esquecer!
+7e8e86d98c Chegou direto até a última fileira.
+917e2c39cc Eu estava perto e fui no embalo: toquei com tudo.
+6cbaffb9d8 Que cara boa você tinha tocando. O treino diário virou confiança.
+1e4b012149 Que inveja. Um dia quero tocar assim.
+425d78726c Quando vi, a música tinha acabado. Queria continuar tocando.
+5b5b509c21 Você cantou com liberdade. Foi uma delícia de ouvir.
+99ab83eecf A gente ouviu aquele som, e todo mundo tocou com vontade.
+9eff0dc0b3 Não precisa pedir desculpa. Minhas pernas também tremiam.
+b6a6d15c3c Não precisa se desculpar, por favor. A gente ouviu seu som direitinho.
+cfa8091b3d Um apoiar o outro na hora difícil: isso é o bom de tocar em grupo.
+7b0b2a7564 Quando for a minha vez de travar, você me ajuda, tá?
+3e023eec4d Quero fazer essa respiração funda com todo mundo.
+842073e93a Chamaram, sim. Ouvi com meus próprios ouvidos. Parabéns!
+83140146df Então não é sonho...! Amanhã tem ensaio de novo!
+0876afd7cb Isso mesmo. Este grupo inteiro, rumo a um palco maior.
+b2d215495b No próximo teatro, vamos soar com tudo também!
+c5ffd88a6b Minha mão ainda está doendo do aperto. ...Mas que alegria!
+9b3a06f731 Então aqueles ensaios com sono de manhã valeram mesmo a pena.
+ee916273ec Pode rir, pode chorar. Hoje é dia de comemorar muito.
+8555231a33 Então vamos tirar foto chorando mesmo!
+0a5cfceb09 Posso encostar um pouquinho no certificado?
+443fe67abb Claro. Vamos segurar, um de cada vez.
+77e507eda1 É mais leve do que eu pensava. ...Mas pesa tanto.
+9ea0d82cb3 Sim. Da próxima vez, a gente vai fazer durar mais, todo mundo junto.
+d48fb46a82 Vocês sabem o peso de um passo porque chegaram até aqui.
+d643d50ebc Mas ouro é ouro, né? A gente pode ficar feliz, né?
+1ecde800c8 Claro que sim. Cabeça erguida, e vamos comemorar.
+539e1c9904 Fiquei de mãos juntas durante todo o anúncio dos classificados.
+fd61aed130 Eu também. Mesmo sem chamarem, o ouro de vocês não some.
+f6fc690881 Verdade. Vamos pendurar o certificado no melhor lugar da sala de música.
+ed13abbcc4 Os dois sentimentos são de verdade. Levem esse certificado de prata com orgulho.
+20dc446cf6 Sim. Vou guardar a parte feliz também.
+e9ef7dba73 Eu! ...Ah, todo mundo levantou.
+0a947e2550 Gostei. O som de hoje é o ponto de partida do ano que vem.
+31b3b357f3 Ano que vem, quero levar o certificado de ouro!
+d2ec7a610a ...Da próxima vez, quero chorar de alegria.
+d3b6640f8a Combinado. Vou abrir a porta e esperar vocês.
+102918b6e7 Eu vou junto. Em dois dá para tocar junto.
+ed34b9ff2f Só de você dizer isso, já fico feliz. Valeu.
+4ab3bbe040 Vocês são bons companheiros. Deu para ouvir isso hoje também.
+4bca5cc6ef Se vocês não querem que acabe, é porque foram três anos bons.
+d4bbf5aacd Voltem à sala de música, por favor. A gente quer tocar com vocês de novo.
+8d2513b0c9 Eu também não. Pessoal do terceiro ano, obrigada por tudo.
+45eaa5420b Que bom que a gente pôde ver a mesma vista que vocês.
+0e87b49aee Sim. Eu me lembro do primeiro som de vocês, e do de hoje também.
+62906227da Até vocês já tocaram mal? Isso me dá um pouco de coragem.
+0cd1b0699f E eu tinha decidido que não ia chorar.
+75022ba9d3 O júri falou da afinação. Vamos começar por afinar.
+d2cc987564 O júri falou do ritmo. Vamos treinar com o metrônomo.
+6f90729124 O júri falou do timbre. Vamos fazer as notas longas com capricho.
+5f8b5c1924 O júri falou da expressão. Vamos acertar o jeito de cantar no treino de frases.
+7b46787df6 O júri falou da leitura. Vamos repetir devagar os compassos difíceis.
+12bbaa6d5c O júri falou do equilíbrio. No ensaio, vamos ouvir bem os sons em volta.
+91823382b2 O júri falou da melodia. No ensaio, vamos treinar como apoiá-la.
+2117ecad58 Rumo ao próximo ensaio

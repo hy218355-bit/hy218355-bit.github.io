@@ -37,50 +37,20 @@ ce242fbe9e Las manos me temblaron hasta el final.
 a364293058 No olvidaré esta vista en toda mi vida.
 e0358476f3 Desde que sonábamos fatal, todo llevaba hasta aquí.
 fb8751178d Alargué demasiado la última nota. No quería que acabara.
-93fbc91df6 Mañana también nos vemos en la sala de música, ¿no?
 087d105d2b Algún día quiero un aplauso con la sala llena.
-a43a3b0701 ¡Hagámonos una foto! ¡Todos juntos!
-b44a857ba8 ¿Vamos todos a por un helado de camino a casa?
-fec185effb ¿Cuándo es la próxima? No puedo esperar.
-1b4ef46ad2 Sí. ...La próxima vez quiero acabar sonriendo.
-900c7a68e6 ¿Podemos ensayarlo una vez más?
-a5614312d2 Si estamos todos, creo que podemos más.
-145da20dee Tranquilidad. La próxima vez estaré a tu lado.
-889a8ac544 A mí también me temblaban las piernas. Igual que a ti.
-767dbc29a5 Qué feliz me hizo oíros tocar a mi lado.
-49beb46a6a No lloréis, por favor. ...Que nos hacéis llorar.
+49beb46a6a No lloren, por favor. ...Que nos hacen llorar.
 cd45be8167 Vuestro sonido queda en nuestras manos.
-6fd62b8ad8 Han pisado su primer escenario. Aquí empieza todo.
-d8e80382b9 Hasta las notas temblorosas eran sinceras. Me gustó mucho.
-aef1646ded Nadie paró hasta el final. Vuelvan a casa con la cabeza alta.
-3c9119d6bb También en los días malos se avanza. Arriba esa cabeza.
 1f89e1d924 Si les da rabia, la próxima vez será distinta.
-976b7bc325 Recordemos juntos el sonido de hoy. Un día nos reiremos.
-5c7cef5d84 ¿Vieron las caras del público? Les llegó de verdad.
-eb26f164ef Un poco más y dará un gran salto. Ya casi están ahí.
-10cd10a693 Hubo momentos en que sonaron como uno. Busquemos más de esos.
-038b91f06c Ha sido un placer escucharlos. Qué caras tan bonitas tenían.
-945389a127 Qué aplauso tan largo, ¿eh? Era todo para ustedes.
 57b019530f En el escenario se escuchaban de verdad. Me hizo feliz.
-8050755e27 Escucharlos me ha llenado el corazón. Gracias.
-466380b01e Ese sonido es el tiempo que han pasado juntos.
-7ec4a4a255 No tengo nada que decir. ...¿Puedo llorar un poco?
 33e5d1b6ab Tranquilidad. Con miedo y todo, subiste al escenario. Eso es lo más valiente.
 56cfb3dc59 Los nervios vienen porque te importa. La próxima vez respiraremos juntos.
-f84cd1438b ¡Enhorabuena! Todavía podemos tocar todos juntos.
 f73e6dc97d No olvidaré sus caras cuando dijeron nuestro nombre. ¡Al siguiente escenario!
 cfdd84a2f0 ¡Enhorabuena por el oro! Cada día de trabajo se oía ahí.
-ca36a08915 Pueden sonreír. Hoy toca celebrarlo a lo grande.
 cd809be58d Es oro. Pero duele, ¿verdad? Guarden también eso como un tesoro.
-3cf92eca40 A un paso de pasar. Ese paso se lo confiamos a quienes serán mañana.
-d44bfb4bb9 Lleven esa plata a casa con orgullo. Lo que han sentido es real.
 5dabf27268 Que levante la mano quien sienta rabia. ...Yo también. Volvamos a intentarlo.
-4d42c019c8 El premio fue bronce, pero ustedes brillaban ahí arriba.
 f4036f2e87 Pueden llorar. Cada lágrima hará más fuerte su sonido.
-3a5165b303 Pongan lo que sienten hoy en la primera nota de mañana.
 8b04f05f6b Tres años de gran trabajo. He sido feliz de ser su profesora.
 6bd06cd42f Nadie se movió hasta que se apagó la última nota. No lo olvidaré.
-f52aac94b3 Gracias, tercero. Los más jóvenes han recogido su sonido.
 5cef6093da Empiecen el próximo ensayo afinando. Con la misma altura, todo resuena distinto.
 72719a9e65 Escuchen bien a quien tienen al lado. La afinación empieza en el oído.
 a41e519e19 Háganse amigos del metrónomo. Ir a tiempo suena mejor al instante.
@@ -102,3 +72,99 @@ fa42253192 Llegó la primera actuación.
 7fd4dd3df2 No pasa nada si aún no van juntos. Que los nuevos oigan cómo suenan hoy.
 97061279b7 Después de la actuación
 0402796a10 Prof. Asano
+e399099922 Temblabas, pero tu sonido aguantó hasta el final. Un gran estreno.
+0cd6e943f8 A mí también me temblaban las rodillas. ¡Pero quiero repetir!
+80cfa3e5f0 Ese aplauso lo ganó el sonido de ustedes.
+beaadb8695 Volviste a entrar enseguida. No parar es lo que más mérito tiene.
+600be983f7 Yo también tengo mucho que arreglar. Mañana nos vemos en la sala de música, ¿no?
+301cb87a82 Cuando quise darme cuenta, ya había terminado.
+cace808431 Se pasó volando, ¿verdad? Eso es que estabas dentro de la música.
+97f362cec3 La próxima vez quiero tocar escuchando a los demás.
+b95ab4f039 ¿Y si mañana empezamos por lo que no encajó?
+699fd84351 Lo que les salió en los ensayos no se pierde. Con más escenario, saldrá.
+133fac7c04 Entonces quiero salir al escenario muchas más veces.
+ccc378bbc0 Pues escuchémosla mañana todos juntos. También hubo cosas buenas.
+ed3a2dbf43 Si estamos todos, no da miedo.
+6fd861eac1 Una persona me dijo que volverá a escucharlos.
+e7b2d91d84 ¿De verdad? Pues la próxima vez tocaré con la cabeza alta.
+f89d96bd9c Lo hubo. Me quedé con la boca abierta.
+2148caf7f5 Quiero que esa sensación nos dure hasta el final.
+ca16bed19b Esas ganas hacen el próximo concierto. ¿Qué les gustaría arreglar?
+0dfb17836c Donde nos aceleramos por los nervios. La próxima, con calma.
+643caf863c Al terminar, la sala se quedó en silencio. Señal de que les llegó.
+76337d7e6d En ese silencio me latía fuerte el corazón. Y luego el aplauso... ¡qué alegría!
+0460cacf78 El público se balanceaba al escucharnos.
+b71b02dcf1 Si te diste cuenta, es que ya puedes mirar a tu alrededor.
+20e6f3d9ca ¿Eh? Yo solo miraba la partitura. La próxima miraré también al público.
+8438c72aa0 Yo pensé lo mismo. Salió todo lo que habían ensayado.
+56a536a6f1 ¡Pues hagámonos una foto de recuerdo! ¡Todos!
+2db06ae31c La vi. Escuchaba con una cara muy feliz.
+8494eef7d4 Mi familia también vino. En casa les preguntaré qué les pareció.
+ea5044d097 Oír a quien tienes al lado da mucha tranquilidad para tocar.
+02cebaeafa El aplauso no se acababa nunca.
+6955ee40bc Fue largo, ¿verdad? Y era todo para ustedes.
+56ed967b64 Quiero oír ese aplauso otra vez. ¿Cuándo es la próxima actuación?
+d7dc8b84d2 Es el sonido del tiempo que han pasado juntos. Cuídenlo bien.
+e6884e951d Sí. Creo que iré tarareando todo el camino a casa.
+6823501e48 A mí también. Se me llenó el corazón al escucharlos.
+89bd15a32c Profe, ¿está llorando?
+521a64720c ...Me descubrieron. Gracias por una actuación preciosa.
+ba6470300d Nada me alegra más que oír eso. Este grupo lo hicieron entre todos.
+4bc63bbb44 ¡Quiero seguir tocando con todos mucho más tiempo!
+3bf8594e55 Como el tiempo no se para, lo de hoy se convierte en un tesoro.
+6ddda28b97 ¡Pues escuchemos la grabación antes de que se nos olvide!
+7e8e86d98c Llegó directo hasta la última fila.
+917e2c39cc Yo estaba cerca y me contagió: toqué con todas mis ganas.
+6cbaffb9d8 Qué buena cara tenías tocando. El ensayo diario se volvió confianza.
+1e4b012149 Qué envidia. Algún día quiero tocar así.
+425d78726c Cuando me di cuenta, la obra había terminado. Quería seguir tocando.
+5b5b509c21 Cantabas con total libertad. Fue un gusto escucharte.
+99ab83eecf Como oíamos ese sonido, todos tocamos con ganas.
+9eff0dc0b3 No pidas perdón. A mí también me temblaban las piernas.
+b6a6d15c3c No pidas perdón, por favor. Te oíamos perfectamente.
+cfa8091b3d Apoyarse cuando algo va mal: eso es lo bueno de tocar juntos.
+7b0b2a7564 La próxima vez que me pase a mí, me ayudas tú, ¿sí?
+3e023eec4d Esa respiración profunda quiero hacerla con todos.
+842073e93a Sí, los llamaron. Lo oí con mis propios oídos. ¡Felicidades!
+83140146df ¡Entonces no es un sueño...! ¡Mañana, a ensayar otra vez!
+0876afd7cb Así es. Todos juntos, a un escenario más grande.
+b2d215495b ¡Que la próxima sala también suene a lo grande!
+c5ffd88a6b Todavía me duele esa mano. ...¡Pero qué alegría!
+9b3a06f731 Así que madrugar con sueño para ensayar sí sirvió de algo.
+ee916273ec Se puede reír y se puede llorar. Hoy, a celebrarlo a lo grande.
+8555231a33 ¡Pues hagámonos la foto llorando!
+0a5cfceb09 ¿Puedo tocar el diploma un momento?
+443fe67abb Claro. Vamos a sostenerlo todos, por turnos.
+77e507eda1 Pesa menos de lo que pensaba. ...Pero a la vez pesa muchísimo.
+9ea0d82cb3 Sí. La próxima vez haremos que dure más, todos juntos.
+d48fb46a82 Saben lo que pesa un paso porque han llegado hasta aquí.
+d643d50ebc Pero el oro es oro, ¿no? Podemos alegrarnos, ¿verdad?
+1ecde800c8 Por supuesto. Con la cabeza bien alta, a celebrarlo.
+539e1c9904 Estuve con las manos juntas todo el anuncio de los clasificados.
+fd61aed130 Yo también. Aunque no los llamaran, su oro no desaparece.
+f6fc690881 Es verdad. Pongamos el diploma en el mejor sitio de la sala de música.
+ed13abbcc4 Las dos cosas son verdad. Llévense ese diploma de plata con orgullo.
+20dc446cf6 Sí. También me acordaré bien de la parte alegre.
+e9ef7dba73 ¡Yo! ...Ah, todos la levantaron.
+0a947e2550 Muy bien. El sonido de hoy es el punto de partida del año que viene.
+31b3b357f3 ¡El año que viene quiero llevarme el diploma de oro!
+d2ec7a610a ...La próxima vez quiero llorar de alegría.
+d3b6640f8a De acuerdo. Tendré la puerta abierta y los esperaré.
+102918b6e7 Yo también voy. Siendo dos, podemos practicar juntos.
+ed34b9ff2f Solo con que lo digas ya me alegras. Gracias.
+4ab3bbe040 Qué buenos compañeros. Hoy se notaba también en la música.
+4bca5cc6ef Si no quieren que acabe, es porque han sido tres buenos años.
+d4bbf5aacd Vuelvan a la sala de música, por favor. Queremos tocar juntos otra vez.
+8d2513b0c9 Yo tampoco. A los de tercero: gracias por todo su esfuerzo.
+45eaa5420b Qué bien haber podido ver lo mismo que ustedes.
+0e87b49aee Sí. Recuerdo su primer sonido, y también el de hoy.
+62906227da ¿Ustedes también tocaban mal al principio? Eso me da ánimos.
+0cd1b0699f Y eso que había decidido no llorar.
+75022ba9d3 El jurado habló de la afinación. Empecemos por afinar.
+d2cc987564 El jurado habló del ritmo. Practiquemos con el metrónomo.
+6f90729124 El jurado habló del timbre. Hagamos las notas largas con cuidado.
+5f8b5c1924 El jurado habló de la expresión. Unifiquemos el fraseo en la práctica de frases.
+7b46787df6 El jurado habló de la lectura. Repitamos despacio los compases difíciles.
+12bbaa6d5c El jurado habló del equilibrio. En el ensayo, escuchemos bien a los demás.
+91823382b2 El jurado habló de la melodía. En el ensayo, practiquemos cómo apoyarla.
+2117ecad58 De cara al próximo ensayo

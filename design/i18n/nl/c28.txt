@@ -37,50 +37,20 @@ ce242fbe9e Mijn handen trilden tot het eind.
 a364293058 Dit uitzicht vergeet ik mijn leven lang niet.
 e0358476f3 Ook toen we slecht speelden, leidde alles hierheen.
 fb8751178d Ik hield de laatste noot te lang aan. Het mocht niet ophouden.
-93fbc91df6 Morgen zien we elkaar weer in het muzieklokaal, toch?
 087d105d2b Ooit wil ik applaus van een volle zaal.
-a43a3b0701 Zullen we een foto maken? Met z'n allen!
-b44a857ba8 Gaan we op weg naar huis samen een ijsje eten?
-fec185effb Wanneer is de volgende? Ik kan niet wachten.
-1b4ef46ad2 Ja. ...Volgende keer wil ik lachend eindigen.
-900c7a68e6 Mogen we het nog één keer oefenen?
-a5614312d2 Met z'n allen kunnen we meer, denk ik.
-145da20dee Geeft niet. Volgende keer zit ik naast je.
-889a8ac544 Mijn benen trilden ook. Net als bij jou.
-767dbc29a5 Wat was het fijn om jullie naast me te horen spelen.
 49beb46a6a Niet huilen, alsjeblieft. ...Dan huilen wij ook.
 cd45be8167 Jullie klank is bij ons in goede handen.
-6fd62b8ad8 Jullie stonden voor het eerst op het podium. Hier begint alles.
-d8e80382b9 Zelfs de trillende noten waren eerlijk. Ik vond het mooi vandaag.
-aef1646ded Niemand stopte tot het eind. Ga met opgeheven hoofd naar huis.
-3c9119d6bb Ook op slechte dagen kom je vooruit. Kop op.
 1f89e1d924 Als je baalt, wordt het de volgende keer anders.
-976b7bc325 Laten we de klank van vandaag onthouden. Ooit lachen we erom.
-5c7cef5d84 Zagen jullie de gezichten in de zaal? Het kwam echt over.
-eb26f164ef Nog een klein beetje en het wordt veel beter. Jullie zijn er bijna.
-10cd10a693 Er waren momenten dat jullie één waren. Daar willen we meer van.
-038b91f06c Het was heerlijk om te horen. Wat keken jullie mooi.
-945389a127 Lang applaus, hè? Dat was helemaal voor jullie.
 57b019530f Op het podium luisterden jullie echt naar elkaar. Daar werd ik blij van.
-8050755e27 Mijn hart is helemaal vol. Dank jullie wel.
-466380b01e Die klank is de tijd die jullie samen hebben doorgebracht.
-7ec4a4a255 Ik heb niets toe te voegen. ...Mag ik even huilen?
 33e5d1b6ab Het geeft niet. Je was bang en toch stond je daar. Dat is het dapperst.
 56cfb3dc59 Je bent zenuwachtig omdat het je iets doet. Volgende keer ademen we samen.
-f84cd1438b Gefeliciteerd! Jullie mogen nog samen spelen.
 f73e6dc97d Jullie gezichten toen we werden geroepen vergeet ik nooit. Op naar het volgende podium.
 cfdd84a2f0 Gefeliciteerd met goud! Al jullie dagen zaten in die klank.
-ca36a08915 Jullie mogen lachen. Vandaag vieren we het echt.
 cd809be58d Het is goud. Maar het doet ook pijn, hè? Bewaar dat ook als een schat.
-3cf92eca40 Eén stap tekort. Die stap vertrouwen we toe aan wie jullie nog worden.
-d44bfb4bb9 Neem dat zilver trots mee naar huis. Wat jullie voelden is echt.
 5dabf27268 Wie baalt, steekt zijn hand op. ...De mijne ook. We gaan het weer proberen.
-4d42c019c8 Het werd brons, maar jullie straalden op het podium.
 f4036f2e87 Huilen mag. Je klank wordt er sterker van.
-3a5165b303 Stop het gevoel van vandaag in de eerste noot van morgen.
 8b04f05f6b Drie jaar lang zo hard gewerkt. Ik was graag jullie docent.
 6bd06cd42f Niemand bewoog tot de laatste noot weg was. Dat vergeet ik niet.
-f52aac94b3 Bedankt, derdejaars. De jongeren hebben jullie klank overgenomen.
 5cef6093da Begin de volgende keer met stemmen. Klopt de toonhoogte, dan klinkt alles anders.
 72719a9e65 Luister goed naar wie naast je zit. Zuiver spelen begint bij je oren.
 a41e519e19 Word vrienden met de metronoom. Gelijk spelen klinkt meteen beter.
@@ -102,3 +72,99 @@ fa42253192 Tijd voor het eerste optreden.
 7fd4dd3df2 Het hoeft nog niet gelijk te zijn. Laat de nieuwe leerlingen horen hoe jullie nu klinken.
 97061279b7 Na het optreden
 0402796a10 Mevrouw Asano
+e399099922 Je trilde, maar je klank hield stand tot het eind. Een mooi debuut.
+0cd6e943f8 Mijn knieën knikten ook. Maar ik wil nog een keer!
+80cfa3e5f0 Dat applaus heeft jullie klank verdiend.
+beaadb8695 Je pakte het meteen weer op. Niet stoppen, dat vond ik het knapst.
+600be983f7 Ik heb ook van alles te verbeteren. Morgen weer in het muzieklokaal, toch?
+301cb87a82 Het was al voorbij voor ik het wist.
+cace808431 Het vloog om, hè? Zo ging je erin op.
+97f362cec3 Volgende keer wil ik tijdens het spelen ook naar de anderen luisteren.
+b95ab4f039 Zullen we morgen beginnen met wat niet gelijk was?
+699fd84351 Wat in de repetitie lukte, is niet weg. Met meer podiumervaring komt het eruit.
+133fac7c04 Dan wil ik veel vaker het podium op.
+ccc378bbc0 Laten we hem dan morgen samen luisteren. Er zaten ook mooie stukken in.
+ed3a2dbf43 Met z'n allen is het niet eng.
+6fd861eac1 Iemand zei me dat die jullie nog eens komt horen.
+e7b2d91d84 Echt? Dan speel ik volgende keer met mijn hoofd omhoog.
+f89d96bd9c Klopt. Ik zat meteen rechtop.
+2148caf7f5 Dat gevoel wil ik tot het eind kunnen vasthouden.
+ca16bed19b Die zin maakt het volgende concert. Wat willen jullie verbeteren?
+0dfb17836c Waar we van de zenuwen sneller gingen. Volgende keer rustig aan.
+643caf863c Na afloop was het stil in de zaal. Zo weet ik dat het binnenkwam.
+76337d7e6d In die stilte bonsde mijn hart. En toen het applaus, zo fijn!
+0460cacf78 Het publiek wiegde mee.
+b71b02dcf1 Dat je dat zag, betekent dat je nu om je heen kunt kijken.
+20e6f3d9ca Hè? Ik zag alleen mijn bladmuziek. Volgende keer kijk ik ook de zaal in.
+8438c72aa0 Dat vond ik ook. Alles wat jullie hebben geoefend, kwam eruit.
+56a536a6f1 Dan maken we een foto als aandenken! Met z'n allen!
+2db06ae31c Ik zag haar. Ze luisterde zo blij.
+8494eef7d4 Mijn familie was er ook. Thuis vraag ik wat ze ervan vonden.
+ea5044d097 Als je je buur hoort, speel je een stuk rustiger.
+02cebaeafa Het applaus hield maar niet op.
+6955ee40bc Lang, hè? En het was allemaal voor jullie.
+56ed967b64 Dat applaus wil ik nog eens horen. Wanneer is het volgende optreden?
+d7dc8b84d2 Dat is de klank van alle tijd samen. Wees er zuinig op.
+e6884e951d Ja. Ik neurie het vast de hele weg naar huis.
+6823501e48 Ik ook. Mijn hart liep over tijdens het luisteren.
+89bd15a32c Mevrouw, huilt u nou?
+521a64720c ...Betrapt. Bedankt voor dit prachtige optreden.
+ba6470300d Niets maakt me blijer. Dit orkest hebben jullie samen gebouwd.
+4bc63bbb44 Ik wil nog heel lang met iedereen hier spelen!
+3bf8594e55 Juist omdat de tijd doorgaat, wordt vandaag een schat.
+6ddda28b97 Dan luisteren we de opname voor we het vergeten!
+7e8e86d98c Het kwam recht door tot op de achterste rij.
+917e2c39cc Ik zat dichtbij en werd meegesleept: ik gaf ook alles.
+6cbaffb9d8 Je keek zo blij onder het spelen. Al dat oefenen werd zelfvertrouwen.
+1e4b012149 Jaloers. Zo wil ik ook ooit spelen.
+425d78726c Opeens was het stuk uit. Ik had nog door willen spelen.
+5b5b509c21 Je zong helemaal vrijuit. Heerlijk om naar te luisteren.
+99ab83eecf We hoorden die klank, dus durfden we allemaal voluit te spelen.
+9eff0dc0b3 Je hoeft geen sorry te zeggen. Mijn benen trilden ook.
+b6a6d15c3c Zeg alsjeblieft geen sorry. We hoorden je de hele tijd.
+cfa8091b3d Elkaar steunen als het moeilijk wordt: dat is het mooie van samenspelen.
+7b0b2a7564 Als het mij een keer overkomt, help jij mij, goed?
+3e023eec4d Die diepe ademhaling wil ik met iedereen doen.
+842073e93a Jazeker. Ik hoorde het met mijn eigen oren. Gefeliciteerd!
+83140146df Het is dus geen droom...! Morgen weer repeteren!
+0876afd7cb Precies. Met z'n allen naar een groter podium.
+b2d215495b In de volgende zaal laten we het ook flink klinken!
+c5ffd88a6b Mijn hand doet er nog pijn van. ...Maar ik ben zo blij!
+9b3a06f731 Die slaperige ochtendrepetities waren dus toch ergens goed voor.
+ee916273ec Lachen of huilen, het mag allebei. Vandaag vieren we het voluit.
+8555231a33 Dan gaan we huilend op de foto!
+0a5cfceb09 Mag ik de oorkonde heel even aanraken?
+443fe67abb Natuurlijk. We houden hem allemaal om de beurt vast.
+77e507eda1 Hij is lichter dan ik dacht. ...En toch zo zwaar.
+9ea0d82cb3 Ja. Volgende keer maken we het samen langer.
+d48fb46a82 Je weet hoe groot één stap is, omdat jullie zo ver kwamen.
+d643d50ebc Maar goud is goud, toch? We mogen toch blij zijn?
+1ecde800c8 Natuurlijk. Hoofd omhoog en vier het.
+539e1c9904 Tijdens de bekendmaking hield ik de hele tijd mijn handen gevouwen.
+fd61aed130 Ik ook. Ook zonder die oproep blijft het goud van jullie.
+f6fc690881 Dat is waar. We hangen de oorkonde op de mooiste plek in het muzieklokaal.
+ed13abbcc4 Allebei is echt. Neem die zilveren oorkonde trots mee naar huis.
+20dc446cf6 Ja. Het blije deel onthoud ik ook goed.
+e9ef7dba73 Ik! ...O, iedereen steekt zijn hand op.
+0a947e2550 Goed idee. De klank van vandaag is het begin van volgend jaar.
+31b3b357f3 Volgend jaar wil ik de gouden oorkonde mee naar huis!
+d2ec7a610a ...Volgende keer wil ik huilen van blijdschap.
+d3b6640f8a Afgesproken. Ik doe de deur open en wacht op jullie.
+102918b6e7 Ik ga mee. Met z'n tweeën kun je samen oefenen.
+ed34b9ff2f Dat je dat zegt, maakt me al blij. Dank je.
+4ab3bbe040 Jullie zijn er voor elkaar. Dat hoorde je vandaag ook.
+4bca5cc6ef Dat jullie niet willen dat het stopt, betekent dat het drie mooie jaren waren.
+d4bbf5aacd Kom alsjeblieft nog eens naar het muzieklokaal. We willen weer samen spelen.
+8d2513b0c9 Ik ook niet. Derdejaars, bedankt voor alles.
+45eaa5420b Fijn dat we hetzelfde uitzicht hebben gezien als jullie.
+0e87b49aee Ja. Ik weet jullie eerste klank nog, en die van vandaag ook.
+62906227da Waren jullie ook ooit slecht? Dat geeft me een beetje moed.
+0cd1b0699f En ik had nog wel besloten niet te huilen.
+75022ba9d3 De jury noemde de intonatie. Laten we beginnen met stemmen.
+d2cc987564 De jury noemde het ritme. Laten we met de metronoom oefenen.
+6f90729124 De jury noemde de klank. Laten we de lange tonen met zorg doen.
+5f8b5c1924 De jury noemde de expressie. Laten we bij het frasewerk samen leren zingen.
+7b46787df6 De jury noemde het lezen. Laten we lastige maten langzaam herhalen.
+12bbaa6d5c De jury noemde de balans. Laten we in de repetitie goed naar elkaar luisteren.
+91823382b2 De jury noemde de melodie. Laten we die in de repetitie leren steunen.
+2117ecad58 Op naar de volgende repetitie

@@ -37,50 +37,20 @@ ce242fbe9e Meine Hände haben bis zum Schluss gezittert.
 a364293058 Diesen Anblick vergesse ich mein Leben lang nicht.
 e0358476f3 Schon als wir schlecht waren, führte alles hierher.
 fb8751178d Den letzten Ton hielt ich zu lange. Es sollte nicht enden.
-93fbc91df6 Morgen treffen wir uns auch im Musikraum, oder?
 087d105d2b Irgendwann will ich Applaus aus einem vollen Saal.
-a43a3b0701 Machen wir ein Foto! Alle zusammen!
-b44a857ba8 Gehen wir auf dem Heimweg alle Eis essen?
-fec185effb Wann ist der nächste Auftritt? Ich kann nicht warten.
-1b4ef46ad2 Ja. ... Nächstes Mal will ich mit einem Lächeln aufhören.
-900c7a68e6 Können wir es noch ein einziges Mal üben?
-a5614312d2 Zusammen schaffen wir noch mehr, glaube ich.
-145da20dee Schon gut. Nächstes Mal bin ich direkt neben dir.
-889a8ac544 Meine Beine haben auch gezittert. Genau wie deine.
-767dbc29a5 Es war so schön, euch direkt neben mir zu hören.
 49beb46a6a Bitte nicht weinen. ... Sonst weinen wir auch.
 cd45be8167 Euer Klang ist bei uns in guten Händen.
-6fd62b8ad8 Ihr standet zum ersten Mal auf der Bühne. Hier fängt alles an.
-d8e80382b9 Selbst die zittrigen Töne waren ehrlich. Mir hat es sehr gefallen.
-aef1646ded Niemand hat aufgehört, bis zum Schluss. Geht mit erhobenem Kopf nach Hause.
-3c9119d6bb Auch an schlechten Tagen geht es voran. Kopf hoch.
 1f89e1d924 Wenn es euch ärgert, wird es nächstes Mal anders.
-976b7bc325 Merken wir uns den Klang von heute. Irgendwann lachen wir darüber.
-5c7cef5d84 Habt ihr die Gesichter im Publikum gesehen? Es kam an.
-eb26f164ef Nur noch ein bisschen, dann wird es viel besser. Ihr seid fast da.
-10cd10a693 Es gab Momente, da wart ihr wirklich eins. Davon wollen wir mehr.
-038b91f06c Das war schön zu hören. Eure Gesichter waren wunderbar.
-945389a127 Langer Applaus, nicht wahr? Der war ganz für euch.
 57b019530f Auf der Bühne habt ihr einander wirklich zugehört. Das hat mich gefreut.
-8050755e27 Mir ist das Herz ganz voll. Danke.
-466380b01e Dieser Klang ist die Zeit, die ihr zusammen verbracht habt.
-7ec4a4a255 Ich habe nichts hinzuzufügen. ... Darf ich kurz weinen?
 33e5d1b6ab Schon gut. Du hattest Angst und standest trotzdem auf der Bühne. Das ist das Mutigste.
 56cfb3dc59 Nervös ist man, weil es einem wichtig ist. Nächstes Mal atmen wir zusammen durch.
-f84cd1438b Glückwunsch! Ihr dürft noch zusammen weiterspielen.
 f73e6dc97d Eure Gesichter beim Aufruf vergesse ich nie. Auf zur nächsten Bühne.
 cfdd84a2f0 Glückwunsch zu Gold! Jeder eurer Tage war darin zu hören.
-ca36a08915 Ihr dürft lachen. Heute wird richtig gefeiert.
 cd809be58d Es ist Gold. Und es tut trotzdem weh, oder? Bewahrt auch das wie einen Schatz.
-3cf92eca40 Ein Schritt hat gefehlt. Den vertrauen wir denen an, die ihr einmal sein werdet.
-d44bfb4bb9 Tragt das Silber stolz nach Hause. Was ihr gespürt habt, ist echt.
 5dabf27268 Wen ärgert es? Hand hoch. ... Meine ist auch oben. Auf ein Neues.
-4d42c019c8 Es wurde Bronze, aber ihr habt auf der Bühne geleuchtet.
 f4036f2e87 Ihr dürft weinen. Euer Klang wird dadurch stärker.
-3a5165b303 Legt das Gefühl von heute in den ersten Ton von morgen.
 8b04f05f6b Drei Jahre lang habt ihr alles gegeben. Ich war gern eure Lehrerin.
 6bd06cd42f Keiner hat sich gerührt, bis der letzte Ton verklang. Das vergesse ich nicht.
-f52aac94b3 Danke, dritter Jahrgang. Die Jüngeren haben euren Klang übernommen.
 5cef6093da Beginnt die nächste Probe mit dem Stimmen. Stimmt die Höhe, klingt alles anders.
 72719a9e65 Hört gut auf den Klang neben euch. Gute Intonation beginnt im Ohr.
 a41e519e19 Freundet euch mit dem Metronom an. Im Takt klingt es sofort besser.
@@ -102,3 +72,99 @@ fa42253192 Auf zum ersten Auftritt.
 7fd4dd3df2 Es muss noch nicht zusammen sein. Lasst die Neuen hören, wie ihr heute klingt.
 97061279b7 Nach dem Auftritt
 0402796a10 Frau Asano
+e399099922 Du hast gezittert, aber dein Ton hielt bis zum Schluss. Ein tolles Debüt.
+0cd6e943f8 Mir haben auch die Knie geschlottert. Aber ich will noch mal!
+80cfa3e5f0 Diesen Applaus hat euer Klang verdient.
+beaadb8695 Du warst sofort wieder drin. Nicht aufzuhören, das war das Beste.
+600be983f7 Ich hab auch jede Menge zu verbessern. Wir treffen uns morgen im Musikraum, oder?
+301cb87a82 Kaum hatte es angefangen, war es schon vorbei.
+cace808431 Es ging so schnell, nicht? Weil du ganz in der Musik warst.
+97f362cec3 Nächstes Mal will ich beim Spielen auch auf die anderen hören.
+b95ab4f039 Fangen wir morgen mit den Stellen an, die nicht zusammen waren?
+699fd84351 Was in der Probe ging, ist nicht weg. Mit mehr Bühnenerfahrung kommt es heraus.
+133fac7c04 Dann will ich noch viel öfter auf die Bühne.
+ccc378bbc0 Dann hören wir sie morgen alle zusammen. Es gab auch gute Stellen.
+ed3a2dbf43 Wenn alle dabei sind, macht es keine Angst.
+6fd861eac1 Jemand hat mir gesagt, dass er euch wieder hören möchte.
+e7b2d91d84 Wirklich? Dann spiele ich nächstes Mal mit erhobenem Kopf.
+f89d96bd9c Ja, gab es. Da habe ich aufgehorcht.
+2148caf7f5 Dieses Gefühl will ich bis zum Schluss halten können.
+ca16bed19b Daraus wird das nächste Konzert. Was wollt ihr verbessern?
+0dfb17836c Die Stelle, wo wir vor Hektik schneller wurden. Nächstes Mal mit Ruhe.
+643caf863c Am Ende war es ganz still im Saal. Es ist also angekommen.
+76337d7e6d In dieser Stille hatte ich Herzklopfen. Und dann der Applaus, das war so schön!
+0460cacf78 Das Publikum hat sich zur Musik gewiegt.
+b71b02dcf1 Dass du das bemerkt hast, zeigt: Du kannst jetzt um dich schauen.
+20e6f3d9ca Was? Ich hab nur die Noten gesehen. Nächstes Mal schaue ich auch ins Publikum.
+8438c72aa0 Das dachte ich auch. Alles, was ihr geübt habt, war zu hören.
+56a536a6f1 Dann machen wir ein Erinnerungsfoto! Alle zusammen!
+2db06ae31c Ich habe sie gesehen. Sie hat so glücklich zugehört.
+8494eef7d4 Meine Familie war auch da. Zu Hause frage ich, wie es war.
+ea5044d097 Wenn man den Nachbarn hört, spielt es sich viel ruhiger.
+02cebaeafa Der Applaus wollte gar nicht aufhören.
+6955ee40bc Er war lang, nicht? Und er galt ganz euch.
+56ed967b64 Diesen Applaus will ich noch mal hören. Wann ist der nächste Auftritt?
+d7dc8b84d2 Das ist der Klang eurer gemeinsamen Zeit. Passt gut darauf auf.
+e6884e951d Ja. Ich summe ihn bestimmt auf dem ganzen Heimweg.
+6823501e48 Ich auch. Beim Zuhören ging mir das Herz auf.
+89bd15a32c Frau Asano, weinen Sie etwa?
+521a64720c ... Erwischt. Danke für dieses schöne Konzert.
+ba6470300d Nichts freut mich mehr. Dieses Orchester habt ihr alle zusammen aufgebaut.
+4bc63bbb44 Ich will noch ganz lange mit allen hier spielen!
+3bf8594e55 Weil die Zeit weitergeht, wird das heute zu einem Schatz.
+6ddda28b97 Dann hören wir die Aufnahme, bevor wir es vergessen!
+7e8e86d98c Es kam geradewegs bis in die letzte Reihe.
+917e2c39cc Ich saß in der Nähe und habe mich mitreißen lassen.
+6cbaffb9d8 Du hast beim Spielen so gestrahlt. Das tägliche Üben wurde zu Selbstvertrauen.
+1e4b012149 Beneidenswert. So will ich irgendwann auch spielen.
+425d78726c Auf einmal war das Stück vorbei. Ich hätte gern weitergespielt.
+5b5b509c21 Du hast ganz frei gesungen. Es war eine Freude zuzuhören.
+99ab83eecf Weil wir diesen Klang hörten, haben sich alle getraut.
+9eff0dc0b3 Du musst dich nicht entschuldigen. Mir haben auch die Beine gezittert.
+b6a6d15c3c Bitte nicht entschuldigen. Wir haben dich die ganze Zeit gehört.
+cfa8091b3d Sich zu stützen, wenn es schwer wird: Das ist das Schöne am Zusammenspiel.
+7b0b2a7564 Wenn es mir mal so geht, hilfst du mir, ja?
+3e023eec4d Dieses Durchatmen will ich mit allen zusammen machen.
+842073e93a Ja, wurdet ihr. Ich habe es mit eigenen Ohren gehört. Glückwunsch!
+83140146df Also kein Traum ...! Dann wird ab morgen wieder geprobt!
+0876afd7cb Genau. Alle zusammen auf eine größere Bühne.
+b2d215495b Auch im nächsten Saal lassen wir es richtig klingen!
+c5ffd88a6b Die Hand tut immer noch weh. ... Aber ich freu mich so!
+9b3a06f731 Die müden Proben am Morgen haben sich also doch gelohnt.
+ee916273ec Weinen oder lachen, beides ist gut. Heute wird richtig gefeiert.
+8555231a33 Dann machen wir das Foto eben mit Tränen!
+0a5cfceb09 Darf ich die Urkunde kurz anfassen?
+443fe67abb Natürlich. Jeder darf sie einmal halten.
+77e507eda1 Sie ist leichter als gedacht. ... Und trotzdem so schwer.
+9ea0d82cb3 Ja. Nächstes Mal schaffen wir es weiter, alle zusammen.
+d48fb46a82 Ihr wisst, wie groß ein Schritt ist, weil ihr so weit gekommen seid.
+d643d50ebc Aber Gold ist Gold, oder? Wir dürfen uns doch freuen?
+1ecde800c8 Natürlich. Kopf hoch und freut euch.
+539e1c9904 Bei der Bekanntgabe habe ich die ganze Zeit die Hände gefaltet.
+fd61aed130 Ich auch. Selbst ohne Aufruf bleibt euch das Gold.
+f6fc690881 Stimmt. Hängen wir die Urkunde an den besten Platz im Musikraum.
+ed13abbcc4 Beide Gefühle sind echt. Nehmt die Silberurkunde stolz mit nach Hause.
+20dc446cf6 Ja. Die Freude merke ich mir auch.
+e9ef7dba73 Hier! ... Oh, alle haben die Hand oben.
+0a947e2550 Gern. Der Klang von heute ist der Startpunkt fürs nächste Jahr.
+31b3b357f3 Nächstes Jahr will ich die goldene Urkunde mitnehmen!
+d2ec7a610a ... Nächstes Mal will ich vor Freude weinen.
+d3b6640f8a Gut. Ich schließe auf und warte auf euch.
+102918b6e7 Ich komme mit. Zu zweit können wir zusammen üben.
+ed34b9ff2f Dass du das sagst, freut mich schon. Danke.
+4ab3bbe040 Ihr haltet zusammen. Das hat man heute auch gehört.
+4bca5cc6ef Dass es nicht enden soll, zeigt: Es waren drei gute Jahre.
+d4bbf5aacd Kommt wieder in den Musikraum, bitte. Wir wollen noch mal mit euch spielen.
+8d2513b0c9 Ich auch nicht. An alle aus der Dritten: Danke für alles.
+45eaa5420b Schön, dass wir dasselbe sehen durften wie ihr.
+0e87b49aee Ja. Euren ersten Ton und den von heute weiß ich noch genau.
+62906227da Ihr wart auch mal schlecht? Das macht mir ein bisschen Mut.
+0cd1b0699f Dabei wollte ich doch nicht weinen.
+75022ba9d3 Die Jury sprach die Intonation an. Fangen wir mit dem Stimmen an.
+d2cc987564 Die Jury sprach den Rhythmus an. Üben wir mit dem Metronom.
+6f90729124 Die Jury sprach den Klang an. Spielen wir die langen Töne ganz sorgfältig.
+5f8b5c1924 Die Jury sprach den Ausdruck an. Gleichen wir in der Phrasenübung ab, wie wir singen.
+7b46787df6 Die Jury sprach das Notenlesen an. Wiederholen wir schwere Takte langsam.
+12bbaa6d5c Die Jury sprach die Balance an. Hören wir in der Probe gut auf die anderen.
+91823382b2 Die Jury sprach die Melodie an. Üben wir in der Probe, sie zu stützen.
+2117ecad58 Für die nächste Probe

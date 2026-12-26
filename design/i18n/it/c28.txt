@@ -37,50 +37,20 @@ ce242fbe9e Le mani mi hanno tremato fino alla fine.
 a364293058 Questa vista la ricorderò per sempre.
 e0358476f3 Anche quando suonavamo male, tutto portava qui.
 fb8751178d Ho tenuto troppo l'ultima nota. Non volevo finisse.
-93fbc91df6 Anche domani ci vediamo in aula di musica, vero?
 087d105d2b Un giorno voglio gli applausi di una sala piena.
-a43a3b0701 Facciamo una foto! Tutti insieme!
-b44a857ba8 Tornando prendiamo un gelato tutti insieme?
-fec185effb Quand'è la prossima? Non vedo l'ora.
-1b4ef46ad2 Sì. ...La prossima volta voglio finire sorridendo.
-900c7a68e6 Possiamo provarlo ancora una volta sola?
-a5614312d2 Tutti insieme possiamo fare di più, credo.
-145da20dee Tranquillità. La prossima volta sarò accanto a te.
-889a8ac544 Tremavano anche a me le gambe. Come a te.
-767dbc29a5 Che felicità sentirvi suonare accanto a me.
 49beb46a6a Non piangete, vi prego. ...Così piangiamo anche noi.
 cd45be8167 Il vostro suono adesso lo custodiamo noi.
-6fd62b8ad8 Siete saliti sul palco per la prima volta. Tutto comincia da qui.
-d8e80382b9 Anche le note tremanti erano sincere. Oggi mi siete piaciuti.
-aef1646ded Nessuno si è fermato fino alla fine. Tornate a casa a testa alta.
-3c9119d6bb Anche nei giorni storti si va avanti. Su la testa.
 1f89e1d924 Se vi fa rabbia, la prossima volta sarà diverso.
-976b7bc325 Ricordiamo insieme il suono di oggi. Un giorno ne rideremo.
-5c7cef5d84 Avete visto i volti del pubblico? Li avete raggiunti.
-eb26f164ef Ancora un po' e sarà molto meglio. Ci siete quasi.
-10cd10a693 In certi momenti eravate davvero una cosa sola. Cerchiamone altri.
-038b91f06c È stato un piacere ascoltarvi. Avevate dei visi bellissimi.
-945389a127 Un applauso lungo, eh? Era tutto per voi.
 57b019530f Sul palco vi ascoltavate davvero. Mi avete resa felice.
-8050755e27 Ho il cuore pieno. Grazie.
-466380b01e Quel suono è il tempo che avete passato insieme.
-7ec4a4a255 Non ho niente da dire. ...Posso piangere un pochino?
 33e5d1b6ab Va tutto bene. Avevi paura, eppure eri sul palco. È la cosa più coraggiosa.
 56cfb3dc59 Ci si agita per le cose importanti. La prossima volta respiriamo insieme.
-f84cd1438b Congratulazioni! Possiamo ancora suonare tutti insieme.
 f73e6dc97d I vostri visi quando ci hanno chiamati non li scorderò mai. Avanti, il prossimo palco!
 cfdd84a2f0 Congratulazioni per l'oro! In quel suono c'erano tutti i vostri giorni.
-ca36a08915 Potete sorridere. Oggi si festeggia davvero.
 cd809be58d È oro. Però fa anche male, vero? Tenetevi stretto pure questo.
-3cf92eca40 A un passo dal passaggio. Quel passo lo affidiamo a chi diventerete.
-d44bfb4bb9 Portate a casa l'argento a testa alta. Quello che avete sentito è vero.
 5dabf27268 Chi ha rabbia alzi la mano. ...La alzo anch'io. Riproviamoci.
-4d42c019c8 È bronzo, ma sul palco brillavate.
 f4036f2e87 Potete piangere. Il vostro suono ne uscirà più forte.
-3a5165b303 Mettete quello che provate oggi nella prima nota di domani.
 8b04f05f6b Tre anni di grande impegno. Sono stata felice di essere la vostra prof.
 6bd06cd42f Nessuno si è mosso finché l'ultima nota non è svanita. Non lo scorderò.
-f52aac94b3 Grazie, terzo anno. I più giovani hanno raccolto il vostro suono.
 5cef6093da Cominciate le prossime prove dall'accordatura. Con l'altezza giusta tutto risuona meglio.
 72719a9e65 Ascoltate bene chi avete accanto. L'intonazione nasce dall'orecchio.
 a41e519e19 Fatevi amico il metronomo. A tempo si suona subito meglio.
@@ -102,3 +72,99 @@ fa42253192 Ecco la prima esibizione.
 7fd4dd3df2 Non importa se non siete ancora insieme. Fate sentire ai nuovi il vostro suono di oggi.
 97061279b7 Dopo l'esibizione
 0402796a10 Prof.ssa Asano
+e399099922 Tremavi, ma il suono ha retto fino in fondo. Un bel debutto.
+0cd6e943f8 Anche a me tremavano le ginocchia. Ma voglio rifarlo!
+80cfa3e5f0 Quegli applausi se li è guadagnati il vostro suono.
+beaadb8695 Hai ripreso subito. Non fermarsi è la cosa più bella.
+600be983f7 Anch'io ho un sacco di cose da sistemare. Domani ci vediamo in aula di musica, vero?
+301cb87a82 Appena cominciato, era già finito.
+cace808431 È volato, eh? Vuol dire che eri dentro la musica.
+97f362cec3 La prossima volta voglio suonare ascoltando anche gli altri.
+b95ab4f039 E se domani partissimo dai punti che non andavano insieme?
+699fd84351 Quello che vi riesce in prova non sparisce. Con più palco, verrà fuori.
+133fac7c04 Allora voglio salire sul palco molte più volte.
+ccc378bbc0 Allora ascoltiamola domani tutti insieme. C'erano anche cose belle.
+ed3a2dbf43 Se ci siamo tutti, non fa paura.
+6fd861eac1 Una persona mi ha detto che tornerà ad ascoltarvi.
+e7b2d91d84 Davvero? Allora la prossima volta suonerò a testa alta.
+f89d96bd9c C'è stato. Mi ha lasciata senza fiato.
+2148caf7f5 Vorrei che quella sensazione durasse fino alla fine.
+ca16bed19b È questa voglia a fare il prossimo concerto. Che cosa volete sistemare?
+0dfb17836c Il punto in cui abbiamo corso per l'agitazione. La prossima volta, con calma.
+643caf863c Alla fine la sala è rimasta in silenzio. Vuol dire che è arrivato.
+76337d7e6d In quel silenzio mi batteva forte il cuore. E poi gli applausi, che gioia!
+0460cacf78 Il pubblico ondeggiava ascoltandoci.
+b71b02dcf1 Se l'hai notato, è perché ormai riesci a guardarti intorno.
+20e6f3d9ca Eh? Io ho visto solo lo spartito. La prossima volta guardo anche il pubblico.
+8438c72aa0 L'ho pensato anch'io. È uscito tutto quello che avete provato.
+56a536a6f1 Allora facciamo una foto ricordo! Tutti!
+2db06ae31c L'ho vista. Ascoltava con un'aria così felice.
+8494eef7d4 C'era anche la mia famiglia. A casa chiederò che ne pensano.
+ea5044d097 Sentire chi ti sta accanto fa suonare più tranquilli.
+02cebaeafa Gli applausi non finivano più.
+6955ee40bc Sono stati lunghi, vero? Ed erano tutti per voi.
+56ed967b64 Voglio risentire quegli applausi. Quand'è il prossimo concerto?
+d7dc8b84d2 È il suono del tempo passato insieme. Abbiatene cura.
+e6884e951d Sì. Credo che lo canticchierò fino a casa.
+6823501e48 Anche a me. Ascoltandovi, avevo il cuore pieno.
+89bd15a32c Prof, non starà mica piangendo?
+521a64720c ...Scoperta. Grazie per questo bellissimo concerto.
+ba6470300d Niente mi fa più felice. Questa banda l'avete costruita tutti insieme.
+4bc63bbb44 Voglio suonare ancora a lungo con tutti voi!
+3bf8594e55 È perché il tempo non si ferma che oggi diventa un tesoro.
+6ddda28b97 Allora ascoltiamo la registrazione prima di dimenticare!
+7e8e86d98c È arrivato dritto fino all'ultima fila.
+917e2c39cc Ero lì vicino, e a sentirlo ho dato tutto anch'io.
+6cbaffb9d8 Avevi un'espressione così bella. Lo studio di ogni giorno è diventato sicurezza.
+1e4b012149 Che invidia. Un giorno voglio suonare così anch'io.
+425d78726c A un certo punto il brano era finito. Avrei voluto suonare ancora.
+5b5b509c21 Cantavi con libertà. È stato un piacere ascoltarti.
+99ab83eecf Sentivamo quel suono, e così abbiamo osato tutti.
+9eff0dc0b3 Non devi scusarti. Tremavano le gambe anche a me.
+b6a6d15c3c Non scusarti, ti prego. Il tuo suono si sentiva benissimo.
+cfa8091b3d Sostenersi quando è dura: è il bello di suonare insieme.
+7b0b2a7564 La prossima volta che capita a me, mi aiuti tu, ok?
+3e023eec4d Quel respiro profondo voglio farlo con tutti.
+842073e93a Vi hanno chiamati, sì. L'ho sentito con le mie orecchie. Congratulazioni!
+83140146df Allora non è un sogno...! Domani si torna a provare!
+0876afd7cb Proprio così. Tutti insieme, verso un palco più grande.
+b2d215495b Anche nella prossima sala, facciamola risuonare!
+c5ffd88a6b Mi fa ancora male quella mano. ...Ma che gioia!
+9b3a06f731 Allora le prove del mattino, con quel sonno, sono servite davvero.
+ee916273ec Potete ridere o piangere. Oggi si festeggia fino in fondo.
+8555231a33 Allora facciamo la foto piangendo!
+0a5cfceb09 Posso toccare un attimo il diploma?
+443fe67abb Certo. Teniamolo tutti, a turno.
+77e507eda1 È più leggero di quanto pensassi. ...Eppure pesa tantissimo.
+9ea0d82cb3 Sì. La prossima volta lo faremo durare di più, tutti insieme.
+d48fb46a82 Sapete quanto pesa un passo perché siete arrivati fin qui.
+d643d50ebc Però l'oro è oro, no? Possiamo essere felici, vero?
+1ecde800c8 Certo. A testa alta, festeggiate.
+539e1c9904 Durante l'annuncio dei qualificati ho tenuto le mani giunte.
+fd61aed130 Anch'io. Anche senza la chiamata, il vostro oro non sparisce.
+f6fc690881 È vero. Appendiamo il diploma nel posto più bello dell'aula di musica.
+ed13abbcc4 Sono veri tutti e due. Portate a casa quel diploma d'argento con orgoglio.
+20dc446cf6 Sì. Mi ricorderò bene anche la parte felice.
+e9ef7dba73 Io! ...Ah, l'hanno alzata tutti.
+0a947e2550 Mi piace. Il suono di oggi è il punto di partenza per l'anno prossimo.
+31b3b357f3 L'anno prossimo voglio portare a casa quello d'oro!
+d2ec7a610a ...La prossima volta voglio piangere di gioia.
+d3b6640f8a Va bene. Apro la porta e vi aspetto.
+102918b6e7 Vengo anch'io. In due possiamo suonare insieme.
+ed34b9ff2f Mi basta sentirtelo dire. Grazie.
+4ab3bbe040 Siete buoni compagni. Oggi si sentiva anche nella musica.
+4bca5cc6ef Se non volete che finisca, è perché sono stati tre begli anni.
+d4bbf5aacd Tornate in aula di musica, vi prego. Vogliamo suonare ancora con voi.
+8d2513b0c9 Nemmeno io. A quelli del terzo anno: grazie di tutto.
+45eaa5420b Che bello aver visto quello che avete visto voi.
+0e87b49aee Sì. Ricordo il vostro primo suono, e anche quello di oggi.
+62906227da Anche voi eravate scarsi, una volta? Mi dà un po' di coraggio.
+0cd1b0699f E dire che avevo deciso di non piangere.
+75022ba9d3 La giuria ha parlato dell'intonazione. Partiamo dall'accordatura.
+d2cc987564 La giuria ha parlato del ritmo. Esercitiamoci con il metronomo.
+6f90729124 La giuria ha parlato del timbro. Curiamo bene le note lunghe.
+5f8b5c1924 La giuria ha parlato dell'espressione. Uniformiamo il fraseggio con lo studio delle frasi.
+7b46787df6 La giuria ha parlato della lettura. Ripetiamo piano le battute difficili.
+12bbaa6d5c La giuria ha parlato dell'equilibrio. In prova, ascoltiamo bene i suoni intorno.
+91823382b2 La giuria ha parlato della melodia. In prova, esercitiamoci a sostenerla.
+2117ecad58 Verso la prossima prova

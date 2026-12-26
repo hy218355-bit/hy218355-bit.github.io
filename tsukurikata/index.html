@@ -750,6 +750,7 @@ th.num{text-align:center}
 .stage-moments li>.ui-icon{flex:none;width:16px;height:16px;color:var(--brass)}
 /* 舞台のあとで：部員と朝野先生の会話。部員は左、先生は右 */
 .after-talk{display:grid;gap:12px;min-width:0}
+.talk-turn{display:flex;align-items:center;gap:12px;margin:8px 0 0;font-size:12px;font-weight:700;line-height:1.5;color:var(--ink-soft)}.talk-turn::before,.talk-turn::after{content:'';flex:1;height:1px;background:var(--rule)}
 .talk{display:grid;grid-template-columns:60px minmax(0,1fr);gap:12px;align-items:end;min-width:0}
 .talk.teacher{grid-template-columns:minmax(0,1fr) 60px}
 .talk>:is(.member-face,img){width:60px;height:60px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px var(--rule)}

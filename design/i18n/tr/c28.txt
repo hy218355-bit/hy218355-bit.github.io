@@ -37,50 +37,20 @@ ce242fbe9e Ellerim sonuna kadar titredi.
 a364293058 Bu manzarayı ömrüm boyunca unutmam.
 e0358476f3 Kötü çaldığımız günlerden beri her şey buraya çıkıyormuş.
 fb8751178d Son notayı fazla uzattım. Bitsin istemedim.
-93fbc91df6 Yarın da müzik odasında buluşuyoruz, değil mi?
 087d105d2b Bir gün dolu bir salondan alkış almak istiyorum.
-a43a3b0701 Hocam, fotoğraf çekilelim! Hep birlikte!
-b44a857ba8 Dönüşte hep birlikte dondurma yiyelim mi?
-fec185effb Sıradaki ne zaman? Sabırsızlanıyorum.
-1b4ef46ad2 Tamam. ...Bir dahakine gülerek bitirmek istiyorum.
-900c7a68e6 Hocam, bir kez daha çalışabilir miyiz?
-a5614312d2 Hep birlikte daha fazlasını yaparız bence.
-145da20dee Sorun değil. Bir dahakine yanında olacağım.
-889a8ac544 Benim de bacaklarım titredi. Aynıyız.
-767dbc29a5 Yanınızda çalıp sizi duymak çok güzeldi.
 49beb46a6a Ağlamayın ne olur. ...Yoksa biz de ağlarız.
 cd45be8167 Sesiniz artık bize emanet.
-6fd62b8ad8 İlk kez sahneye çıktınız. Her şey burada başlıyor.
-d8e80382b9 Titreyen notalar bile içtendi. Bugünü çok sevdim.
-aef1646ded Sonuna kadar kimse durmadı. Başınız dik dönün eve.
-3c9119d6bb Kötü günlerde bile ilerliyorsunuz. Başınızı kaldırın.
 1f89e1d924 Üzüldüyseniz, bir dahaki sefere farklı olacak demektir.
-976b7bc325 Bugünün sesini birlikte hatırlayalım. Bir gün güleceğiz.
-5c7cef5d84 Seyircilerin yüzünü gördünüz mü? Onlara ulaştınız.
-eb26f164ef Biraz daha, sonra çok daha iyi olacak. Neredeyse oradasınız.
-10cd10a693 Gerçekten tek ses olduğunuz anlar vardı. Onları çoğaltalım.
-038b91f06c Dinlemesi çok keyifliydi. Yüzleriniz harikaydı.
-945389a127 Alkış uzun sürdü, değil mi? Hepsi sizin içindi.
 57b019530f Sahnede birbirinizi gerçekten dinliyordunuz. Mutlu oldum.
-8050755e27 İçim doldu taştı. Teşekkür ederim.
-466380b01e O ses, birlikte geçirdiğiniz zamanın sesi.
-7ec4a4a255 Söyleyecek sözüm yok. ...Biraz ağlasam olur mu?
 33e5d1b6ab Sorun değil. Korktun ama yine de sahneye çıktın. En cesurca olan bu.
 56cfb3dc59 Heyecan, önem verdiğin için gelir. Bir dahakine birlikte nefes alalım.
-f84cd1438b Tebrikler! Hâlâ hep birlikte çalabiliyoruz.
 f73e6dc97d Adımız okunduğundaki yüzlerinizi hiç unutmayacağım. Haydi, sıradaki sahne.
 cfdd84a2f0 Altın için tebrikler! Her gününüz o sesin içindeydi.
-ca36a08915 Gülebilirsiniz. Bugün doya doya kutlayın.
 cd809be58d Altın aldınız. Ama içiniz de buruk, değil mi? O duyguyu da saklayın.
-3cf92eca40 Bir adım kaldı. O adımı gelecekteki hâlinize emanet edelim.
-d44bfb4bb9 O gümüşü gururla eve götürün. Hissettiğiniz şey gerçek.
 5dabf27268 Üzülenler el kaldırsın. ...Ben de kaldırıyorum. Yine deneyelim.
-4d42c019c8 Bronz aldık ama sahnede parlıyordunuz.
 f4036f2e87 Ağlayabilirsiniz. Sesiniz bundan güçlenerek çıkacak.
-3a5165b303 Bugünkü duyguyu yarının ilk notasına koyun.
 8b04f05f6b Üç yıl boyunca çok çalıştınız. Öğretmeniniz olmak beni mutlu etti.
 6bd06cd42f Son nota sönene dek kimse kıpırdamadı. Bunu unutmam.
-f52aac94b3 Teşekkürler üçüncü sınıflar. Küçükler sesinizi devraldı.
 5cef6093da Sonraki çalışmaya akortla başlayın. Sesler tutunca tını değişir.
 72719a9e65 Yanınızdakini iyi dinleyin. Doğru ses kulaktan başlar.
 a41e519e19 Metronomla arkadaş olun. Tempo tutunca hemen daha iyi duyulur.
@@ -102,3 +72,99 @@ fa42253192 İşte ilk gösteri.
 7fd4dd3df2 Henüz tam uyum olmasa da olur. Yeni öğrenciler şimdiki sesinizi duysun.
 97061279b7 Gösteriden sonra
 0402796a10 Asano Hoca
+e399099922 Titriyordun ama sesin sonuna kadar sürdü. Harika bir ilk sahne.
+0cd6e943f8 Benim de dizlerim titriyordu. Ama yine yapmak istiyorum!
+80cfa3e5f0 O alkışı sizin sesiniz kazandı.
+beaadb8695 Hemen yeniden girdin. Durmaman en güzel yanıydı.
+600be983f7 Benim de düzeltecek çok şeyim var. Yarın yine müzik odasında buluşuyoruz, değil mi?
+301cb87a82 Başladı derken bitmişti bile.
+cace808431 Göz açıp kapayana kadar geçti, değil mi? Demek müziğe dalmıştın.
+97f362cec3 Bir dahakine çalarken diğerlerini de duymak istiyorum.
+b95ab4f039 Yarın tutmayan yerlerden mi başlasak?
+699fd84351 Provada yaptığınız kaybolmaz. Sahneye alıştıkça ortaya çıkar.
+133fac7c04 O zaman çok daha sık sahneye çıkmak istiyorum.
+ccc378bbc0 O zaman yarın hep birlikte dinleyelim. Güzel yerler de vardı.
+ed3a2dbf43 Hep birlikteysek korkutucu değil.
+6fd861eac1 Biri bana sizi yine dinlemeye geleceğini söyledi.
+e7b2d91d84 Gerçekten mi? O zaman bir dahakine başım dik çalacağım.
+f89d96bd9c Vardı. Dinlerken nefesimi tuttum.
+2148caf7f5 O hissi sonuna kadar sürdürebilmek istiyorum.
+ca16bed19b Bir sonraki konseri bu istek yaratır. Neyi düzeltmek istersiniz?
+0dfb17836c Telaşla hızlandığımız yeri. Bir dahakine sakin sakin.
+643caf863c Bitince salon sessizleşti. Demek onlara ulaştı.
+76337d7e6d O sessizlikte kalbim küt küt attı. Sonra gelen alkış ne güzeldi!
+0460cacf78 Dinleyiciler bizi sallanarak dinliyordu.
+b71b02dcf1 Bunu fark ettiysen, artık çevrene bakabiliyorsun demektir.
+20e6f3d9ca Aa, ben sadece notalara baktım. Bir dahakine salona da bakacağım.
+8438c72aa0 Ben de öyle düşündüm. Çalıştığınız her şey duyuldu.
+56a536a6f1 O zaman hatıra fotoğrafı çekilelim! Hep birlikte!
+2db06ae31c Gördüm. Öyle mutlu dinliyordu ki.
+8494eef7d4 Benim ailem de geldi. Eve gidince nasıl bulduklarını soracağım.
+ea5044d097 Yanındakini duyunca insan daha rahat çalıyor.
+02cebaeafa Alkışlar bir türlü bitmedi.
+6955ee40bc Uzundu, değil mi? Hepsi de sizin içindi.
+56ed967b64 O alkışı bir daha duymak istiyorum. Sıradaki konser ne zaman?
+d7dc8b84d2 O, birlikte geçirdiğiniz zamanın sesi. İyi saklayın.
+e6884e951d Tamam. Eve giderken yol boyu mırıldanırım herhalde.
+6823501e48 Benim de. Dinlerken içim doldu.
+89bd15a32c Hocam, yoksa ağlıyor musunuz?
+521a64720c ...Yakalandım. Bu güzel konser için teşekkürler.
+ba6470300d Beni en çok bu sevindirir. Bu bandoyu hep birlikte kurdunuz.
+4bc63bbb44 Herkesle daha uzun süre çalmak istiyorum!
+3bf8594e55 Zaman durmadığı için bugün bir hazineye dönüşecek.
+6ddda28b97 O zaman unutmadan kaydı dinleyelim!
+7e8e86d98c Dümdüz en arka sıraya kadar ulaştı.
+917e2c39cc Yakındaydım, duyunca ben de coşup çaldım.
+6cbaffb9d8 Çalarken yüzün çok güzeldi. Her günkü çalışma güvene dönüştü.
+1e4b012149 Ne güzel. Bir gün ben de öyle çalmak istiyorum.
+425d78726c Bir baktım parça bitmiş. Daha çalmak isterdim.
+5b5b509c21 Özgürce şarkı söylüyordun. Dinlemesi çok keyifliydi.
+99ab83eecf O sesi duyunca hepimiz coşkuyla çaldık.
+9eff0dc0b3 Özür dilemene gerek yok. Benim de bacaklarım titriyordu.
+b6a6d15c3c Lütfen özür dileme. Sesin gayet iyi duyuluyordu.
+cfa8091b3d Zor anda birbirine destek olmak, birlikte çalmanın güzelliği bu.
+7b0b2a7564 Bir dahakine ben zorlanırsam sen bana yardım et, olur mu?
+3e023eec4d O derin nefesi hep birlikte almak istiyorum.
+842073e93a Okundu. Kendi kulağımla duydum. Tebrikler!
+83140146df Demek rüya değil...! Yarın yine prova var!
+0876afd7cb Evet. Bu ekiple, daha büyük bir sahneye.
+b2d215495b Sıradaki salonu da sesimizle dolduralım!
+c5ffd88a6b Elim hâlâ acıyor. ...Ama çok mutluyum!
+9b3a06f731 Demek o uykulu sabah provaları boşuna değilmiş.
+ee916273ec Gülmek de serbest, ağlamak da. Bugün doyasıya sevinin.
+8555231a33 O zaman ağlaya ağlaya fotoğraf çekilelim!
+0a5cfceb09 Belgeye azıcık dokunabilir miyim?
+443fe67abb Tabii. Sırayla hepimiz tutalım.
+77e507eda1 Sandığımdan hafifmiş. ...Ama bir yandan da çok ağır.
+9ea0d82cb3 Evet. Bir dahakine hep birlikte daha uzun süreceğiz.
+d48fb46a82 Bir adımın ağırlığını, buraya kadar geldiğiniz için biliyorsunuz.
+d643d50ebc Ama altın altındır, değil mi? Sevinebiliriz, değil mi?
+1ecde800c8 Elbette. Başınız dik, sevinin.
+539e1c9904 Seçilenler açıklanırken ellerimi hiç ayırmadım.
+fd61aed130 Ben de. Adımız okunmasa da altınınız kaybolmaz.
+f6fc690881 Doğru. Bu belgeyi müzik odasının en güzel yerine asalım.
+ed13abbcc4 İkisi de gerçek. O gümüş belgeyi gururla götürün.
+20dc446cf6 Tamam. Sevinçli yanını da unutmayacağım.
+e9ef7dba73 Ben! ...Aa, herkes kaldırmış.
+0a947e2550 Güzel. Bugünkü ses, gelecek yılın başlangıcı.
+31b3b357f3 Gelecek yıl altın belgeyi götürmek istiyorum!
+d2ec7a610a ...Bir dahakine sevinçten ağlamak istiyorum.
+d3b6640f8a Tamam. Kapıyı açıp sizi bekleyeceğim.
+102918b6e7 Ben de gelirim. İki kişi olunca birlikte çalabiliriz.
+ed34b9ff2f Bunu söylemen bile beni mutlu ediyor. Sağ ol.
+4ab3bbe040 Ne iyi arkadaşlarsınız. Bugünkü müzikte de duyuluyordu.
+4bca5cc6ef Bitmesini istemiyorsanız, güzel üç yıl geçti demektir.
+d4bbf5aacd Yine müzik odasına gelin. Sizinle yine çalmak istiyoruz.
+8d2513b0c9 Ben de unutmayacağım. Üçüncü sınıflar, her şey için teşekkürler.
+45eaa5420b Sizinle aynı manzarayı görebildiğimize sevindim.
+0e87b49aee Evet. İlk sesinizi de bugünkünü de hatırlıyorum.
+62906227da Siz de bir zamanlar kötü müydünüz? Biraz cesaret geldi.
+0cd1b0699f Oysa ağlamamaya karar vermiştim.
+75022ba9d3 Jüri entonasyondan söz etti. Akortla başlayalım.
+d2cc987564 Jüri ritimden söz etti. Metronomla çalışalım.
+6f90729124 Jüri tondan söz etti. Uzun sesleri özenle çalalım.
+5f8b5c1924 Jüri ifadeden söz etti. Cümle çalışmasında söyleyişimizi birleştirelim.
+7b46787df6 Jüri okumadan söz etti. Zor ölçüleri yavaşça tekrarlayalım.
+12bbaa6d5c Jüri dengeden söz etti. Provada çevremizdeki sesleri iyi dinleyelim.
+91823382b2 Jüri melodiden söz etti. Provada onu desteklemeyi çalışalım.
+2117ecad58 Sıradaki prova için

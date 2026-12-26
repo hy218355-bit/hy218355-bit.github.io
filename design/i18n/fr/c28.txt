@@ -37,50 +37,20 @@ ce242fbe9e Mes mains ont tremblé jusqu'au bout.
 a364293058 Cette vue, je ne l'oublierai jamais.
 e0358476f3 Même quand on jouait mal, tout menait ici.
 fb8751178d J'ai trop tenu la dernière note. Je ne voulais pas que ça finisse.
-93fbc91df6 Demain aussi, on se retrouve en salle de musique ?
 087d105d2b Un jour, je veux une salle pleine qui applaudit.
-a43a3b0701 On prend une photo ! Tous ensemble !
-b44a857ba8 Une glace tous ensemble sur le chemin du retour ?
-fec185effb C'est quand, la prochaine ? J'ai trop hâte.
-1b4ef46ad2 Oui. ...La prochaine fois, je veux finir avec le sourire.
-900c7a68e6 On peut le retravailler juste une fois ?
-a5614312d2 Tous ensemble, je crois qu'on peut faire plus.
-145da20dee T'inquiète. La prochaine fois, je serai juste à côté.
-889a8ac544 Mes jambes tremblaient aussi. Pareil que toi.
-767dbc29a5 Quel bonheur de vous entendre jouer à côté de moi.
 49beb46a6a Ne pleurez pas, s'il vous plaît. ...On va pleurer aussi.
 cd45be8167 Votre son, on le garde précieusement.
-6fd62b8ad8 Votre première scène ! C'est ici que tout commence.
-d8e80382b9 Même les notes tremblantes étaient sincères. J'ai aimé ce concert.
-aef1646ded Personne ne s'est arrêté jusqu'au bout. Rentrez la tête haute.
-3c9119d6bb Même les mauvais jours, on avance. Relevez la tête.
 1f89e1d924 Si ça vous fait rager, la prochaine fois sera différente.
-976b7bc325 Gardons ensemble le son d'aujourd'hui. Un jour, on en rira.
-5c7cef5d84 Vous avez vu le visage du public ? Vous les avez touchés.
-eb26f164ef Encore un petit effort et ce sera bien mieux. Vous y êtes presque.
-10cd10a693 À certains moments, vous étiez vraiment ensemble. Cherchons-en d'autres.
-038b91f06c C'était un plaisir à écouter. Vos visages étaient magnifiques.
-945389a127 Ils ont applaudi longtemps, hein ? C'était pour vous.
 57b019530f Sur scène, vous vous écoutiez vraiment. Ça m'a rendue heureuse.
-8050755e27 J'ai le cœur tout plein. Merci.
-466380b01e Ce son, c'est tout le temps passé ensemble.
-7ec4a4a255 Je n'ai rien à ajouter. ...Je peux pleurer un peu ?
 33e5d1b6ab Ce n'est rien. Tu avais peur, et tu étais quand même sur scène. C'est ça, le courage.
 56cfb3dc59 Le trac vient parce que ça compte pour toi. La prochaine fois, on respirera ensemble.
-f84cd1438b Félicitations ! On va encore jouer tous ensemble.
 f73e6dc97d Vos visages quand on nous a appelés, je ne les oublierai jamais. Scène suivante !
 cfdd84a2f0 Félicitations pour l'or ! Chacune de vos journées s'entendait.
-ca36a08915 Vous avez le droit de sourire. Aujourd'hui, on fête ça.
 cd809be58d C'est l'or. Mais ça fait mal aussi, non ? Gardez ce sentiment comme un trésor.
-3cf92eca40 À un pas de la qualification. Ce pas, confions-le à ceux que vous deviendrez.
-d44bfb4bb9 Rapportez cet argent avec fierté. Ce que vous avez senti est bien réel.
 5dabf27268 Ceux que ça fait rager, levez la main. ...Moi aussi. On recommence.
-4d42c019c8 C'est le bronze, mais vous brilliez sur scène.
 f4036f2e87 Vous pouvez pleurer. Votre son en sera plus fort.
-3a5165b303 Mettez ce que vous ressentez dans la première note de demain.
 8b04f05f6b Bravo pour ces trois ans. J'ai été heureuse d'être votre professeure.
 6bd06cd42f Personne n'a bougé avant la fin de la dernière note. Je ne l'oublierai pas.
-f52aac94b3 Bravo aux troisième année. Les plus jeunes ont reçu votre son.
 5cef6093da Commencez la prochaine séance par l'accordage. Quand la hauteur est juste, tout résonne autrement.
 72719a9e65 Écoutez bien votre voisin. La justesse commence par l'oreille.
 a41e519e19 Faites du métronome un ami. Bien en rythme, on sonne tout de suite mieux.
@@ -102,3 +72,99 @@ fa42253192 Voici votre premier concert.
 7fd4dd3df2 Ce n'est pas grave si ce n'est pas encore ensemble. Faites entendre votre son aux nouveaux.
 97061279b7 Après le concert
 0402796a10 Mme Asano
+e399099922 Tu tremblais, mais ton son a tenu jusqu'au bout. Beau premier concert.
+0cd6e943f8 Moi aussi, j'avais les genoux qui tremblaient. Mais je veux recommencer !
+80cfa3e5f0 Ces applaudissements, c'est votre son qui les a gagnés.
+beaadb8695 Tu as repris tout de suite. Ne pas s'arrêter, c'est ça le plus fort.
+600be983f7 Moi aussi, j'ai plein de choses à corriger. On se retrouve demain en salle de musique ?
+301cb87a82 À peine commencé, c'était déjà fini.
+cace808431 C'est passé vite, hein ? C'est que tu étais à fond dedans.
+97f362cec3 La prochaine fois, je veux écouter les autres en jouant.
+b95ab4f039 Et si demain on commençait par ce qui n'allait pas ensemble ?
+699fd84351 Ce que vous savez faire en répétition ne se perd pas. Avec l'habitude, ça sortira.
+133fac7c04 Alors je veux monter sur scène bien plus souvent.
+ccc378bbc0 Alors écoutons-le tous ensemble demain. Il y avait aussi de bonnes choses.
+ed3a2dbf43 Si on est tous là, ça ne fait plus peur.
+6fd861eac1 Quelqu'un m'a dit qu'il reviendrait vous écouter.
+e7b2d91d84 C'est vrai ? Alors la prochaine fois, je jouerai la tête haute.
+f89d96bd9c Oui. En l'entendant, j'ai retenu mon souffle.
+2148caf7f5 J'aimerais qu'on garde cette sensation jusqu'à la fin.
+ca16bed19b C'est cette envie qui prépare le prochain concert. Que voulez-vous corriger ?
+0dfb17836c Le passage où on a accéléré de panique. La prochaine fois, dans le calme.
+643caf863c À la fin, la salle est restée silencieuse. La preuve que ça les a touchés.
+76337d7e6d Dans ce silence, mon cœur battait fort. Et puis les applaudissements, quel bonheur !
+0460cacf78 Le public se balançait en nous écoutant.
+b71b02dcf1 Si tu l'as vu, c'est que tu arrives maintenant à regarder autour de toi.
+20e6f3d9ca Ah bon ? Je n'ai vu que ma partition. La prochaine fois, je regarderai la salle.
+8438c72aa0 Je me suis dit la même chose. Tout votre travail s'entendait.
+56a536a6f1 Alors on fait une photo souvenir ! Tout le monde !
+2db06ae31c Je l'ai vue. Elle vous écoutait d'un air si heureux.
+8494eef7d4 Ma famille était là aussi. En rentrant, je leur demanderai leur avis.
+ea5044d097 Quand on entend son voisin, on joue plus tranquillement.
+02cebaeafa Les applaudissements n'en finissaient pas.
+6955ee40bc C'était long, oui. Et tout était pour vous.
+56ed967b64 Je veux réentendre ces applaudissements. C'est quand, le prochain concert ?
+d7dc8b84d2 C'est le son du temps passé ensemble. Prenez-en soin.
+e6884e951d Oui. Je crois que je vais chantonner jusqu'à la maison.
+6823501e48 Moi aussi. J'avais le cœur plein en vous écoutant.
+89bd15a32c Madame, vous ne pleurez pas, quand même ?
+521a64720c ...Démasquée. Merci pour ce beau concert.
+ba6470300d Rien ne me fait plus plaisir. Cet orchestre, vous l'avez construit ensemble.
+4bc63bbb44 Je veux encore jouer longtemps avec tout le monde !
+3bf8594e55 C'est parce que le temps passe qu'aujourd'hui devient un trésor.
+6ddda28b97 Alors écoutons l'enregistrement avant d'oublier !
+7e8e86d98c Ça portait tout droit jusqu'au dernier rang.
+917e2c39cc J'étais juste à côté, et ça m'a donné envie de tout donner aussi.
+6cbaffb9d8 Tu avais un si beau visage en jouant. Le travail quotidien t'a donné confiance.
+1e4b012149 Quelle chance. Un jour, j'aimerais jouer comme ça.
+425d78726c D'un coup, le morceau était fini. J'aurais voulu jouer encore.
+5b5b509c21 Tu chantais librement. C'était un plaisir à écouter.
+99ab83eecf On entendait ce son, alors on a tous osé jouer à fond.
+9eff0dc0b3 Pas besoin de t'excuser. Moi aussi, j'avais les jambes qui tremblaient.
+b6a6d15c3c Ne t'excuse pas, s'il te plaît. On t'entendait très bien.
+cfa8091b3d Se soutenir quand ça va mal : c'est ce qu'il y a de beau dans l'orchestre.
+7b0b2a7564 La prochaine fois que ça m'arrive, tu m'aides, d'accord ?
+3e023eec4d Cette grande respiration, faisons-la tous ensemble.
+842073e93a Oui, on vous a appelés. Je l'ai entendu de mes oreilles. Félicitations !
+83140146df Alors ce n'est pas un rêve... ! Demain, on reprend les répétitions !
+0876afd7cb C'est ça. Tous ensemble, vers une scène plus grande.
+b2d215495b Dans la prochaine salle aussi, faisons tout résonner !
+c5ffd88a6b J'ai encore mal à cette main. ...Mais quel bonheur !
+9b3a06f731 Alors, ces matins de répétition à moitié endormis, ça servait vraiment.
+ee916273ec Vous pouvez rire ou pleurer. Aujourd'hui, réjouissez-vous à fond.
+8555231a33 Alors on fait la photo en pleurant !
+0a5cfceb09 Je peux toucher le diplôme, juste un peu ?
+443fe67abb Bien sûr. Tenons-le chacun à notre tour.
+77e507eda1 C'est plus léger que je pensais. ...Et pourtant, ça pèse très lourd.
+9ea0d82cb3 Oui. La prochaine fois, on fera durer ça plus longtemps, ensemble.
+d48fb46a82 Si vous sentez le poids d'un pas, c'est que vous êtes arrivés jusqu'ici.
+d643d50ebc Mais l'or, c'est l'or, non ? On a le droit d'être heureux ?
+1ecde800c8 Bien sûr. Tête haute, et réjouissez-vous.
+539e1c9904 Pendant l'annonce des qualifiés, j'ai gardé les mains jointes.
+fd61aed130 Moi aussi. Même sans être appelés, votre or ne disparaît pas.
+f6fc690881 C'est vrai. Accrochons ce diplôme au meilleur endroit de la salle de musique.
+ed13abbcc4 Les deux sont vrais. Rapportez ce diplôme d'argent avec fierté.
+20dc446cf6 Oui. Je garderai aussi la partie joyeuse en mémoire.
+e9ef7dba73 Moi ! ...Ah, tout le monde l'a levée.
+0a947e2550 Bonne idée. Le son d'aujourd'hui, c'est le départ de l'an prochain.
+31b3b357f3 L'an prochain, je veux rapporter le diplôme en or !
+d2ec7a610a ...La prochaine fois, je veux pleurer de joie.
+d3b6640f8a D'accord. J'ouvrirai la porte et je vous attendrai.
+102918b6e7 Je viens aussi. À deux, on peut jouer ensemble.
+ed34b9ff2f Rien que de t'entendre dire ça, ça me touche. Merci.
+4ab3bbe040 Vous êtes de bons camarades. Ça s'entendait aussi aujourd'hui.
+4bca5cc6ef Si vous ne voulez pas que ça finisse, c'est que ces trois ans étaient beaux.
+d4bbf5aacd Revenez en salle de musique, s'il vous plaît. On veut rejouer avec vous.
+8d2513b0c9 Moi non plus. Aux troisième année : merci pour tout.
+45eaa5420b Quel bonheur d'avoir pu voir la même chose que vous.
+0e87b49aee Oui. Je me souviens de votre premier son, et de celui d'aujourd'hui.
+62906227da Même vous, vous jouiez mal au début ? Ça me donne du courage.
+0cd1b0699f Je m'étais pourtant promis de ne pas pleurer.
+75022ba9d3 Le jury a parlé de la justesse. Commençons par l'accordage.
+d2cc987564 Le jury a parlé du rythme. Travaillons avec le métronome.
+6f90729124 Le jury a parlé du timbre. Soignons bien les sons filés.
+5f8b5c1924 Le jury a parlé de l'expression. Accordons notre phrasé pendant le travail des phrases.
+7b46787df6 Le jury a parlé de la lecture. Répétons lentement les mesures difficiles.
+12bbaa6d5c Le jury a parlé de l'équilibre. En répétition, écoutons bien les sons autour de nous.
+91823382b2 Le jury a parlé de la mélodie. En répétition, apprenons à la soutenir.
+2117ecad58 Pour la prochaine répétition
