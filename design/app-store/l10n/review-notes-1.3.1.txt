@@ -1,0 +1,30 @@
+16の言語で遊べる高校吹奏楽部育成ゲームです（はじめての起動時に言語を選び、日誌の設定でいつでも変えられます）。広告・アカウント登録はありません。ゲーム本体・楽器の録音音源・フォント・案内をアプリに同梱し、オフラインで遊べます。
+
+【全曲パック（非消耗型・480円）】自由曲は「天国と地獄」「威風堂々」「カノン」の3曲を無料で選べます。ほかの曲は、選曲の画面で鍵のボタン「全曲パック」を押すと、カードの中に購入のボタンと「買ったものを復元」が出ます。鍵のついた曲の前にも、同じ購入・復元のボタンがある全曲パックの案内カードがあります。「日誌」→「設定」→「全曲パック」からも購入・復元できます。課題曲、お手本の試聴、ほかの遊びはすべて無料です。1.2より前の版をダウンロードした利用者は、購入しなくても全曲を選べます（新しくインストールした審査用の端末では鍵が付きます）。
+
+【Game Center】ゲーム内の実績23個をGame Centerにも報告します。サインインの画面は、「日誌」→「実績」の「Game Centerで見る」を押したときだけ出ます。
+
+初回は、言語を選び、タイトル画面の「はじめる」を押してください。副顧問の案内に従って楽器を決め、曲を聴いて選び、1週間の練習を進めてから「合奏」を開いてください。「いまの音で合奏」で演奏を聴けます。「指揮する」ではタップでテンポを出して演奏できます。案内はスキップでき、「日誌」→「設定」→「朝野先生のはじめての案内」から再開できます。
+
+「録音」はマイク録音ではなく、ゲームが生成した演奏の記録です。「保存」では端末内で音声を生成してOSの共有シートを開きます。マイクへのアクセスは要求しません。演奏中は画面の自動ロックを抑えます。
+
+セーブは端末内に保存します。ポリシー・利用規約・サポート・素材の出典は「日誌」→「設定」の最後の「このアプリについて」からオフラインで確認できます。
+
+登場人物は架空の高校生で、部活に加えて告白・交際・失恋などの短い会話があります。他の利用者とのチャットや投稿はありません。
+
+【利用状況の記録】1.2.3から、iPhone・iPadアプリは名前のつかない利用状況（起動、進んだ年月と場面、離れた画面、全曲パックの案内の表示と購入ボタンの結果）を解析サービスPostHogへ送ります。部員の名前・セーブ・録音・広告用の識別子は送らず、トラッキングもしないため、App Tracking Transparencyの許可は求めません。日誌の「設定」の「利用状況を送る」でいつでも止められます。
+
+【1.3.1で足したもの】「日誌」→「設定」に、App Storeのレビューを書く画面を開く「App Storeで評価する」と、端末のメールを開く「ご意見を送る」を足しました。どちらも利用者が自分で押したときだけ開き、見返りはありません。
+
+English review guide:
+The app is available in 16 languages. Choose one on first launch, or change it anytime in Journal > Settings. Then tap Start on the title screen. Start with five beginners, assign their instruments, choose a piece and practice for one week. Open Rehearse and tap Play band to hear them. Conduct lets you set the tempo by tapping. The guide can be skipped and reopened from Journal > Settings.
+
+In-app purchase (All Pieces Pack, non-consumable): three free pieces (Can-Can, Pomp and Circumstance, Canon) can be chosen at no cost. On the piece selection screen, tap the lock button "All Pieces Pack" on any other piece to show Buy and Restore Purchase inside the card. An All Pieces Pack card above the locked pieces has the same Buy and Restore Purchase buttons. Journal > Settings > All Pieces Pack has the same buttons. Set pieces, previews and all other features stay free. Players who downloaded a version before 1.2 keep every piece without buying; a fresh install for review shows the locks.
+
+Game Center: the 23 in-game achievements are also reported to Game Center. The sign-in screen appears only when you tap "View in Game Center" under Journal > Achievements.
+
+The game runs offline, with no ads or account registration. Recordings are generated game performances, not microphone recordings. Exporting audio opens the iOS share sheet. The app never requests microphone access. Privacy, terms, support and full credits are available offline under Journal > Settings > About this app. The fictional high school students have brief conversations about dating, confessions and breakups. There is no user-to-user chat or posting.
+
+Usage analytics: from 1.2.3 the iPhone/iPad app sends anonymous usage events (app opened, in-game year/month and scene, the screen when leaving, All Pieces Pack offer views and purchase button results) to PostHog. No names, save data, recordings or advertising identifiers are sent and nothing is used for tracking, so the app does not show the App Tracking Transparency prompt. Players can turn it off anytime in Journal > Settings > "Send usage data".
+
+New in 1.3.1: Journal > Settings has a link that opens the App Store review page and a link that opens the Mail app for feedback. Both open only when the player taps them, and nothing is offered in return.
