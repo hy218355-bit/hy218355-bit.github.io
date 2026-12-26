@@ -53,7 +53,7 @@ ab0a66d0cd 公开时的标注示例：Weresax — Karoryfer Samples / via tonejs
 11985b2c04 会场的混响·音效
 96d9ec89a8 会场的混响根据房间的尺寸和材质，用pyroomacoustics（MIT License）计算而成。该库本身并未内置在应用中。掌声和部分音效是为本作品合成的。
 e438a84e64 图画·图标
-226715d9b1 100名社员候选、朝野老师和音乐教室，是为本作品用图像生成工具制作的虚构图画。应用图标、乐器和界面内的图标为自制。未使用其他作品的图像作为素材。
+a23d395587 100名社员候选、朝野老师和音乐教室，是为本作品用图像生成工具制作的虚构图画。音乐教室里的圆号由Wikimedia Commons的照片“French horn blue background”（CupcakePerson13，CC0 1.0）加工而成。应用图标、乐器和界面内的图标为自制。除此之外，未使用其他作品的图像。
 f4d3dab8e0 字体
 73ee9af893 依照SIL Open Font License 1.1内置了Zen Kaku Gothic New、Klee One、Dela Gothic One、Share Tech Mono，并精简为所用的字符。著作权声明和许可全文刊载于下方。
 2bc4b0e4ef 社团日志

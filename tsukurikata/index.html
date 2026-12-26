@@ -2119,13 +2119,13 @@ html:not([lang="ja"]) .chg-row .nm{min-width:0;line-height:1.25;overflow-wrap:an
 html:not([lang="ja"]) .grk{white-space:normal}
 html:not([lang="ja"]) :is(.asg-actions,.ens-actions,.plan>.transport,.result-actions) .btn{min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.25}
 #prefLanguage{flex-wrap:wrap;gap:6px}#prefLanguage button{min-height:44px;font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif}
-/* タイトル画面：夕方の音楽室に、いまの部員が並ぶ。ライトもダークも同じ色 */
+/* タイトル画面：夕方の音楽室と、いすに置いたホルン。ライトもダークも同じ色 */
 html.boot :is(.app,.tabbar,.mini){visibility:hidden}
 .title-screen{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:calc(26px + env(safe-area-inset-top,0px)) max(24px,env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) max(24px,env(safe-area-inset-left,0px));overflow:hidden;background:var(--scene);color:var(--scene-ink)}
 .title-screen[open]{display:grid;grid-template:auto minmax(0,1fr) auto/minmax(0,1fr)}
 .title-screen::backdrop{background:var(--scene)}
 .title-room,.title-dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.title-room{inset:0 0 auto;height:78%;background:url(img/music-room.webp) 92% 0/max(100%,139dvh) auto no-repeat;-webkit-mask-image:linear-gradient(color-mix(in srgb,#000 30%,transparent),#000 48%,#000 78%,transparent);mask-image:linear-gradient(color-mix(in srgb,#000 30%,transparent),#000 48%,#000 78%,transparent)}
+.title-room{inset:0 0 auto;height:78%;background:url(img/music-room.webp) 87% 0/max(100%,139dvh) auto no-repeat;-webkit-mask-image:linear-gradient(color-mix(in srgb,#000 30%,transparent),#000 48%,#000 78%,transparent);mask-image:linear-gradient(color-mix(in srgb,#000 30%,transparent),#000 48%,#000 78%,transparent)}
 .title-name{position:relative;margin:0;font:400 clamp(44px,14.6vw,96px)/1.14 "Dela Gothic One",var(--f-body);letter-spacing:.01em;color:var(--room-ink);text-shadow:0 2px 18px var(--scene);outline:none}
 .title-name>span{display:block}
 html:not([lang="ja"]) .title-name{font:800 clamp(38px,13.6vw,92px)/1.08 var(--f-body);letter-spacing:-.01em;text-wrap:balance;overflow-wrap:anywhere}
@@ -2289,7 +2289,7 @@ html:not([lang="ja"]) .title-name{font:800 clamp(38px,13.6vw,92px)/1.08 var(--f-
 <!-- アプリの案内：build_legal.py で生成 -->
 <details class="legal-info" id="appInfo"><summary>このアプリについて</summary>
 <p class="legal-meta">吹奏楽部のつくりかた · バージョン 1.3.1 · © Yu Studio</p>
-<details class="legal-document" id="legal-privacy"><summary>プライバシーポリシー</summary><div class="legal-body"><p class="legal-meta">更新日：2026-12-25 · 運営者：Yu Studio</p>
+<details class="legal-document" id="legal-privacy"><summary>プライバシーポリシー</summary><div class="legal-body"><p class="legal-meta">更新日：2026-12-26 · 運営者：Yu Studio</p>
 <p>遊んだ記録は、端末と自分のiCloudに保存します。開発者には届きません。広告・追跡・アカウント登録はありません。アプリ版だけ、名前のつかない利用状況を送ります（設定で止められます）。</p>
 <section><h3>対象と運営者</h3><p>「吹奏楽部のつくりかた」のiPhone・iPadアプリとWeb版について、運営者 Yu Studio が情報の取り扱いを説明します。</p></section>
 <section><h3>ゲーム内の情報</h3><p>部員の名前（変更した名前を含む）・練習・結果・演奏の記録と設定、初回案内の進み具合を、遊びを続けるために端末に保存します。これらの記録を開発者のサーバーへ送ることはありません。氏名・住所・位置情報・広告用の識別子をゲームから取得せず、広告やトラッキング用のSDKも使いません。</p></section>
@@ -2302,7 +2302,7 @@ html:not([lang="ja"]) .title-name{font:800 clamp(38px,13.6vw,92px)/1.08 var(--f-
 <section><h3>お問い合わせの情報</h3><p>メールでお送りいただいたメールアドレス・本文・添付ファイルは、回答と不具合の確認に利用します。メールの送受信・保存にはGmailを利用します。対応に必要な期間保管し、不要になった情報を削除します。法令に基づく場合を除き、本人の同意なく広告利用や第三者への提供はしません。削除などのご相談も下記窓口で受け付けます。実名やセーブの送付は必須ではありません。</p></section>
 <section><h3>子どもの利用と変更</h3><p>ゲームは年齢をたずねず、名前や連絡先を集めません。上の「利用状況の記録」は、誰のものか分からない形で送り、設定で止められます。お問い合わせに個人情報を含める際は、保護者の方と相談してください。情報の扱いを変える場合は、本ページとアプリ内の案内を更新します。</p></section>
 <section><h3>お問い合わせ</h3><p>運営者：Yu Studio<br>窓口：<a href="mailto:hy218355@gmail.com?subject=%E5%90%B9%E5%A5%8F%E6%A5%BD%E9%83%A8%E3%81%AE%E3%81%A4%E3%81%8F%E3%82%8A%E3%81%8B%E3%81%9F">hy218355@gmail.com</a></p></section></div></details>
-<details class="legal-document" id="legal-terms"><summary>利用規約</summary><div class="legal-body"><p class="legal-meta">更新日：2026-12-25 · 運営者：Yu Studio</p>
+<details class="legal-document" id="legal-terms"><summary>利用規約</summary><div class="legal-body"><p class="legal-meta">更新日：2026-12-26 · 運営者：Yu Studio</p>
 <p>安心して遊んでもらうための、利用とデータについての案内です。</p>
 <section><h3>対象</h3><p>Yu Studio が提供する「吹奏楽部のつくりかた」に適用します。App Storeから入手したアプリの使用許諾には、Appleの標準使用許諾契約も適用されます。本案内はそれに代わる独自のEULAではありません。<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noreferrer">Appleの標準使用許諾契約（外部サイト）</a>。</p></section>
 <section><h3>遊び方と料金</h3><p>アカウント登録と広告はありません。自由曲は3曲を無料で選べ、「全曲パック」（アプリ版だけ・1回の買い切り）を買うと、すべての曲から選べます。購入・支払い・返金はAppleが取り扱います。アプリ版のゲームは通信なしで遊べます（買う・復元するときはApp Storeと通信します）。Web版の表示、メールや外部サイト、ファイルの共有に必要な通信料などは利用者の負担です。</p></section>
@@ -2312,7 +2312,7 @@ html:not([lang="ja"]) .title-name{font:800 clamp(38px,13.6vw,92px)/1.08 var(--f-
 <section><h3>データを守るために</h3><p>進み具合は端末に保存します。削除・端末の故障・ブラウザのデータ消去などで失われる場合があります。日誌の「セーブの書き出し・読み込み」から、ときどき別の場所へ控えを保存してください。すべての端末での動作やデータの復元は保証できません。</p></section>
 <section><h3>更新と責任</h3><p>不具合の修正などで機能・表示・内容を更新する場合があります。重要な変更はアプリ内やサポートページでお知らせします。運営者の故意・重大な過失による責任や、消費者契約法その他の法令で免除・制限できない責任を免除するものではありません。法令上認められた利用者の権利を妨げません。</p></section>
 <section><h3>準拠法・お問い合わせ</h3><p>日本法に従って解釈します。ご不明な点は Yu Studio（<a href="mailto:hy218355@gmail.com?subject=%E5%90%B9%E5%A5%8F%E6%A5%BD%E9%83%A8%E3%81%AE%E3%81%A4%E3%81%8F%E3%82%8A%E3%81%8B%E3%81%9F">hy218355@gmail.com</a>）へご連絡ください。情報の取り扱いはプライバシーポリシーをご覧ください。</p></section></div></details>
-<details class="legal-document" id="legal-support"><summary>サポート・お問い合わせ</summary><div class="legal-body"><p class="legal-meta">更新日：2026-12-25 · 運営者：Yu Studio</p>
+<details class="legal-document" id="legal-support"><summary>サポート・お問い合わせ</summary><div class="legal-body"><p class="legal-meta">更新日：2026-12-26 · 運営者：Yu Studio</p>
 <p>困ったときの確認方法と、お問い合わせ先です。</p>
 <section><h3>お問い合わせ</h3><p>運営者：Yu Studio<br>窓口：<a href="mailto:hy218355@gmail.com?subject=%E5%90%B9%E5%A5%8F%E6%A5%BD%E9%83%A8%E3%81%AE%E3%81%A4%E3%81%8F%E3%82%8A%E3%81%8B%E3%81%9F">hy218355@gmail.com</a><br>ご利用の機種・OSのバージョン・起きたこと・直前の操作を、分かる範囲でお知らせください。実名やセーブの送付は必須ではありません。添付画像には個人情報が写らないようにしてください。返信までお時間をいただく場合があります。メールアプリの設定と通信が必要です。</p></section>
 <section><h3>音が出ない・小さい</h3><p>端末とイヤホンの音量、Bluetoothなどの出力先を確かめてください。アプリ版は消音モードでも音が出ます。合奏に「読み直す」が出ている場合は試してください。改善しなければ、一度停止してアプリを開き直してください。</p></section>
@@ -2321,13 +2321,13 @@ html:not([lang="ja"]) .title-name{font:800 clamp(38px,13.6vw,92px)/1.08 var(--f-
 <section><h3>演奏を書き出したい</h3><p>本番の結果や合奏の録音一覧の「保存」を使います。アプリ版は通常m4a、変換できないときはWAVで書き出します。Web版はWAVです。保存先や送信先は共有画面で選べます。マイクで録音する機能ではありません。</p></section>
 <section><h3>データを消したい</h3><p>アプリ版はiOSの設定の「Appを削除」、Web版はブラウザのサイトデータを削除します。消す前に必要なセーブを書き出してください。書き出したファイルやOSのバックアップは別に管理してください。「新しい部」で始め直しても、画面設定などは残ります。<br>アプリを消しても、iCloudのセーブは残ります。消すときは、先に日誌の「設定」でオフにするか、iOSの設定のiCloudの画面から消してください。</p></section>
 <section><h3>料金・通信について</h3><p>広告とアカウント登録はありません。アプリ版はすべての曲・音源を同梱しています。自由曲は3曲を無料で選べ、日誌の「全曲パック」から買うと、すべての曲から選べます（同じ場所で購入を復元できます）。前のバージョンから遊んでいる人は、そのまますべての曲を選べます。メールや外部サイト・共有先を使うときは通信する場合があります。<br>アプリ版は、名前のつかない利用状況を送ります。日誌の「設定」で止められます。</p></section></div></details>
-<details class="legal-document" id="legal-credits"><summary>クレジット・ライセンス</summary><div class="legal-body"><p class="legal-meta">更新日：2026-12-25 · 運営者：Yu Studio</p>
+<details class="legal-document" id="legal-credits"><summary>クレジット・ライセンス</summary><div class="legal-body"><p class="legal-meta">更新日：2026-12-26 · 運営者：Yu Studio</p>
 <p>音楽・楽器の録音・絵・文字の出典です。</p>
 <section><h3>音楽</h3><p>原曲は、ドヴォルザーク《新世界より》第2楽章、ベートーヴェン「歓喜の歌」、オッフェンバック「天国と地獄」、エルガー「威風堂々」、ヴェルディ「凱旋行進曲」、ヘンデル「見よ、勇者は帰る」、ホルスト「木星」、ブラームス「ハンガリー舞曲第5番」、チャイコフスキー「花のワルツ」・《白鳥の湖》より「情景」、ロッシーニ「ウィリアム・テル」序曲、ビゼー《カルメン》前奏曲、ワーグナー「ワルキューレの騎行」、ヴィヴァルディ「春」、パッヘルベル「カノン」、ビゼー《アルルの女》第2組曲より「メヌエット」、グルック「精霊の踊り」、スーザ「星条旗よ永遠なれ」、ホルスト「吹奏楽のための第1組曲」より「シャコンヌ」、ボロディン「ダッタン人の踊り」、グリーグ「山の魔王の宮殿にて」、サティ「ジムノペディ」第1番、ヘンデル「ハレルヤ」、モーツァルト「アイネ・クライネ・ナハトムジーク」・「トルコ行進曲」・「怒りの日」、ベートーヴェン「運命」。パブリックドメインの総譜をもとに本作品用の吹奏楽へ編曲し、一部はPDMX（CC0）も参照しています。演奏は部員の力に応じて端末内で組み立てます。</p></section>
 <section><h3>楽器の録音</h3><p>Versilian Studios「VSCO 2 Community Edition」・「VCSL」、Karoryfer Samples「Bear Sax」はCC0 1.0。アイオワ大学 Electronic Music Studios「Musical Instrument Samples」は、同サイトで用途を制限せず利用可能とされる録音を使用しています。<br><a href="https://github.com/sgossner/VSCO-2-CE" rel="noreferrer">VSCO 2 CE</a> ／ <a href="https://github.com/sgossner/VCSL" rel="noreferrer">VCSL</a> ／ <a href="https://github.com/sfzinstruments/karoryfer.bear-sax" rel="noreferrer">Bear Sax</a> ／ <a href="https://theremin.music.uiowa.edu/MIS.html" rel="noreferrer">アイオワ大学</a>。<br>必要な音を切り出し、モノラル化・頭出し・音量調整・ループ処理をしています。一部は高さを補間し、ユーフォニアムはトロンボーンの録音を加工しています。</p></section>
 <section><h3>Weresax（アルトサックス）</h3><p>Karoryfer Samples「Weresax」。<a href="https://github.com/nbrosowsky/tonejs-instruments" rel="noreferrer">tonejs-instruments</a> 収録音源を同リポジトリの表記に従い <a href="https://creativecommons.org/licenses/by/3.0/" rel="noreferrer">Creative Commons Attribution 3.0 Unported（CC BY 3.0）</a> で利用しています。切り出し・モノラル化・頭出し・音量調整・ループ処理を行っています。作者が本作品を推奨しているという意味ではありません。<br>公開時の表記例：Weresax — Karoryfer Samples / via tonejs-instruments / CC BY 3.0 / 音源を加工して使用。</p></section>
 <section><h3>会場の響き・効果音</h3><p>会場の響きは、部屋の寸法や材質をもとにpyroomacoustics（MIT License）で計算しました。同ライブラリ本体はアプリに同梱していません。拍手や一部の効果音は本作品用に合成しています。</p></section>
-<section><h3>絵・アイコン</h3><p>部員100候補・朝野先生・音楽室は、本作品のために画像生成ツールで制作した架空の絵です。アプリアイコン・楽器・画面内のアイコンは自作です。外部作品の画像を素材として使用していません。</p></section>
+<section><h3>絵・アイコン</h3><p>部員100候補・朝野先生・音楽室は、本作品のために画像生成ツールで制作した架空の絵です。音楽室のホルンは、Wikimedia Commonsの写真「French horn blue background」（CupcakePerson13、CC0 1.0）を加工しています。アプリアイコン・楽器・画面内のアイコンは自作です。そのほかに、外部作品の画像は使用していません。</p></section>
 <section><h3>文字</h3><p>Zen Kaku Gothic New・Klee One・Dela Gothic One・Share Tech Monoを、SIL Open Font License 1.1に従って同梱しています。使用文字に絞る加工をしています。著作権表示とライセンス全文は下に掲載します。</p></section>
 <details class="legal-license"><summary>OFL-delagothicone.txt</summary><pre lang="en">Copyright 2020 The Dela Gothic Project Authors (https://github.com/syakuzen/DelaGothic)
 

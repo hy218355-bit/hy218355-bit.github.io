@@ -76,7 +76,7 @@ ab0a66d0cd Voorbeeld van naamsvermelding: Weresax — Karoryfer Samples / via to
 11985b2c04 Zaalakoestiek en geluidseffecten
 96d9ec89a8 De galm van de zalen is met pyroomacoustics (MIT License) berekend uit afmetingen en materialen van de ruimten. De bibliotheek zelf zit niet in de app. Applaus en enkele geluidseffecten zijn voor dit spel gesynthetiseerd.
 e438a84e64 Illustraties en pictogrammen
-226715d9b1 De 100 kandidaat-leden, mevrouw Asano en het muzieklokaal zijn verzonnen afbeeldingen die voor dit spel met beeldgeneratoren zijn gemaakt. Het app-icoon, de instrumenten en de pictogrammen in de interface zijn eigen werk. Afbeeldingen uit andere werken zijn niet als bronmateriaal gebruikt.
+a23d395587 De 100 kandidaat-leden, mevrouw Asano en het muzieklokaal zijn verzonnen afbeeldingen die voor dit spel met beeldgeneratoren zijn gemaakt. De hoorn in het muzieklokaal is een bewerking van de foto “French horn blue background” op Wikimedia Commons (CupcakePerson13, CC0 1.0). Het app-icoon, de instrumenten en de pictogrammen in de interface zijn eigen werk. Verder zijn er geen afbeeldingen uit andere werken gebruikt.
 f4d3dab8e0 Lettertypen
 73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One en Share Tech Mono zijn meegeleverd onder de SIL Open Font License 1.1 en beperkt tot de gebruikte tekens. De copyrightvermeldingen en volledige licenties staan hieronder.
 2bc4b0e4ef Banddagboek

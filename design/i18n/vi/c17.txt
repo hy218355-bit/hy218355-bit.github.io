@@ -76,7 +76,7 @@ ab0a66d0cd Ví dụ ghi công: Weresax — Karoryfer Samples / via tonejs-instru
 11985b2c04 Âm hưởng hội trường và hiệu ứng âm thanh
 96d9ec89a8 Tiếng vang của hội trường được tính bằng pyroomacoustics (MIT License) từ kích thước và vật liệu phòng. Bản thân thư viện không có trong ứng dụng. Tiếng vỗ tay và một số hiệu ứng âm thanh được tổng hợp riêng cho trò chơi.
 e438a84e64 Hình vẽ và biểu tượng
-226715d9b1 100 ứng viên thành viên, cô Asano và phòng nhạc là hình ảnh hư cấu tạo cho trò chơi bằng công cụ tạo ảnh. Biểu tượng ứng dụng, nhạc cụ và biểu tượng giao diện là tác phẩm tự làm. Không dùng hình ảnh từ tác phẩm khác làm tư liệu.
+a23d395587 100 ứng viên thành viên, cô Asano và phòng nhạc là hình ảnh hư cấu tạo cho trò chơi bằng công cụ tạo ảnh. Cây kèn horn trong phòng nhạc được chỉnh sửa từ ảnh “French horn blue background” trên Wikimedia Commons (CupcakePerson13, CC0 1.0). Biểu tượng ứng dụng, nhạc cụ và biểu tượng giao diện là tác phẩm tự làm. Ngoài ra không dùng hình ảnh từ tác phẩm khác.
 f4d3dab8e0 Phông chữ
 73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One và Share Tech Mono được kèm theo SIL Open Font License 1.1 và rút gọn chỉ còn ký tự được dùng. Thông báo bản quyền và toàn văn giấy phép ở bên dưới.
 2bc4b0e4ef Nhật ký ban nhạc

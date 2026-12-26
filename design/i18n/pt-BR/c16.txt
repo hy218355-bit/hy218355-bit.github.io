@@ -53,7 +53,7 @@ ab0a66d0cd Exemplo de atribuição: Weresax — Karoryfer Samples / via tonejs-i
 11985b2c04 Acústica dos locais e efeitos sonoros
 96d9ec89a8 A reverberação dos locais foi calculada com pyroomacoustics (MIT License) a partir das dimensões e materiais. A biblioteca em si não vem no app. Os aplausos e alguns efeitos foram sintetizados para este jogo.
 e438a84e64 Imagens e ícones
-226715d9b1 Os 100 candidatos a integrante, a professora Asano e a sala de música são imagens fictícias criadas para este jogo com ferramentas de geração de imagens. O ícone do app, os instrumentos e os ícones da interface são próprios. Nenhuma imagem de outra obra foi usada como material.
+a23d395587 Os 100 candidatos a integrante, a professora Asano e a sala de música são imagens fictícias criadas para este jogo com ferramentas de geração de imagens. A trompa da sala de música é uma adaptação da foto “French horn blue background”, do Wikimedia Commons (CupcakePerson13, CC0 1.0). O ícone do app, os instrumentos e os ícones da interface são próprios. Nenhuma outra imagem de obras de terceiros foi usada.
 f4d3dab8e0 Fontes
 73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One e Share Tech Mono estão incluídas sob a SIL Open Font License 1.1 e reduzidas aos caracteres usados. Os avisos de direitos autorais e as licenças completas vêm abaixo.
 2bc4b0e4ef Diário da banda

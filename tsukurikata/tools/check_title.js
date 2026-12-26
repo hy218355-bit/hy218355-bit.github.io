@@ -30,4 +30,6 @@ let stop=0;heard.cancel({target:E['#titleScreen'],preventDefault:()=>stop++});he
 const at=s=>{const i=ui.indexOf(s);assert.ok(i>0,s);return i;};assert.ok(at('titleWanted(data)')<at('if(title) openTitle();')&&at('if(title) openTitle();')<at("classList.remove('boot')"));
 assert.ok(/<html[^>]*class="boot"/.test(html)&&html.includes('html.boot :is(.app,.tabbar,.mini){visibility:hidden}'));assert.ok(html.indexOf('js/news.js')<html.indexOf('js/title.js')&&html.indexOf('js/title.js')<html.indexOf('js/ui.js'));
 assert.ok(fs.existsSync(path.join(root,'img/music-room.webp')));
+// ホルンは本物の写真から。絵は200KBまでで、出典をアプリの中にも書く
+assert.ok(fs.statSync(path.join(root,'img/music-room.webp')).size<200000&&html.includes('French horn blue background'));
 console.log('タイトル画面：出すとき／人を置かない／文字と言語／場面の順／演出の設定／起動の順：確認済み');

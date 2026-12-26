@@ -1,6 +1,6 @@
 # 絵と画面の出典
 
-- `music-room.webp`：本作品のデザイン案のため、組み込みimage_genで制作したオリジナルの音楽室。LPで承認された原画を使用。生成記録は `design/lp/assets/after-school-v2.prompt.txt`。外部作品の画像は使用していない。
+- `music-room.webp`：本作品のデザイン案のため、組み込みimage_genで制作したオリジナルの音楽室。LPで承認された原画を使用。生成記録は `design/lp/assets/after-school-v2.prompt.txt`。いすのホルンは、2026年12月26日に本物の写真をもとに作り直した：Wikimedia Commons「[French horn blue background.jpg](https://commons.wikimedia.org/wiki/File:French_horn_blue_background.jpg)」（CupcakePerson13、2020年7月2日、CC0 1.0）を切り抜き、向き・色・光を合わせて置いた。ほかに外部作品の画像は使用していない。作り方は `design/title-horn/README.md`。
 - 画面の部品とSVGアイコンは本作品のために自作。指揮B案の光の予告・タップの音符も自作SVG。同梱の顔と楽器の線を使い回し、外部素材の取得なし。
 - テンポの2分・4分・8分・付点4分音符は `js/icons.js` の `uiBeatIcon` で自作。色は `currentColor`。曲の拍の種類に合わせ、汎用の音符アイコンへ置き換えない。外部素材の取得なし。
 - 名簿の虫眼鏡は `js/icons.js` に自作のSVGパスを追加。文字色を使い、外部素材の取得なし。

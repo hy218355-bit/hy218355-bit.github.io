@@ -76,7 +76,7 @@ ab0a66d0cd Contoh atribusi: Weresax — Karoryfer Samples / via tonejs-instrumen
 11985b2c04 Akustik gedung dan efek suara
 96d9ec89a8 Gema gedung dihitung dengan pyroomacoustics (MIT License) dari ukuran dan bahan ruangan. Pustakanya sendiri tidak disertakan di aplikasi. Tepuk tangan dan sebagian efek suara disintesis untuk game ini.
 e438a84e64 Gambar dan ikon
-226715d9b1 100 calon anggota, Bu Asano, dan ruang musik adalah gambar fiktif yang dibuat untuk game ini dengan alat pembuat gambar. Ikon aplikasi, alat musik, dan ikon antarmuka adalah karya orisinal. Gambar dari karya lain tidak digunakan sebagai bahan.
+a23d395587 100 calon anggota, Bu Asano, dan ruang musik adalah gambar fiktif yang dibuat untuk game ini dengan alat pembuat gambar. Horn di ruang musik diolah dari foto “French horn blue background” di Wikimedia Commons (CupcakePerson13, CC0 1.0). Ikon aplikasi, alat musik, dan ikon antarmuka adalah karya orisinal. Selain itu, tidak ada gambar dari karya lain yang digunakan.
 f4d3dab8e0 Huruf
 73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One, dan Share Tech Mono disertakan dengan SIL Open Font License 1.1 dan dipangkas ke karakter yang digunakan. Pemberitahuan hak cipta dan teks lisensi lengkap ada di bawah.
 2bc4b0e4ef Jurnal band

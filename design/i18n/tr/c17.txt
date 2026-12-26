@@ -76,7 +76,7 @@ ab0a66d0cd Atıf örneği: Weresax — Karoryfer Samples / via tonejs-instrument
 11985b2c04 Salon akustiği ve ses efektleri
 96d9ec89a8 Salonların yankısı, oda boyutları ve malzemelerinden pyroomacoustics (MIT License) ile hesaplandı. Kütüphanenin kendisi uygulamada yer almaz. Alkış ve bazı ses efektleri bu oyun için sentezlendi.
 e438a84e64 Görseller ve simgeler
-226715d9b1 100 üye adayı, Asano Hoca ve müzik odası, bu oyun için görsel üretme araçlarıyla yapılmış hayali görsellerdir. Uygulama simgesi, enstrümanlar ve arayüz simgeleri özgün çalışmalardır. Başka eserlerin görselleri kaynak olarak kullanılmamıştır.
+a23d395587 100 üye adayı, Asano Hoca ve müzik odası, bu oyun için görsel üretme araçlarıyla yapılmış hayali görsellerdir. Müzik odasındaki korno, Wikimedia Commons’taki “French horn blue background” (CupcakePerson13, CC0 1.0) fotoğrafından uyarlanmıştır. Uygulama simgesi, enstrümanlar ve arayüz simgeleri özgün çalışmalardır. Bunun dışında başka eserlerin görselleri kullanılmamıştır.
 f4d3dab8e0 Yazı tipleri
 73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One ve Share Tech Mono, SIL Open Font License 1.1 ile dâhil edilmiş ve kullanılan karakterlere indirgenmiştir. Telif bildirimleri ve lisans metinlerinin tamamı aşağıdadır.
 2bc4b0e4ef Bando günlüğü

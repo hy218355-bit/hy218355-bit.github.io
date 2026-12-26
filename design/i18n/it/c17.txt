@@ -76,7 +76,7 @@ ab0a66d0cd Esempio di attribuzione: Weresax — Karoryfer Samples / via tonejs-i
 11985b2c04 Acustica delle sale ed effetti sonori
 96d9ec89a8 Il riverbero delle sale è stato calcolato con pyroomacoustics (MIT License) a partire da dimensioni e materiali degli ambienti. La libreria non è inclusa nell'app. Applausi e alcuni effetti sonori sono stati sintetizzati per questo gioco.
 e438a84e64 Illustrazioni e icone
-226715d9b1 I 100 candidati membri, la prof.ssa Asano e l'aula di musica sono immagini immaginarie create per questo gioco con strumenti di generazione di immagini. L'icona dell'app, gli strumenti e le icone dell'interfaccia sono opere originali. Non sono state usate immagini di altre opere come materiale di partenza.
+a23d395587 I 100 candidati membri, la prof.ssa Asano e l'aula di musica sono immagini immaginarie create per questo gioco con strumenti di generazione di immagini. Il corno nell'aula di musica è un adattamento della foto “French horn blue background” di Wikimedia Commons (CupcakePerson13, CC0 1.0). L'icona dell'app, gli strumenti e le icone dell'interfaccia sono opere originali. Non sono state usate altre immagini di opere altrui.
 f4d3dab8e0 Caratteri
 73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One e Share Tech Mono sono inclusi secondo la SIL Open Font License 1.1 e ridotti ai caratteri usati. Le note di copyright e i testi completi delle licenze seguono qui sotto.
 2bc4b0e4ef Diario della banda

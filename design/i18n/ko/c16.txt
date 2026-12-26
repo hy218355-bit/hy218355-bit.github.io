@@ -53,7 +53,7 @@ ab0a66d0cd 공개 시 표기 예: Weresax — Karoryfer Samples / via tonejs-ins
 11985b2c04 회장의 울림·효과음
 96d9ec89a8 회장의 울림은 방의 치수와 재질을 바탕으로 pyroomacoustics(MIT License)로 계산했습니다. 이 라이브러리 자체는 앱에 포함하지 않았습니다. 박수와 일부 효과음은 이 작품을 위해 합성했습니다.
 e438a84e64 그림·아이콘
-226715d9b1 부원 후보 100명·아사노 선생님·음악실은 이 작품을 위해 이미지 생성 도구로 만든 가상의 그림입니다. 앱 아이콘·악기·화면 안의 아이콘은 직접 만들었습니다. 외부 작품의 이미지를 소재로 사용하지 않았습니다.
+a23d395587 부원 후보 100명·아사노 선생님·음악실은 이 작품을 위해 이미지 생성 도구로 만든 가상의 그림입니다. 음악실의 호른은 Wikimedia Commons의 사진 “French horn blue background”(CupcakePerson13, CC0 1.0)를 가공했습니다. 앱 아이콘·악기·화면 안의 아이콘은 직접 만들었습니다. 그 밖에 외부 작품의 이미지는 사용하지 않았습니다.
 f4d3dab8e0 글꼴
 73ee9af893 Zen Kaku Gothic New·Klee One·Dela Gothic One·Share Tech Mono를 SIL Open Font License 1.1에 따라 포함하고 있습니다. 사용하는 글자로 줄이는 가공을 했습니다. 저작권 표시와 라이선스 전문은 아래에 싣습니다.
 2bc4b0e4ef 부활동 일지

@@ -53,7 +53,7 @@ ab0a66d0cd Beispiel für die Namensnennung: Weresax — Karoryfer Samples / via 
 11985b2c04 Raumakustik und Soundeffekte
 96d9ec89a8 Der Hall der Säle wurde mit pyroomacoustics (MIT License) aus Raummaßen und Materialien berechnet. Die Bibliothek selbst ist nicht in der App enthalten. Applaus und einige Effekte wurden für dieses Spiel synthetisiert.
 e438a84e64 Bilder und Symbole
-226715d9b1 Die 100 Mitgliederkandidaten, Frau Asano und der Musikraum sind fiktive Bilder, die für dieses Spiel mit Bildgenerierungswerkzeugen erstellt wurden. App-Symbol, Instrumente und Oberflächensymbole sind eigene Werke. Bilder anderer Werke wurden nicht als Material verwendet.
+a23d395587 Die 100 Mitgliederkandidaten, Frau Asano und der Musikraum sind fiktive Bilder, die für dieses Spiel mit Bildgenerierungswerkzeugen erstellt wurden. Das Horn im Musikraum ist eine Bearbeitung des Fotos „French horn blue background“ auf Wikimedia Commons (CupcakePerson13, CC0 1.0). App-Symbol, Instrumente und Oberflächensymbole sind eigene Werke. Darüber hinaus wurden keine Bilder anderer Werke verwendet.
 f4d3dab8e0 Schriften
 73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One und Share Tech Mono sind unter der SIL Open Font License 1.1 enthalten und auf die verwendeten Zeichen reduziert. Urheberrechtshinweise und vollständige Lizenzen folgen unten.
 2bc4b0e4ef Bandjournal

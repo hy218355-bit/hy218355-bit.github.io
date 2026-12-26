@@ -53,7 +53,7 @@ ab0a66d0cd 公開時的標注示例：Weresax — Karoryfer Samples / via tonejs
 11985b2c04 會場的混響·音效
 96d9ec89a8 會場的混響根據房間的尺寸和材質，用pyroomacoustics（MIT License）計算而成。該庫本身並未內置在App中。掌聲和部分音效是為本作品合成的。
 e438a84e64 圖畫·圖示
-226715d9b1 100名社員候選、朝野老師和音樂教室，是為本作品用圖像生成工具製作的虛構圖畫。App圖示、樂器和介面內的圖示為自制。未使用其他作品的圖像作為素材。
+a23d395587 100名社員候選、朝野老師和音樂教室，是為本作品用圖像生成工具製作的虛構圖畫。音樂教室裡的法國號由Wikimedia Commons的照片「French horn blue background」（CupcakePerson13，CC0 1.0）加工而成。App圖示、樂器和介面內的圖示為自制。除此之外，未使用其他作品的圖像。
 f4d3dab8e0 字體
 73ee9af893 依照SIL Open Font License 1.1內置了Zen Kaku Gothic New、Klee One、Dela Gothic One、Share Tech Mono，並精簡為所用的字符。著作權聲明和授權全文刊載於下方。
 2bc4b0e4ef 社團日誌

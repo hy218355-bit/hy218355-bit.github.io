@@ -53,7 +53,7 @@ ab0a66d0cd Exemple d'attribution : Weresax — Karoryfer Samples / via tonejs-in
 11985b2c04 Acoustique des salles et effets sonores
 96d9ec89a8 La réverbération des salles a été calculée avec pyroomacoustics (MIT License) à partir des dimensions et des matériaux. La bibliothèque elle-même n'est pas incluse dans l'app. Les applaudissements et certains effets ont été synthétisés pour ce jeu.
 e438a84e64 Illustrations et icônes
-226715d9b1 Les 100 candidats, Mme Asano et la salle de musique sont des images fictives créées pour ce jeu avec des outils de génération d'images. L'icône de l'app, les instruments et les icônes de l'interface sont originaux. Aucune image d'une autre œuvre n'a servi de matériau.
+a23d395587 Les 100 candidats, Mme Asano et la salle de musique sont des images fictives créées pour ce jeu avec des outils de génération d'images. Le cor de la salle de musique est adapté de la photo « French horn blue background » de Wikimedia Commons (CupcakePerson13, CC0 1.0). L'icône de l'app, les instruments et les icônes de l'interface sont originaux. Aucune autre image d'une œuvre extérieure n'a été utilisée.
 f4d3dab8e0 Polices
 73ee9af893 Zen Kaku Gothic New, Klee One, Dela Gothic One et Share Tech Mono sont incluses sous SIL Open Font License 1.1 et réduites aux caractères utilisés. Les mentions de copyright et les licences complètes figurent ci-dessous.
 2bc4b0e4ef Journal de l'orchestre
